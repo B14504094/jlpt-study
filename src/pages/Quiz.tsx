@@ -9,13 +9,13 @@ import { useLang, useT, type Key } from '../i18n/index.ts'
 import {
   COUNT_CHOICES,
   MAX_COUNT,
+  MAX_MINUTES,
   NEEDS_VOICE,
   PERSONAL,
   QTYPES,
+  SECONDS_CHOICES,
   SOURCE_KINDS,
   TYPED,
-  availableCount,
-  buildQuiz,
   canonicalSources,
   compareScores,
   conjFormsAt,
@@ -34,12 +34,12 @@ import {
   type QType,
   type QuizConfig,
   type QuizContent,
-  type QuizQuestion,
   type SourceKind,
   type Tally,
 } from '../lib/customQuiz.ts'
 import { isJlptType, type TypeScope } from '../lib/jlptFormat.ts'
-import { gradeAnswer, isTestable, type TestAnswer } from '../lib/testAnswers.ts'
+import { allSlots, pickDeck, quizDeck, resumeDeck, suggestedTime, type QuizDeck, type Slot } from '../lib/quizDeck.ts'
+import { gradeAnswer, isTestable, type TestAnswer, type TestQuestion } from '../lib/testAnswers.ts'
 import { PASS_SHARE, stepProgress, stepState, type PathInput } from '../lib/path.ts'
 import { randomSeed } from '../lib/rng.ts'
 import { useResumable } from '../lib/resume.ts'
@@ -47,8 +47,11 @@ import { useJapaneseVoice } from '../lib/speech.ts'
 import { dayNumber, dueIds } from '../lib/srs.ts'
 import { ja, type Question } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
+import { newRunId, readAnswers, useQuizRuns, type QuizRun as SavedRun, type SavedAnswer } from '../store/quizRuns.ts'
 import { useQuizzes, type QuizPreset, type RecentQuiz } from '../store/quizzes.ts'
 import { CheckIcon, CrossIcon } from '../components/icons.tsx'
+import { Pager } from '../components/Pager.tsx'
+import { UnfinishedQuiz } from '../components/ResumeQuiz.tsx'
 import { Session } from '../components/Session.tsx'
 import { KanjiRow } from '../components/study.tsx'
 import { Test } from '../components/Test.tsx'
@@ -171,12 +174,20 @@ function quizPath(config: QuizConfig, seed: number, fingerprint?: string, vs?: T
   return `/quiz/take/${seed >>> 0}?${encodeQuiz({ config, seed, fingerprint, vs })}`
 }
 
-/** A config to edit: `mistakes` and `due` mean the learner's own lists again. */
-function withoutLists({ lists: _lists, ...config }: QuizConfig): QuizConfig {
+/** A config to edit: `mistakes` and `due` mean the learner's own lists again, and the questions are for this learner. */
+function withoutLists({ lists: _lists, reader: _reader, ...config }: QuizConfig): QuizConfig {
   return config
 }
 
-const DEFAULT_CONFIG: QuizConfig = { sources: [], types: [...QTYPES], count: 20, order: 'mixed', mode: 'practice' }
+/** A config for new questions: made the new way, for this learner. (The same questions again keep the config as it is.) */
+const forNewQuestions = (config: QuizConfig, reader: Reader): QuizConfig => ({ ...config, v: 2, reader })
+
+/** What the builder edits: `minutes` follows the suggested time until the learner sets it. */
+interface Draft extends QuizConfig {
+  autoTime?: boolean
+}
+
+const DEFAULT_CONFIG: Draft = { sources: [], types: [...QTYPES], count: 20, order: 'mixed', mode: 'practice' }
 
 /** Types the selected sources can give. */
 function relevantTypes(sources: readonly string[]): QType[] {
@@ -186,6 +197,32 @@ function relevantTypes(sources: readonly string[]): QType[] {
     for (const t of sourceTypes(s ? s.kind : 'item')) set.add(t)
   }
   return QTYPES.filter((t) => set.has(t))
+}
+
+/** A whole number typed by hand: kept in range, and the box may be empty while typing. */
+function NumberInput({ value, max, label, testid, onChange }: { value: number; max: number; label: string; testid: string; onChange: (n: number) => void }) {
+  const [text, setText] = useState(String(value))
+  const shown = text === '' || Number(text) === value ? text : String(value)
+  return (
+    <input
+      type="number"
+      min={1}
+      max={max}
+      inputMode="numeric"
+      value={shown}
+      aria-label={label}
+      data-testid={testid}
+      onChange={(e) => {
+        const n = Math.round(Number(e.target.value))
+        if (e.target.value === '' || !Number.isFinite(n)) return setText('')
+        const ok = Math.max(1, Math.min(max, n))
+        setText(String(ok))
+        onChange(ok)
+      }}
+      onBlur={() => setText(String(value))}
+      className="min-h-11 w-28 rounded-xl border border-slate-300 bg-white px-3 text-base dark:border-slate-600 dark:bg-slate-900"
+    />
+  )
 }
 
 // ---------- builder ----------
@@ -216,7 +253,7 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
   const recent = useQuizzes((s) => s.recent)
 
   const fromState = (location.state as { config?: QuizConfig } | null)?.config
-  const [draft, setDraft] = useResumable<QuizConfig>('draft', fromState ? withoutLists(fromState) : DEFAULT_CONFIG)
+  const [draft, setDraft] = useResumable<Draft>('draft', fromState ? withoutLists(fromState) : DEFAULT_CONFIG)
   // A preset or a recent quiz opened with Edit replaces the draft once.
   const applied = useRef(false)
   useEffect(() => {
@@ -225,7 +262,7 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
       setDraft(withoutLists(fromState))
     }
   }, [fromState, setDraft])
-  const update = (patch: Partial<QuizConfig>) => setDraft((d) => ({ ...d, ...patch }))
+  const update = (patch: Partial<Draft>) => setDraft((d) => ({ ...d, ...patch }))
 
   const defaultLevel =
     parseLevelParam(params.get('level') ?? undefined) ?? [...availableLevels].reverse().find((l) => unlocked.includes(l)) ?? availableLevels[0]
@@ -260,7 +297,8 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
   const relevant = relevantTypes(draft.sources)
   const modeTypes = typesForMode(relevant, draft.mode)
   const chosenTypes = modeTypes.filter((x) => draft.types.includes(x))
-  const effective: QuizConfig = { ...frozen, types: chosenTypes }
+  const { autoTime, ...untimed } = frozen as Draft
+  const [seed, setSeed] = useState(randomSeed)
 
   const content = useQuizContent(draft.sources.length ? frozen : undefined)
   // 題型範圍: which the ticked types amount to (a hand-picked mix is neither).
@@ -274,16 +312,31 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
   const scope = scopeOf(draft.types)
   const setScope = (s: TypeScope) => update({ types: s === 'jlpt' ? QTYPES.filter(isJlptType) : [...QTYPES] })
 
-  const counted = content.status === 'ready' && draft.sources.length ? availableCount(effective, content.data) : 0
-  // Not every word fits every exam format (a sentence with the word, a synonym taught …): with only the exam's
-  // types, count the questions that can really be made.
-  const made = scope === 'jlpt' && counted > 0 && content.status === 'ready' ? buildQuiz({ ...effective, count: draft.count }, content.data, 1).length : undefined
-  const available = made !== undefined && made < draft.count ? made : counted
-  const size = Math.min(draft.count, available)
+  // The quiz as it would be started now: how many questions there really are (not every word fits every format), how
+  // many are asked and which. Only the list; the questions are made while the quiz is taken.
+  const planned: QuizConfig = { ...untimed, types: chosenTypes, v: 2, reader, minutes: undefined, perQuestion: undefined }
+  const planKey = JSON.stringify(planned)
+  const data = content.status === 'ready' ? content.data : undefined
+  const deck = useMemo(() => {
+    const c = JSON.parse(planKey) as QuizConfig
+    return data && c.sources.length && c.types.length ? quizDeck(c, data, seed) : undefined
+  }, [planKey, data, seed])
+  const available = deck?.available ?? 0
+  const endless = draft.count === 'endless'
+  const size = deck?.total ?? 0
   // Only the exam's types, and not enough of them for the count asked for.
-  const short = made !== undefined && made < draft.count
+  const short = scope === 'jlpt' && !!data && chosenTypes.length > 0 && typeof draft.count === 'number' && available < draft.count
+  const test = draft.mode === 'test'
+  const suggested = useMemo(() => suggestedTime(deck && test ? allSlots(deck) : []), [deck, test])
+  const minutes = draft.minutes && autoTime ? suggested.minutes : draft.minutes
+  const effective: QuizConfig = { ...planned, minutes: test ? minutes : undefined, perQuestion: test ? draft.perQuestion : undefined }
+  // The size to go back to when endless mode is switched off, or a test is chosen.
+  const sizeBefore = useRef<QuizConfig['count']>(20)
+  const setEndless = (on: boolean) => {
+    if (on && !endless) sizeBefore.current = draft.count
+    update({ count: on ? 'endless' : sizeBefore.current })
+  }
 
-  const [seed, setSeed] = useState(randomSeed)
   const [shareLink, setShareLink] = useState<string>()
   const [presetName, setPresetName] = useState('')
   const savePreset = useQuizzes((s) => s.savePreset)
@@ -291,18 +344,18 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
   const clearRecent = useQuizzes((s) => s.clearRecent)
   useEffect(() => setShareLink(undefined), [draft])
 
-  const ready = draft.sources.length > 0 && chosenTypes.length > 0 && size > 0
-  const runConfig: QuizConfig = { ...effective, count: size || draft.count }
+  const ready = available > 0
+  const runConfig: QuizConfig = { ...effective, count: endless ? 'endless' : size || draft.count }
   const start = () => {
     navigate(quizPath(runConfig, seed), { state: { start: true } })
     setSeed(randomSeed())
   }
   const share = () => {
-    if (content.status !== 'ready') return
-    setShareLink(quizLink(runConfig, seed, quizFingerprint(buildQuiz(runConfig, content.data, seed))))
+    if (deck) setShareLink(quizLink(runConfig, seed, deck.fingerprint()))
   }
 
-  const custom = !(COUNT_CHOICES as readonly number[]).includes(draft.count)
+  const custom = typeof draft.count === 'number' && !(COUNT_CHOICES as readonly number[]).includes(draft.count)
+  const countLimit = available || MAX_COUNT
   const quick = (
     <Card>
       <h2 className="font-semibold">{t('quiz.quick')}</h2>
@@ -438,30 +491,29 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
       <h3 className="mb-1.5 mt-4 text-sm font-semibold text-slate-700 dark:text-slate-300" id="quiz-count">
         {t('quiz.count')}
       </h3>
-      <div className="flex flex-wrap items-center gap-2">
-        <Segmented<string>
-          label={t('quiz.count')}
-          value={custom ? 'custom' : String(draft.count)}
-          onChange={(v) => update({ count: v === 'custom' ? (custom ? draft.count : 15) : Number(v) })}
-          options={[...COUNT_CHOICES.map((n) => ({ value: String(n), label: String(n) })), { value: 'custom', label: t('quiz.count.custom') }]}
-        />
-        {custom && (
-          <input
-            type="number"
-            min={1}
-            max={MAX_COUNT}
-            inputMode="numeric"
-            value={draft.count}
-            aria-label={t('quiz.count.customLabel')}
-            data-testid="count-input"
-            onChange={(e) => {
-              const n = Math.round(Number(e.target.value))
-              if (Number.isFinite(n)) update({ count: Math.max(1, Math.min(MAX_COUNT, n)) })
-            }}
-            className="min-h-11 w-24 rounded-xl border border-slate-300 bg-white px-3 text-base dark:border-slate-600 dark:bg-slate-900"
+      {!endless && (
+        <div className="flex flex-wrap items-center gap-2">
+          <Segmented<string>
+            label={t('quiz.count')}
+            value={custom ? 'custom' : String(draft.count)}
+            onChange={(v) => update({ count: v === 'all' ? v : v === 'custom' ? (custom ? draft.count : Math.min(15, countLimit)) : Number(v) })}
+            options={[
+              ...COUNT_CHOICES.map((n) => ({ value: String(n), label: String(n) })),
+              { value: 'all', label: t('quiz.count.all') },
+              { value: 'custom', label: t('quiz.count.custom') },
+            ]}
           />
-        )}
-      </div>
+          {custom && (
+            <NumberInput
+              value={draft.count as number}
+              max={countLimit}
+              label={available ? t('quiz.count.ofAll', { n: available }) : t('quiz.count.customLabel')}
+              testid="count-input"
+              onChange={(count) => update({ count })}
+            />
+          )}
+        </div>
+      )}
       <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-400" data-testid="available">
         {draft.sources.length === 0
           ? t('quiz.pickSources')
@@ -471,6 +523,15 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
               ? t('common.error')
               : t('quiz.counting')}
       </p>
+      {!test && (
+        <label className="mt-1 flex min-h-11 items-center gap-3 rounded-lg px-1 py-1">
+          <input type="checkbox" className="h-5 w-5 shrink-0 accent-indigo-600" checked={endless} data-testid="endless" onChange={(e) => setEndless(e.target.checked)} />
+          <span>
+            {t('quiz.endless')}
+            <span className="block text-xs text-slate-600 dark:text-slate-400">{t('quiz.endless.about')}</span>
+          </span>
+        </label>
+      )}
 
       {short && (
         <p className="mt-1.5 rounded-lg bg-amber-50 p-2 text-sm text-amber-900 dark:bg-amber-950 dark:text-amber-200" data-testid="scope-short">
@@ -547,31 +608,71 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
       <Segmented<QuizConfig['mode']>
         label={t('quiz.mode')}
         value={draft.mode}
-        onChange={(mode) => update({ mode })}
+        onChange={(mode) => update({ mode, ...(mode === 'test' && endless && { count: sizeBefore.current }) })}
         options={[
           { value: 'practice', label: t('quiz.mode.practice') },
           { value: 'test', label: t('quiz.mode.test') },
         ]}
       />
-      <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-400">{t(draft.mode === 'practice' ? 'quiz.mode.practiceAbout' : 'quiz.mode.testAbout')}</p>
+      <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-400">{t(draft.mode === 'practice' ? 'quiz.mode.practiceAbout' : draft.perQuestion ? 'quiz.mode.testAboutTimed' : 'quiz.mode.testAbout')}</p>
       {draft.mode === 'test' && (
         <>
           <h3 className="mb-1.5 mt-4 text-sm font-semibold text-slate-700 dark:text-slate-300">{t('quiz.timer')}</h3>
           <Segmented<string>
             label={t('quiz.timer')}
-            value={String(draft.minutes ?? 0)}
-            onChange={(v) => update({ minutes: Number(v) || undefined })}
-            options={[0, 5, 10, 15, 20, 30, 45, 60].map((m) => ({ value: String(m), label: m ? t('quiz.minutes', { n: m }) : t('quiz.timer.off') }))}
+            value={draft.perQuestion ? 'question' : draft.minutes ? 'total' : 'off'}
+            onChange={(v) =>
+              update({
+                minutes: v === 'total' ? (draft.minutes ?? suggested.minutes) : undefined,
+                autoTime: v === 'total' ? (draft.minutes ? autoTime : true) : undefined,
+                perQuestion: v === 'question' ? (draft.perQuestion ?? SECONDS_CHOICES.find((s) => s >= suggested.seconds) ?? SECONDS_CHOICES.at(-1)) : undefined,
+              })
+            }
+            options={[
+              { value: 'off', label: t('quiz.timer.off') },
+              { value: 'question', label: t('quiz.timer.question') },
+              { value: 'total', label: t('quiz.timer.total') },
+            ]}
           />
+          {draft.perQuestion ? (
+            <div className="mt-2">
+              <Segmented<string>
+                label={t('quiz.timer.seconds')}
+                value={String(draft.perQuestion)}
+                onChange={(v) => update({ perQuestion: Number(v) })}
+                options={SECONDS_CHOICES.map((s) => ({ value: String(s), label: t('quiz.seconds', { n: s }) }))}
+              />
+              <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-400" data-testid="timer-suggested">
+                {t('quiz.timer.suggestedSeconds', { n: suggested.seconds })}
+              </p>
+            </div>
+          ) : minutes ? (
+            <div className="mt-2">
+              <div className="flex flex-wrap items-center gap-2">
+                <NumberInput value={minutes} max={MAX_MINUTES} label={t('quiz.timer.minutes')} testid="minutes-input" onChange={(n) => update({ minutes: n, autoTime: false })} />
+                <span className="text-sm">{t('quiz.timer.unit')}</span>
+                {minutes !== suggested.minutes && (
+                  <Button variant="ghost" className="!min-h-11 text-sm" data-testid="timer-use" onClick={() => update({ autoTime: true })}>
+                    {t('quiz.timer.use')}
+                  </Button>
+                )}
+              </div>
+              {size > 0 && (
+                <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-400" data-testid="timer-suggested">
+                  {t('quiz.timer.suggested', { n: size, m: suggested.minutes })}
+                </p>
+              )}
+            </div>
+          ) : null}
         </>
       )}
 
       <div className="mt-5 grid gap-2">
         <Button onClick={start} disabled={!ready} data-testid="quiz-start">
-          {ready ? t('quiz.start', { n: size }) : t('quiz.startDisabled')}
+          {!ready ? t('quiz.startDisabled') : endless ? t('quiz.start.endless') : t('quiz.start', { n: size })}
         </Button>
         <div className="grid grid-cols-2 gap-2">
-          <Button variant="secondary" onClick={share} disabled={!ready || content.status !== 'ready'} data-testid="quiz-share">
+          <Button variant="secondary" onClick={share} disabled={!ready} data-testid="quiz-share">
             {t('quiz.share')}
           </Button>
           <form
@@ -579,7 +680,7 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
             onSubmit={(e) => {
               e.preventDefault()
               if (!presetName.trim() || draft.sources.length === 0) return
-              savePreset(presetName, { ...draft, types: chosenTypes.length ? chosenTypes : draft.types })
+              savePreset(presetName, { ...effective, count: draft.count, types: chosenTypes.length ? chosenTypes : draft.types })
               setPresetName('')
             }}
           >
@@ -604,6 +705,7 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
 
   return (
     <div>
+      <UnfinishedQuizzes />
       {(presets.length > 0 || recent.length > 0) && (
         <SavedQuizzes presets={presets} recent={recent} onEdit={(config) => setDraft(withoutLists(config))} onDelete={deletePreset} onClearRecent={clearRecent} />
       )}
@@ -652,10 +754,36 @@ function SelectedList({ sources, label, onRemove }: { sources: string[]; label: 
   )
 }
 
+function countSummary(t: ReturnType<typeof useT>, count: QuizConfig['count']): string {
+  return count === 'endless' ? t('quiz.endless') : count === 'all' ? t('quiz.summary.all') : t('quiz.summary.questions', { n: count })
+}
+
+function timeSummary(t: ReturnType<typeof useT>, config: QuizConfig): string[] {
+  if (config.mode !== 'test') return []
+  return config.perQuestion ? [t('quiz.perQuestion', { n: config.perQuestion })] : config.minutes ? [t('quiz.minutes', { n: config.minutes })] : []
+}
+
 function configSummary(t: ReturnType<typeof useT>, config: QuizConfig): string {
-  const parts = [t('quiz.summary.sources', { n: config.sources.length }), t('quiz.summary.questions', { n: config.count }), t(`quiz.mode.${config.mode}`)]
-  if (config.mode === 'test' && config.minutes) parts.push(t('quiz.minutes', { n: config.minutes }))
-  return parts.join(t('quiz.sep'))
+  return [t('quiz.summary.sources', { n: config.sources.length }), countSummary(t, config.count), t(`quiz.mode.${config.mode}`), ...timeSummary(t, config)].join(t('quiz.sep'))
+}
+
+/** Quizzes that were left half done: the same list Home shows the latest of. */
+function UnfinishedQuizzes() {
+  const t = useT()
+  const runs = useQuizRuns((s) => s.runs)
+  if (!runs.length) return null
+  return (
+    <Card className="mb-4" data-testid="unfinished">
+      <h2 className="font-semibold">{t('quiz.resume.list')}</h2>
+      <ul className="mt-2 divide-y divide-slate-200 dark:divide-slate-800">
+        {runs.map((r) => (
+          <li key={r.id} className="py-2">
+            <UnfinishedQuiz run={r} />
+          </li>
+        ))}
+      </ul>
+    </Card>
+  )
 }
 
 function SavedQuizzes({
@@ -675,6 +803,7 @@ function SavedQuizzes({
   const lang = useLang()
   const navigate = useNavigate()
   const lists = usePersonalLists()
+  const reader = useSettings((s) => s.reader)
   const when = (at: number) => new Date(at).toLocaleDateString(lang === 'en' ? 'en' : 'zh-TW', { month: 'short', day: 'numeric' })
   return (
     <div className="mb-4 grid gap-4 lg:grid-cols-2">
@@ -690,7 +819,7 @@ function SavedQuizzes({
                 </div>
                 <Button
                   className="!min-h-10"
-                  onClick={() => navigate(quizPath(freezePersonal(p.config, lists), randomSeed()), { state: { start: true } })}
+                  onClick={() => navigate(quizPath(forNewQuestions(freezePersonal(p.config, lists), reader), randomSeed()), { state: { start: true } })}
                   data-testid="preset-start"
                 >
                   {t('quiz.go')}
@@ -815,10 +944,18 @@ export function QuizRunPage() {
 }
 
 interface Run {
-  items: QuizQuestion[]
-  /** A retry of the questions that were wrong. */
-  retry: boolean
+  deck: QuizDeck
+  /** The questions of a retry (those that were wrong). */
+  only?: Slot[]
   key: number
+  /** Its place among the unfinished quizzes (none for a path review). */
+  id?: string
+  recentId?: string
+  /** A quiz that is picked up again: what was answered, and where a test was. */
+  answers?: SavedAnswer[]
+  at?: Pick<SavedRun, 'left' | 'current'>
+  /** Answers that were dropped, because an update has changed their question. */
+  lost?: number
 }
 
 /** A study-path review run through the quiz: where it leaves to, how to start new questions, what passing does. */
@@ -838,28 +975,44 @@ export function QuizRun({ shared, content, review }: { shared: NonNullable<Retur
   const location = useLocation()
   const labels = useSourceLabels()
   const { config, seed } = shared
-  const items = useMemo(() => buildQuiz(config, content, seed), [config, content, seed])
-  const fingerprint = useMemo(() => quizFingerprint(items), [items])
-  const differs = !!shared.fingerprint && shared.fingerprint !== fingerprint
+  const path = `${location.pathname}${location.search}`
+  const deck = useMemo(() => quizDeck(config, content, seed), [config, content, seed])
+  const differs = useMemo(() => !!shared.fingerprint && shared.fingerprint !== deck.fingerprint(), [shared, deck])
   const addRecent = useQuizzes((s) => s.addRecent)
-  const recentId = useRef<string | undefined>(undefined)
+  // This quiz, when it was left half done. Read once: from here on this page is what changes it.
+  const [left] = useState(() => (review ? undefined : useQuizRuns.getState().runs.find((r) => r.path === path)))
   const [run, setRun] = useState<Run | null>(null)
   const begin = () => {
-    // A path review is not one of the learner's own quizzes: it stays out of Recent quizzes.
-    if (!review) recentId.current = addRecent(config, seed)
-    setRun({ items, retry: false, key: Date.now() })
+    // A path review is not one of the learner's own quizzes: it stays out of Recent quizzes, and is not kept for later.
+    setRun({ deck, key: Date.now(), ...(!review && { id: newRunId(), recentId: addRecent(config, seed) }) })
   }
-  // Started from the builder, a preset or a recent quiz: no intro.
-  const autostart = (location.state as { start?: boolean } | null)?.start === true
+  const resume = (saved: SavedRun) => {
+    const { answers, only } = readAnswers(saved.id)
+    const own = only ? pickDeck(deck, only as Slot[]) : deck
+    const again = { key: Date.now(), id: saved.id, recentId: saved.recentId, ...(only && { only: only as Slot[] }) }
+    if (saved.mode === 'test') {
+      // An answer is kept when its question is still the same one.
+      const kept = answers.filter((x) => {
+        const q = own.find(x.id, x.type as QType)
+        return !!q && (!x.fp || x.fp === quizFingerprint([q]))
+      })
+      setRun({ ...again, deck: own, answers: kept, at: { left: saved.left, current: saved.current }, lost: answers.length - kept.length })
+    } else {
+      const r = resumeDeck(own, answers as { id: string; type: QType }[])
+      setRun({ ...again, deck: r.deck, answers: answers.filter((_, i) => r.kept[i]), lost: r.kept.filter((k) => !k).length })
+    }
+  }
+  // Started from the builder, a preset or a recent quiz, or picked up from Home: no intro. A reload goes on too.
+  const from = location.state as { start?: boolean; resume?: boolean } | null
   const started = useRef(false)
   useEffect(() => {
-    if (autostart && !started.current && items.length > 0) {
-      started.current = true
-      begin()
-    }
+    if (started.current || deck.total === 0 || !(from?.start || from?.resume)) return
+    started.current = true
+    if (left) resume(left)
+    else if (from.start) begin()
   }) // eslint-disable-line react-hooks/exhaustive-deps
 
-  if (items.length === 0) {
+  if (deck.total === 0) {
     return (
       <Card className="text-center">
         <p className="py-6 text-slate-600 dark:text-slate-300" data-testid="quiz-empty">
@@ -892,9 +1045,7 @@ export function QuizRun({ shared, content, review }: { shared: NonNullable<Retur
       <Card>
         <h2 className="text-xl font-bold">{t(shared.fingerprint ? 'quiz.sharedTitle' : 'quiz.readyTitle')}</h2>
         <p className="mt-1 text-slate-600 dark:text-slate-300" data-testid="quiz-about">
-          {[t('quiz.summary.questions', { n: items.length }), t(`quiz.mode.${config.mode}`), config.mode === 'test' && config.minutes ? t('quiz.minutes', { n: config.minutes }) : '']
-            .filter(Boolean)
-            .join(t('quiz.sep'))}
+          {[countSummary(t, deck.total ?? 'endless'), t(`quiz.mode.${config.mode}`), ...timeSummary(t, config)].join(t('quiz.sep'))}
         </p>
         <ul className="mt-3 flex flex-wrap gap-1.5">
           {shown.slice(0, 12).map((k) => (
@@ -914,9 +1065,19 @@ export function QuizRun({ shared, content, review }: { shared: NonNullable<Retur
             {t('quiz.differs')}
           </p>
         )}
+        {left && (
+          <p className="mt-3 text-sm" data-testid="quiz-left">
+            {t('quiz.resume.here')} {left.total === null ? t('quiz.resume.endless', { n: left.answered }) : t('quiz.resume.progress', { a: left.answered, b: left.total })}
+          </p>
+        )}
         <div className="mt-4 grid gap-2 sm:grid-cols-2">
-          <Button onClick={begin} data-testid="quiz-begin">
-            {t('quiz.begin')}
+          {left && (
+            <Button onClick={() => resume(left)} data-testid="quiz-resume">
+              {t('quiz.resume.go')}
+            </Button>
+          )}
+          <Button variant={left ? 'secondary' : 'primary'} onClick={begin} data-testid="quiz-begin">
+            {t(left ? 'quiz.resume.restart' : 'quiz.begin')}
           </Button>
           <Link to="/quiz" state={{ config }} className={btn('secondary')}>
             {t('quiz.editCopy')}
@@ -930,15 +1091,14 @@ export function QuizRun({ shared, content, review }: { shared: NonNullable<Retur
     <QuizSession
       key={run.key}
       run={run}
+      path={path}
       config={config}
       seed={seed}
-      fingerprint={fingerprint}
       vs={shared.vs}
       content={content}
-      recentId={run.retry ? undefined : recentId.current}
       review={review}
-      onRetry={(wrong) => setRun({ items: wrong, retry: true, key: Date.now() })}
-      onAgain={() => setRun({ items, retry: false, key: Date.now() })}
+      onRetry={(wrong) => setRun({ deck: pickDeck(run.deck, wrong), only: wrong, key: Date.now(), ...(!review && { id: newRunId() }) })}
+      onAgain={begin}
     />
   )
 }
@@ -957,27 +1117,26 @@ function withoutVoice(q: Question): Question {
 
 function QuizSession({
   run,
+  path,
   config,
   seed,
-  fingerprint,
   content,
-  recentId,
   review,
   onRetry,
   onAgain,
   vs,
 }: {
   run: Run
+  path: string
   config: QuizConfig
   seed: number
-  fingerprint: string
   vs?: Tally
   content: QuizContent
-  recentId?: string
   review?: ReviewRun
-  onRetry: (wrong: QuizQuestion[]) => void
+  onRetry: (wrong: Slot[]) => void
   onAgain: () => void
 }) {
+  const t = useT()
   const voice = useJapaneseVoice()
   const addMistakes = useProgress((s) => s.addMistakes)
   const [testResult, setTestResult] = useState<{ answers: TestAnswer[]; results: (boolean | null)[] } | null>(null)
@@ -990,10 +1149,51 @@ function QuizSession({
     }
     return { grammar, kanji }
   }, [content])
+  const { deck } = run
   // Read once: a voice that loads mid-quiz must not change the questions on the screen.
-  const [questions] = useState(() => run.items.map((x) => (voice ? x.q : withoutVoice(x.q))))
-  // Every kind a quiz asks can be answered in a test (flash cards and games are never in a quiz).
-  const testQuestions = useMemo(() => questions.filter(isTestable), [questions])
+  const [question] = useState(() => {
+    const silent = new WeakMap<Question, Question>()
+    return (i: number): Question | undefined => {
+      const q = deck.at(i)?.q
+      if (!q || voice) return q
+      let shown = silent.get(q)
+      if (!shown) silent.set(q, (shown = withoutVoice(q)))
+      return shown
+    }
+  })
+  // A path review has at most 15 questions, made at once.
+  const [reviewQuestions] = useState(() => (review ? Array.from({ length: deck.total ?? 0 }, (_, i) => question(i)!) : []))
+
+  /** Where this quiz is. The answers are written only when one has changed. */
+  const save = (answers: SavedAnswer[], changed: boolean, at: Pick<SavedRun, 'left' | 'current'> = {}) => {
+    if (!run.id) return
+    useQuizRuns.getState().save(
+      {
+        id: run.id,
+        path,
+        mode: config.mode,
+        total: deck.total,
+        answered: answers.length,
+        ...(run.only && { retry: true }),
+        ...(run.recentId && { recentId: run.recentId }),
+        ...at,
+      },
+      changed ? { answers, ...(run.only && { only: run.only }) } : undefined,
+    )
+  }
+  const practiced = useRef<SavedAnswer[]>([...(run.answers ?? [])])
+  // What each question of the test was answered with, as it is saved.
+  const tested = useRef<(SavedAnswer | undefined)[]>([])
+  const [testStart] = useState(() => {
+    if (config.mode !== 'test' || !run.answers) return undefined
+    const byId = new Map(run.answers.map((x) => [x.id, x]))
+    const slots = allSlots(deck)
+    tested.current = slots.map((s) => byId.get(s.id))
+    const answers = tested.current.map((x) => (x?.a ?? null) as TestAnswer)
+    const at = slots.findIndex((s) => s.id === run.at?.current)
+    return { answers, index: at >= 0 ? at : Math.max(0, answers.indexOf(null)), ...(run.at?.left !== undefined && { left: run.at.left }) }
+  })
+  const touched = useRef(!!run.answers)
 
   const results = (res: (boolean | null)[], answers?: TestAnswer[]) => (
     <QuizResults
@@ -1001,50 +1201,102 @@ function QuizSession({
       results={res}
       config={config}
       seed={seed}
-      fingerprint={fingerprint}
       vs={vs}
-      recentId={recentId}
       pathReview={review}
       onRetry={onRetry}
       onAgain={onAgain}
-      review={answers && <AnswerReview questions={testQuestions} answers={answers} />}
+      review={answers && <AnswerReview questions={{ total: res.length, at: (i) => question(i) as TestQuestion }} answers={answers} />}
     />
+  )
+  const lost = !!run.lost && (
+    <p className="mb-4 rounded-xl bg-amber-50 p-3 text-sm text-amber-900 dark:bg-amber-950 dark:text-amber-100" data-testid="quiz-lost" role="status">
+      {t('quiz.resume.changed', { n: run.lost })}
+    </p>
   )
 
   if (config.mode === 'test') {
     if (testResult) return results(testResult.results, testResult.answers)
     return (
-      <Test<TestAnswer>
-        questions={testQuestions}
-        minutes={config.minutes}
-        quitTo={review?.exitTo ?? '/quiz'}
-        vocab={content.words}
-        onFinish={(answers) => {
-          // Typed, built and traced answers are checked here, with the choices.
-          const res = questions.map((q) => (isTestable(q) ? gradeAnswer(q, answers[testQuestions.indexOf(q)] ?? null) : null))
-          // Wrong answers go to the mistakes list; blanks do not.
-          addMistakes([...new Set(questions.flatMap((q, i) => (res[i] === false ? q.itemIds : [])))])
-          setTestResult({ answers, results: res })
-          window.scrollTo(0, 0)
-        }}
-      />
+      <>
+        {lost}
+        <Test<TestAnswer>
+          questions={[]}
+          deck={{
+            total: deck.total ?? 0,
+            // Every kind a quiz asks can be answered in a test (flash cards and games are never in a quiz).
+            at: (i) => question(i) as TestQuestion,
+            saved: testStart,
+            onChange: ({ index, answers, left }) => {
+              let changed = false
+              answers.forEach((a, i) => {
+                if ((tested.current[i]?.a ?? null) === a) return
+                changed = true
+                const s = deck.slot(i)!
+                tested.current[i] = a === null ? undefined : { id: s.id, type: s.type, a, fp: quizFingerprint([deck.at(i)!]) }
+              })
+              // It was only opened: nothing to keep yet (but with a clock it has started).
+              if (!touched.current && !changed && index === 0 && left === undefined) return
+              const first = !touched.current
+              touched.current = true
+              save(tested.current.filter((x) => x !== undefined), changed || first, { left, current: deck.slot(index)?.id })
+            },
+          }}
+          minutes={config.minutes}
+          perQuestion={config.perQuestion}
+          quitTo="/quiz"
+          vocab={content.words}
+          onFinish={(answers) => {
+            // Typed, built and traced answers are checked here, with the choices.
+            const wrong = new Set<string>()
+            const res = answers.map((a, i) => {
+              if (a === null) return null
+              const q = question(i)!
+              const ok = isTestable(q) ? gradeAnswer(q, a) : null
+              // Wrong answers go to the mistakes list; blanks do not.
+              if (ok === false) for (const id of q.itemIds) wrong.add(id)
+              return ok
+            })
+            addMistakes([...wrong])
+            setTestResult({ answers, results: res })
+            window.scrollTo(0, 0)
+          }}
+        />
+      </>
     )
   }
   return (
-    <Session
-      questions={questions}
-      vocab={content.words}
-      grammar={maps.grammar}
-      mode="practice"
-      exitTo={review?.exitTo ?? '/quiz'}
-      onRestart={onAgain}
-      allowSkip
-      summary={(res) => results(res)}
-      renderMissed={(id) => {
-        const k = maps.kanji.get(id)
-        return k ? <KanjiRow kanji={k} /> : null
-      }}
-    />
+    <>
+      {lost}
+      <Session
+        questions={reviewQuestions}
+        deck={
+          review
+            ? undefined
+            : {
+                total: deck.total,
+                at: question,
+                results: (run.answers ?? []).map((x) => (typeof x.a === 'boolean' ? x.a : null)),
+                onResult: (i, a) => {
+                  const s = deck.slot(i)!
+                  practiced.current.length = i
+                  practiced.current.push({ id: s.id, type: s.type, a })
+                  save(practiced.current, true)
+                },
+              }
+        }
+        vocab={content.words}
+        grammar={maps.grammar}
+        mode="practice"
+        exitTo={review?.exitTo ?? '/quiz'}
+        onRestart={onAgain}
+        allowSkip
+        summary={(res) => results(res)}
+        renderMissed={(id) => {
+          const k = maps.kanji.get(id)
+          return k ? <KanjiRow kanji={k} /> : null
+        }}
+      />
+    </>
   )
 }
 
@@ -1063,13 +1315,14 @@ function TallyRow({ label, tally, testid }: { label: ReactNode; tally: Tally; te
   )
 }
 
+/** Rows of the score by source shown at a time (a quiz on everything has hundreds of sources). */
+const SOURCES_PAGE = 25
+
 function QuizResults({
   run,
   results,
   config,
   seed,
-  fingerprint,
-  recentId,
   pathReview,
   onRetry,
   onAgain,
@@ -1080,12 +1333,10 @@ function QuizResults({
   results: (boolean | null)[]
   config: QuizConfig
   seed: number
-  fingerprint: string
   /** The score of the friend who shared the quiz. */
   vs?: Tally
-  recentId?: string
   pathReview?: ReviewRun
-  onRetry: (wrong: QuizQuestion[]) => void
+  onRetry: (wrong: Slot[]) => void
   onAgain: () => void
   review?: ReactNode
 }) {
@@ -1094,8 +1345,23 @@ function QuizResults({
   const labels = useSourceLabels()
   const finishRecent = useQuizzes((s) => s.finishRecent)
   const savePreset = useQuizzes((s) => s.savePreset)
-  const score = scoreQuiz(run.items, results)
-  const wrong = run.items.filter((_, i) => results[i] !== true)
+  const reader = useSettings((s) => s.reader)
+  const { recentId } = run
+  // Counted once (the results are final): what was asked is all of it, or in endless mode as far as the learner got.
+  const [{ score, wrong, sources }] = useState(() => {
+    const asked = results.map((_, i) => run.deck.slot(i)!)
+    const score = scoreQuiz(asked, results)
+    return {
+      score,
+      wrong: asked.filter((_, i) => results[i] !== true).map(({ id, type, source }): Slot => ({ id, type, source })),
+      sources: canonicalSources([...score.bySource.keys()]),
+    }
+  })
+  const [page, setPage] = useState(0)
+  // It is finished: nothing to pick up later.
+  useEffect(() => {
+    if (run.id) useQuizRuns.getState().remove(run.id)
+  }, [run.id])
   const [showShare, setShowShare] = useState(false)
   const [presetName, setPresetName] = useState('')
   const [saved, setSaved] = useState(false)
@@ -1108,17 +1374,17 @@ function QuizResults({
   }, [recentId, finishRecent, score.overall])
   const scored = useRef(false)
   useEffect(() => {
-    if (pathReview && !run.retry && !scored.current) {
+    if (pathReview && !run.only && !scored.current) {
       scored.current = true
       pathReview.onScore(percent(score.overall))
     }
-  }, [pathReview, run.retry, score.overall])
+  }, [pathReview, run.only, score.overall])
   const passed = percent(score.overall) >= PASS_SHARE * 100
 
   return (
     <div data-testid="quiz-results">
       <Card className="text-center">
-        <h2 className="text-2xl font-bold">{t(run.retry ? 'quiz.result.retryTitle' : 'quiz.result.title')}</h2>
+        <h2 className="text-2xl font-bold">{t(run.only ? 'quiz.result.retryTitle' : 'quiz.result.title')}</h2>
         <p className="mt-2 text-4xl font-bold text-indigo-600 dark:text-indigo-400" data-testid="quiz-percent">
           {percent(score.overall)}%
         </p>
@@ -1132,13 +1398,13 @@ function QuizResults({
           )}
         </p>
         {wrong.length === 0 && <p className="mt-2 font-semibold text-emerald-700 dark:text-emerald-400">{t('practice.summary.perfect')}</p>}
-        {vs && !run.retry && (
+        {vs && !run.only && (
           <div className="mt-3 rounded-xl bg-indigo-50 p-3 dark:bg-indigo-950" data-testid="quiz-vs-result" data-verdict={compareScores(score.overall, vs)}>
             <p className="tabular-nums">{t('quiz.vs.line', { theirs: percent(vs), mine: percent(score.overall) })}</p>
             <p className="font-semibold">{t(`quiz.vs.${compareScores(score.overall, vs)}`)}</p>
           </div>
         )}
-        {pathReview && !run.retry && (
+        {pathReview && !run.only && (
           <p
             className={`mt-2 font-semibold ${passed ? 'text-emerald-700 dark:text-emerald-400' : 'text-amber-700 dark:text-amber-400'}`}
             data-testid="review-verdict"
@@ -1159,7 +1425,7 @@ function QuizResults({
           </Button>
           <Button
             variant="secondary"
-            onClick={() => navigate(pathReview ? pathReview.newPath(randomSeed()) : quizPath(config, randomSeed()), { state: { start: true } })}
+            onClick={() => navigate(pathReview ? pathReview.newPath(randomSeed()) : quizPath(forNewQuestions(config, reader), randomSeed()), { state: { start: true } })}
             data-testid="quiz-new"
           >
             {t('quiz.result.newQuestions')}
@@ -1174,10 +1440,11 @@ function QuizResults({
         <Card>
           <h3 className="font-semibold">{t('quiz.result.bySource')}</h3>
           <ul className="divide-y divide-slate-200 dark:divide-slate-800" data-testid="by-source">
-            {canonicalSources([...score.bySource.keys()]).map((k) => (
+            {sources.slice(page * SOURCES_PAGE, (page + 1) * SOURCES_PAGE).map((k) => (
               <TallyRow key={k} label={labels.full(k)} tally={score.bySource.get(k)!} testid={`by-source-${k}`} />
             ))}
           </ul>
+          <Pager page={page} size={SOURCES_PAGE} total={sources.length} onPage={setPage} testid="sources-pager" />
         </Card>
         <Card>
           <h3 className="font-semibold">{t('quiz.result.byType')}</h3>
@@ -1189,12 +1456,12 @@ function QuizResults({
         </Card>
       </div>
 
-      {!run.retry && !pathReview && (
+      {!run.only && !pathReview && (
         <Card className="mt-4">
           <h3 className="font-semibold">{t('quiz.result.shareTitle')}</h3>
           {showShare ? (
             <div className="mt-2">
-              <SharePanel link={quizLink(config, seed, fingerprint, score.overall)} score={score.overall} />
+              <SharePanel link={quizLink(config, seed, run.deck.fingerprint(), score.overall)} score={score.overall} />
             </div>
           ) : (
             <Button variant="secondary" className="mt-2" onClick={() => setShowShare(true)} data-testid="result-share">

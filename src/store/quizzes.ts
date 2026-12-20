@@ -1,7 +1,7 @@
 import { create } from 'zustand'
 import { createJSONStorage, persist } from 'zustand/middleware'
 import { z } from 'zod'
-import { MAX_COUNT, MAX_MINUTES, PERSONAL, QTYPES, type QuizConfig } from '../lib/customQuiz.ts'
+import { MAX_COUNT, MAX_MINUTES, MAX_SECONDS, PERSONAL, QTYPES, encodeQuiz, type QuizConfig } from '../lib/customQuiz.ts'
 import { movedId, newKanjiLessons } from '../data/movedIds.ts'
 import { splitParts } from '../data/topicSplits.ts'
 import { safeStorage, syncAcrossTabs } from './safeStorage.ts'
@@ -36,10 +36,13 @@ const ConfigSchema = z.object({
   sources: z.array(z.string().max(80)).max(2000),
   lists: z.partialRecord(z.enum(PERSONAL), z.array(z.string().max(80)).max(5000)).optional(),
   types: z.array(z.enum(QTYPES)).min(1),
-  count: z.number().int().min(1).max(MAX_COUNT),
+  count: z.union([z.number().int().min(1).max(MAX_COUNT), z.literal('all'), z.literal('endless')]),
   order: z.enum(['mixed', 'grouped']),
   mode: z.enum(['practice', 'test']),
   minutes: z.number().int().min(1).max(MAX_MINUTES).optional(),
+  perQuestion: z.number().int().min(1).max(MAX_SECONDS).optional(),
+  v: z.literal(2).optional(),
+  reader: z.enum(['chinese', 'other']).optional(),
 })
 
 const PresetSchema = z.object({ id: z.string(), name: z.string().max(60), config: ConfigSchema, at: z.number() })
@@ -93,7 +96,7 @@ interface QuizzesActions {
 export const QUIZZES_KEY = 'jlpt.quizzes.v1'
 
 const newId = () => `${Date.now().toString(36)}${Math.floor(Math.random() * 1e6).toString(36)}`
-const sameQuiz = (a: RecentQuiz, config: QuizConfig, seed: number) => a.seed === seed && JSON.stringify(a.config) === JSON.stringify(config)
+const sameQuiz = (a: RecentQuiz, config: QuizConfig, seed: number) => a.seed === seed && encodeQuiz({ config: a.config, seed }) === encodeQuiz({ config, seed })
 
 export const useQuizzes = create<QuizzesState & QuizzesActions>()(
   persist(
@@ -103,8 +106,8 @@ export const useQuizzes = create<QuizzesState & QuizzesActions>()(
       savePreset: (name, config) =>
         set((s) => {
           const clean = name.trim().slice(0, 60)
-          // Saving under a name that exists replaces that preset. The lists are not kept: a preset uses the live ones.
-          const { lists: _lists, ...live } = config
+          // Saving under a name that exists replaces that preset. The lists and the reader are not kept: a preset uses the live ones.
+          const { lists: _lists, reader: _reader, ...live } = config
           const preset: QuizPreset = { id: newId(), name: clean, config: live, at: Date.now() }
           return { presets: [preset, ...s.presets.filter((p) => p.name !== clean)].slice(0, MAX_PRESETS) }
         }),

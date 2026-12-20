@@ -106,9 +106,10 @@ test('Test mode from a level page: timer, no answers until the end, wrong answer
   await expect(page.getByTestId('type-typedReading')).toBeEnabled()
   await expect(page.getByText('Typed or tapped: checked at the end with the rest.').first()).toBeVisible()
   await choiceOnly(page)
-  await page.getByRole('radiogroup', { name: 'Timer' }).getByRole('radio', { name: '5 min', exact: true }).click()
   await page.getByRole('radiogroup', { name: 'Number of questions' }).getByRole('radio', { name: 'Custom' }).click()
   await page.getByTestId('count-input').fill('6')
+  await page.getByRole('radiogroup', { name: 'Timer' }).getByRole('radio', { name: 'Whole quiz', exact: true }).click()
+  await page.getByTestId('minutes-input').fill('5')
   await page.getByTestId('quiz-start').click()
 
   await expect(page.getByRole('timer')).toHaveText(/^[45]:\d\d$/)

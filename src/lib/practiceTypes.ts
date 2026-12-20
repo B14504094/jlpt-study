@@ -217,7 +217,7 @@ export function mixTypes<T extends Question>(questions: readonly T[], rng: Rng, 
 }
 
 /** mixTypes for anything with a kind (custom quiz questions carry their source and type around the question). */
-export function mixBy<T, K>(items: readonly T[], kindOf: (x: T) => K, rng: Rng, max = MAX_RUN): T[] {
+export function mixBy<T, K>(items: readonly T[], kindOf: (x: T) => K, rng: Rng, max = MAX_RUN, before: readonly K[] = []): T[] {
   const queues = new Map<K, T[]>()
   for (const q of items) {
     const t = kindOf(q)
@@ -225,7 +225,8 @@ export function mixBy<T, K>(items: readonly T[], kindOf: (x: T) => K, rng: Rng, 
   }
   const out: T[] = []
   while ([...queues.values()].some((x) => x.length)) {
-    const tail = out.slice(-max).map(kindOf)
+    // `before`: the kinds that come just before these (a long quiz is mixed a part at a time).
+    const tail = [...(out.length < max ? before : []), ...out.slice(-max).map(kindOf)].slice(-max)
     const blocked = tail.length === max && tail.every((t) => t === tail[0]) ? tail[0] : undefined
     const open = [...queues.entries()].filter(([t, x]) => x.length && t !== blocked)
     const pool = open.length ? open : [...queues.entries()].filter(([, x]) => x.length)

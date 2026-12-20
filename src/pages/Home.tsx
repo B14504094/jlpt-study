@@ -10,6 +10,7 @@ import { BadgeIcon, ChevronRight, FlameIcon, LockIcon, ReviewIcon } from '../com
 import { Card, Chip, ProgressBar, btn } from '../components/ui.tsx'
 import { SectionTitle, useIsUnlocked } from './common.tsx'
 import { LevelPathProgress, NextStepCard } from './Path.tsx'
+import { ResumeQuizCard } from '../components/ResumeQuiz.tsx'
 import { PersistTip } from '../components/PersistTip.tsx'
 
 function Stat({ icon, value, label, testid }: { icon?: ReactNode; value: number; label: string; testid: string }) {
@@ -110,6 +111,8 @@ export function HomePage() {
       )}
 
       <PersistTip />
+
+      <ResumeQuizCard />
 
       {pathLevel && <NextStepCard level={pathLevel} />}
 

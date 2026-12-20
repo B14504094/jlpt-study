@@ -2,7 +2,9 @@
  * Custom quiz (自訂測驗): the learner picks sources (lessons, topics, conjugation forms, reading and
  * listening sets, their mistakes or due cards), the question types and the size, and gets a quiz
  * spread evenly over the sources. Pure functions: all randomness comes from the seed, so a shared
- * link (selection + seed) gives a friend exactly the same questions.
+ * link (selection + seed) gives a friend exactly the same questions, for any size. New quizzes are planned in
+ * quizDeck.ts, which makes the questions in chunks as they are reached; `buildQuiz` below makes a short quiz at once
+ * (path reviews, and links from before the long quizzes).
  *
  * Taught before use: every question is made only from what the path has taught by its source's
  * step. A word question's wrong options are words of the same or earlier lessons, a kanji
@@ -205,22 +207,36 @@ export function canonicalSources(keys: readonly string[]): string[] {
 export type QuizMode = 'practice' | 'test'
 export type QuizOrder = 'mixed' | 'grouped'
 
+/** How many questions: a number, everything the sources have, or (Practice) questions until the learner stops. */
+export type QuizCount = number | 'all' | 'endless'
+
 export interface QuizConfig {
   /** Source keys (`vocab:N5:3` …), `mistakes` and `due`. */
   sources: string[]
   /** The item ids behind `mistakes` and `due`, frozen when the quiz is run or shared. */
   lists?: Partial<Record<Personal, string[]>>
   types: QType[]
-  count: number
+  count: QuizCount
   order: QuizOrder
   mode: QuizMode
-  /** Test mode countdown in minutes; none when 0 or undefined. */
+  /** Test mode countdown for the whole quiz, in minutes; none when 0 or undefined. */
   minutes?: number
+  /** Test mode countdown for each question, in seconds (instead of `minutes`). */
+  perQuestion?: number
+  /** 2: planned by quizDeck.ts. Without it the quiz is from before the long quizzes, and gets its old questions. */
+  v?: 2
+  /** Whose questions these are (QuizContent.reader), frozen when the quiz is run or shared. */
+  reader?: Reader
 }
 
-export const COUNT_CHOICES = [10, 20, 30, 50] as const
-export const MAX_COUNT = 200
-export const MAX_MINUTES = 180
+export const COUNT_CHOICES = [10, 20, 50, 100, 200, 500] as const
+/** Only to refuse nonsense in a link or a save: above everything the app has. */
+export const MAX_COUNT = 100_000
+/** The most `buildQuiz` makes, and an old link can ask for. */
+export const SHORT_MAX = 200
+export const MAX_MINUTES = 200_000
+export const SECONDS_CHOICES = [10, 20, 30, 45, 60, 90, 120] as const
+export const MAX_SECONDS = 600
 
 /** Types that can be asked in this mode: every type, in either (Test mode grades the typed ones at the end too). */
 export function typesForMode(types: readonly QType[], _mode: QuizMode): QType[] {
@@ -388,15 +404,25 @@ function numberUnits(level: Level, source: string): Unit[] {
   return NUMBER_KINDS.map((kind) => ({ key: `num:${kind}`, source, types: ['numbers'] as const, make: (_t: QType, rng: Rng) => numberQuestion(kind, level, rng) }))
 }
 
-function kanjiUnit(k: Kanji, data: QuizLevel, content: QuizContent, source: string): Unit {
+/**
+ * The words a kanji question may show: its own words that are taught by this kanji lesson (easier levels count), and
+ * the word of its missing-kanji question. Only these: a map of every word of the level for each kanji took most of
+ * the time of counting a big quiz.
+ */
+function kanjiWords(k: Kanji, data: QuizLevel, content: QuizContent): Map<string, VocabItem> {
   const pos = stepPosition(data, `kanji:${k.lesson}`)
-  // The words a kanji question may show: taught by this kanji lesson (easier levels count).
   const taught = new Map<string, VocabItem>()
   for (const id of k.compounds) {
     const v = content.words.get(id)
     if (v && wordTaught(content, v, data.level, pos)) taught.set(id, v)
   }
-  for (const v of wordsTaughtBy(data, pos)) taught.set(v.id, v)
+  const fill = k.checked?.fill && content.words.get(k.checked.fill.id)
+  if (fill?.level === data.level && wordTaught(content, fill, data.level, pos)) taught.set(fill.id, fill)
+  return taught
+}
+
+function kanjiUnit(k: Kanji, data: QuizLevel, content: QuizContent, source: string): Unit {
+  let words: Map<string, VocabItem> | undefined
   const { parts, strokes } = content
   const reader = content.reader ?? 'other'
   // A reader of Chinese: only the readings of a kanji that is the same in Chinese; a kanji in another form also
@@ -411,6 +437,7 @@ function kanjiUnit(k: Kanji, data: QuizLevel, content: QuizContent, source: stri
     source,
     types,
     make: (type, rng) => {
+      const taught = (words ??= kanjiWords(k, data, content))
       if (type === 'parts') return parts && partsQuestion(k, parts, rng)
       if (type === 'write') return strokes && kanjiWriteQuestion(k, strokes)
       // The exam's 漢字読み and 表記, on a word with the kanji taught by this lesson.
@@ -619,6 +646,7 @@ export function availableCount(config: Pick<QuizConfig, 'sources' | 'lists' | 't
  * it can give, so the types spread evenly too. Nothing is asked twice.
  */
 export function buildQuiz(config: QuizConfig, content: QuizContent, seed: number): QuizQuestion[] {
+  const count = typeof config.count === 'number' ? config.count : SHORT_MAX
   const rng = mulberry32(seed)
   const types = typesForMode(config.types, config.mode)
   const bySource = availableUnits(config, content)
@@ -633,7 +661,7 @@ export function buildQuiz(config: QuizConfig, content: QuizContent, seed: number
     turn: 0,
     picked: [] as QuizQuestion[],
   }))
-  const want = Math.max(0, Math.min(config.count, MAX_COUNT))
+  const want = Math.max(0, Math.min(count, SHORT_MAX))
   let total = 0
   let progress = true
   while (total < want && progress) {
@@ -682,7 +710,7 @@ export interface QuizScore {
 }
 
 /** `answers[i]`: true right, false wrong, null skipped. */
-export function scoreQuiz(questions: readonly QuizQuestion[], answers: readonly (boolean | null)[]): QuizScore {
+export function scoreQuiz(questions: readonly Pick<QuizQuestion, 'source' | 'type'>[], answers: readonly (boolean | null)[]): QuizScore {
   const add = <K>(m: Map<K, Tally>, k: K, ok: boolean) => {
     const t = m.get(k) ?? { correct: 0, total: 0 }
     m.set(k, { correct: t.correct + (ok ? 1 : 0), total: t.total + 1 })
@@ -739,13 +767,17 @@ export function quizFingerprint(questions: readonly QuizQuestion[]): string {
       return `${x.source}|${x.type}|${q.itemIds.join(',')}|${body}`
     })
     .join('\n')
-  // FNV-1a, 32 bit, in base 36.
+  return fnv(text).toString(36)
+}
+
+/** FNV-1a, 32 bit. */
+export function fnv(text: string): number {
   let h = 0x811c9dc5
   for (let i = 0; i < text.length; i++) {
     h ^= text.charCodeAt(i)
     h = Math.imul(h, 0x01000193) >>> 0
   }
-  return h.toString(36)
+  return h
 }
 
 export interface SharedQuiz {
@@ -757,16 +789,68 @@ export interface SharedQuiz {
   vs?: Tally
 }
 
-/** The query string of a quiz link (`src=…&types=…&n=20&order=mixed&mode=test&min=10&seed=…&fp=…`). */
+/** Kinds whose sources are numbered lessons: a run of lessons is one entry in a link (`1-46`). */
+const LESSON_KINDS: ReadonlySet<string> = new Set(['vocab', 'grammar', 'kanji'])
+const MAX_LESSONS = 500
+
+/**
+ * Canonical sources for a link: those of one kind and level are one entry, with a run of lessons as a range
+ * (`vocab:N5:1-12.14,topic:N5:numbers.counters`), so that a link to a whole level stays short.
+ */
+export function packSources(keys: readonly string[]): string[] {
+  const out: string[] = []
+  const groups = new Map<string, string[]>()
+  for (const key of keys) {
+    const s = parseSource(key)
+    if (!s) {
+      out.push(key)
+      continue
+    }
+    const prefix = sourceKey({ ...s, id: '' })
+    const ids = groups.get(prefix)
+    if (ids) ids.push(s.id)
+    else groups.set(prefix, [s.id])
+  }
+  for (const [prefix, ids] of groups) {
+    const parts: string[] = []
+    for (let i = 0; i < ids.length; i++) {
+      let j = i
+      if (LESSON_KINDS.has(prefix.split(':')[0])) while (j + 1 < ids.length && Number(ids[j + 1]) === Number(ids[j]) + 1) j++
+      parts.push(j > i ? `${ids[i]}-${ids[j]}` : ids[i])
+      i = j
+    }
+    out.push(prefix + parts.join('.'))
+  }
+  return out
+}
+
+export function unpackSources(entries: readonly string[]): string[] {
+  return entries.flatMap((entry) => {
+    const s = parseSource(entry)
+    if (!s) return [entry]
+    return s.id.split('.').flatMap((id) => {
+      const range = LESSON_KINDS.has(s.kind) && /^(\d{1,4})-(\d{1,4})$/.exec(id)
+      if (!range) return id ? [sourceKey({ ...s, id })] : []
+      const from = Math.max(1, Number(range[1]))
+      const to = Math.min(MAX_LESSONS, Number(range[2]))
+      return Array.from({ length: Math.max(0, to - from + 1) }, (_, i) => sourceKey({ ...s, id: String(from + i) }))
+    })
+  })
+}
+
+/** The query string of a quiz link (`src=…&types=…&n=20&order=mixed&mode=test&min=10&v=2&seed=…&fp=…`). */
 export function encodeQuiz({ config, seed, fingerprint, vs }: SharedQuiz): string {
   const p = new URLSearchParams()
-  p.set('src', canonicalSources(config.sources).join(','))
+  p.set('src', packSources(canonicalSources(config.sources)).join(','))
   for (const list of PERSONAL) if (config.sources.includes(list) && config.lists?.[list]?.length) p.set(list, config.lists[list]!.join(','))
   p.set('types', QTYPES.filter((t) => config.types.includes(t)).join(','))
   p.set('n', String(config.count))
   p.set('order', config.order)
   p.set('mode', config.mode)
-  if (config.mode === 'test' && config.minutes) p.set('min', String(config.minutes))
+  if (config.mode === 'test' && config.perQuestion) p.set('sec', String(config.perQuestion))
+  else if (config.mode === 'test' && config.minutes) p.set('min', String(config.minutes))
+  if (config.v) p.set('v', String(config.v))
+  if (config.reader) p.set('rd', config.reader)
   p.set('seed', String(seed >>> 0))
   if (fingerprint) p.set('fp', fingerprint)
   if (vs) p.set('vs', `${vs.correct}-${vs.total}`)
@@ -782,12 +866,15 @@ const clampInt = (s: string | null, lo: number, hi: number): number | undefined 
 /** Read a quiz link; undefined when it is not one we can run. Unknown sources and types are dropped. */
 export function decodeQuiz(search: string | URLSearchParams): SharedQuiz | undefined {
   const p = typeof search === 'string' ? new URLSearchParams(search) : search
-  const sources = canonicalSources((p.get('src') ?? '').split(',').filter(Boolean))
+  const sources = canonicalSources(unpackSources((p.get('src') ?? '').split(',').filter(Boolean)))
   const types = (p.get('types') ?? '').split(',').filter((t): t is QType => (QTYPES as readonly string[]).includes(t))
-  const count = clampInt(p.get('n'), 1, MAX_COUNT)
+  const n = p.get('n')
+  const v2 = p.get('v') === '2'
   const seed = clampInt(p.get('seed'), 0, 0xffffffff)
   const mode: QuizMode = p.get('mode') === 'test' ? 'test' : 'practice'
   const order: QuizOrder = p.get('order') === 'grouped' ? 'grouped' : 'mixed'
+  // Questions without end are for Practice: a test has to end to be marked.
+  const count = v2 && n === 'all' ? n : v2 && n === 'endless' && mode === 'practice' ? n : clampInt(n, 1, v2 ? MAX_COUNT : SHORT_MAX)
   if (!sources.length || !types.length || count === undefined || seed === undefined) return undefined
   // A link carries the items behind the sharer's mistakes and due cards; a list without them is dropped.
   const lists: Partial<Record<Personal, string[]>> = {}
@@ -800,15 +887,20 @@ export function decodeQuiz(search: string | URLSearchParams): SharedQuiz | undef
   const config: QuizConfig = { sources: kept, types, count, order, mode }
   if (Object.keys(lists).length) config.lists = lists
   const minutes = clampInt(p.get('min'), 1, MAX_MINUTES)
-  if (mode === 'test' && minutes) config.minutes = minutes
+  const seconds = clampInt(p.get('sec'), 1, MAX_SECONDS)
+  if (mode === 'test' && seconds) config.perQuestion = seconds
+  else if (mode === 'test' && minutes) config.minutes = minutes
+  if (v2) config.v = 2
+  const reader = p.get('rd')
+  if (reader === 'chinese' || reader === 'other') config.reader = reader
   const fp = p.get('fp')
-  const vs = /^(\d{1,3})-(\d{1,3})$/.exec(p.get('vs') ?? '')
+  const vs = /^(\d{1,6})-(\d{1,6})$/.exec(p.get('vs') ?? '')
   const score = vs && { correct: Number(vs[1]), total: Number(vs[2]) }
   return {
     config,
     seed,
     ...(fp && /^[0-9a-z]{1,8}$/.test(fp) ? { fingerprint: fp } : {}),
-    ...(score && score.total >= 1 && score.total <= MAX_COUNT && score.correct <= score.total ? { vs: score } : {}),
+    ...(score && score.total >= 1 && score.total <= (v2 ? MAX_COUNT : SHORT_MAX) && score.correct <= score.total ? { vs: score } : {}),
   }
 }
 
@@ -927,7 +1019,7 @@ export function stepSources(step: PathStep, level: Level, n = 0): string[] {
 }
 
 /** A review of the steps since the previous one: Practice mode, mixed, every kind of question (but those switched off in Settings). */
-export function reviewConfig(level: Level, covers: readonly PathStep[], n: number, off: readonly string[] = []): QuizConfig {
+export function reviewConfig(level: Level, covers: readonly PathStep[], n: number, off: readonly string[] = []): QuizConfig & { count: number } {
   const sources = [...new Set(covers.flatMap((s) => stepSources(s, level, n)))]
   return {
     sources,

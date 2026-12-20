@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { CHECKPOINT_MINUTES } from '../config.ts'
 import { levelInfo, parseLevelParam, useLevelData, type LevelData } from '../data/index.ts'
@@ -24,6 +24,7 @@ import { PartsView } from '../components/handsOn.tsx'
 import { Ja } from '../components/Ja.tsx'
 import { BuildView, McView, OrderView, SpotView, builtSentence } from '../components/questions.tsx'
 import { Test, type Answers } from '../components/Test.tsx'
+import { Pager } from '../components/Pager.tsx'
 import { Button, Card, Chip, PageHeader, ProgressBar, Toggle, btn } from '../components/ui.tsx'
 import { Loaded, NotFound, SectionTitle, useStart } from './common.tsx'
 
@@ -35,16 +36,39 @@ export function CheckpointPage() {
 }
 
 /** Every question again with the right answer, the learner's answer and the explanation. */
-export function AnswerReview({ questions, answers }: { questions: readonly TestQuestion[]; answers: readonly TestAnswer[] }) {
+/** Questions of a long review shown at a time. */
+const REVIEW_PAGE = 25
+
+/** Every question with its answer. A list, or (a custom quiz of any size) questions that are asked for when they are shown. */
+export function AnswerReview({ questions, answers }: { questions: readonly TestQuestion[] | { total: number; at: (i: number) => TestQuestion }; answers: readonly TestAnswer[] }) {
   const t = useT()
   const lang = useLang()
   // The list (a mock exam has over a hundred questions with passages and players) is built only once it is opened.
   const [open, setOpen] = useState(false)
+  const [page, setPage] = useState(0)
+  const list = useRef<HTMLDetailsElement>(null)
+  const { total, at } = 'at' in questions && 'total' in questions ? questions : { total: questions.length, at: (i: number) => questions[i] }
+  const from = page * REVIEW_PAGE
+  const shown = open ? Array.from({ length: Math.max(0, Math.min(total, from + REVIEW_PAGE) - from) }, (_, k) => from + k) : []
+  const pager = (
+    <Pager
+      page={page}
+      size={REVIEW_PAGE}
+      total={total}
+      testid="review-pager"
+      onPage={(p) => {
+        setPage(p)
+        list.current?.scrollIntoView({ block: 'start' })
+      }}
+    />
+  )
   return (
-    <details onToggle={(e) => setOpen(e.currentTarget.open)} className="mt-6 rounded-2xl surface">
+    <details ref={list} onToggle={(e) => setOpen(e.currentTarget.open)} className="mt-6 rounded-2xl surface">
       <summary className="cursor-pointer px-4 py-3 font-semibold">{t('checkpoint.result.answers')}</summary>
+      {open && pager}
       <div className="divide-y divide-slate-200 dark:divide-slate-800">
-        {open && questions.map((q, i) => {
+        {shown.map((i) => {
+          const q = at(i)
           const a = answers[i] ?? null
           const choice = typeof a === 'number' ? a : null
           const text = typeof a === 'string' ? a : ''
@@ -52,7 +76,7 @@ export function AnswerReview({ questions, answers }: { questions: readonly TestQ
           return (
             <div key={q.qid} className="p-4" data-testid="review-item" data-kind={q.kind} data-correct={right ?? undefined}>
               <p className="mb-2 flex items-center gap-2 text-sm font-semibold text-slate-600 dark:text-slate-400">
-                {t('checkpoint.q', { a: i + 1, b: questions.length })}
+                {t('checkpoint.q', { a: i + 1, b: total })}
                 {a === null && <Chip>{t('checkpoint.result.noAnswer')}</Chip>}
               </p>
               {q.kind === 'mc' ? (

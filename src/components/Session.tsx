@@ -23,8 +23,21 @@ import { BuildView, FlashView, MatchView, McView, OrderView, SpotView, TypeView,
 import { DESKTOP, SideBox, useFocusMode, useMinWidth } from './Shell.tsx'
 import { Button, Card, ProgressBar, btn } from './ui.tsx'
 
+/** A quiz of any length: its questions are asked for one at a time, and its results are saved by the page. */
+export interface SessionDeck {
+  /** null: no end; the learner stops when they want. */
+  total: number | null
+  at: (i: number) => Question | undefined
+  /** The results so far (a quiz that is picked up again goes on after them). */
+  results: readonly (boolean | null)[]
+  /** Called with every result, before the next question. */
+  onResult: (i: number, result: boolean | null) => void
+}
+
 export interface SessionProps {
   questions: Question[]
+  /** Used instead of `questions`: leaving such a session loses nothing, so it does not ask first. */
+  deck?: SessionDeck
   vocab: ReadonlyMap<string, VocabItem>
   grammar: ReadonlyMap<string, GrammarPoint>
   /** In a mistakes session a correct answer removes the item from the mistakes list. */
@@ -78,7 +91,7 @@ function isSavedSession(s: SavedSession | undefined): s is SavedSession {
 }
 
 /** Runs a practice session: one question at a time with feedback, then a summary. */
-export function Session({ questions: given, vocab, grammar, mode, exitTo, onRestart: restart, track = true, onComplete, renderMissed, allowSkip = false, summary }: SessionProps) {
+export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, onRestart: restart, track = true, onComplete, renderMissed, allowSkip = false, summary }: SessionProps) {
   const t = useT()
   const lang = useLang()
   const verdictId = useId()
@@ -88,27 +101,33 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
   const forgetRoute = useForgetRoute()
   useForgetOnUnmount(resumeKey)
   const [saved] = useState(() => {
-    const s = readResume<SavedSession>(resumeKey)
+    const s = deck ? undefined : readResume<SavedSession>(resumeKey)
     return isSavedSession(s) ? s : undefined
   })
   // The question list is fixed for the life of the session (the saved one after a reload).
   const [questions] = useState(() => saved?.questions ?? given)
-  const [index, setIndex] = useState(saved?.index ?? 0)
+  const [index, setIndex] = useState(saved?.index ?? deck?.results.length ?? 0)
+  const [stopped, setStopped] = useState(false)
   const [selected, setSelected] = useState<number | null>(saved?.selected ?? null)
   const [typed, setTyped] = useState(saved?.typed ?? '')
   const [feedback, setFeedback] = useState<boolean | null>(saved?.feedback ?? null)
-  const [results, setResults] = useState<Result[]>(saved?.results ?? [])
+  const [results, setResults] = useState<Result[]>(() => saved?.results ?? deck?.results.map((r) => ({ correct: r === true, missedIds: [], ...(r === null && { skipped: true }) })) ?? [])
   const feedbackRef = useRef<HTMLDivElement>(null)
   const clearMistake = mode === 'mistakes'
 
-  const q = questions[index]
-  const done = index >= questions.length
-  useLeaveGuard(!done && results.length > 0, t('practice.leaveConfirm'))
+  const total = deck ? deck.total : questions.length
+  const endless = total === null
+  const done = stopped || (!endless && index >= total)
+  const q = (deck ? deck.at(index) : questions[index])!
+  const latestDeck = useRef(deck)
+  latestDeck.current = deck
+  useLeaveGuard(!deck && !done && results.length > 0, t('practice.leaveConfirm'))
   // One question on the screen and nothing else: no navigation while the session runs.
-  useFocusMode(!done && questions.length > 0)
+  useFocusMode(!done && total !== 0)
   const desktop = useMinWidth(DESKTOP)
 
   useEffect(() => {
+    if (latestDeck.current) return
     writeResume(resumeKey, done || questions.length === 0 ? null : ({ questions, index, selected, typed, feedback, results } satisfies SavedSession))
   }, [resumeKey, done, questions, index, selected, typed, feedback, results])
 
@@ -130,6 +149,7 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
     // The screen state goes first so a failing save below can never stall the session.
     setResults((r) => [...r, { correct, missedIds: correct ? [] : itemIds }])
     setFeedback(correct)
+    deck?.onResult(index, correct)
     // Untracked answers still count towards the day's streak.
     answer(itemIds, gradeFromAnswer(correct), { clearMistake, kind: practiceType(question) })
     // Conjugation questions also count towards the accuracy of their form.
@@ -157,12 +177,13 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
   const skip = useCallback(() => {
     // Not an answer: nothing goes to spaced repetition or the mistakes list.
     setResults((r) => [...r, { correct: false, missedIds: [], skipped: true }])
+    latestDeck.current?.onResult(index, null)
     next()
-  }, [next])
+  }, [next, index])
 
   // S skips the question while it is unanswered (not while typing an answer).
   useEffect(() => {
-    if (!allowSkip || feedback !== null || index >= questions.length) return
+    if (!allowSkip || feedback !== null || done) return
     const listener = (e: KeyboardEvent) => {
       if (e.metaKey || e.ctrlKey || e.altKey || onControl(e.target)) return
       const el = e.target as HTMLElement | null
@@ -174,7 +195,7 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
     }
     window.addEventListener('keydown', listener)
     return () => window.removeEventListener('keydown', listener)
-  }, [allowSkip, feedback, index, questions.length, skip])
+  }, [allowSkip, feedback, done, skip])
 
   const completed = useRef(false)
   useEffect(() => {
@@ -183,7 +204,7 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
     onComplete?.(results.filter((r) => r.correct).length, results.length)
   }, [done, results, onComplete])
 
-  if (questions.length === 0) {
+  if (total === 0) {
     return (
       <Card className="text-center">
         <p className="py-6 text-slate-600 dark:text-slate-300">{t('practice.empty')}</p>
@@ -250,12 +271,15 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
         forgetRoute()
       }}
       className="-my-2 inline-flex min-h-11 shrink-0 items-center px-2 text-sm font-semibold text-slate-600 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white">
-      {t('practice.quit')}
+      {t(deck ? 'quiz.leave' : 'practice.quit')}
     </Link>
   )
   const count = (
-    <span className="shrink-0 text-sm tabular-nums text-slate-600 dark:text-slate-400">{t('practice.progress', { a: index + 1, b: questions.length })}</span>
+    <span className="shrink-0 text-sm tabular-nums text-slate-600 dark:text-slate-400">{endless ? t('quiz.nth', { n: index + 1 }) : t('practice.progress', { a: index + 1, b: total })}</span>
   )
+
+  const bar = !endless && <ProgressBar value={index} max={total} />
+  const last = !endless && index + 1 >= total
 
   // On a computer the question is centred and the progress, Quit and the keys sit in a side panel.
   return (
@@ -264,8 +288,8 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
         <aside className="order-last" data-testid="session-side">
           <div className="sticky top-6 grid gap-4">
             <SideBox>
-              <ProgressBar value={index} max={questions.length} />
-              <div className="mt-2 flex items-center justify-between gap-2">
+              {bar}
+              <div className={`${bar ? 'mt-2 ' : ''}flex items-center justify-between gap-2`}>
                 {count}
                 {quit}
               </div>
@@ -283,8 +307,9 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
       <div className={desktop ? 'mx-auto w-full max-w-2xl' : undefined}>
       {!desktop && (
         <div className="mb-5 flex items-center gap-3">
-          <ProgressBar value={index} max={questions.length} />
+          {bar}
           {count}
+          {endless && <span className="flex-1" />}
           {quit}
         </div>
       )}
@@ -467,7 +492,7 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
               </div>
             )}
             <Button className="mt-3 w-full" onClick={next} data-testid="next" autoFocus aria-describedby={verdictId}>
-              {index + 1 < questions.length ? t('common.next') : t('practice.results')}
+              {last ? t('practice.results') : t('common.next')}
             </Button>
             {!desktop && (
               <p className="mt-2 hidden text-center text-xs opacity-60 sm:block">
@@ -478,6 +503,14 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
           <div className="mt-3">
             {v ? <VocabCard item={v} detailLink={false} /> : g ? <GrammarBrief point={g} /> : firstId && renderMissed && /-k-/.test(firstId) ? renderMissed(firstId) : null}
           </div>
+        </div>
+      )}
+
+      {endless && results.length > 0 && (
+        <div className="mt-4 text-center">
+          <Button variant="secondary" onClick={() => { setStopped(true); window.scrollTo(0, 0) }} data-testid="quiz-stop">
+            {t('quiz.stop')}
+          </Button>
         </div>
       )}
       </div>
