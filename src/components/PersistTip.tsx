@@ -27,13 +27,13 @@ export function PersistTip() {
     <section
       data-testid="persist-tip"
       aria-labelledby="persist-tip-title"
-      className="mt-3 rounded-sm border border-line bg-sheet p-4 text-sm text-ink"
+      className="mt-10 border-y border-line py-5"
     >
       <h2 id="persist-tip-title" className="font-semibold">
         {t('persist.title')}
       </h2>
-      <p className="mt-1 leading-relaxed">{t(isIOS() ? 'persist.body.ios' : 'persist.body')}</p>
-      <div className="mt-3 flex flex-wrap gap-2">
+      <p className="measure mt-1 text-soft">{t(isIOS() ? 'persist.body.ios' : 'persist.body')}</p>
+      <div className="actions !mt-4">
         <Button
           variant="secondary"
           data-testid="persist-export"

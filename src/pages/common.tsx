@@ -23,12 +23,12 @@ export function LoadFailed() {
     <EmptyState
       data-testid="load-failed"
       action={
-        <Button variant="secondary" onClick={reloadPage}>
+        <Button onClick={reloadPage}>
           {t('common.retry')}
         </Button>
       }
     >
-      <p>{t('common.error')}</p>
+      <p className="text-ink">{t('common.error')}</p>
     </EmptyState>
   )
 }
@@ -67,17 +67,18 @@ export function useStart(make: () => Promise<void>): { start: () => void; busy: 
   }
 }
 
-export function NotFound() {
+/** There is no such page (or, as `text` says, no such word or pattern). */
+export function NotFound({ text }: { text?: string }) {
   const t = useT()
   return (
     <EmptyState
       action={
-        <Link to="/" className={btn('secondary')}>
+        <Link to="/" className={btn('primary')}>
           {t('common.goHome')}
         </Link>
       }
     >
-      <h1 className="text-title font-bold text-ink">{t('common.notFound')}</h1>
+      <h1 className="text-title font-bold text-ink">{text ?? t('common.notFound')}</h1>
     </EmptyState>
   )
 }
@@ -115,8 +116,4 @@ export function lookupOf(all: AllData): ItemLookup {
       return undefined
     },
   }
-}
-
-export function SectionTitle({ children }: { children: ReactNode }) {
-  return <h2 className="mb-2 mt-6 text-sm font-semibold text-soft">{children}</h2>
 }

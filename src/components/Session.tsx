@@ -211,7 +211,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
     return (
       <EmptyState
         action={
-          <Link to={exitTo} className={btn('secondary')}>
+          <Link to={exitTo} className={btn('primary')}>
             {t('common.back')}
           </Link>
         }

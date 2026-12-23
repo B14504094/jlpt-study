@@ -100,12 +100,12 @@ function MistakesList({ all }: { all: AllData }) {
     return (
       <EmptyState
         action={
-          <Link to="/" className={btn('secondary')}>
-            {t('nav.home')}
+          <Link to="/" className={btn('primary')}>
+            {t('common.goHome')}
           </Link>
         }
       >
-        <p data-testid="mistakes-none">{t('mistakes.none')}</p>
+        <p className="font-semibold text-ink" data-testid="mistakes-none">{t('mistakes.none')}</p>
       </EmptyState>
     )
   }

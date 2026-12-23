@@ -128,7 +128,7 @@ export function QuizRun({ shared, content, review }: { shared: NonNullable<Retur
     return (
       <EmptyState
         action={
-          <Link to={review?.exitTo ?? '/quiz'} className={btn('secondary')}>
+          <Link to={review?.exitTo ?? '/quiz'} className={btn('primary')}>
             {review ? t('quiz.backToPath') : t('quiz.title')}
           </Link>
         }

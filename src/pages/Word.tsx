@@ -12,7 +12,7 @@ import { ExampleLine, WordNotes, WordReading, targetMark } from '../components/i
 import { LessonEnd } from '../components/lesson.tsx'
 import { Loc, Name } from '../components/Loc.tsx'
 import { WordSquares } from '../components/Squares.tsx'
-import { EmptyState, PageHeader, SpeakButton, btn } from '../components/ui.tsx'
+import { PageHeader, SpeakButton, btn } from '../components/ui.tsx'
 import { wordFurigana } from '../lib/furigana.ts'
 import { meaningText } from '../lib/meaning.ts'
 import { Loaded, NotFound } from './common.tsx'
@@ -30,15 +30,7 @@ export function WordPage() {
         return item ? (
           <WordBody key={item.id} item={item} />
         ) : (
-          <EmptyState
-            action={
-              <Link to="/" className={btn('secondary')}>
-                {t('common.goHome')}
-              </Link>
-            }
-          >
-            <p>{t('conj.word.notFound')}</p>
-          </EmptyState>
+          <NotFound text={t('conj.word.notFound')} />
         )
       }}
     </Loaded>

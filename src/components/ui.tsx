@@ -34,15 +34,6 @@ export function Button({
   return <button type="button" {...props} className={btn(variant, className)} />
 }
 
-/** The box of before the redesign, for the pages that are not on manuscript paper yet. */
-export function Card({ children, className = '', 'data-testid': testid }: { children: ReactNode; className?: string; 'data-testid'?: string }) {
-  return (
-    <div className={`surface p-4 ${className}`} data-testid={testid}>
-      {children}
-    </div>
-  )
-}
-
 export function ProgressBar({ value, max, className = '', label }: { value: number; max: number; className?: string; label?: string }) {
   const pct = max > 0 ? Math.min(100, Math.round((value / max) * 100)) : 0
   return (

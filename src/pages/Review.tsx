@@ -59,8 +59,8 @@ function ReviewBody({ all }: { all: AllData }) {
     return (
       <EmptyState
         action={
-          <Link to="/" className={btn('secondary')}>
-            {t('nav.home')}
+          <Link to="/" className={btn('primary')}>
+            {t('common.goHome')}
           </Link>
         }
       >

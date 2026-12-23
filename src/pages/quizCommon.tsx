@@ -100,7 +100,7 @@ export function SharePanel({ link, score }: { link: string; score?: Tally }) {
   const [copied, setCopied] = useState(false)
   const input = useRef<HTMLInputElement>(null)
   return (
-    <div className="rounded-sm bg-shade p-3" data-testid="share-panel">
+    <div data-testid="share-panel">
       <p className="text-sm">{score ? t('quiz.share.withScore', { correct: score.correct, total: score.total }) : t('quiz.share.about')}</p>
       <div className="mt-2 flex gap-2">
         <input

@@ -1,5 +1,6 @@
 import { useEffect, type CSSProperties, type ReactNode } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router'
+import { parseTopicParam } from '../data/index.ts'
 import { useLang, useT, type Key } from '../i18n/index.ts'
 import { downloadExport } from '../lib/backup.ts'
 import { saveOpenedLevel } from '../lib/offline.ts'
@@ -36,7 +37,7 @@ function useApplyTheme() {
 const WIDTH = 'max-w-3xl md:max-w-4xl lg:max-w-[80rem] wide:max-w-[96rem]'
 
 /** Every page is one column of at most 62rem; only a topic, the one long page, has its contents beside it on a computer. */
-const HAS_SIDE = /^\/topic\/[^/]+$/
+const TOPIC_PAGE = /^\/topic\/([^/]+)$/
 
 /** Width of the collapsed sidebar: one button. */
 const STRIP = '2.25rem'
@@ -65,7 +66,7 @@ export function Layout() {
   const desktop = useMinWidth(DESKTOP)
   const [side, setSide] = useSlotElement()
   const { sideCollapsed } = useLayout()
-  const hasSide = !focus && HAS_SIDE.test(location.pathname)
+  const hasSide = !focus && !!parseTopicParam(TOPIC_PAGE.exec(location.pathname)?.[1])
   useBracketKey(desktop && hasSide && chosen !== null, toggleSide)
 
   useEffect(() => {

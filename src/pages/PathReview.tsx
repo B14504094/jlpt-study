@@ -82,7 +82,7 @@ function Review({ data, n, seed, content: loaded }: { data: LevelOutline; n: num
           <>
             <p>{t('quiz.review.about', { n: covers.length, pass: PASS_SHARE * 100 })}</p>
             {short && (
-              <p className="mt-2 rounded-sm bg-shade p-2 text-sm text-ink" data-testid="scope-short">
+              <p className="mt-2 text-sm text-ink" data-testid="scope-short">
                 {t('practice.scope.short', { n: built.length })}
               </p>
             )}

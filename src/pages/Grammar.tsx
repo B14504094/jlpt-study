@@ -1,4 +1,4 @@
-import { Link, useParams } from 'react-router'
+import { useParams } from 'react-router'
 import { levelOfId, loadGrammarLesson, loadGrammarPoint, loadOutline, parseLevelParam, useLoad, useOutline, type LevelOutline } from '../data/index.ts'
 import { LEVELS, type GrammarPoint, type Level } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
@@ -7,7 +7,7 @@ import { PointRow } from '../components/items.tsx'
 import { LessonEnd, LessonHead, PointEntry } from '../components/lesson.tsx'
 import { Name } from '../components/Loc.tsx'
 import { Pattern } from '../components/Squares.tsx'
-import { EmptyState, PageHeader, btn } from '../components/ui.tsx'
+import { PageHeader } from '../components/ui.tsx'
 import { Loaded, NotFound, learnedCount } from './common.tsx'
 import { StepNav } from './StepNav.tsx'
 
@@ -68,15 +68,7 @@ export function GrammarPointPage() {
         return point ? (
           <GrammarPointBody key={point.id} point={point} />
         ) : (
-          <EmptyState
-            action={
-              <Link to="/" className={btn('secondary')}>
-                {t('common.goHome')}
-              </Link>
-            }
-          >
-            <p>{t('grammar.notFound')}</p>
-          </EmptyState>
+          <NotFound text={t('grammar.notFound')} />
         )
       }}
     </Loaded>

@@ -6,29 +6,25 @@ import { forgetAllResume } from '../lib/resume.ts'
 import { dayKey } from '../lib/srs.ts'
 import { pickProgress, useProgress } from '../store/progress.ts'
 import { pickSettings, useSettings } from '../store/settings.ts'
+import { Button, btn } from './ui.tsx'
 
 function Fallback() {
   const t = useT()
-  const btn =
-    'inline-flex min-h-11 items-center rounded-sm border border-edge px-4 font-semibold hover:bg-wash'
   return (
-    <div role="alert" data-testid="error-boundary" className="rounded-sm border border-edge bg-sheet p-5">
-      <h1 className="text-lg font-bold">{t('error.title')}</h1>
-      <p className="mt-2 text-sm">{t('error.body')}</p>
-      <div className="mt-4 flex flex-wrap gap-2">
-        <Link to="/" className={btn}>
+    <div role="alert" data-testid="error-boundary" className="border-y border-line py-10">
+      <h1 className="text-title font-bold">{t('error.title')}</h1>
+      <p className="measure mt-2 text-soft">{t('error.body')}</p>
+      <div className="actions">
+        <Button onClick={() => window.location.reload()}>{t('error.reload')}</Button>
+        <Link to="/" className={btn('secondary')}>
           {t('error.home')}
         </Link>
-        <button type="button" className={btn} onClick={() => window.location.reload()}>
-          {t('error.reload')}
-        </button>
-        <button
-          type="button"
-          className={btn}
+        <Button
+          variant="ghost"
           onClick={() => downloadExport(pickProgress(useProgress.getState()), pickSettings(useSettings.getState()), dayKey())}
         >
           {t('error.export')}
-        </button>
+        </Button>
       </div>
     </div>
   )
