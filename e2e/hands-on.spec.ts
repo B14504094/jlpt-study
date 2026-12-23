@@ -153,8 +153,12 @@ test.describe('phone, light, English', () => {
       if (done.has(pairs[i])) continue
       await page.getByTestId(`memory-card-${i}`).focus()
       await page.keyboard.press('Enter')
+      const place = () => page.getByTestId(`memory-card-${i}`).locator('> :first-child').evaluate((e) => [(e as HTMLElement).offsetLeft, (e as HTMLElement).offsetWidth])
+      const before = await place()
       await page.getByTestId(`memory-card-${partner(i)}`).click()
       await expect(page.getByTestId(`memory-card-${i}`)).toBeDisabled()
+      // The check stands in the corner: it takes no room from the words, which would break into single characters.
+      expect(await place()).toEqual(before)
       done.add(pairs[i])
     }
     await expect(page.getByTestId('memory-done')).toBeVisible()

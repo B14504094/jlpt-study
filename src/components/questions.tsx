@@ -930,12 +930,12 @@ export function MatchView({ q, revealed = false, onOver, onDone }: GameProps & {
             disabled={matched.includes(p.itemId) || over !== null || revealed || wrongPair !== null}
             onClick={() => (side === 'left' ? setLeft : setRight)(p.itemId)}
             aria-pressed={(side === 'left' ? left : right) === p.itemId}
-            className="tile min-h-16 w-full"
+            className="tile pair w-full"
             data-state={state}
           >
             <TxtView value={p[side]} className={p[side].t === 'loc' ? 'text-base leading-snug' : undefined} tappable={false} />
             {/* A matched tile carries a check, a wrong one a cross: the state is not only a colour. */}
-            {(state === 'right' || state === 'wrong') && <ResultMark state={state === 'right' ? 'correct' : 'wrong'} small />}
+            {(state === 'right' || state === 'wrong') && <ResultMark state={state === 'right' ? 'correct' : 'wrong'} small className="corner-mark" />}
           </button>
         )
       })}

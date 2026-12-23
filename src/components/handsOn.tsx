@@ -376,7 +376,7 @@ export function MemoryView({ q, revealed = false, onOver, onDone }: GameProps & 
               ) : (
                 <span aria-hidden className="card-back" />
               )}
-              {isMatched && <ResultMark state="correct" small />}
+              {isMatched && <ResultMark state="correct" small className="corner-mark" />}
             </button>
           )
         })}

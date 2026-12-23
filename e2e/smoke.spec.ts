@@ -36,10 +36,14 @@ async function answerOne(page: Page): Promise<boolean> {
   } else if (kind === 'match') {
     const lefts = page.locator('[data-testid^="match-left-"]')
     const ids = await lefts.evaluateAll((els) => els.map((el) => el.getAttribute('data-testid')!.replace('match-left-', '')))
+    // The check of a found pair stands in the corner of the tile: the words stay where they are.
+    const places = () => lefts.locator('> :first-child').evaluateAll((els) => els.map((e) => [(e as HTMLElement).offsetLeft, (e as HTMLElement).offsetWidth].join()))
+    const before = await places()
     for (const id of ids) {
       await page.getByTestId(`match-left-${id}`).click()
       await page.getByTestId(`match-right-${id}`).click()
     }
+    expect(await places()).toEqual(before)
     await page.getByTestId('next').click()
   } else if ((await answerHandsOn(page, kind)) === undefined) {
     throw new Error(`unknown question kind: ${kind}`)

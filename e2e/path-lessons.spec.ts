@@ -92,6 +92,8 @@ test('a conjugation lesson: rule, table and examples, a drill with Skip, and 80%
   await page.goto('./#/level/N5/conjugation/te/drill?seed=4242')
   await answerAll(page, answers)
   await expect(page.getByTestId('session-summary')).toContainText('100%')
+  // Enough was right: the one main button goes on (it repeats the practice until then).
+  await expect(page.locator('main :is(a, button).bg-act')).toHaveText(['Done'])
 
   await page.goto('./#/level/N5/conjugation/te')
   await expect(page.getByTestId('lesson-passed')).toBeVisible()
@@ -128,6 +130,7 @@ test('a review step quizzes the steps since the last review; passing it finishes
   await page.getByTestId('quiz-begin').click()
   const answers = await answerAll(page)
   await expect(page.getByTestId('review-verdict')).toHaveAttribute('data-passed', 'false')
+  await expect(page.locator('main :is(a, button).bg-act')).toHaveAttribute('data-testid', 'quiz-retry-wrong')
 
   // A reload of the same address gives the same questions.
   await page.goto(url)
@@ -135,6 +138,8 @@ test('a review step quizzes the steps since the last review; passing it finishes
   await page.getByTestId('quiz-begin').click()
   await answerAll(page, answers)
   await expect(page.getByTestId('review-verdict')).toHaveAttribute('data-passed', 'true')
+  // The step is done: the one main button goes on along the path.
+  await expect(page.locator('main :is(a, button).bg-act')).toHaveText(['Back to the study path'])
   // Not one of the learner's own quizzes.
   await expect(page.getByTestId('share')).toHaveCount(0)
   await page.getByTestId('quiz-leave').click()

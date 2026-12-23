@@ -721,10 +721,24 @@
     font-size: 2.25rem;
     font-family: var(--font-kyo);
   }
+  .pair,
+  .card {
+    position: relative;
+    min-height: 4rem;
+    padding-inline: 1.375rem;
+    text-align: center;
+  }
   .card {
     min-height: 5rem;
-    padding: 0.25rem;
-    text-align: center;
+    padding: 1.125rem 0.25rem;
+  }
+  /* The check stands in the corner, where it takes no room from the words: nothing moves when a pair is found. */
+  .corner-mark {
+    position: absolute;
+    top: 0.25rem;
+    right: 0.25rem;
+    font-size: 1rem;
+    line-height: 1;
   }
   .card-back {
     width: 1.5rem;

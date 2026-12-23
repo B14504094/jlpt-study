@@ -5,6 +5,7 @@ import { num, useLang, useT } from '../i18n/index.ts'
 import { baseItemId, conjKeyOf } from '../lib/conjDrill.ts'
 import { chosenText, reportable } from '../lib/reports.ts'
 import { ReportButton } from './report.tsx'
+import { PASS_SHARE } from '../lib/path.ts'
 import { buildCorrect, checkTyped } from '../lib/practiceGen.ts'
 import { practiceType } from '../lib/practiceTypes.ts'
 import { readResume, useForgetOnUnmount, useForgetRoute, useRouteKey, writeResume } from '../lib/resume.ts'
@@ -227,6 +228,18 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
     const correct = results.filter((r) => r.correct).length
     const skipped = results.filter((r) => r.skipped).length
     const missed = [...new Set(results.flatMap((r) => r.missedIds))]
+    // The main button goes on once enough was right, and repeats the practice until then.
+    const passed = correct >= results.length * PASS_SHARE
+    const again = (
+      <Button variant={passed ? 'secondary' : 'primary'} onClick={onRestart}>
+        {t('practice.summary.again')}
+      </Button>
+    )
+    const leave = (
+      <Link to={exitTo} className={btn(passed ? 'primary' : 'secondary')}>
+        {t('practice.summary.done')}
+      </Link>
+    )
     return (
       <div data-testid="session-summary">
         <Result
@@ -240,10 +253,8 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
           }
           actions={
             <>
-              <Button onClick={onRestart}>{t('practice.summary.again')}</Button>
-              <Link to={exitTo} className={btn('secondary')}>
-                {t('practice.summary.done')}
-              </Link>
+              {passed ? leave : again}
+              {passed ? again : leave}
             </>
           }
         />

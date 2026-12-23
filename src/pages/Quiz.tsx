@@ -495,6 +495,9 @@ function QuizResults({
     }
   }, [pathReview, run.only, score.overall])
   const passed = percent(score.overall) >= PASS_SHARE * 100
+  // A passed review step: the main button goes on along the path.
+  const onwards = !!pathReview && passed && !run.only
+  const newQuestions = () => navigate(pathReview ? pathReview.newPath(randomSeed()) : quizPath(forNewQuestions(config, reader), randomSeed()), { state: { start: true } })
 
   return (
     <div data-testid="quiz-results">
@@ -516,26 +519,35 @@ function QuizResults({
         noteProps={{ 'data-testid': 'quiz-score' }}
         actions={
           <>
+            {onwards && (
+              <Link to={pathReview.exitTo} className={btn('primary')} data-testid="quiz-leave">
+                {t('quiz.backToPath')}
+              </Link>
+            )}
             {wrong.length > 0 && (
-              <Button onClick={() => onRetry(wrong)} data-testid="quiz-retry-wrong">
+              <Button variant={onwards ? 'secondary' : 'primary'} onClick={() => onRetry(wrong)} data-testid="quiz-retry-wrong">
                 {t('quiz.result.retryWrong', { n: num(wrong.length) })}
               </Button>
             )}
-            <Button
-              variant={wrong.length > 0 ? 'secondary' : 'primary'}
-              onClick={() => navigate(pathReview ? pathReview.newPath(randomSeed()) : quizPath(forNewQuestions(config, reader), randomSeed()), { state: { start: true } })}
-              data-testid="quiz-new"
-            >
-              {t('quiz.result.newQuestions')}
-            </Button>
+            {!onwards && (
+              <Button variant={wrong.length > 0 ? 'secondary' : 'primary'} onClick={newQuestions} data-testid="quiz-new">
+                {t('quiz.result.newQuestions')}
+              </Button>
+            )}
             {/* Less often wanted: links, not two more buttons. */}
             <div className="stage-quiet">
               <button type="button" className="quiet" onClick={onAgain} data-testid="quiz-again">
                 {t('quiz.result.again')}
               </button>
-              <Link to={pathReview?.exitTo ?? '/quiz'} className="quiet" data-testid="quiz-leave">
-                {pathReview ? t('quiz.backToPath') : t('quiz.result.builder')}
-              </Link>
+              {onwards ? (
+                <button type="button" className="quiet" onClick={newQuestions} data-testid="quiz-new">
+                  {t('quiz.result.newQuestions')}
+                </button>
+              ) : (
+                <Link to={pathReview?.exitTo ?? '/quiz'} className="quiet" data-testid="quiz-leave">
+                  {pathReview ? t('quiz.backToPath') : t('quiz.result.builder')}
+                </Link>
+              )}
             </div>
           </>
         }
