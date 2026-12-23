@@ -769,7 +769,16 @@ export type PathStep = z.infer<typeof PathStepSchema>
 export const PathFileSchema = z.strictObject({
   level: LevelSchema,
   stages: z
-    .array(z.strictObject({ id: z.string().regex(/^[a-z0-9-]+$/), title: LocalizedSchema, about: LocalizedSchema, steps: z.array(PathStepSchema).min(1) }))
+    .array(
+      z.strictObject({
+        id: z.string().regex(/^[a-z0-9-]+$/),
+        title: LocalizedSchema,
+        about: LocalizedSchema,
+        /** The stage's line of the level's text (furigana markup). Each step writes its share of the characters (lib/sheet.ts). */
+        sheet: text,
+        steps: z.array(PathStepSchema).min(1),
+      }),
+    )
     .min(1),
 })
 export type PathFile = z.infer<typeof PathFileSchema>

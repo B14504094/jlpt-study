@@ -63,6 +63,7 @@ describe('lesson order on the study path', () => {
           id: 'a',
           title: { en: 'A', zhHant: 'A' },
           about: { en: 'A.', zhHant: 'A。' },
+          sheet: 'あいうえお',
           steps: [
             { kind: 'vocab', lesson: 1 },
             { kind: 'vocab', lesson: 3 },

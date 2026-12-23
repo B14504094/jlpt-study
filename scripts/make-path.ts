@@ -5,7 +5,7 @@
  * grammar lesson (titled after it) with the vocabulary and kanji lessons spread evenly over the stages,
  * the level's topics in between, reading and listening formats in the second half, then the mock exam
  * and the checkpoint. Run `npm run data:merge -- <level>` first (the counts come from src/data), then
- * merge again to copy the path. Edit the draft by hand where a better order helps.
+ * merge again to copy the path. Edit the draft by hand where a better order helps, and write the `sheet` lines.
  */
 import { mainLessons } from './lib/kanjiLayout.ts'
 import { join } from 'node:path'
@@ -57,7 +57,7 @@ const skills: PathStep[] = [
 ]
 const skillStage = spread(skills.length, Math.ceil(G / 2))
 
-const stages: PathFile['stages'] = [
+const stages: Omit<PathFile['stages'][number], 'sheet'>[] = [
   {
     id: 'start',
     title: { en: `Getting started with ${level}`, zhHant: `${level} 入門準備` },
@@ -101,6 +101,9 @@ stages.push({
   steps: [{ kind: 'mock' }, { kind: 'checkpoint' }],
 })
 
-const out: PathFile = { level, stages }
-writeJson(join(CONTENT, 'path', `${lv}.json`), out)
+// The level's text (a line a stage) is written by hand: a draft keeps the lines there are.
+const file = join(CONTENT, 'path', `${lv}.json`)
+const lines = existsSync(file) ? readJson<PathFile>(file).stages.map((s) => s.sheet) : []
+const out: PathFile = { level, stages: stages.map((s, i) => ({ ...s, sheet: lines[i] ?? 'おわり' })) }
+writeJson(file, out)
 console.log(`${level}: ${stages.length} stages, ${stages.reduce((n, s) => n + s.steps.length, 0)} steps → content/path/${lv}.json`)

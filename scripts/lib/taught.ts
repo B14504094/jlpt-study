@@ -589,6 +589,10 @@ export function stepTexts(step: PathStep, d: LevelData): Text[] {
   const options = (where: string, opts: readonly string[], answer: number, phrases?: string[], wordPhrases?: string[]) =>
     opts.forEach((o, n) => (n === answer || sentenceLike(o)) && push(`${where} option ${n + 1}`, o, phrases, true, wordPhrases))
   switch (step.kind) {
+    case 'checkpoint':
+      // The text the path writes, a line a stage: whoever finishes the level reads all of it.
+      d.path?.stages.forEach((s, k) => push(`${d.level} sheet ${k + 1}`, s.sheet, undefined, true))
+      break
     case 'vocab':
       for (const v of d.vocab.filter((x) => x.lesson === step.lesson)) push(`${v.id} example`, v.example.furigana)
       break
