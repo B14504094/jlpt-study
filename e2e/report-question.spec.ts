@@ -8,8 +8,9 @@ test('report a question, with a note, and export the reports from Settings', { t
     if (!localStorage.getItem('jlpt.settings.v1')) localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang: 'zh-Hant' }, version: 1 }))
   })
   await page.goto('./#/settings')
-  await expect(page.getByTestId('reports-count')).toHaveText('目前沒有回報。')
-  await expect(page.getByTestId('export-reports')).toBeDisabled()
+  // Nothing reported yet: Settings does not have an empty part for it.
+  await expect(page.getByTestId('export')).toBeVisible()
+  await expect(page.getByTestId('reports')).toHaveCount(0)
 
   await page.goto('./#/topic/kosoado/drill/N5')
   const question = page.getByTestId('question')

@@ -432,7 +432,7 @@ The user chose direction A, manuscript paper, and asked for it in three parts. U
 | 3.3 reading, listening, and the page of a level | live | `before-reading` |
 | 3.4 review, mistakes, search, learn, word lists | live | `before-lists` |
 | 3.5 checkpoint, mock exam, placement test, exam guide | live | `before-tests` |
-| 3.6 settings, about, first visit | in work | |
+| 3.6 settings, about, first visit | live | `before-settings` |
 | 3.7 empty, loading, error, offline and finished states | in work | |
 
 **Decisions made while the user was asleep (2026-12-24)**
@@ -448,5 +448,7 @@ The user chose direction A, manuscript paper, and asked for it in three parts. U
 - Lists of words (the first words of a lesson, readings) end a line only between two words (`JaWords`).
 - Checkpoint and mock exam: Start stands in the same bar at the bottom as in the quiz builder, so it is in sight on a phone; the question types are plain text instead of rows of small boxes; the percentage and the 70 % rule are each said once.
 - The placement test says 從 N5 開始 when it recommends N5 (there is nothing to unlock).
+- First visit: two screens with one question each (language, then 你看得懂中文（漢字）嗎？), nothing chosen beforehand, nothing saved until both are answered; it can be done with the keyboard alone and cannot be closed.
+- Settings has a part for reported questions only when there are any. Only a main action is wider than its words.
 - A failed checkpoint or kana test says 這次沒有通過 / "Not passed this time"; 還差一點 was shown even at 2 %.
 - The live smoke suite failed on GitHub after part 2 and after the practice fixes, although both versions work: one test tapped the speaker button, which is not there on a machine without a Japanese voice, and two looked before a page had finished changing. The tests were corrected; nothing was rolled back.

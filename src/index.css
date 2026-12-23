@@ -47,7 +47,8 @@
       display: flex;
       flex-wrap: wrap;
     }
-    .actions > :first-child {
+    /* The main action is the widest; actions of one kind are all as wide as their words. */
+    .actions > .bg-act:first-child {
       min-width: 13rem;
     }
   }

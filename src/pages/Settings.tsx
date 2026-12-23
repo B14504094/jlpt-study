@@ -11,17 +11,16 @@ import { cleanDrill, useDrill, type DrillSettings } from '../store/drill.ts'
 import { pickProgress, useProgress } from '../store/progress.ts'
 import { useStorageStatus } from '../store/safeStorage.ts'
 import { pickSettings, useSettings, type FuriganaMode, type LangCode, type Theme } from '../store/settings.ts'
-import { Button, Card, PageHeader, Segmented, Toggle } from '../components/ui.tsx'
+import { Button, Fold, PageHeader, Part, Segmented, Toggle } from '../components/ui.tsx'
 import { BuildInfo } from '../components/BuildInfo.tsx'
 import { OfflineCard } from '../components/OfflineCard.tsx'
-import { SectionTitle } from './common.tsx'
 
 function Row({ title, desc, children }: { title: string; desc?: string; children: ReactNode }) {
   return (
-    <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 py-3">
+    <div className="set-row">
       <div className="min-w-0 flex-1 basis-48">
-        <div className="font-medium">{title}</div>
-        {desc && <div className="text-sm text-soft">{desc}</div>}
+        <div>{title}</div>
+        {desc && <div className="measure text-xs text-soft">{desc}</div>}
       </div>
       {children}
     </div>
@@ -68,9 +67,8 @@ export function SettingsPage() {
     <div>
       <PageHeader title={t('settings.title')} />
 
-      <SectionTitle>{t('settings.language')}</SectionTitle>
-      <Card className="divide-y divide-line py-1">
-        <Row title={t('settings.language')} desc={t('settings.language.desc')}>
+      <Part title={t('settings.language')}>
+        <Row title={t('settings.language.row')}>
           <Segmented<LangCode>
             label={t('settings.language')}
             value={lang}
@@ -87,10 +85,9 @@ export function SettingsPage() {
         <Row title={t('settings.reader')} desc={t('settings.reader.desc')}>
           <Toggle checked={s.reader === 'chinese'} onChange={(v) => s.set({ reader: v ? 'chinese' : 'other' })} label={t('settings.reader')} />
         </Row>
-      </Card>
+      </Part>
 
-      <SectionTitle>{t('settings.display')}</SectionTitle>
-      <Card className="divide-y divide-line py-1">
+      <Part title={t('settings.display')}>
         <Row
           title={t('settings.furigana')}
           desc={s.furigana === 'unlearned' ? `${t('settings.furigana.desc')} ${t('settings.furigana.unlearnedDesc')}` : t('settings.furigana.desc')}
@@ -129,10 +126,9 @@ export function SettingsPage() {
             </Button>
           )}
         </Row>
-      </Card>
+      </Part>
 
-      <SectionTitle>{t('settings.types')}</SectionTitle>
-      <Card className="py-1">
+      <Part title={t('settings.types')}>
         <Row title={t('quiz.scope')} desc={t('settings.scope.desc')}>
           <Segmented<TypeScope>
             label={t('quiz.scope')}
@@ -144,41 +140,41 @@ export function SettingsPage() {
             ]}
           />
         </Row>
-        <p className="pt-1 text-sm text-soft">{t('settings.types.desc')}</p>
-        {([true, false] as const).map((jlpt) => (
-          <div key={String(jlpt)} data-testid={jlpt ? 'switches-jlpt' : 'switches-other'}>
-            <h3 className="mt-4 text-sm font-semibold text-ink">{t(jlpt ? 'quiz.types.jlpt' : 'quiz.types.other')}</h3>
-            <div className="grid sm:grid-cols-2 sm:gap-x-6">
-              {SWITCHABLE.filter((k) => isJlptPractice(k) === jlpt).map((k) => (
-                <Row key={k} title={t(TYPE_LABEL[k] as Key)} desc={NEEDS_VOICE.has(k) ? t('settings.types.voice') : undefined}>
-                  <Toggle
-                    checked={!s.offTypes.includes(k)}
-                    onChange={(on) => s.set({ offTypes: on ? s.offTypes.filter((x) => x !== k) : [...s.offTypes, k] })}
-                    label={t(TYPE_LABEL[k] as Key)}
-                  />
-                </Row>
-              ))}
+        <Fold title={t('settings.types.each')} note={t('settings.types.on', { n: SWITCHABLE.filter((k) => !s.offTypes.includes(k)).length, m: SWITCHABLE.length })} testid="type-switches">
+          <p className="measure text-soft">{t('settings.types.desc')}</p>
+          {([true, false] as const).map((jlpt) => (
+            <div key={String(jlpt)} data-testid={jlpt ? 'switches-jlpt' : 'switches-other'}>
+              <h3 className="field-label mt-4">{t(jlpt ? 'quiz.types.jlpt' : 'quiz.types.other')}</h3>
+              <div className="sm:grid sm:grid-cols-2 sm:gap-x-12">
+                {SWITCHABLE.filter((k) => isJlptPractice(k) === jlpt).map((k) => (
+                  <Row key={k} title={t(TYPE_LABEL[k] as Key)} desc={NEEDS_VOICE.has(k) ? t('settings.types.voice') : undefined}>
+                    <Toggle
+                      checked={!s.offTypes.includes(k)}
+                      onChange={(on) => s.set({ offTypes: on ? s.offTypes.filter((x) => x !== k) : [...s.offTypes, k] })}
+                      label={t(TYPE_LABEL[k] as Key)}
+                    />
+                  </Row>
+                ))}
+              </div>
             </div>
-          </div>
-        ))}
-      </Card>
+          ))}
+        </Fold>
+      </Part>
 
-      <SectionTitle>{t('settings.levels')}</SectionTitle>
-      <Card className="py-1">
+      <Part title={t('settings.levels')}>
         <Row title={t('settings.unlockAll')} desc={t('settings.unlockAll.desc')}>
           <Toggle checked={s.unlockAll} onChange={(v) => s.set({ unlockAll: v })} label={t('settings.unlockAll')} />
         </Row>
-      </Card>
+      </Part>
 
-      <SectionTitle>{t('settings.data')}</SectionTitle>
-      <Card>
-        <p className="text-sm text-soft">{t('settings.data.desc')}</p>
+      <Part title={t('settings.data')}>
+        <p className="measure text-soft">{t('settings.data.desc')}</p>
         {persistence !== 'unknown' && (
-          <p className="mt-1 text-sm text-soft" data-testid="persist-status">
+          <p className="measure text-soft" data-testid="persist-status">
             {t(persistence === 'persisted' ? 'persist.status.persisted' : 'persist.status.maybe')}
           </p>
         )}
-        <div className="mt-3 grid gap-2 sm:grid-cols-3">
+        <div className="actions !mt-4">
           <Button variant="secondary" onClick={exportFile} data-testid="export">
             {t('settings.export')}
           </Button>
@@ -213,34 +209,33 @@ export function SettingsPage() {
             {message.text}
           </p>
         )}
-      </Card>
+      </Part>
 
-      <SectionTitle>{t('offline.title')}</SectionTitle>
-      <Card>
+      <Part title={t('offline.title')}>
         <OfflineCard />
-      </Card>
+      </Part>
 
-      <SectionTitle>{t('settings.reports')}</SectionTitle>
-      <Card>
-        <p className="text-sm text-soft">{t('settings.reports.desc')}</p>
-        <p className="mt-1 text-sm font-medium" data-testid="reports-count">
-          {reports.length ? t('settings.reports.count', { n: reports.length }) : t('settings.reports.none')}
-        </p>
-        <Button
-          variant="secondary"
-          className="mt-3"
-          disabled={!reports.length}
-          data-testid="export-reports"
-          onClick={() => downloadJson(reportsFile(reports), `jlpt-study-reports-${dayKey()}.json`)}
-        >
-          {t('settings.reports.export')}
-        </Button>
-      </Card>
+      {/* Only once a question was reported: before that there is nothing to show or to export. */}
+      {reports.length > 0 && (
+        <Part title={t('settings.reports')} data-testid="reports">
+          <p className="measure text-soft">{t('settings.reports.desc')}</p>
+          <p className="mt-1 text-sm font-medium" data-testid="reports-count">
+            {t('settings.reports.count', { n: reports.length })}
+          </p>
+          <Button
+            variant="secondary"
+            className="mt-3"
+            data-testid="export-reports"
+            onClick={() => downloadJson(reportsFile(reports), `jlpt-study-reports-${dayKey()}.json`)}
+          >
+            {t('settings.reports.export')}
+          </Button>
+        </Part>
+      )}
 
-      <SectionTitle>{t('build.title')}</SectionTitle>
-      <Card>
+      <Part title={t('build.title')}>
         <BuildInfo />
-      </Card>
+      </Part>
     </div>
   )
 }

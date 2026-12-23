@@ -11,15 +11,15 @@ export function OfflineCard() {
   useEffect(() => {
     void refreshOffline().catch(() => {})
   }, [])
-  if (state === 'unsupported') return <p className="text-sm text-soft">{t('offline.unsupported')}</p>
+  if (state === 'unsupported') return <p className="measure text-soft">{t('offline.unsupported')}</p>
   const all = !!state && state.saved.length === LEVELS.length
   // One decimal, as download sizes are usually given (1 MB = 1,000,000 bytes).
   const size = state ? Math.max(0.1, state.bytes / 1e6).toFixed(1) : undefined
   return (
     <>
-      <p className="text-sm text-soft">{t('offline.desc')}</p>
+      <p className="measure text-soft">{t('offline.desc')}</p>
       {state && (
-        <p className="mt-1 text-sm font-medium" data-testid="offline-saved">
+        <p className="mt-1 font-semibold" data-testid="offline-saved">
           {all ? t('offline.all') : t('offline.saved', { levels: state.saved.join(t('offline.sep')) })}
         </p>
       )}

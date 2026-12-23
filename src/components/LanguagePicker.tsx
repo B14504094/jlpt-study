@@ -1,99 +1,80 @@
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useDialogFocus } from './dialog.ts'
 import { detectLang, translate, type Lang } from '../i18n/index.ts'
 import type { Reader } from '../lib/readerPath.ts'
 import { useSettings } from '../store/settings.ts'
-import { Button } from './ui.tsx'
+import { ChevronLeft, ChevronRight } from './icons.tsx'
+import { WordSquares } from './Squares.tsx'
 
-/** First-visit dialog: choose the explanation language. */
+/** The first visit, one question at a time: the language of the explanations, then whether the learner reads Chinese. */
 export function LanguagePicker() {
   const save = useSettings((s) => s.set)
+  // Until a language is chosen the page speaks the browser's.
   const [lang, setLang] = useState<Lang>(() => detectLang(navigator.languages?.length ? navigator.languages : [navigator.language]))
-  // Reads Chinese characters: preselected with Traditional Chinese, until the learner picks an answer.
-  const [reader, setReader] = useState<Reader | null>(null)
-  const chosenReader: Reader = reader ?? (lang === 'zh-Hant' ? 'chinese' : 'other')
+  const [step, setStep] = useState<'language' | 'reader'>('language')
   const t = (key: Parameters<typeof translate>[1]) => translate(lang, key)
   const dialog = useRef<HTMLDivElement>(null)
-  // No Escape-to-close: a language must be chosen first.
+  const heading = useRef<HTMLHeadingElement>(null)
+  // No Escape-to-close: the two questions must be answered first.
   useDialogFocus(dialog)
+  // The next question is read out, and the keyboard starts at its first answer.
+  useEffect(() => heading.current?.focus(), [step])
 
-  const option = (value: Lang) => (
-    <button
-      type="button"
-      role="radio"
-      aria-checked={lang === value}
-      lang={value}
-      onClick={() => setLang(value)}
-      className={`flex w-full items-center justify-between rounded-sm border-2 px-4 py-4 text-left transition-colors ${
-        lang === value
-          ? 'border-act bg-wash'
-          : 'border-line bg-sheet hover:border-edge'
-      }`}
-    >
-      <span>
-        <span className="block text-lg font-semibold">{t(`lang.${value}`)}</span>
-        <span className="block text-sm text-soft">{t(`lang.${value}.sub`)}</span>
-      </span>
-      <span
-        className={`h-5 w-5 rounded-full border-2 ${lang === value ? 'border-act bg-act ring-2 ring-inset ring-sheet' : 'border-edge'}`}
-      />
-    </button>
+  const choice = (title: string, about: string, onClick: () => void, attrs: { lang?: Lang; 'data-testid': string }) => (
+    <li>
+      <button type="button" onClick={onClick} className="first-choice" {...attrs}>
+        <span className="min-w-0 flex-1">
+          <span className="block text-xl font-bold">{title}</span>
+          <span className="block text-soft">{about}</span>
+        </span>
+        <ChevronRight className="shrink-0 text-soft" />
+      </button>
+    </li>
   )
-
-  const readerOption = (value: Reader) => (
-    <button
-      type="button"
-      role="radio"
-      aria-checked={chosenReader === value}
-      data-testid={`reader-${value}`}
-      onClick={() => setReader(value)}
-      className={`flex w-full items-center justify-between gap-3 rounded-sm border-2 px-4 py-3 text-left transition-colors ${
-        chosenReader === value
-          ? 'border-act bg-wash'
-          : 'border-line bg-sheet hover:border-edge'
-      }`}
-    >
-      <span>
-        <span className="block font-semibold">{t(`reader.${value}`)}</span>
-        <span className="block text-sm text-soft">{t(`reader.${value}.sub`)}</span>
-      </span>
-      <span
-        className={`h-5 w-5 shrink-0 rounded-full border-2 ${chosenReader === value ? 'border-act bg-act ring-2 ring-inset ring-sheet' : 'border-edge'}`}
-      />
-    </button>
-  )
+  const language = (value: Lang) =>
+    choice(
+      t(`lang.${value}`),
+      t(`lang.${value}.sub`),
+      () => {
+        setLang(value)
+        setStep('reader')
+      },
+      { lang: value, 'data-testid': `lang-${value}` },
+    )
+  const reads = (reader: Reader) =>
+    choice(t(`reader.${reader}`), t(`reader.${reader}.sub`), () => save({ lang, showBoth: false, reader }), { 'data-testid': `reader-${reader}` })
 
   return (
-    <div
-      ref={dialog}
-      tabIndex={-1}
-      className="fixed inset-0 z-50 flex items-end justify-center bg-black/45 p-4 outline-none sm:items-center"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="lang-title"
-    >
-      <div lang={lang} className="w-full max-w-md rounded-sm bg-sheet p-6">
-        <p className="text-sm font-semibold text-act">
-          <span lang="ja">{t('app.japanese')}</span> · {t('app.range')}
-        </p>
-        <h2 id="lang-title" className="mt-1 text-2xl font-bold">
-          {t('welcome.title')}
+    <div ref={dialog} tabIndex={-1} role="dialog" aria-modal="true" aria-labelledby="first-title" className="first" data-testid="first-visit" data-step={step}>
+      <div lang={lang}>
+        <div className="first-word">
+          <WordSquares text={t('app.japanese')} tight tappable={false} />
+          <span className="text-soft">{t('app.range')}</span>
+        </div>
+        <h2 ref={heading} id="first-title" tabIndex={-1} className="mt-8 text-title font-bold outline-none">
+          {t(step === 'language' ? 'welcome.title' : 'reader.question')}
         </h2>
-        <p className="mt-1 text-soft">{t('welcome.subtitle')}</p>
-        <div role="radiogroup" aria-labelledby="lang-title" className="mt-5 space-y-3">
-          {option('zh-Hant')}
-          {option('en')}
+        <ul className="mt-4 border-b border-line">
+          {step === 'language' ? (
+            <>
+              {language('zh-Hant')}
+              {language('en')}
+            </>
+          ) : (
+            <>
+              {reads('chinese')}
+              {reads('other')}
+            </>
+          )}
+        </ul>
+        <div className="mt-3 flex min-h-11 flex-wrap items-center justify-between gap-x-6">
+          <p className="text-sm text-soft">{t('welcome.later')}</p>
+          {step === 'reader' && (
+            <button type="button" className="quiet inline-flex items-center gap-1" onClick={() => setStep('language')} data-testid="first-back">
+              <ChevronLeft /> {t('common.back')}
+            </button>
+          )}
         </div>
-        <h3 id="reader-title" className="mt-6 font-semibold">
-          {t('reader.question')}
-        </h3>
-        <div role="radiogroup" aria-labelledby="reader-title" className="mt-3 space-y-2">
-          {readerOption('chinese')}
-          {readerOption('other')}
-        </div>
-        <Button className="mt-6 w-full" onClick={() => save({ lang, showBoth: false, reader: chosenReader })}>
-          {t('welcome.start')}
-        </Button>
       </div>
     </div>
   )

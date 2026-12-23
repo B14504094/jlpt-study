@@ -3,9 +3,8 @@ import { REPO_URL } from '../config.ts'
 import { availableLevels, manifest } from '../data/index.ts'
 import { LEVELS } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
-import { Card, PageHeader } from '../components/ui.tsx'
+import { PageHeader, Part } from '../components/ui.tsx'
 import { BuildInfo } from '../components/BuildInfo.tsx'
-import { SectionTitle } from './common.tsx'
 
 const LINKS = [
   ['Open Anki JLPT Decks', 'https://github.com/jamsinclair/open-anki-jlpt-decks'],
@@ -25,30 +24,28 @@ const LINKS = [
 ] as const
 
 function Para({ children }: { children: ReactNode }) {
-  return <p className="leading-relaxed text-ink">{children}</p>
+  return <p className="measure [&+&]:mt-2">{children}</p>
 }
 
 export function AboutPage() {
   const t = useT()
-  const link = 'font-semibold text-act underline underline-offset-2'
+  const link = 'inline-flex min-h-11 items-center text-act underline underline-offset-2'
   return (
     <div>
       <PageHeader title={t('about.title')} back="/" />
       <Para>{t('about.intro')}</Para>
       {availableLevels.length < LEVELS.length && (
-        <p className="mt-2 text-sm text-soft">{t('about.status', { levels: availableLevels.join(', ') })}</p>
+        <p className="mt-2 text-soft">{t('about.status', { levels: availableLevels.join(', ') })}</p>
       )}
-      <p className="mt-2 text-sm text-soft">{t('about.version', { date: manifest.generatedAt })}</p>
+      <p className="mt-2 text-soft">{t('about.version', { date: manifest.generatedAt })}</p>
       <BuildInfo className="mt-2" />
 
-      <SectionTitle>{t('about.lists.title')}</SectionTitle>
-      <Card className="space-y-2">
+      <Part title={t('about.lists.title')}>
         <Para>{t('about.lists.body')}</Para>
         <Para>{t('about.order.body')}</Para>
-      </Card>
+      </Part>
 
-      <SectionTitle>{t('about.sources.title')}</SectionTitle>
-      <Card className="space-y-2">
+      <Part title={t('about.sources.title')}>
         <Para>{t('about.sources.words')}</Para>
         <Para>{t('about.sources.jmdict')}</Para>
         <Para>{t('about.sources.jmdictVersion', { version: manifest.sources.jmdictVersion, date: manifest.sources.jmdictDate })}</Para>
@@ -63,7 +60,7 @@ export function AboutPage() {
         <Para>{t('about.sources.opencc')}</Para>
         <Para>{t('about.sources.jlpt')}</Para>
         <Para>{t('about.sources.original')}</Para>
-        <ul className="flex flex-wrap gap-x-4 gap-y-1 pt-1 text-sm">
+        <ul className="mt-2 flex flex-wrap gap-x-5">
           {LINKS.map(([label, href]) => (
             <li key={href}>
               <a href={href} target="_blank" rel="noreferrer" className={link} lang="en">
@@ -72,32 +69,28 @@ export function AboutPage() {
             </li>
           ))}
         </ul>
-      </Card>
+      </Part>
 
-      <SectionTitle>{t('about.licence.title')}</SectionTitle>
-      <Card>
+      <Part title={t('about.licence.title')}>
         <Para>{t('about.licence.body')}</Para>
-      </Card>
+      </Part>
 
-      <SectionTitle>{t('about.privacy.title')}</SectionTitle>
-      <Card>
+      <Part title={t('about.privacy.title')}>
         <Para>{t('about.privacy.body')}</Para>
-      </Card>
+      </Part>
 
-      <SectionTitle>{t('about.offline.title')}</SectionTitle>
-      <Card>
+      <Part title={t('about.offline.title')}>
         <Para>{t('about.offline.body')}</Para>
-      </Card>
+      </Part>
 
       {REPO_URL && (
         <>
-          <SectionTitle>{t('about.feedback.title')}</SectionTitle>
-          <Card className="space-y-2">
+          <Part title={t('about.feedback.title')}>
             <Para>{t('about.feedback.body')}</Para>
             <a href={REPO_URL} target="_blank" rel="noreferrer" className={link}>
               {t('about.link.repo')}
             </a>
-          </Card>
+          </Part>
         </>
       )}
     </div>

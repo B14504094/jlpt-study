@@ -41,8 +41,9 @@ test.describe('phone', () => {
     await page.goto('./#/')
     await expect(page.getByRole('dialog')).toBeVisible()
     await expect(page.getByRole('dialog').getByRole('switch')).toHaveCount(0)
-    await page.locator('[role="radio"][lang="zh-Hant"]').click()
-    await page.getByRole('dialog').getByRole('button').last().click()
+    await page.getByTestId('lang-zh-Hant').click()
+    expect((await page.getByRole('dialog').innerText()).replaceAll('JLPT', '')).not.toMatch(/[A-Za-z]{3,}/)
+    await page.getByTestId('reader-chinese').click()
     const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('jlpt.settings.v1')!).state)
     expect(saved.showBoth).toBe(false)
     for (const url of ['./#/', './#/path/N5', './#/topic/particles?level=N5', './#/grammar/n5-g-001', './#/level/N5/vocab/1']) {

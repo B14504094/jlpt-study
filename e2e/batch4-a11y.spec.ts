@@ -15,7 +15,7 @@ test('the language picker holds the focus and the page behind it is inert', asyn
   await page.goto('./')
   const picker = page.getByRole('dialog')
   await expect(picker).toBeVisible()
-  await expect(picker).toBeFocused()
+  await expect(picker.getByRole('heading')).toBeFocused()
   for (let i = 0; i < 8; i++) {
     await page.keyboard.press('Tab')
     expect(await page.evaluate(() => !!document.activeElement?.closest('[role="dialog"]'))).toBe(true)

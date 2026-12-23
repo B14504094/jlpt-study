@@ -2,6 +2,7 @@ import { expect, test, type Page } from '@playwright/test'
 import { unfold } from './builder.ts'
 import { openStages } from './path.ts'
 import { answerHandsOn } from './handsOn.ts'
+import en from '../src/i18n/en.json' with { type: 'json' }
 import zh from '../src/i18n/zh-Hant.json' with { type: 'json' }
 import kanjiN4 from '../src/data/kanji/n4.json' with { type: 'json' }
 import kanjiN5 from '../src/data/kanji/n5.json' with { type: 'json' }
@@ -13,23 +14,54 @@ import vocabN5 from '../src/data/vocab/n5.json' with { type: 'json' }
 const settingsOf = (page: Page) => page.evaluate(() => JSON.parse(localStorage.getItem('jlpt.settings.v1')!).state)
 const progressOf = (page: Page) => page.evaluate(() => localStorage.getItem('jlpt.progress.v1'))
 
-test('the first visit asks whether the learner reads Chinese, preselected with Traditional Chinese', async ({ page }) => {
+test('the first visit asks two short questions, one at a time: the language, then whether the learner reads Chinese', async ({ page }) => {
   await page.goto('./')
   const picker = page.getByRole('dialog')
-  await expect(picker.getByText(zh['reader.question'])).toBeVisible()
-  // A zh-TW browser: Traditional Chinese, so "reads Chinese" is preselected.
-  await expect(page.getByTestId('reader-chinese')).toHaveAttribute('aria-checked', 'true')
-  await expect(page.getByTestId('reader-other')).toHaveAttribute('aria-checked', 'false')
-  // English explanations: the other answer is preselected, and either can be picked.
-  await picker.getByRole('radio', { name: /English/ }).click()
-  await expect(page.getByTestId('reader-other')).toHaveAttribute('aria-checked', 'true')
+  // One question on the screen, nothing chosen for the learner, and nothing saved yet.
+  await expect(picker).toHaveAttribute('data-step', 'language')
+  await expect(picker.locator('.first-choice')).toHaveCount(2)
+  await expect(picker.getByText(zh['reader.question'])).toHaveCount(0)
+  // Choosing English changes the language of the second question at once; back leads to the first.
+  await page.getByTestId('lang-en').click()
+  await expect(picker.getByRole('heading', { name: en['reader.question'] })).toBeFocused()
+  await expect(picker.locator('.first-choice')).toHaveCount(2)
+  await page.getByTestId('first-back').click()
+  await expect(picker).toHaveAttribute('data-step', 'language')
+  await page.getByTestId('lang-zh-Hant').click()
+  await expect(picker.getByRole('heading', { name: zh['reader.question'] })).toBeVisible()
+  // A reload in the middle starts over.
+  await page.reload()
+  await expect(picker).toHaveAttribute('data-step', 'language')
+  await page.getByTestId('lang-en').click()
   await page.getByTestId('reader-chinese').click()
-  await picker.getByRole('button').last().click()
   await expect(picker).toBeHidden()
+  await expect(page.locator('main h1')).toBeAttached()
   // The profile is its own setting: English explanations, and a reader of Chinese.
   const saved = await settingsOf(page)
   expect(saved.lang).toBe('en')
   expect(saved.reader).toBe('chinese')
+  await page.reload()
+  await expect(page.locator('main h1')).toBeAttached()
+  await expect(picker).toHaveCount(0)
+})
+
+test('the first visit by keyboard alone', async ({ page }) => {
+  await page.goto('./')
+  const picker = page.getByRole('dialog')
+  await expect(picker.getByRole('heading')).toBeFocused()
+  await page.keyboard.press('Tab')
+  await expect(page.getByTestId('lang-zh-Hant')).toBeFocused()
+  await page.keyboard.press('Enter')
+  await expect(picker.getByRole('heading', { name: zh['reader.question'] })).toBeFocused()
+  // Nothing behind the question can be reached, and Escape does not skip it.
+  await page.keyboard.press('Escape')
+  await expect(picker).toBeVisible()
+  await page.keyboard.press('Tab')
+  await page.keyboard.press('Tab')
+  await expect(page.getByTestId('reader-other')).toBeFocused()
+  await page.keyboard.press('Enter')
+  await expect(picker).toBeHidden()
+  expect((await settingsOf(page)).reader).toBe('other')
 })
 
 test('switching profile changes the kanji steps and lessons, and keeps all progress', { tag: '@live' }, async ({ page }) => {

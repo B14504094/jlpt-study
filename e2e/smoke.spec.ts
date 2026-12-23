@@ -54,12 +54,14 @@ test('a learner can pick a language, study a lesson and practise on a phone', { 
     if (m.type() === 'error') errors.push(m.text())
   })
 
-  // First visit: the language picker, with Traditional Chinese preselected for a zh-TW browser.
+  // First visit, two short questions: the language (asked in Chinese on a zh-TW browser), then who can read Chinese.
   await page.goto('./')
   const picker = page.getByRole('dialog')
   await expect(picker.getByRole('heading', { name: zh['welcome.title'] })).toBeVisible()
-  await expect(picker.getByRole('radio', { name: /繁體中文/ })).toHaveAttribute('aria-checked', 'true')
-  await picker.getByRole('button', { name: zh['welcome.start'] }).click()
+  await expect(picker.getByText(zh['reader.question'])).toHaveCount(0)
+  await picker.getByRole('button', { name: /繁體中文/ }).click()
+  await expect(picker.getByRole('heading', { name: zh['reader.question'] })).toBeVisible()
+  await picker.getByTestId('reader-chinese').click()
   await expect(picker).toBeHidden()
 
   // Home dashboard in Chinese; the header toggle switches to English at once, and back.
