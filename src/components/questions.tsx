@@ -404,8 +404,12 @@ export function TypeView({
   const formId = useId()
   // The answer as it is typed: the field itself is see-through, and its text is written into the squares.
   const [typed, setTyped] = useState(initial ?? '')
+  // Where the next character goes (its cursor is see-through as well).
+  const [caret, setCaret] = useState((initial ?? '').length)
+  const place = (el: HTMLInputElement) => setCaret(el.selectionStart ?? el.value.length)
   const read = (el: HTMLInputElement) => {
     setTyped(el.value)
+    place(el)
     onChange?.(el.value)
   }
   const instructionId = `${formId}-do`
@@ -425,7 +429,14 @@ export function TypeView({
       </div>
       {q.audio && <SpeakButton text={q.audio} size="lg" />}
       {q.sentence && (
-        <div data-testid="type-sentence">
+        <div
+          data-testid="type-sentence"
+          className={revealed ? undefined : 'type-sentence'}
+          onClick={(e) => {
+            // The blank is a way into the field too.
+            if (!revealed && (e.target as Element).closest('.blank-box')) input.current?.focus()
+          }}
+        >
           {q.sentence.t === 'ja' ? <Prompt text={q.sentence.furi} mark={q.sentence.mark} typed fill={revealed ? (q.answer ?? q.reading) : undefined} as="sentence" /> : <TxtView value={q.sentence} className="text-title" />}
         </div>
       )}
@@ -458,7 +469,7 @@ export function TypeView({
           {item && <Loc text={meaningText(item)} block className="mt-1 text-soft" />}
         </div>
       )}
-      <TypedSquares value={typed} state={!revealed || correct === undefined ? undefined : correct ? 'right' : 'wrong'} closed={revealed}>
+      <TypedSquares value={typed} caret={caret} state={!revealed || correct === undefined ? undefined : correct ? 'right' : 'wrong'} closed={revealed}>
         <input
           ref={input}
           lang={kanaInput ? 'ja' : 'en'}
@@ -471,8 +482,15 @@ export function TypeView({
           enterKeyHint="done"
           maxLength={MAX_TYPED}
           readOnly={revealed}
-          onChange={(e) => read(e.currentTarget)}
+          // Not onChange: wanakana writes the kana into the field itself, and React then sees no change. The input event comes
+          // after wanakana's own listener, with every key and while an input method is composing.
+          onInput={(e) => read(e.currentTarget)}
           onBlur={(e) => read(e.currentTarget)}
+          onSelect={(e) => place(e.currentTarget)}
+          onClick={(e) => {
+            goToSquare(e.currentTarget, e.clientX, e.clientY)
+            place(e.currentTarget)
+          }}
           data-testid="reading-input"
           aria-labelledby={instructionId}
         />
@@ -495,18 +513,32 @@ export function TypeView({
   )
 }
 
+/** The text of the field is narrower than its squares: a tap on a square puts the cursor there, before or after its character. */
+function goToSquare(el: HTMLInputElement, x: number, y: number) {
+  if (el.selectionStart !== el.selectionEnd) return
+  const chars = [...el.value]
+  const squares = [...(el.parentElement?.querySelectorAll('.typed-squares .sq') ?? [])].map((s) => s.getBoundingClientRect())
+  const hit = squares.findIndex((r) => x >= r.left && x < r.right && y >= r.top && y < r.bottom)
+  const n = hit < 0 || hit >= chars.length ? chars.length : x > (squares[hit].left + squares[hit].right) / 2 ? hit + 1 : hit
+  const at = chars.slice(0, n).join('').length
+  el.setSelectionRange(at, at)
+}
+
 /** What is typed, one square a character, and one more to write in: how long the answer is stays unknown. */
-function TypedSquares({ value, state, closed, children }: { value: string; state?: 'right' | 'wrong'; closed: boolean; children: ReactNode }) {
+function TypedSquares({ value, caret, state, closed, children }: { value: string; caret: number; state?: 'right' | 'wrong'; closed: boolean; children: ReactNode }) {
   const chars = [...value]
+  const at = Math.min([...value.slice(0, caret)].length, chars.length)
+  const cursor = (i: number) => (i === at && !closed ? 'sq-cursor' : '')
   return (
     <span className="typed" data-state={state}>
       <span className="typed-squares" aria-hidden="true" data-testid="typed-squares">
         {chars.map((c, i) => (
-          <span key={i} className="sq">
+          <span key={i} className={`sq ${cursor(i)}`}>
             <span className="sq-ch">{c}</span>
           </span>
         ))}
-        <span className={`sq ${closed ? 'invisible' : 'sq-now'}`} />
+        {/* (A new one after each character, so the cursor starts to blink again when typing stops.) */}
+        <span key={`now${chars.length}`} className={`sq ${closed ? 'invisible' : 'sq-now'} ${cursor(chars.length)}`} />
       </span>
       {children}
     </span>
