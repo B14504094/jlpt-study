@@ -149,7 +149,8 @@ test('typing a reading in romaji converts to kana and is accepted', { tag: '@liv
       continue
     }
     const word = (await question.locator('.sheet .sr-only, .q-text').first().textContent()) ?? ''
-    const item = vocab.find((v) => v.lesson === lesson && v.word === word)
+    // The 〜 of 〜時 stands beside the squares.
+    const item = vocab.find((v) => v.lesson === lesson && v.word.replaceAll('〜', '') === word)
     expect(item, `word on screen: ${word}`).toBeTruthy()
     const input = page.getByTestId('reading-input')
     await input.pressSequentially(toRomaji(item!.reading))
