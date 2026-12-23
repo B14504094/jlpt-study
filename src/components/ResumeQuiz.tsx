@@ -21,7 +21,8 @@ export function UnfinishedQuiz({ run }: { run: QuizRun }) {
         {run.total !== null && <ProgressBar value={run.answered} max={run.total} className="mt-2" />}
       </div>
       <div className="flex gap-2">
-        <Link to={run.path} state={{ resume: true }} className={btn('primary')} data-testid="resume-quiz">
+        {/* Not the main button: that is the next lesson on Home, and Start in the builder. */}
+        <Link to={run.path} state={{ resume: true }} className={btn('secondary')} data-testid="resume-quiz">
           {t(over ? 'quiz.resume.results' : 'quiz.resume.go')}
         </Link>
         <Button

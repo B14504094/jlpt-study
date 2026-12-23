@@ -434,7 +434,7 @@ The user chose direction A, manuscript paper, and asked for it in three parts. U
 | 3.5 checkpoint, mock exam, placement test, exam guide | live | `before-tests` |
 | 3.6 settings, about, first visit | live | `before-settings` |
 | 3.7 empty, loading, error, offline and finished states | live | `before-states` |
-| 4 final check on the live site, and what it turned up | live | `before-final-fixes` |
+| 4 final check on the live site, and what it turned up | live, two small releases | `before-final-fixes`, `before-one-main-button` |
 
 **Decisions made while the user was asleep (2026-12-24)**
 
@@ -454,6 +454,7 @@ The user chose direction A, manuscript paper, and asked for it in three parts. U
 - Every page with nothing to show has a heading, the reason and one main button that says where it leads (回到首頁, 再試一次, 重新載入).
 - The boxes of before the redesign and 37 texts nothing used any more are gone; tests watch for raw colours and unused texts.
 - After a practice with 80 % or more right, and after a passed review step, the main button goes on (完成, 回到學習路線); below that it repeats the practice. Before, it always repeated.
+- An unfinished quiz has an outlined 繼續 on Home and in the quiz builder, where the next lesson and 開始 are the main buttons.
 - Matching tiles and memory cards carry their check in the corner, so a word neither moves nor breaks into single characters when its pair is found.
 - A failed checkpoint or kana test says 這次沒有通過 / "Not passed this time"; 還差一點 was shown even at 2 %.
 - The live smoke suite failed on GitHub after part 2 and after the practice fixes, although both versions work: one test tapped the speaker button, which is not there on a machine without a Japanese voice, and two looked before a page had finished changing. The tests were corrected; nothing was rolled back.

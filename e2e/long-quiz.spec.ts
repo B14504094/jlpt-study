@@ -168,6 +168,12 @@ test('an unfinished quiz can be given up, and starting it over replaces it', asy
   await page.goto('./#/')
   await expect(page.getByTestId('resume-card')).toContainText('繼續測驗')
   await expect(page.getByTestId('resume-progress')).toHaveText('已作答 2 / 10 題')
+  // The next lesson stays the one main button of Home, and Start that of the builder.
+  const main = page.locator('main :is(a, button).bg-act:not([role="radio"]):visible')
+  await expect(main).toHaveText(['開始這一課'])
+  await page.goto('./#/quiz')
+  await expect(page.getByTestId('unfinished-quiz')).toBeVisible()
+  await expect(main).toHaveText(['開始'])
   // Over again: one entry for this quiz, not two.
   await page.goto(url)
   await page.getByTestId('quiz-begin').click()
