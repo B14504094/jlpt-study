@@ -179,6 +179,7 @@ export function Segmented<V extends string>({
   onChange,
   label,
   even = false,
+  fill = false,
 }: {
   value: V
   options: { value: V; label: string; lang?: string }[]
@@ -186,9 +187,11 @@ export function Segmented<V extends string>({
   label: string
   /** Eight choices do not fit beside each other on a phone: two rows of four there, not a full row and a stray one. */
   even?: boolean
+  /** The tabs of a page: on a phone they share the whole width, so five English names stay on one line. */
+  fill?: boolean
 }) {
   return (
-    <div role="radiogroup" aria-label={label} className={`${even ? 'grid w-full grid-cols-4 sm:inline-flex sm:w-auto' : 'inline-flex flex-wrap'} border border-edge bg-sheet`}>
+    <div role="radiogroup" aria-label={label} className={`${even ? 'grid w-full grid-cols-4 sm:inline-flex sm:w-auto' : fill ? 'flex w-full flex-wrap sm:inline-flex sm:w-auto' : 'inline-flex flex-wrap'} border border-edge bg-sheet`}>
       {options.map((o) => (
         <button
           key={o.value}
@@ -197,7 +200,7 @@ export function Segmented<V extends string>({
           aria-checked={o.value === value}
           lang={o.lang}
           onClick={() => onChange(o.value)}
-          className={`min-h-11 min-w-11 ${even ? 'px-1 leading-tight sm:whitespace-nowrap sm:px-3' : 'whitespace-nowrap px-3'} ${
+          className={`min-h-11 min-w-11 ${even ? 'px-1 leading-tight sm:whitespace-nowrap sm:px-3' : fill ? 'flex-auto whitespace-nowrap px-0.5 text-xs min-[380px]:text-[0.9375rem] sm:flex-none sm:px-3 sm:text-base' : 'whitespace-nowrap px-3'} ${
             o.value === value ? 'bg-act font-semibold text-on-act' : 'text-soft hover:bg-wash hover:text-ink'
           }`}
         >

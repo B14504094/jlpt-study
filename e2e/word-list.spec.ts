@@ -210,12 +210,46 @@ for (const s of SETUPS) {
       })
     }
 
+    // On a phone seven columns stood side by side: the words ran down the page, one kana a line, and the last
+    // column was cut off.
+    test('no word is cut in two, and nothing is off the side of the screen', async ({ page }) => {
+      await start(page, s)
+      for (const width of s.width < 640 ? [360, s.width] : [768, s.width])
+        for (const kind of ['vocab', 'kanji', 'grammar'] as const) {
+          await page.setViewportSize({ width, height: s.height })
+          await page.goto(`./#/list/${kind}?level=N5`)
+          await expect(rows(page).first()).toBeVisible()
+          await expect(page.getByTestId('list-table')).toHaveAttribute('data-kind', kind)
+          // Every word, reading and pattern on one line; only the parts of a long row stand on lines of their own.
+          const cut = await page.$$eval('[data-testid="list-row"] td:is([data-col="head"], [data-col="reading"], [data-col="on"], [data-col="kun"]) [lang="ja"]', (els) =>
+            els.flatMap((el) => {
+              const chars: { c: string; top: number }[] = []
+              const walk = document.createTreeWalker(el, NodeFilter.SHOW_TEXT)
+              for (let n = walk.nextNode() as Text | null; n; n = walk.nextNode() as Text | null)
+                for (let i = 0; i < n.length; i++) {
+                  const r = document.createRange()
+                  r.setStart(n, i)
+                  r.setEnd(n, i + 1)
+                  chars.push({ c: n.data[i], top: Math.round(r.getBoundingClientRect().top) })
+                }
+              const words: (typeof chars)[] = [[]]
+              for (const x of chars) if ('、／'.includes(x.c)) words.push([]); else words[words.length - 1].push(x)
+              return words.filter((w) => w.length <= 12 && new Set(w.map((x) => x.top)).size > 1).map((w) => w.map((x) => x.c).join(''))
+            }),
+          )
+          expect(cut, `${kind} at ${width}`).toEqual([])
+          expect(await page.getByTestId('list-table-wrap').evaluate((e) => e.scrollWidth - e.clientWidth), `${kind} at ${width}`).toBeLessThanOrEqual(1)
+          await noSideways(page)
+        }
+    })
+
     test('hides the readings and the meanings for a self-test', async ({ page }) => {
       await start(page, s)
       await page.goto('./#/list/vocab?level=N5')
       await expect(page.getByTestId('list-table')).toBeVisible()
       expect((await column(page, 'reading')).some((x) => x.length > 0)).toBe(true)
 
+      await unfold(page, 'list-filters')
       await page.getByTestId('list-hide-reading').check()
       const readings = await column(page, 'reading')
       expect(readings.length).toBeGreaterThan(50)
@@ -234,6 +268,7 @@ for (const s of SETUPS) {
 
       // Kanji: both readings go; grammar has no reading to hide.
       await page.getByRole('radio', { name: s.lang === 'en' ? 'Kanji' : '漢字' }).click()
+      await unfold(page, 'list-filters')
       await page.getByTestId('list-hide-reading').check()
       expect((await column(page, 'on')).every((x) => x === '')).toBe(true)
       expect((await column(page, 'kun')).every((x) => x === '')).toBe(true)

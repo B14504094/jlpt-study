@@ -4,6 +4,7 @@ import { useNavigate, useParams, useSearchParams } from 'react-router'
 import { availableLevels, loadDocs, parseLevelParam, useLoad, vocabLessonName, type LoadedDocs } from '../data/index.ts'
 import type { Level } from '../data/schema.ts'
 import { useLang, useT, type Key } from '../i18n/index.ts'
+import { JaWords } from '../components/Ja.tsx'
 import {
   COLUMNS,
   DEFAULT_PRINT_COLUMNS,
@@ -33,7 +34,8 @@ import {
   type Status,
 } from '../lib/wordList.ts'
 import { useProgress } from '../store/progress.ts'
-import { Button, Card, PageHeader, Segmented } from '../components/ui.tsx'
+import { DESKTOP, useMinWidth } from '../components/Shell.tsx'
+import { Button, EmptyState, Fold, PageHeader, Segmented } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
 import './wordList.css'
 
@@ -72,11 +74,11 @@ function WordListLoader({ kind }: { kind: ListKind }) {
 }
 
 const selectClass =
-  'h-11 w-full rounded-sm border border-edge bg-sheet px-3 text-base'
+  'h-11 w-full rounded-sm border border-edge bg-sheet px-3 text-base text-ink'
 
 function Field({ label, children }: { label: string; children: ReactNode }) {
   return (
-    <label className="grid gap-1 text-sm font-medium text-ink">
+    <label className="grid gap-1 text-xs text-soft">
       {label}
       {children}
     </label>
@@ -103,6 +105,7 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
   const t = useT()
   const lang = useLang()
   const navigate = useNavigate()
+  const roomy = useMinWidth(DESKTOP)
   const [params, setParams] = useSearchParams()
   const cards = useProgress((s) => s.cards)
   const mistakes = useProgress((s) => s.mistakes)
@@ -184,6 +187,7 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
           </>
         ) : null
       case 'head':
+        if (r.kind === 'grammar') return <JaWords words={r.head.split('／')} sep="／" className="font-medium" />
         return (
           <span lang="ja" className={r.kind === 'kanji' ? 'text-2xl' : 'font-medium'}>
             {r.head}
@@ -192,11 +196,11 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
       case 'reading':
         return <span lang="ja">{r.reading}</span>
       case 'on':
-        return <span lang="ja">{r.on}</span>
+        return <JaWords words={r.on.split('、')} />
       case 'kun':
-        return <span lang="ja">{r.kun}</span>
+        return <JaWords words={r.kun.split('、')} />
       case 'formation':
-        return <span lang="ja">{r.formation}</span>
+        return <JaWords words={r.formation.split('／')} sep="／" />
       case 'meaning':
         return <span lang={lang}>{lang === 'en' ? r.meaning.en : r.meaning.zhHant}</span>
       case 'pos':
@@ -214,7 +218,7 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
 
   const head = (group: string) =>
     cols.map((c) => (
-      <th key={group + c.id} scope="col" data-col={c.id} className={`${vis(c.id)} ${group && c.id === firstOnSheet ? 'list-gap' : ''} px-3 py-2 text-left align-bottom font-semibold`}>
+      <th key={group + c.id} scope="col" role="columnheader" data-col={c.id} className={`${vis(c.id)} ${group && c.id === firstOnSheet ? 'list-gap' : ''} px-3 py-2 text-left align-bottom font-semibold [word-break:keep-all]`}>
         {c.id === 'done' ? (
           <>
             <span aria-hidden="true">✓</span>
@@ -229,8 +233,11 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
     cols.map((c) => (
       <td
         key={group + c.id}
+        role="cell"
         data-col={c.id}
+        data-label={t(columnLabelKey(kind, c.id) as Key)}
         data-blank={c.blank ? 'true' : undefined}
+        data-same={r && c.id === 'reading' && r.kind === 'vocab' && r.reading === r.head ? 'true' : undefined}
         className={`${vis(c.id)} ${group && c.id === firstOnSheet ? 'list-gap' : ''} px-3 py-2 align-top ${c.id === 'meaning' ? 'min-w-40' : ''} ${c.id === 'done' ? 'text-act' : ''}`}
       >
         {r && cell(r, c.id, c.blank)}
@@ -245,9 +252,10 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
   return (
     <div>
       <div className="print:hidden">
-        <p className="-mt-2 mb-3 text-sm text-soft">{t('list.about')}</p>
+        <p className="measure -mt-3 mb-5 text-soft">{t('list.about')}</p>
         <div className="mb-3 overflow-x-auto">
           <Segmented<ListKind>
+            fill
             label={t('list.kind')}
             value={kind}
             onChange={(k) => navigate(`/list/${k}${level === 'all' ? '' : `?level=${level}`}`, { replace: true })}
@@ -255,8 +263,8 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
           />
         </div>
 
-        <Card>
-          <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+        {/* What is asked for most, then the rest in a row that opens (open from the start where there is room). */}
+        <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
             <Field label={t('list.level')}>
               <select value={level} onChange={(e) => setLevel(e.target.value)} data-testid="list-level" className={selectClass}>
                 {levelOptions.map((l) => (
@@ -275,6 +283,24 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
                 ))}
               </select>
             </Field>
+            <div className="col-span-2">
+              <Field label={t('list.search')}>
+                <input
+                  type="search"
+                  value={filter.query}
+                  onChange={(e) => change({ query: e.target.value })}
+                  placeholder={t('list.search.placeholder')}
+                  autoComplete="off"
+                  autoCapitalize="none"
+                  spellCheck={false}
+                  data-testid="list-search"
+                  className={selectClass}
+                />
+              </Field>
+            </div>
+        </div>
+        <Fold title={t('list.more.filters')} open={roomy || filter.from !== undefined || filter.to !== undefined || filter.pos !== POS_FILTERS[0] || filter.group !== GROUP_FILTERS[0]} testid="list-filters">
+          <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
             <Field label={t('list.lessonFrom')}>
               <select
                 value={filter.from ?? ''}
@@ -336,21 +362,6 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
                 ))}
               </select>
             </Field>
-            <div className="col-span-2">
-              <Field label={t('list.search')}>
-                <input
-                  type="search"
-                  value={filter.query}
-                  onChange={(e) => change({ query: e.target.value })}
-                  placeholder={t('list.search.placeholder')}
-                  autoComplete="off"
-                  autoCapitalize="none"
-                  spellCheck={false}
-                  data-testid="list-search"
-                  className={selectClass}
-                />
-              </Field>
-            </div>
           </div>
 
           <fieldset className="mt-3 flex flex-wrap items-center gap-x-6">
@@ -363,7 +374,7 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
             )}
             <Check label={t('list.hideMeaning')} checked={hide.meaning} onChange={(v) => setHide((h) => ({ ...h, meaning: v }))} testid="list-hide-meaning" />
           </fieldset>
-        </Card>
+        </Fold>
 
         {missing.length > 0 && (
           <p role="status" className="mt-3 text-sm text-soft" data-testid="list-missing">
@@ -372,7 +383,7 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
         )}
 
         <div className="mt-3 flex flex-wrap items-center gap-3">
-          <Button onClick={() => setPrintOpen((o) => !o)} aria-expanded={printOpen} data-testid="list-print">
+          <Button variant="secondary" onClick={() => setPrintOpen((o) => !o)} aria-expanded={printOpen} data-testid="list-print">
             {t('list.print')}
           </Button>
           <p className="text-sm text-soft" data-testid="list-count" role="status">
@@ -381,11 +392,11 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
         </div>
 
         {printOpen && (
-          <Card className="mt-3">
+          <div className="page-part">
             <div data-testid="list-print-options" role="group" aria-label={t('list.print.title')}>
-              <h2 className="font-semibold">{t('list.print.title')}</h2>
-              <p className="mt-1 text-sm text-soft">{t('list.print.about')}</p>
-              <h3 className="mt-3 text-sm font-medium text-ink">{t('list.print.columns')}</h3>
+              <h2 className="text-lg font-bold">{t('list.print.title')}</h2>
+              <p className="measure text-soft">{t('list.print.about')}</p>
+              <h3 className="field-label mt-3">{t('list.print.columns')}</h3>
               <div className="grid grid-cols-1 gap-x-4 sm:grid-cols-2">
                 {OPTIONAL_COLUMNS(kind).map((c) => (
                   <Check
@@ -421,7 +432,7 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
                 </Button>
               </div>
             </div>
-          </Card>
+          </div>
         )}
       </div>
 
@@ -438,32 +449,35 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
         </div>
 
         {docs.length === 0 ? null : shown.length === 0 ? (
-          <p className="rounded-sm surface p-6 text-center text-soft" data-testid="list-empty">
-            {t('list.empty')}
-          </p>
+          <EmptyState>
+            <p data-testid="list-empty">{t('list.empty')}</p>
+          </EmptyState>
         ) : (
-          <div className="list-wrap overflow-x-auto rounded-sm surface" data-testid="list-table-wrap">
+          <div className="list-wrap overflow-x-auto border-y border-line" data-testid="list-table-wrap">
+            {/* The roles are written out: on a phone every entry is a short block (wordList.css), and Safari forgets
+                that a table is one when its rows are laid out otherwise. */}
             <table
+              role="table"
               data-testid="list-table"
               data-kind={kind}
               className={`list-table w-full border-collapse text-left ${compactSheet ? 'list-compact' : ''} ${anyBlank ? 'list-test' : ''}`}
             >
-              <thead className="bg-shade text-sm text-ink">
-                <tr>
+              <thead role="rowgroup" className="bg-shade text-sm text-ink">
+                <tr role="row">
                   {head('')}
                   {compactSheet && head('b')}
                 </tr>
               </thead>
-              <tbody>
+              <tbody role="rowgroup">
                 {compactSheet
                   ? pairRows(visible).map(([a, b]) => (
-                      <tr key={a.id} data-testid="list-row" className="border-t border-line">
+                      <tr key={a.id} role="row" data-testid="list-row" className="border-t border-line">
                         {body(a, '')}
                         {body(b, 'b')}
                       </tr>
                     ))
                   : visible.map((r) => (
-                      <tr key={r.id} data-testid="list-row" data-id={r.id} className="border-t border-line">
+                      <tr key={r.id} role="row" data-testid="list-row" data-id={r.id} className="border-t border-line">
                         {body(r, '')}
                       </tr>
                     ))}
@@ -482,6 +496,3 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
     </div>
   )
 }
-
-/** The links that open a list from the Learn page and the level pages. */
-

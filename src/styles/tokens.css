@@ -61,7 +61,12 @@
   --default-transition-duration: 120ms;
 }
 
+/* What the browser draws itself (tick boxes, scroll bars, the list of a drop-down) follows the theme too. */
+:root {
+  color-scheme: light;
+}
 .dark {
+  color-scheme: dark;
   --color-paper: #16181c;
   --color-sheet: #1d2025;
   --color-ink: #f1ede6;

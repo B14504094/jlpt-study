@@ -1,169 +1,117 @@
-import type { ReactNode } from 'react'
 import { Link } from 'react-router'
 import { availableLevels, levelInfo, topicIndex } from '../data/index.ts'
 import { LEVELS, type TopicGroup } from '../data/schema.ts'
-import { useLang, useT } from '../i18n/index.ts'
+import { useT } from '../i18n/index.ts'
 import { doneKey } from '../lib/path.ts'
 import { useProgress } from '../store/progress.ts'
-import { CheckIcon, ChevronRight } from '../components/icons.tsx'
 import { Ja } from '../components/Ja.tsx'
-import { LangText, Loc, Term } from '../components/Loc.tsx'
-import { Card, Chip, PageHeader, btn } from '../components/ui.tsx'
-import { SectionTitle } from './common.tsx'
+import { Loc, Name } from '../components/Loc.tsx'
+import { DoneMark, ListRow, PageHeader, Part } from '../components/ui.tsx'
 import { ListLinks } from './ListLinks.tsx'
 
-function Row({ to, title, sub, right, testid }: { to: string; title: ReactNode; sub?: ReactNode; right?: ReactNode; testid?: string }) {
-  return (
-    <Link
-      to={to}
-      data-testid={testid}
-      className="flex items-center gap-3 rounded-sm surface p-3.5 hover:border-act"
-    >
-      <div className="min-w-0 flex-1">
-        <div className="font-semibold">{title}</div>
-        {sub && <div className="line-clamp-1 text-sm text-soft">{sub}</div>}
-      </div>
-      {right}
-      <ChevronRight className="shrink-0 text-soft" />
-    </Link>
-  )
-}
-
-function DoneMark() {
-  const t = useT()
-  return (
-    <span className="shrink-0 text-act">
-      <CheckIcon />
-      <span className="sr-only">{t('common.done')}</span>
-    </span>
-  )
-}
-
+/** Everything there is to learn: a line for each level, then the topics, the practice and the lists. */
 export function LearnPage() {
   const t = useT()
-  const lang = useLang()
   const done = useProgress((s) => s.done)
   const topicRows = (group: TopicGroup) =>
     topicIndex
       .filter((x) => x.group === group)
       .map((x) => {
+        // Levels with nothing on this topic yet are left out.
         const have = LEVELS.filter((l) => (levelInfo(l).topics[x.id]?.sections ?? 0) > 0)
         const first = have[0]
         const allDone = have.length > 0 && have.every((l) => doneKey.topic(x.id, l) in done)
-        // Levels with nothing on this topic yet are left out, not shown faded.
-        const chips = x.levels
-          .filter((l) => have.includes(l))
-          .map((l) => <Chip key={l}>{l}</Chip>)
+        const levels = x.levels.filter((l) => have.includes(l))
         return (
-          <Row
-            key={x.id}
-            to={first ? `/topic/${x.id}?level=${first}` : `/topic/${x.id}`}
-            testid={`topic-link-${x.id}`}
-            title={
-              <>
-                <Term title={x.title} ja={x.ja} className="ml-1 text-sm font-normal text-soft" />
-              </>
-            }
-            sub={
-              <>
-                <Loc text={x.summary} />
-                {/* On a phone the level chips go under the text, so the title and summary keep the full width. */}
-                <span className="mt-1.5 flex flex-wrap gap-1 sm:hidden">{chips}</span>
-              </>
-            }
-            right={
-              <span className="flex shrink-0 items-center gap-1">
-                {allDone && <DoneMark />}
-                <span className="hidden items-center gap-1 sm:flex">{chips}</span>
-              </span>
-            }
-          />
+          <li key={x.id}>
+            <ListRow
+              to={first ? `/topic/${x.id}?level=${first}` : `/topic/${x.id}`}
+              data-testid={`topic-link-${x.id}`}
+              sub={<Loc text={x.summary} />}
+              right={
+                <>
+                  {allDone && <DoneMark />}
+                  <span className="shrink-0 text-xs text-soft">{levels.join(' ')}</span>
+                </>
+              }
+            >
+              <Name text={x.title} className="font-semibold" />
+            </ListRow>
+          </li>
         )
       })
 
   return (
     <div>
       <PageHeader title={t('learn.title')} />
-      <p className="-mt-2 mb-3 text-sm text-soft">{t('learn.intro')}</p>
 
-      <SectionTitle>{t('learn.path')}</SectionTitle>
-      <div className="grid grid-cols-1 gap-2.5 lg:grid-cols-2 xl:grid-cols-3">
-        {availableLevels
-          .filter((l) => levelInfo(l).path > 0)
-          .map((l) => (
-            <Row key={l} to={`/path/${l}`} testid={`path-${l}`} title={t('path.title', { level: l })} />
-          ))}
-      </div>
-
-      <SectionTitle>{t('learn.quiz')}</SectionTitle>
-      <Row to="/quiz" testid="quiz-link" title={t('learn.quiz')} sub={t('learn.quizAbout')} />
-
-      <SectionTitle>{t('list.section')}</SectionTitle>
-      <Card>
-        <p className="mb-3 text-sm text-soft">{t('list.about')}</p>
-        <ListLinks testid="list-link" />
-      </Card>
-
-      <SectionTitle>{t('learn.foundations')}</SectionTitle>
-      <div className="grid grid-cols-1 gap-2.5 lg:grid-cols-2 xl:grid-cols-3">
-        <Row
-          to="/kana"
-          testid="kana-link"
-          title={
-            <>
-              {t('kana.title')} <Ja text="ひらがな・カタカナ" className="ml-1 text-sm font-normal text-soft" />
-            </>
-          }
-          sub={t('learn.kanaAbout')}
-          right={doneKey.kana() in done ? <DoneMark /> : undefined}
-        />
-        {topicRows('foundations')}
-      </div>
-
-      <SectionTitle>{t('learn.conjugation')}</SectionTitle>
-      <Card>
-        <p className="text-sm text-soft">
-          <LangText lang={lang}>{t('conj.home.body')}</LangText>
-        </p>
-        <div className="mt-3 flex flex-wrap gap-2">
-          <Link to="/conjugation" className={btn('secondary')} data-testid="conjugation-link">
-            {t('conj.home.reference')}
-          </Link>
-          <Link to="/conjugation/drill" className={btn('secondary')}>
-            {t('conj.drill')}
-          </Link>
-        </div>
-      </Card>
-
-      <SectionTitle>{t('learn.core')}</SectionTitle>
-      <div className="grid grid-cols-1 gap-2.5 lg:grid-cols-2 xl:grid-cols-3">{topicRows('core')}</div>
-
-      <SectionTitle>{t('learn.expressions')}</SectionTitle>
-      <div className="grid grid-cols-1 gap-2.5 lg:grid-cols-2 xl:grid-cols-3">{topicRows('expressions')}</div>
-
-      <SectionTitle>{t('learn.exam')}</SectionTitle>
-      <div className="grid grid-cols-1 gap-3">
+      <ul className="level-lines">
         {availableLevels.map((l) => (
-          <Card key={l}>
-            <h3 className="font-semibold">{t('level.title', { level: l })}</h3>
-            <div className="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-4">
-              <Link to={`/level/${l}?tab=reading`} className={btn('secondary')} data-testid={`reading-link-${l}`}>
+          <li key={l}>
+            <b>{l}</b>
+            <nav aria-label={t('level.title', { level: l })}>
+              {levelInfo(l).path > 0 && (
+                <Link to={`/path/${l}`} data-testid={`path-${l}`}>
+                  {t('learn.path')}
+                </Link>
+              )}
+              <Link to={`/level/${l}`} data-testid={`lessons-link-${l}`}>
+                {t('learn.lessons')}
+              </Link>
+              <Link to={`/level/${l}?tab=reading`} data-testid={`reading-link-${l}`}>
                 {t('level.reading')}
               </Link>
-              <Link to={`/level/${l}?tab=listening`} className={btn('secondary')} data-testid={`listening-link-${l}`}>
+              <Link to={`/level/${l}?tab=listening`} data-testid={`listening-link-${l}`}>
                 {t('level.listening')}
               </Link>
-              <Link to={`/guide/${l}`} className={btn('secondary')} data-testid={`guide-link-${l}`}>
+              <Link to={`/guide/${l}`} data-testid={`guide-link-${l}`}>
                 {t('learn.guide')}
               </Link>
-              <Link to={`/mock/${l}`} className={btn('secondary')} data-testid={`mock-link-${l}`}>
+              <Link to={`/mock/${l}`} data-testid={`mock-link-${l}`}>
                 {t('learn.mock')}
               </Link>
-            </div>
-          </Card>
+            </nav>
+          </li>
         ))}
-        <Row to="/guide/N5" title={t('learn.guideAll')} sub={t('learn.guideAllAbout')} />
-      </div>
+      </ul>
+
+      <Part title={t('learn.foundations')}>
+        <ul className="rows">
+          <li>
+            <ListRow to="/kana" data-testid="kana-link" sub={t('learn.kanaAbout')} right={doneKey.kana() in done ? <DoneMark /> : undefined}>
+              <span className="font-semibold">{t('kana.title')}</span> <Ja text="ひらがな・カタカナ" className="ml-1 text-soft" />
+            </ListRow>
+          </li>
+          {topicRows('foundations')}
+          <li>
+            <ListRow to="/conjugation" data-testid="conjugation-link" sub={t('learn.conjAbout')}>
+              <span className="font-semibold">{t('conj.title')}</span>
+            </ListRow>
+          </li>
+        </ul>
+      </Part>
+      <Part title={t('learn.core')}>
+        <ul className="rows">{topicRows('core')}</ul>
+      </Part>
+      <Part title={t('learn.expressions')}>
+        <ul className="rows">{topicRows('expressions')}</ul>
+      </Part>
+
+      <Part title={t('learn.tools')}>
+        <ul className="rows">
+          <li>
+            <ListRow to="/quiz" data-testid="quiz-link" sub={t('learn.quizAbout')}>
+              <span className="font-semibold">{t('learn.quiz')}</span>
+            </ListRow>
+          </li>
+          <li>
+            <ListRow to="/conjugation/drill" sub={t('learn.drillAbout')}>
+              <span className="font-semibold">{t('conj.drill')}</span>
+            </ListRow>
+          </li>
+          <ListLinks testid="list-link" />
+        </ul>
+      </Part>
     </div>
   )
 }

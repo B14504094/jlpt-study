@@ -4,6 +4,7 @@ import { mulberry32, shuffle } from '../lib/rng.ts'
 import { BOX, judgeStroke, strokeStart, type Pt, type StrokeVerdict } from '../lib/strokes.ts'
 import type { MemoryQuestion, PartsQuestion, WriteQuestion } from '../lib/types.ts'
 import { ResultMark } from './answers.tsx'
+import { JaWords } from './Ja.tsx'
 import { Loc, TxtView } from './Loc.tsx'
 import { Instruction, onControl, type GameProps } from './questions.tsx'
 import { Under } from './Stage.tsx'
@@ -130,9 +131,7 @@ export function WriteView({ q, revealed, onDone }: { q: WriteQuestion; revealed:
         {q.meaning ? (
           <>
             <Loc text={q.meaning} className="text-title font-semibold" />
-            <span lang="ja" className="text-soft">
-              {q.readings.slice(0, 4).join('、')}
-            </span>
+            <JaWords words={q.readings.slice(0, 4)} className="text-soft" />
           </>
         ) : (
           <span className="text-title font-semibold">{q.readings[0]}</span>
@@ -244,9 +243,7 @@ export function PartsView({
       <Instruction>{t('q.parts')}</Instruction>
       <div className="mb-5 flex flex-wrap items-baseline gap-x-4" data-testid="parts-prompt">
         <Loc text={q.meaning} className="text-title font-semibold" />
-        <span lang="ja" className="text-soft">
-          {q.readings.slice(0, 4).join('、')}
-        </span>
+        <JaWords words={q.readings.slice(0, 4)} className="text-soft" />
       </div>
       <div className="grid max-w-xl grid-cols-3 gap-2" data-testid="parts-tiles" data-answer={revealed ? q.answer.join(',') : undefined}>
         {q.tiles.map((tile, i) => {

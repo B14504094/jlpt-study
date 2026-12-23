@@ -41,6 +41,7 @@ import { useQuizRuns } from '../store/quizRuns.ts'
 import { useQuizzes, type QuizPreset, type RecentQuiz } from '../store/quizzes.ts'
 import { useSettings } from '../store/settings.ts'
 import { CheckIcon } from '../components/icons.tsx'
+import { JaWords } from '../components/Ja.tsx'
 import { Name } from '../components/Loc.tsx'
 import { UnfinishedQuiz } from '../components/ResumeQuiz.tsx'
 import { Button, Fold, Menu, PageHeader, Segmented, btn } from '../components/ui.tsx'
@@ -169,7 +170,7 @@ const LESSON_WORDS = 3
 const LESSON_KANJI = 8
 
 /** What a lesson is about: the name it has, else its first words or its kanji. */
-function lessonNames(o: LevelOutline): (key: string) => { ja: string } | { name: LevelOutline['grammarLessons'][number]['title'] } | undefined {
+function lessonNames(o: LevelOutline): (key: string) => { ja: string } | { words: string[] } | { name: LevelOutline['grammarLessons'][number]['title'] } | undefined {
   const words = new Map<number, string[]>()
   const kanji = new Map<number, string[]>()
   const push = (m: Map<number, string[]>, lesson: number, text: string, max: number) => {
@@ -185,7 +186,7 @@ function lessonNames(o: LevelOutline): (key: string) => { ja: string } | { name:
       const lesson = o.grammarLessons.find((l) => l.lesson === n)
       return lesson && { name: lesson.title }
     }
-    if (s?.kind === 'vocab') return { ja: (words.get(n) ?? []).join('、') }
+    if (s?.kind === 'vocab') return { words: words.get(n) ?? [] }
     if (s?.kind === 'kanji') return { ja: (kanji.get(n) ?? []).join(' ') }
     return undefined
   }
@@ -355,7 +356,7 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
     const name = numbered ? nameOf(it.key) : undefined
     return row(
       it.key,
-      !numbered ? label : name && 'ja' in name ? <span lang="ja">{name.ja}</span> : name ? <Name text={name.name} /> : t('common.lesson', { n: label }),
+      !numbered ? label : name && 'words' in name ? <JaWords words={name.words} /> : name && 'ja' in name ? <span lang="ja">{name.ja}</span> : name ? <Name text={name.name} /> : t('common.lesson', { n: label }),
       numbered ? label : undefined,
       status.finished.has(it.key) ? (
         <span className="pick-note">

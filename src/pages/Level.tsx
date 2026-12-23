@@ -4,6 +4,7 @@ import { hasContent, levelInfo, parseLevelParam, topicsAt, useOutline, vocabLess
 import { LEVELS, type Level } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { useProgress } from '../store/progress.ts'
+import { JaWords } from '../components/Ja.tsx'
 import { Name } from '../components/Loc.tsx'
 import { Button, DoneMark, EmptyState, ListRow, PageHeader, Part, Segmented, btn } from '../components/ui.tsx'
 import { doneKey } from '../lib/path.ts'
@@ -143,6 +144,7 @@ function LevelBody({ data }: { data: LevelOutline }) {
 
       <div ref={tabBar} className="-mx-4 mb-3 mt-5 overflow-x-auto px-4">
         <Segmented<Tab>
+          fill
           label={t('level.title', { level })}
           value={tab}
           onChange={(v) => setParams(v === 'vocab' ? {} : { tab: v }, { replace: true })}
@@ -180,12 +182,7 @@ function LevelBody({ data }: { data: LevelOutline }) {
               `/level/${level}/vocab/${n}`,
               n,
               vocabLabel.short(level, n),
-              <span lang="ja">
-                {items
-                  .slice(0, 5)
-                  .map((v) => v.word)
-                  .join('、')}
-              </span>,
+              <JaWords words={items.slice(0, 5).map((v) => v.word)} />,
               items.map((v) => v.id),
             ),
           )}
@@ -200,7 +197,7 @@ function LevelBody({ data }: { data: LevelOutline }) {
               <>
                 {l.lesson}. <Name text={l.title} />
               </>,
-              <span lang="ja">{points.map((p) => p.pattern).join('、')}</span>,
+              <JaWords words={points.map((p) => p.pattern)} />,
               points.map((p) => p.id),
             )
           })}

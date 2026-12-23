@@ -237,3 +237,20 @@ export function Ja({ text, mark, furigana, tappable = true, className = '', bloc
     </Tag>
   )
 }
+
+/** A longer one (a pattern with its other form) may have to break on a small phone. */
+const WHOLE = 12
+
+/** Words in a row (先生、学校、…) or the forms of a pattern (〜は／〜が): a line ends between two of them, never inside one. */
+export function JaWords({ words, sep = '、', className = '' }: { words: readonly string[]; sep?: string; className?: string }) {
+  return (
+    <span lang="ja" className={className}>
+      {words.map((w, i) => (
+        <span key={i} className={w.length <= WHOLE ? 'whitespace-nowrap' : 'phrased'}>
+          {w}
+          {i < words.length - 1 && sep}
+        </span>
+      ))}
+    </span>
+  )
+}

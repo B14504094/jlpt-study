@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
+import { unfold } from './builder.ts'
 import { openStages } from './path.ts'
 import { answerHandsOn } from './handsOn.ts'
 import zh from '../src/i18n/zh-Hant.json' with { type: 'json' }
@@ -163,6 +164,7 @@ test('a kanji with another meaning says so, and a word that misleads carries its
 test('the kanji list finds a kanji under each way it differs from Chinese', async ({ page }) => {
   await asReader(page, 'chinese')
   await page.goto('./#/list/kanji?level=N4')
+  await unfold(page, 'list-filters')
   const sheet = page.getByTestId('list-sheet')
   const count = (tag: string) => kanjiN4.kanji.filter((k) => (k.tags as string[]).includes(tag)).length
   for (const [value, n, has, not] of [

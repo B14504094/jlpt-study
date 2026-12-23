@@ -18,6 +18,81 @@
   display: none;
 }
 
+/* On the screen: a Japanese word is never cut in two, whatever the width of its column. */
+@media screen {
+  .list-table:not([data-kind='grammar']) td:is([data-col='head'], [data-col='reading']) {
+    white-space: nowrap;
+  }
+  .list-table[data-kind='grammar'] td[data-col='head'] {
+    min-width: 13rem;
+  }
+}
+
+/* On a phone or a tablet the columns do not fit beside each other: every entry is a short block of its own, the word
+   and its reading, the meaning, then the rest in small type. */
+@media screen and (max-width: 1023px) {
+  .list-table,
+  .list-table tbody {
+    display: block;
+  }
+  .list-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .list-table tr {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    column-gap: 0.75rem;
+    padding-block: 0.625rem;
+  }
+  .list-table td:not(.hidden) {
+    display: block;
+    order: 4;
+    min-width: 0;
+    padding: 0;
+    color: var(--color-soft);
+    font-size: 0.875rem;
+  }
+  /* An empty cell, the reading of a word that is written in kana, and the verb group, which the part of speech
+     names already. */
+  .list-table td:is(:empty, [data-same], [data-col='class']) {
+    display: none;
+  }
+  .list-table td[data-col='head'] {
+    order: 1;
+    min-width: 0;
+    color: var(--color-ink);
+    font-size: 1.25rem;
+  }
+  .list-table td:is([data-col='reading'], [data-col='on'], [data-col='kun']) {
+    order: 1;
+    font-size: 1rem;
+  }
+  .list-table td[data-col='done'] {
+    order: 2;
+    margin-left: auto;
+    color: var(--color-act);
+  }
+  .list-table td:is([data-col='meaning'], [data-col='formation']) {
+    order: 3;
+    flex: 0 0 100%;
+    font-size: 1rem;
+  }
+  .list-table td[data-col='meaning'] {
+    color: var(--color-ink);
+  }
+  /* Without the heading of its column, a bare number says nothing. */
+  .list-table td:is([data-col='on'], [data-col='kun'], [data-col='strokes'], [data-col='lesson'])::before {
+    content: attr(data-label) ' ';
+    color: var(--color-soft);
+    font-size: 0.875rem;
+  }
+}
+
 @media print {
   html.list-printing,
   html.list-printing body {
@@ -114,6 +189,11 @@
   .list-table th,
   .list-table td {
     min-width: 0 !important;
+  }
+
+  /* The compact sheet has narrow columns: there a longer reading may break. */
+  .list-compact [lang='ja'] span {
+    white-space: normal;
   }
 
   /* The headword stays on one line, whatever the column width. */

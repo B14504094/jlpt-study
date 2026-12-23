@@ -8,8 +8,8 @@ import { ChevronRight, CrossIcon, SearchIcon } from '../components/icons.tsx'
 import { GrammarRow, VocabCard } from '../components/items.tsx'
 import { Loc, Name } from '../components/Loc.tsx'
 import { KanjiRow } from '../components/study.tsx'
-import { Chip, PageHeader } from '../components/ui.tsx'
-import { Loaded, SectionTitle } from './common.tsx'
+import { Chip, EmptyState, PageHeader, Part } from '../components/ui.tsx'
+import { Loaded } from './common.tsx'
 import { topicTitle } from './Topic.tsx'
 
 const LIMIT = 50
@@ -67,7 +67,7 @@ export function SearchPage() {
           )}
         </Loaded>
       ) : (
-        <p className="mt-4 text-sm text-soft">{t('search.hint')}</p>
+        <p className="measure mt-4 text-soft">{t('search.hint')}</p>
       )}
     </div>
   )
@@ -114,20 +114,24 @@ function Results({ index, query }: { index: SearchIndex; query: string }) {
   const result = useMemo(() => search(index, deferred, LIMIT), [index, deferred])
   const details = useDetails(result)
 
-  if (!deferred.trim()) return <p className="mt-4 text-sm text-soft">{t('search.hint')}</p>
+  if (!deferred.trim()) return <p className="measure mt-4 text-soft">{t('search.hint')}</p>
   if (!result.vocab.length && !result.grammar.length && !result.kanji.length && !result.topics.length) {
     return (
-      <p className="mt-6 text-center text-soft [overflow-wrap:anywhere]" data-testid="search-none">
-        {t('search.none', { q: deferred.trim() })}
-      </p>
+      <div className="mt-6">
+        <EmptyState>
+          <p className="[overflow-wrap:anywhere]" data-testid="search-none">
+            {t('search.none', { q: deferred.trim() })}
+          </p>
+          <p>{t('search.hint')}</p>
+        </EmptyState>
+      </div>
     )
   }
   const section = (title: string, docs: SearchDoc[], testid: string, row: (d: SearchDoc) => ReactNode) =>
     docs.length > 0 && (
-      <section data-testid={testid}>
-        <SectionTitle>{title}</SectionTitle>
-        <div className="grid gap-2.5">{docs.map((d) => <div key={d.id}>{row(d)}</div>)}</div>
-      </section>
+      <Part title={title} data-testid={testid}>
+        <div className="item-rows">{docs.map((d) => <div key={d.id}>{row(d)}</div>)}</div>
+      </Part>
     )
   const kanji = section(t('search.kanji'), result.kanji, 'search-kanji', (d) => {
     const k = details.kanji.get(d.id)
@@ -163,7 +167,7 @@ function IndexRow({ doc, to }: { doc: SearchDoc; to: string }) {
     <Link
       to={to}
       data-testid="search-index-row"
-      className="flex items-center gap-3 rounded-sm surface p-4 hover:border-act"
+      className="item-row"
     >
       <div className="min-w-0 flex-1">
         <div lang="ja" className="text-xl font-semibold">
@@ -190,7 +194,7 @@ function TopicRow({ doc }: { doc: SearchDoc }) {
     <Link
       to={`/topic/${topic}?level=${doc.level}${sectionId ? `#${sectionId}` : ''}`}
       data-testid="search-topic-row"
-      className="flex items-center gap-3 rounded-sm surface p-4 hover:border-act"
+      className="item-row"
     >
       <div className="min-w-0 flex-1">
         {sectionId && page && <Name text={page.title} block className="text-xs font-semibold text-soft" />}

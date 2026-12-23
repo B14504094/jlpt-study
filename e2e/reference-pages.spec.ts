@@ -74,3 +74,56 @@ test('the level page leads to its lessons, with the study path in two rows and n
   const lesson = (await page.locator('[data-testid^="lesson-"]').first().boundingBox())!
   expect(lesson.y + 36).toBeLessThan(664 - 56)
 })
+
+test('the first words of a lesson are never cut in two', async ({ page }) => {
+  for (const width of [360, 390]) {
+    await page.setViewportSize({ width, height: 664 })
+    for (const tab of ['', '?tab=grammar']) {
+      await open(page, `./#/level/N5${tab}`)
+      const lists = page.locator('main .rows a > span > span:last-child > [lang="ja"]')
+      await expect(lists.first()).toBeVisible()
+      const cut = await lists.evaluateAll((els) =>
+        els.flatMap((el) => {
+          // The line of every character, then of every word.
+          const chars: { c: string; top: number }[] = []
+          const walk = document.createTreeWalker(el, NodeFilter.SHOW_TEXT)
+          for (let n = walk.nextNode() as Text | null; n; n = walk.nextNode() as Text | null)
+            for (let i = 0; i < n.length; i++) {
+              const r = document.createRange()
+              r.setStart(n, i)
+              r.setEnd(n, i + 1)
+              chars.push({ c: n.data[i], top: Math.round(r.getBoundingClientRect().top) })
+            }
+          const words: (typeof chars)[] = [[]]
+          for (const x of chars) if (x.c === '、') words.push([]); else words[words.length - 1].push(x)
+          return words.filter((w) => w.length <= 12 && new Set(w.map((x) => x.top)).size > 1).map((w) => w.map((x) => x.c).join(''))
+        }),
+      )
+      expect(cut, `${width} ${tab}`).toEqual([])
+    }
+  }
+})
+
+test('the five tabs of a level stay on one line on a small phone', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 640 })
+  await open(page, './#/level/N5')
+  const tabs = page.getByRole('radiogroup').getByRole('radio')
+  await expect(tabs).toHaveCount(5)
+  const boxes = await tabs.evaluateAll((els) => els.map((e) => ({ top: Math.round(e.getBoundingClientRect().top), right: e.getBoundingClientRect().right, height: e.getBoundingClientRect().height, cut: e.scrollWidth > e.clientWidth })))
+  expect(new Set(boxes.map((b) => b.top)).size).toBe(1)
+  for (const b of boxes) {
+    expect(b.right).toBeLessThanOrEqual(360)
+    expect(b.height).toBeGreaterThanOrEqual(44)
+    expect(b.cut).toBe(false)
+  }
+})
+
+// Empty tick boxes, scroll bars and the list of a drop-down stayed white in the dark theme.
+test('what the browser draws itself follows the theme', async ({ page }) => {
+  await page.emulateMedia({ colorScheme: 'light' })
+  await open(page, './#/list/vocab')
+  await expect(page.locator('html')).toHaveCSS('color-scheme', 'light')
+  await page.emulateMedia({ colorScheme: 'dark' })
+  await expect(page.locator('html')).toHaveClass(/dark/)
+  await expect(page.locator('html')).toHaveCSS('color-scheme', 'dark')
+})

@@ -18,12 +18,12 @@ import { useJapaneseVoice } from '../lib/speech.ts'
 import type { Question } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
 import { ConjItemRow } from '../components/conj.tsx'
-import { CrossIcon } from '../components/icons.tsx'
+import { ChevronRight } from '../components/icons.tsx'
 import { GrammarRow, VocabCard } from '../components/items.tsx'
 import { Session } from '../components/Session.tsx'
 import { KanjiRow, QuizRow } from '../components/study.tsx'
 import { Name } from '../components/Loc.tsx'
-import { Button, Card, EmptyState, PageHeader, btn } from '../components/ui.tsx'
+import { Button, EmptyState, PageHeader, btn } from '../components/ui.tsx'
 import { Loaded, lookupOf } from './common.tsx'
 import { topicTitle } from './Topic.tsx'
 import { quizRefs } from '../lib/topicDrill.ts'
@@ -44,6 +44,7 @@ export function MistakesPage() {
 
 /** A row for any reviewable item: word, grammar point, conjugation, kanji or topic question. */
 export function ItemRow({ id, all }: { id: string; all: AllData }): ReactNode {
+  const t = useT()
   if (id.includes('#')) return <ConjItemRow id={id} vocab={all.vocab} />
   const v = all.vocab.get(id)
   if (v) return <VocabCard item={v} />
@@ -61,7 +62,9 @@ export function ItemRow({ id, all }: { id: string; all: AllData }): ReactNode {
         to={`/topic/${q.topic}?level=${q.level}#${ref.section.id}`}
         title={
           <>
-            <Name text={topicTitle(q.topic).title} /> · {q.level}
+            <Name text={topicTitle(q.topic).title} />
+            {t('quiz.sep')}
+            {q.level}
           </>
         }
       />
@@ -74,12 +77,13 @@ function NumberRow({ id }: { id: `num:${string}` }) {
   const t = useT()
   const kind = id.slice(4)
   return (
-    <Card className="flex items-center justify-between gap-3 py-3">
-      <span className="font-semibold">{t('quiz.type.numbers')}</span>
-      <Link to="/topic/numbers" className="text-sm text-act underline">
-        {t(kind === 'number' ? 'q.number' : (`q.number.${kind}` as Key))}
-      </Link>
-    </Card>
+    <Link to="/topic/numbers" className="item-row">
+      <span className="min-w-0 flex-1">
+        <span className="block font-semibold">{t('quiz.type.numbers')}</span>
+        <span className="block text-soft">{t(kind === 'number' ? 'q.number' : (`q.number.${kind}` as Key))}</span>
+      </span>
+      <ChevronRight className="shrink-0 text-soft" />
+    </Link>
   )
 }
 
@@ -94,7 +98,13 @@ function MistakesList({ all }: { all: AllData }) {
 
   if (ids.length === 0) {
     return (
-      <EmptyState>
+      <EmptyState
+        action={
+          <Link to="/" className={btn('secondary')}>
+            {t('nav.home')}
+          </Link>
+        }
+      >
         <p data-testid="mistakes-none">{t('mistakes.none')}</p>
       </EmptyState>
     )
@@ -104,7 +114,9 @@ function MistakesList({ all }: { all: AllData }) {
       <p className="measure text-soft">{t('mistakes.intro')}</p>
       <div className="actions mb-8">
         <Link to="/mistakes/practice" className={btn('primary')} data-testid="mistakes-practice">
-          {t('mistakes.practice')} · {ids.length}
+          {t('mistakes.practice')}
+          {t('quiz.sep')}
+          {ids.length}
         </Link>
         <Button
           variant="ghost"
@@ -115,21 +127,19 @@ function MistakesList({ all }: { all: AllData }) {
           {t('mistakes.clear')}
         </Button>
       </div>
-      <div className="grid gap-2.5" data-testid="mistakes-list">
-        {ids.map((id) => {
-          return (
-            <div key={id}>
-              <div className="flex items-center justify-between px-1 text-xs text-soft">
-                <span>{t('mistakes.count', { n: mistakes[id].n })}</span>
-                <button type="button" onClick={() => remove(id)} className="-mr-2 inline-flex min-h-11 items-center gap-1 px-2 font-semibold hover:text-ink">
-                  <CrossIcon /> {t('mistakes.remove')}
-                </button>
-              </div>
-              <ItemRow id={id} all={all} />
-            </div>
-          )
-        })}
-      </div>
+      <ul className="border-t border-line" data-testid="mistakes-list">
+        {ids.map((id) => (
+          <li key={id} className="mistake">
+            <ItemRow id={id} all={all} />
+            <p>
+              <span>{t('mistakes.count', { n: mistakes[id].n })}</span>
+              <button type="button" onClick={() => remove(id)}>
+                {t('mistakes.remove')}
+              </button>
+            </p>
+          </li>
+        ))}
+      </ul>
     </div>
   )
 }
