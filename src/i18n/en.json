@@ -279,7 +279,6 @@
   "checkpoint.introConj": "The conjugation section is not a JLPT question type: it is scored on its own, and you need {pass}% in both parts to pass.",
   "checkpoint.result.jlpt": "JLPT sections",
   "checkpoint.result.needBoth": "You need {pass}% in both the JLPT sections and the conjugation section to pass.",
-  "checkpoint.result.conjAbout": "Not a JLPT question type: scored on its own, and it needs {pass}% too.",
   "checkpoint.timer": "Use a timer ({n} minutes)",
   "checkpoint.start": "Start the test",
   "checkpoint.best": "Best score: {n}%",
@@ -293,7 +292,6 @@
   "checkpoint.quitConfirm": "Leave the test? Your answers will be lost.",
   "checkpoint.result.pass": "You passed!",
   "checkpoint.result.fail": "Not passed this time",
-  "checkpoint.result.score": "{correct} / {total} correct ({pct}%)",
   "checkpoint.result.need": "You need {pass}% to pass.",
   "checkpoint.result.unlocked": "{level} is now unlocked.",
   "checkpoint.result.badge": "Badge earned: {name}",
@@ -419,6 +417,7 @@
   "placement.result.recommend": "Recommended starting level: {level}",
   "placement.result.cleared": "You passed every level in the test. Start from the highest level available — {level} is unlocked for you.",
   "placement.result.apply": "Unlock {level} and start there",
+  "placement.result.start": "Start with {level}",
   "placement.result.row": "{correct} / {total}",
   "placement.unavailable": "The placement test needs at least one published level.",
 

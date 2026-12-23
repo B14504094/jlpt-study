@@ -431,7 +431,7 @@ The user chose direction A, manuscript paper, and asked for it in three parts. U
 | 3.2 topic, kana, conjugation, kanji | live | `before-reference` |
 | 3.3 reading, listening, and the page of a level | live | `before-reading` |
 | 3.4 review, mistakes, search, learn, word lists | live | `before-lists` |
-| 3.5 checkpoint and mock exam | in work | |
+| 3.5 checkpoint, mock exam, placement test, exam guide | live | `before-tests` |
 | 3.6 settings, about, first visit | in work | |
 | 3.7 empty, loading, error, offline and finished states | in work | |
 
@@ -446,5 +446,7 @@ The user chose direction A, manuscript paper, and asked for it in three parts. U
 - Word lists: on phones and tablets every entry is a short block (word and reading, meaning, the rest in small type) instead of a table of seven squeezed columns; from 1024 px on it is a table as before, and the printed sheet is unchanged. The closed row is called 更多篩選與自我測驗, since the self-test switches are in it.
 - The dark theme now also tells the browser it is dark (`color-scheme`), so tick boxes, scroll bars and drop-down lists are dark too.
 - Lists of words (the first words of a lesson, readings) end a line only between two words (`JaWords`).
+- Checkpoint and mock exam: Start stands in the same bar at the bottom as in the quiz builder, so it is in sight on a phone; the question types are plain text instead of rows of small boxes; the percentage and the 70 % rule are each said once.
+- The placement test says 從 N5 開始 when it recommends N5 (there is nothing to unlock).
 - A failed checkpoint or kana test says 這次沒有通過 / "Not passed this time"; 還差一點 was shown even at 2 %.
 - The live smoke suite failed on GitHub after part 2 and after the practice fixes, although both versions work: one test tapped the speaker button, which is not there on a machine without a Japanese voice, and two looked before a page had finished changing. The tests were corrected; nothing was rolled back.

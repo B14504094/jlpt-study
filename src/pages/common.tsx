@@ -77,7 +77,7 @@ export function NotFound() {
         </Link>
       }
     >
-      <p>{t('common.notFound')}</p>
+      <h1 className="text-title font-bold text-ink">{t('common.notFound')}</h1>
     </EmptyState>
   )
 }

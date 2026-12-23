@@ -84,7 +84,8 @@ function PlacementBody({ all }: { all: AllData }) {
                 navigate(`/level/${from}`)
               }}
             >
-              {t('placement.result.apply', { level: from })}
+              {/* N5 is always open: there is nothing to unlock. */}
+              {t(from === 'N5' ? 'placement.result.start' : 'placement.result.apply', { level: from })}
             </Button>
             <Button variant="secondary" onClick={start} disabled={busy}>
               {t('checkpoint.result.retake')}

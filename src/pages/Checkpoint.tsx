@@ -26,8 +26,8 @@ import { Ja, THE_BLANK } from '../components/Ja.tsx'
 import { BuildView, McView, OrderView, SpotFix, SpotView, builtSentence } from '../components/questions.tsx'
 import { Test, type Answers } from '../components/Test.tsx'
 import { Pager } from '../components/Pager.tsx'
-import { Button, Chip, EmptyState, PageHeader, ProgressBar, Result, Toggle, btn } from '../components/ui.tsx'
-import { Loaded, NotFound, SectionTitle, useStart } from './common.tsx'
+import { Button, Chip, EmptyState, PageHeader, Part, ProgressBar, Result, Toggle, btn } from '../components/ui.tsx'
+import { Loaded, NotFound, useStart } from './common.tsx'
 import { StepNav } from './StepNav.tsx'
 
 export function CheckpointPage() {
@@ -239,10 +239,10 @@ function CheckpointBody({ data }: { data: LevelData }) {
           {next ? t('checkpoint.intro', { level, pass: PASS_MARK, next }) : t('checkpoint.introFinal', { pass: PASS_MARK })}
         </p>
         <h2 className="mt-6 font-semibold">{t('checkpoint.sections')}</h2>
-        <ul className="mt-2 flex flex-wrap gap-1.5" data-testid="checkpoint-sections">
+        <ul className="run-in mt-1" data-testid="checkpoint-sections">
           {listed.map((id) => (
             <li key={id} data-section={id}>
-              <Chip className={id === 'conjugation' ? 'ring-1 ring-inset ring-edge' : undefined}>{t(`section.${id}`)}</Chip>
+              {t(`section.${id}`)}
             </li>
           ))}
         </ul>
@@ -251,8 +251,7 @@ function CheckpointBody({ data }: { data: LevelData }) {
             {t('checkpoint.introConj', { pass: PASS_MARK })}
           </p>
         )}
-        <p className="mt-3 text-sm text-soft">{t('checkpoint.questions', { n: approx })}</p>
-        <label className="mt-4 flex items-center justify-between gap-3 border-y border-line py-2">
+        <label className="mt-4 flex items-center justify-between gap-3 border-t border-line py-2">
           <span>{t('checkpoint.timer', { n: CHECKPOINT_MINUTES })}</span>
           <Toggle checked={timer} onChange={(v) => setSettings({ timer: v })} label={t('checkpoint.timer', { n: CHECKPOINT_MINUTES })} />
         </label>
@@ -264,12 +263,13 @@ function CheckpointBody({ data }: { data: LevelData }) {
             )}
           </p>
         )}
-        <div className="actions">
+        {error}
+        <div className="start-bar">
+          <p>{t('checkpoint.questions', { n: approx })}</p>
           <Button onClick={start} disabled={busy} data-testid="checkpoint-start">
             {t('checkpoint.start')}
           </Button>
         </div>
-        {error}
       </div>
       <StepNav level={level} step="checkpoint" />
     </>
@@ -312,8 +312,8 @@ function ResultView({
         valueProps={{ 'data-testid': 'checkpoint-percent' }}
         note={
           <>
-            {conj && `${t('checkpoint.result.jlpt')} `}
-            {t('checkpoint.result.score', { correct: result.correct, total: result.total, pct: result.percent })}
+            {conj && `${t('checkpoint.result.jlpt')}${t('quiz.sep')}`}
+            {t('practice.summary.score', { correct: result.correct, total: result.total })}
           </>
         }
         actions={
@@ -348,8 +348,7 @@ function ResultView({
           <div className="mt-4 max-w-md border-l-2 border-line pl-4" data-testid="checkpoint-conj" data-passed={conj.percent >= PASS_MARK}>
             <p className="text-sm font-semibold">{t('section.conjugation')}</p>
             <p className="mt-0.5 text-2xl font-bold tabular-nums">{conj.percent}%</p>
-            <p className="text-sm text-soft">{t('checkpoint.result.score', { correct: conj.correct, total: conj.total, pct: conj.percent })}</p>
-            <p className="mt-1 text-xs text-soft">{t('checkpoint.result.conjAbout', { pass: PASS_MARK })}</p>
+            <p className="text-sm text-soft">{t('practice.summary.score', { correct: conj.correct, total: conj.total })}</p>
           </div>
         )}
         {!result.passed && (
@@ -365,7 +364,7 @@ function ResultView({
         )}
       </Result>
 
-      <SectionTitle>{t('checkpoint.result.sections')}</SectionTitle>
+      <Part title={t('checkpoint.result.sections')}>
       <div className="grid gap-3" data-testid="checkpoint-section-scores">
         {result.sections.map((s) => (
           <div key={s.id} data-section={s.id}>
@@ -379,8 +378,9 @@ function ResultView({
           </div>
         ))}
       </div>
+      </Part>
 
-      <SectionTitle>{t('checkpoint.result.weak')}</SectionTitle>
+      <Part title={t('checkpoint.result.weak')}>
       {weak.length === 0 ? (
         <p className="text-soft">{t('checkpoint.result.weakNone')}</p>
       ) : (
@@ -402,7 +402,7 @@ function ResultView({
               t('checkpoint.result.addMistakes')
             )}
           </Button>
-          <div className="grid gap-2.5">
+          <div className="item-rows">
             {(allWeak ? weak : weak.slice(0, WEAK_SHOWN)).map((id) => {
               if (id.includes('#')) return <ConjItemRow key={id} id={id} vocab={data.vocabById} />
               const v = data.vocabById.get(id)
@@ -417,6 +417,7 @@ function ResultView({
           )}
         </>
       )}
+      </Part>
 
       <AnswerReview questions={questions} answers={answers} />
       <StepNav level={level} step="checkpoint" />

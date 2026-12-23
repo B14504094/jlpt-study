@@ -521,6 +521,18 @@
     margin-top: 1.5rem;
   }
 
+  /* Short names one after the other, as in a sentence: a line ends between two of them. */
+  .run-in > li {
+    display: inline-block;
+    margin-right: 0.35em;
+  }
+  .run-in > li:not(:last-child)::after {
+    content: '\a0·';
+  }
+  .run-in:lang(zh-Hant) > li:not(:last-child)::after {
+    content: '\a0‧';
+  }
+
   /* ---------- rows of words, points and kanji ---------- */
   .line-rows > li {
     display: flex;
@@ -1044,7 +1056,8 @@
     border-bottom: 0;
   }
 
-  /* What will be asked and the button that starts it: at the bottom of the screen, above the phone's menu. */
+  /* What will be asked and the button that starts it (own quiz, checkpoint, mock exam): at the bottom of the screen,
+     above the phone's menu. */
   .start-bar {
     position: sticky;
     bottom: calc(3.5rem + env(safe-area-inset-bottom));

@@ -16,9 +16,9 @@ import { useProgress } from '../store/progress.ts'
 import { CheckIcon } from '../components/icons.tsx'
 import { LangText } from '../components/Loc.tsx'
 import { Test, type Answers } from '../components/Test.tsx'
-import { Button, Card, Chip, PageHeader, ProgressBar, Result, btn } from '../components/ui.tsx'
+import { Button, Chip, EmptyState, PageHeader, Part, ProgressBar, Result, btn } from '../components/ui.tsx'
 import { AnswerReview } from './Checkpoint.tsx'
-import { Loaded, NotFound, SectionTitle, useStart } from './common.tsx'
+import { Loaded, NotFound, useStart } from './common.tsx'
 import { StepNav } from './StepNav.tsx'
 
 export function MockPage() {
@@ -77,9 +77,9 @@ function MockBody({ data, guide }: { data: LevelData; guide: Guide }) {
     return (
       <>
         <PageHeader title={title} back={back} />
-        <Card className="text-center">
-          <p className="py-6 text-soft">{t('mock.unavailable')}</p>
-        </Card>
+        <EmptyState>
+          <p>{t('mock.unavailable')}</p>
+        </EmptyState>
       </>
     )
   }
@@ -95,17 +95,17 @@ function MockBody({ data, guide }: { data: LevelData; guide: Guide }) {
     return (
       <>
         <PageHeader title={title} />
-        <Card className="text-center" >
-          <p className="font-semibold">{t('mock.sectionDone')}</p>
-          <p className="mt-2 text-balance text-soft">
+        <div className="border-y border-line py-10">
+          <p className="text-title font-bold">{t('mock.sectionDone')}</p>
+          <p className="mt-2 text-soft">
             {t('mock.nextSection', { name: t(`testSection.${nextSection.id}` as Key), n: nextSection.minutes })}
           </p>
-          <Button className="mt-4 w-full" onClick={() => setRun({ ...run, pause: false })} data-testid="mock-continue">
+          <div className="actions">
+          <Button onClick={() => setRun({ ...run, pause: false })} data-testid="mock-continue">
             {t('mock.startSection')}
           </Button>
           <Button
             variant="ghost"
-            className="mt-2 w-full"
             onClick={() => {
               if (!window.confirm(t('checkpoint.quitConfirm'))) return
               forgetRoute()
@@ -115,7 +115,8 @@ function MockBody({ data, guide }: { data: LevelData; guide: Guide }) {
           >
             {t('practice.quit')}
           </Button>
-        </Card>
+          </div>
+        </div>
       </>
     )
   }
@@ -125,7 +126,7 @@ function MockBody({ data, guide }: { data: LevelData; guide: Guide }) {
     const questions = questionsOf(section)
     return (
       <>
-        <PageHeader title={`${title} · ${t(`testSection.${section.id}` as Key)}`} />
+        <PageHeader title={`${title}${t('quiz.sep')}${t(`testSection.${section.id}` as Key)}`} />
         <Test
           key={`${run.seed}-${run.at}`}
           questions={questions}
@@ -162,15 +163,16 @@ function MockBody({ data, guide }: { data: LevelData; guide: Guide }) {
           </p>
         )}
         {best && <p className="mt-2 text-sm text-soft">{t('mock.best', { n: best.score ?? 0 })}</p>}
-        <div className="actions">
+        <Link to={`/guide/${level}`} className="mt-1 inline-flex min-h-11 items-center text-act underline underline-offset-2">
+          {t('guide.title', { level })}
+        </Link>
+        {error}
+        <div className="start-bar">
+          <p>{t('guide.min', { n: info.sections.reduce((n, s) => n + s.minutes, 0) })}</p>
           <Button onClick={start} disabled={busy} data-testid="mock-start">
             {t('mock.start')}
           </Button>
-          <Link to={`/guide/${level}`} className={btn('ghost')}>
-            {t('guide.title', { level })}
-          </Link>
         </div>
-        {error}
       </div>
       <StepNav level={level} step="mock" />
     </>
@@ -184,17 +186,15 @@ function MockPlan({ info, level }: { info: GuideLevel; level: Level }) {
       {info.sections.map((s, i) => (
         <li key={s.id} className="py-3">
           <p className="font-semibold">
-            {i + 1}. {t(`testSection.${s.id}` as Key)} · {t('guide.min', { n: s.minutes })}
+            {i + 1}. {t(`testSection.${s.id}` as Key)}
+            {t('quiz.sep')}
+            {t('guide.min', { n: s.minutes })}
           </p>
-          <ul className="mt-1 flex flex-wrap gap-1.5">
+          <ul className="run-in mt-1 text-soft">
             {ITEM_TYPES.filter((it) => info.mock[it] && testSectionOf(level, it) === s.id).map((it) => (
               <li key={it}>
                 {/* A wrapped label keeps its count in one piece. */}
-                <Chip className="py-1">
-                  <span>
-                    {t(`item.${it}` as Key)} <span className="whitespace-nowrap">× {info.mock[it]}</span>
-                  </span>
-                </Chip>
+                {t(`item.${it}` as Key)} <span className="whitespace-nowrap">× {info.mock[it]}</span>
               </li>
             ))}
           </ul>
@@ -248,7 +248,7 @@ function MockResult({
         <p className="measure mt-2 text-xs text-soft">{t('mock.estimate')}</p>
       </Result>
 
-      <SectionTitle>{t('mock.bySection')}</SectionTitle>
+      <Part title={t('mock.bySection')}>
       <div className="grid gap-4">
         {score.sections.map((s) => (
           <div key={s.id} data-testid={`mock-section-${s.id}`}>
@@ -268,9 +268,10 @@ function MockResult({
           </div>
         ))}
       </div>
+      </Part>
 
-      <SectionTitle>{t('mock.byType')}</SectionTitle>
-      <table className="w-full border-y border-line text-sm">
+      <Part title={t('mock.byType')}>
+      <table className="w-full max-w-2xl">
           <tbody>
             {score.parts.map((p) => (
               <tr key={p.itemType} className="border-b border-line last:border-0">
@@ -288,6 +289,7 @@ function MockResult({
             ))}
           </tbody>
       </table>
+      </Part>
 
       {weak.length > 0 && (
         <Button

@@ -281,7 +281,6 @@
   "checkpoint.introConj": "動詞變化不是 JLPT 題型，分開計分；兩部分都要達到 {pass}% 才能通過。",
   "checkpoint.result.jlpt": "JLPT 題型",
   "checkpoint.result.needBoth": "JLPT 題型和動詞變化都要達到 {pass}% 才能通過。",
-  "checkpoint.result.conjAbout": "這部分不是 JLPT 題型，分開計分，同樣要達到 {pass}%。",
   "checkpoint.timer": "使用計時器（{n} 分鐘）",
   "checkpoint.start": "開始測驗",
   "checkpoint.best": "最高分：{n}%",
@@ -295,7 +294,6 @@
   "checkpoint.quitConfirm": "要離開測驗嗎？作答內容不會保留。",
   "checkpoint.result.pass": "通過了！",
   "checkpoint.result.fail": "這次沒有通過",
-  "checkpoint.result.score": "答對 {correct} / {total} 題（{pct}%）",
   "checkpoint.result.need": "需要 {pass}% 才能通過。",
   "checkpoint.result.unlocked": "{level} 已解鎖。",
   "checkpoint.result.badge": "獲得徽章：{name}",
@@ -422,6 +420,7 @@
   "placement.result.recommend": "建議的起始級別：{level}",
   "placement.result.cleared": "測驗中的級別你都通過了。請從目前最高的級別開始，已為你解鎖 {level}。",
   "placement.result.apply": "解鎖 {level} 並從這裡開始",
+  "placement.result.start": "從 {level} 開始",
   "placement.result.row": "{correct} / {total}",
   "placement.unavailable": "至少要有一個級別的內容上線後，才能進行程度測驗。",
 

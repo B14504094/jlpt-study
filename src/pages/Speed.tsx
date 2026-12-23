@@ -292,7 +292,7 @@ function SpeedRun({ data, kind, lesson }: { data: LevelData; kind: Kind; lesson:
           {missed.length > 0 && (
             <section className="mt-6">
               <h3 className="mb-2 text-lg font-bold">{t('speed.missed')}</h3>
-              <div className="grid gap-2.5">
+              <div className="item-rows">
                 {[...new Set(missed)].map((id) => {
                   const v = data.vocabById.get(id)
                   const k = data.kanjiById.get(id)

@@ -57,6 +57,9 @@ test('N5→N4: the conjugation section is labelled, scored on its own, and must 
   const result = page.getByTestId('checkpoint-result')
   await expect(result).toHaveAttribute('data-passed', 'false')
   await expect(page.getByTestId('checkpoint-percent')).toHaveText('100%')
+  // The percentage stands there once, large; the line under it gives the number of right answers.
+  expect((await result.innerText()).match(/100%/g)).toHaveLength(1)
+  await expect(result).toContainText(/JLPT 題型 ‧ 答對 \d+ \/ \d+ 題/)
   await expect(page.getByTestId('checkpoint-conj')).toContainText('動詞變化（非 JLPT 題型）')
   await expect(page.getByTestId('checkpoint-conj')).toContainText('0%')
   await expect(page.getByTestId('checkpoint-conj')).toHaveAttribute('data-passed', 'false')
