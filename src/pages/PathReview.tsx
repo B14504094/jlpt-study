@@ -77,7 +77,6 @@ function Review({ data, n, seed, content: loaded }: { data: LevelOutline; n: num
       shared={{ config, seed, fingerprint }}
       content={content}
       review={{
-        title: t('quiz.review.title', { n }),
         about: (
           <>
             <p>{t('quiz.review.about', { n: covers.length, pass: PASS_SHARE * 100 })}</p>

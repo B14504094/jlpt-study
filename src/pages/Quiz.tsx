@@ -65,7 +65,6 @@ interface Run {
 
 /** A study-path review run through the quiz: where it leaves to, how to start new questions, what passing does. */
 export interface ReviewRun {
-  title: ReactNode
   /** The steps it covers, shown before it starts. */
   about: ReactNode
   /** Under the start and under the result: the steps beside it. */
@@ -141,8 +140,7 @@ export function QuizRun({ shared, content, review }: { shared: NonNullable<Retur
   if (!run && review) {
     return (
       <div className="measure">
-        <h2 className="text-title font-bold">{review.title}</h2>
-        <div className="mt-1 text-soft" data-testid="quiz-about">
+        <div className="text-soft" data-testid="quiz-about">
           {review.about}
         </div>
         <div className="actions">

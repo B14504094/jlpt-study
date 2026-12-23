@@ -127,6 +127,8 @@ test('a review step quizzes the steps since the last review; passing it finishes
   const url = page.url()
   await expect(page.getByTestId('review-covers')).toContainText('Vocabulary 6')
   await expect(page.getByTestId('review-covers')).toContainText('Verb groups')
+  // Its name stands once, as the title of the page.
+  await expect(page.locator('main').getByText('Review 2', { exact: true })).toHaveCount(1)
   await page.getByTestId('quiz-begin').click()
   const answers = await answerAll(page)
   await expect(page.getByTestId('review-verdict')).toHaveAttribute('data-passed', 'false')
