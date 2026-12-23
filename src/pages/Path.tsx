@@ -121,7 +121,7 @@ export function StepTitle({ step, data }: { step: PathStep; data: Pick<LevelOutl
           {t('path.grammar', { n: step.lesson })}
           {lesson && (
             <>
-              {' · '}
+              {t('quiz.sep')}
               <Name text={lesson.title} />
             </>
           )}

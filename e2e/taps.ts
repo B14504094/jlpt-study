@@ -5,9 +5,16 @@ import { expect, type Locator, type Page } from '@playwright/test'
 
 /** Tap in the middle of what can be seen of an element. Fails when something else lies on top of it there (but the see-through typing field over its squares). */
 export async function tap(page: Page, target: Locator): Promise<void> {
+  // (A page that is still arriving may draw the element anew between finding and measuring it: look again.)
+  const at = await middleOf(target).catch((e) => (/not attached|detached/.test(String(e)) ? middleOf(target) : Promise.reject(e)))
+  expect(at.hit, `${target} is covered by ${at.over}`).toBe(true)
+  await page.touchscreen.tap(at.x, at.y)
+}
+
+async function middleOf(target: Locator) {
   await expect(target).toBeVisible()
   await target.scrollIntoViewIfNeeded()
-  const at = await target.evaluate(async (el) => {
+  return target.evaluate(async (el) => {
     // Scrolling and opening have to come to rest first.
     const box = () => {
       const r = el.getBoundingClientRect()
@@ -29,8 +36,6 @@ export async function tap(page: Page, target: Locator): Promise<void> {
     await new Promise(requestAnimationFrame)
     return middle()
   })
-  expect(at.hit, `${target} is covered by ${at.over}`).toBe(true)
-  await page.touchscreen.tap(at.x, at.y)
 }
 
 /** Type a text one key at a time, into whatever has the focus. */

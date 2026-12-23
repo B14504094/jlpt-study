@@ -165,21 +165,19 @@ test.describe('lessons', () => {
 
   for (const [name, route, prev, next] of [
     ['vocabulary', 'level/N5/vocab/2', '第 1 課', '第 3 課'],
-    ['grammar', 'level/N5/grammar/2', '基本句型', '～形'],
-    ['kanji', 'level/N5/kanji/2', '第 1 課', '第 3 課'],
-    ['conjugation', 'level/N5/conjugation/masu', '動詞的分類', '形容詞'],
+    ['grammar', 'level/N5/grammar/2', '', ''],
+    ['kanji', 'level/N5/kanji/2', '複習 2', ''],
+    ['conjugation', 'level/N5/conjugation/masu', '動詞的分類', '複習 2'],
     ['topic', 'topic/particles?level=N5', '', ''],
   ] as const)
-    test(`${name}: one main button at the end, then the lessons before and after by name`, async ({ page }) => {
+    test(`${name}: one main button at the end, then the steps before and after by name`, async ({ page }) => {
       await start(page)
       await page.goto(`./#/${route}`)
       const nav = page.locator('.lesson-nav')
       await expect(nav.getByTestId('prev-lesson')).toBeVisible()
       await expect(nav.getByTestId('next-lesson')).toBeVisible()
-      if (prev && name !== 'grammar') {
-        await expect(nav.getByTestId('prev-lesson')).toContainText(prev)
-        await expect(nav.getByTestId('next-lesson')).toContainText(next)
-      }
+      await expect(nav.getByTestId('prev-lesson')).toContainText(prev)
+      await expect(nav.getByTestId('next-lesson')).toContainText(next)
       expect(await mainActions(page)).toHaveLength(name === 'topic' ? 2 : 1) // a topic also marks the level it shows
       const [end, links, rest] = await page.evaluate(() => {
         const at = (s: string) => document.querySelector(s)!.getBoundingClientRect()
@@ -193,15 +191,6 @@ test.describe('lessons', () => {
       await expect(page).not.toHaveURL(new RegExp(`${here.replace(/[?]/g, '\\?')}$`))
       await expect(page.locator('.lesson-nav').getByTestId('prev-lesson')).toHaveAttribute('href', here)
     })
-
-  test('the steps of kanji that differ from Chinese lead to each other', async ({ page }) => {
-    await start(page, { reader: 'chinese' })
-    await page.goto('./#/level/N3/kanji/1?to=4')
-    await expect(page.getByTestId('prev-lesson')).toHaveCount(0)
-    await expect(page.getByTestId('next-lesson')).toHaveAttribute('href', '#/level/N3/kanji/5?to=9')
-    await page.getByTestId('next-lesson').click()
-    await expect(page.getByTestId('prev-lesson')).toHaveAttribute('href', '#/level/N3/kanji/1?to=4')
-  })
 })
 
 test.describe('word pages', () => {

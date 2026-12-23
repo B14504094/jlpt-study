@@ -27,16 +27,16 @@ test('the greetings lesson is named on the path, the lesson list, its page and i
   await expect(first).not.toContainText('37')
   await expect(page.locator('[data-testid^="lesson-"]').nth(1)).toHaveAttribute('data-testid', 'lesson-1')
 
-  // Its page and practice keep the old address; the next lesson is lesson 1, and lesson 36 is the last.
+  // Its page and practice keep the old address; the next step is lesson 1. After lesson 36, the last of the words, the path goes on.
   await first.click()
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('N5 單字・打招呼')
   await expect(page.getByTestId('next-lesson')).toHaveAttribute('href', '#/level/N5/vocab/1')
   await page.goto('./#/practice/N5/vocab/37')
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('N5 單字・打招呼')
   await page.goto('./#/level/N5/vocab/36')
-  await expect(page.getByTestId('next-lesson')).toHaveCount(0)
+  await expect(page.getByTestId('next-lesson')).toHaveAttribute('href', '#/topic/confusables?level=N5')
   await page.goto('./#/level/N5/vocab/1')
-  await expect(page.getByRole('link', { name: /上一課/ })).toHaveAttribute('href', '#/level/N5/vocab/37')
+  await expect(page.getByRole('link', { name: /上一步/ })).toHaveAttribute('href', '#/level/N5/vocab/37')
 })
 
 test('in English the greetings lesson is "Vocabulary · Greetings"', async ({ page }) => {

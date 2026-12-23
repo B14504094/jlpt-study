@@ -57,6 +57,8 @@ test('by touch: a grammar lesson, its next lesson, and practice to the end', { t
   await expect(page.getByTestId('grammar-page')).toBeVisible()
   await tap(page, page.getByRole('link', { name: zh['common.back'], exact: true }))
   await expect.poll(() => hash(page)).toBe('#/level/N5/grammar/2')
+  // (The page of the point stays until the lesson has arrived, and has a practice button of its own.)
+  await expect(page.getByTestId('grammar-page')).toHaveCount(0)
   await tap(page, page.getByTestId('practice'))
   await expect(page.getByTestId('question')).toBeVisible()
   let n = 0

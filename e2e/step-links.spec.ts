@@ -41,7 +41,7 @@ for (const [level, reader, from, to] of [
       expect(await next.count(), where).toBe(i < steps.length - 1 ? 1 : 0)
       expect(await prev.count(), where).toBe(i > 0 ? 1 : 0)
       // A name each, not only the word "next".
-      for (const link of await page.locator('.lesson-nav a span').all()) expect((await link.innerText()).trim().length, where).toBeGreaterThan(1)
+      for (const link of await page.locator('.lesson-nav a > span').all()) expect((await link.innerText()).trim().length, where).toBeGreaterThan(1)
       if (i < last) await next.click()
     }
   })

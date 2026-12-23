@@ -183,7 +183,7 @@ test('the conjugation guide, a word table and the drill work on a phone', { tag:
   await expect(te).toContainText('N5')
   await expect(te).toContainText('Group 1')
   await expect(te).toContainText('Exception')
-  expect(await te.locator('a[href*="/grammar/"]').count()).toBeGreaterThan(0)
+  await expect(te.locator('a[href*="/grammar/"]').first()).toBeVisible()
   await expect(page.getByTestId('form-passive')).toContainText('N4')
   await expect(page.getByTestId('lookalikes').locator('> div')).toHaveCount(17)
   await expect(page.getByTestId('irregular-table')).toContainText('できる')
