@@ -3,13 +3,13 @@
  * On a computer it hangs in the room under the question; on a phone it rises from the bottom of the screen, no higher
  * than the end of the sentence. It never moves the question (Stage.tsx).
  */
-import { useEffect, useId, useLayoutEffect, useRef, type ReactNode, type Ref } from 'react'
-import { BLANK, type GrammarPoint, type Localized, type VocabItem } from '../data/schema.ts'
+import { useEffect, useId, useLayoutEffect, useRef, useState, type ReactNode, type Ref } from 'react'
+import { type GrammarPoint, type Localized, type VocabItem } from '../data/schema.ts'
 import { labelled, useLang, useT, type Lang } from '../i18n/index.ts'
 import { stripFurigana, wordFurigana } from '../lib/furigana.ts'
 import { meaningText } from '../lib/questions.ts'
 import { taiwanForm } from '../lib/taiwanForms.ts'
-import type { McQuestion, Question } from '../lib/types.ts'
+import type { Question, Txt } from '../lib/types.ts'
 import { useSettings } from '../store/settings.ts'
 import { CheckIcon, CrossIcon, SkipIcon } from './icons.tsx'
 import { GrammarBrief, VocabCard } from './items.tsx'
@@ -73,10 +73,9 @@ function sentenceEnd(group: Element | null | undefined): number {
   return own ? own.getBoundingClientRect().bottom + 8 : 0
 }
 
-/** Questions about a word that its own line (word, reading, meaning) answers. */
-const NAMES_IT = new Set<McQuestion['variant']>(['ja2m', 'meaningIn', 'm2ja', 'listen', 'kanjiRead', 'kanjiWrite'])
-/** Questions whose answer is written into the question itself. */
-const inQuestion = (q: McQuestion) => q.prompt?.t === 'ja' && (q.prompt.furi.includes(BLANK) || q.variant === 'cloze' || q.variant === 'kanjiFill')
+/** The right one of the choices of a question. */
+const rightChoice = (q: Question): Txt | undefined => (q.kind === 'mc' ? q.options[q.answer] : q.kind === 'order' ? { t: 'ja', furi: q.pieces[q.answer] } : undefined)
+const same = (a: Txt | undefined, b: Localized) => a?.t === 'loc' && a.text.en === b.en && a.text.zhHant === b.zhHant
 
 export function Feedback({
   q,
@@ -114,6 +113,8 @@ export function Feedback({
     // On a computer nothing moves, unless the question fills the screen and the verdict would be out of sight.
     if (getComputedStyle(panel.current!).position !== 'fixed') verdict.current?.scrollIntoView({ behavior: 'instant', block: 'nearest' })
   }, [])
+  // The right choice is not in sight: behind the panel of a phone, or scrolled away.
+  const [covered, setCovered] = useState(false)
   // The panel of a phone: up to the end of the sentence, but always with the result and the translation in sight. The
   // page grows by its height, so the answers behind it can be scrolled to.
   useLayoutEffect(() => {
@@ -125,8 +126,10 @@ export function Feedback({
     const free = window.innerHeight - sentenceEnd(stage.querySelector('.stage-group'))
     box.style.setProperty('--panel-max', `${Math.round(Math.max(needed, Math.min(free, window.innerHeight * 0.7)))}px`)
     stage.style.setProperty('--panel', `${box.offsetHeight}px`)
+    const answer = stage.querySelector('.answer[data-correct="true"]')?.getBoundingClientRect()
+    if (answer && (answer.bottom > window.innerHeight - box.offsetHeight || answer.top < 0)) setCovered(true)
     return () => void stage.style.removeProperty('--panel')
-  }, [])
+  }, [covered])
 
   // Sentence building and error spotting show the translation in the question itself.
   const translation = 'translation' in q && q.kind !== 'build' && q.kind !== 'spot' ? q.translation : undefined
@@ -150,8 +153,10 @@ export function Feedback({
 
   const whole = !!explain && isBrief(explain, lang)
   const brief = whole ? explain : explain && firstSentence(explain, lang, !item && !point && !versus)
-  // The answers may be behind the panel of a phone: the right one is named, unless the question or the word's line does it.
-  const right = q.kind === 'mc' && outcome !== true && !inQuestion(q) && !(item && NAMES_IT.has(q.variant) && !brief) ? q.options[q.answer] : undefined
+  // A right choice that is not in sight is named here, in every kind of question, unless the comparison just did it.
+  const choice = covered && !(trap && item && same(rightChoice(q), meaningText(item))) && differs.length === 0 ? rightChoice(q) : undefined
+  const isWord = choice?.t === 'ja' && !!item && stripFurigana(choice.furi) === item.word
+  const right: Txt | undefined = isWord ? { t: 'ja', furi: wordFurigana(item.word, item.reading) } : choice
   const more = !!(explain && !whole) || (long && !!translation) || !!item || !!point || !!card || !!passage
 
   return (
@@ -172,7 +177,7 @@ export function Feedback({
           />
         )}
         {right && (
-          <p className="mt-1 flex flex-wrap items-baseline gap-x-2 lg:hidden" data-testid="right-answer" data-needed>
+          <p className="mt-1 flex flex-wrap items-baseline gap-x-2" data-testid="right-answer" data-needed>
             <span className="text-soft">{labelled(lang, t('practice.answer'))}</span>
             <TxtView value={right} className={right.t === 'ja' ? 'text-ex font-semibold' : 'font-semibold'} tappable={false} />
           </p>
@@ -243,8 +248,9 @@ export function Feedback({
           </p>
         ) : item ? (
           <p className="mt-2" data-testid={heard ? 'type-word' : undefined}>
-            <Ja text={wordFurigana(item.word, item.reading)} className="mr-3 font-semibold" />
-            <Loc text={meaningText(item)} />
+            {/* (Not what the line of the answer has said already.) */}
+            {!isWord && <Ja text={wordFurigana(item.word, item.reading)} className="mr-3 font-semibold" />}
+            {!same(right, meaningText(item)) && <Loc text={meaningText(item)} />}
           </p>
         ) : null}
 

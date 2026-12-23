@@ -114,9 +114,9 @@ for (const [device, use] of [
         await page.goto(url)
         if (url.includes('/quiz/')) await page.getByTestId('quiz-begin').click()
         const q = page.getByTestId('question')
-        // (A kanji lesson asks other questions too.)
-        for (let i = 0; i < 12 && (await q.getAttribute('data-kind')) !== 'type'; i++) {
-          await page.keyboard.press('1')
+        // (A kanji lesson asks other questions too, some not answered with a number: writing, building, pairs.)
+        for (let i = 0; i < 40 && (await q.getAttribute('data-kind')) !== 'type'; i++) {
+          await page.keyboard.press('s')
           await page.getByTestId('next').click()
           await expect(page.getByTestId('feedback')).toHaveCount(0)
         }

@@ -506,11 +506,19 @@
     font-size: 2.25rem;
     line-height: 1.35;
   }
+  /* Room for the number, the mark (你選的) and a gap beside the squares, one or two spellings in a row. */
   .answers[data-look='glyphs'] .answer .sheet {
-    --c: 3rem;
+    --c: min(3rem, calc((100cqw - 7rem) / var(--cols)));
+  }
+  .answers[data-look='glyphs'][data-size='short'] .answer .sheet {
+    --c: min(3rem, calc((50cqw - 5.25rem) / var(--cols)));
   }
   .answers[data-look='glyphs'] .answer {
     min-height: 4.5rem;
+  }
+  .answers[data-look='glyphs'][data-size='short'] .answer {
+    gap: 0.375rem;
+    padding-inline: 0.5rem 0;
   }
   .answer-n {
     flex: none;
@@ -551,7 +559,7 @@
   .mark {
     position: absolute;
     top: 50%;
-    right: 0.625rem;
+    right: 0.25rem;
     display: grid;
     justify-items: center;
     font-size: 0.75rem;
@@ -597,8 +605,16 @@
     .answers[data-size='clause'] .answer [lang='ja'] {
       font-size: 1.375rem;
     }
-    .answers[data-look='glyphs'] .answer .sheet {
+    .answers[data-look='glyphs'] .answer .sheet,
+    .answers[data-look='glyphs'][data-size='short'] .answer .sheet {
       --c: 4rem;
+    }
+    .answers[data-look='glyphs'][data-size='short'] .answer {
+      gap: 0.625rem;
+      padding-inline: 1.25rem 4rem;
+    }
+    .mark {
+      right: 0.625rem;
     }
   }
 
