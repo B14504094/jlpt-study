@@ -99,7 +99,7 @@ function ReviewSpan({ data, n }: { data: LevelOutline; n: number }) {
 }
 
 /** What a step is called: "Vocabulary 3", "Particles", "Reading: short passages"… */
-export function StepTitle({ step, data }: { step: PathStep; data: LevelOutline }) {
+export function StepTitle({ step, data }: { step: PathStep; data: Pick<LevelOutline, 'level' | 'grammarLessons'> }) {
   const t = useT()
   const vocabLabel = useVocabLessonLabel()
   switch (step.kind) {

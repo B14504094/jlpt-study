@@ -14,7 +14,7 @@ import { buildKanjiPractice } from '../src/lib/kanjiPractice.ts'
 import { checkTyped } from '../src/lib/practiceGen.ts'
 import { FOLDED_MAX, buildVocabPractice, foldedQuestions } from '../src/lib/practiceSession.ts'
 import { practiceType } from '../src/lib/practiceTypes.ts'
-import { finishedSkips, pathStepKey, skipKeys, stepLink, stepState, type PathInput } from '../src/lib/path.ts'
+import { besideStep, finishedSkips, pathStepKey, skipKeys, stepLink, stepState, type PathInput } from '../src/lib/path.ts'
 import { KANJI_TAGS, differs, kanjiLessons, meaningKnown, readWithProblems, readerPath, readingsOnly, stepCounts, stepKanji, wordsToWatch, type KanjiTag } from '../src/lib/readerPath.ts'
 import { mulberry32 } from '../src/lib/rng.ts'
 import { foldKanji, type FoldSource } from '../src/lib/foldedKanji.ts'
@@ -547,6 +547,37 @@ describe('word drills of each profile', () => {
     }
     const all = Array.from({ length: 10 }, (_, s) => buildVocabPractice(same, {}, mulberry32(s + 1)).map((q) => practiceType(q))).flat()
     expect(all).toContain('meaning')
+  })
+})
+
+describe('the steps beside a step', () => {
+  it('are the ones before and after it on the learner’s path, whatever kind they are: every step has both but the first and the last', () => {
+    for (const level of LEVELS)
+      for (const reader of ['chinese', 'other'] as const) {
+        const path = readerPath(pathOf(level), reader)
+        const steps = path.stages.flatMap((s) => s.steps)
+        steps.forEach((step, i) => {
+          const beside = besideStep(path, pathStepKey(step))
+          expect(beside, `${level} ${reader} ${pathStepKey(step)}`).toEqual({ prev: steps[i - 1], next: steps[i + 1] })
+          expect(!!beside!.prev && !!beside!.next, `${level} ${reader} ${pathStepKey(step)}`).toBe(i > 0 && i < steps.length - 1)
+        })
+        // They cross from kind to kind.
+        expect(steps.some((s, i) => i > 0 && s.kind !== steps[i - 1].kind)).toBe(true)
+      }
+  })
+
+  it('the one N5 kanji step of readers of Chinese has both', () => {
+    const path = readerPath(pathOf('N5'), 'chinese')
+    const kanji = path.stages.flatMap((s) => s.steps).filter((s) => s.kind === 'kanji')
+    expect(kanji).toHaveLength(1)
+    const beside = besideStep(path, pathStepKey(kanji[0]))!
+    expect(beside.prev && beside.next).toBeTruthy()
+  })
+
+  it('a page that is not on the path has none', () => {
+    const path = readerPath(pathOf('N5'), 'chinese')
+    expect(besideStep(path, 'kanji:99')).toBeUndefined()
+    expect(besideStep(path, 'conjugation')).toBeUndefined()
   })
 })
 

@@ -11,6 +11,7 @@ import { Ja } from '../components/Ja.tsx'
 import { Loc, Name } from '../components/Loc.tsx'
 import { Card, PageHeader, Segmented, btn } from '../components/ui.tsx'
 import { Loaded, NotFound, SectionTitle } from './common.tsx'
+import { StepNav } from './StepNav.tsx'
 
 export function GuidePage() {
   const level = parseLevelParam(useParams().level)
@@ -176,6 +177,7 @@ function GuideBody({ guide, level }: { guide: Guide; level: Level }) {
           ))}
         </ul>
       </Card>
+      <StepNav level={level} step="guide" />
     </div>
   )
 }

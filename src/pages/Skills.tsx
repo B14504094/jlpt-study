@@ -22,6 +22,7 @@ import { McView, passageBlanks } from '../components/questions.tsx'
 import { PassageBlock } from '../components/reading.tsx'
 import { Button, EmptyState, PageHeader, btn } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
+import { StepNav } from './StepNav.tsx'
 
 interface Entry {
   id: string
@@ -130,7 +131,10 @@ export function SkillListPage({ skill }: { skill: 'reading' | 'listening' }) {
         {(data) => {
           const entries = skill === 'reading' ? readingEntries(data, format as ManifestReading) : listeningEntries(data, format as ListeningFormat)
           return entries.length ? (
-            <EntryList entries={entries} />
+            <>
+              <EntryList entries={entries} />
+              <StepNav level={level} step={`${skill}:${format}`} />
+            </>
           ) : (
             <EmptyState>{t('common.comingSoon')}</EmptyState>
           )

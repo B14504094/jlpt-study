@@ -16,7 +16,6 @@ import {
   lessonExamples,
   lessonForms,
   lessonPool,
-  lessonsAt,
   targetAnswer,
   type LessonTarget,
   type LessonWord,
@@ -29,11 +28,12 @@ import { useProgress } from '../store/progress.ts'
 import { Arrow, Furi, GroupName } from '../components/conj.tsx'
 import { ChevronRight } from '../components/icons.tsx'
 import { Ja } from '../components/Ja.tsx'
-import { LessonEnd, LessonHead, LessonNav, around } from '../components/lesson.tsx'
+import { LessonEnd, LessonHead } from '../components/lesson.tsx'
 import { LangText, Loc, Name } from '../components/Loc.tsx'
 import { Session } from '../components/Session.tsx'
 import { PageHeader } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
+import { StepNav } from './StepNav.tsx'
 
 const ref = conjReference
 
@@ -60,7 +60,6 @@ export function ConjLessonPage() {
   const state = useLessonContent(p?.level ?? 'N5', p?.lesson ?? 'groups')
   if (!p) return <NotFound />
   const { level, lesson } = p
-  const lessons = lessonsAt(level)
   return (
     <div>
       <LessonHead title={<Name text={lessonContent(lesson).title} />} back={`/path/${level}`} where={[level, t('conjLesson.kind')]} />
@@ -68,7 +67,7 @@ export function ConjLessonPage() {
         {(c) => (
           <>
             <LessonBody level={level} lesson={lesson} taught={taughtBefore(c, level, lesson)} />
-            <LessonNav {...around(lessons, lessons.indexOf(lesson), (id) => ({ to: `/level/${level}/conjugation/${id}`, name: <Name text={lessonContent(id).title} /> }))} />
+            <StepNav level={level} step={`conjugation:${lesson}`} />
           </>
         )}
       </Loaded>

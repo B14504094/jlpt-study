@@ -9,6 +9,7 @@
  *   import { lessonData } from 'virtual:lesson-data'
  *   lessonData.vocab.n1[3]()   → VocabItem[] of N1 lesson 3
  *   lessonData.outline.n1()    → LevelOutline
+ *   lessonData.titles.n1()     → the names of the N1 grammar lessons, for the links to the steps beside a page
  *   lessonData.conj.n1()       → the N1 verbs and adjectives (for the conjugation drill)
  *
  *   lessonData.search.n1()     → the N1 search index (src/lib/search.ts), which the lists use too
@@ -139,6 +140,7 @@ export function lessonData(root: string): Plugin {
         }
         out.push(`  options: {\n${OPTION_KINDS.map((k) => map(k, lessons[k], `${k}-options`)).join('\n')}\n  },`)
         out.push(`  outline: {\n${LEVELS.map((lv) => `    ${lv}: () => import('${ID}/outline/${lv}').then((m) => m.default),`).join('\n')}\n  },`)
+        out.push(`  titles: {\n${LEVELS.map((lv) => `    ${lv}: () => import('${ID}/titles/${lv}').then((m) => m.default),`).join('\n')}\n  },`)
         out.push(`  conj: {\n${LEVELS.map((lv) => `    ${lv}: () => import('${ID}/conj/${lv}').then((m) => m.default),`).join('\n')}\n  },`)
         out.push(`  search: {\n${LEVELS.map((lv) => `    ${lv}: () => import('${ID}/search/${lv}').then((m) => m.default),`).join('\n')}\n  },`)
         out.push(`  folded: {\n${LEVELS.map((lv) => `    ${lv}: () => import('${ID}/folded/${lv}').then((m) => m.default),`).join('\n')}\n  },`)
@@ -203,6 +205,8 @@ export function lessonData(root: string): Plugin {
         case 'conj':
           // Words that can be conjugated: a verb group or an adjective type (the drill picks from these).
           return json(d.vocab.filter((v) => 'verbGroup' in v || 'adjType' in v))
+        case 'titles':
+          return json(d.grammarFile?.lessons ?? [])
         case 'outline':
           return json({
             vocab: d.vocab.map(({ id, lesson, word }) => ({ id, lesson, word })),

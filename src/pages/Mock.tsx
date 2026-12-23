@@ -19,6 +19,7 @@ import { Test, type Answers } from '../components/Test.tsx'
 import { Button, Card, Chip, PageHeader, ProgressBar, Result, btn } from '../components/ui.tsx'
 import { AnswerReview } from './Checkpoint.tsx'
 import { Loaded, NotFound, SectionTitle, useStart } from './common.tsx'
+import { StepNav } from './StepNav.tsx'
 
 export function MockPage() {
   const level = parseLevelParam(useParams().level)
@@ -171,6 +172,7 @@ function MockBody({ data, guide }: { data: LevelData; guide: Guide }) {
         </div>
         {error}
       </div>
+      <StepNav level={level} step="mock" />
     </>
   )
 }
@@ -308,6 +310,7 @@ function MockResult({
       )}
 
       <AnswerReview questions={questions} answers={answers} />
+      <StepNav level={level} step="mock" />
     </div>
   )
 }

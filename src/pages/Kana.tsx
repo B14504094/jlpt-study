@@ -22,6 +22,7 @@ import { Test, type Answers } from '../components/Test.tsx'
 import { Button, Card, Chip, PageHeader, Result, Segmented, SpeakButton, btn } from '../components/ui.tsx'
 import { AnswerReview } from './Checkpoint.tsx'
 import { Loaded, SectionTitle } from './common.tsx'
+import { StepNav } from './StepNav.tsx'
 
 const EMPTY = new Map()
 
@@ -139,6 +140,7 @@ function KanaBody({ notes, strokes }: { notes: KanaNotes; strokes: StrokeFile })
         </table>
       </Card>
 
+      <StepNav level="N5" step="kana" />
       {open && <KanaDetail kana={open} strokes={strokes} onClose={() => setOpen(null)} />}
     </div>
   )

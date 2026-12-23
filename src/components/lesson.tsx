@@ -64,12 +64,12 @@ export interface NearLesson {
   name: ReactNode
 }
 
-/** The lesson before and the one after, by name. */
-export function LessonNav({ prev, next, labels }: { prev?: NearLesson; next?: NearLesson; labels?: { prev: string; next: string } }) {
+/** The page before and the one after, by name: of the study path (pages/StepNav.tsx), else of a list of lessons. */
+export function LessonNav({ prev, next, labels }: { prev?: NearLesson; next?: NearLesson; labels?: { prev: string; next: string; about?: string } }) {
   const t = useT()
   if (!prev && !next) return null
   return (
-    <nav className="lesson-nav" aria-label={t('lesson.near')}>
+    <nav className="lesson-nav" aria-label={labels?.about ?? t('lesson.near')}>
       {prev && (
         <Link to={prev.to} data-testid="prev-lesson">
           <small>{labels?.prev ?? t('lesson.prev')}</small>

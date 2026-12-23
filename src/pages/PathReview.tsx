@@ -14,6 +14,7 @@ import { PageHeader } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
 import { StepTitle, useLearnerPath } from './Path.tsx'
 import { QuizRun } from './Quiz.tsx'
+import { StepNav } from './StepNav.tsx'
 
 const reviewPath = (level: Level, n: number, seed: number) => `/level/${level}/review/${n}/${seed}`
 
@@ -94,6 +95,7 @@ function Review({ data, n, seed, content: loaded }: { data: LevelOutline; n: num
             </ul>
           </>
         ),
+        after: <StepNav level={level} step={`review:${n}`} />,
         exitTo: `/path/${level}`,
         newPath: (s) => reviewPath(level, n, s),
         onScore: (percent) => {

@@ -28,6 +28,7 @@ import { Test, type Answers } from '../components/Test.tsx'
 import { Pager } from '../components/Pager.tsx'
 import { Button, Chip, EmptyState, PageHeader, ProgressBar, Result, Toggle, btn } from '../components/ui.tsx'
 import { Loaded, NotFound, SectionTitle, useStart } from './common.tsx'
+import { StepNav } from './StepNav.tsx'
 
 export function CheckpointPage() {
   const level = parseLevelParam(useParams().level)
@@ -270,6 +271,7 @@ function CheckpointBody({ data }: { data: LevelData }) {
         </div>
         {error}
       </div>
+      <StepNav level={level} step="checkpoint" />
     </>
   )
 }
@@ -417,6 +419,7 @@ function ResultView({
       )}
 
       <AnswerReview questions={questions} answers={answers} />
+      <StepNav level={level} step="checkpoint" />
     </div>
   )
 }

@@ -4,11 +4,12 @@ import { LEVELS, type GrammarPoint, type Level } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { useProgress } from '../store/progress.ts'
 import { PointRow } from '../components/items.tsx'
-import { LessonEnd, LessonHead, LessonNav, PointEntry, around } from '../components/lesson.tsx'
+import { LessonEnd, LessonHead, PointEntry } from '../components/lesson.tsx'
 import { Name } from '../components/Loc.tsx'
 import { Pattern } from '../components/Squares.tsx'
 import { Card, PageHeader, btn } from '../components/ui.tsx'
 import { Loaded, NotFound, learnedCount } from './common.tsx'
+import { StepNav } from './StepNav.tsx'
 
 export function GrammarLessonPage() {
   const params = useParams()
@@ -49,7 +50,7 @@ function GrammarLessonBody({ level, lesson, outline, points }: { level: Level; l
         ))}
       </ol>
       <LessonEnd practice={practice} />
-      <LessonNav {...around(outline.grammarLessons, at, (l) => ({ to: `/level/${level}/grammar/${l.lesson}`, name: <Name text={l.title} /> }))} />
+      <StepNav level={level} step={`grammar:${lesson}`} />
     </div>
   )
 }

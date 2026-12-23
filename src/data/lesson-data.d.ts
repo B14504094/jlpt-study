@@ -22,6 +22,8 @@ declare module 'virtual:lesson-data' {
       kanji: PerLesson<Record<string, CheckedKanji>>
     }
     outline: Record<Code, () => Promise<Omit<LevelOutline, 'level' | 'path'>>>
+    /** The names of a level's grammar lessons. */
+    titles: Record<Code, () => Promise<LevelOutline['grammarLessons']>>
     /** The verbs and adjectives of a level. */
     conj: Record<Code, () => Promise<VocabItem[]>>
     /** A level's search index, which the lists use too: SearchDoc (src/lib/search.ts) without the level on each entry. */

@@ -14,13 +14,14 @@ import type { Question } from '../lib/types.ts'
 import { useSettings } from '../store/settings.ts'
 import { useProgress } from '../store/progress.ts'
 import { Ja } from '../components/Ja.tsx'
-import { LessonEnd, LessonNav, around } from '../components/lesson.tsx'
+import { LessonEnd, around } from '../components/lesson.tsx'
 import { Loc, Name } from '../components/Loc.tsx'
 import { Session } from '../components/Session.tsx'
 import { QuizRow, SectionBody } from '../components/study.tsx'
 import { RailSlot, SideBox, SideSlot } from '../components/Shell.tsx'
 import { PageHeader, Segmented } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
+import { StepNav } from './StepNav.tsx'
 
 const EMPTY = new Map()
 
@@ -134,9 +135,13 @@ function TopicBody({ file }: { file: TopicFile }) {
           )
         }
       />
-      <LessonNav
-        {...around(topics, topics.findIndex((x) => x.id === file.id), (x) => ({ to: `/topic/${x.id}?level=${page.level}`, name: <Name text={x.title} /> }))}
-        labels={{ prev: t('topic.prev'), next: t('topic.next') }}
+      <StepNav
+        level={page.level}
+        step={`topic:${file.id}`}
+        other={{
+          ...around(topics, topics.findIndex((x) => x.id === file.id), (x) => ({ to: `/topic/${x.id}?level=${page.level}`, name: <Name text={x.title} /> })),
+          labels: { prev: t('topic.prev'), next: t('topic.next') },
+        }}
       />
     </div>
   )

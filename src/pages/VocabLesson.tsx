@@ -1,5 +1,5 @@
 import { Link, useParams } from 'react-router'
-import { loadFoldedKanji, loadVocabLesson, parseLevelParam, useLoad, vocabLessonOrder } from '../data/index.ts'
+import { loadFoldedKanji, loadVocabLesson, parseLevelParam, useLoad } from '../data/index.ts'
 import type { Level, VocabItem } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import type { FoldedKanji } from '../lib/foldedKanji.ts'
@@ -7,10 +7,11 @@ import { wordFurigana } from '../lib/furigana.ts'
 import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
 import { Ja } from '../components/Ja.tsx'
-import { LessonEnd, LessonHead, LessonNav, WordEntry, around } from '../components/lesson.tsx'
+import { LessonEnd, LessonHead, WordEntry } from '../components/lesson.tsx'
 import { Loaded, NotFound, learnedCount } from './common.tsx'
 import { KanjiGlyph, Readings } from './Kanji.tsx'
 import { SpeedLink } from './Speed.tsx'
+import { StepNav } from './StepNav.tsx'
 import { useVocabLessonLabel } from './vocabLabel.ts'
 
 export function VocabLessonPage() {
@@ -72,7 +73,6 @@ function VocabLessonBody({ level, items, folded, lesson }: { level: Level; items
     items.map((v) => v.id),
   )
   const practice = `/practice/${level}/vocab/${lesson}`
-  const order = vocabLessonOrder(level)
   return (
     <div>
       <LessonHead
@@ -92,7 +92,7 @@ function VocabLessonBody({ level, items, folded, lesson }: { level: Level; items
       <LessonEnd practice={practice}>
         <SpeedLink level={level} kind="vocab" lesson={lesson} />
       </LessonEnd>
-      <LessonNav {...around(order, order.indexOf(lesson), (n) => ({ to: `/level/${level}/vocab/${n}`, name: vocabLabel.short(level, n) }))} />
+      <StepNav level={level} step={`vocab:${lesson}`} />
     </div>
   )
 }

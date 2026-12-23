@@ -968,6 +968,8 @@ export interface ReviewRun {
   title: ReactNode
   /** The steps it covers, shown before it starts. */
   about: ReactNode
+  /** Under the start and under the result: the steps beside it. */
+  after: ReactNode
   exitTo: string
   /** The same review with other questions. */
   newPath: (seed: number) => string
@@ -1048,6 +1050,7 @@ export function QuizRun({ shared, content, review }: { shared: NonNullable<Retur
             {t('quiz.begin')}
           </Button>
         </div>
+        {review.after}
       </div>
     )
   }
@@ -1516,6 +1519,7 @@ function QuizResults({
         </section>
       )}
       {review}
+      {pathReview?.after}
     </div>
   )
 }

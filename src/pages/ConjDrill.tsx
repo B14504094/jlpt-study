@@ -25,6 +25,7 @@ import { LangText } from '../components/Loc.tsx'
 import { Session } from '../components/Session.tsx'
 import { Button, PageHeader, ProgressBar, Segmented, btn } from '../components/ui.tsx'
 import { Loaded, SectionTitle } from './common.tsx'
+import { StepNav } from './StepNav.tsx'
 
 /**
  * The words the drill may use: the verbs and adjectives of the chosen levels, and only those (not every level's
@@ -247,6 +248,7 @@ function Setup() {
       <Link to="/conjugation" className={btn('ghost', 'mt-4 -ml-5')}>
         {t('conj.home.reference')}
       </Link>
+      {linked && <StepNav level={linked} step="conjugation" />}
     </div>
   )
 }

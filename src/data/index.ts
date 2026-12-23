@@ -178,6 +178,16 @@ export function useOutline(level: Level | undefined): Loadable<LevelOutline> {
   return useLoad(level, () => loadOutline(level!))
 }
 
+/** The study path of a level and what its steps are called: small, for the links beside a step (not the whole outline). */
+export type PathSteps = Pick<LevelOutline, 'level' | 'grammarLessons' | 'path'>
+
+const stepsCache = new Map<Level, Promise<PathSteps>>()
+export function loadPathSteps(level: Level): Promise<PathSteps> {
+  return cached(stepsCache, level, () =>
+    Promise.all([lessonData.titles[codeOf(level)](), load<PathFile | null>(pathFiles, `./path/${codeOf(level)}.json`, null)]).then(([grammarLessons, path]) => ({ level, grammarLessons, path })),
+  )
+}
+
 /** A level's reading and listening items, for their own pages. */
 export interface SkillData {
   level: Level

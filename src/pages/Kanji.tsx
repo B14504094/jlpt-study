@@ -1,14 +1,14 @@
 import { useMemo } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router'
 import { levelInfo, levelOfId, loadKanji, loadKanjiLesson, loadKanjiStrokes, loadOutline, loadVocabItems, parseLevelParam, useLoad, type LevelOutline } from '../data/index.ts'
-import type { FalseFriend, Kanji, Level, PathStep, StrokeFile, VocabItem } from '../data/schema.ts'
+import type { FalseFriend, Kanji, Level, StrokeFile, VocabItem } from '../data/schema.ts'
 import { labelled, useLang, useT } from '../i18n/index.ts'
 import { stripFurigana, wordFurigana } from '../lib/furigana.ts'
 import { meaningText } from '../lib/meaning.ts'
 import { kanjiMeaning } from '../lib/kanjiDrill.ts'
 import { romaji } from '../lib/kana.ts'
-import { stepLink } from '../lib/path.ts'
-import { kanjiLessons, meaningKnown, readerPath, readingsOnly, stepKanji, wordsToWatch, type Reader } from '../lib/readerPath.ts'
+import { pathStepKey } from '../lib/path.ts'
+import { kanjiLessons, meaningKnown, readingsOnly, stepKanji, wordsToWatch, type Reader } from '../lib/readerPath.ts'
 import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
 import { Ja } from '../components/Ja.tsx'
@@ -19,8 +19,8 @@ import { StrokeOrder } from '../components/study.tsx'
 import { PageHeader, SpeakButton } from '../components/ui.tsx'
 import { Loaded, NotFound, learnedCount } from './common.tsx'
 import { SpeedLink } from './Speed.tsx'
+import { StepNav } from './StepNav.tsx'
 
-type KanjiStep = Extract<PathStep, { kind: 'kanji' }>
 
 /** Kana reading without the KANJIDIC2 marks (`.` before okurigana, `-` for affixes). */
 const cleanReading = (r: string) => r.replace(/[.-]/g, '')
@@ -177,10 +177,8 @@ export function KanjiLessonPage() {
     // A step of readers of Chinese has only the kanji that differ from Chinese.
     const items = stepKanji({ lesson, to, read: to !== undefined && reader === 'chinese' ? true : undefined }, all)
     const ids = reader === 'chinese' ? items.flatMap((k) => (meaningKnown(k, reader) ? k.compounds.slice(0, KEY_WORDS) : k.compounds)) : []
-    const [words, outline] = await Promise.all([ids.length ? loadVocabItems(ids) : [], to === undefined ? undefined : loadOutline(level!)])
-    // The kanji steps of their path, for the step before this one and the one after.
-    const steps = outline?.path ? readerPath(outline.path, reader).stages.flatMap((s) => s.steps.filter((x) => x.kind === 'kanji')) : []
-    return { items, words: new Map(words.map((v) => [v.id, v])), steps }
+    const words = ids.length ? await loadVocabItems(ids) : []
+    return { items, words: new Map(words.map((v) => [v.id, v])) }
   })
   if (!level || !Number.isInteger(lesson) || lesson < 1) return <NotFound />
   return <Loaded state={state}>{(data) => <KanjiLesson level={level} {...data} lesson={lesson} to={to} reader={reader} />}</Loaded>
@@ -193,7 +191,6 @@ function KanjiLesson({
   level,
   items,
   words,
-  steps,
   lesson,
   to,
   reader,
@@ -201,7 +198,6 @@ function KanjiLesson({
   level: Level
   items: Kanji[]
   words: ReadonlyMap<string, VocabItem>
-  steps: readonly KanjiStep[]
   lesson: number
   to?: number
   reader: Reader
@@ -223,16 +219,12 @@ function KanjiLesson({
   const practice = other && reader === 'chinese' ? undefined : `/practice/${level}/kanji/${lesson}${to ? `?to=${to}` : ''}`
   const info = levelInfo(level)
   const last = info.kanjiLessons
-  const near = to
-    ? around(steps, steps.findIndex((s) => s.lesson === lesson && s.to === to), (s) => ({
-        to: stepLink(s, level),
-        name: <DiffersTitle level={level} lesson={s.lesson} to={s.to ?? s.lesson} />,
-      }))
-    : around(
-        Array.from({ length: last + info.extraKanjiLessons }, (_, i) => i + 1),
-        lesson - 1,
-        (n) => ({ to: `/level/${level}/kanji/${n}`, name: n > last ? kanjiLessonTitle(t, level, n) : t('common.lesson', { n }) }),
-      )
+  // A lesson that is no step of this learner's path has the lessons beside it.
+  const near = around(
+    Array.from({ length: last + info.extraKanjiLessons }, (_, i) => i + 1),
+    lesson - 1,
+    (n) => ({ to: `/level/${level}/kanji/${n}`, name: n > last ? kanjiLessonTitle(t, level, n) : t('common.lesson', { n }) }),
+  )
   const about = other ? 'kanji.otherAbout' : reader !== 'chinese' ? undefined : to ? 'kanji.stepAbout' : 'kanji.readerAbout'
   return (
     <div>
@@ -258,7 +250,7 @@ function KanjiLesson({
         {/* The speed round asks meanings: not for readers of Chinese, who know them. */}
         {reader !== 'chinese' && <SpeedLink level={level} kind="kanji" lesson={lesson} />}
       </LessonEnd>
-      <LessonNav {...near} />
+      <StepNav level={level} step={pathStepKey({ kind: 'kanji', lesson, to })} other={near} />
     </div>
   )
 }

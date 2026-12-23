@@ -208,6 +208,13 @@ export function stepLink(step: PathStep, level: Level): string {
   }
 }
 
+/** The steps before and after the one with this key, across the stages; undefined when it is not on the path. */
+export function besideStep(path: PathFile, key: string): { prev?: PathStep; next?: PathStep } | undefined {
+  const steps = path.stages.flatMap((s) => s.steps)
+  const at = steps.findIndex((s) => pathStepKey(s) === key)
+  return at < 0 ? undefined : { prev: steps[at - 1], next: steps[at + 1] }
+}
+
 export interface PathPosition {
   stage: number
   step: number
