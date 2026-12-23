@@ -5,7 +5,7 @@ import { BOX, judgeStroke, strokeStart, type Pt, type StrokeVerdict } from '../l
 import type { MemoryQuestion, PartsQuestion, WriteQuestion } from '../lib/types.ts'
 import { ResultMark } from './answers.tsx'
 import { Loc, TxtView } from './Loc.tsx'
-import { Instruction, onControl } from './questions.tsx'
+import { Instruction, onControl, type GameProps } from './questions.tsx'
 import { Under } from './Stage.tsx'
 import { Button } from './ui.tsx'
 
@@ -295,7 +295,7 @@ interface Card {
  * reading). A pair counts as missed when a card of it is turned wrongly after its partner was seen, so a first
  * guess is never a mistake. Arrow keys move between cards, Enter or Space turns one.
  */
-export function MemoryView({ q, onDone }: { q: MemoryQuestion; onDone: (missed: string[]) => void }) {
+export function MemoryView({ q, revealed = false, onOver, onDone }: GameProps & { q: MemoryQuestion }) {
   const t = useT()
   const cards = useMemo<Card[]>(() => {
     const rng = mulberry32(q.pairs.length * 7907 + q.qid.length * 31 + q.pairs[0].itemId.charCodeAt(q.pairs[0].itemId.length - 1))
@@ -314,6 +314,9 @@ export function MemoryView({ q, onDone }: { q: MemoryQuestion; onDone: (missed: 
   const [turns, setTurns] = useState(0)
   const buttons = useRef<(HTMLButtonElement | null)[]>([])
   const over = matched.length === q.pairs.length
+  useEffect(() => {
+    if (over) onOver?.()
+  }, [over, onOver])
 
   const flip = (i: number) => {
     if (up.length >= 2 || up.includes(i) || matched.includes(cards[i].pair)) return
@@ -365,7 +368,7 @@ export function MemoryView({ q, onDone }: { q: MemoryQuestion; onDone: (missed: 
               data-face={face}
               aria-label={face ? undefined : t('q.memory.card', { n: i + 1 })}
               aria-pressed={face}
-              disabled={isMatched || over}
+              disabled={isMatched || over || revealed}
               onClick={() => flip(i)}
               onKeyDown={(e) => onKey(e, i)}
               className="tile card"

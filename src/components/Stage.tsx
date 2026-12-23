@@ -1,9 +1,10 @@
 /**
  * One question fills the screen (practice, reviews, tests): a bar at the top, the question and its answers as one group
- * in the middle, and under it the room for what follows: the controls of a question, then its feedback. The group never
- * changes size when it is answered and the room below has none of its own, so nothing moves (styles/practice.css).
+ * in the middle, and under it the room for the controls of a question. The feedback hangs in that room on a computer and
+ * rises from the bottom of the screen on a phone. The group never changes size when it is answered, so nothing moves
+ * (styles/practice.css).
  */
-import { createContext, useContext, useState, type CSSProperties, type ReactNode } from 'react'
+import { createContext, useContext, useState, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 import { useT } from '../i18n/index.ts'
 import { ProgressBar } from './ui.tsx'
@@ -21,7 +22,7 @@ export function Stage({
   children,
   under,
   top,
-  room,
+  kind,
   testid,
 }: {
   bar: ReactNode
@@ -29,13 +30,13 @@ export function Stage({
   under?: ReactNode
   /** Start near the top instead of the middle: `phone` when a keyboard comes up, `always` for a card that grows. */
   top?: 'phone' | 'always'
-  /** The least height kept free under the group (CSS length). */
-  room?: string
+  /** What is asked: how much room is kept free under the group (practice.css). */
+  kind?: string
   testid?: string
 }) {
   const [slot, setSlot] = useState<HTMLElement | null>(null)
   return (
-    <div className="stage" data-top={top} style={room ? ({ '--room': room } as CSSProperties) : undefined} data-testid={testid}>
+    <div className="stage" data-top={top} data-kind={kind} data-testid={testid}>
       <div className="stage-bar">{bar}</div>
       <UnderSlot.Provider value={slot}>
         <div className="stage-main">

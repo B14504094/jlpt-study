@@ -25,7 +25,7 @@ const question = (page: Page) => page.getByTestId('question')
 /** Where every part of the question is: rows and squares, the sentence, the answers, the field. */
 const places = (page: Page) =>
   page.locator('.stage-group').evaluate((group) =>
-    [...group.querySelectorAll('.q-do, .sheet, .sheet-line, .sq, .q-text, .blank-run, .answer, .slot, .typed, .spot-part')].map((el) => {
+    [...group.querySelectorAll('.q-do, .sheet, .sheet-line, .sq, .q-text, .blank-box, .answer, .typed, .spot-part')].map((el) => {
       const r = el.getBoundingClientRect()
       return `${el.className.toString().split(' ')[0]} ${[r.x, r.y + window.scrollY, r.width, r.height].map((v) => Math.round(v)).join(' ')}`
     }),
@@ -79,6 +79,8 @@ test('a phone shows the whole question without scrolling, with the answers in th
   expect(last.y + last.height).toBeLessThanOrEqual(PHONE.height)
   expect(last.y + last.height).toBeGreaterThan(PHONE.height / 2)
   await page.getByTestId('option-0').click()
+  // The panel has risen.
+  await expect.poll(() => page.locator('.panel').evaluate((el) => el.getAnimations({ subtree: true }).length)).toBe(0)
   const next = (await page.getByTestId('next').boundingBox())!
   expect(next.y + next.height).toBeLessThanOrEqual(PHONE.height)
   expect(next.y).toBeGreaterThan(PHONE.height - 100)
@@ -88,12 +90,13 @@ test('a phone shows the whole question without scrolling, with the answers in th
   expect(verdict.y + verdict.height).toBeLessThanOrEqual(next.y)
 })
 
-test('the blank is as wide as the longest option, before and after', async ({ page }) => {
+test('the blank of a short sentence has the squares of the longest option, before and after', async ({ page }) => {
   await page.setViewportSize(PHONE)
   await start(page)
-  await open(page, 'grammar:N5:2', 'grammarFill', { n: 6 })
+  await open(page, 'grammar:N5:2,grammar:N5:3', 'grammarFill', { n: 12 })
   const lengths = new Set<number>()
-  for (let i = 0; i < 6; i++) {
+  let squares = 0
+  for (let i = 0; i < 12; i++) {
     const options = await page.locator('.answer .answer-text').evaluateAll((els) =>
       els.map((el) => {
         const copy = el.cloneNode(true) as HTMLElement
@@ -101,17 +104,61 @@ test('the blank is as wide as the longest option, before and after', async ({ pa
         return [...copy.textContent!.trim()].length
       }),
     )
-    const blank = page.locator('.sq-blank, .blank-run > span')
-    await expect(blank).toHaveCount(Math.max(...options))
-
-
-    lengths.add(new Set(options).size)
+    const blank = page.locator('.sq-blank')
+    // (A longer sentence is plain text: its blank is one box, below.)
+    const inSquares = (await page.locator('.q-sentence').count()) > 0
+    if (inSquares) {
+      squares += 1
+      await expect(blank).toHaveCount(Math.max(...options))
+      lengths.add(new Set(options).size)
+    }
     await page.getByTestId('option-0').click()
-    await expect(blank).toHaveCount(Math.max(...options))
+    if (inSquares) await expect(blank).toHaveCount(Math.max(...options))
     await page.getByTestId('next').click()
+    await expect(page.getByTestId('feedback')).toHaveCount(0)
   }
+  expect(squares).toBeGreaterThan(3)
   // Some of these questions really have options of different lengths.
   expect(Math.max(...lengths)).toBeGreaterThan(1)
+})
+
+test('long options: one wide blank with room for each of them, then the words of the answer with their readings @live', async ({ page }) => {
+  await page.setViewportSize(PHONE)
+  await start(page)
+  await open(page, 'grammar:N1:7,grammar:N1:8,grammar:N1:9,grammar:N1:10,grammar:N2:5,grammar:N3:8', 'grammarFill', { n: 60 })
+  let long = 0
+  let read = 0
+  for (let i = 0; i < 60 && (await question(page).count()) && (long < 3 || read < 3); i++) {
+    const box = page.getByTestId('question').locator('.blank-box')
+    const options = await page.locator('.answer .answer-text').evaluateAll((els) =>
+      els.map((el) => {
+        const copy = el.cloneNode(true) as HTMLElement
+        copy.querySelectorAll('rt').forEach((rt) => rt.remove())
+        return { text: copy.textContent!.trim(), rt: [...el.querySelectorAll('rt')].map((x) => x.textContent) }
+      }),
+    )
+    if (await box.count()) {
+      const before = (await box.boundingBox())!
+      // Room for every option: none is wider than the box (its padding included: a reading may hang a little over its word).
+      const rooms = await box.locator('.blank-room').evaluateAll((els) => els.map((el) => el.scrollWidth - el.parentElement!.clientWidth))
+      expect(rooms).toHaveLength(options.length)
+      expect(Math.max(...rooms)).toBeLessThanOrEqual(1)
+      await page.getByTestId('option-0').click()
+      expect(await box.boundingBox()).toEqual(before)
+      const right = options[Number((await page.locator('.answer[data-correct="true"]').getAttribute('data-testid'))!.slice(-1))]
+      const words = box.locator('.blank-words')
+      await expect(words).toBeVisible()
+      expect(await words.evaluate((el) => { const c = el.cloneNode(true) as HTMLElement; c.querySelectorAll('rt').forEach((rt) => rt.remove()); return c.textContent })).toBe(right.text)
+      await expect(words.locator('rt')).toHaveText(right.rt as string[])
+      for (const rt of await words.locator('rt').all()) await expect(rt).toBeVisible()
+      if (right.rt.length) read += 1
+      if (Math.max(...options.map((o) => [...o.text].length)) > 7) long += 1
+    } else await page.getByTestId('option-0').click()
+    await page.getByTestId('next').click()
+    await expect(page.getByTestId('feedback')).toHaveCount(0)
+  }
+  expect(long).toBeGreaterThan(0)
+  expect(read).toBeGreaterThan(0)
 })
 
 test('a typed answer starts with one square and grows with it, so its length stays unknown @live', async ({ page }) => {
@@ -146,7 +193,7 @@ test('right and wrong are an icon and a word on the answers, not only a colour @
       const mine = page.locator('.answer[data-state="wrong"]')
       await expect(mine).toContainText('Yours')
       await expect(mine.locator('.mark svg')).toBeVisible()
-      await expect(page.locator('.verdict')).toHaveText('Not quite')
+      await expect(page.locator('.verdict')).toHaveText('Incorrect')
     } else await expect(page.locator('.verdict')).toHaveText('Correct!')
     await page.getByTestId('next').click()
   }

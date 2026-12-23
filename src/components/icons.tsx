@@ -112,6 +112,13 @@ export const CrossIcon = (p: P) => (
     <path d="M6 6l12 12M18 6 6 18" />
   </Svg>
 )
+/** Passed over: neither right nor wrong. */
+export const SkipIcon = (p: P) => (
+  <Svg {...p}>
+    <path d="m5 5 9 7-9 7V5Z" />
+    <path d="M19 5v14" />
+  </Svg>
+)
 export const FlameIcon = (p: P) => (
   <Svg {...p}>
     <path d="M12 3c1 3 4 5 4 9a4 4 0 0 1-8 0c0-1.5.5-2.5 1.500-3.500C9.500 10 11 9 12 3z" />

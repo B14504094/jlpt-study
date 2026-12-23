@@ -77,6 +77,7 @@ test('a quiz left before the change goes on: its answers stay, the questions tak
     await expect(page.getByTestId('quiz-progress')).toContainText(`${i} / 15`)
     items.push((await question(page).getAttribute('data-items'))!)
     await page.keyboard.press('s')
+    await page.getByTestId('next').click()
   }
   expect(items).not.toContain('n5-v-0466')
   expect(items).not.toContain('n5-v-0566')

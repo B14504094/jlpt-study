@@ -1,6 +1,6 @@
 import { Fragment, useLayoutEffect, useRef, useState, type KeyboardEvent, type ReactNode } from 'react'
 import { BLANK } from '../data/schema.ts'
-import { KANJI_RE, parseFurigana, segsReading, splitAt, type Seg } from '../lib/furigana.ts'
+import { KANJI_RE, parseFurigana, segsReading, splitAt, stripFurigana, type Seg } from '../lib/furigana.ts'
 import { lineBreaks } from '../lib/squares.ts'
 import type { Mark } from '../lib/types.ts'
 import { useSettings, type FuriganaMode } from '../store/settings.ts'
@@ -16,11 +16,25 @@ interface JaProps {
   tappable?: boolean
   className?: string
   block?: boolean
-  /** Text written into the blank of a fill-in sentence once it is answered. */
-  fill?: string
-  /** Squares of the blank (the longest answer): it keeps this width once it is filled. */
-  blank?: number
+  /** The blanks of the text, each under what stands between its brackets: a space, or its number in a longer text. */
+  blanks?: Blanks
 }
+
+/**
+ * The blank of a plain sentence: one box that is as wide as the longest answer from the start (on a line of its own if
+ * it must be), so it gives nothing away and nothing moves when the answer is written into it.
+ */
+export interface Blank {
+  /** Every answer that may be written here (furigana markup): the box has room for each. */
+  options?: readonly string[]
+  /** A typed answer: the same width for every question, in characters; a longer answer is written smaller. */
+  ems?: number
+  /** The answer, once answered (furigana markup). */
+  fill?: string
+}
+export type Blanks = Readonly<Record<string, Blank | undefined>>
+/** The key of the one blank of a sentence. */
+export const THE_BLANK = '　'
 
 /** Writes a run of the text with the places where a line may break; `skip` characters are passed over (the blank). */
 type Wrap = (run: string, skip?: number) => ReactNode
@@ -46,26 +60,56 @@ function wrapper(text: string): Wrap {
   }
 }
 
-/** The blank in plain text: its own squares; the answer is written into them and the text around it stays put. */
-function plain(textIn: string, key: string, wrap: Wrap, fill?: string, blank = 2): ReactNode {
-  if (!textIn.includes(BLANK)) return <Fragment key={key}>{wrap(textIn)}</Fragment>
-  const parts = textIn.split(BLANK)
-  const chars = fill === undefined ? undefined : [...fill]
+type WithRt = boolean | ((s: Seg) => boolean)
+
+/** What stands in the blank, with its own readings and places to break. */
+function words(text: string, withRt: WithRt): ReactNode {
+  const segs = parseFurigana(text)
+  return renderSegs(segs, withRt, 'w', overhangs(segs), wrapper(segs.map((s) => s.base).join('')))
+}
+
+function BlankBox({ blank: { options = [], ems, fill }, label, withRt, closed }: { blank: Blank; label: string; withRt: WithRt; closed: boolean }) {
+  const long = ems && fill !== undefined ? [...stripFurigana(fill)].length / ems : 0
+  return (
+    <span className="blank-box" data-testid="blank" data-done={fill !== undefined || undefined} data-closed={closed || undefined} style={ems ? { width: `${ems + 0.4}em` } : undefined}>
+      {/* (Without options: the height of a line with a reading.) */}
+      {(options.length ? options : ['{一|い}']).map((o, i) => (
+        <span key={i} className="blank-room" aria-hidden="true">
+          {words(o, withRt)}
+        </span>
+      ))}
+      {fill === undefined ? (
+        <span className="blank-label">{label === THE_BLANK ? <span className="sr-only">{BLANK}</span> : label}</span>
+      ) : (
+        <span className="blank-words" style={ems ? { whiteSpace: 'nowrap', fontSize: long > 1 ? `${(1 / long).toFixed(3)}em` : undefined } : undefined}>
+          {words(fill, withRt)}
+        </span>
+      )}
+    </span>
+  )
+}
+
+/** Plain text, which may hold blanks. */
+function plain(textIn: string, key: string, wrap: Wrap, withRt: WithRt, blanks: Blanks = {}): ReactNode {
+  // Every second piece is what stands between the brackets of a blank.
+  const parts = textIn.split(/（(　|[１-９])）/)
+  if (parts.length === 1) return <Fragment key={key}>{wrap(textIn)}</Fragment>
   return (
     <Fragment key={key}>
       {parts.map((p, i) => {
+        if (i % 2) return null
+        const label = i > 0 ? parts[i - 1] : undefined
+        // The number of another question: as it is printed.
+        const other = label !== undefined && label !== THE_BLANK && !blanks[label]
         // A closing mark right after the blank stays on its line.
-        const mark = i > 0 ? (/^[。、？！」』）]+/.exec(p)?.[0] ?? '') : ''
+        const mark = label !== undefined && !other ? (/^[。、？！」』）]+/.exec(p)?.[0] ?? '') : ''
         return (
           <Fragment key={i}>
-            {i > 0 && wrap('', BLANK.length)}
-            {i > 0 && (
+            {other && wrap(`（${label}）`)}
+            {label !== undefined && !other && wrap('', BLANK.length)}
+            {label !== undefined && !other && (
               <span className="whitespace-nowrap">
-                <span className={`blank-run ${chars ? 'sq-answer' : ''}`} data-testid="blank">
-                  {Array.from({ length: Math.max(blank, chars?.length ?? 0) }, (_, k) => (
-                    <span key={k}>{chars?.[k] ?? '　'}</span>
-                  ))}
-                </span>
+                <BlankBox blank={blanks[label] ?? {}} label={label} withRt={withRt} closed={mark !== ''} />
                 {mark}
               </span>
             )}
@@ -81,10 +125,11 @@ function plain(textIn: string, key: string, wrap: Wrap, fill?: string, blank = 2
 /**
  * A reading wider than its base would push the neighbouring characters away (a visible gap in
  * "妹 は"). Where the neighbour is kana, punctuation or the edge of the text, the reading may hang
- * over it, as printed furigana does: a negative margin on the <rt>, in the rt's own em.
+ * over it, as printed furigana does: a negative margin on the <rt>, in the rt's own em. Never over a blank: its box is
+ * as high as a reading.
  */
 function overhangs(segs: Seg[]): Map<Seg, string> {
-  const free = (ch: string | undefined) => ch === undefined || !KANJI_RE.test(ch)
+  const free = (ch: string | undefined) => ch === undefined || (!KANJI_RE.test(ch) && !'（）'.includes(ch))
   const out = new Map<Seg, string>()
   segs.forEach((s, i) => {
     if (s.rt === undefined) return
@@ -100,7 +145,7 @@ function overhangs(segs: Seg[]): Map<Seg, string> {
   return out
 }
 
-function renderSegs(segs: Seg[], withRt: boolean | ((s: Seg) => boolean), prefix: string, hang: Map<Seg, string>, wrap: Wrap, fill?: string, blank?: number): ReactNode[] {
+function renderSegs(segs: Seg[], withRt: WithRt, prefix: string, hang: Map<Seg, string>, wrap: Wrap, blanks?: Blanks): ReactNode[] {
   return segs.map((s, i) =>
     s.rt !== undefined && (typeof withRt === 'function' ? withRt(s) : withRt) ? (
       <Fragment key={prefix + i}>
@@ -111,7 +156,7 @@ function renderSegs(segs: Seg[], withRt: boolean | ((s: Seg) => boolean), prefix
         </ruby>
       </Fragment>
     ) : (
-      plain(s.base, prefix + i, wrap, fill, blank)
+      plain(s.base, prefix + i, wrap, withRt, blanks)
     ),
   )
 }
@@ -159,7 +204,7 @@ export function useFurigana(segs: readonly Seg[], furigana?: FuriganaMode | 'nev
 }
 
 /** Japanese text: always `lang="ja"` (Japanese glyph forms), with optional furigana. */
-export function Ja({ text, mark, furigana, tappable = true, className = '', block = false, fill, blank }: JaProps) {
+export function Ja({ text, mark, furigana, tappable = true, className = '', block = false, blanks }: JaProps) {
   const segs = parseFurigana(text)
   const hang = overhangs(segs)
   const { ref, withRt, className: furi, tap } = useFurigana(segs, furigana, tappable)
@@ -170,20 +215,20 @@ export function Ja({ text, mark, furigana, tappable = true, className = '', bloc
     const text = (list: Seg[]) => list.map((s) => s.base).join('')
     const wrap = wrapper(text(before) + (mark.mode === 'kana' ? segsReading(mid) : text(mid)) + text(after))
     // Written in the order they are read: each run moves the place in the text on.
-    const start = renderSegs(before, withRt, 'b', hang, wrap, fill, blank)
+    const start = renderSegs(before, withRt, 'b', hang, wrap, blanks)
     let middle: ReactNode
     if (mark.mode === 'kana') middle = <span className="ja-underline">{wrap(segsReading(mid))}</span>
-    else if (mark.mode === 'nofuri') middle = <span className="ja-underline">{renderSegs(mid, false, 'm', hang, wrap, fill, blank)}</span>
-    else if (mark.mode === 'highlight') middle = <mark className="ja-highlight">{renderSegs(mid, withRt, 'm', hang, wrap, fill, blank)}</mark>
-    else middle = <span className="ja-underline">{renderSegs(mid, withRt, 'm', hang, wrap, fill, blank)}</span>
+    else if (mark.mode === 'nofuri') middle = <span className="ja-underline">{renderSegs(mid, false, 'm', hang, wrap, blanks)}</span>
+    else if (mark.mode === 'highlight') middle = <mark className="ja-highlight">{renderSegs(mid, withRt, 'm', hang, wrap, blanks)}</mark>
+    else middle = <span className="ja-underline">{renderSegs(mid, withRt, 'm', hang, wrap, blanks)}</span>
     body = (
       <>
         {start}
         {middle}
-        {renderSegs(after, withRt, 'a', hang, wrap, fill, blank)}
+        {renderSegs(after, withRt, 'a', hang, wrap, blanks)}
       </>
     )
-  } else body = renderSegs(segs, withRt, 's', hang, wrapper(segs.map((s) => s.base).join('')), fill, blank)
+  } else body = renderSegs(segs, withRt, 's', hang, wrapper(segs.map((s) => s.base).join('')), blanks)
 
   const Tag = block ? 'p' : 'span'
   return (

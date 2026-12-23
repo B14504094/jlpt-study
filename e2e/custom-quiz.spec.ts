@@ -38,6 +38,8 @@ async function answerPractice(page: Page, skip: number[] = []) {
     if (await done.isVisible()) return i
     if (skip.includes(i)) {
       await page.keyboard.press('s')
+      await expect(page.getByTestId('feedback')).toHaveAttribute('data-correct', 'skipped')
+      await page.getByTestId('next').click()
     } else {
       await page.keyboard.press('1')
       await expect(page.getByTestId('feedback')).toBeVisible()

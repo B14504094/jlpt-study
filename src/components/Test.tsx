@@ -318,7 +318,7 @@ export function Test<A extends TestAnswer = number | null>({ questions, deck, mi
     <Stage
       testid="test"
       top={q.kind === 'type' ? 'phone' : undefined}
-      room={q.kind === 'build' ? '20rem' : undefined}
+      kind={q.kind === 'build' ? 'test-build' : 'test'}
       bar={
         <StageBar quit={quit} value={answered} max={total} count={count}>
           {timer}

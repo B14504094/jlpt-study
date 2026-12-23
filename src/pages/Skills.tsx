@@ -18,7 +18,7 @@ import { CheckIcon, ChevronRight } from '../components/icons.tsx'
 import { Ja } from '../components/Ja.tsx'
 import { LangText, Loc, Name } from '../components/Loc.tsx'
 import { Reason, Verdict } from '../components/Feedback.tsx'
-import { McView } from '../components/questions.tsx'
+import { McView, passageBlanks } from '../components/questions.tsx'
 import { PassageBlock } from '../components/reading.tsx'
 import { Button, EmptyState, PageHeader, btn } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
@@ -180,7 +180,7 @@ function ReadingRun({ data, id }: { data: SkillData; id: string }) {
   return (
     <div data-testid="reading-page">
       <PageHeader title={t(`reading.format.${format}` as Key)} back={back} />
-      <PassageBlock passage={view} translation={checked} />
+      <PassageBlock passage={view} blanks={passageBlanks(questions, checked)} translation={checked} />
       {passage && (
         <details className="more mb-4">
           <summary>{t('reading.glossary', { n: passage.glossary.length })}</summary>
@@ -309,7 +309,7 @@ function ListeningRun({ data, id }: { data: SkillData; id: string }) {
       </p>
       {revealed && (
         <div className="feedback mt-5" data-testid="feedback">
-          <Verdict correct={selected === q.answer} />
+          <Verdict outcome={selected === q.answer} />
           <Reason text={item.explain}>
             <Loc text={item.translation} block className="measure whitespace-pre-line text-soft" />
           </Reason>

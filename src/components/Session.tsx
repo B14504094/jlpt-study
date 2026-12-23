@@ -12,7 +12,7 @@ import { gradeFromAnswer, type Grade } from '../lib/srs.ts'
 import type { Question } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
 import { ConjItemRow } from './conj.tsx'
-import { Feedback } from './Feedback.tsx'
+import { Feedback, type Outcome } from './Feedback.tsx'
 import { MemoryView, PartsView, WriteView } from './handsOn.tsx'
 import { GrammarRow, VocabCard } from './items.tsx'
 import { allowNextLeave, useLeaveGuard } from './leaveGuard.ts'
@@ -48,8 +48,6 @@ export interface SessionProps {
   onComplete?: (correct: number, total: number) => void
   /** Rows for missed items that are not words, grammar points or conjugations (kanji, topic questions). */
   renderMissed?: (id: string) => ReactNode
-  /** Offer a Skip button (and the S key): a skipped question counts as not answered, not as a mistake. */
-  allowSkip?: boolean
   /**
    * Replaces the summary at the end: gets each question's result (true right, false wrong, null
    * skipped) in question order.
@@ -62,7 +60,7 @@ export interface SessionProps {
 interface Result {
   correct: boolean
   missedIds: string[]
-  /** Skipped: not answered (only with allowSkip). */
+  /** Skipped: not answered, which is not a mistake. */
   skipped?: boolean
 }
 
@@ -72,7 +70,7 @@ interface SavedSession {
   index: number
   selected: number | null
   typed: string
-  feedback: boolean | null
+  feedback: Outcome | null
   results: Result[]
 }
 
@@ -90,8 +88,11 @@ function isSavedSession(s: SavedSession | undefined): s is SavedSession {
   )
 }
 
-/** Runs a practice session: one question at a time with feedback, then a summary. */
-export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, onRestart: restart, track = true, onComplete, renderMissed, allowSkip = false, summary, note }: SessionProps) {
+/**
+ * Runs a practice session: one question at a time with feedback, then a summary. Any question can be skipped (the
+ * button, or S): its answer is shown, and nothing is recorded in spaced repetition or the mistakes list.
+ */
+export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, onRestart: restart, track = true, onComplete, renderMissed, summary, note }: SessionProps) {
   const t = useT()
   const lang = useLang()
   const answer = useProgress((s) => s.answer)
@@ -109,7 +110,9 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
   const [stopped, setStopped] = useState(false)
   const [selected, setSelected] = useState<number | null>(saved?.selected ?? null)
   const [typed, setTyped] = useState(saved?.typed ?? '')
-  const [feedback, setFeedback] = useState<boolean | null>(saved?.feedback ?? null)
+  const [feedback, setFeedback] = useState<Outcome | null>(saved?.feedback ?? null)
+  // A game that has ended (its Continue button shows) can no longer be skipped.
+  const [over, setOver] = useState(false)
   const [results, setResults] = useState<Result[]>(() => saved?.results ?? deck?.results.map((r) => ({ correct: r === true, missedIds: [], ...(r === null && { skipped: true }) })) ?? [])
   const clearMistake = mode === 'mistakes'
 
@@ -136,6 +139,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
     setSelected(null)
     setTyped('')
     setFeedback(null)
+    setOver(false)
     setIndex((i) => i + 1)
     window.scrollTo({ top: 0, behavior: 'instant' })
   }, [])
@@ -171,18 +175,20 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
 
   const skip = useCallback(() => {
     // Not an answer: nothing goes to spaced repetition or the mistakes list.
+    setSelected(null)
+    setTyped('')
     setResults((r) => [...r, { correct: false, missedIds: [], skipped: true }])
+    setFeedback('skipped')
     latestDeck.current?.onResult(index, null)
-    next()
-  }, [next, index])
+  }, [index])
 
   // S skips the question while it is unanswered (not while typing an answer).
+  const canSkip = feedback === null && !over && !done && total > 0
   useEffect(() => {
-    if (!allowSkip || feedback !== null || done) return
+    if (!canSkip) return
     const listener = (e: KeyboardEvent) => {
-      if (e.metaKey || e.ctrlKey || e.altKey || onControl(e.target)) return
-      const el = e.target as HTMLElement | null
-      if (el && (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA')) return
+      if (e.metaKey || e.ctrlKey || e.altKey || e.repeat) return
+      if (e.target instanceof Element && e.target.closest('input, textarea, select, dialog')) return
       if (e.key === 's' || e.key === 'S') {
         e.preventDefault()
         skip()
@@ -190,7 +196,9 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
     }
     window.addEventListener('keydown', listener)
     return () => window.removeEventListener('keydown', listener)
-  }, [allowSkip, feedback, done, skip])
+  }, [canSkip, skip])
+
+  const ended = useCallback(() => setOver(true), [])
 
   const completed = useRef(false)
   useEffect(() => {
@@ -217,13 +225,19 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
 
   if (done) {
     const correct = results.filter((r) => r.correct).length
+    const skipped = results.filter((r) => r.skipped).length
     const missed = [...new Set(results.flatMap((r) => r.missedIds))]
     return (
       <div data-testid="session-summary">
         <Result
           title={t('practice.summary.title')}
           value={`${Math.round((correct / results.length) * 100)}%`}
-          note={t(correct === results.length ? 'practice.summary.perfect' : 'practice.summary.score', { correct, total: results.length })}
+          note={
+            <>
+              {t(correct === results.length ? 'practice.summary.perfect' : 'practice.summary.score', { correct, total: results.length })}
+              {skipped > 0 && t('quiz.sep') + t('quiz.result.skipped', { n: skipped })}
+            </>
+          }
           actions={
             <>
               <Button onClick={onRestart}>{t('practice.summary.again')}</Button>
@@ -254,7 +268,9 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
   const firstId: string | undefined = q.itemIds[0]
   const v = firstId ? vocab.get(baseItemId(firstId)) : undefined
   const g = firstId ? grammar.get(firstId) : undefined
-  const picked = (q.kind === 'build' || q.kind === 'parts') && typed ? typed.split(',').map(Number) : undefined
+  // (The tiles of a skipped sentence stand in their right order.)
+  const picked = (q.kind === 'build' || q.kind === 'parts') && typed ? typed.split(',').map(Number) : q.kind === 'build' && feedback === 'skipped' ? q.orders[0] : undefined
+  const correct = typeof feedback === 'boolean' ? feedback : undefined
 
   const quit = (
     <Link
@@ -279,7 +295,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
   // The least of the links under a question: what is rarely needed.
   const quiet = (
     <div className="stage-quiet">
-      {allowSkip && !answered && (
+      {canSkip && (
         <button type="button" className="quiet" onClick={skip} data-testid="skip">
           {t('practice.skip')}
         </button>
@@ -305,14 +321,14 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
   return (
     <Stage
       top={q.kind === 'flash' ? 'always' : q.kind === 'type' ? 'phone' : undefined}
-      room={q.kind === 'build' ? '23rem' : q.kind === 'order' || q.kind === 'spot' ? '19rem' : q.kind === 'match' || q.kind === 'memory' ? '9rem' : undefined}
+      kind={q.kind}
       bar={<StageBar quit={quit} value={index} max={total} count={count} />}
       under={
         answered ? (
           <Feedback
             key={q.qid}
             q={q}
-            correct={feedback}
+            outcome={feedback}
             typed={typed}
             item={v}
             point={g}
@@ -326,9 +342,12 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
           <>
             {quiet}
             {index === 0 && note}
-            {(q.kind === 'mc' || q.kind === 'order' || q.kind === 'spot' || q.kind === 'build') && (
+            {q.kind !== 'type' && canSkip && (
               <Keys>
-                {q.kind === 'build' ? t('q.build.keys') : [t('practice.keysChoose'), t('practice.keysNext'), ...(allowSkip ? [t('practice.keysSkip')] : [])].join(lang === 'en' ? ' · ' : ' ‧ ')}
+                {[
+                  ...(q.kind === 'build' ? [t('q.build.keys')] : q.kind === 'mc' || q.kind === 'order' || q.kind === 'spot' ? [t('practice.keysChoose'), t('practice.keysNext')] : []),
+                  t('practice.keysSkip'),
+                ].join(lang === 'en' ? ' · ' : ' ‧ ')}
               </Keys>
             )}
           </>
@@ -365,7 +384,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
             // After a reload on the feedback: what was typed is still there.
             initial={typed}
             revealed={feedback !== null}
-            correct={feedback ?? undefined}
+            correct={correct}
             onSubmit={(input) => {
               setTyped(input)
               record(q, checkTyped(q, input))
@@ -377,7 +396,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
             q={q}
             picked={picked}
             revealed={feedback !== null}
-            correct={feedback ?? undefined}
+            correct={correct}
             onSubmit={(order) => {
               setTyped(order.join(','))
               record(q, buildCorrect(q, order))
@@ -419,6 +438,8 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
         {q.kind === 'memory' && (
           <MemoryView
             q={q}
+            revealed={feedback !== null}
+            onOver={ended}
             onDone={(missed) => {
               for (const id of q.itemIds) answer([id], gradeFromAnswer(!missed.includes(id)), { clearMistake, kind: 'memory' })
               setResults((r) => [...r, { correct: missed.length === 0, missedIds: missed }])
@@ -430,6 +451,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
           <FlashView
             vocab={v}
             grammar={g}
+            revealed={feedback !== null}
             onGrade={(grade: Grade) => {
               answer(q.itemIds, grade, { clearMistake })
               setResults((r) => [...r, { correct: grade >= 3, missedIds: grade >= 3 ? [] : q.itemIds }])
@@ -440,6 +462,8 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
         {q.kind === 'match' && (
           <MatchView
             q={q}
+            revealed={feedback !== null}
+            onOver={ended}
             onDone={(missed) => {
               for (const id of q.itemIds) answer([id], gradeFromAnswer(!missed.includes(id)), { clearMistake, kind: 'match' })
               setResults((r) => [...r, { correct: missed.length === 0, missedIds: missed }])

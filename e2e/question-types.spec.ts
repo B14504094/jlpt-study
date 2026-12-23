@@ -193,6 +193,8 @@ test.describe('phone, light, English', () => {
     await question(page, 'spot')
     const before = Object.keys(await savedMistakes(page)).length
     await page.keyboard.press('s')
+    await expect(page.getByTestId('feedback')).toHaveAttribute('data-correct', 'skipped')
+    await page.getByTestId('next').click()
     await expect(page.getByTestId('quiz-results')).toBeVisible()
     expect(Object.keys(await savedMistakes(page)).length).toBe(before)
   })
@@ -230,7 +232,16 @@ test.describe('desktop, dark, Chinese', () => {
       }
       await typeAnswer(page, 'ん')
       await expect(page.getByTestId('feedback')).toHaveAttribute('data-correct', 'false')
-      const reading = (await page.getByTestId('type-answer').getAttribute('data-reading'))!
+      // The answer to a blank stands in the blank (its reading over it), the answer to a transformation under the result.
+      const reading =
+        type === 'typedCloze'
+          ? await page.getByTestId('question').locator('.blank-words').evaluate((el) => {
+              const copy = el.cloneNode(true) as HTMLElement
+              for (const ruby of copy.querySelectorAll('ruby')) ruby.replaceWith([...ruby.querySelectorAll('rt')].map((rt) => rt.textContent).join(''))
+              return copy.textContent!.trim()
+            })
+          : (await page.getByTestId('type-answer').getAttribute('data-reading'))!
+      expect(reading).toMatch(/^[ぁ-ゖー]+$/)
       expect(Object.values(await savedMistakes(page))).toContain(type)
 
       const other = await browser.newContext({ viewport: { width: 1280, height: 800 } })

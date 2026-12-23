@@ -93,6 +93,7 @@ test('a quiz of 1,000 questions starts within a second', async ({ page }) => {
   // (Any type of question can come first, also a typed one: skip them.)
   for (const n of [2, 3]) {
     await page.getByRole('button', { name: 'Skip' }).click()
+    await page.getByTestId('next').click()
     await expect(page.getByText(`${n} / 1,000`).first()).toBeVisible()
   }
   // Other tests running at the same time can only make it slower, so the best of three counts.
@@ -148,6 +149,7 @@ test('a quiz is saved after every answer: a reload goes on, and Home offers to r
   for (let i = 5; i <= 40; i++) {
     await expect(page.getByText(`${i} / 40`).first()).toBeVisible()
     await page.keyboard.press('s')
+    await page.getByTestId('next').click()
   }
   await expect(page.getByTestId('quiz-score')).toContainText('of 40 correct')
   await expect(page.getByTestId('quiz-score')).toContainText('36 skipped')
@@ -359,6 +361,7 @@ test('an unfinished quiz of the old endless mode goes on in its first round, and
   const last = (await question(page).getAttribute('data-items'))!
   expect(new Set([...first, ...rest, last]).size).toBe(all)
   await page.keyboard.press('s')
+  await page.getByTestId('next').click()
   await expect(page.getByTestId('quiz-score')).toContainText(`of ${all} correct`)
 
   // Again, but this one is in its second round.
@@ -367,6 +370,7 @@ test('an unfinished quiz of the old endless mode goes on in its first round, and
   for (let i = 1; i < all; i++) {
     await expect(page.getByTestId('quiz-progress')).toContainText(`${i} / ${all}`)
     await page.keyboard.press('s')
+    await page.getByTestId('next').click()
   }
   await page.keyboard.press('1')
   await expect(page.getByTestId('feedback')).toBeVisible()

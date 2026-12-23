@@ -124,30 +124,60 @@
     border-left-color: transparent;
   }
 
-  /* The blank inside plain text: the same squares, in the line. */
-  .blank-run {
-    display: inline-flex;
-    margin-inline: 0.12em;
+  /* The blank in plain text: one box. Every answer lies in it unseen, so it has the size of the longest from the start. */
+  .blank-box {
+    display: inline-grid;
+    justify-items: center;
+    align-items: center;
+    box-sizing: border-box;
+    min-width: 2.4em;
+    max-width: 100%;
+    margin-inline: 0.1em;
+    padding-inline: 0.15em;
     border: 1px solid var(--color-act);
     background: var(--color-wash);
+    line-height: 1.75;
+    white-space: normal;
     vertical-align: baseline;
-    line-height: 1;
   }
-  .blank-run > span {
-    display: grid;
-    place-items: center;
-    width: 1.2em;
-    height: 1.2em;
-    border-left: 1px solid var(--color-grid);
+  /* A 。 or ？ after it stays on its line. */
+  .blank-box[data-closed] {
+    max-width: calc(100% - 1.1em);
   }
-  .blank-run > span:first-child {
-    border-left: 0;
+  .blank-box > * {
+    grid-area: 1 / 1;
+    min-width: 0;
   }
-  .blank-run.sq-answer {
-    border-color: transparent;
+  /* The box ends close under the words, clear of the readings of the next line. */
+  .blank-room,
+  .blank-words {
+    margin-bottom: -0.3em;
+  }
+  .blank-room {
+    visibility: hidden;
+  }
+  .blank-label {
+    font-size: 0.7em;
+    color: var(--color-act);
+  }
+  .blank-box[data-done] {
+    border-color: var(--color-good);
     background: var(--color-good-wash);
   }
+  /* (It appears in place: a transform here makes Chrome lay the lines with readings out again, 6 px higher.) */
+  .blank-words {
+    color: var(--color-good);
+    animation: appear 160ms ease-out;
+  }
+  .blank-words rt {
+    color: inherit;
+  }
 
+  @keyframes appear {
+    from {
+      opacity: 0;
+    }
+  }
   @keyframes write {
     from {
       opacity: 0;

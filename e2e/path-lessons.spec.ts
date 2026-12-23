@@ -79,6 +79,7 @@ test('a conjugation lesson: rule, table and examples, a drill with Skip, and 80%
   await page.getByTestId('lesson-start').click()
   await expect(page.getByTestId('question')).toBeVisible()
   await page.getByTestId('skip').click()
+  await page.getByTestId('next').click()
   await answerAll(page)
   await expect(page.getByTestId('session-summary')).toBeVisible()
 

@@ -22,7 +22,7 @@ import { Reason } from '../components/Feedback.tsx'
 import { GrammarRow, VocabCard } from '../components/items.tsx'
 import { Loc, TxtView } from '../components/Loc.tsx'
 import { PartsView } from '../components/handsOn.tsx'
-import { Ja } from '../components/Ja.tsx'
+import { Ja, THE_BLANK } from '../components/Ja.tsx'
 import { BuildView, McView, OrderView, SpotFix, SpotView, builtSentence } from '../components/questions.tsx'
 import { Test, type Answers } from '../components/Test.tsx'
 import { Pager } from '../components/Pager.tsx'
@@ -111,7 +111,7 @@ export function AnswerReview({ questions, answers }: { questions: readonly TestQ
                 </p>
               ) : (
                 <div data-testid="review-answer">
-                  {q.sentence ? <TxtView value={q.sentence} className="text-lg leading-loose" /> : <Ja text={q.word} furigana="never" className="text-2xl font-semibold" />}
+                  {q.sentence?.t === 'ja' ? <Ja text={q.sentence.furi} mark={q.sentence.mark} blanks={{ [THE_BLANK]: { fill: q.answer ?? q.reading } }} className="text-lg leading-loose" /> : q.sentence ? <TxtView value={q.sentence} className="text-lg leading-loose" /> : <Ja text={q.word} furigana="never" className="text-2xl font-semibold" />}
                   {(q.base || q.pattern) && (
                     <p className="mt-1 text-sm text-soft">
                       {q.base && <Ja text={q.base} className="mr-3 font-semibold" />}

@@ -1302,7 +1302,6 @@ function QuizSession({
         mode="practice"
         exitTo={review?.exitTo ?? '/quiz'}
         onRestart={onAgain}
-        allowSkip
         summary={(res) => results(res)}
         renderMissed={(id) => {
           const k = maps.kanji.get(id)

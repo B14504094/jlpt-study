@@ -11,7 +11,7 @@ import { speak, useJapaneseVoice } from '../lib/speech.ts'
 import type { Grade } from '../lib/srs.ts'
 import { ENDING_JA, type BuildQuestion, type Mark, type MatchQuestion, type McQuestion, type OrderQuestion, type PoliteEnding, type SpotQuestion, type TypeQuestion } from '../lib/types.ts'
 import { Answer, Answers, ResultMark, answerSize } from './answers.tsx'
-import { Ja } from './Ja.tsx'
+import { Ja, THE_BLANK, type Blanks } from './Ja.tsx'
 import { LangText, Loc, TxtView } from './Loc.tsx'
 import { ListeningPlayer } from './listening.tsx'
 import { PassageBlock } from './reading.tsx'
@@ -84,13 +84,48 @@ const ONE_CHAR = new Set(['kanaRead', 'kanaPick', 'kanjiMeaning', 'kanjiOwnReadi
 const ABOUT_TEXT = new Set(['reading', 'cloze', 'listening'])
 /** No reading is anywhere near this long; a pasted essay is cut here instead of being checked. */
 const MAX_TYPED = 60
-/** Options longer than this are clauses: the blank then shows the number of the answer instead of its words. */
+/** A blank of at most this many squares; longer options get one wide box in plain text. */
 const CLAUSE = 7
+/** Room for a typed answer, in characters: always the same, so it says nothing about the answer. */
+const TYPED_ROOM = 6
+
+/** The Japanese options of a question: what may be written into its blank. */
+const written = (q: McQuestion) => q.options.flatMap((o) => (o.t === 'ja' ? [o.furi] : []))
+
+/** The numbered blanks of a passage (text grammar), by number: the answer is written into each once it is revealed. */
+export function passageBlanks(questions: readonly McQuestion[], revealed: boolean): Blanks {
+  return Object.fromEntries(
+    questions.flatMap((q) => {
+      const n = q.variant === 'cloze' && q.prompt?.t === 'ja' ? /[１-９]/.exec(q.prompt.furi)?.[0] : undefined
+      const right = q.options[q.answer]
+      return n ? [[n, { options: written(q), fill: revealed && right.t === 'ja' ? right.furi : undefined }]] : []
+    }),
+  )
+}
 
 /** The Japanese a question is about: in squares when it is short, else as large plain text. */
-export function Prompt({ text, mark, blank = 0, fill, as }: { text: string; mark?: Mark; blank?: number; fill?: string; as: 'word' | 'one' | 'sentence' }) {
+export function Prompt({
+  text,
+  mark,
+  options,
+  typed = false,
+  fill,
+  as,
+}: {
+  text: string
+  mark?: Mark
+  /** What may be written into the blank: it is as wide as the longest, so it never gives the answer away. */
+  options?: readonly string[]
+  /** The answer is typed: the blank has the same width in every question. */
+  typed?: boolean
+  /** The answer, once answered: its words stand in the blank (furigana markup). */
+  fill?: string
+  as: 'word' | 'one' | 'sentence'
+}) {
   const max = useCols()
-  if (!fitsSquares(text, blank, mark)) return <Ja block text={text} mark={mark} blank={blank} fill={fill && stripFurigana(fill)} className="q-text" />
+  const blank = text.includes(BLANK) ? Math.max(...(options?.length ? options.map((o) => [...stripFurigana(o)].length) : [2])) : 0
+  if ((blank > 0 && (typed || blank > CLAUSE)) || !fitsSquares(text, blank, mark))
+    return <Ja block text={text} mark={mark} blanks={{ [THE_BLANK]: { options, fill, ems: typed ? TYPED_ROOM : undefined } }} className="q-text" />
   return (
     <div className={as === 'sentence' ? 'q-sentence' : as === 'one' ? 'q-one' : 'q-word'}>
       {as === 'word' && !mark ? <WordSquares text={text} max={max} /> : <Squares text={text} mark={mark} blank={blank} fill={fill} max={max} tight={as === 'one'} />}
@@ -131,14 +166,13 @@ export function McView({
   const hasVoice = useJapaneseVoice()
   const { hideOptions, transcript } = listeningView(q.clip, { revealed, exam, hasVoice })
 
-  // The blank is as wide as the longest option, so it never gives the answer away; once answered it holds the right one.
   const prompt = q.prompt
-  const lengths = q.options.map((o) => (o.t === 'ja' ? [...stripFurigana(o.furi)].length : 0))
-  const hasBlank = prompt?.t === 'ja' && prompt.furi.includes(BLANK)
-  const longest = Math.max(...lengths)
-  const blank = !hasBlank ? 0 : longest === 0 ? 2 : longest > CLAUSE ? 4 : longest
+  const options = written(q)
+  const longest = Math.max(0, ...options.map((o) => [...stripFurigana(o)].length))
   const right = q.options[q.answer]
-  const fill = !revealed || !hasBlank || right?.t !== 'ja' ? undefined : longest > CLAUSE ? String(q.answer + 1) : right.furi
+  const fill = revealed && right?.t === 'ja' ? right.furi : undefined
+  // The numbers of a passage's blanks stay with their question.
+  const blanks = q.variant === 'cloze' ? passageBlanks([q], revealed) : undefined
   // Spellings are compared by eye: large, one square a character.
   const glyphs = q.variant === 'kanjiWrite'
   const size = q.variant === 'kanaRead' ? 'short' : glyphs && longest > 2 ? 'long' : answerSize(q.options)
@@ -149,7 +183,7 @@ export function McView({
           ? formInstruction(t, q.variant === 'conj' ? 'q.conj' : 'q.conjSpot', q.form, q.ending)
           : t(`q.${q.variant}` as Key)}
       </Instruction>
-      {q.passage && <PassageBlock key={q.passage.id} passage={q.passage} translation={revealed && compact} />}
+      {q.passage && <PassageBlock key={q.passage.id} passage={q.passage} blanks={blanks} translation={revealed && compact} />}
       <div className={q.passage && 'q-side'}>
         {q.clip && <ListeningPlayer clip={q.clip} options={spokenTexts} transcript={transcript} />}
         {q.ask && <Loc text={q.ask} block className="mb-3 text-lg font-semibold leading-relaxed" />}
@@ -158,11 +192,18 @@ export function McView({
           (prompt.t === 'loc' ? (
             <Loc text={prompt.text} block className={ONE_CHAR.has(q.variant) ? 'text-5xl font-semibold' : 'text-title font-semibold'} />
           ) : ABOUT_TEXT.has(q.variant) ? (
-            <Ja block text={prompt.furi} mark={prompt.mark} className="text-ex font-semibold" />
+            <Ja block text={prompt.furi} mark={prompt.mark} blanks={blanks} className="text-ex font-semibold" />
           ) : q.variant === 'pattern' ? (
             <Pattern text={prompt.furi} />
           ) : (
-            <Prompt text={prompt.furi} mark={prompt.mark} blank={blank} fill={fill} as={ONE_CHAR.has(q.variant) ? 'one' : WORD_PROMPT.has(q.variant) ? 'word' : 'sentence'} />
+            <Prompt
+              // The missing kanji of a word (〇校) is written into it in the same way.
+              text={q.variant === 'kanjiFill' && fill ? prompt.furi.replace(/〇/g, fill) : prompt.furi}
+              mark={prompt.mark}
+              options={options}
+              fill={fill}
+              as={ONE_CHAR.has(q.variant) ? 'one' : WORD_PROMPT.has(q.variant) ? 'word' : 'sentence'}
+            />
           ))}
         {q.hint && <Loc text={q.hint} block className="mt-2 text-soft" />}
         {q.gloss && (
@@ -208,29 +249,67 @@ export function McView({
   )
 }
 
+/** What a game (pairs) tells the session. */
+export interface GameProps {
+  /** Skipped: the pairs are shown, nothing can be turned or matched any more. */
+  revealed?: boolean
+  /** The game has ended: it can no longer be skipped. */
+  onOver?: () => void
+  onDone: (missed: string[]) => void
+}
+
 /** Spellings of up to five characters fit in squares of 48 px beside each other on a phone. */
 const GLYPHS = 5
 
-/** ★ questions: four empty places in a sentence. Once answered each place shows the number of its piece. */
+/**
+ * ★ questions: four empty places in a sentence. They stand in one box with room for all of the words, which are written
+ * into it in their order once answered; the word at the ★ is marked.
+ */
 export function OrderView({ q, compact = false, ...choice }: { q: OrderQuestion; compact?: boolean } & ChoiceProps) {
   const t = useT()
   const { revealed, onSelect, locked } = choice
   useNumberKeys(!revealed && !locked, 4, onSelect)
+  // A closing mark right after the places stays with the last.
+  const mark = /^[。、？！」]+/.exec(q.suffix)?.[0] ?? ''
+  const suffix = q.suffix.slice(mark.length)
+  const pieces = (order: readonly number[], star?: number) =>
+    order.map((i, k) => (
+      <span key={i} className={k === order.length - 1 && mark ? 'whitespace-nowrap' : undefined}>
+        <span className="piece" data-star={k === star || undefined}>
+          <Ja text={q.pieces[i]} tappable={false} />
+        </span>
+        {k === order.length - 1 && mark}
+      </span>
+    ))
   // A short ending (です。) stays in one piece instead of leaving one character on a line of its own.
-  const ending = [...stripFurigana(q.suffix)].length <= 8 ? 'whitespace-nowrap' : undefined
+  const ending = [...stripFurigana(suffix)].length <= 8 ? 'whitespace-nowrap' : undefined
   return (
     <div className={compact ? 'q q-compact' : 'q'}>
       <Instruction>{t('q.order')}</Instruction>
       <div lang="ja" className="q-text">
         {q.prefix && <Ja text={q.prefix} />}
-        {[0, 1, 2, 3].map((i) => (
-          <span key={i} className="slot" data-star={i === q.starSlot || undefined} data-done={revealed || undefined}>
-            {revealed ? q.correct[i] + 1 : i === q.starSlot ? '★' : '　'}
-          </span>
-        ))}
-        {q.suffix && (
+        <span className="blank-box order-box" data-testid="blank" data-done={revealed || undefined}>
+          {[q.correct, [0, 1, 2, 3]].map((order, k) => (
+            <span key={k} className="blank-room" aria-hidden="true">
+              {pieces(order)}
+            </span>
+          ))}
+          {revealed ? (
+            <span className="blank-words">{pieces(q.correct, q.starSlot)}</span>
+          ) : (
+            <span className="slots">
+              {[0, 1, 2, 3].map((i) => (
+                <span key={i} className="slot" data-star={i === q.starSlot || undefined}>
+                  {i === q.starSlot ? '★' : '　'}
+                </span>
+              ))}
+              {mark && <span>{mark}</span>}
+            </span>
+          )}
+        </span>
+        {suffix && (
           <span className={ending}>
-            <Ja text={q.suffix} />
+            <Ja text={suffix} />
           </span>
         )}
       </div>
@@ -284,7 +363,7 @@ export function TypeView({
   q: TypeQuestion
   item: VocabItem | undefined
   revealed: boolean
-  /** Once checked: was it right? */
+  /** Once checked: was it right? (Not set for a question that was skipped.) */
   correct?: boolean
   onSubmit: (input: string) => void
   /** Do not play the audio on mount. */
@@ -347,8 +426,7 @@ export function TypeView({
       {q.audio && <SpeakButton text={q.audio} size="lg" />}
       {q.sentence && (
         <div data-testid="type-sentence">
-          {/* One square, however long the answer is. */}
-          {q.sentence.t === 'ja' ? <Prompt text={q.sentence.furi} mark={q.sentence.mark} blank={1} as="sentence" /> : <TxtView value={q.sentence} className="text-title" />}
+          {q.sentence.t === 'ja' ? <Prompt text={q.sentence.furi} mark={q.sentence.mark} typed fill={revealed ? (q.answer ?? q.reading) : undefined} as="sentence" /> : <TxtView value={q.sentence} className="text-title" />}
         </div>
       )}
       {(q.base || q.pattern) && (
@@ -380,7 +458,7 @@ export function TypeView({
           {item && <Loc text={meaningText(item)} block className="mt-1 text-soft" />}
         </div>
       )}
-      <TypedSquares value={typed} state={revealed ? (correct ? 'right' : 'wrong') : undefined}>
+      <TypedSquares value={typed} state={!revealed || correct === undefined ? undefined : correct ? 'right' : 'wrong'} closed={revealed}>
         <input
           ref={input}
           lang={kanaInput ? 'ja' : 'en'}
@@ -418,7 +496,7 @@ export function TypeView({
 }
 
 /** What is typed, one square a character, and one more to write in: how long the answer is stays unknown. */
-function TypedSquares({ value, state, children }: { value: string; state?: 'right' | 'wrong'; children: ReactNode }) {
+function TypedSquares({ value, state, closed, children }: { value: string; state?: 'right' | 'wrong'; closed: boolean; children: ReactNode }) {
   const chars = [...value]
   return (
     <span className="typed" data-state={state}>
@@ -428,7 +506,7 @@ function TypedSquares({ value, state, children }: { value: string; state?: 'righ
             <span className="sq-ch">{c}</span>
           </span>
         ))}
-        <span className={`sq ${state ? 'invisible' : 'sq-now'}`} />
+        <span className={`sq ${closed ? 'invisible' : 'sq-now'}`} />
       </span>
       {children}
     </span>
@@ -532,7 +610,7 @@ export function BuildView({
                   data-tile
                   onClick={() => remove(i)}
                   className="tile"
-                  data-state={revealed ? (correct ? 'right' : 'wrong') : 'on'}
+                  data-state={!revealed || correct === undefined ? 'on' : correct ? 'right' : 'wrong'}
                 >
                   <Ja text={q.tiles[i]} tappable={false} />
                 </button>
@@ -567,9 +645,9 @@ export function BuildView({
               )
             })}
           </div>
-          <div className="flex flex-wrap gap-2">
+          <div className="flex gap-2">
             {!onChange && (
-              <Button className="order-last w-full sm:order-first sm:w-56" disabled={!full} onClick={() => onSubmit(picked)} data-testid="build-check">
+              <Button className="order-last flex-2 sm:order-first sm:w-56 sm:flex-none" disabled={!full} onClick={() => onSubmit(picked)} data-testid="build-check">
                 {t('practice.check')}
               </Button>
             )}
@@ -594,6 +672,9 @@ export function builtSentence(q: BuildQuestion, order = q.orders[0]): string {
   return q.start + order.map((i) => q.tiles[i]).join('') + q.end
 }
 
+/** A sentence of more characters than this is long (four rows of parts on a phone). */
+const SPOT_LONG = 26
+
 /** Error spotting: the sentence in tappable parts. */
 export function SpotView({ q, compact = false, ...choice }: { q: SpotQuestion; compact?: boolean } & ChoiceProps) {
   const t = useT()
@@ -602,7 +683,7 @@ export function SpotView({ q, compact = false, ...choice }: { q: SpotQuestion; c
   return (
     <div className={compact ? 'q q-compact' : 'q'}>
       <Instruction>{t('q.spot')}</Instruction>
-      <div lang="ja" className="spot" data-testid="spot-parts">
+      <div lang="ja" className="spot" data-long={[...stripFurigana(q.parts.join(''))].length > SPOT_LONG || undefined} data-testid="spot-parts">
         {q.parts.map((p, i) => {
           const state = stateFor(i, q.answer, choice)
           return (
@@ -618,6 +699,7 @@ export function SpotView({ q, compact = false, ...choice }: { q: SpotQuestion; c
               onClick={() => onSelect(i)}
               className="spot-part"
             >
+              {/* Above the box, in the space between the rows: never over a reading. */}
               {i < 9 && !revealed && <span className="spot-n">{i + 1}</span>}
               <ResultMark state={state} className="spot-mark" />
               <Ja text={p} tappable={false} />
@@ -634,7 +716,7 @@ export function SpotView({ q, compact = false, ...choice }: { q: SpotQuestion; c
 export function SpotFix({ q }: { q: SpotQuestion }) {
   const t = useT()
   return (
-    <p className="mt-2 flex flex-wrap items-baseline gap-x-2" data-testid="spot-fix">
+    <p className="mt-1 flex flex-wrap items-baseline gap-x-2" data-testid="spot-fix" data-needed>
       <span>{t(`q.spot.kind.${q.mistake}`)}</span>
       <Ja text={q.parts[q.answer]} tappable={false} className="text-ex text-bad line-through" />
       <span aria-hidden>→</span>
@@ -651,10 +733,13 @@ export function spotFixed(q: SpotQuestion): string {
 export function FlashView({
   vocab,
   grammar,
+  revealed = false,
   onGrade,
 }: {
   vocab?: VocabItem
   grammar?: GrammarPoint
+  /** Skipped: the feedback shows the other side. */
+  revealed?: boolean
   onGrade: (grade: Grade) => void
 }) {
   const t = useT()
@@ -666,7 +751,7 @@ export function FlashView({
     { grade: 4, key: 'practice.grade.good' },
     { grade: 5, key: 'practice.grade.easy' },
   ]
-  useNumberKeys(flipped, 4, (i) => onGrade(grades[i].grade))
+  useNumberKeys(flipped && !revealed, 4, (i) => onGrade(grades[i].grade))
   // The flip button disappears when pressed: keyboard focus moves to the grades (the group, not a grade, so Enter cannot grade by accident).
   const gradeGroup = useRef<HTMLDivElement>(null)
   useEffect(() => {
@@ -674,7 +759,7 @@ export function FlashView({
     gradeGroup.current?.focus({ preventScroll: true })
   }, [flipped])
   useEffect(() => {
-    if (flipped) return
+    if (flipped || revealed) return
     const listener = (e: KeyboardEvent) => {
       if ((e.key === ' ' || e.key === 'Enter') && !onControl(e.target)) {
         e.preventDefault()
@@ -683,7 +768,7 @@ export function FlashView({
     }
     window.addEventListener('keydown', listener)
     return () => window.removeEventListener('keydown', listener)
-  }, [flipped])
+  }, [flipped, revealed])
 
   const example = vocab
     ? { furigana: vocab.example.furigana, translation: { en: vocab.example.en, zhHant: vocab.example.zhHant }, mark: targetMark(vocab.example.ja, vocab.example.target), level: vocab.level }
@@ -725,7 +810,7 @@ export function FlashView({
         </div>
       )}
       <Under>
-        <div className="stage-next">
+        <div className="stage-next" hidden={revealed}>
           {!flipped ? (
             <Button className="w-full lg:w-56" onClick={() => setFlipped(true)} data-testid="flash-flip">
               {t('practice.flip')}
@@ -746,7 +831,7 @@ export function FlashView({
   )
 }
 
-export function MatchView({ q, onDone }: { q: MatchQuestion; onDone: (missed: string[]) => void }) {
+export function MatchView({ q, revealed = false, onOver, onDone }: GameProps & { q: MatchQuestion }) {
   const t = useT()
   const order = useMemo(() => {
     const rng = mulberry32(q.pairs.length * 7919 + q.qid.length * 104729 + q.pairs[0].itemId.charCodeAt(q.pairs[0].itemId.length - 1))
@@ -761,14 +846,17 @@ export function MatchView({ q, onDone }: { q: MatchQuestion; onDone: (missed: st
   const [over, setOver] = useState<'done' | 'timeout' | null>(null)
 
   useEffect(() => {
-    if (over) return
+    if (over) onOver?.()
+  }, [over, onOver])
+  useEffect(() => {
+    if (over || revealed) return
     if (seconds <= 0) {
       setOver('timeout')
       return
     }
     const id = setTimeout(() => setSeconds((s) => s - 1), 1000)
     return () => clearTimeout(id)
-  }, [seconds, over])
+  }, [seconds, over, revealed])
 
   useEffect(() => {
     if (left === null || right === null) return
@@ -807,7 +895,7 @@ export function MatchView({ q, onDone }: { q: MatchQuestion; onDone: (missed: st
             key={p.itemId}
             type="button"
             data-testid={`match-${side}-${p.itemId}`}
-            disabled={matched.includes(p.itemId) || over !== null || wrongPair !== null}
+            disabled={matched.includes(p.itemId) || over !== null || revealed || wrongPair !== null}
             onClick={() => (side === 'left' ? setLeft : setRight)(p.itemId)}
             aria-pressed={(side === 'left' ? left : right) === p.itemId}
             className="tile min-h-16 w-full"
@@ -847,16 +935,6 @@ export function MatchView({ q, onDone }: { q: MatchQuestion; onDone: (missed: st
       )}
     </div>
   )
-}
-
-/** The complete sentence of a fill-in or ordering question, for feedback. */
-export function completedSentence(q: McQuestion | OrderQuestion): string | undefined {
-  if (q.kind === 'order') return q.prefix + q.correct.map((i) => q.pieces[i]).join('') + q.suffix
-  if ((q.variant === 'fill' || q.variant === 'particle' || q.variant === 'context' || q.variant === 'topic') && q.prompt?.t === 'ja') {
-    const answer = q.options[q.answer]
-    if (answer.t === 'ja' && q.prompt.furi.includes('（　）')) return q.prompt.furi.replace('（　）', answer.furi)
-  }
-  return undefined
 }
 
 export function plainOption(q: McQuestion | OrderQuestion, index: number): string {

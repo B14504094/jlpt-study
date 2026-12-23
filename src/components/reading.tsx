@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { useT } from '../i18n/index.ts'
 import type { PassageView } from '../lib/types.ts'
-import { Ja } from './Ja.tsx'
+import { Ja, type Blanks } from './Ja.tsx'
 import { Loc, Name } from './Loc.tsx'
 
 /** A notice, timetable or price list for information retrieval. */
@@ -43,7 +43,16 @@ export function NoticeBlock({ notice }: { notice: NonNullable<PassageView['notic
 }
 
 /** A reading passage: title, text (and second text or notice), translation on request. */
-export function PassageBlock({ passage, translation = false }: { passage: PassageView; translation?: boolean }) {
+export function PassageBlock({
+  passage,
+  translation = false,
+  blanks,
+}: {
+  passage: PassageView
+  translation?: boolean
+  /** The numbered blanks that are asked about: their answers are written into the text. */
+  blanks?: Blanks
+}) {
   const t = useT()
   const [open, setOpen] = useState(false)
   return (
@@ -51,7 +60,7 @@ export function PassageBlock({ passage, translation = false }: { passage: Passag
       <Name text={passage.title} block className="mb-2 text-sm font-semibold text-soft" />
       {passage.textB && <p className="mb-1 text-sm font-bold">A</p>}
       {passage.paragraphs.map((p, i) => (
-        <Ja key={i} text={p} block className="mb-2 text-lg leading-loose last:mb-0" />
+        <Ja key={i} text={p} blanks={blanks} block className="mb-2 text-lg leading-loose last:mb-0" />
       ))}
       {passage.textB && (
         <>

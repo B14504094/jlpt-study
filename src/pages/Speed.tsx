@@ -199,7 +199,7 @@ function SpeedRun({ data, kind, lesson }: { data: LevelData; kind: Kind; lesson:
 
       {phase === 'run' && item && choices && (
         <Stage
-          room="9rem"
+          kind="speed"
           bar={
             <StageBar
               quit={

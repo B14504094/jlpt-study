@@ -388,7 +388,6 @@ function LessonDrill({ level, lesson, content }: { level: Level; lesson: ConjLes
       mode="practice"
       exitTo={`/level/${level}/conjugation/${lesson}`}
       onRestart={() => setRun(build())}
-      allowSkip
       onComplete={(correct, total) => {
         // 80 % or more finishes the lesson's step on the path.
         if (total > 0 && correct >= total * PASS_SHARE) markDone(doneKey.conjLesson(level, lesson), Math.round((correct / total) * 100))

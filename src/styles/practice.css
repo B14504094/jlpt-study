@@ -1,14 +1,35 @@
 /*
  * One question on the screen (components/Stage.tsx): a bar, the question with its answers as one group in the middle,
- * and the room under it for the feedback. The feedback hangs in that room without a size of its own, so answering never
- * moves the question.
+ * and the room under it for its controls. What hangs in that room has no size of its own, so answering never moves the
+ * question. The feedback is a panel at the bottom of a phone, and hangs in the room on a computer.
  */
 @layer components {
   .stage {
-    --room: 15.5rem;
+    /* Skip and the other quiet links. */
+    --room: 4rem;
     display: flex;
     flex-direction: column;
     min-height: 100svh;
+    /* The answers behind the panel can be scrolled to. */
+    margin-bottom: var(--panel, 0px);
+  }
+  .stage[data-kind='type'] {
+    --room: 11rem;
+  }
+  .stage[data-kind='build'] {
+    --room: 20rem;
+  }
+  .stage[data-kind='write'],
+  .stage[data-kind='parts'],
+  .stage[data-kind='match'],
+  .stage[data-kind='memory'],
+  .stage[data-kind='speed'],
+  .stage[data-kind='flash'],
+  .stage[data-kind='test'] {
+    --room: 9.5rem;
+  }
+  .stage[data-kind='test-build'] {
+    --room: 20rem;
   }
   .stage-bar {
     display: flex;
@@ -27,9 +48,9 @@
     max-width: 60rem;
     margin-inline: auto;
   }
-  /* The group is in the middle, or higher when the room under it would be less than the feedback needs. */
+  /* The group is in the middle, a little higher on a phone, where the feedback rises from the bottom. */
   .stage-main::before {
-    flex: 1 1 0;
+    flex: 0.7 1 0;
     min-height: 0.5rem;
     content: '';
   }
@@ -59,9 +80,79 @@
     border-top: 1px solid var(--color-line);
     background: var(--color-paper);
   }
+  /* The feedback of a phone: up to the end of the sentence (Feedback.tsx), Next always in sight, the rest scrolls. */
+  @media (max-width: 1023px) {
+    .panel {
+      position: fixed;
+      z-index: 20;
+      inset: auto 0 0;
+      display: flex;
+      flex-direction: column;
+      max-height: min(var(--panel-max, 60svh), calc(100svh - 3.5rem));
+      border-top: 1px solid var(--color-edge);
+      background: var(--color-sheet);
+      animation: rise 160ms ease-out;
+    }
+    .panel:has(.more[open]) {
+      max-height: calc(100svh - 3.5rem);
+    }
+    .panel > .feedback {
+      min-height: 0;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      padding: 0.75rem max(1rem, calc((100vw - 60rem) / 2)) 0.25rem;
+      animation: none;
+    }
+    .panel > .stage-next {
+      position: static;
+      flex: none;
+      background: none;
+      padding-inline: max(1rem, calc((100vw - 60rem) / 2));
+    }
+  }
+  @keyframes rise {
+    from {
+      transform: translateY(100%);
+    }
+  }
+  .feedback-foot {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 0 1.5rem;
+  }
+  .feedback-foot > .more {
+    margin-top: 0;
+  }
+  .feedback-foot > .more[open] {
+    flex: 1 0 100%;
+  }
   @media (min-width: 1024px) {
     .stage {
       --room: 18rem;
+      margin-bottom: 0;
+    }
+    .stage[data-kind='type'],
+    .stage[data-kind='write'],
+    .stage[data-kind='parts'],
+    .stage[data-kind='flash'],
+    .stage[data-kind='test'] {
+      --room: 18rem;
+    }
+    .stage[data-kind='build'] {
+      --room: 23rem;
+    }
+    .stage[data-kind='order'],
+    .stage[data-kind='spot'] {
+      --room: 19rem;
+    }
+    .stage[data-kind='match'],
+    .stage[data-kind='memory'],
+    .stage[data-kind='speed'] {
+      --room: 9rem;
+    }
+    .panel {
+      display: contents;
     }
     .feedback,
     .q-do {
@@ -69,6 +160,9 @@
     }
     .stage-bar {
       min-height: 4.5rem;
+    }
+    .stage-main::before {
+      flex: 1 1 0;
     }
     .stage[data-top='phone'] .stage-main::before {
       flex: 1 1 0;
@@ -84,7 +178,7 @@
       border: 0;
       background: none;
     }
-    .stage-under:has(.stage-next) > .feedback {
+    .stage-under:has(.stage-next) .feedback {
       padding-right: 14rem;
     }
   }
@@ -220,13 +314,53 @@
     line-height: 1;
     text-align: center;
   }
-  /* ★ questions: the four places. */
+  /* ★ questions: the four places, in a box with room for the words that will stand in them. */
+  .order-box {
+    min-width: 7em;
+    margin-bottom: 0.2em;
+    padding: 0;
+    border-color: transparent;
+    background: none;
+  }
+  .order-box[data-done] {
+    border-color: transparent;
+    background: none;
+  }
+  .order-box > .blank-room,
+  .order-box > .blank-words {
+    margin-bottom: 0;
+  }
+  .slots {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-columns: auto;
+    grid-auto-flow: column;
+    gap: 0.25em;
+    width: 100%;
+  }
+  .piece {
+    display: inline-block;
+    max-width: 100%;
+    margin-inline: 0.1em;
+    padding-inline: 0.12em;
+    border-bottom: 2px solid var(--color-frame);
+    line-height: 1.75;
+  }
+  .piece [lang='ja'] {
+    font-size: inherit;
+  }
+  .piece[data-star] {
+    border-color: var(--color-good);
+    background: var(--color-good-wash);
+    color: var(--color-good);
+  }
+  .piece[data-star] rt {
+    color: inherit;
+  }
   .slot {
-    display: inline-grid;
+    display: grid;
     place-items: center;
-    width: 1.7em;
-    height: 1.3em;
-    margin-inline: 0.12em;
+    height: 1.4em;
     border: 1px solid var(--color-edge);
     background: var(--color-sheet);
     color: var(--color-soft);
@@ -239,42 +373,44 @@
     background: var(--color-wash);
     color: var(--color-act);
   }
-  .slot[data-done][data-star] {
-    border-color: var(--color-good);
-    background: var(--color-good-wash);
-    color: var(--color-good);
-    font-weight: 700;
-  }
 
   /* Find the mistake: the sentence itself is what is tapped. */
   .spot {
     display: flex;
     flex-wrap: wrap;
-    gap: 1rem 0.25rem;
+    /* The rows leave the height of a number or a mark between them, and above the first. */
+    gap: 1.25rem 0.25rem;
+    padding-top: 1.25rem;
     font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.25rem);
-    line-height: 1.8;
+    line-height: 1.7;
+  }
+  /* A long sentence keeps its whole length above the feedback of a phone. */
+  @media (max-width: 767px) {
+    .spot[data-long] {
+      font-size: 1.25rem;
+    }
   }
   .spot-part {
     position: relative;
-    min-width: 2.75rem;
+    /* As wide as the longest mark (你選的). */
+    min-width: 3.5rem;
+    min-height: 2.75rem;
     padding: 0.375rem 0.375rem 0;
     border: 1px solid var(--color-edge);
     background: var(--color-sheet);
     line-height: inherit;
   }
-  /* The number (for the keyboard) and the mark sit on the upper edge, clear of the readings. */
+  /* The number (for the keyboard) and the mark stand above the box, outside it: they never cover a reading. */
   .spot-n,
   .spot-mark {
     position: absolute;
-    bottom: calc(100% - 0.375rem);
-    padding-inline: 0.2rem;
-    background: var(--color-paper);
+    bottom: calc(100% + 0.1875rem);
     font-family: var(--font-sans);
     font-size: 0.75rem;
     line-height: 1.2;
   }
   .spot-n {
-    left: 0.25rem;
+    left: 0;
     display: none;
     color: var(--color-soft);
   }
@@ -389,10 +525,10 @@
   .answer[data-state='selected'] {
     box-shadow: inset 0 0 0 2px var(--color-act);
   }
+  /* (Not bold: a wider line could break in another place, and the question would move.) */
   .answer[data-state='correct'] {
     background: var(--color-good-wash);
     color: var(--color-good);
-    font-weight: 700;
   }
   .answer[data-state='wrong'] {
     background: var(--color-bad-wash);
@@ -597,6 +733,9 @@
     font-weight: 700;
     line-height: 1.4;
   }
+  .verdict {
+    color: var(--color-soft);
+  }
   .verdict[data-right='true'] {
     color: var(--color-good);
   }
@@ -657,5 +796,56 @@
   }
   .sheet[lang='zh-Hant'] {
     font-family: var(--font-zh);
+  }
+
+  /* A short phone (iPhone Safari with its bars): the group starts higher and everything is a little closer. */
+  @media (max-width: 1023px) and (max-height: 740px) {
+    .stage {
+      --room: 3.5rem;
+    }
+    .stage-main::before {
+      flex: 0.25 1 0;
+    }
+    /* A sentence in parts is tall, and its translation has to stay above the feedback. */
+    .stage[data-kind='spot'] .stage-main::before {
+      flex: none;
+    }
+    .stage:not([data-kind='type']) .stage-under {
+      padding-top: 0.5rem;
+    }
+    .q-do {
+      margin-bottom: 0.5rem;
+    }
+    .answers {
+      margin-top: 1.125rem;
+    }
+    .answer {
+      min-height: 3.25rem;
+    }
+    .answers[data-size='short'] .answer {
+      min-height: 3.75rem;
+    }
+  }
+  /* A small laptop. */
+  @media (min-width: 1024px) and (max-height: 740px) {
+    .stage-bar {
+      min-height: 3.5rem;
+    }
+    .stage-under {
+      padding-top: 1rem;
+    }
+    .stage-next {
+      top: 1rem;
+    }
+    .answers {
+      margin-top: 1rem;
+    }
+    .answer {
+      min-height: 4.5rem;
+      padding-block: 0.375rem;
+    }
+    .stage-main::before {
+      flex: 0.35 1 0;
+    }
   }
 }

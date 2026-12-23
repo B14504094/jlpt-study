@@ -132,14 +132,12 @@ export function TxtView({
   className,
   furigana,
   tappable,
-  fill,
 }: {
   value: Txt
   className?: string
   furigana?: 'always' | 'hidden' | 'tap' | 'never'
   tappable?: boolean
-  fill?: string
 }) {
-  if (value.t === 'ja') return <Ja text={value.furi} mark={value.mark} className={className} furigana={furigana} tappable={tappable} fill={fill} />
+  if (value.t === 'ja') return <Ja text={value.furi} mark={value.mark} className={className} furigana={furigana} tappable={tappable} />
   return <Loc text={value.text} className={className} />
 }

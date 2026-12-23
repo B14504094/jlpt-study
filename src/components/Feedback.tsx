@@ -1,20 +1,21 @@
 /**
- * What an answer brings: right or wrong, the translation, one short reason; everything else is under 更多. It hangs in
- * the room under the question (Stage.tsx) and never moves it.
+ * What an answer brings: right or wrong, a comparison, the translation, one short reason; everything else is under 更多.
+ * On a computer it hangs in the room under the question; on a phone it rises from the bottom of the screen, no higher
+ * than the end of the sentence. It never moves the question (Stage.tsx).
  */
-import { useEffect, useId, useRef, type ReactNode, type Ref } from 'react'
-import type { GrammarPoint, Localized, VocabItem } from '../data/schema.ts'
+import { useEffect, useId, useLayoutEffect, useRef, type ReactNode, type Ref } from 'react'
+import { BLANK, type GrammarPoint, type Localized, type VocabItem } from '../data/schema.ts'
 import { labelled, useLang, useT, type Lang } from '../i18n/index.ts'
 import { stripFurigana, wordFurigana } from '../lib/furigana.ts'
 import { meaningText } from '../lib/questions.ts'
 import { taiwanForm } from '../lib/taiwanForms.ts'
-import type { Question } from '../lib/types.ts'
+import type { McQuestion, Question } from '../lib/types.ts'
 import { useSettings } from '../store/settings.ts'
-import { CheckIcon, CrossIcon } from './icons.tsx'
+import { CheckIcon, CrossIcon, SkipIcon } from './icons.tsx'
 import { GrammarBrief, VocabCard } from './items.tsx'
 import { Ja } from './Ja.tsx'
-import { Loc } from './Loc.tsx'
-import { SpotFix, builtSentence, completedSentence, spotFixed } from './questions.tsx'
+import { Loc, TxtView } from './Loc.tsx'
+import { SpotFix, builtSentence, spotFixed } from './questions.tsx'
 import { Squares } from './Squares.tsx'
 import { Button } from './ui.tsx'
 
@@ -50,20 +51,36 @@ export function Reason({ text, children }: { text: Localized; children?: ReactNo
   )
 }
 
-/** Right or wrong: an icon, a word and a colour. */
-export function Verdict({ correct, id, ref }: { correct: boolean; id?: string; ref?: Ref<HTMLParagraphElement> }) {
+/** How a question ended. A skipped one is neither right nor wrong. */
+export type Outcome = boolean | 'skipped'
+
+/** Right, wrong or skipped: an icon, a word and a colour. */
+export function Verdict({ outcome, id, ref }: { outcome: Outcome; id?: string; ref?: Ref<HTMLParagraphElement> }) {
   const t = useT()
   return (
-    <p ref={ref} id={id} className="verdict scroll-mb-28" data-right={correct}>
-      {correct ? <CheckIcon /> : <CrossIcon />}
-      {t(correct ? 'practice.correct' : 'practice.wrong')}
+    <p ref={ref} id={id} className="verdict" data-right={outcome === 'skipped' ? undefined : outcome}>
+      {outcome === 'skipped' ? <SkipIcon /> : outcome ? <CheckIcon /> : <CrossIcon />}
+      {t(outcome === 'skipped' ? 'practice.skipped' : outcome ? 'practice.correct' : 'practice.wrong')}
     </p>
   )
 }
 
+/** Where the sentence of a question ends on the screen: the feedback of a phone does not rise above it. */
+function sentenceEnd(group: Element | null | undefined): number {
+  const answers = group?.querySelector('.answers')
+  if (answers) return answers.getBoundingClientRect().top - 16
+  const own = group?.querySelector('.typed, .spot + *, [data-testid="build-answer"], [data-testid="parts-prompt"], .q-word, .pattern')
+  return own ? own.getBoundingClientRect().bottom + 8 : 0
+}
+
+/** Questions about a word that its own line (word, reading, meaning) answers. */
+const NAMES_IT = new Set<McQuestion['variant']>(['ja2m', 'meaningIn', 'm2ja', 'listen', 'kanjiRead', 'kanjiWrite'])
+/** Questions whose answer is written into the question itself. */
+const inQuestion = (q: McQuestion) => q.prompt?.t === 'ja' && (q.prompt.furi.includes(BLANK) || q.variant === 'cloze' || q.variant === 'kanjiFill')
+
 export function Feedback({
   q,
-  correct,
+  outcome,
   typed,
   item,
   point,
@@ -73,7 +90,7 @@ export function Feedback({
   children,
 }: {
   q: Question
-  correct: boolean
+  outcome: Outcome
   /** What was typed (a typed question), or the number of slips (a traced one). */
   typed: string
   item?: VocabItem
@@ -91,10 +108,24 @@ export function Feedback({
   const verdictId = useId()
   const verdict = useRef<HTMLParagraphElement>(null)
   const nextButton = useRef<HTMLButtonElement>(null)
+  const panel = useRef<HTMLDivElement>(null)
   useEffect(() => {
     nextButton.current?.focus({ preventScroll: true })
-    // Nothing moves, unless the question fills the screen and the verdict would be out of sight.
-    verdict.current?.scrollIntoView({ behavior: 'instant', block: 'nearest' })
+    // On a computer nothing moves, unless the question fills the screen and the verdict would be out of sight.
+    if (getComputedStyle(panel.current!).position !== 'fixed') verdict.current?.scrollIntoView({ behavior: 'instant', block: 'nearest' })
+  }, [])
+  // The panel of a phone: up to the end of the sentence, but always with the result and the translation in sight. The
+  // page grows by its height, so the answers behind it can be scrolled to.
+  useLayoutEffect(() => {
+    const box = panel.current!
+    const stage = box.closest<HTMLElement>('.stage')
+    if (!stage || getComputedStyle(box).position !== 'fixed') return
+    const last = [...box.querySelectorAll('[data-needed]')].at(-1) ?? verdict.current!
+    const needed = last.getBoundingClientRect().bottom - box.getBoundingClientRect().top + 12 + (box.lastElementChild as HTMLElement).offsetHeight
+    const free = window.innerHeight - sentenceEnd(stage.querySelector('.stage-group'))
+    box.style.setProperty('--panel-max', `${Math.round(Math.max(needed, Math.min(free, window.innerHeight * 0.7)))}px`)
+    stage.style.setProperty('--panel', `${box.offsetHeight}px`)
+    return () => void stage.style.removeProperty('--panel')
   }, [])
 
   // Sentence building and error spotting show the translation in the question itself.
@@ -104,8 +135,8 @@ export function Feedback({
   // A word that was only heard is shown now, with its meaning (or, for a sentence, in full).
   const heard = q.kind === 'type' && !!q.audio && q.input !== 'digits'
   const explain = (q.kind === 'mc' || q.kind === 'type') && q.explain ? q.explain : undefined
-  // The whole sentence, where the question itself does not show it filled in.
-  const sentence = q.kind === 'order' ? completedSentence(q) : q.kind === 'build' && !correct ? builtSentence(q) : q.kind === 'mc' ? clauseSentence(q) : undefined
+  // The right sentence, where the question shows the one that was built.
+  const sentence = q.kind === 'build' && outcome === false ? builtSentence(q) : undefined
   const passage = q.kind === 'mc' ? q.passage : undefined
 
   // Readers of Chinese: the two spellings, or the two meanings, side by side.
@@ -119,15 +150,50 @@ export function Feedback({
 
   const whole = !!explain && isBrief(explain, lang)
   const brief = whole ? explain : explain && firstSentence(explain, lang, !item && !point && !versus)
+  // The answers may be behind the panel of a phone: the right one is named, unless the question or the word's line does it.
+  const right = q.kind === 'mc' && outcome !== true && !inQuestion(q) && !(item && NAMES_IT.has(q.variant) && !brief) ? q.options[q.answer] : undefined
   const more = !!(explain && !whole) || (long && !!translation) || !!item || !!point || !!card || !!passage
 
   return (
-    <>
-      <div className="feedback" data-testid="feedback" data-correct={correct}>
-        <Verdict ref={verdict} id={verdictId} correct={correct} />
+    <div ref={panel} className="panel" data-testid="panel">
+      <div className="feedback" data-testid="feedback" data-correct={outcome}>
+        <Verdict ref={verdict} id={verdictId} outcome={outcome} />
 
-        {q.kind === 'type' && (
-          <p className="mt-1 flex flex-wrap items-baseline gap-x-2" data-testid="type-answer" data-reading={q.reading}>
+        {differs.length > 0 && (
+          <Versus
+            left={[t('practice.compare.jaForm'), <Squares key="ja" text={ja} tight lit={differs} tappable={false} />]}
+            right={[t('practice.compare.twForm'), <Squares key="tw" text={tw} tight lit={differs} tappable={false} chinese />]}
+          />
+        )}
+        {trap && item && (
+          <Versus
+            left={[t('practice.compare.ja'), <Loc key="ja" text={meaningText(item)} className="font-semibold" />]}
+            right={[t('practice.compare.zh'), <Loc key="zh" text={trap} className="font-semibold" />]}
+          />
+        )}
+        {right && (
+          <p className="mt-1 flex flex-wrap items-baseline gap-x-2 lg:hidden" data-testid="right-answer" data-needed>
+            <span className="text-soft">{labelled(lang, t('practice.answer'))}</span>
+            <TxtView value={right} className={right.t === 'ja' ? 'text-ex font-semibold' : 'font-semibold'} tappable={false} />
+          </p>
+        )}
+        {(q.kind === 'match' || q.kind === 'memory') && (
+          <dl className="mt-2 grid max-w-xl grid-cols-[auto_1fr] items-baseline gap-x-4 gap-y-1" data-testid="pairs">
+            {q.pairs.map((p) => (
+              <div key={p.itemId} className="contents">
+                <dt>
+                  <TxtView value={p.left} className="font-semibold" />
+                </dt>
+                <dd>
+                  <TxtView value={p.right} />
+                </dd>
+              </div>
+            ))}
+          </dl>
+        )}
+        {/* (The answer of a typed blank stands in its sentence.) */}
+        {q.kind === 'type' && q.variant !== 'cloze' && (
+          <p data-needed className="mt-1 flex flex-wrap items-baseline gap-x-2" data-testid="type-answer" data-reading={q.reading}>
             <span className="text-soft">{labelled(lang, t('practice.answer'))}</span>
             {q.input === 'romaji' ? (
               <span className="text-ex font-semibold">{q.accept?.[0]}</span>
@@ -145,9 +211,9 @@ export function Feedback({
             <Ja text={q.word} className="text-ex" />
           </div>
         )}
-        {q.kind === 'write' && (
-          <p className="mt-1" data-testid="write-result">
-            {correct ? t('q.write.clean') : t('q.write.slips', { n: Number(typed) || 0 })}
+        {q.kind === 'write' && outcome !== 'skipped' && (
+          <p className="mt-1" data-testid="write-result" data-needed>
+            {outcome ? t('q.write.clean') : t('q.write.slips', { n: Number(typed) || 0 })}
           </p>
         )}
         {q.kind === 'parts' && (
@@ -157,23 +223,12 @@ export function Feedback({
         )}
         {q.kind === 'spot' && <SpotFix q={q} />}
         {sentence && <Ja text={sentence} block className="mt-1 text-ex" />}
-        {translation && !long && <Loc text={translation} block className="mt-1" />}
-
-        {differs.length > 0 && (
-          <Versus
-            left={[t('practice.compare.jaForm'), <Squares key="ja" text={ja} tight lit={differs} tappable={false} />]}
-            right={[t('practice.compare.twForm'), <Squares key="tw" text={tw} tight lit={differs} tappable={false} chinese />]}
-          />
+        {translation && !long && (
+          <div data-needed data-testid="translation">
+            <Loc text={translation} block className="mt-1" />
+          </div>
         )}
-        {trap && item && (
-          <>
-            <Ja text={wordFurigana(item.word, item.reading)} block className="mt-2 text-ex font-semibold" />
-            <Versus
-              left={[t('practice.compare.ja'), <Loc key="ja" text={meaningText(item)} className="font-semibold" />]}
-              right={[t('practice.compare.zh'), <Loc key="zh" text={trap} className="font-semibold" />]}
-            />
-          </>
-        )}
+        {trap && item && <Ja text={wordFurigana(item.word, item.reading)} block className="mt-1 text-ex font-semibold" />}
 
         {brief ? (
           <div className="measure mt-2" data-testid={whole ? 'explain' : undefined}>
@@ -193,43 +248,39 @@ export function Feedback({
           </p>
         ) : null}
 
-        {more && (
-          <details className="more">
-            <summary>{t('common.more')}</summary>
-            <div className="grid gap-3 pt-2">
-              {explain && !whole && (
-                <div className="measure" data-testid="explain">
-                  <Loc text={explain} block />
-                </div>
-              )}
-              {q.kind === 'spot' && <Ja text={spotFixed(q)} block className="text-ex" />}
-              {long && translation && <Loc text={translation} block className="measure whitespace-pre-line" />}
-              {passage && <Loc text={passage.translation} block className="measure whitespace-pre-line" />}
-              {item ? <VocabCard item={item} detailLink={false} plain headless={!brief} /> : point ? <GrammarBrief point={point} headless={!brief && !versus} /> : card}
-            </div>
-          </details>
-        )}
-        {children}
+        <div className="feedback-foot">
+          {more && (
+            <details className="more">
+              <summary>{t('common.more')}</summary>
+              <div className="grid gap-3 pt-2">
+                {explain && !whole && (
+                  <div className="measure" data-testid="explain">
+                    <Loc text={explain} block />
+                  </div>
+                )}
+                {q.kind === 'spot' && <Ja text={spotFixed(q)} block className="text-ex" />}
+                {long && translation && <Loc text={translation} block className="measure whitespace-pre-line" />}
+                {passage && <Loc text={passage.translation} block className="measure whitespace-pre-line" />}
+                {item ? <VocabCard item={item} detailLink={false} plain headless={!brief} /> : point ? <GrammarBrief point={point} headless={!brief && !versus} /> : card}
+              </div>
+            </details>
+          )}
+          {children}
+        </div>
       </div>
       <div className="stage-next">
         <Button ref={nextButton} className="w-full lg:w-52" onClick={onNext} data-testid="next" aria-describedby={verdictId}>
           {t(last ? 'practice.results' : 'common.next')}
         </Button>
       </div>
-    </>
+    </div>
   )
-}
-
-/** The sentence of a question whose blank only shows the number of the answer (long options). */
-function clauseSentence(q: Extract<Question, { kind: 'mc' }>): string | undefined {
-  const o = q.options[q.answer]
-  return o.t === 'ja' && [...stripFurigana(o.furi)].length > 7 ? completedSentence(q) : undefined
 }
 
 /** Two things to compare, side by side, each with its label. */
 function Versus({ left, right }: { left: [string, ReactNode]; right: [string, ReactNode] }) {
   return (
-    <dl className="versus" data-testid="versus">
+    <dl className="versus" data-testid="versus" data-needed>
       {[left, right].map(([label, value]) => (
         <div key={label}>
           <dt className="text-sm text-soft">{label}</dt>
