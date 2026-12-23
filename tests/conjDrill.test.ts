@@ -340,7 +340,8 @@ describe('conjugation drill sessions', () => {
     expect(cleanDrill(undefined)).toEqual(DEFAULT_DRILL)
     expect(DEFAULT_DRILL.verbForms).toEqual(['masu', 'dict', 'nai', 'nakatta', 'te', 'ta'])
     const cleaned = cleanDrill({ levels: ['N4', 'N9' as never], verbForms: ['ta', 'te', 'bogus' as never], adjForms: ['present'], kinds: [], size: 99 })
-    expect(cleaned).toEqual({ levels: ['N4'], verbForms: ['te', 'ta'], adjForms: [], kinds: [], size: DEFAULT_DRILL.size })
+    expect(cleaned).toEqual({ levels: ['N4'], verbForms: ['te', 'ta'], adjForms: [], kinds: [], size: DEFAULT_DRILL.size, allVerbs: false })
+    expect(cleanDrill({ ...cleaned, allVerbs: true }).allVerbs).toBe(true)
   })
 })
 

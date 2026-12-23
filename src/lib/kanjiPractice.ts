@@ -6,10 +6,10 @@
 import { toHiragana } from 'wanakana'
 import type { Kanji, Localized, StrokeFile, VocabItem } from '../data/schema.ts'
 import { meaningKnown, readingsOnly, type Reader } from './readerPath.ts'
-import { buildKanjiSession, kanjiInWordReadingQuestion, kanjiInWordWritingQuestion, kanjiMeaning, kanjiReadings } from './kanjiDrill.ts'
+import { buildKanjiSession, kanjiInWordReadingQuestion, kanjiInWordWritingQuestion, kanjiMeaning, kanjiReadings, wordAsked } from './kanjiDrill.ts'
 import { mixTypes, pickType, practiceType, typeAllowed, type PracticeType, type TypePrefs } from './practiceTypes.ts'
 import { MIN_WRONG } from './checked.ts'
-import { matchQuestion } from './questions.ts'
+import { MIN_PAIRS, matchQuestion } from './questions.ts'
 import { shuffle, type Rng } from './rng.ts'
 import { ja, type MatchPair, type McQuestion, type MemoryQuestion, type PartsQuestion, type Question, type WriteQuestion } from './types.ts'
 
@@ -72,10 +72,10 @@ export function partsCorrect(q: PartsQuestion, picked: readonly number[]): boole
 export const MEMORY_PAIRS = 6
 
 /** Memory pairs of words and their meanings (no two words that share a meaning, as in the matching game). */
-export function vocabMemoryQuestion(items: readonly VocabItem[], rng: Rng): MemoryQuestion | undefined {
+export function vocabMemoryQuestion(items: readonly VocabItem[], rng: Rng, reader?: Reader): MemoryQuestion | undefined {
   // The same five pairs the matching game would take.
-  const pairs = matchQuestion(items, rng).pairs
-  if (pairs.length < 4) return undefined
+  const pairs = matchQuestion(items, rng, undefined, reader).pairs
+  if (pairs.length < MIN_PAIRS) return undefined
   return { kind: 'memory', qid: qid('memory', 'vocab'), itemIds: pairs.map((p) => p.itemId), pairs }
 }
 
@@ -142,8 +142,8 @@ export function buildKanjiPractice(
       if (asked.has(k.id) || meaningKnown(k, reader)) continue
       const makers = shuffle(
         [
-          typeAllowed('kanjiReading', opts.prefs) && (() => kanjiInWordReadingQuestion(k, vocab, rng)),
-          typeAllowed('kanjiWriting', opts.prefs) && (() => kanjiInWordWritingQuestion(k, vocab, rng)),
+          typeAllowed('kanjiReading', opts.prefs) && (() => kanjiInWordReadingQuestion(k, vocab, rng, new Set(base.flatMap((q) => wordAsked(q, vocab) ?? [])))),
+          typeAllowed('kanjiWriting', opts.prefs) && (() => kanjiInWordWritingQuestion(k, vocab, rng, reader)),
         ].filter((m): m is () => McQuestion | undefined => !!m),
         rng,
       )

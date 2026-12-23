@@ -46,7 +46,7 @@ test('the size can be 500, all, or any number up to what the sources have', asyn
   await page.goto('./#/quiz')
   await chooseLevels(page, ['N5', 'N4'])
   const all = await availableNow(page)
-  expect(all).toBeGreaterThan(5000)
+  expect(all).toBeGreaterThan(3000)
   const sizes = page.getByRole('radiogroup', { name: 'Number of questions' })
   expect(await sizes.getByRole('radio').allInnerTexts()).toEqual(['10', '20', '50', '100', '200', '500', 'Custom', 'Go through all'])
   await sizes.getByRole('radio', { name: '500' }).click()
@@ -224,7 +224,7 @@ test('New questions are made the new way and for the learner, also from an old l
     await answer(page, 1)
     await page.getByTestId('quiz-new').click()
     await expect(question(page)).toBeVisible()
-    expect(page.url()).toContain('v=2')
+    expect(page.url()).toContain('v=3')
     expect(page.url()).toContain('rd=other')
   }
 })

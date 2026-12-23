@@ -9,11 +9,11 @@
  */
 import { mkdirSync, writeFileSync } from 'node:fs'
 import { LEVELS, type Level, type Tag } from '../../src/data/schema.ts'
-import { MIN_WRONG, type CheckedFile, type StoredGrammar, type StoredKanji, type StoredVocab } from '../../src/lib/checked.ts'
+import { MIN_WRONG, spellingsFor, type CheckedFile, type FalseFriendTrap, type OwnSentence, type StoredGrammar, type StoredKanji, type StoredVocab } from '../../src/lib/checked.ts'
 import { batchProblem, lettersOf, load, readVerdicts, type Index, type Verdict } from './verdicts.ts'
 import { ctxFor, neverInContext, sayable, taughtWords } from './candidates.ts'
 import { authored, byId, controlRows, derived, files, forms, type Row } from './sets.ts'
-import { CHECKED, LEDGER, contentHash, formKey, groupEntry, isForm, ledgerProblem, readChecked, readJson, readLedger, storedAuthored, storedDerived, storedItems, type Ledger, type Stored } from './stored.ts'
+import { CHECKED, LEDGER, checkedText, lines,  contentHash, formKey, groupEntry, isForm, ledgerProblem, readChecked, readJson, readLedger, storedAuthored, storedDerived, storedItems, type Ledger, type Stored } from './stored.ts'
 
 /** How many of the passed options are kept: enough to vary, not more to download. */
 const KEEP = { m: 3, cx: 4, sy: 3, kr: 4, kw: 4, km: 4, ko: 4, kf: 4, pattern: 4, in: 3, out: 2 }
@@ -61,6 +61,8 @@ const grammarOf = (l: Level, id: string): Partial<StoredGrammar> => ((checked.ge
 let bases: Map<string, string> | undefined
 const baseNow = () => (bases ??= new Map(derived().filter((r) => r.type === 'typed' && r.key.startsWith('typed')).map((r) => [r.key, (r.data as { base: string }).base])))
 
+/** Lists that lost an option in this run and are otherwise as they were passed. */
+const shortened = new Set<string>()
 function applyRow(r: Row, A: Verdict, B: Verdict) {
   const flagged = new Set([...lettersOf(A.flags), ...lettersOf(B.flags)])
   const ans = flagged.has('ANS') || !!mine[r.key]?.includes('ANS')
@@ -99,11 +101,52 @@ function applyRow(r: Row, A: Verdict, B: Verdict) {
       else fail()
       return
     }
+    case 'ff': {
+      // What the characters mean in Chinese has to be wrong in Japanese, or the question has no trap.
+      const v = vocabOf(level, id)
+      delete v.ff
+      if (ans || flagged.has('a')) return fail()
+      v.ff = r.data as FalseFriendTrap
+      const m = keep(v.m ?? [], L.slice(1), 9)
+      if (m.length >= MIN_WRONG) v.m = m
+      return
+    }
+    case 'ax': {
+      const v = vocabOf(level, id)
+      delete v.ax
+      const { s, kind } = r.data as { s?: OwnSentence; kind: 'fill' | 'read' }
+      const w = r.w.filter((_, i) => !flagged.has(L[i]))
+      if (ans || w.length < MIN_WRONG) return fail()
+      v.ax = { [kind]: w, ...(s && { s }) }
+      return
+    }
+    case 'kz': {
+      const v = vocabOf(level, id)
+      const { must, half } = r.data as { must: string[]; half?: string }
+      delete v.kz
+      const bad = r.w.filter((_, i) => flagged.has(L[i]))
+      const good = must.filter((w) => !bad.includes(w))
+      // A general wrong spelling that these judges flag is dropped everywhere.
+      if (v.kw && bad.some((w) => v.kw!.includes(w))) {
+        // (The rest of the list was passed before, and stays passed.)
+        const was = storedItems(level, checked.get(level)!).find((x) => x.key === `kw:${id}`)
+        if (was && !ledgerProblem(was, ledger)) shortened.add(was.key)
+        const kw = v.kw.filter((w) => !bad.includes(w))
+        if (kw.length >= MIN_WRONG) v.kw = kw
+        else return fail()
+      }
+      const kz = { must: good, ...(half && !bad.includes(half) && { half }) }
+      // Only options these judges read: more of the general ones are not added in the place of a flagged one.
+      if (ans || !good.length || spellingsFor({ kz, kw: v.kw }).length < MIN_WRONG || spellingsFor({ kz, kw: v.kw }).some((w) => !r.w.includes(w))) return fail()
+      v.kz = kz
+      return
+    }
+    case 'odk':
     case 'odd': {
       const d = r.data as { tag: Tag; in: string[]; out: string[] }
       const members = keep(d.in, 'bcdefg', KEEP.in)
       const out = keep(d.out, 'vwxyz', KEEP.out)
-      if (!ans && !flagged.has('a') && members.length >= 2 && out.length) vocabOf(level, id).odd = { tag: d.tag, in: members, out }
+      if (!ans && !flagged.has('a') && members.length >= 2 && out.length) vocabOf(level, id)[type] = { tag: d.tag, in: members, out }
       else fail()
       return
     }
@@ -144,8 +187,12 @@ function applyRow(r: Row, A: Verdict, B: Verdict) {
     }
     case 'ko': {
       const w = keep(r.w, L, 9).filter(sayable).slice(0, KEEP.ko)
+      // (No set is better than one with readings nobody would believe.)
       if (!ans && w.length >= MIN_WRONG) kanjiOf(level, id).own = { a: r.a, w }
-      else fail()
+      else {
+        delete kanjiOf(level, id).own
+        fail()
+      }
       return
     }
     case 'kf': {
@@ -294,7 +341,7 @@ for (const l of LEVELS)
   for (const x of storedItems(l, checked.get(l)!)) {
     live.add(x.key)
     // Passed only as the judges of these sets read it: a word or kanji edited since then has to be judged again.
-    now(x, (readNow.get(rowKey(x.key)) ?? []).some((r) => sameText(r, x)))
+    now(x, shortened.has(x.key) || (readNow.get(rowKey(x.key)) ?? []).some((r) => sameText(r, x)))
   }
 for (const k of Object.keys(ledger)) if (!isForm(k) && !live.has(k)) delete ledger[k]
 if (conjPassed.size) {
@@ -307,12 +354,10 @@ if (conjPassed.size) {
   }
 }
 
-const sorted = <T,>(o: Record<string, T>) => Object.fromEntries(Object.entries(o).sort(([a], [b]) => (a < b ? -1 : 1)))
-const lines = <T,>(o: Record<string, T>) => `{\n${Object.entries(sorted(o)).map(([k, v]) => `${JSON.stringify(k)}:${JSON.stringify(v)}`).join(',\n')}\n}`
 mkdirSync('src/data/checked', { recursive: true })
 for (const l of LEVELS) {
   const f: CheckedFile = checked.get(l)!
-  writeFileSync(CHECKED(l), `{"vocab":${lines(f.vocab)},\n"grammar":${lines(f.grammar)},\n"kanji":${lines(f.kanji)}}\n`)
+  writeFileSync(CHECKED(l), checkedText(f))
 }
 writeFileSync(LEDGER, `${lines(ledger)}\n`)
 mkdirSync('.judge', { recursive: true })

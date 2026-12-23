@@ -27,11 +27,12 @@ import {
   drillable,
   isConjItem,
   parseConjId,
+  representatives,
   type ConjTarget,
 } from './conjDrill.ts'
 import { lessonForms, lessonOfForm } from './conjLessons.ts'
-import { KANJI_RE } from './furigana.ts'
-import { kanjiFillQuestion, kanjiInWordReadingQuestion, kanjiInWordWritingQuestion, kanjiMeaningQuestion, kanjiOwnReadingQuestion, kanjiTypedReadingQuestion } from './kanjiDrill.ts'
+import { KANJI_RE, hasKanji } from './furigana.ts'
+import { readingWords, type AskedWords, kanjiFillQuestion, kanjiInWordReadingQuestion, kanjiInWordWritingQuestion, kanjiMeaningQuestion, kanjiOwnReadingQuestion, kanjiTypedReadingQuestion } from './kanjiDrill.ts'
 import { kanjiWriteQuestion, partsQuestion, type KanjiParts } from './kanjiPractice.ts'
 import { pathStepKey } from './path.ts'
 import {
@@ -47,10 +48,11 @@ import { clozeQuestions, listeningQuestion, passageQuestions } from './reading.t
 import { mulberry32, shuffle, type Rng } from './rng.ts'
 import { topicOfQuizId } from './dataScope.ts'
 import { kanjiLessons, meaningKnown, readingsOnly, type Reader } from './readerPath.ts'
+import { falseFriend, kanjiKindFits, patternFits, vocabKindFits } from './readerRules.ts'
 import { quizQuestion, quizRefs, type QuizRef } from './topicDrill.ts'
 import type { Question } from './types.ts'
 import { NUMBER_KINDS, isNumberId, lessonCtx, levelCtx, numberQuestion, replyQuestion, type StepCtx } from './practiceGen.ts'
-import { genEnv, grammarQuestionOf, meaningObvious, vocabQuestionOf, type GrammarKind, type VocabKind } from './practiceSession.ts'
+import { genEnv, grammarQuestionOf, vocabQuestionOf, type GrammarKind, type VocabKind } from './practiceSession.ts'
 import { mixBy, practiceType, type PracticeType } from './practiceTypes.ts'
 
 // ---------- question types ----------
@@ -226,8 +228,13 @@ export interface QuizConfig {
   minutes?: number
   /** Test mode countdown for each question, in seconds (instead of `minutes`). */
   perQuestion?: number
-  /** 2: planned by quizDeck.ts. Without it the quiz is from before the long quizzes, and gets its old questions. */
-  v?: 2
+  /**
+   * 3: planned by quizDeck.ts. 2: also, before the rules for readers of Chinese and the few verbs of each kind; without
+   * it the quiz is from before the long quizzes. Those keep their old questions, but for the ones not asked any more.
+   */
+  v?: 2 | 3
+  /** Conjugation: every verb and adjective taught, instead of a few of each kind. */
+  allVerbs?: boolean
   /** Whose questions these are (QuizContent.reader), frozen when the quiz is run or shared. */
   reader?: Reader
 }
@@ -264,6 +271,10 @@ export interface QuizContent {
   easierVocab?: ReadonlyMap<Level, readonly VocabItem[]>
   /** Whose questions (lib/readerPath.ts): a reader of Chinese gets no meaning questions on kanji they know. */
   reader?: Reader
+  /** The rules of an old quiz (`v` 2 or none): which questions it had when it was made. */
+  legacy?: boolean
+  /** QuizConfig.allVerbs. */
+  allVerbs?: boolean
   /** A path review for a reader of Chinese: a kanji lesson is only its kanji that differ from Chinese, as on the path. */
   pathReview?: boolean
 }
@@ -330,7 +341,12 @@ export interface Unit {
   key: string
   source: string
   types: readonly QType[]
-  make: (type: QType, rng: Rng) => Question | undefined
+  /** The type to ask it as whenever that type is chosen: the meaning of a false friend. */
+  prefer?: QType
+  /** `asked`: words whose reading another question of the quiz asks (`readingsApart`). */
+  make: (type: QType, rng: Rng, asked?: AskedWords) => Question | undefined
+  /** Kanji: the words it can ask the reading of. Words: itself, when a question can ask its reading. */
+  reads?: () => readonly string[]
 }
 
 const VOCAB_QTYPES: readonly QType[] = ['meaning', 'kanjiReading', 'kanjiWriting', 'context', 'wordListen', 'typedReading', 'dictation', 'odd', 'synonym', 'minimalPair', 'typedCloze']
@@ -361,20 +377,23 @@ function examFormatFits(v: VocabItem, t: QType): boolean {
   return true
 }
 
-function vocabUnit(v: VocabItem, source: string, reader?: Reader): Unit {
-  const types = VOCAB_QTYPES.filter((t) => (t !== 'typedReading' || canTypeReading(v)) && examFormatFits(v, t))
-  // A reader of Chinese and a word that means what its kanji mean in Chinese: no meaning question, when others fit.
-  const forReader = meaningObvious(v, reader) ? types.filter((t) => t !== 'meaning') : types
+function vocabUnit(v: VocabItem, source: string, content: Pick<QuizContent, 'reader' | 'legacy'>): Unit {
+  const { legacy } = content
+  const reader = legacy ? undefined : content.reader
+  const types = VOCAB_QTYPES.filter((t) => (t !== 'typedReading' || canTypeReading(v)) && (examFormatFits(v, t) || (reader === 'chinese' && !!v.checked?.ax?.[t === 'context' ? 'fill' : 'read'] && (t === 'context' || t === 'kanjiReading'))))
   return {
     key: v.id,
     source,
-    types: forReader.length ? forReader : types,
+    // A reader of Chinese gets nothing they can answer without Japanese (the old rule: no meaning when it is the same).
+    types: legacy ? types.filter((t) => t !== 'meaning' || content.reader !== 'chinese' || v.zh !== 'same') : types.filter((t) => vocabKindFits(t, v, reader)),
+    ...(falseFriend(v, reader) && { prefer: 'meaning' as const }),
+    reads: () => (hasKanji(v.word) ? [v.word] : []),
     make: (type, rng) => {
-      if (type === 'meaning') return vocabMeaningQuestion(v, rng() < 0.5 ? 'ja2m' : 'm2ja', rng)
+      if (type === 'meaning') return vocabMeaningQuestion(v, rng() < 0.5 ? 'ja2m' : 'm2ja', rng, reader)
       if (type === 'wordListen') return vocabListenQuestion(v, rng)
       if (type === 'typedReading' && canTypeReading(v)) return vocabTypeQuestion(v)
       const kind = VOCAB_KIND[type]
-      return kind && vocabQuestionOf(kind, v, rng)
+      return kind && vocabQuestionOf(kind, v, rng, reader)
     },
   }
 }
@@ -385,7 +404,7 @@ function grammarUnit(p: GrammarPoint, data: QuizLevel, content: QuizContent, sou
   const types: QType[] = []
   if (p.fill.length) types.push('grammarFill', 'spot', 'typedCloze')
   if (p.order.length) types.push('order', 'build')
-  if (p.checked?.pattern) types.push('pattern')
+  if (p.checked?.pattern && (content.legacy || patternFits(p, content.reader))) types.push('pattern')
   types.push('transform', 'dictation')
   const env = () => genEnv(stepCtx(content, data, `grammar:${p.lesson}`))
   return {
@@ -428,6 +447,8 @@ function kanjiUnit(k: Kanji, data: QuizLevel, content: QuizContent, source: stri
   let words: Map<string, VocabItem> | undefined
   const { parts, strokes } = content
   const reader = content.reader ?? 'other'
+  const { legacy } = content
+  const rules = legacy ? 'other' : reader
   // A reader of Chinese: only the readings of a kanji that is the same in Chinese; a kanji in another form also
   // its Japanese spelling and handwriting. Every other kanji gets every kind.
   const types: QType[] = readingsOnly(k, reader)
@@ -439,23 +460,24 @@ function kanjiUnit(k: Kanji, data: QuizLevel, content: QuizContent, source: stri
     key: k.id,
     source,
     types,
-    make: (type, rng) => {
+    reads: () => readingWords(k, (words ??= kanjiWords(k, data, content))),
+    make: (type, rng, asked) => {
       const taught = (words ??= kanjiWords(k, data, content))
       if (type === 'parts') return parts && partsQuestion(k, parts, rng)
       if (type === 'write') return strokes && kanjiWriteQuestion(k, strokes)
       // The exam's 漢字読み and 表記, on a word with the kanji taught by this lesson.
-      if (type === 'kanjiReading') return kanjiInWordReadingQuestion(k, taught, rng) ?? (meaningKnown(k, reader) ? kanjiOwnReadingQuestion(k, rng) ?? kanjiTypedReadingQuestion(k) : undefined)
-      if (type === 'kanjiWriting') return kanjiInWordWritingQuestion(k, taught, rng)
+      if (type === 'kanjiReading') return kanjiInWordReadingQuestion(k, taught, rng, asked) ?? (!legacy || meaningKnown(k, reader) ? kanjiOwnReadingQuestion(k, rng) ?? kanjiTypedReadingQuestion(k) : undefined)
+      if (type === 'kanjiWriting') return kanjiInWordWritingQuestion(k, taught, rng, rules)
       const r = rng()
       const inWord =
         r < 0.35
-          ? kanjiInWordReadingQuestion(k, taught, rng)
+          ? kanjiInWordReadingQuestion(k, taught, rng, asked)
           : r < 0.6
-            ? kanjiInWordWritingQuestion(k, taught, rng)
-            : r < 0.8
+            ? kanjiInWordWritingQuestion(k, taught, rng, rules)
+            : r < 0.8 && kanjiKindFits('f', k, rules)
               ? kanjiFillQuestion(k, taught, rng)
               : undefined
-      return inWord ?? kanjiMeaningQuestion(k, rng) ?? kanjiOwnReadingQuestion(k, rng)
+      return inWord ?? (kanjiKindFits('m', k, rules) ? kanjiMeaningQuestion(k, rng) : undefined) ?? kanjiOwnReadingQuestion(k, rng) ?? (legacy ? undefined : kanjiTypedReadingQuestion(k))
     },
   }
 }
@@ -505,14 +527,24 @@ function conjUnit(v: VocabItem, form: ConjTarget, source: string): Unit | undefi
 const isVerbForm = (f: string): f is VerbForm => (VERB_FORMS as readonly string[]).includes(f)
 
 function conjUnits(content: QuizContent, level: Level, form: ConjTarget, source: string): Unit[] {
-  if (form === GROUP_KEY) return conjWords(content, level, form).map((v) => conjUnit(v, form, source)).filter((u): u is Unit => !!u)
+  // A few words of each kind, the level's own first: 300 nouns with する are one verb.
+  const levels = LEVELS.filter((l) => levelRank(l) <= levelRank(level)).reverse()
+  const some = (vs: readonly VocabItem[]) => {
+    if (content.legacy || content.allVerbs) return vs
+    const entries = vs.flatMap((v) => {
+      const c = drillable(v, form === GROUP_KEY ? 'verb' : 'any')
+      return c ? [{ v, c }] : []
+    })
+    return representatives(entries, form, level, levels).map((e) => e.v)
+  }
+  if (form === GROUP_KEY) return some(conjWords(content, level, form)).map((v) => conjUnit(v, form, source)).filter((u): u is Unit => !!u)
   const words = conjWords(content, level, form).filter((v) => {
     const c = drillable(v)!
     // A verb form needs a verb, an adjective form an adjective (the forms named alike, such as te, are asked of both).
     const verb = c.group === 1 || c.group === 2 || c.group === 3
     return verb ? isVerbForm(form) : (DRILL_ADJ_FORMS as readonly string[]).includes(form as AdjForm)
   })
-  return words.map((v) => conjUnit(v, form, source)).filter((u): u is Unit => !!u)
+  return some(words).map((v) => conjUnit(v, form, source)).filter((u): u is Unit => !!u)
 }
 
 function readingUnits(data: QuizLevel, format: string, source: string): Unit[] {
@@ -576,7 +608,7 @@ export function itemUnit(id: string, content: QuizContent, source: string): Unit
   const data = content.levels.get(level)
   if (data) {
     const v = data.vocab.find((x) => x.id === id)
-    if (v) return vocabUnit(v, source, content.reader)
+    if (v) return vocabUnit(v, source, content)
     const g = data.grammar.find((x) => x.id === id)
     if (g) return grammarUnit(g, data, content, source)
     const k = data.kanji.find((x) => x.id === id)
@@ -598,7 +630,7 @@ export function sourceUnits(key: string, content: QuizContent, lists: QuizConfig
   const lesson = Number(s.id)
   switch (s.kind) {
     case 'vocab':
-      return data.vocab.filter((v) => v.lesson === lesson).map((v) => vocabUnit(v, key, content.reader))
+      return data.vocab.filter((v) => v.lesson === lesson).map((v) => vocabUnit(v, key, content))
     case 'grammar':
       return data.grammar.filter((p) => p.lesson === lesson).map((p) => grammarUnit(p, data, content, key))
     case 'kanji':
@@ -622,17 +654,58 @@ export interface QuizQuestion {
   q: Question
   source: string
   type: QType
+  /** The item it asks about (Unit.key). */
+  unit?: string
 }
 
 /** Units of every source that can be asked with the chosen types, without repeats (first source wins). */
 export function availableUnits(config: Pick<QuizConfig, 'sources' | 'lists' | 'types' | 'mode'>, content: QuizContent): Map<string, Unit[]> {
   const types = new Set(typesForMode(config.types, config.mode))
   const seen = new Set<string>()
+  // 開く is two words, ひらく and あく: "type the reading" is the same question for both, and is asked of the first.
+  const typed = new Set<string>()
+  const typedOnce = (u: Unit): Unit => {
+    if (content.legacy || !u.key.includes('-v-') || !types.has('typedReading') || !u.types.includes('typedReading')) return u
+    const word = u.reads?.()[0]
+    if (!word || !typed.has(word)) {
+      if (word) typed.add(word)
+      return u
+    }
+    return { ...u, types: u.types.filter((t) => t !== 'typedReading') }
+  }
   const out = new Map<string, Unit[]>()
   for (const key of canonicalSources(config.sources)) {
-    const units = sourceUnits(key, content, config.lists).filter((u) => u.types.some((t) => types.has(t)) && !seen.has(u.key))
-    for (const u of units) seen.add(u.key)
+    const units: Unit[] = []
+    for (const x of sourceUnits(key, content, config.lists)) {
+      if (seen.has(x.key)) continue
+      const u = typedOnce(x)
+      if (!u.types.some((t) => types.has(t))) continue
+      seen.add(u.key)
+      units.push(u)
+    }
     out.set(key, units)
+  }
+  return out
+}
+
+/** Types that ask how a word is read. */
+const READING_QTYPES: readonly QType[] = ['kanjiReading', 'typedReading']
+
+/**
+ * No word's reading is asked twice in a quiz: a word that is a question of its own (友達 in a word lesson) is not used
+ * by a kanji question, and two kanji do not ask about the same word. Gives each kanji the words it may not use. It
+ * depends on everything the quiz could ask, not on how many questions it has, so a question is the same in any size.
+ */
+export function readingsApart(units: readonly Unit[], types: ReadonlySet<QType>, rngFor: (key: string) => Rng): Map<string, AskedWords> {
+  const out = new Map<string, AskedWords>()
+  const kanji = units.filter((u) => u.key.includes('-k-'))
+  if (!kanji.length || !(types.has('kanjiReading') || types.has('kanji'))) return out
+  const taken = new Set(units.filter((u) => u.key.includes('-v-') && !u.key.includes('#') && READING_QTYPES.some((t) => types.has(t) && u.types.includes(t))).flatMap((u) => u.reads?.() ?? []))
+  for (const u of kanji) {
+    const words = u.reads?.() ?? []
+    const mine = shuffle(words.filter((w) => !taken.has(w)), rngFor(u.key))[0]
+    out.set(u.key, new Set(words.filter((w) => w !== mine)))
+    if (mine) taken.add(mine)
   }
   return out
 }
@@ -653,6 +726,7 @@ export function buildQuiz(config: QuizConfig, content: QuizContent, seed: number
   const rng = mulberry32(seed)
   const types = typesForMode(config.types, config.mode)
   const bySource = availableUnits(config, content)
+  const asked = content.legacy ? undefined : readingsApart([...bySource.values()].flat(), new Set(types), (key) => mulberry32(fnv(`${seed}|word|${key}`)))
   const queues = [...bySource.entries()].map(([source, units]) => ({
     source,
     units: shuffle(units, rng),
@@ -675,11 +749,11 @@ export function buildQuiz(config: QuizConfig, content: QuizContent, seed: number
       while (queue.units.length) {
         const unit = queue.units.shift()!
         let made: QuizQuestion | undefined
-        for (let k = 0; k < queue.rotation.length && !made; k++) {
-          const type = queue.rotation[(queue.turn + k) % queue.rotation.length]
-          if (!unit.types.includes(type)) continue
-          const q = unit.make(type, rng)
-          if (q) made = { q, source: queue.source, type }
+        const turn = queue.rotation.map((_, k) => queue.rotation[(queue.turn + k) % queue.rotation.length])
+        for (const type of unit.prefer && turn.includes(unit.prefer) ? [unit.prefer, ...turn] : turn) {
+          if (made || !unit.types.includes(type)) continue
+          const q = unit.make(type, rng, asked?.get(unit.key))
+          if (q) made = { q, source: queue.source, type, unit: unit.key }
         }
         if (made) {
           queue.turn++
@@ -841,7 +915,7 @@ export function unpackSources(entries: readonly string[]): string[] {
   })
 }
 
-/** The query string of a quiz link (`src=…&types=…&n=20&order=mixed&mode=test&min=10&v=2&seed=…&fp=…`). */
+/** The query string of a quiz link (`src=…&types=…&n=20&order=mixed&mode=test&min=10&v=3&seed=…&fp=…`). */
 export function encodeQuiz({ config, seed, fingerprint, vs }: SharedQuiz): string {
   const p = new URLSearchParams()
   p.set('src', packSources(canonicalSources(config.sources)).join(','))
@@ -853,6 +927,7 @@ export function encodeQuiz({ config, seed, fingerprint, vs }: SharedQuiz): strin
   if (config.mode === 'test' && config.perQuestion) p.set('sec', String(config.perQuestion))
   else if (config.mode === 'test' && config.minutes) p.set('min', String(config.minutes))
   if (config.v) p.set('v', String(config.v))
+  if (config.allVerbs) p.set('av', '1')
   if (config.reader) p.set('rd', config.reader)
   p.set('seed', String(seed >>> 0))
   if (fingerprint) p.set('fp', fingerprint)
@@ -872,7 +947,9 @@ export function decodeQuiz(search: string | URLSearchParams): SharedQuiz | undef
   const sources = canonicalSources(unpackSources((p.get('src') ?? '').split(',').filter(Boolean)))
   const types = (p.get('types') ?? '').split(',').filter((t): t is QType => (QTYPES as readonly string[]).includes(t))
   const n = asCount(p.get('n'))
-  const v2 = p.get('v') === '2'
+  // (v=2 or 3: a quiz of any size.)
+  const v = p.get('v') === '2' ? 2 : p.get('v') === '3' ? 3 : undefined
+  const v2 = v !== undefined
   const seed = clampInt(p.get('seed'), 0, 0xffffffff)
   const mode: QuizMode = p.get('mode') === 'test' ? 'test' : 'practice'
   const order: QuizOrder = p.get('order') === 'grouped' ? 'grouped' : 'mixed'
@@ -892,7 +969,8 @@ export function decodeQuiz(search: string | URLSearchParams): SharedQuiz | undef
   const seconds = clampInt(p.get('sec'), 1, MAX_SECONDS)
   if (mode === 'test' && seconds) config.perQuestion = seconds
   else if (mode === 'test' && minutes) config.minutes = minutes
-  if (v2) config.v = 2
+  if (v) config.v = v
+  if (v === 3 && p.get('av') === '1') config.allVerbs = true
   const reader = p.get('rd')
   if (reader === 'chinese' || reader === 'other') config.reader = reader
   const fp = p.get('fp')

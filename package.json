@@ -22,6 +22,7 @@
     "data:export": "tsx scripts/export-batches.ts",
     "data:check": "tsx scripts/check-batch.ts",
     "data:class": "tsx scripts/set-word-class.ts",
+    "data:free": "tsx scripts/free.ts",
     "data:merge": "tsx scripts/merge.ts",
     "data:particles": "tsx scripts/make-particles.ts",
     "icons": "tsx scripts/make-icons.ts",

@@ -17,13 +17,10 @@ import {
 import {
   KANJI_RE,
   hasKanji,
-  parseFurigana,
   replaceRange,
   segsReading,
   segsText,
-  splitAt,
   wordFurigana,
-  type Seg,
 } from './furigana.ts'
 import {
   arrange,
@@ -32,8 +29,13 @@ import {
   vocabMeaningQuestion,
 } from './questions.ts'
 import { MIN_WRONG } from './checked.ts'
+import { findTarget, withSentence, type Target } from './target.ts'
+import type { Reader } from './readerPath.ts'
+import { meaningObvious } from './readerRules.ts'
 import { sample, shuffle, type Rng } from './rng.ts'
 import { SECTIONS, ja, type ChoiceQuestion, type McQuestion, type SectionId } from './types.ts'
+
+export { findTarget, type Target }
 
 export const PASS_MARK = 70
 
@@ -68,37 +70,6 @@ export const DEFAULT_COUNTS: SectionCounts = {
   conjugation: 4,
   order: 4,
   reading: 1,
-}
-
-/** Where a word stands in its example sentence. */
-export interface Target {
-  start: number
-  end: number
-  before: Seg[]
-  mid: Seg[]
-  after: Seg[]
-}
-
-/**
- * The example's target as a whole furigana group (or kana run): an occurrence that cuts through
- * a ruby group is no match, so 段 is not found inside {階段|かいだん} or {一段|いちだん}.
- */
-export function findTarget(v: VocabItem): Target | undefined {
-  const { ja: text, target } = v.example
-  if (!target) return undefined
-  const segs = parseFurigana(v.example.furigana)
-  const cuts: number[] = [] // offsets inside a ruby group, where the target may not start or end
-  let pos = 0
-  for (const s of segs) {
-    if (s.rt !== undefined && s.base.length > 1) for (let i = pos + 1; i < pos + s.base.length; i++) cuts.push(i)
-    pos += s.base.length
-  }
-  for (let start = text.indexOf(target); start >= 0; start = text.indexOf(target, start + 1)) {
-    const end = start + target.length
-    if (cuts.includes(start) || cuts.includes(end)) continue
-    return { start, end, ...splitAt(segs, start, end) }
-  }
-  return undefined
 }
 
 /**
@@ -204,7 +175,59 @@ export function kanjiWritingQuestion(v: VocabItem, rng: Rng, about?: string): Mc
   }
 }
 
+/**
+ * 表記 for a reader of Chinese (practice, not the checkpoints): the word as Taiwan writes it, or real words that sound
+ * the same, are always among the options. Undefined when the spelling would be no news to them.
+ */
+export function readerWritingQuestion(v: VocabItem, rng: Rng, about?: string): McQuestion | undefined {
+  const kz = v.checked?.kz
+  const t = kz && kz.w.length >= MIN_WRONG ? findTarget(v) : undefined
+  if (!kz || !t) return undefined
+  // Asked about one kanji: it must be this one that is written otherwise.
+  if (about && !kz.must.some((w) => !w.includes(about))) return undefined
+  const must = kz.must.slice(0, MIN_WRONG)
+  const a = arrange(segsText(t.mid), [...must, ...sample(kz.w.filter((w) => !must.includes(w)), MIN_WRONG - must.length, rng)], rng)
+  return {
+    kind: 'mc',
+    qid: `kz-${v.id}`,
+    key: `kz:${v.id}`,
+    variant: 'kanjiWrite',
+    section: 'kanjiWriting',
+    itemIds: [v.id],
+    prompt: ja(v.example.furigana, { start: t.start, end: t.end, mode: 'kana' }),
+    options: a.options.map((o) => ja(o)),
+    answer: a.answer,
+    translation: { en: v.example.en, zhHant: v.example.zhHant },
+  }
+}
+
 /** 文脈規定: the example sentence with the word left out (after a cue, when the sentence alone is not enough). */
+/**
+ * For a reader of Chinese and a prefix, a suffix or a single kanji: which one fits the sentence (kana), or how the word
+ * with it is read. (Not in the exams: they have their own kinds.)
+ */
+export function affixQuestion(item: VocabItem, kind: 'fill' | 'read', rng: Rng): McQuestion | undefined {
+  const ax = item.checked?.ax
+  const wrong = ax?.[kind]
+  if (!wrong) return undefined
+  const v = withSentence(item, ax.s)
+  const t = findTarget(v)
+  if (!t) return undefined
+  const read = kind === 'read'
+  const a = arrange(read ? segsReading(t.mid) : segsText(t.mid), sample(wrong, MIN_WRONG, rng), rng)
+  return {
+    kind: 'mc',
+    qid: `ax-${v.id}`,
+    key: `ax:${v.id}`,
+    variant: read ? 'kanjiRead' : 'context',
+    itemIds: [v.id],
+    prompt: read ? ja(v.example.furigana, { start: t.start, end: t.end, mode: 'nofuri' }) : ja(replaceRange(v.example.furigana, t.start, t.end, BLANK)),
+    options: a.options.map((o) => ja(o)),
+    answer: a.answer,
+    translation: { en: v.example.en, zhHant: v.example.zhHant },
+  }
+}
+
 export function contextQuestion(v: VocabItem, rng: Rng): McQuestion | undefined {
   const wrong = v.checked?.cx
   const t = wrong && findTarget(v)
@@ -458,7 +481,7 @@ export function placementPool<T extends LevelContent>(levels: readonly T[], rng:
 }
 
 /** A short mixed quiz per level, easiest level first. */
-export function buildPlacement(levels: readonly LevelContent[], rng: Rng, perLevel = PLACEMENT_PER_LEVEL): ChoiceQuestion[] {
+export function buildPlacement(levels: readonly LevelContent[], rng: Rng, perLevel = PLACEMENT_PER_LEVEL, reader?: Reader): ChoiceQuestion[] {
   const out: ChoiceQuestion[] = []
   for (const content of levels) {
     if (content.vocab.length < 8 || content.grammar.length === 0) continue
@@ -477,8 +500,21 @@ export function buildPlacement(levels: readonly LevelContent[], rng: Rng, perLev
     }
     for (const v of shuffle(content.vocab, rng)) {
       if (qs.length >= nKanji + nVocab) break
-      const q = used.has(v.id) ? undefined : vocabMeaningQuestion(v, 'ja2m', rng)
-      if (q) qs.push(q)
+      // A reader of Chinese is not asked what they can read off the kanji.
+      const q = used.has(v.id) || meaningObvious(v, reader) ? undefined : vocabMeaningQuestion(v, 'ja2m', rng, reader)
+      if (q) {
+        qs.push(q)
+        used.add(v.id)
+      }
+    }
+    // Too few such words among these: how the others are read.
+    for (const v of qs.length < nKanji + nVocab ? shuffle(content.vocab, rng) : []) {
+      if (qs.length >= nKanji + nVocab) break
+      const q = used.has(v.id) ? undefined : kanjiReadingQuestion(v, rng)
+      if (q) {
+        qs.push(q)
+        used.add(v.id)
+      }
     }
     for (const p of sample(content.grammar, nGrammar, rng)) {
       qs.push(grammarFillQuestion(p, p.fill[Math.floor(rng() * p.fill.length)], rng))

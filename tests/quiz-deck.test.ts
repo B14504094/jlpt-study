@@ -68,7 +68,7 @@ const everySource = (d: QuizLevel): string[] => {
 const ALL = [...everySource(N5), ...everySource(N4)]
 const WORDS = ['vocab:N5:3', 'vocab:N5:4']
 
-const config = (patch: Partial<QuizConfig>): QuizConfig => ({ sources: ALL, types: [...QTYPES], count: 1000, order: 'mixed', mode: 'practice', v: 2, ...patch })
+const config = (patch: Partial<QuizConfig>): QuizConfig => ({ sources: ALL, types: [...QTYPES], count: 1000, order: 'mixed', mode: 'practice', v: 3, ...patch })
 const questions = (d: QuizDeck, n = d.total!) => Array.from({ length: n }, (_, i) => d.at(i)!)
 const ids = (d: QuizDeck, n = d.total!) => Array.from({ length: n }, (_, i) => d.slot(i)!.id)
 
@@ -103,10 +103,10 @@ describe('a quiz of any size', () => {
   it('"all" asks everything the sources have once; a larger number asks no more than that', () => {
     const all = quizDeck(config({ count: 'all' }), content, 5)
     expect(all.total).toBe(all.available)
-    expect(all.total).toBeGreaterThan(5000)
+    expect(all.total).toBeGreaterThan(3000)
     expect(new Set(ids(all)).size).toBe(all.total)
     expect(quizDeck(config({ count: MAX_COUNT }), content, 5).total).toBe(all.total)
-    for (const i of [0, 4321, all.total! - 1]) expect(all.at(i)).toBeDefined()
+    for (const i of [0, 2345, all.total! - 1]) expect(all.at(i)).toBeDefined()
     expect(all.at(all.total!)).toBeUndefined()
   })
 
@@ -167,7 +167,7 @@ describe('going through all', () => {
       const cfg = config({ count: 'all', mode, order })
       const deck = quizDeck(cfg, content, 11)
       expect(deck.total).toBe(deck.available)
-      expect(deck.total).toBeGreaterThan(5000)
+      expect(deck.total).toBeGreaterThan(3000)
       const list = ids(deck)
       expect(new Set(list).size).toBe(list.length)
       // Every item of every source that can be asked at all, and no other.

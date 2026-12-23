@@ -8,6 +8,7 @@ import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { useResumable } from '../lib/resume.ts'
 import type { ChoiceQuestion } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
+import { useSettings } from '../store/settings.ts'
 import { Test, type Answers } from '../components/Test.tsx'
 import { Button, Card, PageHeader, ProgressBar } from '../components/ui.tsx'
 import { AnswerReview } from './Checkpoint.tsx'
@@ -38,7 +39,7 @@ function PlacementBody({ all }: { all: AllData }) {
     const levels = placementPool(all.levels, rng)
     await loadOptions(levels.flatMap((l) => l.vocab))
     setDone(null)
-    setRun({ seed, questions: buildPlacement(levels, rng) })
+    setRun({ seed, questions: buildPlacement(levels, rng, undefined, useSettings.getState().reader) })
     window.scrollTo(0, 0)
   })
 

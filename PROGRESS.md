@@ -400,3 +400,17 @@ Request: no cap of 200 questions, an endless mode (since merged into "Go through
 - **Timer** (Test mode): off, for each question (10–120 s; time up goes on, no going back), or for the whole quiz. The suggested time adds up a usual time for each question's type, so it grows with the size; it follows the size until the learner sets a time. The clock stops while the test is left.
 - **Long lists:** the question numbers of a test are shown 50 at a time, the review of answers 25 at a time (also in the checkpoint and mock exam), and the score by source 25 at a time.
 - **Tests:** `tests/quiz-deck.test.ts`, `tests/quiz-runs.test.ts` and `e2e/long-quiz.spec.ts` (resuming, going through all and the 1,000-question link are also in the live smoke suite).
+
+## Questions worth asking a reader of Chinese (2026-12-23)
+
+Request: no questions that a reader of Chinese can answer without any Japanese; fewer conjugation questions and no word read twice in a quiz, for everybody.
+
+- **Free** (`scripts/lib/free.ts`): with the prompt and the options in Traditional (OpenCC), the right option alone shares the most characters with the prompt. `npm run data:free` stores the marks with the judged options (`free` in `src/data/checked/`), and `npm run validate` fails when a mark is out of date or when a sweep of the questions a reader of Chinese gets finds a free one.
+- **The rules** are in `src/lib/readerRules.ts`. Meaning, closest meaning and pattern: not when free. False friends (151): always the meaning, always with what the word means in Chinese as a wrong option (`content/vocab/chinese-meanings.json`); where that is also a rare sense in Japanese, the word is asked in a sentence. Spelling: only where Japan writes it otherwise or real homophones compete. Odd one out: kana words only. Matching, memory and the speed round: word and reading, and the meaning for kana words. Mistakes and the placement test follow the reader too; checkpoints and mock exams keep the JLPT format.
+- **At least three kinds of question for every word** (`scripts/lib/pool.ts`, checked by `npm run validate`). 68 affixes and short words had fewer: each has a question of its own in `content/vocab/affixes.json`.
+- **Conjugation:** する, 来る, the exceptions and three verbs of each ending per form, the level's own verbs first. "All verbs" (off) brings the rest; `av=1` in links.
+- **Single kanji:** wrong readings close to the right one. A word's reading is asked once in a quiz, whichever source it comes from.
+- **Older quizzes:** `v=3` marks these rules. A quiz with `v=2` or no `v` is planned as it was, and then only the questions that are not asked any more are replaced by another kind or left out (`updatedDeck` in `src/lib/quizDeck.ts`); what was already answered stays as it was, and the total is counted again.
+- **Judged** by two judges, with controls: 2,120 readings, 1,516 spellings, 106 odd-one-out words, 151 false friends and 68 new questions.
+- **Questions per level** (N5 / N4 / N3 / N2 / N1): readers of Chinese 1,700 / 5,678 / 8,825 / 20,162 / 29,062 → 1,423 / 1,706 / 3,375 / 2,981 / 4,373; everybody else 1,700 / 5,678 / 8,825 / 20,163 / 29,548 → 1,423 / 1,706 / 3,375 / 2,982 / 4,859.
+- **Tests:** `tests/reader-rules.test.ts` and `e2e/reader-questions.spec.ts`.

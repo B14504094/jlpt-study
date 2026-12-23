@@ -1,10 +1,11 @@
 /** Kanji drills: meaning, reading in a word, choosing the kanji, and completing a compound. */
 import type { Kanji, Localized, VocabItem } from '../data/schema.ts'
-import { kanjiReadingQuestion, kanjiWritingQuestion } from './checkpoint.ts'
+import { kanjiReadingQuestion, kanjiWritingQuestion, readerWritingQuestion } from './checkpoint.ts'
 import { MIN_WRONG } from './checked.ts'
 import { arrange } from './questions.ts'
 import { sample, shuffle, type Rng } from './rng.ts'
 import { meaningKnown, readingsOnly, type Reader } from './readerPath.ts'
+import { kanjiKindFits } from './readerRules.ts'
 import { ja, loc, type McQuestion, type Question, type TypeQuestion } from './types.ts'
 import { toHiragana } from 'wanakana'
 
@@ -86,13 +87,23 @@ function compoundsOf(k: Kanji, vocab: ReadonlyMap<string, VocabItem>): VocabItem
   return k.compounds.map((id) => vocab.get(id)).filter((v): v is VocabItem => !!v)
 }
 
+/** Words (as written) whose reading is asked elsewhere in the same quiz: the same word is not asked about twice. */
+export type AskedWords = ReadonlySet<string>
+
+/** The words a question on the kanji's reading can use. */
+export function readingWords(k: Kanji, vocab: ReadonlyMap<string, VocabItem>): string[] {
+  return [...new Set(compoundsOf(k, vocab).filter((v) => kanjiReadingQuestion(v, () => 0)).map((v) => v.word))]
+}
+
 /** How a word containing the kanji is read, in its example sentence. */
 export function kanjiInWordReadingQuestion(
   k: Kanji,
   vocab: ReadonlyMap<string, VocabItem>,
   rng: Rng,
+  asked?: AskedWords,
 ): McQuestion | undefined {
   for (const v of shuffle(compoundsOf(k, vocab), rng)) {
+    if (asked?.has(v.word)) continue
     const q = kanjiReadingQuestion(v, rng)
     if (q) return { ...q, qid: `kr-${k.id}-${v.id}`, itemIds: [k.id], section: undefined }
   }
@@ -104,9 +115,17 @@ export function kanjiInWordWritingQuestion(
   k: Kanji,
   vocab: ReadonlyMap<string, VocabItem>,
   rng: Rng,
+  reader?: Reader,
 ): McQuestion | undefined {
-  // A word whose wrong spellings replace this kanji first: the question is about it.
   const words = shuffle(compoundsOf(k, vocab), rng)
+  if (reader === 'chinese') {
+    for (const v of words) {
+      const q = readerWritingQuestion(v, rng, k.char)
+      if (q) return { ...q, qid: `kz-${k.id}-${v.id}`, itemIds: [k.id], section: undefined }
+    }
+    return undefined
+  }
+  // A word whose wrong spellings replace this kanji first: the question is about it.
   const about = (v: VocabItem) => (v.checked?.kw ?? []).filter((w) => !w.includes(k.char)).length
   for (const v of words.sort((a, b) => about(b) - about(a))) {
     const q = kanjiWritingQuestion(v, rng, k.char)
@@ -141,34 +160,42 @@ export function buildKanjiSession(
   reader: Reader = 'other',
 ): Question[] {
   const out: Question[] = []
+  // The word of each reading question, so that two kanji are not both asked in 友達.
+  const asked = new Set<string>()
+  const inWordReading = (k: Kanji) => {
+    const q = kanjiInWordReadingQuestion(k, vocab, rng, asked)
+    const word = q && wordAsked(q, vocab)
+    if (word) asked.add(word)
+    return q
+  }
   for (const k of lesson) {
     // A reader of Chinese who knows the kanji: its readings only (typed, and in a word); in another form also
     // its Japanese spelling in a word.
     if (meaningKnown(k, reader)) {
       const typed = kanjiTypedReadingQuestion(k)
       if (typed) out.push(typed)
-      const inWord = kanjiInWordReadingQuestion(k, vocab, rng) ?? kanjiOwnReadingQuestion(k, rng)
+      const inWord = inWordReading(k) ?? kanjiOwnReadingQuestion(k, rng)
       if (inWord) out.push(inWord)
       if (!readingsOnly(k, reader)) {
-        const spelling = kanjiInWordWritingQuestion(k, vocab, rng)
+        const spelling = kanjiInWordWritingQuestion(k, vocab, rng, reader)
         if (spelling) out.push(spelling)
       }
       continue
     }
-    const meaning = kanjiMeaningQuestion(k, rng)
+    const meaning = kanjiKindFits('m', k, reader) ? kanjiMeaningQuestion(k, rng) : undefined
     if (meaning) out.push(meaning)
     const makers = shuffle(
       [
-        kanjiInWordReadingQuestion,
-        kanjiInWordWritingQuestion,
-        kanjiFillQuestion,
+        () => inWordReading(k),
+        () => kanjiInWordWritingQuestion(k, vocab, rng, reader),
+        () => (kanjiKindFits('f', k, reader) ? kanjiFillQuestion(k, vocab, rng) : undefined),
       ],
       rng,
     )
     // A kanji with no usable compound gets a question on its own readings instead.
     let asked = false
     for (const make of makers) {
-      const q = make(k, vocab, rng)
+      const q = make()
       if (q) {
         out.push(q)
         asked = true
@@ -183,18 +210,25 @@ export function buildKanjiSession(
   return shuffle(out, rng)
 }
 
-/** A question for one kanji id (review and mistakes). */
-export function kanjiQuestionForId(k: Kanji, vocab: ReadonlyMap<string, VocabItem>, rng: Rng, reader: Reader = 'other'): Question | undefined {
+/** The word whose reading a kanji question asks, if it does. */
+export function wordAsked(q: Question, vocab: ReadonlyMap<string, VocabItem>): string | undefined {
+  return q.kind === 'mc' && q.key?.startsWith('kr:') ? vocab.get(q.key.slice(3))?.word : undefined
+}
+
+/** A question for one kanji id (review and mistakes). `asked`: words whose reading the session asks already. */
+export function kanjiQuestionForId(k: Kanji, vocab: ReadonlyMap<string, VocabItem>, rng: Rng, reader: Reader = 'other', asked?: AskedWords): Question | undefined {
+  const inWordReading = () => kanjiInWordReadingQuestion(k, vocab, rng, asked)
   if (meaningKnown(k, reader)) {
     if (!readingsOnly(k, reader) && rng() < 0.3) {
-      const spelling = kanjiInWordWritingQuestion(k, vocab, rng)
+      const spelling = kanjiInWordWritingQuestion(k, vocab, rng, reader)
       if (spelling) return spelling
     }
-    return rng() < 0.6 ? (kanjiInWordReadingQuestion(k, vocab, rng) ?? kanjiOwnReadingQuestion(k, rng) ?? kanjiTypedReadingQuestion(k)) : (kanjiTypedReadingQuestion(k) ?? kanjiInWordReadingQuestion(k, vocab, rng))
+    return rng() < 0.6 ? (inWordReading() ?? kanjiOwnReadingQuestion(k, rng) ?? kanjiTypedReadingQuestion(k)) : (kanjiTypedReadingQuestion(k) ?? inWordReading())
   }
-  const rest = () => kanjiOwnReadingQuestion(k, rng) ?? kanjiMeaningQuestion(k, rng)
+  const meaning = () => (kanjiKindFits('m', k, reader) ? kanjiMeaningQuestion(k, rng) : undefined)
+  const rest = () => kanjiOwnReadingQuestion(k, rng) ?? meaning() ?? kanjiTypedReadingQuestion(k)
   const r = rng()
-  if (r < 0.4) return kanjiMeaningQuestion(k, rng) ?? kanjiInWordReadingQuestion(k, vocab, rng) ?? rest()
-  if (r < 0.7) return kanjiInWordReadingQuestion(k, vocab, rng) ?? rest()
-  return kanjiFillQuestion(k, vocab, rng) ?? rest()
+  if (r < 0.4) return meaning() ?? inWordReading() ?? rest()
+  if (r < 0.7) return inWordReading() ?? rest()
+  return (kanjiKindFits('f', k, reader) ? kanjiFillQuestion(k, vocab, rng) : undefined) ?? rest()
 }

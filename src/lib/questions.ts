@@ -7,12 +7,16 @@ import { conjQuestionForId, isConjItem } from './conjDrill.ts'
 import { NEVER_PAIRS } from './confusable.ts'
 import { hasKanji, wordFurigana } from './furigana.ts'
 import { meaningText } from './meaning.ts'
-import { MIN_WRONG, type WordOption } from './checked.ts'
+import { MIN_WRONG, type FalseFriendTrap, type WordOption } from './checked.ts'
+import type { Reader } from './readerPath.ts'
+import { falseFriend } from './readerRules.ts'
 import { sample, shuffle, type Rng } from './rng.ts'
+import { findTarget, withSentence } from './target.ts'
 import {
   ja,
   loc,
   type FlashQuestion,
+  type MatchPair,
   type MatchQuestion,
   type McQuestion,
   type OrderQuestion,
@@ -108,8 +112,34 @@ function arrangeChecked<T>(answer: T, checked: readonly T[] | undefined, rng: Rn
 
 // ---------- vocabulary ----------
 
+/**
+ * A false friend for a reader of Chinese: its meaning, with what its characters mean in Chinese always among the wrong
+ * options.
+ */
+function falseFriendQuestion(item: VocabItem, { s: inSentence, a: here, en, zhHant }: FalseFriendTrap, rng: Rng): McQuestion | undefined {
+  const wrong = (item.checked?.m ?? []).map((o) => o.meaning)
+  if (wrong.length < MIN_WRONG - 1) return undefined
+  const a = arrange(here ?? meaningText(item), [{ en, zhHant }, ...sample(wrong, MIN_WRONG - 1, rng)], rng)
+  const { example } = withSentence(item, inSentence)
+  const at = inSentence && findTarget({ ...item, example })
+  if (inSentence && !at) return undefined
+  const variant = at ? 'meaningIn' : 'ja2m'
+  return {
+    kind: 'mc',
+    qid: qid(variant),
+    key: `ff:${item.id}`,
+    variant,
+    itemIds: [item.id],
+    prompt: at ? ja(example.furigana, { start: at.start, end: at.end, mode: 'underline' }) : wordTxt(item),
+    options: a.options.map((o) => loc(o)),
+    answer: a.answer,
+    ...(at && { translation: { en: example.en, zhHant: example.zhHant } }),
+  }
+}
+
 /** A word and its meaning, or a meaning and its word: the wrong options are the judged ones. */
-export function vocabMeaningQuestion(item: VocabItem, dir: 'ja2m' | 'm2ja', rng: Rng): McQuestion | undefined {
+export function vocabMeaningQuestion(item: VocabItem, dir: 'ja2m' | 'm2ja', rng: Rng, reader?: Reader): McQuestion | undefined {
+  if (falseFriend(item, reader) && item.checked?.ff) return falseFriendQuestion(item, item.checked.ff, rng)
   const self: WordOption = { ja: wordFurigana(item.word, item.reading), meaning: meaningText(item) }
   const arranged = arrangeChecked(self, item.checked?.m, rng)
   return (
@@ -160,20 +190,70 @@ export function flashQuestion(itemId: string): FlashQuestion {
   return { kind: 'flash', qid: qid('flash'), itemIds: [itemId] }
 }
 
-export function matchQuestion(items: readonly VocabItem[], rng: Rng, seconds = 60): MatchQuestion {
+/** Fewest pairs in a game. */
+export const MIN_PAIRS = 4
+const MAX_PAIRS = 5
+
+/** How many characters of the word are also in the text (the kana of 食べる in たべる). */
+export function sharedLetters(word: string, text: string): number {
+  const has = new Set(text)
+  return [...new Set(word)].filter((c) => has.has(c) && /[\p{L}ー]/u.test(c)).length
+}
+
+/** Pairs that can be matched by their characters: the right card shares more of them with its word than any other card. */
+const givenAway = (xs: readonly VocabItem[]) =>
+  xs.filter((x) => {
+    const own = sharedLetters(x.word, x.reading)
+    return own > 0 && xs.every((o) => o === x || sharedLetters(x.word, o.reading) < own)
+  })
+
+/** Every reading a word is known by. */
+const readingsOf = (v: VocabItem) => [v.reading, ...(v.readings ?? []), ...(v.homographs ?? [])]
+
+/**
+ * A game for a reader of Chinese: words in kanji go with their reading (the kanji show the meaning), words in kana
+ * only with their meaning. No word goes with its card by the kana they share.
+ */
+function readerPairs(items: readonly VocabItem[], rng: Rng): MatchPair[] {
+  const mixed = shuffle(items.filter((v) => !v.word.includes('〜')), rng)
+  const [inKanji, inKana] = [mixed.filter((v) => hasKanji(v.word)), mixed.filter((v) => !hasKanji(v.word))]
+  const differ = (a: VocabItem, b: VocabItem) => a.word !== b.word && !readingsOf(a).includes(b.reading) && !readingsOf(b).includes(a.reading)
+  const chosen: VocabItem[] = []
+  const add = (pool: readonly VocabItem[]) => {
+    for (const v of pool) if (chosen.length < MAX_PAIRS && !chosen.includes(v) && chosen.every((c) => differ(c, v))) chosen.push(v)
+  }
+  add(inKanji)
+  for (let i = 0; i < 20; i++) {
+    const [free] = givenAway(chosen)
+    if (!free) break
+    // Another word with as many of the same kana (たべる, くらべる), in the place of one that has none.
+    const own = sharedLetters(free.word, free.reading)
+    const twin = inKanji.find((v) => !chosen.includes(v) && sharedLetters(free.word, v.reading) >= own && chosen.every((c) => differ(c, v)))
+    const spare = chosen.findIndex((c) => c !== free && sharedLetters(c.word, c.reading) === 0)
+    if (twin && spare >= 0) chosen.splice(spare, 1, twin)
+    else chosen.splice(chosen.indexOf(free), 1)
+  }
+  for (let free = givenAway(chosen); free.length; free = givenAway(chosen)) chosen.splice(chosen.indexOf(free[0]), 1)
+  const pairs = chosen.map((c): MatchPair => ({ itemId: c.id, left: ja(c.word), right: ja(c.reading) }))
+  const meanings = meaningPairs(inKana, rng)
+  if (pairs.length < MIN_PAIRS) return meanings.length >= MIN_PAIRS ? meanings : [...pairs, ...meanings].slice(0, MAX_PAIRS)
+  // A lesson with both: each word is as likely to be in the game.
+  return meanings.length >= MIN_PAIRS && rng() * mixed.length < inKana.length ? meanings : pairs
+}
+
+function meaningPairs(items: readonly VocabItem[], rng: Rng): MatchPair[] {
   const chosen: VocabItem[] = []
   for (const it of shuffle(items, rng)) {
-    if (chosen.length >= 5) break
+    if (chosen.length >= MAX_PAIRS) break
     // Words two judges found easy to mix up, and words that share a gloss, are never in one game.
     if (!chosen.some((c) => sharesMeaning(c, it) || c.word === it.word || !!c.checked?.clash?.includes(it.id) || !!it.checked?.clash?.includes(c.id))) chosen.push(it)
   }
-  return {
-    kind: 'match',
-    qid: qid('match'),
-    itemIds: chosen.map((c) => c.id),
-    pairs: chosen.map((c) => ({ itemId: c.id, left: wordTxt(c), right: loc(meaningText(c)) })),
-    seconds,
-  }
+  return chosen.map((c) => ({ itemId: c.id, left: wordTxt(c), right: loc(meaningText(c)) }))
+}
+
+export function matchQuestion(items: readonly VocabItem[], rng: Rng, seconds = 60, reader?: Reader): MatchQuestion {
+  const pairs = reader === 'chinese' ? readerPairs(items, rng) : meaningPairs(items, rng)
+  return { kind: 'match', qid: qid('match'), itemIds: pairs.map((p) => p.itemId), pairs, seconds }
 }
 
 // ---------- grammar ----------

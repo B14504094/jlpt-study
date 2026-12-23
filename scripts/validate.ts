@@ -46,7 +46,10 @@ import {
   type FullTokenizer,
   type LevelData, foldedLevels } from './lib/taught.ts'
 import { WORD_BASELINE_FILE, wordAudit, wordProblems, type WordBaseline } from './lib/taughtWords.ts'
-import { judgedProblems } from './judge/stored.ts'
+import { judgedProblems, readChecked } from './judge/stored.ts'
+import { freeMarks, freeQuestions, storeMarks } from './lib/freeMarks.ts'
+import { coverageProblems } from './lib/pool.ts'
+import { levelFiles } from '../tests/helpers.ts'
 import { wordClassProblems, type Classified } from '../src/lib/wordClass.ts'
 import {
   AheadFileSchema,
@@ -440,6 +443,17 @@ else if (JSON.stringify(readJson(PARTICLES_FILE)) !== JSON.stringify(computePart
 
 // One right answer: every question and every wrong option was passed by two judges as it is now (scripts/judge).
 problems.push(...judgedProblems())
+
+// Readers of Chinese: no question that can be answered by matching characters (scripts/lib/free.ts).
+const levelData = new Map(LEVELS.map((l) => [l, levelFiles(l)] as const))
+for (const [level, checked] of readChecked()) {
+  const marks = JSON.stringify(checked)
+  storeMarks(checked, freeMarks(level, levelData, checked))
+  if (JSON.stringify(checked) !== marks) problems.push(`checked/${level.toLowerCase()}.json: the marks of free questions are out of date (run npm run data:free)`)
+}
+problems.push(...freeQuestions(levelData).map((p) => `(readers of Chinese) ${p}`))
+// … and no word, kanji or grammar point is left with too few kinds of question.
+problems.push(...coverageProblems())
 
 // ---------- report ----------
 const rows =LEVELS.map((level) => {

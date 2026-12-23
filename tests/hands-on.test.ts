@@ -20,6 +20,7 @@ import { buildMistakesPractice } from '../src/lib/practiceSession.ts'
 import { isGame, typePrefs } from '../src/lib/practiceTypes.ts'
 import { positionIn } from '../src/lib/practiceGen.ts'
 import { meaningText, sharesMeaning } from '../src/lib/questions.ts'
+import { loc } from '../src/lib/types.ts'
 import { mulberry32 } from '../src/lib/rng.ts'
 import { speedKanji, speedPool, speedVocab, SPEED_MIN_ITEMS } from '../src/lib/speedRound.ts'
 import { judgeStroke, lengthOf, MIN_DIRECTION_LENGTH, pathPoints, strokeShape, type Pt } from '../src/lib/strokes.ts'
@@ -252,9 +253,9 @@ describe('fuzz: speed round', () => {
           const w = byId.get(it.itemId)!
           const right = it.options ? it.options[it.answer] : it.answer === 0 ? it.claim : undefined
           const wrong = it.options ? it.options[1 - it.answer] : it.answer === 1 ? it.claim : undefined
-          if (right) expect(right).toEqual(meaningText(w))
+          if (right) expect(right).toEqual(loc(meaningText(w)))
           // A wrong meaning is always one the judges passed for this word.
-          if (wrong) expect(w.checked!.m.map((o) => o.meaning)).toContainEqual(wrong)
+          if (wrong) expect(w.checked!.m.map((o) => loc(o.meaning))).toContainEqual(wrong)
         }
       }
       for (const lesson of lessonsOf(kanji)) {
@@ -263,8 +264,8 @@ describe('fuzz: speed round', () => {
           const k = pool.find((x) => x.id === it.itemId)!
           const shown = it.options ? it.options[1 - it.answer] : it.answer === 1 ? it.claim : undefined
           if (!shown) continue
-          expect(shown).not.toEqual(kanjiMeaning(k))
-          expect(k.checked!.m).toContainEqual(shown)
+          expect(shown).not.toEqual(loc(kanjiMeaning(k)))
+          expect(k.checked!.m.map(loc)).toContainEqual(shown)
         }
       }
     })
@@ -317,7 +318,7 @@ describe('missed kanji', () => {
     const kinds = new Set<string>()
     for (let s = 1; s <= 20; s++)
       buildMistakesPractice([k.id], lookup, { kanji: () => ({ kanji: k, taught: kanji }), parts, strokes }, mulberry32(s)).forEach((q) => kinds.add(q.kind))
-    expect([...kinds].sort()).toEqual(['parts', 'write'])
+    expect([...kinds].sort()).toEqual(['mc', 'parts', 'write'])
   })
 })
 

@@ -4,7 +4,7 @@
  */
 import type { Kanji, VocabItem } from '../../src/data/schema.ts'
 import { acceptedTargetReadings, bareOf, findTarget, repeatsTarget } from '../../src/lib/checkpoint.ts'
-import { KANJI_RE, parseFurigana, segsReading, segsText } from '../../src/lib/furigana.ts'
+import { KANJI_RE, parseFurigana, segsReading, segsText, wordFurigana } from '../../src/lib/furigana.ts'
 import { sample, shuffle, type Rng } from '../../src/lib/rng.ts'
 
 // ---------- reading distractors ----------
@@ -91,6 +91,41 @@ export function rawReadings(v: VocabItem, pool: readonly VocabItem[], rng: Rng):
 }
 
 // ---------- readings of single kanji ----------
+
+const ROWS = ['あいうえお', 'かきくけこ', 'さしすせそ', 'たちつてと', 'なにぬねの', 'はひふへほ', 'まみむめも', 'らりるれろ', 'がぎぐげご', 'ざじずぜぞ', 'だぢづでど', 'ばびぶべぼ', 'やゆよ', 'ゃゅょ']
+/** Endings of on readings that learners mix up (ふく / ふう / ふつ). */
+const ENDINGS: Record<string, string> = { く: 'うつき', う: 'くんつ', つ: 'くちん', ち: 'つき', き: 'くい', い: 'きん', ん: 'うい' }
+
+/**
+ * Wrong readings that look right, by kind of mistake: another voicing (ふく → ぶく), another ending or length (ふう),
+ * another vowel (ほく). `okuri`: the kana after the kanji, the same in every option (か.く → け.く).
+ */
+export function nearReadings(stem: string, okuri = ''): string[][] {
+  const chars = [...stem]
+  const swap = (i: number, c: string) => [...chars.slice(0, i), c, ...chars.slice(i + 1)].join('')
+  const voiced = [VOICED[chars[0]] ?? UNVOICED[chars[0]]].filter(Boolean).map((c) => swap(0, c))
+  const last = chars.length - 1
+  const ends = last > 0 ? [...(ENDINGS[chars[last]] ?? '')].map((c) => swap(last, c)) : okuri ? [] : [...'うくん'].map((c) => stem + c)
+  const vowels = chars.flatMap((ch, i) => {
+    const row = i <= 1 ? ROWS.find((r) => r.includes(ch)) : undefined
+    return row && (i === 0 || 'ゃゅょ'.includes(ch) || !!okuri) ? [...row].filter((c) => c !== ch).map((c) => swap(i, c)) : []
+  })
+  return [voiced, ends, vowels, mutateReading(stem)].map((xs) => [...new Set(xs)].filter((x) => x !== stem).map((x) => x + okuri))
+}
+
+/** How each kanji is read in the examples, where it stands alone under its reading ({雨|あめ}). */
+export function readInExamples(vocab: readonly VocabItem[], table: ReadonlyMap<string, ReadonlySet<string>>): Map<string, Set<string>> {
+  const out = new Map<string, Set<string>>()
+  const add = (c: string, r: string) => out.set(c, (out.get(c) ?? new Set()).add(r))
+  for (const v of vocab)
+    for (const markup of [v.example.furigana, wordFurigana(v.word, v.reading)])
+      for (const s of parseFurigana(markup)) {
+        if (s.rt === undefined) continue
+        const parts = [...s.base].length === 1 ? [s.rt] : splitReading(s.base, s.rt, table)
+        parts?.forEach((p, i) => add([...s.base][i], p))
+      }
+  return out
+}
 
 const VOICE_OF: Record<string, string> = { ...VOICED, ち: 'ぢ', つ: 'づ' }
 

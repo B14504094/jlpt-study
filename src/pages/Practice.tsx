@@ -116,7 +116,7 @@ function PracticeRun({
     }
     return buildGrammarPractice(
       data.grammar.filter((p) => p.lesson === lesson),
-      { prefs, ctx: lessonCtx(data, 'grammar', lesson) },
+      { prefs, ctx: lessonCtx(data, 'grammar', lesson), reader: useSettings.getState().reader },
       rng,
     )
   }, [data, words, strokes, parts, folded, kind, lesson, to, seed])

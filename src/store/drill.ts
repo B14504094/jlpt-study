@@ -13,6 +13,8 @@ export interface DrillSettings {
   adjForms: AdjForm[]
   kinds: DrillKind[]
   size: number
+  /** Every verb and adjective, instead of a few of each kind. */
+  allVerbs: boolean
 }
 
 export const DRILL_SIZES = [10, 15, 20] as const
@@ -23,6 +25,7 @@ export const DEFAULT_DRILL: DrillSettings = {
   adjForms: [],
   kinds: [...DRILL_KINDS],
   size: 10,
+  allVerbs: false,
 }
 
 /** Keep only values the app knows, in a fixed order (stored settings may come from an older version). */
@@ -35,6 +38,7 @@ export function cleanDrill(s: Partial<DrillSettings> | undefined): DrillSettings
     adjForms: keep(DRILL_ADJ_FORMS, s?.adjForms, DEFAULT_DRILL.adjForms),
     kinds: keep(DRILL_KINDS, s?.kinds, DEFAULT_DRILL.kinds),
     size: (DRILL_SIZES as readonly number[]).includes(s?.size ?? -1) ? s!.size! : DEFAULT_DRILL.size,
+    allVerbs: s?.allVerbs === true,
   }
 }
 

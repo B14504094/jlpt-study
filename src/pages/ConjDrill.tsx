@@ -38,7 +38,7 @@ function useDrillWords(levels: readonly Level[]) {
 const NO_GRAMMAR: ReadonlyMap<string, GrammarPoint> = new Map()
 
 function toConfig(s: DrillSettings): DrillConfig {
-  return { verbForms: s.verbForms, adjForms: s.adjForms, kinds: s.kinds, size: s.size }
+  return { verbForms: s.verbForms, adjForms: s.adjForms, kinds: s.kinds, size: s.size, allVerbs: s.allVerbs }
 }
 
 function canStart(s: DrillSettings): boolean {
@@ -208,6 +208,14 @@ function Setup() {
             </Pick>
           ))}
         </Group>
+
+        <label className="mt-4 flex min-h-11 items-center gap-3">
+          <input type="checkbox" className="h-5 w-5 shrink-0 accent-indigo-600" checked={settings.allVerbs} data-testid="all-verbs" onChange={(e) => set({ allVerbs: e.target.checked })} />
+          <span className="text-sm">
+            {t('quiz.allVerbs')}
+            <span className="block text-xs text-slate-600 dark:text-slate-400">{t('quiz.allVerbs.about')}</span>
+          </span>
+        </label>
 
         <div className="mt-4 flex flex-wrap items-center justify-between gap-2">
           <span className="text-sm font-semibold">{t('conj.drill.size')}</span>

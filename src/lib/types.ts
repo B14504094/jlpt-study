@@ -45,6 +45,8 @@ export type SectionId = (typeof SECTIONS)[number]
 
 export type McVariant =
   | 'ja2m'
+  /** the meaning of a word where it stands in a sentence */
+  | 'meaningIn'
   | 'm2ja'
   | 'listen'
   | 'fill'

@@ -181,7 +181,7 @@ function withoutLists({ lists: _lists, reader: _reader, ...config }: QuizConfig)
 }
 
 /** A config for new questions: made the new way, for this learner. (The same questions again keep the config as it is.) */
-const forNewQuestions = (config: QuizConfig, reader: Reader): QuizConfig => ({ ...config, v: 2, reader })
+const forNewQuestions = (config: QuizConfig, reader: Reader): QuizConfig => ({ ...config, v: 3, reader })
 
 /** What the builder edits: `minutes` follows the suggested time until the learner sets it. */
 interface Draft extends QuizConfig {
@@ -317,7 +317,7 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
 
   // The quiz as it would be started now: how many questions there really are (not every word fits every format), how
   // many are asked and which. Only the list; the questions are made while the quiz is taken.
-  const planned: QuizConfig = { ...untimed, types: chosenTypes, v: 2, reader, minutes: undefined, perQuestion: undefined }
+  const planned: QuizConfig = { ...untimed, types: chosenTypes, v: 3, reader, minutes: undefined, perQuestion: undefined }
   const planKey = JSON.stringify(planned)
   const data = content.status === 'ready' ? content.data : undefined
   const deck = useMemo(() => {
@@ -577,6 +577,25 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
             </div>
           )
         })
+      )}
+
+      {draft.sources.some((k) => parseSource(k)?.kind === 'conj') && (
+        <>
+          <h3 className="mb-1.5 mt-4 text-sm font-semibold text-slate-700 dark:text-slate-300">{t('quiz.conj')}</h3>
+          <label className="flex min-h-11 items-center gap-3 rounded-lg px-1">
+            <input
+              type="checkbox"
+              className="h-5 w-5 shrink-0 accent-indigo-600"
+              checked={!!draft.allVerbs}
+              data-testid="all-verbs"
+              onChange={(e) => update({ allVerbs: e.target.checked || undefined })}
+            />
+            <span>
+              {t('quiz.allVerbs')}
+              <span className="block text-xs text-slate-600 dark:text-slate-400">{t('quiz.allVerbs.about')}</span>
+            </span>
+          </label>
+        </>
       )}
 
       <h3 className="mb-1.5 mt-4 text-sm font-semibold text-slate-700 dark:text-slate-300">{t('quiz.order')}</h3>
@@ -976,15 +995,18 @@ export function QuizRun({ shared, content, review }: { shared: NonNullable<Retur
   }
   const resume = (saved: SavedRun) => {
     const { answers, only } = readAnswers(saved.id)
-    const own = only ? pickDeck(deck, only as Slot[]) : deck
-    const again = { key: Date.now(), id: saved.id, recentId: saved.recentId, ...(only && { only: only as Slot[] }) }
+    // A quiz from before some questions were taken out: those answered already stay, the others are not asked.
+    const kept = deck.keeping?.(answers as { id: string; type: QType }[]) ?? deck
+    const own = only ? pickDeck(kept, only as Slot[], answers as { id: string; type: QType }[]) : kept
+    const current = (saved.current && deck.now?.(saved.current)?.id) || saved.current
+    const again = { key: Date.now(), id: saved.id, recentId: saved.recentId, ...(only && { only: deck.now ? allSlots(own) : (only as Slot[]) }) }
     if (saved.mode === 'test') {
       // An answer is kept when its question is still the same one.
-      const kept = answers.filter((x) => {
+      const same = answers.filter((x) => {
         const q = own.find(x.id, x.type as QType)
         return !!q && (!x.fp || x.fp === quizFingerprint([q]))
       })
-      setRun({ ...again, deck: own, answers: kept, at: { left: saved.left, current: saved.current }, lost: answers.length - kept.length })
+      setRun({ ...again, deck: own, answers: same, at: { left: saved.left, current }, lost: answers.length - same.length })
     } else {
       const r = resumeDeck(own, answers as { id: string; type: QType }[], saved.total !== null && saved.answered >= saved.total)
       setRun({ ...again, deck: r.deck, answers: answers.filter((_, i) => r.kept[i]), lost: r.kept.filter((k) => !k).length })

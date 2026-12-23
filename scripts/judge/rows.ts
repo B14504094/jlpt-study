@@ -12,7 +12,7 @@ import { LEVELS, type Level, type VocabItem } from '../../src/data/schema.ts'
 import { stripFurigana } from '../../src/lib/furigana.ts'
 import { rngOf } from './candidates.ts'
 import { allRows, authored, controlRows, derived } from './sets.ts'
-import { ledgerProblem, readChecked, readLedger, storedAuthored, storedDerived } from './stored.ts'
+import { ledgerProblem, readChecked, readLedger, storedAuthored, storedDerived, storedItems } from './stored.ts'
 import type { Row } from './sets.ts'
 
 const OUT = '.judge'
@@ -71,11 +71,17 @@ function changed(): Row[] {
   const ok = new Set(storedDerived(checked).filter((x) => !ledgerProblem(x, ledger)).map((x) => x.key))
   return rows.filter((r) => (DERIVED.includes(r.type) ? !ok.has(r.key) : bad.has(r.key)))
 }
+/** The questions of a set that did not pass, or were changed since (`ff2`: false friends with another trap). */
+function again(set: string): Row[] {
+  const ledger = readLedger()
+  const ok = new Map(LEVELS.flatMap((l) => storedItems(l, readChecked().get(l)!)).filter((x) => !ledgerProblem(x, ledger)).map((x) => [x.key, x] as const))
+  return allRows(set).filter((r) => !ok.has(r.key) || (r.type === 'ff' && (ok.get(r.key)!.w[0] !== r.w[0] || ok.get(r.key)!.q !== r.q)))
+}
 const DERIVED = ['cz', 'typed', 'spot', 'rewrite']
 
 if (process.argv[1]?.endsWith('rows.ts')) {
   for (const set of process.argv.slice(2)) {
-    const rows = set.startsWith('redo') ? changed() : allRows(set)
+    const rows = set.startsWith('redo') ? changed() : /^(ko|ff|kz|odk)\d$/.test(set) ? again(set.slice(0, -1)) : allRows(set)
     const batches = writeBatches(set, rows)
     const n: Record<string, number> = {}
     for (const r of rows) n[r.type] = (n[r.type] ?? 0) + 1

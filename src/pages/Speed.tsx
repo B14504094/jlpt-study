@@ -12,8 +12,9 @@ import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { SPEED_SECONDS, speedKanji, speedKey, speedVocab, type SpeedItem } from '../lib/speedRound.ts'
 import { gradeFromAnswer } from '../lib/srs.ts'
 import { useProgress } from '../store/progress.ts'
+import { useSettings } from '../store/settings.ts'
 import { allowNextLeave, useLeaveGuard } from '../components/leaveGuard.ts'
-import { Loc, TxtView } from '../components/Loc.tsx'
+import { TxtView } from '../components/Loc.tsx'
 import { onControl } from '../components/questions.tsx'
 import { useFocusMode } from '../components/Shell.tsx'
 import { VocabCard } from '../components/items.tsx'
@@ -60,6 +61,7 @@ function SpeedRun({ data, kind, lesson }: { data: LevelData; kind: Kind; lesson:
   const best = useProgress((s) => s.speed?.[key])
   const recordSpeed = useProgress((s) => s.recordSpeed)
   const answer = useProgress((s) => s.answer)
+  const reader = useSettings((s) => s.reader)
   const [seed, setSeed] = useState(randomSeed)
   const [phase, setPhase] = useState<Phase>('ready')
   const [index, setIndex] = useState(0)
@@ -75,8 +77,9 @@ function SpeedRun({ data, kind, lesson }: { data: LevelData; kind: Kind; lesson:
   const items: SpeedItem[] = useMemo(() => {
     // The lesson's items, topped up with the lessons taught just before it.
     const rng = mulberry32(seed)
-    return kind === 'vocab' ? speedVocab(speedItems(data.vocab, 'vocab', lesson, data.path), rng) : speedKanji(speedItems(data.kanji, 'kanji', lesson, data.path), rng)
-  }, [data, kind, lesson, seed])
+    return kind === 'vocab' ? speedVocab(speedItems(data.vocab, 'vocab', lesson, data.path), rng, undefined, reader) : speedKanji(speedItems(data.kanji, 'kanji', lesson, data.path), rng)
+  }, [data, kind, lesson, seed, reader])
+  const readings = items.some((x) => x.asks === 'reading')
   const item = items[index] as SpeedItem | undefined
   const wrong = missed.length
   const left = Math.max(0, Math.ceil((endAt - now) / 1000))
@@ -179,7 +182,7 @@ function SpeedRun({ data, kind, lesson }: { data: LevelData; kind: Kind; lesson:
 
       {phase === 'ready' && (
         <Card className="text-center">
-          <p className="text-slate-700 dark:text-slate-200">{t('speed.intro')}</p>
+          <p className="text-slate-700 dark:text-slate-200">{t(readings ? 'speed.intro.reading' : 'speed.intro')}</p>
           <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">{t('speed.keys')}</p>
           <p className="mt-3 font-semibold" data-testid="speed-best">
             {best !== undefined ? t('speed.best', { n: best }) : t('speed.noBest')}
@@ -216,8 +219,8 @@ function SpeedRun({ data, kind, lesson }: { data: LevelData; kind: Kind; lesson:
           >
             <div data-testid="speed-item" data-kind={item.claim ? 'yesno' : 'two'} key={index}>
               <TxtView value={item.prompt} className="text-4xl leading-loose" tappable={false} />
-              <p className="mt-2 text-sm font-semibold text-indigo-700 dark:text-indigo-300">{t(item.claim ? 'speed.isIt' : 'speed.which')}</p>
-              {item.claim && <Loc text={item.claim} block className="mt-2 text-xl" />}
+              <p className="mt-2 text-sm font-semibold text-indigo-700 dark:text-indigo-300">{t(item.asks === 'reading' ? (item.claim ? 'speed.isRead' : 'speed.whichReading') : item.claim ? 'speed.isIt' : 'speed.which')}</p>
+              {item.claim && <TxtView value={item.claim} className="mt-2 block text-xl" tappable={false} />}
             </div>
           </Card>
           <div className="mt-4 grid grid-cols-2 gap-3">
@@ -230,7 +233,7 @@ function SpeedRun({ data, kind, lesson }: { data: LevelData; kind: Kind; lesson:
                 className={`${answerButton} border-slate-200 bg-white hover:border-indigo-300 dark:border-slate-700 dark:bg-slate-900`}
               >
                 <span className="mr-1 text-xs font-semibold text-slate-500 dark:text-slate-400">{c + 1}</span>
-                {item.claim ? t(c === 0 ? 'speed.yes' : 'speed.no') : <Loc text={item.options![c]} className="text-base" />}
+                {item.claim ? t(c === 0 ? 'speed.yes' : 'speed.no') : <TxtView value={item.options![c]} className="text-base" tappable={false} />}
               </button>
             ))}
           </div>

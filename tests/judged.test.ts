@@ -18,7 +18,7 @@ import { clozeQuestions, listeningQuestion, passageQuestions } from '../src/lib/
 import { mulberry32 } from '../src/lib/rng.ts'
 import { speedKanji, speedVocab } from '../src/lib/speedRound.ts'
 import { buildTopicSession, quizQuestion, quizRefs } from '../src/lib/topicDrill.ts'
-import type { McQuestion, Question } from '../src/lib/types.ts'
+import { loc, type McQuestion, type Question } from '../src/lib/types.ts'
 import { DEFAULT_DRILL } from '../src/store/drill.ts'
 import { dataFile, levelFiles, txt } from './helpers.ts'
 import { judgedProblem, storedByKey } from './judged.ts'
@@ -73,12 +73,12 @@ describe('every builder asks only what two judges passed', () => {
         for (const it of speedKanji(mine, mulberry32(lesson), 30)) {
           const k = kanji.get(it.itemId)!
           const wrong = it.options ? it.options[1 - it.answer] : it.answer === 1 ? it.claim : undefined
-          if (wrong) expect(k.checked!.m).toContainEqual(wrong)
+          if (wrong) expect(k.checked!.m.map(loc)).toContainEqual(wrong)
         }
       }
       for (const it of speedVocab(d.vocab.slice(0, 80), mulberry32(7), 200)) {
         const wrong = it.options ? it.options[1 - it.answer] : it.answer === 1 ? it.claim : undefined
-        if (wrong) expect(vocab.get(it.itemId)!.checked!.m.map((o) => o.meaning)).toContainEqual(wrong)
+        if (wrong) expect(vocab.get(it.itemId)!.checked!.m.map((o) => loc(o.meaning))).toContainEqual(wrong)
       }
       const ids = [...d.vocab.filter((_, i) => i % 9 === 0).map((v) => v.id), ...d.grammar.map((p) => p.id)]
       const lookup = { vocab, grammar, other: (id: string) => { const k = kanji.get(id); return k && kanjiQuestionForId(k, vocab, mulberry32(1)) } }

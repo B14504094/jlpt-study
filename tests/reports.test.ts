@@ -3,7 +3,7 @@ import { beforeEach, describe, expect, it } from 'vitest'
 import { grammarFillQuestion } from '../src/lib/questions.ts'
 import { MAX_NOTE, MAX_REPORTS, chosenText, reportable, reportableSpeed, reportsFile, useReports } from '../src/lib/reports.ts'
 import { mulberry32 } from '../src/lib/rng.ts'
-import type { Question } from '../src/lib/types.ts'
+import { loc, type Question } from '../src/lib/types.ts'
 import { n5 } from './helpers.ts'
 
 const p = n5.grammar[0]
@@ -38,10 +38,10 @@ describe('a report', () => {
   })
 
   it('covers the speed round too', () => {
-    const a = { en: 'water', zhHant: '水' }
-    const b = { en: 'fire', zhHant: '火' }
-    expect(reportableSpeed({ itemId: 'v1', prompt: { t: 'ja', furi: '{水|みず}' }, options: [b, a], answer: 1 })).toMatchObject({ id: 'speed:v1', question: '水', options: ['火 / fire', '水 / water'], answer: '水 / water' })
-    expect(reportableSpeed({ itemId: 'v1', prompt: { t: 'ja', furi: '{水|みず}' }, claim: b, answer: 1 })).toMatchObject({ options: ['火 / fire'], answer: 'no' })
+    const a = loc({ en: 'water', zhHant: '水' })
+    const b = loc({ en: 'fire', zhHant: '火' })
+    expect(reportableSpeed({ itemId: 'v1', prompt: { t: 'ja', furi: '{水|みず}' }, asks: 'meaning', options: [b, a], answer: 1 })).toMatchObject({ id: 'speed:v1', question: '水', options: ['火 / fire', '水 / water'], answer: '水 / water' })
+    expect(reportableSpeed({ itemId: 'v1', prompt: { t: 'ja', furi: '{水|みず}' }, asks: 'meaning', claim: b, answer: 1 })).toMatchObject({ options: ['火 / fire'], answer: 'no' })
   })
 })
 

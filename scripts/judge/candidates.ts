@@ -11,7 +11,10 @@
 import { existsSync, readFileSync } from 'node:fs'
 import { LEVELS, type Localized, type GrammarPoint, type Kanji, type Level, type PathFile, type Tag, type VocabItem } from '../../src/data/schema.ts'
 import { acceptedTargetReadings, findTarget, kanjiCounts, repeatsTarget } from '../../src/lib/checkpoint.ts'
-import { homophoneKanji, rawReadings, rawSpellings } from './raw.ts'
+import { spellingsFor } from '../../src/lib/checked.ts'
+import { homophoneKanji, kanjiReadingTable, nearReadings, rawReadings, rawSpellings, readInExamples } from './raw.ts'
+import { taiwanForm } from '../lib/zhWords.ts'
+import { toHiragana } from 'wanakana'
 import { parseFurigana, replaceRange, segsReading, segsText, splitAt, stripFurigana } from '../../src/lib/furigana.ts'
 import { normalizeKana } from '../../src/lib/kana.ts'
 import { drillable } from '../../src/lib/conjDrill.ts'
@@ -52,7 +55,7 @@ export function closedClasses(v: VocabItem): Set<string> {
 }
 
 /** Can a made-up reading be said at all? よっ and けっります cannot: no one would pick them. */
-export const sayable = (kana: string): boolean => !/[っッ](?![かきくけこさしすせそたちつてとぱぴぷぺぽカキクケコサシスセソタチツテトパピプペポ])|^[んっゃゅょンッャュョー]|[゛゜]/.test(kana)
+export const sayable = (kana: string): boolean => !/[っッ](?![かきくけこさしすせそたちつてとぱぴぷぺぽカキクケコサシスセソタチツテトパピプペポ])|^[んっゃゅょンッャュョー]|[゛゜]|[^きしちにひみりぎじぢびぴキシチニヒミリギジヂビピ][ゃゅょャュョ]|ゃう/.test(kana)
 
 /**
  * May a word be a wrong option in a sentence with a blank? A person can do almost anything a sentence says
@@ -156,13 +159,13 @@ export function synonymCandidates(item: VocabItem, words: readonly VocabItem[], 
 export const ODD_TAGS: readonly Tag[] = ['family', 'body', 'food', 'clothing', 'transport', 'weather', 'animals', 'colors', 'numbers', 'time']
 
 /** 不同類: the item and two more of a category, and three words outside it (one is asked as the odd one). */
-export function oddCandidates(item: VocabItem, words: readonly VocabItem[], rng: Rng): { tag: Tag; members: VocabItem[]; odd: VocabItem[] } | undefined {
+export function oddCandidates(item: VocabItem, words: readonly VocabItem[], rng: Rng, outside: (v: VocabItem) => boolean = () => true): { tag: Tag; members: VocabItem[]; odd: VocabItem[] } | undefined {
   if (!clean(item) || posGroup(item.pos) !== 'noun') return undefined
   const tag = item.tags.find((t) => ODD_TAGS.includes(t))
   if (!tag) return undefined
   const nouns = words.filter((v) => clean(v) && posGroup(v.pos) === 'noun' && v.word !== item.word && v.reading !== item.reading)
   const members = pickWords([nouns.filter((v) => v.tags.includes(tag) && !sharesMeaning(v, item))], 4, rng)
-  const far = nouns.filter((v) => farFrom(item, v) && otherTopic(item, v) && members.every((m) => otherTopic(m, v)) && !v.tags.some((t) => ODD_TAGS.includes(t)))
+  const far = nouns.filter((v) => outside(v) && farFrom(item, v) && otherTopic(item, v) && members.every((m) => otherTopic(m, v)) && !v.tags.some((t) => ODD_TAGS.includes(t)))
   const odd = pickWords([far], 3, rng)
   return members.length >= 2 && odd.length ? { tag, members, odd } : undefined
 }
@@ -243,14 +246,81 @@ export function kanjiMeaningCandidates(k: Kanji, pool: readonly Kanji[], rng: Rn
   return out
 }
 
-export function ownReadingCandidates(k: Kanji, pool: readonly Kanji[], rng: Rng): { answer: string; wrong: string[] } | undefined {
+/** What tells a plausible wrong reading from a right one: every reading of the kanji, listed or met in a word. */
+export interface ReadingFacts {
+  /** How the kanji of the course are read in words. */
+  met: ReadonlyMap<string, ReadonlySet<string>>
+  /** The on readings, and all readings, that kanji of the course have: a wrong reading is one of these, or the right one with another voicing. */
+  on: ReadonlySet<string>
+  any: ReadonlySet<string>
+}
+export function readingFacts(words: readonly VocabItem[], kanji: readonly Kanji[]): ReadingFacts {
+  return { met: readInExamples(words, kanjiReadingTable(kanji)), on: new Set(kanji.flatMap((k) => k.on.map((r) => toHiragana(r)))), any: new Set(kanji.flatMap(kanjiReadings)) }
+}
+
+/**
+ * 音讀・訓讀 of one kanji: its first reading, and 6 that a learner could believe (福: ふく against ぶく, ふう, ほく), one
+ * of each kind of mistake in turn, never a reading it has anywhere.
+ */
+export function ownReadingCandidates(k: Kanji, facts: ReadingFacts, rng: Rng): { answer: string; wrong: string[] } | undefined {
   const own = kanjiReadings(k).filter(Boolean)
   if (!own.length) return undefined
   // The first on or kun reading is the one taught first.
   const answer = own[0]
-  const near = new Set(own.flatMap((r) => [r, r.slice(1), r.slice(0, -1)]))
-  const wrong = shuffle([...new Set(pool.filter((o) => o.char !== k.char).flatMap(kanjiReadings))].filter((r) => r && !own.includes(r) && !near.has(r)), rng).slice(0, 5)
-  return wrong.length >= 3 ? { answer, wrong } : undefined
+  const [stem, okuri] = k.on.length ? [answer, ''] : k.kun[0].replace(/-/g, '').split('.')
+  const has = new Set([...own, ...k.kun.map((r) => r.replace(/-/g, '').split('.')[0]), ...(facts.met.get(k.char) ?? [])])
+  const ok = (r: string) => !has.has(r) && !(okuri && has.has(r.slice(0, r.length - okuri.length))) && sayable(r) && !/[ぢづ]/.test(r[0])
+  const [voiced, ...rest] = nearReadings(stem, okuri ?? '').map((xs) => shuffle(xs.filter(ok), rng))
+  const wrong = new Set<string>()
+  const take = (kinds: readonly (readonly string[])[]) => {
+    for (let i = 0; wrong.size < 6 && i < 12; i++) for (const xs of kinds) if (xs[i] && wrong.size < 6) wrong.add(xs[i])
+  }
+  const real = k.on.length ? facts.on : facts.any
+  take([voiced, ...rest.map((xs) => xs.filter((r) => real.has(r)))])
+  // A rare shape (さがす) has few neighbours that are real: made-up ones, as far as they can be said.
+  if (wrong.size < 4) take(rest.map((xs) => xs.filter((r) => !real.has(r) && !/[ゃゅょ]/.test(r))))
+  return wrong.size >= 3 ? { answer, wrong: [...wrong] } : undefined
+}
+
+// ---------- spelling, for readers of Chinese ----------
+
+/** The kanji of a text that Taiwan writes otherwise, written as in Taiwan (all of them, or only the ones at `only`). */
+const inTaiwan = (text: string, kanji: ReadonlyMap<string, Kanji>, only?: number) =>
+  [...text].map((c, i) => (only === undefined || only === i) && kanji.get(c)?.tags.includes('formDiffers') ? taiwanForm(c, kanji.get(c)) : c).join('')
+
+const stemOf = (word: string) => word.replace(/[ぁ-ん]+$/, '')
+
+/** Another word that sounds the same, as it would stand in the sentence of `v` (暑く → 熱く). */
+function inPlaceOf(v: VocabItem, h: VocabItem, surface: string): string | undefined {
+  if (surface === v.word) return h.word
+  const [a, b] = [stemOf(v.word), stemOf(h.word)]
+  const sameTail = v.word.slice(a.length) === h.word.slice(b.length) && v.verbGroup === h.verbGroup && v.adjType === h.adjType
+  return sameTail && surface.startsWith(a) ? b + surface.slice(a.length) : undefined
+}
+
+/**
+ * 表記 for a reader of Chinese, who can copy any kanji: only asked when Japan writes the word otherwise, with the
+ * Taiwan form among the options (気 / 氣), or when real words that sound the same compete (暑い / 熱い / 厚い). Those
+ * come first; judged wrong spellings (`kw`) fill up. Nothing when neither is the case.
+ */
+export function readerSpellings(v: VocabItem, words: readonly VocabItem[], kanji: ReadonlyMap<string, Kanji>, kw: readonly string[]): { must: string[]; half?: string } | undefined {
+  const t = findTarget(v)
+  if (!t || repeatsTarget(v, t) || !clean(v)) return undefined
+  const surface = segsText(t.mid)
+  if (!/\p{Script=Han}/u.test(surface)) return undefined
+  const full = inTaiwan(surface, kanji)
+  const must = full === surface ? [] : [full]
+  const own = new Set([v.word, ...(v.alt ?? []), ...(v.spellings ?? [])])
+  const same = words
+    .filter((h) => h.reading === v.reading && /\p{Script=Han}/u.test(h.word) && clean(h) && !own.has(h.word) && !(h.alt ?? []).includes(v.word) && !(h.spellings ?? []).includes(v.word) && posGroup(h.pos) === posGroup(v.pos))
+    .sort((a, b) => Math.abs(LEVELS.indexOf(a.level) - LEVELS.indexOf(v.level)) - Math.abs(LEVELS.indexOf(b.level) - LEVELS.indexOf(v.level)) || (a.id < b.id ? -1 : 1))
+    .flatMap((h) => inPlaceOf(v, h, surface) ?? [])
+  must.push(...[...new Set(same)].filter((x) => x !== surface && !must.includes(x)).slice(0, 3))
+  if (!must.length) return undefined
+  // One of two kanji in the Taiwan form (醫学) is a mistake of its own.
+  const half = full === surface ? undefined : [...surface].map((_, i) => inTaiwan(surface, kanji, i)).find((x) => x !== surface && x !== full)
+  const kz = { must, ...(half && { half }) }
+  return spellingsFor({ kz, kw: [...kw] }).length >= 3 ? kz : undefined
 }
 
 /** A word with the kanji left out, and 6 kanji that make no word in its place and are not read like it. */

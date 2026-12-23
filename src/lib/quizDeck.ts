@@ -8,6 +8,7 @@
  * left half done is picked up by its items, also when an update has changed the lessons since.
  */
 import {
+  readingsApart,
   SHORT_MAX,
   availableUnits,
   buildQuiz,
@@ -31,6 +32,8 @@ export interface Slot {
   type: QType
 }
 
+type Answered = readonly Pick<Slot, 'id' | 'type'>[]
+
 export interface QuizDeck {
   total: number
   /** How many questions the sources have, each asked once. */
@@ -41,6 +44,12 @@ export interface QuizDeck {
   find: (id: string, type: QType) => QuizQuestion | undefined
   /** Tells apart two versions of the content: every item and type, and the whole text of the first questions. */
   fingerprint: () => string
+  /**
+   * An old quiz with questions that are not asked any more: `at` and `slot` have others in their place, or none. This
+   * gives the deck where the questions answered already are as they were; `now` says where a question of it went.
+   */
+  keeping?: (answered: Answered) => QuizDeck
+  now?: (id: string) => Slot | undefined
 }
 
 /** Questions made at a time. */
@@ -70,10 +79,21 @@ function poolOf(config: QuizConfig, content: QuizContent): Pool {
   return { sources, size: sources.reduce((n, x) => n + x.units.length, 0) }
 }
 
+/** The content with a quiz's own rules; the same object for the same rules. */
+const ruled = new WeakMap<QuizContent, Map<string, QuizContent>>()
+function withRules(content: QuizContent, rules: Pick<QuizContent, 'reader' | 'legacy' | 'allVerbs'>): QuizContent {
+  let byRules = ruled.get(content)
+  if (!byRules) ruled.set(content, (byRules = new Map()))
+  const key = JSON.stringify([rules.reader, rules.legacy, rules.allVerbs])
+  let own = byRules.get(key)
+  if (!own) byRules.set(key, (own = { ...content, ...rules }))
+  return own
+}
+
 /** The pool of the last selection: the builder asks again for every change of the size, order or timer. */
 let lastPool: { content: QuizContent; key: string; pool: Pool } | undefined
 function cachedPool(config: QuizConfig, content: QuizContent): Pool {
-  const key = JSON.stringify([config.sources, config.lists, config.types, config.mode])
+  const key = JSON.stringify([config.sources, config.lists, config.types, config.mode, content.reader, content.legacy, content.allVerbs])
   if (lastPool?.content !== content || lastPool.key !== key) lastPool = { content, key, pool: poolOf(config, content) }
   return lastPool.pool
 }
@@ -90,8 +110,11 @@ function plannedDeck(config: QuizConfig, content: QuizContent, seed: number): Qu
   const units = new Map<string, { unit: Unit; source: string }>()
   for (const { source, units: us } of pool.sources) for (const unit of us) units.set(unit.key, { unit, source })
 
+  // Which words each kanji may not ask about, worked out when the first question is made.
+  let asked: ReturnType<typeof readingsApart> | undefined
   const make = (id: string, unit: Unit, source: string, type: QType): QuizQuestion | undefined => {
-    const q = unit.make(type, mulberry32(mix(seed, 'q', id)))
+    if (!content.legacy) asked ??= readingsApart([...units.values()].map((x) => x.unit), new Set(types), (key) => mulberry32(mix(seed, 'word', key)))
+    const q = unit.make(type, mulberry32(mix(seed, 'q', id)), asked?.get(id))
     return q && { q: { ...q, qid: `cq-${id}-${type}` }, source, type }
   }
 
@@ -122,7 +145,8 @@ function plannedDeck(config: QuizConfig, content: QuizContent, seed: number): Qu
         if (picked.length >= total) break
         const unit = o.units[o.next++]
         const { rotation } = o.q
-        const type = rotation.map((_, k) => rotation[(o.q.turn + k) % rotation.length]).find((t) => makeable(unit, t))
+        const turn = rotation.map((_, k) => rotation[(o.q.turn + k) % rotation.length])
+        const type = (unit.prefer && rotation.includes(unit.prefer) ? [unit.prefer, ...turn] : turn).find((t) => makeable(unit, t))
         o.q.turn++
         if (!type) continue
         const id = unit.key
@@ -202,15 +226,122 @@ export function listDeck(questions: readonly QuizQuestion[]): QuizDeck {
 
 /** The questions of a quiz: the same ones for the same selection, seed and reader. */
 export function quizDeck(config: QuizConfig, content: QuizContent, seed: number): QuizDeck {
-  const own = config.reader && config.reader !== content.reader ? { ...content, reader: config.reader } : content
-  if (config.v !== 2) return listDeck(buildQuiz({ ...config, count: typeof config.count === 'number' ? config.count : SHORT_MAX }, own, seed))
-  return plannedDeck(config, own, seed)
+  const now = withRules(content, { reader: config.reader ?? content.reader, legacy: false, allVerbs: config.v === 3 && !!config.allVerbs })
+  if (config.v === 3) return plannedDeck(config, now, seed)
+  const short = { ...config, count: typeof config.count === 'number' ? config.count : SHORT_MAX }
+  if (content.pathReview) return listDeck(buildQuiz(short, now, seed))
+  const then = withRules(content, { reader: now.reader, legacy: true, allVerbs: false })
+  if (config.v === 2) return updatedDeck(plannedDeck(config, then, seed), config, now, seed)
+  const questions = buildQuiz(short, then, seed)
+  return updatedDeck(listDeck(questions), config, now, seed, new Map(questions.map((x) => [x.q.qid, x.unit!])))
+}
+
+/** Marks a question that took the place of one that is not asked any more. */
+const SWAPPED = '*'
+
+/**
+ * A quiz from before the present rules, with its questions but for those that are not asked any more (free for a reader
+ * of Chinese, the 200th verb with する, the reading of a word it asks elsewhere). Each of those is asked as another
+ * chosen type, a verb of the same source comes in its place, or it is left out. `unitOf`: the item of each slot, when
+ * its id is not the item itself.
+ */
+function updatedDeck(old: QuizDeck, config: QuizConfig, content: QuizContent, seed: number, unitOf?: ReadonlyMap<string, string>): QuizDeck {
+  const pool = cachedPool(config, content)
+  const types = typesForMode(config.types, config.mode)
+  const units = new Map(pool.sources.flatMap(({ source, units: us }) => us.map((unit) => [unit.key, { unit, source }] as const)))
+  const slots = allSlots(old)
+  const itemOf = (s: Slot) => unitOf?.get(s.id) ?? s.id
+  const inQuiz = new Set(slots.map(itemOf))
+  const asked = readingsApart([...units.values()].map((x) => x.unit).filter((u) => inQuiz.has(u.key)), new Set(types), (key) => mulberry32(mix(seed, 'word', key)))
+  // Words whose reading a question asks: another question on one of them is one too many.
+  const read = new Set<string>()
+  const wordRead = (s: Slot, unit: Unit): string | undefined => {
+    if (s.type === 'kanjiReading' || s.type === 'typedReading') if (!unit.key.includes('-k-')) return unit.reads?.()[0]
+    if (!unit.key.includes('-k-') || (s.type !== 'kanjiReading' && s.type !== 'kanji')) return undefined
+    const key = old.find(s.id, s.type)?.q.key
+    return key?.startsWith('kr:') ? content.words.get(key.slice(3))?.word : undefined
+  }
+  // Asked in another way now: spellings with the Taiwan form, false friends with their Chinese meaning, odd ones in kana.
+  const remade = (s: Slot, unit: Unit): boolean => {
+    if (content.reader !== 'chinese') return false
+    if (s.type === 'odd' || s.type === 'kanjiWriting') return true
+    if (s.type === 'meaning') return unit.prefer === 'meaning'
+    return s.type === 'kanji' && /^k[mfw]:/.test(old.find(s.id, s.type)?.q.key ?? '')
+  }
+  // The words' own questions first: they stay.
+  for (const s of slots) if (itemOf(s).includes('-v-') && units.has(itemOf(s))) for (const w of [wordRead(s, units.get(itemOf(s))!.unit)]) if (w) read.add(w)
+  const spare = new Map<string, Unit[]>()
+  const nextOf = (source: string): Unit | undefined => {
+    let list = spare.get(source)
+    if (!list) {
+      const us = pool.sources.find((x) => x.source === source)?.units ?? []
+      const at = new Map(us.map((u) => [u, mix(seed, 'spare', u.key)]))
+      spare.set(source, (list = us.filter((u) => !inQuiz.has(u.key)).sort((a, b) => at.get(a)! - at.get(b)!)))
+    }
+    return list.shift()
+  }
+  const swapped = new Map<string, { slot: Slot; make: () => QuizQuestion | undefined }>()
+  /** Where each question of the old quiz is now: itself, another, or nowhere. */
+  const now = new Map<string, Slot | undefined>()
+  const swap = (s: Slot, unit: Unit, type: QType) => {
+    const slot: Slot = { id: `${s.id}${SWAPPED}`, source: s.source, type }
+    const make = () => {
+      const q = unit.make(type, mulberry32(mix(seed, 'q', slot.id)), asked.get(unit.key))
+      return q && { q: { ...q, qid: `cq-${slot.id}-${type}` }, source: s.source, type, unit: unit.key }
+    }
+    swapped.set(slot.id, { slot, make })
+    now.set(s.id, slot)
+  }
+  for (const s of slots) {
+    const unit = units.get(itemOf(s))?.unit
+    const ok = !!unit && makeable(unit, s.type)
+    const word = ok && unit.key.includes('-k-') ? wordRead(s, unit) : undefined
+    if (ok && !(word && read.has(word)) && !remade(s, unit)) {
+      if (word) read.add(word)
+      now.set(s.id, s)
+      continue
+    }
+    if (unit) {
+      const other = [...(unit.prefer ? [unit.prefer] : []), ...(ok ? [s.type] : []), ...shuffle(types, mulberry32(mix(seed, 'swap', s.id)))].find((t) => types.includes(t) && makeable(unit, t))
+      if (other) swap(s, unit, other)
+      else now.set(s.id, undefined)
+      continue
+    }
+    // A verb that is not one of the few any more.
+    const next = s.source.startsWith('conj:') ? nextOf(s.source) : undefined
+    const type = next && (makeable(next, s.type) ? s.type : types.find((t) => makeable(next, t)))
+    if (next && type) swap(s, next, type)
+    else now.set(s.id, undefined)
+  }
+  if (!swapped.size && [...now.values()].every((x) => x)) return old
+
+  const deckOf = (list: readonly Slot[]): QuizDeck => {
+    const find: QuizDeck['find'] = (id, type) => {
+      const x = swapped.get(id)
+      return x ? (x.slot.type === type ? x.make() : undefined) : old.find(id, type)
+    }
+    return {
+      total: list.length,
+      available: list.length,
+      slot: (i) => list[i],
+      at: (i) => list[i] && find(list[i].id, list[i].type),
+      find,
+      fingerprint: () => fnv(`${list.map((s) => `${s.source}|${s.id}|${s.type}`).join('\n')}\n${quizFingerprint(list.slice(0, CHUNK).flatMap((s) => find(s.id, s.type) ?? []))}`).toString(36),
+      now: (id) => (now.has(id) ? now.get(id) : swapped.get(id)?.slot),
+      keeping: (answered) => {
+        const done = new Set(answered.map((x) => x.id))
+        return deckOf(slots.flatMap((s) => (done.has(s.id) ? s : (now.get(s.id) ?? []))))
+      },
+    }
+  }
+  return deckOf(slots.flatMap((s) => now.get(s.id) ?? []))
 }
 
 /** Some of a quiz's questions, in this order (those that were wrong). Ones the lessons no longer have are left out. */
-export function pickDeck(deck: QuizDeck, picked: readonly Slot[]): QuizDeck {
-  const slots = picked.filter((s) => deck.find(s.id, s.type))
-  return { ...deck, total: slots.length, available: slots.length, slot: (i) => slots[i], at: (i) => slots[i] && deck.find(slots[i].id, slots[i].type) }
+export function pickDeck(deck: QuizDeck, picked: readonly Slot[], answered: Answered = []): QuizDeck {
+  const done = new Set(answered.map((x) => x.id))
+  const slots = picked.flatMap((s) => (deck.now && !done.has(s.id) ? (deck.now(s.id) ?? []) : s)).filter((s) => deck.find(s.id, s.type))
+  return { ...deck, keeping: undefined, total: slots.length, available: slots.length, slot: (i) => slots[i], at: (i) => slots[i] && deck.find(slots[i].id, slots[i].type) }
 }
 
 /** Every slot of a quiz. */

@@ -41,7 +41,8 @@ const ConfigSchema = z.object({
   mode: z.enum(['practice', 'test']),
   minutes: z.number().int().min(1).max(MAX_MINUTES).optional(),
   perQuestion: z.number().int().min(1).max(MAX_SECONDS).optional(),
-  v: z.literal(2).optional(),
+  v: z.union([z.literal(2), z.literal(3)]).optional(),
+  allVerbs: z.boolean().optional(),
   reader: z.enum(['chinese', 'other']).optional(),
 })
 

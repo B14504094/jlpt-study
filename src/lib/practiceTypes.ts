@@ -145,6 +145,7 @@ export function practiceType(q: Question): PracticeType {
     case 'mc':
       switch (q.variant) {
         case 'ja2m':
+        case 'meaningIn':
         case 'm2ja':
           return 'meaning'
         case 'listen':

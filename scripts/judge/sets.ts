@@ -15,10 +15,13 @@ import { wordFormationPrompt } from '../../src/lib/checkpoint.ts'
 import { conjClass, conjKey, conjWrongs, drillAnswer, drillPrompt, drillable, groupAskable } from '../../src/lib/conjDrill.ts'
 import { endingWrongs, targetAnswer } from '../../src/lib/conjLessons.ts'
 import { ENDING_JA, POLITE_ENDINGS } from '../../src/lib/types.ts'
-import { readingOf, stripFurigana } from '../../src/lib/furigana.ts'
+import { readingOf, segsReading, stripFurigana } from '../../src/lib/furigana.ts'
+import { findTarget, withSentence } from '../../src/lib/target.ts'
 import { kanjiMeaning } from '../../src/lib/kanjiDrill.ts'
 import { acceptedOrders, baseOfChoices, hearables, levelCtx, minimalPairs, pointSentences, spotChoices, spotWith, transformQuestion, transformTargets, typedClozeWith, lastVerb } from '../../src/lib/practiceGen.ts'
 import { checkedFile, dataFile, levelFiles } from '../../tests/helpers.ts'
+import { spellingsFor, type AffixQuestion, type FalseFriendTrap } from '../../src/lib/checked.ts'
+import { readingFacts } from './candidates.ts'
 import * as C from './candidates.ts'
 import { lettersOf, load, oneJudge, readVerdicts, type Index } from './verdicts.ts'
 
@@ -39,6 +42,12 @@ export interface Row {
 
 const files = new Map(LEVELS.map((l) => [l, levelFiles(l)])) as Map<Level, C.JudgeLevel & { listening: ListeningItem[] }>
 const byId = new Map([...files.values()].flatMap((d) => d.vocab.map((v): [string, VocabItem] => [v.id, v])))
+
+const allWords = [...byId.values()]
+const allKanji = [...files.values()].flatMap((d) => d.kanji)
+const kanjiByChar = new Map(allKanji.map((k) => [k.char, k]))
+/** What the characters of each false friend mean in Chinese (content/vocab/chinese-meanings.json), by word id. */
+export const chineseMeanings = JSON.parse(readFileSync('content/vocab/chinese-meanings.json', 'utf8')) as Record<string, { word: string } & FalseFriendTrap>
 
 const P = stripFurigana
 const L = 'abcdefghij'
@@ -246,8 +255,6 @@ export function kanji(): Row[] {
       const pool = [...easier, ...d.kanji.filter((o) => o.lesson <= k.lesson)]
       const m = C.kanjiMeaningCandidates(k, pool, C.rngOf('km' + k.id))
       out.push({ key: `km:${k.id}`, type: 'km', level: l, q: k.char, a: g(k), w: m.map(g), line: `${k.char} ＝ ${g(k)} ✘ ${opts(m.map((x) => `${x.char} ${g(x)}`))}`, data: m.map((x) => x.id) })
-      const o = C.ownReadingCandidates(k, pool, C.rngOf('ko' + k.id))
-      if (o) out.push({ key: `ko:${k.id}`, type: 'ko', level: l, q: k.char, a: o.answer, w: o.wrong, line: `${k.char} ✔ ${o.answer} ✘ ${opts(o.wrong)}` })
       const f = C.kanjiFillCandidates(k, byId, pool, known, C.rngOf('kf' + k.id))
       if (f) {
         const masked = f.word.word.replace(k.char, '〇')
@@ -256,6 +263,103 @@ export function kanji(): Row[] {
     }
   }
   return out
+}
+
+/** Which of these is a reading of the kanji? With wrong readings a learner could believe. */
+export function ownReadings(): Row[] {
+  const facts = readingFacts(allWords, allKanji)
+  return LEVELS.flatMap((l) =>
+    files.get(l)!.kanji.flatMap((k) => {
+      const o = C.ownReadingCandidates(k, facts, C.rngOf('ko' + k.id))
+      return o ? [{ key: `ko:${k.id}`, type: 'ko', level: l, q: k.char, a: o.answer, w: o.wrong, line: `${k.char} ✔ ${o.answer} ✘ ${opts(o.wrong)}` }] : []
+    }),
+  )
+}
+
+// ---------- readers of Chinese ----------
+
+/** A false friend's meaning, with what its characters mean in Chinese as the first wrong option. */
+export function falseFriends(): Row[] {
+  return LEVELS.flatMap((l) => {
+    const stored = checkedFile(l).vocab
+    return files.get(l)!.vocab.flatMap((v) => {
+      const cn = chineseMeanings[v.id]
+      const m = stored[v.id]?.m ?? []
+      if (!cn) return []
+      const w = [`${cn.en}／${cn.zhHant}`, ...m.map((id) => gloss(byId.get(id)!, 9))]
+      const a = cn.a ? `${cn.a.en}／${cn.a.zhHant}` : gloss(v, 9)
+      const text = withSentence(v, cn.s).example.ja
+      return [{ key: `ff:${v.id}`, type: 'ff', level: l, q: cn.s ? `${v.word} | ${text}` : v.word, a, w, line: `${v.word}[${v.reading}]${cn.s ? ` in: ${text}` : ''} ＝ ${a} ✘ ${opts(w)}`, data: { en: cn.en, zhHant: cn.zhHant, ...(cn.s && { s: cn.s }), ...(cn.a && { a: cn.a }) } }]
+    })
+  })
+}
+
+/** Prefixes, suffixes and single kanji with too few other questions (content/vocab/affixes.json, written by hand). */
+export function affixes(): Row[] {
+  const written = JSON.parse(readFileSync('content/vocab/affixes.json', 'utf8')) as Record<string, { word: string } & AffixQuestion>
+  return LEVELS.flatMap((level) =>
+    files.get(level)!.vocab.flatMap((x) => {
+      const ax = written[x.id]
+      if (!ax) return []
+      const v = withSentence(x, ax.s)
+      const t = findTarget(v)
+      if (!t || ax.word !== x.word) throw new Error(`affixes.json: ${x.id} ${x.word}`)
+      const { ja } = v.example
+      const kind = ax.read ? 'read' : 'fill'
+      const a = ax.read ? segsReading(t.mid) : v.example.target!
+      const w = ax.read ?? ax.fill!
+      const line = `${ja.slice(0, t.start)}${ax.read ? `【${v.example.target}】` : '（　）'}${ja.slice(t.end)} ✔ ${a} ✘ ${opts(w)}`
+      return [{ key: `ax:${x.id}`, type: ax.read ? 'kr' : 'cx', level, q: `${ja} | ${v.example.target}`, a, w, line, data: { kind, ...(ax.s && { s: ax.s }) } }]
+    }),
+  )
+}
+
+/** 表記 for a reader of Chinese: the Taiwan form and words that sound the same, then the judged wrong spellings. */
+export function readerSpelling(): Row[] {
+  return LEVELS.flatMap((l) => {
+    const stored = checkedFile(l).vocab
+    return files.get(l)!.vocab.flatMap((v) => {
+      const s = C.readerSpellings(v, allWords, kanjiByChar, stored[v.id]?.kw ?? [])
+      if (!s) return []
+      const w = spellingsFor({ kz: s, kw: stored[v.id]?.kw })
+      const marked = v.example.ja.replace(v.example.target, `【${C.targetReading(v)}】`)
+      return [{ key: `kz:${v.id}`, type: 'kz', level: l, q: v.example.ja, a: `${v.example.target}|${C.targetReading(v)}`, w, line: `${marked} ✔ ${v.example.target} ✘ ${opts(w)}`, data: s }]
+    })
+  })
+}
+
+/** 不同類 with words in kana only: nothing to read off the kanji. */
+/**
+ * Words with a topic tag that are not of its category: the judges of the first round (set `odk`) would not call a spoon
+ * food or a pocket clothing. They are on neither side of a question about it.
+ */
+const LOOSE: Record<string, string> = {
+  food: 'おかわり さじ カップ カロリー グラス コック コップ ストロー スプーン セット デコレーション ナイフ ナプキン バランス バー ビタミン フォーク フライパン ベース メニュー レストラン レバー レンジ なし',
+  family: 'うち おむつ おんぶ けんかする しつけ ミルク',
+  clothing: 'かかと しわ ぼろ めがね わた アクセサリー ウール クリーニング サイズ スタイル センス ドライクリーニング ナイロン ネックレス ハンガー バッグ バッジ ピンク ファスナー ブローチ ボタン ポケット マスク バンド',
+  time: 'きり めど オーバー カレンダー クリスマス サイクル スケジュール スタート',
+  numbers: 'キログラム キロメートル グラム センチ ダース トン パーセント ペア マイナス メートル リットル ワット いくら',
+  animals: 'おす くちばし しっぽ めす',
+  transport: 'すり アクセル インターチェンジ エンジン オイル カーブ ガソリン ガソリンスタンド ガレージ シート ストップ タイヤ ダイヤ ダイヤグラム トンネル ドライバー ドライブ ドライブイン ナンバー ハンドル バッテリー パイロット パンク ブレーキ プラットホーム ホーム ラッシュアワー ランプ スタンド',
+  body: 'あくび くしゃみ しゃっくり たるみ やけど コンタクト',
+  weather: 'ずぶぬれ のち クーラー マイナス レインコート',
+  colors: 'カラー コントラスト',
+}
+
+export function kanaOdd(): Row[] {
+  const kana = (v: VocabItem) => !/\p{Script=Han}/u.test(v.word)
+  const loose = new Map(Object.entries(LOOSE).map(([tag, words]) => [tag, new Set(words.split(' '))]))
+  const strict = (v: VocabItem): VocabItem => ({ ...v, tags: v.tags.filter((t) => !loose.get(t)?.has(v.word)) })
+  return LEVELS.flatMap((l) =>
+    files.get(l)!.vocab.filter(kana).flatMap((x) => {
+      const v = strict(x)
+      const pool = C.taughtWords(C.ctxFor(files, l, 'vocab', v.lesson)).filter(kana)
+      const o = C.oddCandidates(v, pool.map(strict), C.rngOf('odk' + v.id), (w) => ![...loose.values()].some((words) => words.has(w.word)))
+      if (!o) return []
+      const line = `category「${o.tag}」 IN: ${opts([v, ...o.members].map((x) => x.word))} | OUT: ${o.odd.map((x, i) => `${'vwxyz'[i]}) ${x.word}`).join('  ')}`
+      return [{ key: `odk:${v.id}`, type: 'odd', level: l, q: o.tag, a: '', w: o.odd.map((x) => x.word), line, data: { tag: o.tag, in: o.members.map((x) => x.id), out: o.odd.map((x) => x.id) } }]
+    }),
+  )
 }
 
 // ---------- forms, sounds ----------
@@ -437,6 +541,13 @@ export function controlRows(types: readonly string[]): Row[] {
   add('ko', '上', 'じょう', [], '上 ✔ じょう ✘ a) した  b) かく  c) のぼる  d) いぬ  e) れん', 'c')
   add('kanjiword', '測る', '', [], '体温を【測る】。 ✔ はかる ✘ a) ばかる  b) はがる  c) はける  d) はわる  e) はたる ‖ ✘ p) 計る  q) 図書る  r) 則る  s) 話る  t) 側る', 'p')
   add('kanjiword', '明日', '', [], '【明日】、東京へ行きます。 ✔ あした ✘ a) あじた  b) あす  c) あした゛  d) めした  e) あちた ‖ ✘ p) 朝日  q) 明目  r) 名日  s) 昨日  t) 赤日', 'b')
+  add('kr', '荷物を【二つ】持っています。', 'ふたつ', [], '荷物を【二つ】持っています。 ✔ ふたつ ✘ a) につ  b) ふつつ  c) にいつ  d) ふたっつ', 'd')
+  add('ko', '重', 'じゅう', [], '重 ✔ じゅう ✘ a) じゅ  b) しゅう  c) ちょう  d) じょう  e) ずう', 'c')
+  add('ko', '人', 'じん', [], '人 ✔ じん ✘ a) しん  b) じう  c) ぜん  d) にん  e) じく', 'd')
+  add('kz', '', '', [], '荷物の重さを【はかる】。 ✔ 量る ✘ a) 測る  b) 図る  c) 計る  d) 謀る', 'c')
+  add('kz', '', '', [], '朝は早く【おきます】。 ✔ 起きます ✘ a) 置きます  b) 起ます  c) 起きます', 'c')
+  add('ff', '', '', [], '学校[がっこう] ＝ school／學校 ✘ a) a place where children are taught／教小孩念書的地方  b) rain／雨  c) desk／桌子  d) blue／藍色', 'a')
+  add('ff', '', '', [], '大切[たいせつ] ＝ important, precious／重要、珍貴 ✘ a) to cut in large pieces／切成大塊  b) of great value／很有價值  c) yesterday／昨天  d) quiet／安靜', 'b')
   add('kf', '〇校', '学', [], '〇生[がくせい] student／學生 ✔ 学 ✘ a) 山  b) 犬  c) 楽  d) 赤  e) 川  f) 水', '')
   add('sy', '美しい', '', [], '美しい[うつくしい] ≒ きれい ✘ a) 高い  b) 綺麗な  c) 遠い  d) 寒い  e) 古い  f) 若い', 'b')
   add('sy', '話す', '', [], '話す[はなす] ≒ しゃべる ✘ a) 走る  b) 食べる  c) 語る  d) 泳ぐ  e) 買う  f) 寝る', 'c')
@@ -485,6 +596,16 @@ export function allRows(set: string): Row[] {
       return plain()
     case 'kanji':
       return kanji()
+    case 'ko':
+      return ownReadings()
+    case 'ff':
+      return falseFriends()
+    case 'ax':
+      return affixes()
+    case 'kz':
+      return readerSpelling()
+    case 'odk':
+      return kanaOdd()
     case 'forms':
       return forms()
     case 'forms2': {

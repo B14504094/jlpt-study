@@ -4,10 +4,11 @@
  * never), then the session is ordered so no kind comes more than twice in a row.
  */
 import type { Reader } from './readerPath.ts'
+import { falseFriend, patternFits, vocabKindFits } from './readerRules.ts'
 import type { FoldedKanji } from './foldedKanji.ts'
-import { kanjiTypedReadingQuestion } from './kanjiDrill.ts'
+import { kanjiQuestionForId, kanjiTypedReadingQuestion, wordAsked } from './kanjiDrill.ts'
 import type { GrammarPoint, Kanji, Level, ListeningItem, StrokeFile, VocabItem } from '../data/schema.ts'
-import { contextQuestion, kanjiReadingQuestion, kanjiWritingQuestion } from './checkpoint.ts'
+import { affixQuestion, contextQuestion, kanjiReadingQuestion, kanjiWritingQuestion, readerWritingQuestion } from './checkpoint.ts'
 import { conjQuestionForId, drillable, qid } from './conjDrill.ts'
 import {
   buildQuestion,
@@ -36,6 +37,7 @@ import {
   grammarFillQuestion,
   grammarOrderQuestion,
   grammarPatternQuestion,
+  MIN_PAIRS,
   matchQuestion,
   vocabListenQuestion,
   vocabMeaningQuestion,
@@ -94,11 +96,15 @@ export type VocabKind = (typeof VOCAB_KINDS)[number]
 /** The exam generators name a question after its word: a session asking about a word twice needs two names. */
 const fresh = <Q extends { qid: string }>(q: Q | undefined): Q | undefined => q && { ...q, qid: qid(q.qid) }
 
-/** A question of one kind about a word, or undefined when the word or the step does not allow it. */
-export function vocabQuestionOf(kind: VocabKind, item: VocabItem, rng: Rng): Question | undefined {
+/**
+ * A question of one kind about a word, or undefined when the word or the step does not allow it, or a reader of Chinese
+ * could answer it without any Japanese.
+ */
+export function vocabQuestionOf(kind: VocabKind, item: VocabItem, rng: Rng, reader?: Reader): Question | undefined {
+  if (!vocabKindFits(kind, item, reader)) return undefined
   switch (kind) {
     case 'meaning':
-      return vocabMeaningQuestion(item, rng() < 0.5 ? 'ja2m' : 'm2ja', rng)
+      return vocabMeaningQuestion(item, rng() < 0.5 ? 'ja2m' : 'm2ja', rng, reader)
     case 'listen':
       return vocabListenQuestion(item, rng)
     case 'typedReading':
@@ -108,15 +114,16 @@ export function vocabQuestionOf(kind: VocabKind, item: VocabItem, rng: Rng): Que
     case 'dictation':
       return dictationWordQuestion(item)
     case 'odd':
-      return oddQuestion(item, rng)
+      return oddQuestion(item, rng, reader)
     case 'synonym':
       return synonymQuestion(item, rng)
     // The exam's word questions, on the word's example sentence: 漢字読み, 表記, 文脈規定.
     case 'kanjiReading':
-      return fresh(kanjiReadingQuestion(item, rng))
+      return fresh((reader === 'chinese' ? affixQuestion(item, 'read', rng) : undefined) ?? kanjiReadingQuestion(item, rng))
     case 'kanjiWriting':
-      return fresh(kanjiWritingQuestion(item, rng))
+      return fresh(reader === 'chinese' ? readerWritingQuestion(item, rng) : kanjiWritingQuestion(item, rng))
     case 'context':
+      if (reader === 'chinese' && item.checked?.ax?.fill) return fresh(affixQuestion(item, 'fill', rng))
       return item.checked?.late ? undefined : fresh(contextQuestion(item, rng))
     case 'minimalPair':
       return minimalPairQuestion(item, rng)
@@ -129,7 +136,7 @@ export const GRAMMAR_KINDS = ['fill', 'order', 'pattern', 'build', 'spot', 'type
 export type GrammarKind = (typeof GRAMMAR_KINDS)[number]
 
 /** A question of one kind about a grammar point, from the point's own exercises. */
-export function grammarQuestionOf(kind: GrammarKind, p: GrammarPoint, env: GenEnv | undefined, rng: Rng): Question | undefined {
+export function grammarQuestionOf(kind: GrammarKind, p: GrammarPoint, env: GenEnv | undefined, rng: Rng, reader?: Reader): Question | undefined {
   switch (kind) {
     case 'fill': {
       const f = pick(p.fill, rng)
@@ -138,7 +145,7 @@ export function grammarQuestionOf(kind: GrammarKind, p: GrammarPoint, env: GenEn
     case 'order':
       return firstOf(p.order, rng, (o) => grammarOrderQuestion(p, o, rng))
     case 'pattern':
-      return grammarPatternQuestion(p, rng)
+      return patternFits(p, reader) ? grammarPatternQuestion(p, rng) : undefined
     case 'build':
       return firstOf(p.order, rng, (o) => buildQuestion(p, o, rng))
     case 'spot':
@@ -217,11 +224,8 @@ export function foldedQuestions(folded: readonly FoldedKanji[], level: Level, kn
     })
 }
 
-/** The meaning is no news to a reader of Chinese: the word means what its kanji mean in Chinese (学生). */
-export const meaningObvious = (v: Pick<VocabItem, 'zh'>, reader: Reader | undefined) => reader === 'chinese' && v.zh === 'same'
-/** Word question kinds that ask the meaning. */
-const MEANING_KINDS: readonly VocabKind[] = ['meaning', 'flash']
-const READER_KINDS = VOCAB_KINDS.filter((k) => !MEANING_KINDS.includes(k))
+/** Kinds that ask how a word is read: one of them for each word in a session. */
+const READING_KINDS: readonly PracticeType[] = ['kanjiReading', 'typedReading']
 
 /** A vocabulary lesson's practice: every kind of word question, mixed, then a matching round. */
 export function buildVocabPractice(lesson: readonly VocabItem[], opts: PracticeOptions, rng: Rng): Question[] {
@@ -233,26 +237,44 @@ export function buildVocabPractice(lesson: readonly VocabItem[], opts: PracticeO
   const order = [...shuffle(lesson.filter((v) => !known.has(v.id)), rng), ...shuffle(lesson.filter((v) => known.has(v.id)), rng)]
   // The session ends with a game: the matching game or memory pairs.
   const game = lesson.length >= 4 ? pickGame(opts.prefs, rng) : undefined
-  const end = game === 'memory' ? vocabMemoryQuestion(lesson, rng) : game === 'match' ? matchQuestion(lesson, rng) : undefined
+  const made = game === 'memory' ? vocabMemoryQuestion(lesson, rng, opts.reader) : game === 'match' ? matchQuestion(lesson, rng, undefined, opts.reader) : undefined
+  const end = made && (made.kind !== 'match' || made.pairs.length >= MIN_PAIRS) ? made : undefined
   const wantMatch = !!end
+  const slots = wantMatch ? size - 1 : size
   const used = new Map<PracticeType, number>()
-  const qs = fillSlots(
-    wantMatch ? size - 1 : size,
+  // A false friend's meaning is always asked.
+  const traps = typeAllowed('meaning', opts.prefs) ? order.filter((v) => falseFriend(v, opts.reader)).slice(0, slots) : []
+  const first = traps.flatMap((v) => vocabQuestionOf('meaning', v, rng, opts.reader) ?? [])
+  if (first.length) used.set('meaning', first.length)
+  const rest = order.filter((v) => !traps.includes(v))
+  const queue = [...rest, ...traps]
+  const read = new Set<string>()
+  const qs = [...first, ...fillSlots(
+    slots - first.length,
     (i) => {
-      const item = order[i % order.length]
-      return { kinds: meaningObvious(item, opts.reader) ? READER_KINDS : VOCAB_KINDS, make: (k) => vocabQuestionOf(k as VocabKind, item, rng) }
+      const item = queue[i % queue.length]
+      return {
+        kinds: VOCAB_KINDS,
+        make: (k) => {
+          if (READING_KINDS.includes(k) && read.has(item.word)) return undefined
+          const q = vocabQuestionOf(k as VocabKind, item, rng, opts.reader)
+          if (q && READING_KINDS.includes(k)) read.add(item.word)
+          return q
+        },
+      }
     },
     opts.prefs,
     used,
     rng,
-  )
+  )]
   // Never short: a meaning question for each slot no kind could fill (unless meaning questions are off: only the
   // exam's types were chosen, and the session is shorter).
   if (typeAllowed('meaning', opts.prefs))
-    for (let i = 0; qs.length < (wantMatch ? size - 1 : size); i++) {
-      const item = order[i % order.length]
-      const reading = meaningObvious(item, opts.reader) && canTypeReading(item) ? vocabTypeQuestion(item) : undefined
-      qs.push(reading ?? vocabMeaningQuestion(item, 'ja2m', rng) ?? flashQuestion(item.id))
+    for (let i = 0; qs.length < slots; i++) {
+      const item = queue[i % queue.length]
+      // (A reader of Chinese hears a word whose meaning they can see.)
+      const q = vocabKindFits('meaning', item, opts.reader) ? vocabMeaningQuestion(item, 'ja2m', rng, opts.reader) : vocabListenQuestion(item, rng)
+      qs.push(q ?? flashQuestion(item.id))
     }
   return [...mixTypes([...qs, ...kanji], rng), ...(end ? [end] : [])]
 }
@@ -281,7 +303,7 @@ export function buildGrammarPractice(lesson: readonly GrammarPoint[], opts: Prac
         return {
           kinds,
           make: (k) => {
-            const q = grammarQuestionOf(k as GrammarKind, p, env, rng)
+            const q = grammarQuestionOf(k as GrammarKind, p, env, rng, opts.reader)
             // The same sentence in the same kind twice is a repeat, not practice.
             const sig = q && `${k}|${JSON.stringify(q.kind === 'type' ? q.sentence ?? q.word : q.kind === 'build' ? [...q.tiles].sort() : q.kind === 'spot' ? q.fix + q.parts.join('') : q.kind === 'mc' ? q.prompt : q.kind === 'order' ? q.pieces : q.qid)}`
             if (!q || !sig || seen.has(sig)) return undefined
@@ -316,12 +338,22 @@ export interface MistakesOptions {
   /** Kanji parts and strokes, when loaded: a missed kanji may then be built or traced. */
   parts?: KanjiParts
   strokes?: StrokeFile
+  /** A reader of Chinese: nothing they can answer without Japanese, and always the meaning of a false friend. */
+  reader?: Reader
 }
 
 /** Re-test missed items with every kind of active question their content allows, mixed. */
 export function buildMistakesPractice(ids: readonly string[], lookup: ItemLookup, opts: MistakesOptions, rng: Rng, limit = 15): Question[] {
   const order = shuffle(ids, rng)
   const used = new Map<PracticeType, number>()
+  // Words asked about here, or by a kanji's question: a kanji is not asked in the same word.
+  const asked = new Set(order.flatMap((id) => lookup.vocab.get(id)?.word ?? []))
+  const missedKanji = (k: Kanji) => {
+    const q = kanjiQuestionForId(k, lookup.vocab, rng, opts.reader, asked)
+    const word = q && wordAsked(q, lookup.vocab)
+    if (word) asked.add(word)
+    return q
+  }
   const qs = fillSlots(
     Math.min(limit, order.length),
     (i) => {
@@ -330,8 +362,8 @@ export function buildMistakesPractice(ids: readonly string[], lookup: ItemLookup
       const v = lookup.vocab.get(id)
       if (v) {
         // Flashcards and matching are not tests: a mistake is re-tested actively.
-        const kinds = VOCAB_KINDS.filter((k) => k !== 'flash')
-        return { kinds, make: (k) => vocabQuestionOf(k as VocabKind, v, rng) }
+        const kinds: readonly VocabKind[] = falseFriend(v, opts.reader) && typeAllowed('meaning', opts.prefs) ? ['meaning'] : VOCAB_KINDS.filter((k) => k !== 'flash')
+        return { kinds, make: (k) => vocabQuestionOf(k as VocabKind, v, rng, opts.reader) }
       }
       const p = lookup.grammar.get(id)
       if (p) {
@@ -356,7 +388,7 @@ export function buildMistakesPractice(ids: readonly string[], lookup: ItemLookup
               ? opts.parts && partsQuestion(k, opts.parts, rng)
               : kind === 'write'
                 ? opts.strokes && kanjiWriteQuestion(k, opts.strokes)
-                : lookup.other?.(id, rng),
+                : missedKanji(k),
         }
       }
       const other = conjQuestionForId(id, lookup.vocab, rng) ?? lookup.other?.(id, rng)

@@ -17,6 +17,26 @@ export const MIN_WRONG = 3
 
 // ---------- as stored ----------
 
+/**
+ * What the characters of a false friend mean in Chinese. `s`: a rare or literary use of the Japanese word has that meaning
+ * too, so the question is about the word in its example sentence (or in the one given). `a`: the meaning it has there,
+ * when the word's list of meanings has the rare one as well.
+ */
+export interface FalseFriendTrap extends Localized {
+  s?: true | OwnSentence
+  a?: Localized
+}
+
+/** A sentence for one question in place of the word's example: all of it, or another part of the example. */
+export type OwnSentence = { target: string } & Partial<{ furigana: string } & Localized>
+
+/** A question for a prefix, a suffix or a single kanji, which has too few others: what fits, or how it is read. */
+export interface AffixQuestion {
+  fill?: string[]
+  read?: string[]
+  s?: OwnSentence
+}
+
 export interface StoredVocab {
   /** Meaning questions: words with another meaning. */
   m: string[]
@@ -39,6 +59,18 @@ export interface StoredVocab {
   clash?: string[]
   /** Words that differ from this one in a single sound: the id, the word and its reading. */
   mp?: { id: string; word: string; reading: string }[]
+  /** For readers of Chinese. What a false friend's characters mean in Chinese: always one of the wrong meanings. */
+  ff?: FalseFriendTrap
+  ax?: AffixQuestion
+  /**
+   * 表記: the spelling as in Taiwan and real words that sound the same (`must`), and a spelling with only some of the
+   * kanji as in Taiwan (`half`). A word without them is not asked: the spelling is no news.
+   */
+  kz?: { must: string[]; half?: string }
+  /** Not in the category, with words in kana only. */
+  odk?: { tag: Tag; in: string[]; out: string[] }
+  /** Questions answered by matching characters (npm run data:free): `m` the meaning, `s` closest in meaning. */
+  free?: string
 }
 
 export interface StoredGrammar {
@@ -52,6 +84,8 @@ export interface StoredGrammar {
   typed: Record<string, { base: string; accept?: string[] }>
   /** Rewriting the last verb, by sentence (`fill 2`): the verb's id and the form to write. */
   rewrite: Record<string, { v: string; t: string }>
+  /** Its meaning shows in the characters of the pattern (npm run data:free). */
+  free?: true
 }
 
 export interface StoredKanji {
@@ -62,6 +96,8 @@ export interface StoredKanji {
   fill?: { v: string; w: string[] }
   /** Building it from parts: tiles that are nowhere in it. */
   parts?: string[]
+  /** Questions answered by matching characters (npm run data:free): `m` the meaning, `f` the missing kanji. */
+  free?: string
 }
 
 export interface CheckedFile {
@@ -78,11 +114,14 @@ export interface WordOption {
   meaning: Localized
 }
 
-export interface CheckedVocab extends Omit<StoredVocab, 'm' | 'cx' | 'sy' | 'odd'> {
+export interface CheckedVocab extends Omit<StoredVocab, 'm' | 'cx' | 'sy' | 'odd' | 'odk' | 'kz'> {
   m: WordOption[]
   cx?: string[]
   sy?: { a: string; meaning: Localized; w: string[] }
   odd?: { tag: Tag; in: string[]; out: string[] }
+  odk?: { tag: Tag; in: string[]; out: string[] }
+  /** Wrong spellings for a reader of Chinese, the ones that must be shown first. */
+  kz?: { must: string[]; w: string[] }
 }
 export interface CheckedGrammar extends Omit<StoredGrammar, 'pattern'> {
   pattern: Localized[]
@@ -92,6 +131,7 @@ export interface CheckedKanji {
   own?: { a: string; w: string[] }
   fill?: { id: string; word: string; reading: string; meaning: Localized; w: string[] }
   parts?: string[]
+  free?: string
 }
 
 const kanjiText = (k: Kanji): Localized => ({ en: k.meanings.en.join(', '), zhHant: k.meanings.zhHant.join('、') })
@@ -108,19 +148,30 @@ function need<T>(map: ReadonlyMap<string, T>, id: string): T {
   return x
 }
 
+/** Most wrong spellings in a question's set for readers of Chinese. */
+export const KZ_MAX = 5
+/** The wrong spellings for a reader of Chinese: their own ones, then the general ones. */
+export function spellingsFor(s: Pick<StoredVocab, 'kz' | 'kw'>): string[] {
+  if (!s.kz) return []
+  return [...new Set([...s.kz.must, ...(s.kz.half ? [s.kz.half] : []), ...(s.kw ?? [])])].slice(0, KZ_MAX)
+}
+
 /** `item`: the word the options belong to. */
 export function expandVocab(item: VocabItem, s: StoredVocab, of: Lookup): CheckedVocab {
   const ja = (id: string) => {
     const v = need(of.vocab, id)
     return wordFurigana(v.word, v.reading)
   }
-  const { m, cx, sy, odd, ...rest } = s
+  const { m, cx, sy, odd, odk, kz, ...rest } = s
+  const set = (o: NonNullable<StoredVocab['odd']>) => ({ tag: o.tag, in: o.in.map(ja), out: o.out.map(ja) })
   return {
     ...rest,
     m: (m ?? []).map((id) => ({ ja: ja(id), meaning: meaningText(need(of.vocab, id)) })),
     ...(cx && { cx: cx.map(ja) }),
     ...(sy && { sy: { a: ja(sy.a), meaning: closeMeaning(item, need(of.vocab, sy.a)) ?? meaningText(need(of.vocab, sy.a)), w: sy.w.map(ja) } }),
-    ...(odd && { odd: { tag: odd.tag, in: odd.in.map(ja), out: odd.out.map(ja) } }),
+    ...(odd && { odd: set(odd) }),
+    ...(odk && { odk: set(odk) }),
+    ...(kz && { kz: { must: kz.must, w: spellingsFor(s) } }),
   }
 }
 
@@ -134,6 +185,7 @@ export function expandKanji(s: StoredKanji, of: Lookup): CheckedKanji {
     m: (s.m ?? []).map((id) => kanjiText(need(of.kanji, id))),
     ...(s.own && { own: s.own }),
     ...(s.parts && { parts: s.parts }),
+    ...(s.free && { free: s.free }),
     ...(v && { fill: { id: v.id, word: v.word, reading: v.reading, meaning: meaningText(v), w: s.fill!.w } }),
   }
 }

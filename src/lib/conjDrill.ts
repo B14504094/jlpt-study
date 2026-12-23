@@ -449,6 +449,60 @@ export function conjKeyOf(q: Question): ConjTarget | undefined {
   return undefined
 }
 
+// ---------- a few verbs for each form ----------
+
+/** Words of one kind in a form's questions: する and 来る are one verb each, whatever stands before them. */
+const PER_KIND = 3
+
+/** What one word shows about a form: its ending (う, つ, る …), する, 来る, or how it is an exception. */
+export function conjKind(c: Conjugable, target: ConjTarget): string {
+  if (target === GROUP_KEY) {
+    if (c.group === 3) return inKana(c) ? '3-kuru' : '3-suru'
+    // 帰る, 切る: they look like Group 2, so they are the exceptions to know.
+    return c.group === 1 ? `1${c.word.slice(-1)}${looksIchidan(c.reading) ? '-like2' : ''}` : '2'
+  }
+  return conjClass(c, target).replace(/-(kanji|kana)/, '')
+}
+
+/**
+ * The words that stand for all the others in one form: する, 来る, up to three of each exception, and about three of
+ * each ending. The first level in `levels` comes first (the level's own verbs), then the nearest easier one. The same
+ * words for the same `salt`, and others in another form.
+ */
+export function representatives<T extends { v: VocabItem; c: Conjugable }>(entries: readonly T[], target: ConjTarget, salt: string, levels: readonly Level[]): T[] {
+  const byKind = new Map<string, T[]>()
+  for (const e of entries) {
+    if (target === GROUP_KEY ? !groupAskable(e.c) : !drillAnswer(e.c, target)) continue
+    const kind = conjKind(e.c, target)
+    byKind.set(kind, [...(byKind.get(kind) ?? []), e])
+  }
+  const rank = (e: T) => {
+    const i = levels.indexOf(e.v.level)
+    return i < 0 ? levels.length : i
+  }
+  const chosen = new Set<T>()
+  for (const [kind, list] of byKind) {
+    const one = kind === '3-suru' || kind === '3-kuru'
+    const itself = (e: T) => Number(one && !/^(する|来る|くる)$/.test(e.c.word))
+    const at = new Map(list.map((e) => [e, seedText(`${salt}|${target}|${e.v.id}`)]))
+    const words = new Set<string>()
+    for (const e of [...list].sort((a, b) => itself(a) - itself(b) || rank(a) - rank(b) || at.get(a)! - at.get(b)! || (a.v.id < b.v.id ? -1 : 1))) {
+      if (words.size >= (one ? 1 : PER_KIND)) break
+      if (words.has(e.c.word)) continue
+      words.add(e.c.word)
+      chosen.add(e)
+    }
+  }
+  return entries.filter((e) => chosen.has(e))
+}
+
+/** A number from some text, the same on every device. */
+function seedText(text: string): number {
+  let h = 0x811c9dc5
+  for (let i = 0; i < text.length; i++) h = Math.imul(h ^ text.charCodeAt(i), 0x01000193)
+  return mulberry32(h >>> 0)()
+}
+
 // ---------- the drill ----------
 
 export type DrillKind = 'type' | 'mc' | 'group'
@@ -460,6 +514,8 @@ export interface DrillConfig {
   kinds: readonly DrillKind[]
   /** Number of questions (5–30). */
   size?: number
+  /** Every verb and adjective, instead of a few of each kind (`representatives`). */
+  allVerbs?: boolean
 }
 
 export interface DrillEntry {
@@ -523,8 +579,20 @@ export function buildConjSession(vocab: readonly VocabItem[], cfg: DrillConfig, 
   const canForm = formKinds.length > 0 && slots.length > 0
   const canGroup = cfg.kinds.includes('group') && verbs.length > 0
   if (!canForm && !canGroup) return []
+  // A few words of each kind for each form (する and 来る once), other ones in every drill.
+  const salt = String(rng())
+  const pools = new Map<string, DrillEntry[]>()
+  const poolFor = (target: ConjTarget, all: readonly DrillEntry[]): readonly DrillEntry[] => {
+    if (cfg.allVerbs) return all
+    const key = `${target}|${all === adjs}`
+    let some = pools.get(key)
+    // The words of every chosen level are as welcome.
+    if (!some) pools.set(key, (some = representatives(all, target, salt, [])))
+    return some
+  }
   const groupShare = canForm ? 1 / (formKinds.length + 1) : 1
-  const lookalikes = verbs.filter((e) => e.c.group === 1 && looksIchidan(e.c.reading))
+  const groupVerbs = poolFor(GROUP_KEY, verbs)
+  const lookalikes = groupVerbs.filter((e) => e.c.group === 1 && looksIchidan(e.c.reading))
 
   const out: Question[] = []
   const used = new Set<string>()
@@ -532,17 +600,17 @@ export function buildConjSession(vocab: readonly VocabItem[], cfg: DrillConfig, 
   for (let guard = 0; out.length < size && guard < size * 30; guard++) {
     let q: Question | undefined
     if (canGroup && rng() < groupShare) {
-      const e = lookalikes.length && rng() < 0.35 ? choose(lookalikes, rng) : chooseVerb(verbs, rng, [0.45, 0.4, 0.15])
+      const e = lookalikes.length && rng() < 0.35 ? choose(lookalikes, rng) : chooseVerb(groupVerbs, rng, [0.45, 0.4, 0.15])
       if (!e || used.has(conjId(e.v.id, GROUP_KEY))) continue
       q = conjGroupQuestion(e.v, e.c)
     } else if (canForm) {
       if (queue.length === 0) queue = shuffle(slots, rng)
       const slot = queue.pop()!
-      const pool = slot.adj ? adjs : verbs
+      const pool = poolFor(slot.form, slot.adj ? adjs : verbs)
       // Irregular forms (行って, よかった) are few, so they are given a better chance of coming up.
       const special = pool.filter((e) => drillAnswer(e.c, slot.form)?.exception)
       const e =
-        special.length && rng() < 0.15 ? choose(special, rng) : slot.adj ? choose(adjs, rng) : chooseVerb(verbs, rng, [0.5, 0.3, 0.2])
+        special.length && rng() < 0.15 ? choose(special, rng) : slot.adj ? choose(pool, rng) : chooseVerb(pool, rng, [0.5, 0.3, 0.2])
       if (!e || used.has(conjId(e.v.id, slot.form))) continue
       const kind = formKinds[Math.floor(rng() * formKinds.length)]
       q =

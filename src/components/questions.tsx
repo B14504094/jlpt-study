@@ -854,7 +854,7 @@ export function MatchView({ q, onDone }: { q: MatchQuestion; onDone: (missed: st
   return (
     <div>
       <div className="flex items-start justify-between gap-3">
-        <Instruction>{t('q.match')}</Instruction>
+        <Instruction>{t(q.pairs.some((p) => p.right.t === 'ja') ? 'q.match.reading' : 'q.match')}</Instruction>
         <span
           className={`shrink-0 rounded-full px-3 py-1 text-sm font-semibold tabular-nums ${seconds <= 10 ? 'bg-rose-100 text-rose-700 dark:bg-rose-950 dark:text-rose-300' : 'bg-slate-200 text-slate-700 dark:bg-slate-800 dark:text-slate-200'}`}
         >

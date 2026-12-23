@@ -5,8 +5,10 @@
  */
 import { existsSync, readFileSync } from 'node:fs'
 import { LEVELS, type Level, type VocabItem } from '../../src/data/schema.ts'
-import type { CheckedFile } from '../../src/lib/checked.ts'
+import { spellingsFor, type CheckedFile } from '../../src/lib/checked.ts'
 import { drillable } from '../../src/lib/conjDrill.ts'
+import { segsReading } from '../../src/lib/furigana.ts'
+import { findTarget, withSentence } from '../../src/lib/target.ts'
 import { kanjiMeaning } from '../../src/lib/kanjiDrill.ts'
 import { pointSentences, spotWith, transformQuestion, typedClozeWith, type TransformTarget } from '../../src/lib/practiceGen.ts'
 import { seedOf } from './candidates.ts'
@@ -37,6 +39,10 @@ export function ledgerProblem(x: Stored, ledger: Ledger): string | undefined {
 }
 
 export const CHECKED = (l: Level) => `src/data/checked/${l.toLowerCase()}.json`
+/** One item a line, in order, so that a change shows as one line. */
+const sorted = <T,>(o: Record<string, T>) => Object.fromEntries(Object.entries(o).sort(([a], [b]) => (a < b ? -1 : 1)))
+export const lines = <T,>(o: Record<string, T>) => `{\n${Object.entries(sorted(o)).map(([k, v]) => `${JSON.stringify(k)}:${JSON.stringify(v)}`).join(',\n')}\n}`
+export const checkedText = (f: CheckedFile) => `{"vocab":${lines(f.vocab)},\n"grammar":${lines(f.grammar)},\n"kanji":${lines(f.kanji)}}\n`
 export const LEDGER = 'content/judged.json'
 export const readJson = <T,>(file: string, none: T): T => (existsSync(file) ? (JSON.parse(readFileSync(file, 'utf8')) as T) : none)
 
@@ -61,6 +67,13 @@ export function storedItems(level: Level, file: CheckedFile): Stored[] {
     const target = `${v.example.target}|${C.targetReading(v)}`
     if (s.kr) add(`kr:${v.id}`, v.example.ja, target, s.kr)
     if (s.kw) add(`kw:${v.id}`, v.example.ja, target, s.kw)
+    if (s.ff) add(`ff:${v.id}`, s.ff.s ? `${v.word} | ${withSentence(v, s.ff.s).example.ja}` : v.word, s.ff.a ? both(s.ff.a) : gloss(v, 9), [both(s.ff), ...(s.m ?? []).map((id) => gloss(word(id), 9))])
+    if (s.kz) add(`kz:${v.id}`, v.example.ja, target, spellingsFor(s))
+    if (s.ax) {
+      const own = withSentence(v, s.ax.s)
+      add(`ax:${v.id}`, `${own.example.ja} | ${own.example.target}`, s.ax.read ? segsReading(findTarget(own)!.mid) : own.example.target!, s.ax.read ?? s.ax.fill!)
+    }
+    if (s.odk) add(`odk:${v.id}`, s.odk.tag, v.word, [...s.odk.in.map((id) => `+${word(id).word}`), ...s.odk.out.map((id) => `-${word(id).word}`)])
     for (const p of s.mp ?? []) add(`mp:${v.id}:${p.id}`, v.reading, v.word, [p.word])
   }
   for (const lesson of [...new Set(d.vocab.map((v) => v.lesson))]) {
@@ -136,7 +149,7 @@ export function storedDerived(checked: ReadonlyMap<Level, CheckedFile>): Stored[
 }
 
 /** The fewest wrong options a question may have: topic pages also ask "着て or 切って?", with two choices. */
-const fewest = (key: string) => (key.startsWith('odd') ? 3 : key.startsWith('topic') ? 1 : 2)
+const fewest = (key: string) => (/^od[dk]:/.test(key) ? 3 : key.startsWith('topic') ? 1 : 2)
 
 /**
  * The rule of the question bank: every question the app can ask was passed by two judges as it is now, with no

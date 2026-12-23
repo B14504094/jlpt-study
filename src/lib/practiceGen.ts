@@ -9,6 +9,7 @@
  * only takes a form whose lesson is at or before the step. tests/fuzz-questions.test.ts checks every
  * generator against these rules and its own invariants.
  */
+import type { Reader } from './readerPath.ts'
 import { BLANK, LEVELS, type GrammarFill, type GrammarOrder, type GrammarPoint, type Level, type ListeningItem, type Localized, type PathFile, type VocabItem } from '../data/schema.ts'
 import { both } from '../i18n/both.ts'
 import type { Key } from '../i18n/index.ts'
@@ -531,8 +532,9 @@ export function vocabClozeQuestion(v: VocabItem): TypeQuestion | undefined {
  * Four words, three of one category: which one does not belong? The category is named in the question (家族, 食べ物 …),
  * so a word is either in it or not and there is no other way to sort the four.
  */
-export function oddQuestion(item: VocabItem, rng: Rng): McQuestion | undefined {
-  const o = item.checked?.odd
+export function oddQuestion(item: VocabItem, rng: Rng, reader?: Reader): McQuestion | undefined {
+  // For a reader of Chinese all the words are in kana.
+  const o = reader === 'chinese' ? item.checked?.odk : item.checked?.odd
   if (!o || o.in.length < 2 || !o.out.length) return undefined
   const odd = o.out[Math.floor(rng() * o.out.length)]
   const { options, answer } = arrange(odd, [wordFurigana(item.word, item.reading), ...shuffle(o.in, rng).slice(0, 2)], rng)
@@ -540,7 +542,7 @@ export function oddQuestion(item: VocabItem, rng: Rng): McQuestion | undefined {
   return {
     kind: 'mc',
     qid: qid('odd'),
-    key: `odd:${item.id}`,
+    key: `${reader === 'chinese' ? 'odk' : 'odd'}:${item.id}`,
     variant: 'odd',
     itemIds: [item.id],
     ask: both('q.odd.ask', { category }),

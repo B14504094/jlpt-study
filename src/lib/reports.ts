@@ -77,8 +77,8 @@ export function reportableSpeed(x: SpeedItem): Reportable {
     kind: 'speed',
     items: [x.itemId],
     question: plain(x.prompt),
-    options: options.map(both),
-    answer: x.claim ? (x.answer === 0 ? 'yes' : 'no') : both(x.options![x.answer]),
+    options: options.map((o) => plain(o)),
+    answer: x.claim ? (x.answer === 0 ? 'yes' : 'no') : plain(x.options![x.answer]),
   }
 }
 
