@@ -1,15 +1,13 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router'
-import { hasContent, levelInfo, parseLevelParam, topicsAt, useOutline, vocabLessonName, vocabLessonOrder, type LevelOutline } from '../data/index.ts'
+import { hasContent, levelInfo, parseLevelParam, topicsAt, useOutline, vocabLessonOrder, type LevelOutline } from '../data/index.ts'
 import { LEVELS, type Level } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { useProgress } from '../store/progress.ts'
-import { ChevronRight, LockIcon } from '../components/icons.tsx'
-import { Name, Term } from '../components/Loc.tsx'
-import { Button, Card, Chip, PageHeader, ProgressBar, Segmented, btn } from '../components/ui.tsx'
+import { Name } from '../components/Loc.tsx'
+import { Button, DoneMark, EmptyState, ListRow, PageHeader, Part, Segmented, btn } from '../components/ui.tsx'
 import { doneKey } from '../lib/path.ts'
-import { CheckIcon } from '../components/icons.tsx'
-import { Loaded, NotFound, SectionTitle, learnedCount, useIsUnlocked } from './common.tsx'
+import { Loaded, NotFound, learnedCount, useIsUnlocked } from './common.tsx'
 import { FalseFriends } from './Kanji.tsx'
 import { NextStepCard } from './Path.tsx'
 import { SkillFormats } from './Skills.tsx'
@@ -34,9 +32,9 @@ export function LevelPage() {
     return (
       <>
         {header}
-        <Card className="text-center">
-          <p className="py-6 text-soft">{t('level.comingSoonMsg', { level })}</p>
-        </Card>
+        <EmptyState>
+          <p>{t('level.comingSoonMsg', { level })}</p>
+        </EmptyState>
       </>
     )
   }
@@ -45,10 +43,9 @@ export function LevelPage() {
     return (
       <>
         {header}
-        <Card className="text-center" >
-          <LockIcon className="mx-auto mt-2 text-3xl text-soft" />
-          <p className="py-4 text-soft">{t('level.lockedMsg', { prev, level })}</p>
-          <div className="grid gap-2 sm:grid-cols-3">
+        <div className="border-y border-line py-10">
+          <p className="measure">{t('level.lockedMsg', { prev, level })}</p>
+          <div className="actions">
             <Link to={`/checkpoint/${prev}`} className={btn('primary')}>
               {t('checkpoint.title', { level: prev })}
             </Link>
@@ -59,14 +56,14 @@ export function LevelPage() {
               {t('level.openAnyway')}
             </Button>
           </div>
-        </Card>
+        </div>
       </>
     )
   }
   return (
     <>
       {header}
-      <p className="-mt-2 mb-4 text-sm text-soft">{t(`level.desc.${level}`)}</p>
+      <p className="measure -mt-3 mb-6 text-soft">{t(`level.desc.${level}`)}</p>
       <Loaded state={state}>{(data) => <LevelBody data={data} />}</Loaded>
     </>
   )
@@ -103,54 +100,41 @@ function LevelBody({ data }: { data: LevelOutline }) {
     return () => ro.disconnect()
   }, [tab])
 
-  // Named lessons (N5's greetings) come first and show a mark instead of their number.
+  // Named lessons (N5's greetings) come first, without a number.
   const vocabLessons = vocabLessonOrder(level).map((n) => ({ n, items: data.vocab.filter((v) => v.lesson === n) }))
-  const row = (to: string, n: number, title: React.ReactNode, sub: React.ReactNode, ids: string[], badge: React.ReactNode = n) => {
-    const done = learnedCount(cards, ids)
+  /** A lesson: its name or number, what is in it, and how much of it the learner knows. */
+  const row = (to: string, n: number, title: React.ReactNode, sub: React.ReactNode, ids: string[]) => {
+    const known = learnedCount(cards, ids)
     return (
-      <Link
-        key={to}
-        to={to}
-        data-testid={`lesson-${n}`}
-        className="flex items-center gap-3 rounded-sm surface p-3.5 hover:border-act"
-      >
-        <span
-          className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-sm text-sm font-bold tabular-nums ${
-            done === ids.length && ids.length > 0
-              ? 'bg-wash text-act'
-              : 'bg-wash text-act'
-          }`}
+      <li key={to}>
+        <ListRow
+          to={to}
+          data-testid={`lesson-${n}`}
+          sub={sub}
+          right={known === ids.length && known > 0 ? <DoneMark /> : <span className="shrink-0 text-xs tabular-nums text-soft">{t('level.lessonProgress', { n: known, m: ids.length })}</span>}
         >
-          {badge}
-        </span>
-        <div className="min-w-0 flex-1">
-          <div className="truncate font-semibold">{title}</div>
-          <div className="truncate text-sm text-soft">{sub}</div>
-          <ProgressBar value={done} max={ids.length} className="mt-1.5 h-1.5" />
-        </div>
-        <span className="shrink-0 text-xs tabular-nums text-soft">
-          {t('level.lessonProgress', { n: done, m: ids.length })}
-        </span>
-        <ChevronRight className="shrink-0 text-soft" />
-      </Link>
+          <span className="font-semibold">{title}</span>
+        </ListRow>
+      </li>
     )
   }
 
   /** Kanji lessons from number `first`, shown as lesson 1, 2 … */
   const kanjiLessonRows = (first: number, count: number) => (
-    <div className="grid grid-cols-1 gap-2.5 lg:grid-cols-2 xl:grid-cols-3">
+    <ul className="rows">
       {Array.from({ length: count }, (_, i) => {
         const items = data.kanji.filter((k) => k.lesson === first + i)
         return row(
           `/level/${level}/kanji/${first + i}`,
           first + i,
           t('common.lesson', { n: i + 1 }),
-          <span lang="ja" className="tracking-wider">{items.map((k) => k.char).join(' ')}</span>,
+          <span lang="ja" className="tracking-wider">
+            {items.map((k) => k.char).join(' ')}
+          </span>,
           items.map((k) => k.id),
-          i + 1,
         )
       })}
-    </div>
+    </ul>
   )
 
   return (
@@ -181,18 +165,16 @@ function LevelBody({ data }: { data: LevelOutline }) {
         <>
           {kanjiLessonRows(1, info.kanjiLessons)}
           {info.extraKanjiLessons > 0 && (
-            <section data-testid="other-kanji">
-              <SectionTitle>{t('path.other')}</SectionTitle>
-              <p className="mb-3 text-sm text-soft">{t('kanji.otherAbout')}</p>
+            <Part title={t('path.other')} about={t('kanji.otherAbout')} data-testid="other-kanji">
               {kanjiLessonRows(info.kanjiLessons + 1, info.extraKanjiLessons)}
-            </section>
+            </Part>
           )}
           <FalseFriends items={data.falseFriends} />
         </>
       ) : tab === 'reading' || tab === 'listening' ? (
         <SkillFormats data={data} skill={tab} />
       ) : tab === 'vocab' ? (
-        <div className="grid grid-cols-1 gap-2.5 lg:grid-cols-2 xl:grid-cols-3">
+        <ul className="rows">
           {vocabLessons.map(({ n, items }) =>
             row(
               `/level/${level}/vocab/${n}`,
@@ -202,115 +184,83 @@ function LevelBody({ data }: { data: LevelOutline }) {
                 {items
                   .slice(0, 5)
                   .map((v) => v.word)
-                  .join('・')}
+                  .join('、')}
               </span>,
               items.map((v) => v.id),
-              vocabLessonName(level, n) ? <span aria-hidden="true">★</span> : n,
             ),
           )}
-        </div>
+        </ul>
       ) : (
-        <div className="grid grid-cols-1 gap-2.5 lg:grid-cols-2 xl:grid-cols-3">
+        <ul className="rows">
           {data.grammarLessons.map((l) => {
             const points = data.grammar.filter((p) => p.lesson === l.lesson)
             return row(
               `/level/${level}/grammar/${l.lesson}`,
               l.lesson,
-              <Name text={l.title} />,
-              <span lang="ja">{points.map((p) => p.pattern).join('・')}</span>,
+              <>
+                {l.lesson}. <Name text={l.title} />
+              </>,
+              <span lang="ja">{points.map((p) => p.pattern).join('、')}</span>,
               points.map((p) => p.id),
             )
           })}
-        </div>
+        </ul>
       )}
 
       {topicsAt(level).length > 0 && (
-        <>
-          <SectionTitle>{t('level.topics')}</SectionTitle>
-          <div className="flex flex-wrap gap-2" data-testid="level-topics">
+        <Part title={t('level.topics')} data-testid="level-topics">
+          <ul className="rows">
             {topicsAt(level).map((x) => (
-              <Link
-                key={x.id}
-                to={`/topic/${x.id}?level=${level}`}
-                className="inline-flex min-h-11 items-center gap-1.5 rounded-sm border border-line bg-sheet px-3 py-1.5 text-sm hover:border-act"
-              >
-                {doneKey.topic(x.id, level) in done && (
-                  <>
-                    <CheckIcon className="text-act" />
-                    <span className="sr-only">{t('common.done')}</span>
-                  </>
-                )}
-                <Term title={x.title} ja={x.ja} className="text-xs text-soft" />
-              </Link>
+              <li key={x.id}>
+                <ListRow to={`/topic/${x.id}?level=${level}`} right={doneKey.topic(x.id, level) in done ? <DoneMark /> : undefined}>
+                  <Name text={x.title} />
+                </ListRow>
+              </li>
             ))}
-          </div>
-        </>
+          </ul>
+        </Part>
       )}
 
-      <Card className="mt-6">
-        <h2 className="font-semibold">{t('list.section')}</h2>
-        <p className="mb-3 mt-1 text-sm text-soft">{t('list.about')}</p>
-        <ListLinks level={level} testid="level-list" />
-      </Card>
+      <Part title={t('level.exam')}>
+        <ul className="rows">
+          <li>
+            <ListRow to={`/guide/${level}`} data-testid="guide-link" right={doneKey.guide(level) in done ? <DoneMark /> : undefined}>
+              {t('guide.title', { level })}
+            </ListRow>
+          </li>
+          <li>
+            <ListRow to={`/mock/${level}`} data-testid="mock-link" right={doneKey.mock(level) in done ? <DoneMark /> : undefined}>
+              {t('mock.title', { level })}
+            </ListRow>
+          </li>
+          <li>
+            <ListRow
+              to={`/checkpoint/${level}`}
+              data-testid="checkpoint-link"
+              sub={record ? t('checkpoint.best', { n: record.best }) : t('level.checkpointCard', { level })}
+              right={record?.passed ? <DoneMark /> : undefined}
+            >
+              {level === 'N1' ? t('checkpoint.titleFinal') : t('checkpoint.title', { level })}
+            </ListRow>
+          </li>
+        </ul>
+      </Part>
 
-      <Card className="mt-3">
-        <h2 className="font-semibold">{t('level.quiz')}</h2>
-        <p className="mt-1 text-sm text-soft">{t('level.quizAbout')}</p>
-        <Link to={`/quiz?level=${level}`} className={btn('secondary', 'mt-3')} data-testid="level-quiz-link">
-          {t('level.quiz')}
-        </Link>
-      </Card>
-
-      <Card className="mt-3">
-        <h2 className="font-semibold">{t('level.exam')}</h2>
-        <p className="mt-1 text-sm text-soft">{t('level.examAbout', { level })}</p>
-        <div className="mt-3 grid gap-2 sm:grid-cols-2">
-          <Link to={`/guide/${level}`} className={btn('secondary')} data-testid="guide-link">
-            {doneKey.guide(level) in done && (
-              <>
-                <CheckIcon className="text-act" />
-                <span className="sr-only">{t('common.done')}</span>
-              </>
-            )}
-            {t('guide.title', { level })}
-          </Link>
-          <Link to={`/mock/${level}`} className={btn('secondary')} data-testid="mock-link">
-            {doneKey.mock(level) in done && (
-              <>
-                <CheckIcon className="text-act" />
-                <span className="sr-only">{t('common.done')}</span>
-              </>
-            )}
-            {t('mock.title', { level })}
-          </Link>
-        </div>
-      </Card>
-
-      <Card className="mt-3">
-        <div className="flex flex-wrap items-center gap-2">
-          <h2 className="font-semibold">{level === 'N1' ? t('checkpoint.titleFinal') : t('checkpoint.title', { level })}</h2>
-          {record?.passed && (
-            <Chip className="bg-wash text-act">{t('checkpoint.passed')}</Chip>
-          )}
-        </div>
-        <p className="mt-1 text-sm text-soft">{t('level.checkpointCard', { level })}</p>
-        {record && <p className="mt-1 text-sm text-soft">{t('checkpoint.best', { n: record.best })}</p>}
-        <Link to={`/checkpoint/${level}`} className={btn('primary', 'mt-3')} data-testid="checkpoint-link">
-          {t('level.checkpoint')}
-        </Link>
-      </Card>
-
-      <Card className="mt-3">
-        <h2 className="font-semibold">{t('conj.title')}</h2>
-        <div className="mt-3 flex flex-wrap gap-2">
-          <Link to="/conjugation" className={btn('secondary')}>
-            {t('conj.home.reference')}
-          </Link>
-          <Link to="/conjugation/drill" className={btn('secondary')}>
-            {t('conj.drill')}
-          </Link>
-        </div>
-      </Card>
+      <Part title={t('learn.tools')}>
+        <ul className="rows">
+          <li>
+            <ListRow to={`/quiz?level=${level}`} data-testid="level-quiz-link" sub={t('level.quizAbout')}>
+              {t('level.quiz')}
+            </ListRow>
+          </li>
+          <li>
+            <ListRow to="/conjugation" sub={t('learn.conjAbout')}>
+              {t('conj.title')}
+            </ListRow>
+          </li>
+          <ListLinks level={level} testid="level-list" />
+        </ul>
+      </Part>
     </div>
   )
 }

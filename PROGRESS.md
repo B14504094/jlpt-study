@@ -429,7 +429,7 @@ The user chose direction A, manuscript paper, and asked for it in three parts. U
 | Previous / next along the study path | live (`7529bc8`) | `before-step-links` |
 | Part 3.1 quiz builder and results; one column on every page | live | `before-quiz-builder` |
 | 3.2 topic, kana, conjugation, kanji | live | `before-reference` |
-| 3.3 reading, listening | in work | |
+| 3.3 reading, listening, and the page of a level | live | `before-reading` |
 | 3.4 review, mistakes, search, word lists | in work | |
 | 3.5 checkpoint and mock exam | in work | |
 | 3.6 settings, about, first visit | in work | |
@@ -442,4 +442,6 @@ The user chose direction A, manuscript paper, and asked for it in three parts. U
 - Quiz builder: the kinds of lesson, the question types, the order and sharing are folded; each folded line says what is chosen. Lesson lists show the lesson's name, or its first three words.
 - Jumps inside a page (contents of a topic, parts of the conjugation page) arrive at once. They used to glide for up to a second, also with "less motion" switched on.
 - A topic whose Chinese name is written like the Japanese one (助詞, 敬語) shows only the reading under its title, not the same word twice.
+- The page of a level shows the study path as two plain rows (the step to do now, the path) instead of repeating Home's large block, so its lessons are in sight at once.
+- A failed checkpoint or kana test says 這次沒有通過 / "Not passed this time"; 還差一點 was shown even at 2 %.
 - The live smoke suite failed on GitHub after part 2 and after the practice fixes, although both versions work: one test tapped the speaker button, which is not there on a machine without a Japanese voice, and two looked before a page had finished changing. The tests were corrected; nothing was rolled back.

@@ -31,6 +31,16 @@ export const SidebarIcon = ({ side, open, ...p }: P & { side: 'left' | 'right'; 
     </g>
   </Svg>
 )
+export const PlayIcon = (p: P) => (
+  <Svg fill="currentColor" {...p}>
+    <path d="M7 4.5v15l12-7.5z" />
+  </Svg>
+)
+export const StopIcon = (p: P) => (
+  <Svg fill="currentColor" {...p}>
+    <path d="M6 6h12v12H6z" />
+  </Svg>
+)
 export const HomeIcon = (p: P) => (
   <Svg {...p}>
     <path d="M3 10.5 12 3l9 7.5" />

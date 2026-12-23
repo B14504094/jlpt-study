@@ -14,13 +14,12 @@ import { listeningQuestion, passageQuestions, passageView, clozeQuestions } from
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import type { McQuestion, PassageView } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
-import { CheckIcon, ChevronRight } from '../components/icons.tsx'
 import { Ja } from '../components/Ja.tsx'
 import { LangText, Loc, Name } from '../components/Loc.tsx'
 import { Reason, Verdict } from '../components/Feedback.tsx'
 import { McView, passageBlanks } from '../components/questions.tsx'
 import { PassageBlock } from '../components/reading.tsx'
-import { Button, EmptyState, PageHeader, btn } from '../components/ui.tsx'
+import { Button, DoneMark, EmptyState, ListRow, PageHeader, btn } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
 import { StepNav } from './StepNav.tsx'
 
@@ -45,38 +44,28 @@ function EntryList({ entries }: { entries: Entry[] }) {
   const t = useT()
   const done = useProgress((s) => s.done)
   return (
-    <div className="grid gap-2">
+    <ul className="rows">
       {entries.map((e, i) => {
         const d = done[e.id]
-        const passed = itemPassed(d)
         return (
-          <Link
-            key={e.id}
-            to={e.to}
-            data-testid={`entry-${e.id}`}
-            className="flex items-center gap-3 rounded-sm surface p-3.5 hover:border-act"
-          >
-            <span
-              className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-sm text-sm font-bold ${
-                passed ? 'bg-wash text-act' : 'bg-wash text-act'
-              }`}
-            >
-              {passed ? (
+          <li key={e.id}>
+            <ListRow
+              to={e.to}
+              data-testid={`entry-${e.id}`}
+              right={
                 <>
-                  <CheckIcon />
-                  <span className="sr-only">{t('common.done')}</span>
+                  {d?.score !== undefined && <span className="text-xs tabular-nums text-soft">{t('skills.score', { n: d.score })}</span>}
+                  {itemPassed(d) && <DoneMark />}
                 </>
-              ) : (
-                i + 1
-              )}
-            </span>
-            <Name text={e.title} className="min-w-0 flex-1 font-semibold" />
-            {d?.score !== undefined && <span className="text-xs tabular-nums text-soft">{t('skills.score', { n: d.score })}</span>}
-            <ChevronRight className="shrink-0 text-soft" />
-          </Link>
+              }
+            >
+              <span className="mr-3 inline-block min-w-5 tabular-nums text-soft">{i + 1}</span>
+              <Name text={e.title} className="font-semibold" />
+            </ListRow>
+          </li>
         )
       })}
-    </div>
+    </ul>
   )
 }
 
@@ -89,28 +78,25 @@ export function SkillFormats({ data, skill }: { data: SkillLists; skill: 'readin
       ? MANIFEST_READING.map((f) => ({ f, entries: readingEntries(data, f) }))
       : LISTENING_FORMATS.map((f) => ({ f, entries: listeningEntries(data, f) }))
   return (
-    <div className="grid gap-2">
+    <ul className="rows">
       {formats
         .filter((x) => x.entries.length > 0)
         .map(({ f, entries }) => {
           const n = entries.filter((e) => done[e.id]).length
           return (
-            <Link
-              key={f}
-              to={`/level/${data.level}/${skill}/${f}`}
-              data-testid={`${skill}-${f}`}
-              className="flex items-center gap-3 rounded-sm surface p-3.5 hover:border-act"
-            >
-              <div className="min-w-0 flex-1">
-                <div className="font-semibold">{t(`${skill}.format.${f}` as Key)}</div>
-                <div className="text-sm text-soft">{t(`${skill}.format.${f}.about` as Key)}</div>
-              </div>
-              <span className="shrink-0 text-xs tabular-nums text-soft">{t('level.lessonProgress', { n, m: entries.length })}</span>
-              <ChevronRight className="shrink-0 text-soft" />
-            </Link>
+            <li key={f}>
+              <ListRow
+                to={`/level/${data.level}/${skill}/${f}`}
+                data-testid={`${skill}-${f}`}
+                sub={t(`${skill}.format.${f}.about` as Key)}
+                right={<span className="shrink-0 text-xs tabular-nums text-soft">{t('level.lessonProgress', { n, m: entries.length })}</span>}
+              >
+                <span className="font-semibold">{t(`${skill}.format.${f}` as Key)}</span>
+              </ListRow>
+            </li>
           )
         })}
-    </div>
+    </ul>
   )
 }
 
@@ -124,9 +110,11 @@ export function SkillListPage({ skill }: { skill: 'reading' | 'listening' }) {
   if (!level || !valid) return <NotFound />
   return (
     <div>
-      <PageHeader title={`${t(`${skill}.format.${format}` as Key)} · ${level}`} back={`/level/${level}?tab=${skill}`} />
-      <p className="-mt-1 mb-4 text-sm text-soft">{t(`${skill}.format.${format}.about` as Key)}</p>
-      {skill === 'listening' && <p className="mb-4 text-sm text-soft">{t('listen.ttsNote')}</p>}
+      <PageHeader title={`${t(`${skill}.format.${format}` as Key)}${t('quiz.sep')}${level}`} back={`/level/${level}?tab=${skill}`} />
+      <p className="measure -mt-3 mb-4 text-soft">
+        {t(`${skill}.format.${format}.about` as Key)}
+        {skill === 'listening' && <> {t('listen.ttsNote')}</>}
+      </p>
       <Loaded state={state}>
         {(data) => {
           const entries = skill === 'reading' ? readingEntries(data, format as ManifestReading) : listeningEntries(data, format as ListeningFormat)
@@ -204,7 +192,8 @@ function ReadingRun({ data, id }: { data: SkillData; id: string }) {
       )}
       <div className="grid gap-5">
         {questions.map((q, i) => (
-          <section key={q.qid} className="border-t border-line pt-5">
+          // The text above ends with a line of its own: no second one straight below it.
+          <section key={q.qid} className={i > 0 || passage ? 'border-t border-line pt-5' : ''}>
             <p className="mb-1 text-sm font-semibold text-soft">{t('checkpoint.q', { a: i + 1, b: questions.length })}</p>
             <McView
               q={{ ...q, passage: undefined }}

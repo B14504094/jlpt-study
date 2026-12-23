@@ -24,7 +24,7 @@ export function ReportButton({ question, chosen = null }: { question: Reportable
       )}
       {state === 'open' && (
         <form
-          className="surface max-w-xl p-4"
+          className="max-w-xl border-t border-line pt-3"
           onSubmit={(e) => {
             e.preventDefault()
             add(question, chosen, note)

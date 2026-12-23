@@ -28,7 +28,7 @@ import { CheckIcon, ChevronRight } from '../components/icons.tsx'
 import { Loc, Name } from '../components/Loc.tsx'
 import { Sheet } from '../components/Sheet.tsx'
 import { DESKTOP, useMinWidth } from '../components/Shell.tsx'
-import { Card, ListRow, Menu, PageHeader, ProgressBar, btn } from '../components/ui.tsx'
+import { ListRow, Menu, PageHeader, btn } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
 import { useVocabLessonLabel } from './vocabLabel.ts'
 
@@ -493,11 +493,11 @@ function StageView({
   )
 }
 
-/** "Next step" card for the level page. */
+/** The way back to the study path, for the level page: the step to do now, and the path itself. */
 export function NextStepCard({ level }: { level: Level }) {
   const state = useOutline(level)
   // While the outline loads the card's space is kept, so the page below does not jump.
-  if (state.status === 'loading') return <div aria-hidden="true" className="mt-3 min-h-44 sm:min-h-36" />
+  if (state.status === 'loading') return <div aria-hidden="true" className="min-h-28" />
   if (state.status !== 'ready' || !state.data.path) return null
   return <NextStepBody data={state.data} path={state.data.path} />
 }
@@ -512,30 +512,22 @@ function NextStepBody({ data, path: written }: { data: LevelOutline; path: PathF
   const totals = pathTotals(path, input)
   const step = next ? path.stages[next.stage].steps[next.step] : undefined
   return (
-    <Card className="mt-3" >
-      <div className="flex items-center justify-between gap-2">
-        <h2 className="font-semibold">{t('path.title', { level: data.level })}</h2>
-        <span className="text-xs tabular-nums text-soft">{t('path.progress', { n: totals.done, m: totals.total })}</span>
-      </div>
-      <ProgressBar value={totals.done} max={totals.total} className="mt-2" />
+    <div className="rows">
       {step && (
-        <p className="mt-3 text-sm">
+        <ListRow to={stepLink(step, data.level)} data-testid="next-step">
           <span className="text-soft">{labelled(lang, t('path.now'))}</span>
           <span className="font-semibold">
             <StepTitle step={step} data={data} />
           </span>
-        </p>
+        </ListRow>
       )}
-      <div className="mt-3 grid gap-2 sm:grid-cols-2">
-        {step && (
-          <Link to={stepLink(step, data.level)} className={btn('primary')} data-testid="next-step">
-            {t('path.continue')}
-          </Link>
-        )}
-        <Link to={`/path/${data.level}`} className={btn('secondary')} data-testid="path-link">
-          {t('path.open', { level: data.level })}
-        </Link>
-      </div>
-    </Card>
+      <ListRow
+        to={`/path/${data.level}`}
+        data-testid="path-link"
+        right={<span className="shrink-0 text-xs tabular-nums text-soft">{t('path.progress', { n: totals.done, m: totals.total })}</span>}
+      >
+        {t('path.title', { level: data.level })}
+      </ListRow>
+    </div>
   )
 }

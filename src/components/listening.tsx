@@ -6,6 +6,7 @@ import { speakSequence, useJapaneseVoice, type SpokenLine } from '../lib/speech.
 import type { ListeningClip } from '../lib/types.ts'
 import { LISTEN_RATES, useSettings } from '../store/settings.ts'
 import { AheadNotes } from './Ahead.tsx'
+import { PlayIcon, StopIcon } from './icons.tsx'
 import { Ja } from './Ja.tsx'
 import { LangText } from './Loc.tsx'
 import { Button, Segmented } from './ui.tsx'
@@ -81,7 +82,7 @@ export function ListeningPlayer({
   }, [clip.id, hasVoice]) // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
-    <div className="mb-4 rounded-sm surface p-4" data-testid="player">
+    <div className="mb-5 border-y border-line py-4" data-testid="player">
       <div className="flex flex-wrap items-center gap-3">
         <Button
           onClick={() => {
@@ -94,6 +95,7 @@ export function ListeningPlayer({
           disabled={!hasVoice}
           data-testid="play"
         >
+          {playing ? <StopIcon /> : <PlayIcon />}
           {t(playing ? 'listen.stop' : 'listen.play')}
         </Button>
         <Segmented
@@ -125,8 +127,8 @@ export function ListeningPlayer({
           {show && (
             <ol className="mt-2 grid gap-1.5" data-testid="transcript">
               {lines.map((l, i) => (
-                <li key={i} className={`-mx-2 flex flex-col rounded-sm px-2 py-1 sm:flex-row sm:gap-2 ${i === current ? 'bg-wash' : ''}`}>
-                  <span className="shrink-0 text-xs sm:w-12 font-semibold text-soft">{t(`listen.speaker.${l.speaker}` as Key)}</span>
+                <li key={i} className={`-mx-2 flex flex-col rounded-sm px-2 py-1 sm:flex-row sm:items-baseline sm:gap-2 ${i === current ? 'bg-wash' : ''}`}>
+                  <span className="shrink-0 text-xs font-semibold text-soft sm:w-16">{t(`listen.speaker.${l.speaker}` as Key)}</span>
                   <div className="min-w-0">
                     <Ja text={l.ja} className="leading-loose" />
                     <AheadNotes level={clip.id.slice(0, 2).toUpperCase() as Level} ja={l.ja} />

@@ -40,3 +40,37 @@ test('the window of a kana shows the kana larger than its romaji', async ({ page
   const size = (text: string) => page.getByTestId('kana-detail').locator('h2').getByText(text, { exact: true }).evaluate((e) => parseFloat(getComputedStyle(e).fontSize))
   expect(await size('し')).toBeGreaterThan(await size('shi'))
 })
+
+test('the transcript keeps the name of the speaker clear of the words', async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 900 })
+  await open(page, './#/listening/n5-ls-001')
+  await page.getByTestId('transcript-toggle').click()
+  const line = page.getByTestId('transcript').locator('li').first()
+  await expect(line).toContainText('Narrator')
+  const gap = await line.evaluate((li) => {
+    const range = document.createRange()
+    range.selectNodeContents(li.children[0])
+    return li.children[1].getBoundingClientRect().left - range.getBoundingClientRect().right
+  })
+  expect(gap).toBeGreaterThanOrEqual(8)
+})
+
+test('a text without a word list is followed by one line, not two', async ({ page }) => {
+  await open(page, './#/reading/n3-cz-001')
+  const lines = await page.getByTestId('reading-page').evaluate((el) => {
+    const passage = el.querySelector('[data-testid="passage"]')!
+    const first = el.querySelector('section')!
+    return [getComputedStyle(passage).borderBottomWidth, getComputedStyle(first).borderTopWidth]
+  })
+  expect(lines).toEqual(['1px', '0px'])
+})
+
+test('the level page leads to its lessons, with the study path in two rows and not as a second Home', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 664 })
+  await open(page, './#/level/N5')
+  await expect(page.getByTestId('next-step')).toBeVisible()
+  await expect(page.getByTestId('path-link')).toHaveAttribute('href', '#/path/N5')
+  // The name of the first lesson is in sight without scrolling, above the bar at the bottom.
+  const lesson = (await page.locator('[data-testid^="lesson-"]').first().boundingBox())!
+  expect(lesson.y + 36).toBeLessThan(664 - 56)
+})

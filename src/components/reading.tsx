@@ -56,7 +56,7 @@ export function PassageBlock({
   const t = useT()
   const [open, setOpen] = useState(false)
   return (
-    <div className="mb-4 rounded-sm surface p-4" data-testid="passage">
+    <div className="mb-5 border-y border-line py-4" data-testid="passage">
       <Name text={passage.title} block className="mb-2 text-sm font-semibold text-soft" />
       {passage.textB && <p className="mb-1 text-sm font-bold">A</p>}
       {passage.paragraphs.map((p, i) => (

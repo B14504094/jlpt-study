@@ -294,7 +294,7 @@
   "checkpoint.timeLeft": "剩餘時間",
   "checkpoint.quitConfirm": "要離開測驗嗎？作答內容不會保留。",
   "checkpoint.result.pass": "通過了！",
-  "checkpoint.result.fail": "還差一點，繼續加油",
+  "checkpoint.result.fail": "這次沒有通過",
   "checkpoint.result.score": "答對 {correct} / {total} 題（{pct}%）",
   "checkpoint.result.need": "需要 {pass}% 才能通過。",
   "checkpoint.result.unlocked": "{level} 已解鎖。",
@@ -439,6 +439,7 @@
 
   "settings.title": "設定",
   "settings.language": "語言",
+  "settings.language.row": "選單與解說",
   "settings.language.desc": "用於選單、字義與解說。",
   "settings.showBoth": "同時顯示兩種語言",
   "settings.showBoth.desc": "字義與解說同時顯示英文和中文。",
@@ -600,7 +601,7 @@
   "kana.sameSound": "與 {kana} 同音",
   "kana.script": "假名種類",
   "kana.test": "快速測驗：跳過假名",
-  "kana.test.fail": "還差一點。請再看看假名表和答錯的假名，然後再試一次。",
+  "kana.test.fail": "這次沒有通過。請再看看假名表和答錯的假名，然後再試一次。",
   "kana.test.intro": "共 {n} 題，涵蓋平假名、片假名、濁音、拗音和外來語的片假名。答對 {pct}% 以上，學習路線中的假名步驟就會標記為完成。",
   "kana.test.next": "前往學習路線",
   "kana.test.pass": "你的假名已經很熟練了，假名步驟已標記為完成。",
@@ -675,7 +676,7 @@
 
   "listen.spokenOnly": "選項只會用聽的，畫面上不會顯示。",
   "listen.noVoice": "這個裝置沒有日語語音，無法播放。請在系統設定中安裝日語語音，或改看逐字稿。",
-  "listen.play": "▶ 播放",
+  "listen.play": "播放",
   "listen.showTranscript": "顯示逐字稿",
   "listen.speaker.F": "女",
   "listen.speaker.F2": "女 2",
@@ -683,7 +684,7 @@
   "listen.speaker.M2": "男 2",
   "listen.speaker.N": "旁白",
   "listen.speed": "速度",
-  "listen.stop": "■ 停止",
+  "listen.stop": "停止",
   "listen.ttsNote": "這是裝置的語音合成，不是真人錄音：語調和節奏不完全自然，所有說話者都是同一個聲音，只是音高不同。",
   "listen.device": "裝置的合成語音，不是真人錄音。",
 
