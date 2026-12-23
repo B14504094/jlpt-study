@@ -148,7 +148,7 @@ export function VocabCard({
   // A reader of Chinese: a word written like a Chinese word that means something else is flagged.
   const falseFriend = useSettings((s) => s.reader) === 'chinese' && item.zh === 'false'
   return (
-    <div id={id} className={plain ? undefined : 'scroll-mt-20 surface p-4'} data-false-friend={falseFriend || undefined}>
+    <div id={id} className={plain ? undefined : 'item-card'} data-false-friend={falseFriend || undefined}>
       {!headless && (<div className="flex items-start justify-between gap-2">
         <div className="min-w-0">
           <WordHead item={item} />
@@ -162,7 +162,7 @@ export function VocabCard({
       <WordNotes item={item} />
       {showExample && (
         <ExampleLine
-          className="mt-3 border-t border-line pt-3"
+          className="mt-2"
           furigana={item.example.furigana}
           translation={{ en: item.example.en, zhHant: item.example.zhHant }}
           mark={targetMark(item.example.ja, item.example.target)}
@@ -173,7 +173,7 @@ export function VocabCard({
         <Link
           to={`/word/${item.id}`}
           data-testid="word-link"
-          className="mt-2 inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-act"
+          className="inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-act"
         >
           {t('conj.table.link')} <ChevronRight />
         </Link>
@@ -214,7 +214,7 @@ export function GrammarRow({ point, badge }: { point: Pick<GrammarPoint, 'id' | 
   return (
     <Link
       to={`/grammar/${point.id}`}
-      className="flex items-center gap-3 rounded-sm surface p-4 hover:border-act"
+      className="item-row"
     >
       <div className="min-w-0 flex-1">
         <div lang="ja" className="text-xl font-semibold">

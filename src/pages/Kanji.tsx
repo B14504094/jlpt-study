@@ -16,7 +16,7 @@ import { Loc } from '../components/Loc.tsx'
 import { WordRow } from '../components/items.tsx'
 import { LessonEnd, LessonHead, LessonNav, around } from '../components/lesson.tsx'
 import { StrokeOrder } from '../components/study.tsx'
-import { PageHeader, SpeakButton } from '../components/ui.tsx'
+import { Fold, PageHeader, SpeakButton } from '../components/ui.tsx'
 import { Loaded, NotFound, learnedCount } from './common.tsx'
 import { SpeedLink } from './Speed.tsx'
 import { StepNav } from './StepNav.tsx'
@@ -366,24 +366,23 @@ export function FalseFriends({ items }: { items: FalseFriend[] }) {
   const t = useT()
   if (items.length === 0) return null
   return (
-    <details className="mt-4 rounded-sm surface" data-testid="false-friends">
-      <summary className="cursor-pointer px-4 py-3 font-semibold">{t('kanji.falseFriends', { n: items.length })}</summary>
-      <p className="px-4 text-sm text-soft">{t('kanji.falseFriends.about')}</p>
-      <ul className="divide-y divide-line">
-        {items.map((f, i) => (
-          <li key={i} className="flex items-start gap-3 px-4 py-3">
-            <div className="min-w-0 flex-1">
+    <div className="mt-6 border-b border-line">
+      <Fold title={t('kanji.falseFriends', { n: items.length })} testid="false-friends">
+        <p className="measure text-soft">{t('kanji.falseFriends.about')}</p>
+        <ul className="item-rows mt-3 lg:grid lg:grid-cols-2 lg:gap-x-12">
+          {items.map((f, i) => (
+            <li key={i} className="border-b border-line py-3">
               <div className="flex items-center gap-1">
                 <Ja text={f.ja} className="text-xl font-semibold leading-loose" />
                 <SpeakButton text={stripFurigana(f.ja)} />
               </div>
-              <Loc text={f.meaning} block className="font-medium" />
-              <Loc text={f.note} block className="mt-0.5 text-sm text-soft" />
-            </div>
-          </li>
-        ))}
-      </ul>
-    </details>
+              <Loc text={f.meaning} block />
+              <Loc text={f.note} block className="text-soft" />
+            </li>
+          ))}
+        </ul>
+      </Fold>
+    </div>
   )
 }
 

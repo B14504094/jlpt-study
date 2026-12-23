@@ -19,8 +19,7 @@ import { drillPrompt } from '../lib/conjDrill.ts'
 import type { Conjugable } from '../lib/wordClass.ts'
 import { Arrow, ConjTable, FormName, Furi, GroupName, LevelChip } from '../components/conj.tsx'
 import { LangText, Loc, Name } from '../components/Loc.tsx'
-import { Card, Chip, PageHeader, Segmented, btn } from '../components/ui.tsx'
-import { SectionTitle } from './common.tsx'
+import { Chip, PageHeader, Part, Segmented, btn } from '../components/ui.tsx'
 
 type GrammarMap = GrammarIndex
 
@@ -49,31 +48,28 @@ const SECTION_IDS = ['groups', 'identify', 'forms', 'teTa', 'irregular', 'adject
 function Section({ id, title, children }: { id: (typeof SECTION_IDS)[number]; title: string; children: ReactNode }) {
   const lang = useLang()
   return (
-    <section id={`conj-${id}`} className="scroll-mt-20">
-      <SectionTitle>
-        <LangText lang={lang}>{title}</LangText>
-      </SectionTitle>
+    <Part id={`conj-${id}`} className="scroll-mt-20" title={<LangText lang={lang}>{title}</LangText>}>
       {children}
-    </section>
+    </Part>
   )
 }
 
 function SubTitle({ children }: { children: string }) {
   const lang = useLang()
   return (
-    <h3 className="mb-2 mt-5 font-semibold">
+    <h3 className="mb-2 mt-6 font-bold">
       <LangText lang={lang}>{children}</LangText>
     </h3>
   )
 }
 
 function Prose({ text, className = '' }: { text: Localized; className?: string }) {
-  return <Loc text={text} block className={`leading-relaxed ${className}`} />
+  return <Loc text={text} block className={`measure ${className}`} />
 }
 
 function ExceptionNote({ id }: { id: ConjException }) {
   return (
-    <p className="flex gap-1.5 text-sm leading-relaxed text-ink">
+    <p className="measure flex gap-1.5">
       <span className="text-act" aria-hidden="true">
         ※
       </span>
@@ -106,8 +102,8 @@ function GrammarLinks({ ids, grammar, later }: { ids: readonly string[]; grammar
   }
   return (
     <div className="mt-3">
-      <p className="text-xs font-semibold text-soft">{t('conj.grammar')}</p>
-      <div className="mt-1.5 flex flex-wrap gap-1.5">
+      <p className="entry-label">{t('conj.grammar')}</p>
+      <div className="flex flex-wrap gap-x-5">
         {ids.map((id) => {
           const point = grammar?.get(id)
           return point ? (
@@ -115,7 +111,7 @@ function GrammarLinks({ ids, grammar, later }: { ids: readonly string[]; grammar
               key={id}
               to={`/grammar/${id}`}
               lang="ja"
-              className="inline-flex min-h-11 items-center rounded-sm border border-line bg-wash px-3 text-sm font-medium text-act hover:border-act"
+              className="inline-flex min-h-11 items-center text-act underline underline-offset-4"
             >
               {point.pattern}
             </Link>
@@ -128,7 +124,7 @@ function GrammarLinks({ ids, grammar, later }: { ids: readonly string[]; grammar
 
 function GroupLabel({ group }: { group: ConjGroup }) {
   return (
-    <div className="text-xs font-semibold text-act">
+    <div className="font-semibold">
       <GroupName group={group} />
     </div>
   )
@@ -137,7 +133,7 @@ function GroupLabel({ group }: { group: ConjGroup }) {
 /** A verb with its meaning and two telling forms: 帰る — 帰ります・帰って. */
 function VerbNote({ w, group, forms, tag }: { w: ConjGlossedWord; group: ConjGroup; forms: readonly ConjForm[]; tag?: ReactNode }) {
   return (
-    <div className="rounded-sm surface p-3">
+    <div className="border-b border-line py-3">
       <div className="flex flex-wrap items-baseline gap-x-2">
         <Furi w={w} className="text-xl font-semibold" />
         <Loc text={w.meaning} inline className="text-sm text-soft" />
@@ -164,37 +160,35 @@ function FormCard({ form, grammar }: { form: VerbForm; grammar: GrammarMap | und
     { group: 3, rule: f.rules.g3, examples: [SURU, KURU] },
   ]
   return (
-    <div id={`form-${form}`} data-testid={`form-${form}`} className="scroll-mt-20">
-      <Card>
-        <div className="flex items-start justify-between gap-2">
-          <h3 className="text-xl">
-            <FormName form={form} />
-          </h3>
-          <span title={t('conj.level', { level })}>
-            <LevelChip level={level} />
-          </span>
-        </div>
-        <Prose text={f.use} className="mt-1 text-sm text-ink" />
-        <div className="mt-2 divide-y divide-line">
-          {rows.map((r) => (
-            <div key={r.group} className="py-2.5">
-              <GroupLabel group={r.group} />
-              <Prose text={r.rule} className="text-sm" />
-              <div className="mt-1 flex flex-wrap gap-x-5 gap-y-1 text-lg">
-                {r.examples.map((e) => (
-                  <FormArrow key={e.word} w={e} group={r.group} form={form} />
-                ))}
-              </div>
+    <div id={`form-${form}`} data-testid={`form-${form}`} className="scroll-mt-20 border-t border-line py-5 first:border-t-0 first:pt-0">
+      <div className="flex items-baseline justify-between gap-2">
+        <h3 className="text-xl font-bold">
+          <FormName form={form} />
+        </h3>
+        <span title={t('conj.level', { level })}>
+          <LevelChip level={level} />
+        </span>
+      </div>
+      <Prose text={f.use} />
+      <div className="form-rules">
+        {rows.map((r) => (
+          <div key={r.group}>
+            <GroupLabel group={r.group} />
+            <Prose text={r.rule} />
+            <div className="mt-1 flex flex-wrap gap-x-5 gap-y-1 text-lg">
+              {r.examples.map((e) => (
+                <FormArrow key={e.word} w={e} group={r.group} form={form} />
+              ))}
             </div>
-          ))}
-        </div>
-        <div className="grid gap-1.5">
-          {exceptionsFor(form).map((e) => (
-            <ExceptionNote key={e} id={e} />
-          ))}
-        </div>
-        <GrammarLinks ids={f.grammar} grammar={grammar} later={level} />
-      </Card>
+          </div>
+        ))}
+      </div>
+      <div className="grid gap-1.5">
+        {exceptionsFor(form).map((e) => (
+          <ExceptionNote key={e} id={e} />
+        ))}
+      </div>
+      <GrammarLinks ids={f.grammar} grammar={grammar} later={level} />
     </div>
   )
 }
@@ -209,23 +203,25 @@ export function ConjugationPage() {
   const grammar = index.status === 'ready' ? index.data : undefined
   const [filter, setFilter] = useState<LevelFilter>('all')
   const forms = VERB_FORMS.filter((f) => filter === 'all' || VERB_FORM_LEVEL[f] === filter)
-  const jump = (id: string) => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  const jump = (id: string) => document.getElementById(id)?.scrollIntoView({ block: 'start' })
 
   return (
     <article data-testid="conjugation-page">
       <PageHeader title={t('conj.title')} back="/learn" />
       <Prose text={ref.intro} className="-mt-2" />
-      <Link to="/conjugation/drill" className={btn('primary', 'mt-4 w-full')} data-testid="drill-link">
-        {t('conj.drill')}
-      </Link>
+      <div className="actions !mt-4">
+        <Link to="/conjugation/drill" className={btn('primary')} data-testid="drill-link">
+          {t('conj.drill')}
+        </Link>
+      </div>
 
-      <nav aria-label={t('conj.toc')} className="mt-4 flex flex-wrap gap-1.5">
+      <nav aria-label={t('conj.toc')} className="mt-4 flex flex-wrap gap-x-5">
         {SECTION_IDS.map((id) => (
           <button
             key={id}
             type="button"
             onClick={() => jump(`conj-${id}`)}
-            className="min-h-11 rounded-sm border border-edge bg-sheet px-3 text-sm font-medium text-ink hover:border-act"
+            className="min-h-11 text-act hover:underline"
           >
             <LangText lang={lang}>{t(`conj.toc.${id}` as Key)}</LangText>
           </button>
@@ -233,57 +229,49 @@ export function ConjugationPage() {
       </nav>
 
       <Section id="groups" title={t('conj.groups.title')}>
-        <div className="grid gap-2.5">
+        <div className="lg:grid lg:grid-cols-3 lg:gap-x-12">
           {ref.groups.map((g) => (
-            <Card key={g.group}>
-              <div className="flex flex-wrap items-center gap-2">
-                <h3 className="font-semibold">
-                  <Name text={g.name} />
-                </h3>
-                <Chip>
-                  <span lang="ja">{g.ja}</span>
-                </Chip>
-              </div>
-              <Prose text={g.about} className="mt-1 text-sm text-ink" />
+            <div key={g.group} className="border-b border-line py-4 first:pt-0 lg:border-b-0 lg:pt-0">
+              <h3 className="font-semibold">
+                <Name text={g.name} />{' '}
+                <span lang="ja" className="font-normal text-soft">
+                  {g.ja}
+                </span>
+              </h3>
+              <Prose text={g.about} />
               <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-lg">
                 {g.examples.map((e) => (
                   <Furi key={e.word} w={e} />
                 ))}
               </div>
-            </Card>
+            </div>
           ))}
         </div>
       </Section>
 
       <Section id="identify" title={t('conj.identify.title')}>
-        <Card>
-          <ol className="grid list-decimal gap-2.5 pl-5">
-            {[ref.identify.group3, ref.identify.notRu, ref.identify.otherRu, ref.identify.ieRu].map((step) => (
-              <li key={step.en}>
-                <Prose text={step} className="text-sm" />
-              </li>
-            ))}
-          </ol>
-          <div className="mt-3 rounded-sm bg-paper p-3">
-            <p className="text-xs font-semibold text-soft">
-              <LangText lang={lang}>{t('conj.identify.masu')}</LangText>
-            </p>
-            <Prose text={ref.identify.fromMasu} className="mt-1 text-sm" />
-          </div>
-        </Card>
+        <ol className="grid list-decimal gap-2 pl-5">
+          {[ref.identify.group3, ref.identify.notRu, ref.identify.otherRu, ref.identify.ieRu].map((step) => (
+            <li key={step.en}>
+              <Prose text={step} />
+            </li>
+          ))}
+        </ol>
+        <SubTitle>{t('conj.identify.masu')}</SubTitle>
+        <Prose text={ref.identify.fromMasu} />
 
         <SubTitle>{t('conj.lookalikes.title')}</SubTitle>
-        <Prose text={ref.lookalikes.intro} className="mb-2.5 text-sm text-ink" />
-        <div className="grid gap-2 sm:grid-cols-2" data-testid="lookalikes">
+        <Prose text={ref.lookalikes.intro} className="mb-2" />
+        <div className="border-t border-line sm:grid sm:grid-cols-2 sm:gap-x-12" data-testid="lookalikes">
           {ref.lookalikes.verbs.map((v) => (
             <VerbNote key={v.word} w={v} group={1} forms={['masu', 'te']} />
           ))}
         </div>
 
         <SubTitle>{t('conj.pairs.title')}</SubTitle>
-        <div className="grid gap-2.5">
+        <div className="border-t border-line">
           {ref.lookalikes.pairs.map((p) => (
-            <div key={p.g1.word} className="grid gap-2 sm:grid-cols-2">
+            <div key={p.g1.word} className="sm:grid sm:grid-cols-2 sm:gap-x-12">
               <VerbNote w={p.g1} group={1} forms={['masu', 'te', 'nai']} tag={<LevelTag group={1} />} />
               <VerbNote w={p.g2} group={2} forms={['masu', 'te', 'nai']} tag={<LevelTag group={2} />} />
             </div>
@@ -304,7 +292,7 @@ export function ConjugationPage() {
             ]}
           />
         </div>
-        <div className="grid gap-2.5">
+        <div>
           {forms.map((form) => (
             <FormCard key={form} form={form} grammar={grammar} />
           ))}
@@ -312,9 +300,8 @@ export function ConjugationPage() {
       </Section>
 
       <Section id="teTa" title={t('conj.teTa.title')}>
-        <Card>
-          <Prose text={ref.teTa.intro} className="text-sm text-ink" />
-          <div className="mt-2 divide-y divide-line" data-testid="te-ta">
+          <Prose text={ref.teTa.intro} />
+          <div className="mt-2 divide-y divide-line lg:grid lg:grid-cols-2 lg:gap-x-12" data-testid="te-ta">
             {ref.teTa.rows.map((row) => (
               <div key={row.te} className="py-3">
                 <div lang="ja" className="flex flex-wrap items-baseline gap-x-2 font-ja text-xl">
@@ -338,24 +325,20 @@ export function ConjugationPage() {
             <ExceptionNote id="iku" />
             <ExceptionNote id="tou" />
           </div>
-        </Card>
       </Section>
 
       <Section id="irregular" title={t('conj.irregular.title')}>
-        <Prose text={ref.irregular.intro} className="mb-2.5 text-sm text-ink" />
-        <Card>
-          <ul className="grid gap-2.5">
-            {[ref.irregular.suru, ref.irregular.kuru, ref.irregular.aru].map((note) => (
-              <li key={note.en}>
-                <Prose text={note} className="text-sm" />
-              </li>
-            ))}
-          </ul>
-        </Card>
+        <Prose text={ref.irregular.intro} className="mb-2" />
+        <ul className="grid gap-2">
+          {[ref.irregular.suru, ref.irregular.kuru, ref.irregular.aru].map((note) => (
+            <li key={note.en}>
+              <Prose text={note} />
+            </li>
+          ))}
+        </ul>
 
         <SubTitle>{t('conj.irregular.forms')}</SubTitle>
-        <Card>
-          <table className="w-full border-collapse text-left" data-testid="irregular-table">
+          <table className="w-full max-w-3xl border-collapse text-left" data-testid="irregular-table">
             <thead>
               <tr className="text-lg">
                 <th scope="col">
@@ -387,11 +370,10 @@ export function ConjugationPage() {
               ))}
             </tbody>
           </table>
-        </Card>
 
         <SubTitle>{t('conj.honorific.title')}</SubTitle>
-        <Prose text={ref.honorific.intro} className="mb-2.5 text-sm text-ink" />
-        <div className="grid gap-2 sm:grid-cols-2">
+        <Prose text={ref.honorific.intro} className="mb-2" />
+        <div className="border-t border-line sm:grid sm:grid-cols-2 sm:gap-x-12">
           {ref.honorific.verbs.map((v) => (
             <VerbNote key={v.word} w={v} group={1} forms={['masu', 'imperative']} />
           ))}
@@ -399,83 +381,79 @@ export function ConjugationPage() {
       </Section>
 
       <Section id="adjectives" title={t('conj.adjectives.title')}>
-        <Prose text={ref.adjectives.intro} className="mb-2.5 text-sm text-ink" />
-        <div className="grid gap-2.5 sm:grid-cols-2">
+        <Prose text={ref.adjectives.intro} className="mb-2" />
+        <div className="sm:grid sm:grid-cols-2 sm:gap-x-12">
           {(['i', 'na'] as const).map((type) => {
             const info = ref.adjectives.types[type]
             return (
-              <Card key={type}>
-                <div className="flex flex-wrap items-center gap-2">
-                  <h3 className="font-semibold">
-                    <Name text={info.name} />
-                  </h3>
-                  <Chip>
-                    <span lang="ja">{info.ja}</span>
-                  </Chip>
-                </div>
-                <Prose text={info.about} className="mt-1 text-sm text-ink" />
-              </Card>
+              <div key={type} className="pb-3">
+                <h3 className="font-semibold">
+                  <Name text={info.name} />{' '}
+                  <span lang="ja" className="font-normal text-soft">
+                    {info.ja}
+                  </span>
+                </h3>
+                <Prose text={info.about} />
+              </div>
             )
           })}
         </div>
-        <div className="mt-2.5 grid gap-2.5">
+        <div>
           {ADJ_FORMS.map((form) => {
             const f = ref.adjectives.forms.find((x) => x.form === form)
             if (!f) return null
             return (
-              <div key={form} data-testid={`adj-form-${form}`}>
-                <Card>
-                  <h3 className="text-xl">
-                    <FormName form={form} />
-                  </h3>
-                  <div className="mt-1 divide-y divide-line">
-                    {(['i', 'na'] as const).map((type) => (
-                      <div key={type} className="py-2.5">
-                        <GroupLabel group={type} />
-                        <Prose text={f.rules[type]} className="text-sm" />
-                        <div className="mt-1 text-lg">
-                          <FormArrow w={ref.adjectives.types[type].example} group={type} form={form} />
-                        </div>
+              <div key={form} data-testid={`adj-form-${form}`} className="border-t border-line py-5">
+                <h3 className="text-xl font-bold">
+                  <FormName form={form} />
+                </h3>
+                <div className="form-rules is-two">
+                  {(['i', 'na'] as const).map((type) => (
+                    <div key={type}>
+                      <GroupLabel group={type} />
+                      <Prose text={f.rules[type]} />
+                      <div className="mt-1 text-lg">
+                        <FormArrow w={ref.adjectives.types[type].example} group={type} form={form} />
                       </div>
-                    ))}
-                  </div>
-                  <GrammarLinks ids={f.grammar} grammar={grammar} />
-                </Card>
+                    </div>
+                  ))}
+                </div>
+                <GrammarLinks ids={f.grammar} grammar={grammar} />
               </div>
             )
           })}
         </div>
 
         <SubTitle>{t('conj.noun.title')}</SubTitle>
-        <Card data-testid="noun-table">
-          <p className="mb-2 text-sm text-ink">
+        <div data-testid="noun-table" className="max-w-3xl">
+          <p className="mb-2">
             <LangText lang={lang}>{t('conj.noun.about')}</LangText>
           </p>
           <ConjTable word={NOUN} levels={false} />
-          <p className="mt-2 text-sm text-ink">
+          <p className="mt-2">
             <LangText lang={lang}>{t('conj.noun.polite')}</LangText>
           </p>
-        </Card>
+        </div>
 
         <SubTitle>{t('conj.adjectives.ii')}</SubTitle>
-        <Card>
+        <div className="max-w-3xl">
           <ConjTable word={II} levels={false} />
-        </Card>
+        </div>
 
-        <Card className="mt-2.5">
-          <ul className="grid list-disc gap-2 pl-5">
-            {ref.adjectives.notes.map((note) => (
-              <li key={note.en}>
-                <Prose text={note} className="text-sm" />
-              </li>
-            ))}
-          </ul>
-        </Card>
+        <ul className="mt-4 grid list-disc gap-2 pl-5">
+          {ref.adjectives.notes.map((note) => (
+            <li key={note.en}>
+              <Prose text={note} />
+            </li>
+          ))}
+        </ul>
       </Section>
 
-      <Link to="/conjugation/drill" className={btn('primary', 'mt-6 w-full')}>
-        {t('conj.drill')}
-      </Link>
+      <div className="actions">
+        <Link to="/conjugation/drill" className={btn('secondary')}>
+          {t('conj.drill')}
+        </Link>
+      </div>
     </article>
   )
 }

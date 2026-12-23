@@ -250,7 +250,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
         {missed.length > 0 && (
           <section className="mt-10">
             <h3 className="mb-3 text-lg font-bold">{t('practice.summary.missed')}</h3>
-            <div className="grid gap-2.5">
+            <div className="item-rows">
               {missed.map((id) => {
                 if (id.includes('#')) return <ConjItemRow key={id} id={id} vocab={vocab} />
                 const v = vocab.get(id)

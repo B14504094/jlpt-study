@@ -65,7 +65,7 @@ export function StrokeOrder({ paths, size = 168, label, showCount = false }: { p
         height={size}
         role="img"
         aria-label={label}
-        className="rounded-sm surface text-ink"
+        className="border border-grid text-ink"
       >
         <path d="M54.5 2v105M2 54.5h105" className="stroke-line" strokeWidth={0.6} strokeDasharray="2 2" fill="none" />
         {paths.map((d, i) => (
@@ -394,10 +394,10 @@ export function KanjiRow({ kanji }: { kanji: Kanji }) {
   return (
     <Link
       to={`/kanji/${kanji.id}`}
-      className="flex items-center gap-3 rounded-sm surface p-3.5 hover:border-act"
+      className="item-row"
       data-testid={`kanji-row-${kanji.id}`}
     >
-      <span lang="ja" className="flex h-14 w-14 shrink-0 items-center justify-center rounded-sm bg-wash text-4xl font-semibold">
+      <span lang="ja" className="kanji-glyph is-small">
         {kanji.char}
       </span>
       <div className="min-w-0 flex-1">
@@ -415,7 +415,7 @@ export function QuizRow({ quiz, to, title }: { quiz: TopicQuiz; to: string; titl
   return (
     <Link
       to={to}
-      className="block rounded-sm surface p-3.5 hover:border-act"
+      className="item-row !block"
     >
       <div className="text-xs font-semibold text-soft">{title}</div>
       {quiz.ask && <Loc text={quiz.ask} block className="mt-1 font-medium" />}

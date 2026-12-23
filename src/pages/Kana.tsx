@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react'
+import { useMemo, useState } from 'react'
 import { Link } from 'react-router'
 import { loadKanaNotes, loadStrokes, useLoad } from '../data/index.ts'
 import { KANA_GROUPS, type KanaGroup, type KanaNotes, type StrokeFile } from '../data/schema.ts'
@@ -12,16 +12,15 @@ import { useResumable } from '../lib/resume.ts'
 import { speak, useJapaneseVoice } from '../lib/speech.ts'
 import type { ChoiceQuestion, Question } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
-import { useDialogFocus } from '../components/dialog.ts'
 import { CheckIcon } from '../components/icons.tsx'
 import { Ja } from '../components/Ja.tsx'
 import { Loc, Term } from '../components/Loc.tsx'
 import { Session } from '../components/Session.tsx'
 import { StrokeOrder } from '../components/study.tsx'
 import { Test, type Answers } from '../components/Test.tsx'
-import { Button, Card, Chip, PageHeader, Result, Segmented, SpeakButton, btn } from '../components/ui.tsx'
+import { Button, Dialog, PageHeader, Part, Result, Segmented, SpeakButton, btn } from '../components/ui.tsx'
 import { AnswerReview } from './Checkpoint.tsx'
-import { Loaded, SectionTitle } from './common.tsx'
+import { Loaded } from './common.tsx'
 import { StepNav } from './StepNav.tsx'
 
 const EMPTY = new Map()
@@ -49,26 +48,22 @@ function KanaBody({ notes, strokes }: { notes: KanaNotes; strokes: StrokeFile })
 
   return (
     <div>
-      <Card>
-        <Loc text={notes.intro} block className="leading-relaxed" />
-        {done && (
-          <p className="mt-2">
-            <Chip className="bg-wash text-act">
-              <CheckIcon /> {t('kana.done')}
-            </Chip>
-          </p>
-        )}
-        <div className="mt-3 grid gap-2 sm:grid-cols-2">
-          <Link to="/kana/drill" className={btn('primary')} data-testid="kana-drill">
-            {t('kana.drill')}
-          </Link>
-          <Link to="/kana/test" className={btn('secondary')} data-testid="kana-test">
-            {t('kana.test')}
-          </Link>
-        </div>
-      </Card>
+      <Loc text={notes.intro} block className="measure" />
+      {done && (
+        <p className="mt-2 flex items-center gap-1.5 text-act">
+          <CheckIcon /> {t('kana.done')}
+        </p>
+      )}
+      <div className="actions !mt-4">
+        <Link to="/kana/drill" className={btn('primary')} data-testid="kana-drill">
+          {t('kana.drill')}
+        </Link>
+        <Link to="/kana/test" className={btn('secondary')} data-testid="kana-test">
+          {t('kana.test')}
+        </Link>
+      </div>
 
-      <div className="sticky top-14 z-10 -mx-4 mt-4 bg-paper/95 px-4 py-2">
+      <div className="sticky top-14 z-10 -mx-4 mt-4 bg-paper px-4 py-2">
         <Segmented<Script>
           label={t('kana.script')}
           value={script}
@@ -83,40 +78,37 @@ function KanaBody({ notes, strokes }: { notes: KanaNotes; strokes: StrokeFile })
       {KANA_TABLES.filter((tb) => !tb.only || tb.only === script).map((table) => {
         const group = notes.groups.find((g) => g.id === table.group)!
         return (
-          <section key={table.group} className="mt-6" data-testid={`kana-group-${table.group}`}>
-            <h2 className="flex flex-wrap items-baseline gap-2 text-lg font-bold">
-              <Term title={group.title} ja={group.ja} />
-            </h2>
-            <Loc text={group.about} block className="mt-1 text-sm leading-relaxed text-ink" />
+          <Part key={table.group} title={<Term title={group.title} ja={group.ja} />} data-testid={`kana-group-${table.group}`}>
+            <Loc text={group.about} block className="measure" />
             {table.symbol ? null : <KanaChart table={table} script={script} onOpen={setOpen} />}
-            <div className="mt-3 flex flex-wrap gap-2">
+            <ul className="mt-3 flex flex-wrap gap-x-6">
               {examplesFor(group.id, group.examples, script).map((ex, i) => (
-                <span key={i} className="inline-flex items-center gap-1 rounded-sm bg-sheet px-3 py-1.5">
+                <li key={i} className="flex min-h-11 items-center gap-2">
                   <Ja text={ex.ja} className="text-lg" />
-                  <Loc text={{ en: ex.en, zhHant: ex.zhHant }} className="text-sm text-soft" />
+                  <Loc text={{ en: ex.en, zhHant: ex.zhHant }} className="text-soft" />
                   <SpeakButton text={ex.ja} />
-                </span>
+                </li>
               ))}
-            </div>
-          </section>
+            </ul>
+          </Part>
         )
       })}
 
-      <SectionTitle>{t('kana.lookAlike')}</SectionTitle>
-      <div className="grid gap-2">
-        {notes.lookAlike.map((l, i) => (
-          <Card key={i} className="flex items-start gap-3">
-            <span lang="ja" className="shrink-0 text-3xl font-semibold tracking-widest">
-              {l.chars.join('')}
-            </span>
-            <Loc text={l.tip} block className="text-sm leading-relaxed" />
-          </Card>
-        ))}
-      </div>
+      <Part title={t('kana.lookAlike')}>
+        <ul className="item-rows lg:grid lg:grid-cols-2 lg:gap-x-12">
+          {notes.lookAlike.map((l, i) => (
+            <li key={i} className="flex items-center gap-4 border-b border-line py-3">
+              <span lang="ja" className="shrink-0 font-kyo text-3xl tracking-widest">
+                {l.chars.join('')}
+              </span>
+              <Loc text={l.tip} block />
+            </li>
+          ))}
+        </ul>
+      </Part>
 
-      <SectionTitle>{t('kana.typing')}</SectionTitle>
-      <Card className="overflow-x-auto p-0">
-        <table className="w-full text-left text-sm">
+      <Part title={t('kana.typing')}>
+        <table className="w-full max-w-3xl text-left">
           <thead className="bg-shade">
             <tr>
               <th className="px-3 py-2">{t('kana.typing.keys')}</th>
@@ -138,7 +130,7 @@ function KanaBody({ notes, strokes }: { notes: KanaNotes; strokes: StrokeFile })
             ))}
           </tbody>
         </table>
-      </Card>
+      </Part>
 
       <StepNav level="N5" step="kana" />
       {open && <KanaDetail kana={open} strokes={strokes} onClose={() => setOpen(null)} />}
@@ -152,7 +144,7 @@ function KanaChart({ table, script, onOpen }: { table: KanaTable; script: Script
   const packed = table.group === 'extended'
   const cols = packed ? 5 : table.columns.length
   const cell = (c: KanaCell | null, key: string) => {
-    if (!c) return <span key={key} />
+    if (!c) return <span key={key} className="kana-cell" />
     const kana = inScript(c, script)
     return (
       <button
@@ -163,9 +155,9 @@ function KanaChart({ table, script, onOpen }: { table: KanaTable; script: Script
           onOpen(kana)
         }}
         data-testid={`kana-${kana}`}
-        className="flex min-h-16 flex-col items-center justify-center rounded-sm surface hover:border-act"
+        className="kana-cell"
       >
-        <span lang="ja" className="text-2xl font-semibold leading-tight">
+        <span lang="ja" className="font-kyo text-3xl leading-tight">
           {kana}
         </span>
         <span className="text-xs text-soft">{c.romaji}</span>
@@ -173,7 +165,7 @@ function KanaChart({ table, script, onOpen }: { table: KanaTable; script: Script
     )
   }
   return (
-    <div className="mt-3 grid gap-1.5" style={{ gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))` }}>
+    <div className="kana-sheet" style={{ gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))` }}>
       {table.rows.flatMap((r, ri) => r.cells.flatMap((c, ci) => (packed && !c ? [] : [cell(c, `${ri}-${ci}`)])))}
     </div>
   )
@@ -184,42 +176,33 @@ function KanaDetail({ kana, strokes, onClose }: { kana: string; strokes: StrokeF
   const cell = KANA_TABLES.flatMap((tb) => tb.rows.flatMap((r) => r.cells)).find(
     (c) => c && (c.kana === kana || inScript(c, 'katakana') === kana),
   )
-  const dialog = useRef<HTMLDivElement>(null)
-  useDialogFocus(dialog, onClose)
   const chars = [...kana].filter((c) => strokes[c])
   return (
-    <div className="fixed inset-0 z-40 flex items-end justify-center bg-black/40 sm:items-center" onClick={onClose} role="presentation">
-      <div
-        ref={dialog}
-        tabIndex={-1}
-        role="dialog"
-        aria-modal="true"
-        aria-label={kana}
-        className="max-h-[90dvh] outline-none w-full max-w-md overflow-y-auto bg-sheet p-5 sm:rounded-sm"
-        onClick={(e) => e.stopPropagation()}
-        data-testid="kana-detail"
-      >
-        <div className="flex items-center gap-3">
-          <span lang="ja" className="text-6xl font-semibold">
+    <Dialog
+      open
+      onClose={onClose}
+      title={kana}
+      heading={
+        <span className="flex items-baseline gap-3">
+          <span lang="ja" className="font-kyo text-4xl font-normal leading-tight">
             {kana}
           </span>
-          <div className="flex-1">
-            <p className="text-2xl font-semibold">{cell?.romaji}</p>
-            {cell?.sameSound && <p className="text-sm text-soft">{t('kana.sameSound', { kana: cell.sameSound })}</p>}
-          </div>
-          <SpeakButton text={kana} size="lg" />
-        </div>
-        <div className="mt-4 flex flex-wrap justify-center gap-3">
-          {chars.map((c) => (
-            <StrokeOrder key={c} paths={strokes[c]} size={chars.length > 1 ? 140 : 180} label={t('stroke.label', { char: c })} showCount />
-          ))}
-        </div>
-        <p className="mt-3 text-center text-xs text-soft">{t('stroke.credit')}</p>
-        <Button variant="secondary" className="mt-4 w-full" onClick={onClose}>
-          {t('common.close')}
-        </Button>
+          <span className="text-xl text-soft">{cell?.romaji}</span>
+        </span>
+      }
+      testid="kana-detail"
+    >
+      <div className="flex items-center gap-4">
+        <div className="flex-1">{cell?.sameSound && <p className="text-soft">{t('kana.sameSound', { kana: cell.sameSound })}</p>}</div>
+        <SpeakButton text={kana} size="lg" />
       </div>
-    </div>
+      <div className="mt-4 flex flex-wrap justify-center gap-3">
+        {chars.map((c) => (
+          <StrokeOrder key={c} paths={strokes[c]} size={chars.length > 1 ? 140 : 180} label={t('stroke.label', { char: c })} showCount />
+        ))}
+      </div>
+      <p className="mt-3 text-center text-xs text-soft">{t('stroke.credit')}</p>
+    </Dialog>
   )
 }
 
@@ -276,7 +259,7 @@ function KanaDrill({ notes, strokes }: { notes: KanaNotes; strokes?: StrokeFile 
   return (
     <div className="grid justify-items-start gap-6">
       <div>
-        <p className="mb-1.5 font-semibold">{t('kana.script')}</p>
+        <p className="field-label">{t('kana.script')}</p>
         <Segmented<ScriptChoice>
           label={t('kana.script')}
           value={scripts}
@@ -289,7 +272,7 @@ function KanaDrill({ notes, strokes }: { notes: KanaNotes; strokes?: StrokeFile 
         />
       </div>
       <div>
-        <p className="mb-1.5 font-semibold">{t('kana.drill.groups')}</p>
+        <p className="field-label">{t('kana.drill.groups')}</p>
         <div className="flex flex-wrap gap-2">
           {choosable.map((g) => {
             const on = groups.includes(g)
@@ -300,9 +283,9 @@ function KanaDrill({ notes, strokes }: { notes: KanaNotes; strokes?: StrokeFile 
                 type="button"
                 aria-pressed={on}
                 onClick={() => setGroups(on ? groups.filter((x) => x !== g) : [...groups, g])}
-                className={`min-h-11 rounded-sm border px-3 py-2 text-sm ${on ? 'border-act bg-wash text-act' : 'border-edge'}`}
+                className="chip"
               >
-                <Term title={title.title} ja={title.ja} sep=" · " />
+                <Term title={title.title} ja={title.ja} sep={t('quiz.sep')} />
               </button>
             )
           })}
@@ -310,7 +293,7 @@ function KanaDrill({ notes, strokes }: { notes: KanaNotes; strokes?: StrokeFile 
         {groups.includes('extended') && scripts === 'hiragana' && <p className="mt-1 text-sm text-ink">{t('kana.drill.extendedNote')}</p>}
       </div>
       <div>
-        <p className="mb-1.5 font-semibold">{t('kana.drill.mode')}</p>
+        <p className="field-label">{t('kana.drill.mode')}</p>
         <Segmented<KanaMode>
           label={t('kana.drill.mode')}
           value={mode}
@@ -321,7 +304,7 @@ function KanaDrill({ notes, strokes }: { notes: KanaNotes; strokes?: StrokeFile 
         {mode === 'listen' && !voice && <p className="mt-1 text-sm text-ink">{t('listen.noVoice')}</p>}
       </div>
       <div>
-        <p className="mb-1.5 font-semibold">{t('kana.drill.size')}</p>
+        <p className="field-label">{t('kana.drill.size')}</p>
         <Segmented label={t('kana.drill.size')} value={size} onChange={setSize} options={SIZES.map((s) => ({ value: s, label: s }))} />
       </div>
       {empty && (

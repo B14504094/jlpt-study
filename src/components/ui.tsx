@@ -352,6 +352,8 @@ export function EmptyState({ children, action, ...rest }: { children: ReactNode;
 interface DialogProps {
   onClose: () => void
   title: string
+  /** What the heading shows, when it is more than the plain title. */
+  heading?: ReactNode
   children: ReactNode
   testid?: string
 }
@@ -359,7 +361,7 @@ interface DialogProps {
 export function Dialog({ open, ...props }: DialogProps & { open: boolean }) {
   return open ? <OpenDialog {...props} /> : null
 }
-function OpenDialog({ onClose, title, children, testid }: DialogProps) {
+function OpenDialog({ onClose, title, heading, children, testid }: DialogProps) {
   const t = useT()
   const ref = useRef<HTMLDialogElement>(null)
   // Remembers where the learner was before the dialog takes the focus, keeps Tab inside, and leads back afterwards.
@@ -382,7 +384,7 @@ function OpenDialog({ onClose, title, children, testid }: DialogProps) {
       className="m-0 mt-auto max-h-[85dvh] w-full max-w-none overflow-y-auto border border-line bg-paper p-4 text-ink outline-none backdrop:bg-black/45 sm:m-auto sm:max-w-2xl sm:p-6"
     >
       <div className="mb-3 flex items-center justify-between gap-3">
-        <h2 className="text-title font-bold">{title}</h2>
+        <h2 className="text-title font-bold">{heading ?? title}</h2>
         <button type="button" onClick={onClose} aria-label={t('common.close')} className="-mr-2 inline-flex h-11 w-11 items-center justify-center text-soft hover:text-ink">
           <CrossIcon />
         </button>

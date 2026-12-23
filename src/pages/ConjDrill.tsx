@@ -20,11 +20,11 @@ import { mulberry32, randomSeed } from '../lib/rng.ts'
 import type { Question } from '../lib/types.ts'
 import { DRILL_SIZES, cleanDrill, useDrill, type DrillSettings } from '../store/drill.ts'
 import { useProgress } from '../store/progress.ts'
-import { FormName, LevelChip } from '../components/conj.tsx'
+import { FormName } from '../components/conj.tsx'
 import { LangText } from '../components/Loc.tsx'
 import { Session } from '../components/Session.tsx'
-import { Button, PageHeader, ProgressBar, Segmented, btn } from '../components/ui.tsx'
-import { Loaded, SectionTitle } from './common.tsx'
+import { Button, PageHeader, Part, ProgressBar, Segmented, btn } from '../components/ui.tsx'
+import { Loaded } from './common.tsx'
 import { StepNav } from './StepNav.tsx'
 
 /**
@@ -55,11 +55,7 @@ function Pick({ on, onClick, children, testid }: { on: boolean; onClick: () => v
       aria-checked={on}
       data-testid={testid}
       onClick={onClick}
-      className={`inline-flex min-h-11 items-center gap-1.5 rounded-sm border-2 px-3 py-1 text-sm font-medium transition-colors ${
-        on
-          ? 'border-act bg-wash text-act'
-          : 'border-line bg-sheet text-soft hover:border-act'
-      }`}
+      className="chip"
     >
       {children}
     </button>
@@ -68,12 +64,12 @@ function Pick({ on, onClick, children, testid }: { on: boolean; onClick: () => v
 
 function Group({ title, action, children }: { title: string; action?: ReactNode; children: ReactNode }) {
   return (
-    <div role="group" aria-label={title} className="mt-4 first:mt-0">
-      <div className="mb-1.5 flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
-        <span className="text-sm font-semibold">{title}</span>
+    <div role="group" aria-label={title} className="mt-6 first:mt-0">
+      <div className="flex flex-wrap items-center justify-between gap-x-4">
+        <span className="field-label">{title}</span>
         {action}
       </div>
-      <div className="flex flex-wrap gap-1.5">{children}</div>
+      <div className="flex flex-wrap gap-2">{children}</div>
     </div>
   )
 }
@@ -119,7 +115,7 @@ function Setup() {
       type="button"
       data-testid={testid}
       onClick={() => set({ verbForms: [...forms] })}
-      className="inline-flex min-h-11 min-w-11 items-center justify-center px-1 text-sm font-semibold text-act hover:underline"
+      className="quiet"
     >
       {t(label)}
     </button>
@@ -139,7 +135,7 @@ function Setup() {
             ) : (
               <span
                 key={level}
-                className="inline-flex min-h-11 items-center rounded-sm border border-dashed border-line px-3 text-sm text-soft"
+                className="chip border-dashed"
                 title={t('common.comingSoon')}
               >
                 {level}
@@ -161,21 +157,29 @@ function Setup() {
             </span>
           }
         >
-          {VERB_FORMS.map((form) => (
-            <Pick
-              key={form}
-              testid={`pick-${form}`}
-              on={settings.verbForms.includes(form)}
-              onClick={() => set({ verbForms: toggled(VERB_FORMS, settings.verbForms, form) })}
-            >
-              <span lang="ja" className="font-ja">
-                {FORM_JA[form]}
-              </span>
-              <LangText lang={lang} className="text-xs text-soft">
-                {t(`conj.form.${form}` as Key)}
-              </LangText>
-              <LevelChip level={VERB_FORM_LEVEL[form]} />
-            </Pick>
+          {(['N5', 'N4'] as const).map((level) => (
+            <div key={level} role="group" aria-label={level} className="mb-2 w-full">
+              <p aria-hidden="true" className="mb-1 text-sm text-soft">
+                {level}
+              </p>
+              <div className="flex flex-wrap gap-2">
+                {VERB_FORMS.filter((form) => VERB_FORM_LEVEL[form] === level).map((form) => (
+                  <Pick
+                    key={form}
+                    testid={`pick-${form}`}
+                    on={settings.verbForms.includes(form)}
+                    onClick={() => set({ verbForms: toggled(VERB_FORMS, settings.verbForms, form) })}
+                  >
+                    <span lang="ja" className="font-ja">
+                      {FORM_JA[form]}
+                    </span>
+                    <LangText lang={lang} className="text-xs text-soft">
+                      {t(`conj.form.${form}` as Key)}
+                    </LangText>
+                  </Pick>
+                ))}
+              </div>
+            </div>
           ))}
         </Group>
 
@@ -212,14 +216,14 @@ function Setup() {
 
         <label className="mt-4 flex min-h-11 items-center gap-3">
           <input type="checkbox" className="h-5 w-5 shrink-0 accent-act" checked={settings.allVerbs} data-testid="all-verbs" onChange={(e) => set({ allVerbs: e.target.checked })} />
-          <span className="text-sm">
+          <span>
             {t('quiz.allVerbs')}
-            <span className="block text-xs text-soft">{t('quiz.allVerbs.about')}</span>
+            <span className="block text-sm text-soft">{t('quiz.allVerbs.about')}</span>
           </span>
         </label>
 
-        <div className="mt-4 flex flex-wrap items-center justify-between gap-2">
-          <span className="text-sm font-semibold">{t('conj.drill.size')}</span>
+        <div className="mt-6">
+          <p className="field-label">{t('conj.drill.size')}</p>
           <Segmented<string>
             label={t('conj.drill.size')}
             value={String(settings.size)}
@@ -242,8 +246,9 @@ function Setup() {
         )}
       </div>
 
-      <SectionTitle>{t('conj.accuracy.title')}</SectionTitle>
-      <Accuracy />
+      <Part title={t('conj.accuracy.title')}>
+        <Accuracy />
+      </Part>
 
       <Link to="/conjugation" className={btn('ghost', 'mt-4 -ml-5')}>
         {t('conj.home.reference')}
@@ -277,7 +282,9 @@ function Accuracy() {
             <div className="mb-1 flex items-baseline justify-between gap-2 text-sm">
               {r.key === GROUP_KEY ? <span className="font-semibold">{t('conj.drill.kind.group')}</span> : <FormName form={r.key as ConjForm} />}
               <span className="shrink-0 tabular-nums text-soft">
-                {t('conj.accuracy.row', { right: r.right, total: r.total })} · {pct}%
+                {t('conj.accuracy.row', { right: r.right, total: r.total })}
+                {t('quiz.sep')}
+                {pct}%
               </span>
             </div>
             <ProgressBar value={r.right} max={r.total} />

@@ -3,7 +3,8 @@ import { Navigate, useLocation, useParams, useSearchParams } from 'react-router'
 import { loadTopic, parseLevelParam, parseTopicParam, topicIndex, topicsAt, useLoad } from '../data/index.ts'
 import type { Level, TopicFile, TopicId } from '../data/schema.ts'
 import { movedSection } from '../data/topicSplits.ts'
-import { useT } from '../i18n/index.ts'
+import { useLang, useT } from '../i18n/index.ts'
+import { readingOf, stripFurigana } from '../lib/furigana.ts'
 import { PASS_SHARE, doneKey } from '../lib/path.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { buildTopicSession, quizRefs } from '../lib/topicDrill.ts'
@@ -38,6 +39,7 @@ export function TopicPage() {
 
 function TopicBody({ file }: { file: TopicFile }) {
   const t = useT()
+  const lang = useLang()
   const info = topicTitle(file.id)
   const [params, setParams] = useSearchParams()
   const levels = file.levels.map((l) => l.level)
@@ -61,7 +63,8 @@ function TopicBody({ file }: { file: TopicFile }) {
     <div data-testid={`topic-${file.id}`}>
       <PageHeader title={<Name text={info.title} />} back="/learn" />
       <p className="-mt-3 mb-1">
-        <Ja text={info.ja} className="text-lg" />
+        {/* The Japanese name; where Chinese writes it the same way (助詞), its reading alone. */}
+        <Ja text={lang === 'zh-Hant' && stripFurigana(info.ja) === info.title.zhHant ? readingOf(info.ja) : info.ja} className="text-lg" />
       </p>
       <Loc text={info.summary} block className="measure mb-5 text-soft" />
       {levels.length > 1 && (

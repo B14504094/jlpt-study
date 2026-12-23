@@ -187,7 +187,7 @@ export function ConjItemRow({ id, vocab }: { id: string; vocab: ReadonlyMap<stri
   return (
     <Link
       to={`/word/${d.item.id}`}
-      className="flex items-center gap-3 rounded-sm surface p-4 hover:border-act"
+      className="item-row"
     >
       <div className="min-w-0 flex-1">
         <div className="flex flex-wrap items-baseline gap-x-1.5 text-xl">
