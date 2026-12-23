@@ -426,8 +426,8 @@ The user chose direction A, manuscript paper, and asked for it in three parts. U
 | Part 1: practice and tests | live | |
 | Part 2: Home, path, lessons, words | live (`8c12c1c`) | `before-part-2` |
 | Practice fixes: a covered right option is named in the panel; spelling labels clear of the squares | live (`88850c9`) | `before-practice-fixes` |
-| Previous / next along the study path | next | `before-step-links` |
-| Part 3.1 quiz builder and results | in work | |
+| Previous / next along the study path | live (`7529bc8`) | `before-step-links` |
+| Part 3.1 quiz builder and results; one column on every page | live | `before-quiz-builder` |
 | 3.2 topic, kana, conjugation, kanji | in work | |
 | 3.3 reading, listening | in work | |
 | 3.4 review, mistakes, search, word lists | in work | |
@@ -439,4 +439,5 @@ The user chose direction A, manuscript paper, and asked for it in three parts. U
 
 - Side columns: the level path on the left and "today" on the right repeated what Home and the path page show, so they go. Only a topic page, the one long page, keeps a sidebar on a computer: its contents, which the `[` key or a button folds away.
 - Quiz builder: a new quiz starts with 20 questions on the last five lessons the learner finished, else on the first five word lessons. All sizes of before (10 to 500, any number, all) stay.
+- Quiz builder: the kinds of lesson, the question types, the order and sharing are folded; each folded line says what is chosen. Lesson lists show the lesson's name, or its first three words.
 - The live smoke suite failed on GitHub after part 2 and after the practice fixes, although both versions work: one test tapped the speaker button, which is not there on a machine without a Japanese voice, and two looked before a page had finished changing. The tests were corrected; nothing was rolled back.

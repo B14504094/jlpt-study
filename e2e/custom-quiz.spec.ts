@@ -43,11 +43,10 @@ test('build a quiz from Learn, take it with the keyboard, skip, see results per 
   await page.evaluate(() => {
     for (const k of ['vocab:N5:7', 'vocab:N5:6', 'kanji:N5:1', 'vocab:N5:9']) document.querySelector<HTMLElement>(`[data-testid="src-${k}"]`)!.click()
   })
-  await expect(page.getByTestId('quiz-summary')).toContainText('Words 6, 7, 9')
-  await expect(page.getByTestId('quiz-summary')).toContainText('Kanji 1')
+  await expect(page.getByTestId('quiz-summary')).toContainText('Vocabulary 6, 7, 9 · Kanji 1')
 
   await pick(page, ['vocab:N5:3', 'topic:N5:particles', 'grammar:N5:1'])
-  await expect(page.getByTestId('quiz-summary')).toContainText('N5 ‧ Words 3 ‧')
+  await expect(page.getByTestId('quiz-summary')).toContainText('N5 · Vocabulary 3 · Grammar 1')
   await choiceOnly(page)
   await page.getByRole('radiogroup', { name: 'Number of questions' }).getByRole('radio', { name: '10', exact: true }).click()
   await expect(page.getByTestId('available')).toContainText('available in your selection')
