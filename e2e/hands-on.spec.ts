@@ -1,4 +1,5 @@
 import { expect, test, type Browser, type Page } from '@playwright/test'
+import { unfold } from './builder.ts'
 import { trace, traceAll } from './handsOn.ts'
 
 // The hands-on kinds, one test each: tracing a kanji (stroke order and direction, mouse and keys), tracing kana in
@@ -194,6 +195,7 @@ test.describe('desktop, dark, Chinese', () => {
   test('Settings: handwriting, kanji building and memory pairs can be switched off', async ({ page }) => {
     await start(page, setup)
     await page.goto('./#/settings')
+    await unfold(page, 'type-switches')
     for (const name of ['手寫', '組合漢字', '翻牌配對']) {
       const sw = page.getByRole('switch', { name, exact: true })
       await expect(sw).toHaveAttribute('aria-checked', 'true')

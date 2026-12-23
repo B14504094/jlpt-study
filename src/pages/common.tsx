@@ -12,7 +12,7 @@ import { quizQuestion, quizRefs } from '../lib/topicDrill.ts'
 import { isLearned, type Card as SrsCard } from '../lib/srs.ts'
 import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
-import { Button, Card, Spinner, btn } from '../components/ui.tsx'
+import { Button, EmptyState, Spinner, btn } from '../components/ui.tsx'
 
 type Loadable<T> = { status: 'loading' } | { status: 'ready'; data: T } | { status: 'error' }
 
@@ -20,12 +20,16 @@ type Loadable<T> = { status: 'loading' } | { status: 'ready'; data: T } | { stat
 export function LoadFailed() {
   const t = useT()
   return (
-    <Card className="text-center" data-testid="load-failed">
-      <p className="py-4 text-soft">{t('common.error')}</p>
-      <Button variant="secondary" onClick={reloadPage}>
-        {t('common.retry')}
-      </Button>
-    </Card>
+    <EmptyState
+      data-testid="load-failed"
+      action={
+        <Button variant="secondary" onClick={reloadPage}>
+          {t('common.retry')}
+        </Button>
+      }
+    >
+      <p>{t('common.error')}</p>
+    </EmptyState>
   )
 }
 
@@ -66,12 +70,15 @@ export function useStart(make: () => Promise<void>): { start: () => void; busy: 
 export function NotFound() {
   const t = useT()
   return (
-    <Card className="text-center">
-      <p className="py-6 text-soft">{t('common.notFound')}</p>
-      <Link to="/" className={btn('secondary')}>
-        {t('common.goHome')}
-      </Link>
-    </Card>
+    <EmptyState
+      action={
+        <Link to="/" className={btn('secondary')}>
+          {t('common.goHome')}
+        </Link>
+      }
+    >
+      <p>{t('common.notFound')}</p>
+    </EmptyState>
   )
 }
 

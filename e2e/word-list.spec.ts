@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
+import { unfold } from './builder.ts'
 
 // The full lists (單字表) of words, kanji and grammar and their print sheet: opening them from the Learn page and a
 // level page, the filters, the sort orders, the hide switches, the print options, and the print stylesheet
@@ -81,6 +82,7 @@ for (const s of SETUPS) {
       })
       await page.goto('./#/list/vocab?level=N5')
       const count = page.getByTestId('list-count')
+      await unfold(page, 'list-filters')
       await expect(page.getByTestId('list-table')).toBeVisible()
 
       // A ✓ only on a learned word; Mistakes lists the other one.
@@ -152,6 +154,7 @@ for (const s of SETUPS) {
         })
         await page.goto(`./#/list/${k.kind}`)
         await expect(rows(page)).toHaveCount(200)
+        await unfold(page, 'list-filters')
         await expect(page.getByTestId('list-pos')).toHaveCount(0)
         const total = async () => Math.max(...(await page.getByTestId('list-count').innerText()).match(/\d+/g)!.map(Number))
         const all = await total()

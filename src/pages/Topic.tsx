@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { Link, Navigate, useLocation, useParams, useSearchParams } from 'react-router'
+import { Navigate, useLocation, useParams, useSearchParams } from 'react-router'
 import { loadTopic, parseLevelParam, parseTopicParam, topicIndex, topicsAt, useLoad } from '../data/index.ts'
 import type { Level, TopicFile, TopicId } from '../data/schema.ts'
 import { movedSection } from '../data/topicSplits.ts'
@@ -18,7 +18,7 @@ import { LessonEnd, around } from '../components/lesson.tsx'
 import { Loc, Name } from '../components/Loc.tsx'
 import { Session } from '../components/Session.tsx'
 import { QuizRow, SectionBody } from '../components/study.tsx'
-import { RailSlot, SideBox, SideSlot } from '../components/Shell.tsx'
+import { SideSlot } from '../components/Shell.tsx'
 import { PageHeader, Segmented } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
 import { StepNav } from './StepNav.tsx'
@@ -76,33 +76,18 @@ function TopicBody({ file }: { file: TopicFile }) {
       )}
       {/* On a computer the contents sit in the sidebar. */}
       <SideSlot>
-        <SideBox title={t('topic.contents')} testid="side-contents">
-          <ol className="grid gap-0.5 text-sm">
+        <nav aria-label={t('topic.contents')} className="side-contents" data-testid="side-contents">
+          <ol>
             {page.sections.map((s, i) => (
               <li key={s.id}>
-                <a href={`#${s.id}`} onClick={(e) => { e.preventDefault(); document.getElementById(s.id)?.scrollIntoView() }} className="block rounded-sm px-1.5 py-1 hover:bg-wash">
+                <a href={`#${s.id}`} onClick={(e) => { e.preventDefault(); document.getElementById(s.id)?.scrollIntoView() }} >
                   {i + 1}. <Name text={s.title} />
                 </a>
               </li>
             ))}
           </ol>
-        </SideBox>
+        </nav>
       </SideSlot>
-      <RailSlot>
-        <SideBox title={t('shell.related')} testid="rail-related">
-          <ul className="grid gap-0.5 text-sm">
-            {topicIndex
-              .filter((x) => x.group === info.group && x.id !== file.id)
-              .map((x) => (
-                <li key={x.id}>
-                  <Link to={`/topic/${x.id}`} className="block rounded-sm px-1.5 py-1 hover:bg-wash">
-                    <Name text={x.title} />
-                  </Link>
-                </li>
-              ))}
-          </ul>
-        </SideBox>
-      </RailSlot>
       <nav aria-label={t('topic.contents')} className="topic-contents lg:hidden">
         <ol className="sm:grid sm:grid-cols-2 sm:gap-x-8">
           {page.sections.map((s, i) => (
@@ -181,7 +166,10 @@ function TopicDrill({ file, level }: { file: TopicFile; level: Level }) {
   )
   return (
     <div>
-      <PageHeader title={<><Name text={info.title} /> · {level}</>} back={back} />
+      <PageHeader title={<><Name text={info.title} />
+            {t('quiz.sep')}
+            {level}
+          </>} back={back} />
       <Session
         key={seed}
         questions={questions}
@@ -196,7 +184,7 @@ function TopicDrill({ file, level }: { file: TopicFile; level: Level }) {
           return r ? <QuizRow quiz={r.quiz} to={`${back}#${r.section.id}`} title={<Name text={r.section.title} />} /> : null
         }}
       />
-      <p className="mt-4 text-center text-sm text-soft">{t('topic.drillPass', { pct: Math.round(PASS_SHARE * 100) })}</p>
+      <p className="mt-6 text-soft">{t('topic.drillPass', { pct: Math.round(PASS_SHARE * 100) })}</p>
     </div>
   )
 }

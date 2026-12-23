@@ -123,11 +123,10 @@ test.describe('phone', () => {
     await expect(page.getByRole('radio', { name: zh['settings.furigana.unlearned'] })).toHaveAttribute('aria-checked', 'true')
   })
 
-  test('a phone has no sidebar, rail or side panel', async ({ page }) => {
+  test('a phone has no sidebar or side panel', async ({ page }) => {
     await start(page)
     await page.goto('./#/topic/particles?level=N5')
     await expect(page.getByTestId('side-contents')).toHaveCount(0)
-    await expect(page.getByTestId('side-path')).toHaveCount(0)
     await page.goto('./#/practice/N5/vocab/1')
     await expect(page.getByTestId('question')).toBeVisible()
     // The keys are for a keyboard: a phone does not list them.
@@ -138,19 +137,15 @@ test.describe('phone', () => {
 test.describe('computer', () => {
   test.use({ viewport: { width: 1280, height: 900 }, isMobile: false, hasTouch: false })
 
-  test('a sidebar with the level path; the topic contents in the sidebar; Home has its levels in one row', { tag: '@live' }, async ({ page }) => {
+  test('the topic contents in the sidebar; Home has its levels in one row', { tag: '@live' }, async ({ page }) => {
     await start(page, { lang: 'en' })
-    await page.goto('./#/level/N5')
-    await expect(page.getByTestId('side-path')).toBeVisible()
     await page.goto('./#/')
     await expect(page.getByTestId('next-step')).toBeVisible()
-    await expect(page.getByTestId('side-path')).toHaveCount(0)
     const n5 = await page.getByTestId('level-N5').boundingBox()
     const n4 = await page.getByTestId('level-N4').boundingBox()
     expect(n4!.y).toBe(n5!.y) // side by side
     await page.goto('./#/topic/particles?level=N5')
     await expect(page.getByTestId('side-contents')).toBeVisible()
-    await expect(page.getByTestId('side-path')).toHaveCount(0)
     // Prose keeps a reading width; the page is wider than that.
     const prose = await page.locator('section .measure').first().boundingBox()
     expect(prose!.width).toBeLessThan(700)

@@ -2,7 +2,8 @@ import { useEffect, useRef, useState, type ComponentProps, type CSSProperties, t
 import { Link } from 'react-router'
 import { useT } from '../i18n/index.ts'
 import { speak, useJapaneseVoice } from '../lib/speech.ts'
-import { ChevronLeft, ChevronRight, CrossIcon, DotsIcon, SpeakerIcon } from './icons.tsx'
+import { useDialogFocus } from './dialog.ts'
+import { CheckIcon, ChevronLeft, ChevronRight, CrossIcon, DotsIcon, SpeakerIcon } from './icons.tsx'
 import { useFocus } from './Shell.tsx'
 
 type Variant = 'primary' | 'secondary' | 'ghost' | 'danger'
@@ -33,6 +34,7 @@ export function Button({
   return <button type="button" {...props} className={btn(variant, className)} />
 }
 
+/** The box of before the redesign, for the pages that are not on manuscript paper yet. */
 export function Card({ children, className = '', 'data-testid': testid }: { children: ReactNode; className?: string; 'data-testid'?: string }) {
   return (
     <div className={`surface p-4 ${className}`} data-testid={testid}>
@@ -176,14 +178,17 @@ export function Segmented<V extends string>({
   options,
   onChange,
   label,
+  even = false,
 }: {
   value: V
   options: { value: V; label: string; lang?: string }[]
   onChange: (v: V) => void
   label: string
+  /** Eight choices do not fit beside each other on a phone: two rows of four there, not a full row and a stray one. */
+  even?: boolean
 }) {
   return (
-    <div role="radiogroup" aria-label={label} className="inline-flex flex-wrap border border-edge bg-sheet">
+    <div role="radiogroup" aria-label={label} className={`${even ? 'grid w-full grid-cols-4 sm:inline-flex sm:w-auto' : 'inline-flex flex-wrap'} border border-edge bg-sheet`}>
       {options.map((o) => (
         <button
           key={o.value}
@@ -192,7 +197,7 @@ export function Segmented<V extends string>({
           aria-checked={o.value === value}
           lang={o.lang}
           onClick={() => onChange(o.value)}
-          className={`min-h-11 min-w-11 whitespace-nowrap px-3 ${
+          className={`min-h-11 min-w-11 ${even ? 'px-1 leading-tight sm:whitespace-nowrap sm:px-3' : 'whitespace-nowrap px-3'} ${
             o.value === value ? 'bg-act font-semibold text-on-act' : 'text-soft hover:bg-wash hover:text-ink'
           }`}
         >
@@ -244,14 +249,54 @@ export function Menu({ label, describedBy, testid, children }: { label: string; 
   )
 }
 
-/** A row of a list that opens a page: its text, then what is known about it (progress, a badge). */
-export function ListRow({ to, children, right, className = '', ...rest }: { to: string; children: ReactNode; right?: ReactNode; className?: string; 'data-testid'?: string }) {
+/** A row of a list that opens a page: its text, a quiet line under it, then what is known about it (progress, a badge). */
+export function ListRow({ to, children, sub, right, className = '', ...rest }: { to: string; children: ReactNode; sub?: ReactNode; right?: ReactNode; className?: string; 'data-testid'?: string }) {
   return (
     <Link to={to} className={`flex min-h-14 items-center gap-3 border-b border-line py-3 hover:bg-wash ${className}`} {...rest}>
-      <span className="min-w-0 flex-1">{children}</span>
+      <span className="min-w-0 flex-1">
+        {children}
+        {sub && <span className="block text-xs text-soft">{sub}</span>}
+      </span>
       {right}
       <ChevronRight className="shrink-0 text-soft" />
     </Link>
+  )
+}
+
+/** A part of a page: its title over a line of its own. */
+export function Part({ title, about, children, className = '', ...rest }: { title: ReactNode; about?: ReactNode; children?: ReactNode; className?: string; id?: string; 'data-testid'?: string }) {
+  return (
+    <section className={`page-part ${className}`} {...rest}>
+      <h2>{title}</h2>
+      {about && <p className="measure mb-3 text-soft">{about}</p>}
+      {children}
+    </section>
+  )
+}
+
+/** A finished step or lesson, in the margin of its row. */
+export function DoneMark() {
+  const t = useT()
+  return (
+    <span className="shrink-0 text-act">
+      <CheckIcon />
+      <span className="sr-only">{t('common.done')}</span>
+    </span>
+  )
+}
+
+/** One row that opens: what is in it, and what is chosen there. */
+export function Fold({ title, note, open, testid, children }: { title: ReactNode; note?: ReactNode; open?: boolean; testid?: string; children: ReactNode }) {
+  // `open` is how it starts; after that it is the learner's.
+  const [shown, setShown] = useState(!!open)
+  return (
+    <details className="fold" open={shown} onToggle={(e) => setShown(e.currentTarget.open)} data-testid={testid}>
+      <summary>
+        <span className="fold-title">{title}</span>
+        {note && <span className="fold-note">{note}</span>}
+      </summary>
+      <div className="fold-body">{children}</div>
+    </details>
   )
 }
 
@@ -304,28 +349,40 @@ export function EmptyState({ children, action, ...rest }: { children: ReactNode;
   )
 }
 
+interface DialogProps {
+  onClose: () => void
+  title: string
+  children: ReactNode
+  testid?: string
+}
 /** A dialog over the page (the browser's own: focus stays inside, Esc closes it). */
-export function Dialog({ open, onClose, title, children, testid }: { open: boolean; onClose: () => void; title: string; children: ReactNode; testid?: string }) {
+export function Dialog({ open, ...props }: DialogProps & { open: boolean }) {
+  return open ? <OpenDialog {...props} /> : null
+}
+function OpenDialog({ onClose, title, children, testid }: DialogProps) {
   const t = useT()
   const ref = useRef<HTMLDialogElement>(null)
+  // Remembers where the learner was before the dialog takes the focus, keeps Tab inside, and leads back afterwards.
+  useDialogFocus(ref)
   useEffect(() => {
     const d = ref.current
     if (!d) return
-    if (open && !d.open) d.showModal()
-    if (!open && d.open) d.close()
-  }, [open])
-  if (!open) return null
+    if (!d.open) d.showModal()
+    // The dialog itself, so that its name is read out first.
+    d.focus()
+  }, [])
   return (
     <dialog
       ref={ref}
+      tabIndex={-1}
       aria-label={title}
       data-testid={testid}
       onClose={onClose}
       onClick={(e) => e.target === e.currentTarget && onClose()}
-      className="m-0 mt-auto max-h-[85dvh] w-full max-w-none overflow-y-auto border border-line bg-paper p-4 text-ink backdrop:bg-black/45 sm:m-auto sm:max-w-2xl sm:p-6"
+      className="m-0 mt-auto max-h-[85dvh] w-full max-w-none overflow-y-auto border border-line bg-paper p-4 text-ink outline-none backdrop:bg-black/45 sm:m-auto sm:max-w-2xl sm:p-6"
     >
       <div className="mb-3 flex items-center justify-between gap-3">
-        <h2 className="text-lg font-bold">{title}</h2>
+        <h2 className="text-title font-bold">{title}</h2>
         <button type="button" onClick={onClose} aria-label={t('common.close')} className="-mr-2 inline-flex h-11 w-11 items-center justify-center text-soft hover:text-ink">
           <CrossIcon />
         </button>

@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
+import { unfold } from './builder.ts'
 
 // The mixed question types, one test each: dictation, sentence building, error spotting, typed cloze, odd one out,
 // best reply, sentence transformation, numbers by ear, minimal pairs and closest meaning. Each runs from a quiz
@@ -284,6 +285,7 @@ test.describe('desktop, dark, Chinese', () => {
   test('Settings: a kind switched off never comes up in practice', async ({ page }) => {
     await start(page, { lang: 'en', theme: 'dark' })
     await page.goto('./#/settings')
+    await unfold(page, 'type-switches')
     for (const name of ['Sentence building', 'Find the mistake', 'Type the blank', 'Rewrite the sentence', 'Dictation']) {
       const sw = page.getByRole('switch', { name, exact: true })
       await expect(sw).toHaveAttribute('aria-checked', 'true')

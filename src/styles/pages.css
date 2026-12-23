@@ -79,8 +79,10 @@
     min-height: 3rem;
     padding-block: 0.5rem;
   }
-  .home-list li a:hover {
-    background: var(--color-wash);
+  @media (hover: hover) {
+    .home-list li a:hover {
+      background: var(--color-wash);
+    }
   }
   .near-mark,
   .near-count {
@@ -130,10 +132,15 @@
   .home-levels a + a {
     border-left: 1px solid var(--color-line);
   }
-  .home-levels a:hover,
   .home-levels a[aria-current] {
     background: var(--color-wash);
     color: var(--color-act);
+  }
+  @media (hover: hover) {
+    .home-levels a:hover {
+      background: var(--color-wash);
+      color: var(--color-act);
+    }
   }
   .home-levels svg {
     width: 0.875rem;
@@ -191,8 +198,10 @@
     line-height: 1.4;
     text-align: left;
   }
-  .stage-head:hover {
-    color: var(--color-act);
+  @media (hover: hover) {
+    .stage-head:hover {
+      color: var(--color-act);
+    }
   }
   .stage-mark {
     position: absolute;
@@ -254,8 +263,10 @@
     min-height: 3rem;
     padding-block: 0.5rem;
   }
-  .step-link:hover {
-    background: var(--color-wash);
+  @media (hover: hover) {
+    .step-link:hover {
+      background: var(--color-wash);
+    }
   }
   .step-name {
     flex: 1;
@@ -319,10 +330,15 @@
     place-items: center;
     color: var(--color-soft);
   }
-  .menu-button:hover,
   .menu-button[aria-expanded='true'] {
     background: var(--color-wash);
     color: var(--color-act);
+  }
+  @media (hover: hover) {
+    .menu-button:hover {
+      background: var(--color-wash);
+      color: var(--color-act);
+    }
   }
   .menu-list {
     position: absolute;
@@ -341,8 +357,10 @@
     text-align: left;
     white-space: nowrap;
   }
-  .menu-list > button:hover {
-    background: var(--color-wash);
+  @media (hover: hover) {
+    .menu-list > button:hover {
+      background: var(--color-wash);
+    }
   }
 
   /* ---------- lessons: entries between lines, one main action at the end, the lessons around it ---------- */
@@ -472,9 +490,11 @@
     font-weight: 600;
     line-height: 1.4;
   }
-  .lesson-nav a:hover span {
-    text-decoration: underline;
-    text-underline-offset: 0.2em;
+  @media (hover: hover) {
+    .lesson-nav a:hover span {
+      text-decoration: underline;
+      text-underline-offset: 0.2em;
+    }
   }
   .lesson-nav small {
     color: var(--color-soft);
@@ -515,8 +535,10 @@
     min-height: 2.75rem;
     padding-block: 0.5rem;
   }
-  .line-row > a:hover {
-    background: var(--color-wash);
+  @media (hover: hover) {
+    .line-row > a:hover {
+      background: var(--color-wash);
+    }
   }
   .kanji-rows > li {
     border-top: 1px solid var(--color-frame);
@@ -528,8 +550,10 @@
     height: 100%;
     padding-block: 1rem;
   }
-  .kanji-row:hover {
-    background: var(--color-wash);
+  @media (hover: hover) {
+    .kanji-row:hover {
+      background: var(--color-wash);
+    }
   }
   .kanji-glyph {
     display: grid;
@@ -649,6 +673,416 @@
     .path-top,
     .path-more {
       grid-column: 1 / -1;
+    }
+  }
+
+  /* ---------- the first visit: one question on a page of its own ---------- */
+  .first {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    display: grid;
+    align-items: center;
+    overflow-y: auto;
+    background: var(--color-paper);
+    padding: 2rem 1rem;
+    outline: none;
+  }
+  .first > div {
+    width: 100%;
+    max-width: 32rem;
+    margin-inline: auto;
+  }
+  .first-word {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 0.5rem 1rem;
+  }
+  .first-word .sheet {
+    --c: 4rem;
+  }
+  .first-choice {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+    min-height: 5rem;
+    border-top: 1px solid var(--color-line);
+    padding-block: 0.75rem;
+    text-align: left;
+  }
+  @media (hover: hover) {
+    .first-choice:hover {
+      background: var(--color-wash);
+    }
+  }
+
+  /* ---------- Learn: a line for each level ---------- */
+  .level-lines {
+    border-top: 1px solid var(--color-line);
+  }
+  .level-lines > li {
+    display: grid;
+    grid-template-columns: 3rem minmax(0, 1fr);
+    border-bottom: 1px solid var(--color-line);
+    padding-block: 0.25rem;
+  }
+  .level-lines b {
+    font-size: 1.125rem;
+    line-height: 2.75rem;
+  }
+  .level-lines nav {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 1.25rem;
+  }
+  .level-lines a {
+    display: inline-flex;
+    align-items: center;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    color: var(--color-act);
+  }
+  @media (hover: hover) {
+    .level-lines a:hover {
+      text-decoration: underline;
+      text-underline-offset: 0.2em;
+    }
+  }
+
+  /* ---------- things to go over: missed words, mistakes, search results ---------- */
+  .item-rows {
+    border-top: 1px solid var(--color-line);
+  }
+  .item-row {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    border-bottom: 1px solid var(--color-line);
+    padding-block: 0.75rem;
+  }
+  @media (hover: hover) {
+    .item-row:hover {
+      background: var(--color-wash);
+    }
+  }
+  .item-card {
+    border-bottom: 1px solid var(--color-line);
+    padding-block: 1rem;
+    scroll-margin-top: 5rem;
+  }
+  .kanji-glyph.is-small {
+    flex: none;
+    width: 3.5rem;
+    height: 3.5rem;
+    font-size: 2.5rem;
+  }
+  .mistake {
+    border-bottom: 1px solid var(--color-line);
+  }
+  .mistake > .item-row,
+  .mistake > .item-card {
+    border-bottom: 0;
+    padding-bottom: 0;
+  }
+  .mistake > p {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: var(--color-soft);
+    font-size: 0.875rem;
+  }
+  .mistake > p > button {
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+  @media (hover: hover) {
+    .mistake > p > button:hover {
+      color: var(--color-ink);
+    }
+  }
+
+  /* ---------- the kana tables: one sheet, a square a kana ---------- */
+  .kana-sheet {
+    display: grid;
+    max-width: 34rem;
+    margin-top: 0.75rem;
+    border: solid var(--color-frame);
+    border-width: 1px 0 0 1px;
+    background: var(--color-sheet);
+  }
+  .kana-cell {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 4rem;
+    border: solid var(--color-grid);
+    border-width: 0 1px 1px 0;
+  }
+  .kana-cell > :last-child {
+    color: var(--color-soft);
+    font-size: 0.875rem;
+    line-height: 1.3;
+  }
+  @media (hover: hover) {
+    button.kana-cell:hover {
+      background: var(--color-wash);
+    }
+  }
+  .side-contents a {
+    display: block;
+    border-bottom: 1px solid var(--color-line);
+    padding-block: 0.625rem;
+    color: var(--color-act);
+    line-height: 1.45;
+  }
+  @media (hover: hover) {
+    .side-contents a:hover {
+      background: var(--color-wash);
+    }
+  }
+
+  /* The rule of a form for each group: under each other on a phone, side by side on a computer. */
+  .form-rules {
+    margin-top: 0.75rem;
+  }
+  .form-rules > div + div {
+    margin-top: 1rem;
+  }
+  @media (min-width: 64rem) {
+    .form-rules {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      column-gap: 2.5rem;
+    }
+    .form-rules.is-two {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 3rem;
+    }
+    .form-rules > div + div {
+      margin-top: 0;
+    }
+  }
+
+  /* ---------- rows that open a page; in two columns where there is room ---------- */
+  @media (min-width: 64rem) {
+    .rows {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 3rem;
+    }
+    .rows > li {
+      display: grid;
+    }
+  }
+
+  /* ---------- a row that opens, and lists to tick (the quiz builder, settings) ---------- */
+  .fold {
+    border-top: 1px solid var(--color-line);
+  }
+  .fold > summary {
+    display: flex;
+    align-items: baseline;
+    gap: 0.75rem;
+    min-height: 3rem;
+    padding-block: 0.625rem;
+    cursor: pointer;
+    list-style: none;
+  }
+  .fold > summary::-webkit-details-marker {
+    display: none;
+  }
+  /* The mark at the end: a corner that turns when the row is open. */
+  .fold > summary::after {
+    flex: none;
+    align-self: center;
+    width: 0.5rem;
+    height: 0.5rem;
+    margin-inline: 0.25rem;
+    border: solid var(--color-soft);
+    border-width: 0 1.5px 1.5px 0;
+    content: '';
+    transform: translateY(-0.125rem) rotate(45deg);
+  }
+  .fold[open] > summary::after {
+    transform: translateY(0.125rem) rotate(225deg);
+  }
+  @media (hover: hover) {
+    .fold > summary:hover {
+      background: var(--color-wash);
+    }
+  }
+  /* A long title wraps beside its note; a long note is cut short. */
+  .fold-title {
+    min-width: 0;
+    font-weight: 600;
+  }
+  .fold-note {
+    flex: 1 1 0;
+    min-width: 6.5rem;
+    overflow: hidden;
+    color: var(--color-soft);
+    text-align: right;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .fold-title:last-child {
+    flex: 1;
+  }
+  .fold-body {
+    padding-block: 0.25rem 1.25rem;
+  }
+  .pick {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    min-height: 2.75rem;
+    padding-block: 0.5rem;
+    cursor: pointer;
+  }
+  @media (hover: hover) {
+    .pick:hover {
+      background: var(--color-wash);
+    }
+  }
+  .pick input {
+    flex: none;
+    width: 1.25rem;
+    height: 1.25rem;
+    margin-top: 0.2rem;
+    accent-color: var(--color-act);
+  }
+  .pick-n {
+    flex: none;
+    min-width: 1.5rem;
+    color: var(--color-soft);
+    font-variant-numeric: tabular-nums;
+  }
+  .pick-name {
+    flex: 1;
+    min-width: 0;
+  }
+  .pick-name small {
+    display: block;
+    color: var(--color-soft);
+    font-size: 0.875rem;
+  }
+  .pick-note {
+    flex: none;
+    color: var(--color-soft);
+    font-size: 0.875rem;
+  }
+  .picks-quick {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 1.25rem;
+  }
+  .field-label {
+    margin-bottom: 0.5rem;
+    color: var(--color-soft);
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+  .saved-row {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding-block: 0.75rem;
+  }
+  .saved-row + .saved-row {
+    border-top: 1px solid var(--color-line);
+  }
+  .saved-row > :first-child {
+    flex: 1;
+    min-width: 0;
+  }
+  .saved-row b,
+  .saved-row small {
+    display: block;
+  }
+  .saved-row b {
+    font-weight: 600;
+  }
+  .saved-row small {
+    color: var(--color-soft);
+    font-size: 0.875rem;
+  }
+
+  /* A setting: what it is, and its control beside it (below it where there is no room). */
+  .set-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 1.5rem;
+    border-bottom: 1px solid var(--color-line);
+    padding-block: 0.75rem;
+  }
+  .page-part > .set-row:last-child,
+  .set-row:only-child {
+    border-bottom: 0;
+  }
+
+  /* What will be asked and the button that starts it: at the bottom of the screen, above the phone's menu. */
+  .start-bar {
+    position: sticky;
+    bottom: calc(3.5rem + env(safe-area-inset-bottom));
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 2rem -1rem 0;
+    border-top: 1px solid var(--color-edge);
+    background: var(--color-paper);
+    padding: 0.75rem 1rem;
+  }
+  .start-bar > p {
+    flex: 1;
+    min-width: 0;
+    line-height: 1.45;
+  }
+  .start-bar > button {
+    flex: none;
+  }
+  .start-count {
+    display: block;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .start-sep {
+    display: none;
+  }
+
+  @media (min-width: 40rem) {
+    .picks {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 2rem;
+    }
+    .start-bar {
+      bottom: 0;
+      margin-inline: 0;
+      padding-inline: 0;
+    }
+    .start-bar > button {
+      min-width: 13rem;
+    }
+    .start-count {
+      display: inline;
+    }
+    .start-sep {
+      display: inline;
+      font-weight: 400;
+      white-space: pre;
+    }
+  }
+  @media (min-width: 64rem) {
+    .picks {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
     }
   }
 }

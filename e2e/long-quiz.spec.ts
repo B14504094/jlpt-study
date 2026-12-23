@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
+import { expectCount, pick, unfold } from './builder.ts'
 
 // Custom quizzes of any size: 500, a number typed by hand, or all; saved after every answer and picked up
 // from Home; a clock for each question or for the whole test; long results shown a page at a time; and a link that
@@ -50,20 +51,20 @@ test('the size can be 500, all, or any number up to what the sources have', asyn
   const sizes = page.getByRole('radiogroup', { name: 'Number of questions' })
   expect(await sizes.getByRole('radio').allInnerTexts()).toEqual(['10', '20', '50', '100', '200', '500', 'Custom', 'Go through all'])
   await sizes.getByRole('radio', { name: '500' }).click()
-  await expect(page.getByTestId('quiz-start')).toHaveText('Start: 500 questions')
+  await expectCount(page, '500 questions')
   await sizes.getByRole('radio', { name: 'Go through all' }).click()
-  await expect(page.getByTestId('quiz-start')).toHaveText(`Start: ${all.toLocaleString('en-US')} questions`)
+  await expectCount(page, `${all.toLocaleString('en-US')} questions`)
   await sizes.getByRole('radio', { name: 'Custom' }).click()
   const box = page.getByTestId('count-input')
   await box.fill('1234')
-  await expect(page.getByTestId('quiz-start')).toHaveText('Start: 1,234 questions')
+  await expectCount(page, '1,234 questions')
   // No more than there are; and the box can be emptied while typing.
   await box.fill('99999')
   await expect(box).toHaveValue(String(all))
   await box.fill('')
   await expect(box).toHaveValue('')
   await box.pressSequentially('75')
-  await expect(page.getByTestId('quiz-start')).toHaveText('Start: 75 questions')
+  await expectCount(page, '75 questions')
 })
 
 test('a quiz of 1,000 questions starts within a second', async ({ page }) => {
@@ -72,7 +73,7 @@ test('a quiz of 1,000 questions starts within a second', async ({ page }) => {
   await chooseLevels(page, ['N5', 'N4'])
   await page.getByRole('radiogroup', { name: 'Number of questions' }).getByRole('radio', { name: 'Custom' }).click()
   await page.getByTestId('count-input').fill('1000')
-  await expect(page.getByTestId('quiz-start')).toHaveText('Start: 1,000 questions')
+  await expectCount(page, '1,000 questions')
   // Timed in the page, from the click to the first question on the screen.
   const timeTo = (click: string) =>
     page.evaluate(
@@ -234,7 +235,8 @@ test('New questions are made the new way and for the learner, also from an old l
 /** Only the exam's question types of the first N5 grammar lesson: a short quiz that has all of something. */
 async function smallPool(page: Page): Promise<number> {
   await page.goto('./#/quiz?level=N5')
-  await page.getByTestId('src-grammar:N5:1').click()
+  await pick(page, ['grammar:N5:1'])
+  await unfold(page, 'quiz-types')
   for (const box of await page.getByTestId('types-other').getByRole('checkbox').all()) await box.uncheck()
   return availableNow(page)
 }
@@ -247,9 +249,9 @@ test('Go through all: every question exactly once, then the results come by them
   await expect(page.getByTestId('endless')).toHaveCount(0)
   await chooseAll(page)
   await page.getByRole('radiogroup', { name: 'Mode' }).getByRole('radio', { name: 'Test' }).click()
-  await expect(page.getByTestId('quiz-start')).toHaveText(`Start: ${all} questions`)
+  await expectCount(page, `${all} questions`)
   await page.getByRole('radiogroup', { name: 'Mode' }).getByRole('radio', { name: 'Practice' }).click()
-  await expect(page.getByTestId('quiz-start')).toHaveText(`Start: ${all} questions`)
+  await expectCount(page, `${all} questions`)
   await page.getByTestId('quiz-start').click()
 
   const progress = page.getByTestId('quiz-progress')
@@ -408,6 +410,7 @@ test('a link to 1,000 questions gives a friend with the other reader profile the
   await page.getByRole('radiogroup', { name: 'Number of questions' }).getByRole('radio', { name: 'Custom' }).click()
   await page.getByTestId('count-input').fill('1000')
   await page.getByRole('radiogroup', { name: 'Mode' }).getByRole('radio', { name: 'Test' }).click()
+  await unfold(page, 'quiz-keep')
   await page.getByTestId('quiz-share').click()
   const url = await page.getByTestId('share-link').inputValue()
   // Short enough to send, although it names every lesson of two levels.

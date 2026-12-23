@@ -414,3 +414,29 @@ Request: no questions that a reader of Chinese can answer without any Japanese; 
 - **Judged** by two judges, with controls: 2,120 readings, 1,516 spellings, 106 odd-one-out words, 151 false friends and 68 new questions.
 - **Questions per level** (N5 / N4 / N3 / N2 / N1): readers of Chinese 1,700 / 5,678 / 8,825 / 20,162 / 29,062 → 1,423 / 1,706 / 3,375 / 2,981 / 4,373; everybody else 1,700 / 5,678 / 8,825 / 20,163 / 29,548 → 1,423 / 1,706 / 3,375 / 2,982 / 4,859.
 - **Tests:** `tests/reader-rules.test.ts` and `e2e/reader-questions.spec.ts`.
+
+## Redesign: 原稿用紙 (started 2026-12-23)
+
+The user chose direction A, manuscript paper, and asked for it in three parts. UI only: question logic, content, addresses, saved progress and the number of questions per level stay the same. Colours, type and spacing are tokens in `src/styles/tokens.css`; shared parts are in `src/components/ui.tsx` and `src/styles/`.
+
+**How it is released.** Branch `redesign-genkoyoshi` (main folder) holds the newest work. Each piece is copied onto main in the worktree `.judge/live-wt`, checked there (`.judge/check.sh`: types, validate, coverage, unit tests, question counts, build, the whole browser suite with axe), the live commit is tagged, and main is pushed (fast-forward only), which deploys. The workflow then runs the live smoke suite; that run counts as the live check of a piece, so the site is not loaded twice (GitHub Pages answers 429 when it is). To go back: a commit that restores the tag's files, never a force-push.
+
+| Piece | State | Tag of the version before it |
+| --- | --- | --- |
+| Part 1: practice and tests | live | |
+| Part 2: Home, path, lessons, words | live (`8c12c1c`) | `before-part-2` |
+| Practice fixes: a covered right option is named in the panel; spelling labels clear of the squares | live (`88850c9`) | `before-practice-fixes` |
+| Previous / next along the study path | next | `before-step-links` |
+| Part 3.1 quiz builder and results | in work | |
+| 3.2 topic, kana, conjugation, kanji | in work | |
+| 3.3 reading, listening | in work | |
+| 3.4 review, mistakes, search, word lists | in work | |
+| 3.5 checkpoint and mock exam | in work | |
+| 3.6 settings, about, first visit | in work | |
+| 3.7 empty, loading, error, offline and finished states | in work | |
+
+**Decisions made while the user was asleep (2026-12-24)**
+
+- Side columns: the level path on the left and "today" on the right repeated what Home and the path page show, so they go. Only a topic page, the one long page, keeps a sidebar on a computer: its contents, which the `[` key or a button folds away.
+- Quiz builder: a new quiz starts with 20 questions on the last five lessons the learner finished, else on the first five word lessons. All sizes of before (10 to 500, any number, all) stay.
+- The live smoke suite failed on GitHub after part 2 and after the practice fixes, although both versions work: one test tapped the speaker button, which is not there on a machine without a Japanese voice, and two looked before a page had finished changing. The tests were corrected; nothing was rolled back.

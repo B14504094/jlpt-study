@@ -9,13 +9,13 @@ import { dayKey, dayNumber, dueIds } from '../lib/srs.ts'
 import { pickProgress, useProgress } from '../store/progress.ts'
 import { useStorageStatus } from '../store/safeStorage.ts'
 import { pickSettings, useSettings } from '../store/settings.ts'
-import { toggleRail, toggleSide, useLayout } from '../store/layout.ts'
+import { levelInAddress } from '../lib/pageLevel.ts'
+import { toggleSide, useLayout } from '../store/layout.ts'
 import { BookIcon, HomeIcon, InfoIcon, MistakeIcon, ReviewIcon, SearchIcon, SettingsIcon } from './icons.tsx'
 import { ErrorBoundary } from './ErrorBoundary.tsx'
 import { KnownKanjiSync } from './knownKanji.ts'
 import { LanguagePicker } from './LanguagePicker.tsx'
-import { DESKTOP, ShellSlots, SideColumn, WIDE, useBracketKey, useFocus, useMinWidth, useShell, useSlotElement } from './Shell.tsx'
-import { DayRail, levelInAddress, PathSidebar } from './ShellDefaults.tsx'
+import { DESKTOP, SideColumn, SideSlots, useBracketKey, useFocus, useMinWidth, useSlotElement } from './Shell.tsx'
 
 function useApplyTheme() {
   const theme = useSettings((s) => s.theme)
@@ -32,13 +32,13 @@ function useApplyTheme() {
   }, [theme])
 }
 
-/** Width of the header and the page: the phone column, wider on a tablet, room for the sidebar and rail on a computer. */
+/** Width of the header, and of a page with its contents beside it. */
 const WIDTH = 'max-w-3xl md:max-w-4xl lg:max-w-[80rem] wide:max-w-[96rem]'
 
-/** Home, the path, lessons and word pages stand alone on every screen: one column of at most 60rem, no sidebar and no rail. */
-const PLAIN = /^\/$|^\/(path|grammar|kanji|word)\/|^\/level\/[^/]+\/(vocab|grammar|kanji|conjugation)\//
+/** Every page is one column of at most 62rem; only a topic, the one long page, has its contents beside it on a computer. */
+const HAS_SIDE = /^\/topic\/[^/]+$/
 
-/** Width of a collapsed sidebar or rail: one button. */
+/** Width of the collapsed sidebar: one button. */
 const STRIP = '2.25rem'
 
 interface NavItem {
@@ -60,17 +60,13 @@ export function Layout() {
   const location = useLocation()
   const updateAvailable = useUpdateAvailable()
   const storageFailing = useStorageStatus((s) => s.failing)
-  // Practice and tests: no navigation, sidebar or rail (Shell.tsx).
+  // Practice and tests: no navigation (Shell.tsx).
   const focus = useFocus()
-  const ownSide = useShell((s) => s.side > 0)
-  const ownRail = useShell((s) => s.rail > 0)
   const desktop = useMinWidth(DESKTOP)
-  const wide = useMinWidth(WIDE)
   const [side, setSide] = useSlotElement()
-  const [rail, setRail] = useSlotElement()
-  const { sideCollapsed, railCollapsed } = useLayout()
-  const plain = PLAIN.test(location.pathname)
-  useBracketKey(desktop && !focus && !plain && chosen !== null, toggleSide)
+  const { sideCollapsed } = useLayout()
+  const hasSide = !focus && HAS_SIDE.test(location.pathname)
+  useBracketKey(desktop && hasSide && chosen !== null, toggleSide)
 
   useEffect(() => {
     document.documentElement.lang = lang
@@ -212,26 +208,17 @@ export function Layout() {
         </div>
       )}
 
-      {/*
-        Phone: one column. Tablet (768 px): a wider column. Computer (1024 px): a sticky sidebar beside the
-        page. Wide (1440 px): a rail on the right as well. A collapsed column is a strip, and the page takes the
-        room. Focus mode: the page alone, centred.
-      */}
+      {/* One column, centred. Focus mode: the question alone. */}
       <div
         className={`mx-auto w-full flex-1 px-4 ${
-          focus
-            ? 'max-w-3xl lg:max-w-[64rem]'
-            : plain
-              ? 'max-w-3xl lg:max-w-[62rem]'
-              : `${WIDTH} lg:grid lg:grid-cols-[var(--side,15rem)_minmax(0,1fr)] lg:gap-8 wide:grid-cols-[var(--side,16rem)_minmax(0,1fr)_var(--rail,18rem)]`
+          hasSide ? `${WIDTH} lg:grid lg:grid-cols-[var(--side,16rem)_minmax(0,62rem)] lg:gap-12` : `max-w-3xl ${focus ? 'lg:max-w-[64rem]' : 'lg:max-w-[62rem]'}`
         }`}
-        style={{ ...(sideCollapsed && { '--side': STRIP }), ...(railCollapsed && { '--rail': STRIP }) } as CSSProperties}
+        style={(sideCollapsed ? { '--side': STRIP } : {}) as CSSProperties}
       >
-        <ShellSlots.Provider value={{ side, rail }}>
-          {!focus && !plain && (
-            <SideColumn side="left" label={t('shell.sections')} collapsed={sideCollapsed} onToggle={toggleSide} inert={chosen === null} className="hidden lg:block">
-              <div ref={setSide} className="grid gap-4 empty:hidden" />
-              {desktop && !ownSide && !sideCollapsed && <PathSidebar />}
+        <SideSlots.Provider value={side}>
+          {hasSide && (
+            <SideColumn label={t('topic.contents')} collapsed={sideCollapsed} onToggle={toggleSide} inert={chosen === null}>
+              <div ref={setSide} />
             </SideColumn>
           )}
           <main inert={chosen === null} className={`min-w-0 ${focus ? '' : 'pt-5 pb-28 sm:pb-10'}`}>
@@ -239,13 +226,7 @@ export function Layout() {
               <Outlet />
             </ErrorBoundary>
           </main>
-          {!focus && !plain && (
-            <SideColumn side="right" label={t('shell.related')} collapsed={railCollapsed} onToggle={toggleRail} inert={chosen === null} className="hidden wide:block">
-              <div ref={setRail} className="grid gap-4 empty:hidden" />
-              {wide && !ownRail && !railCollapsed && <DayRail />}
-            </SideColumn>
-          )}
-        </ShellSlots.Provider>
+        </SideSlots.Provider>
       </div>
 
       <nav

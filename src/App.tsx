@@ -69,7 +69,7 @@ const router = createHashRouter(
       <Route path="conjugation/drill/run" lazy={page(() => import('./pages/ConjDrill.tsx'), 'ConjDrillRunPage')} />
       <Route path="practice/:level/:kind/:lesson" element={<PracticePage />} />
       <Route path="speed/:level/:kind/:lesson" element={<SpeedPage />} />
-      <Route path="quiz" lazy={page(() => import('./pages/Quiz.tsx'), 'QuizBuilderPage')} />
+      <Route path="quiz" lazy={page(() => import('./pages/QuizBuilder.tsx'), 'QuizBuilderPage')} />
       <Route path="quiz/take/:seed" lazy={page(() => import('./pages/Quiz.tsx'), 'QuizRunPage')} />
       <Route path="review" element={<ReviewPage />} />
       <Route path="mistakes" element={<MistakesPage />} />

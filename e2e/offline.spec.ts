@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
+import { unfold } from './builder.ts'
 import en from '../src/i18n/en.json' with { type: 'json' }
 
 // With the service worker on: the first visit saves the app and N5 only; a level is saved when it is first opened;
@@ -73,6 +74,7 @@ test.describe('offline', () => {
     await page.reload()
     for (const kind of ['vocab', 'kanji', 'grammar']) {
       await page.goto(`./#/list/${kind}`)
+      await unfold(page, 'list-filters')
       await page.getByTestId('list-sort').selectOption('reading')
       expect(await levelsShown(), kind).toBe(5)
       await expect(page.getByTestId('list-missing')).toHaveCount(0)

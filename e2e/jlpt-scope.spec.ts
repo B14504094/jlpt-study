@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
+import { expectCount, pick, unfold } from './builder.ts'
 
 // 題型範圍: a custom quiz of only the JLPT's own question types, the same choice in Settings for lesson practice
 // and path reviews, and Test mode taking typed answers and checking them at the end.
@@ -10,16 +11,6 @@ const start = (page: Page, lang: 'en' | 'zh-Hant', extra: Record<string, unknown
     { lang, extra },
   )
 
-async function pick(page: Page, keys: string[]) {
-  for (const key of keys) {
-    const level = key.split(':')[1]
-    await page.getByRole('radiogroup', { name: /Level|級別/ }).getByRole('radio', { name: new RegExp(`^${level}`) }).click()
-    const chip = page.getByTestId(`src-${key}`)
-    await chip.click()
-    await expect(chip).toHaveAttribute('aria-pressed', 'true')
-  }
-}
-
 const JLPT = ['kanjiReading', 'kanjiWriting', 'context', 'synonym', 'grammarFill', 'order', 'reading', 'listening', 'reply']
 
 test('a JLPT-only quiz: the scope ticks the exam types, the test asks only them, the score lists only them', { tag: '@live' }, async ({ page }) => {
@@ -27,6 +18,7 @@ test('a JLPT-only quiz: the scope ticks the exam types, the test asks only them,
   await page.goto('./#/quiz?level=N5')
   await pick(page, ['vocab:N5:30', 'vocab:N5:31', 'grammar:N5:5'])
 
+  await unfold(page, 'quiz-types')
   // Two groups of boxes; choosing 只有 JLPT 題型 ticks exactly the first.
   await expect(page.getByTestId('types-jlpt').getByRole('heading', { name: 'JLPT 題型' })).toBeVisible()
   await expect(page.getByTestId('types-other').getByRole('heading', { name: '其他練習題型' })).toBeVisible()
@@ -68,6 +60,7 @@ test('an early N5 lesson has few exam-format questions: the builder says so and 
   await start(page, 'en')
   await page.goto('./#/quiz?level=N5')
   await pick(page, ['vocab:N5:1'])
+  await unfold(page, 'quiz-types')
   await page.getByRole('radiogroup', { name: 'Question types used' }).getByRole('radio', { name: 'JLPT types only' }).click()
   await page.getByRole('radiogroup', { name: 'Number of questions' }).getByRole('radio', { name: '20', exact: true }).click()
   const short = page.getByTestId('scope-short')
@@ -75,7 +68,7 @@ test('an early N5 lesson has few exam-format questions: the builder says so and 
   await expect(short).toContainText('choose all types')
   const n = Number((await short.innerText()).match(/Only (\d+)/)![1])
   expect(n).toBeLessThan(20)
-  await expect(page.getByTestId('quiz-start')).toHaveText(n ? `Start: ${n} questions` : /./)
+  if (n) await expectCount(page, new RegExp(`\\b${n} questions?`))
   // Widening clears the note.
   await page.getByRole('radiogroup', { name: 'Question types used' }).getByRole('radio', { name: 'All types' }).click()
   await expect(short).toHaveCount(0)
@@ -113,6 +106,7 @@ test('Test mode takes typed answers, keeps them when going back, and checks them
 test('Settings: JLPT types only switches off the other kinds, grouped; all types turns them back on', { tag: '@live' }, async ({ page }) => {
   await start(page, 'en')
   await page.goto('./#/settings')
+  await unfold(page, 'type-switches')
   const scope = page.getByRole('radiogroup', { name: 'Question types used' })
   await expect(scope.getByRole('radio', { name: 'All types' })).toHaveAttribute('aria-checked', 'true')
   await scope.getByRole('radio', { name: 'JLPT types only' }).click()

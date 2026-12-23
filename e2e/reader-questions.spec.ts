@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
+import { pick, unfold } from './builder.ts'
 
 // Questions worth asking a reader of Chinese (src/lib/readerRules.ts), the small pool of verbs, and quizzes from
 // before that still hold questions which are not asked any more.
@@ -15,7 +16,8 @@ const available = async (page: Page) => {
 test('conjugation asks a few verbs of each kind; "all verbs" brings the rest @live', async ({ page }) => {
   await start(page, 'other')
   await page.goto('./#/quiz?level=N4')
-  await page.getByTestId('src-conj:N4:te').click()
+  await pick(page, ['conj:N4:te'])
+  await unfold(page, 'quiz-types')
   const box = page.getByTestId('all-verbs')
   await expect(box).not.toBeChecked()
   const few = await available(page)

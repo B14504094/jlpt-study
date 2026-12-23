@@ -1,5 +1,6 @@
 import { expect, test, type Page } from '@playwright/test'
 import en from '../src/i18n/en.json' with { type: 'json' }
+import { clearSources, pick } from './builder.ts'
 
 // Regression tests for M-076 (content pages waited for whole-level data and 1.5 MB of web fonts:
 // LCP 11-21 s on a phone) and M-062 / M-077 (a refused storage write was silent and stalled the page).
@@ -116,16 +117,17 @@ test('Mistakes and Review load only the levels of their items', { tag: '@live' }
 
 test('the quiz builder loads a lesson’s level, not the easier levels or their kanji words', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang: 'en', unlockAll: true }, version: 1 })))
-  await page.goto('./#/quiz')
-  await expect(page.getByTestId('quiz-scope')).toBeVisible()
+  await page.goto('./#/quiz?level=N5')
+  await expect(page.getByTestId('quiz-start')).toBeEnabled()
+  await clearSources(page)
   await page.waitForLoadState('networkidle')
   for (const [level, key, cap] of [
     ['N1', 'vocab:N1:1', 4_300_000],
     ['N3', 'conj:N3:te', 3_000_000],
   ] as const) {
     const measure = scriptSizes(page)
-    await page.getByRole('radio', { name: level, exact: true }).click()
-    await page.getByTestId(`src-${key}`).click()
+    await pick(page, [key])
+    expect(key).toContain(level)
     await expect(page.getByTestId('quiz-start')).toBeEnabled()
     await page.waitForLoadState('networkidle')
     const { js, list } = await measure()
