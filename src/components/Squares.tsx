@@ -2,7 +2,7 @@
 import { useMemo } from 'react'
 import { BLANK } from '../data/schema.ts'
 import { parseFurigana, segsReading, splitAt, stripFurigana } from '../lib/furigana.ts'
-import { bestCols, isShort, PHONE_COLS, phrases, rowsOf, type Cell, type Part } from '../lib/squares.ts'
+import { bestCols, isShort, PHONE_COLS, phrases, rowsOf, WORD_COLS, type Cell, type Part } from '../lib/squares.ts'
 import type { Mark } from '../lib/types.ts'
 import type { FuriganaMode } from '../store/settings.ts'
 import { useFurigana } from './Ja.tsx'
@@ -114,9 +114,10 @@ export function Squares({ text, mark, blank = 0, fill, cols, max = PHONE_COLS, f
   )
 }
 
-/** A headword. The 〜 of 〜さん or 〜人 stands for another word, so it has no square. */
-export function WordSquares({ text, ...props }: SquaresProps) {
+/** A headword, always in one row. The 〜 of 〜さん or 〜人 stands for another word, so it has no square. */
+export function WordSquares({ text, max = PHONE_COLS, ...rest }: SquaresProps) {
   const [, before, word, after] = /^(〜?)(.*?)(〜?)$/.exec(text)!
+  const props = { ...rest, max: Math.max(max, WORD_COLS) }
   if ((!before && !after) || !word) return <Squares text={text} {...props} />
   const mark = (
     <span lang="ja" className="affix">

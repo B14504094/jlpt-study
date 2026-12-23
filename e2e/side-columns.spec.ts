@@ -2,7 +2,7 @@ import { expect, test, type Page } from '@playwright/test'
 import en from '../src/i18n/en.json' with { type: 'json' }
 
 // The left sidebar and the right rail collapse to a strip with one button; the page takes the room, and the browser
-// remembers it. Home shows streak, reviews and mistakes only once. Names are in one language even with "show both".
+// remembers it. Home, the path, lessons and word pages have no side columns. Names are in one language even with "show both".
 
 const start = (page: Page, settings: object = {}) =>
   page.addInitScript((settings) => {
@@ -71,15 +71,16 @@ test.describe('computer', () => {
     expect(await page.evaluate(() => JSON.parse(localStorage.getItem('jlpt.layout.v1')!).state.sideCollapsed)).toBe(false)
   })
 
-  test('Home shows the streak and the reviews due once', async ({ page }) => {
+  test('Home, the path, lessons and word pages have no side columns; other pages keep them', async ({ page }) => {
     await start(page)
-    await page.goto('./#/')
-    await expect(page.getByTestId('stat-streak')).toBeVisible()
-    await expect(page.getByText(en['home.streak'], { exact: true })).toHaveCount(1)
-    await expect(page.getByText(en['home.due'], { exact: true })).toHaveCount(1)
-    await expect(page.getByTestId('rail-day')).toHaveCount(0)
-    await expect(page.getByTestId('toggle-right')).toHaveCount(0)
-    // Other pages have no stats row and keep the panel.
+    for (const route of ['', 'path/N5', 'level/N5/vocab/1', 'level/N5/grammar/1', 'level/N5/kanji/1', 'level/N5/conjugation/te', 'grammar/n5-g-001', 'word/n5-v-0390', 'kanji/n5-k-020']) {
+      await page.goto(`./#/${route}`)
+      await expect(page.locator('main h1').first(), route).toBeAttached()
+      for (const id of ['side-path', 'rail-day', 'toggle-left', 'toggle-right']) await expect(page.getByTestId(id), `${route} ${id}`).toHaveCount(0)
+    }
+    // [ has nothing to hide there.
+    await page.keyboard.press('[')
+    expect(await page.evaluate(() => JSON.parse(localStorage.getItem('jlpt.layout.v1') ?? '{"state":{"sideCollapsed":false}}').state.sideCollapsed)).toBe(false)
     await page.goto('./#/level/N5')
     await expect(page.getByTestId('rail-day')).toBeVisible()
   })
@@ -87,7 +88,7 @@ test.describe('computer', () => {
   for (const showBoth of [false, true])
     test(`Chinese: titles, menus and the sidebar show no English (show both languages: ${showBoth})`, async ({ page }) => {
       await start(page, { lang: 'zh-Hant', showBoth, unlockAll: true })
-      await page.goto('./#/path/N5')
+      await page.goto('./#/level/N5')
       await expect(page.getByTestId('side-path')).toContainText('入門準備')
       const routes = ['', 'path/N5', 'path/N1', 'learn', 'level/N5?tab=grammar', 'level/N5?tab=kanji', 'level/N4?tab=conjugation', 'level/N5/grammar/1', 'level/N5/reading/short', 'level/N5/listening/task', 'level/N5/conjugation/masu', 'grammar/n5-g-001', 'word/n5-v-0323', 'search?q=%E5%8A%A9%E8%A9%9E', 'kana', 'kana/drill', 'topic/numbers?level=N5', 'topic/particles/drill/N5', 'guide/N5', 'conjugation', 'quiz?level=N5']
       for (const route of routes) {

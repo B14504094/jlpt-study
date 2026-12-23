@@ -67,9 +67,10 @@ test('scrollable topic tables are named, focusable regions', async ({ page }) =>
 // M-072 and M-092: progress bars had no name; the kanji heading used Chinese glyph forms.
 test('progress bars are named and the kanji heading is Japanese', async ({ page }) => {
   await englishUi(page)
-  await page.goto('./#/level/N5/kanji/1')
+  await page.goto('./#/level/N5')
   const bar = page.getByRole('progressbar').first()
   await expect(bar).toHaveAttribute('aria-label', /\d+ \/ \d+/)
+  await page.goto('./#/level/N5/kanji/1')
   await page.locator('a[href*="/kanji/n5-k-"]').first().click()
   const h1 = page.getByRole('heading', { level: 1 })
   await expect(h1).toContainText(en['kanji.title'].replace(' {char}', ''))

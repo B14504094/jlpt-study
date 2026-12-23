@@ -13,6 +13,7 @@
   --color-frame: #d6c3b5; /* around squares */
   --color-line: #e2ddd8; /* between rows of a page */
   --color-edge: #94806f; /* outline of a control */
+  --color-faded: #806f5f; /* lighter ink: what a skipped step wrote */
   --color-act: #1d3f73;
   --color-act-strong: #142f59;
   --color-on-act: #ffffff;
@@ -69,6 +70,7 @@
   --color-frame: #4d443d;
   --color-line: #33363c;
   --color-edge: #8c7d70;
+  --color-faded: #998a7c;
   --color-act: #a9c5f2;
   --color-act-strong: #c6d9f8;
   --color-on-act: #10203a;

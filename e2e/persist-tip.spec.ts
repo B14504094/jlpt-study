@@ -41,7 +41,7 @@ test('with progress and no persistent storage, the home page shows the tip until
   expect((await download).suggestedFilename()).toMatch(/^jlpt-study-progress-\d{4}-\d{2}-\d{2}\.json$/)
   await expect(tip).toHaveCount(0)
   await page.reload()
-  await expect(page.getByTestId('stat-streak')).toBeVisible()
+  await expect(page.getByTestId('next-step')).toBeVisible()
   await expect(page.getByTestId('persist-tip')).toHaveCount(0)
   // Settings says the browser may clear it.
   await page.goto('./#/settings')
@@ -51,7 +51,7 @@ test('with progress and no persistent storage, the home page shows the tip until
 test('no tip when the browser grants persistent storage, and none before anything is learned', async ({ page }) => {
   await start(page, { granted: true, progress: true })
   await page.goto('./')
-  await expect(page.getByTestId('stat-streak')).toBeVisible()
+  await expect(page.getByTestId('next-step')).toBeVisible()
   await expect(page.getByTestId('persist-tip')).toHaveCount(0)
   await page.goto('./#/settings')
   await expect(page.getByTestId('persist-status')).toContainText('不會自動清除')
@@ -60,7 +60,7 @@ test('no tip when the browser grants persistent storage, and none before anythin
 test('a new visitor is not asked for persistent storage', async ({ page }) => {
   await start(page, { granted: false, progress: false })
   await page.goto('./')
-  await expect(page.getByTestId('stat-streak')).toBeVisible()
+  await expect(page.getByTestId('next-step')).toBeVisible()
   await expect(page.getByTestId('persist-tip')).toHaveCount(0)
   expect(await page.evaluate(() => (window as unknown as { __persistCalls: number }).__persistCalls)).toBe(0)
 })

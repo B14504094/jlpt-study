@@ -1,7 +1,7 @@
 import { Link } from 'react-router'
 import { num, useT } from '../i18n/index.ts'
 import { useQuizRuns, type QuizRun } from '../store/quizRuns.ts'
-import { Button, Card, Chip, ProgressBar, btn } from './ui.tsx'
+import { Button, Chip, ProgressBar, btn } from './ui.tsx'
 
 /** One unfinished quiz: how far it is, and buttons to go on or give it up. */
 export function UnfinishedQuiz({ run }: { run: QuizRun }) {
@@ -44,14 +44,14 @@ export function ResumeQuizCard() {
   const runs = useQuizRuns((s) => s.runs)
   if (!runs.length) return null
   return (
-    <Card className="mt-4" data-testid="resume-card">
-      <h2 className="mb-2 font-semibold">{t('quiz.resume.title')}</h2>
+    <section className="home-resume" data-testid="resume-card">
+      <h2 className="font-semibold">{t('quiz.resume.title')}</h2>
       <UnfinishedQuiz run={runs[0]} />
       {runs.length > 1 && (
         <Link to="/quiz" className="mt-2 inline-flex min-h-11 items-center text-sm font-semibold text-act hover:underline" data-testid="resume-more">
           {t('quiz.resume.more', { n: runs.length })}
         </Link>
       )}
-    </Card>
+    </section>
   )
 }

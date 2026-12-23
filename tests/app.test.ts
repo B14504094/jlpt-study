@@ -52,7 +52,7 @@ describe('interface strings', () => {
 
   it('fills in variables', () => {
     expect(translate('en', 'common.lesson', { n: 3 })).toBe('Lesson 3')
-    expect(translate('zh-Hant', 'home.progress', { learned: 5, total: 20 })).toContain('5')
+    expect(translate('zh-Hant', 'path.progress', { n: 5, m: 20 })).toContain('5')
     expect(translate('en', 'common.lesson')).toBe('Lesson {n}')
   })
 

@@ -12,7 +12,7 @@ import { useSettings } from '../store/settings.ts'
 import { AheadNotes } from './Ahead.tsx'
 import { Ja } from './Ja.tsx'
 import { LangText, Loc } from './Loc.tsx'
-import { Chip, SpeakButton } from './ui.tsx'
+import { SpeakButton } from './ui.tsx'
 import { ChevronRight } from './icons.tsx'
 
 /** Range of the first match of any of a grammar point's keys in a sentence. */
@@ -59,8 +59,8 @@ export function ExampleLine({
   )
 }
 
+/** A word with its reading, said once: above the kanji, or after it where readings are hidden, or in romaji. */
 export function WordHead({ item, size = 'md', furigana }: { item: VocabItem; size?: 'md' | 'lg'; furigana?: 'never' }) {
-  const showRomaji = useSettings((s) => s.romaji)
   return (
     <span className="inline-flex flex-col">
       <Ja
@@ -68,26 +68,56 @@ export function WordHead({ item, size = 'md', furigana }: { item: VocabItem; siz
         furigana={furigana}
         className={size === 'lg' ? 'text-4xl font-semibold leading-relaxed' : 'text-2xl font-semibold leading-relaxed'}
       />
-      {showRomaji && furigana !== 'never' && (
-        <span lang="en" className="text-xs tracking-wide text-soft">
-          {romaji(item.reading, (PARTICLES as Record<string, number[]>)[item.id])}
-        </span>
-      )}
+      {furigana !== 'never' && <WordReading item={item} />}
     </span>
   )
 }
 
-export function PosChips({ item }: { item: VocabItem }) {
+/** The reading under a word: only when it is not above the kanji already. */
+export function WordReading({ item }: { item: VocabItem }) {
+  const showRomaji = useSettings((s) => s.romaji)
+  const furiganaMode = useSettings((s) => s.furigana)
+  if (showRomaji)
+    return (
+      <span lang="en" className="text-xs tracking-wide text-soft">
+        {romaji(item.reading, (PARTICLES as Record<string, number[]>)[item.id])}
+      </span>
+    )
+  if (item.reading === item.word || (furiganaMode === 'always' && hasKanji(item.word))) return null
+  return (
+    <span lang="ja" className="text-sm text-soft">
+      {item.reading}
+    </span>
+  )
+}
+
+/**
+ * What else there is to know about a word, in one quiet line: a warning for a reader of Chinese when it is written like a
+ * Chinese word that means something else, its word class, how it is used, and other ways to write it.
+ */
+export function WordNotes({ item }: { item: VocabItem }) {
   const t = useT()
   const lang = useLang()
+  const falseFriend = useSettings((s) => s.reader) === 'chinese' && item.zh === 'false'
+  const notes = [...item.pos.map((p) => t(`pos.${p}` as Key)), ...item.tags.map((tag) => t(`tag.${tag}` as Key))]
   return (
-    <span className="flex flex-wrap gap-1">
-      {item.pos.map((p) => (
-        <Chip key={p}>
-          <LangText lang={lang}>{t(`pos.${p}` as Key)}</LangText>
-        </Chip>
-      ))}
-    </span>
+    <div className="word-notes">
+      {falseFriend && (
+        <p data-testid="false-friend" className="font-semibold text-act">
+          {t('kanji.tag.meaningDiffers')}
+        </p>
+      )}
+      <p>
+        <LangText lang={lang}>{notes.join(' ‧ ')}</LangText>
+        {item.alt && item.alt.length > 0 && (
+          <>
+            {' ‧ '}
+            {labelled(lang, t('lesson.alsoWritten'))}
+            <span lang="ja">{item.alt.join('、')}</span>
+          </>
+        )}
+      </p>
+    </div>
   )
 }
 
@@ -114,12 +144,6 @@ export function VocabCard({
   headless?: boolean
 }) {
   const t = useT()
-  const lang = useLang()
-  const furiganaMode = useSettings((s) => s.furigana)
-  // With the reading already shown above the word, a second line with the same kana is noise.
-  // The same goes for the romaji under the word (it is the reading in Latin letters).
-  const showRomaji = useSettings((s) => s.romaji)
-  const showReading = item.reading !== item.word && !(furiganaMode === 'always' && hasKanji(item.word)) && !showRomaji
   const conjugates = detailLink && !item.word.includes('〜') && conjugableOf(item) !== undefined
   // A reader of Chinese: a word written like a Chinese word that means something else is flagged.
   const falseFriend = useSettings((s) => s.reader) === 'chinese' && item.zh === 'false'
@@ -128,36 +152,14 @@ export function VocabCard({
       {!headless && (<div className="flex items-start justify-between gap-2">
         <div className="min-w-0">
           <WordHead item={item} />
-          {showReading && (
-            <div lang="ja" className="text-sm text-soft">
-              {item.reading}
-            </div>
-          )}
         </div>
         <div className="flex shrink-0 items-center gap-1">
           {badge}
           <SpeakButton text={item.reading} />
         </div>
       </div>)}
-      {falseFriend && (
-        <span data-testid="false-friend" className="mt-1 inline-block rounded-sm bg-wash px-2 py-0.5 text-xs font-semibold text-act">
-          {t('kanji.tag.meaningDiffers')}
-        </span>
-      )}
       {!headless && <Loc text={meaningText(item)} block className="mt-1 text-base font-medium" />}
-      <div className="mt-2 flex flex-wrap items-center gap-1">
-        <PosChips item={item} />
-        {item.tags.map((tag) => (
-          <Chip key={tag} className="bg-wash text-act">
-            {t(`tag.${tag}` as Key)}
-          </Chip>
-        ))}
-      </div>
-      {item.alt && item.alt.length > 0 && (
-        <p className="mt-1 text-sm text-soft">
-          {labelled(lang, t('lesson.alsoWritten'))}<span lang="ja">{item.alt.join('、')}</span>
-        </p>
-      )}
+      <WordNotes item={item} />
       {showExample && (
         <ExampleLine
           className="mt-3 border-t border-line pt-3"
@@ -177,6 +179,34 @@ export function VocabCard({
         </Link>
       )}
     </div>
+  )
+}
+
+/** A word on one line of a list: it opens the word's page. */
+export function WordRow({ item }: { item: VocabItem }) {
+  return (
+    <li className="line-row">
+      <Link to={`/word/${item.id}`} data-testid="word-row">
+        <Ja text={wordFurigana(item.word, item.reading)} tappable={false} className="text-xl font-semibold leading-relaxed" />
+        <Loc text={meaningText(item)} block className="text-soft" />
+      </Link>
+      <SpeakButton text={item.reading} className="-mr-2" />
+    </li>
+  )
+}
+
+/** The same for a grammar point. */
+export function PointRow({ point }: { point: Pick<GrammarPoint, 'id' | 'pattern' | 'meaning'> }) {
+  return (
+    <li className="line-row">
+      <Link to={`/grammar/${point.id}`} data-testid="point-row">
+        <span lang="ja" className="text-xl font-semibold leading-relaxed">
+          {point.pattern}
+        </span>
+        <Loc text={point.meaning} block className="text-soft" />
+      </Link>
+      <ChevronRight className="shrink-0 text-soft" />
+    </li>
   )
 }
 

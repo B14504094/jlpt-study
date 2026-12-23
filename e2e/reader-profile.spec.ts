@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
+import { openStages } from './path.ts'
 import { answerHandsOn } from './handsOn.ts'
 import zh from '../src/i18n/zh-Hant.json' with { type: 'json' }
 import kanjiN4 from '../src/data/kanji/n4.json' with { type: 'json' }
@@ -49,6 +50,7 @@ test('switching profile changes the kanji steps and lessons, and keeps all progr
   expect(chinese).toBeLessThan(other)
   await expect(page.getByTestId('path')).toContainText(`/${other} 步`)
   await expect(steps).toHaveText(zh['path.profileSteps'].replace('{n}', String(other)).replace('{c}', String(chinese)).replace('{o}', String(other)))
+  await openStages(page)
   // Every kanji lesson is a step of its own, and the Mandarin → on'yomi aid is not on this path.
   await expect(page.getByTestId('step-kanji:1')).toHaveAttribute('data-complete', 'true')
   await expect(page.getByTestId('step-topic:onyomi')).toHaveCount(0)
@@ -65,6 +67,7 @@ test('switching profile changes the kanji steps and lessons, and keeps all progr
   // The path: steps only for the kanji that differ from Chinese, and the aid before the first of them.
   await page.goto('./#/path/N5')
   await expect(page.getByTestId('path')).toContainText(`/${chinese} 步`)
+  await openStages(page)
   await expect(page.getByTestId('step-kanji:1')).toHaveCount(0)
   const merged = page.getByTestId('step-kanji:1-8')
   await expect(merged).toContainText('和中文不同的漢字（1）')
@@ -100,6 +103,7 @@ test('switching profile changes the kanji steps and lessons, and keeps all progr
   await page.getByRole('switch', { name: zh['settings.reader'] }).click()
   await page.goto('./#/path/N5')
   await expect(page.getByTestId('path')).toContainText(`/${other} 步`)
+  await openStages(page)
   await expect(page.getByTestId('step-kanji:1')).toHaveAttribute('data-complete', 'true')
   await expect(page.getByTestId('step-kana')).toHaveAttribute('data-complete', 'true')
   expect(await progressOf(page)).toBe(before)
@@ -185,6 +189,7 @@ test('the kanji no word uses: optional after the N1 path, and off the path of re
   // Folded, after the last stage, and no step of the path.
   await expect(page.getByTestId('other-kanji-1')).toHaveCount(0)
   await expect(page.locator('[data-testid="stage-exam"] ~ *')).toHaveCount(0)
+  await openStages(page)
   await expect(page.getByTestId('step-kanji:75')).toHaveCount(1)
   await expect(page.getByTestId('step-kanji:76')).toHaveCount(0)
   await page.getByTestId('other-kanji-toggle').click()
@@ -196,7 +201,7 @@ test('the kanji no word uses: optional after the N1 path, and off the path of re
   await page.goto('./#/settings')
   await page.getByRole('switch', { name: zh['settings.reader'] }).click()
   await page.goto('./#/path/N1')
-  await expect(page.getByTestId('path-steps')).toBeVisible()
+  await expect(page.getByTestId('path-steps')).toBeAttached()
   await expect(page.getByTestId('other-kanji')).toHaveCount(0)
   // Still there to look up: the level's kanji page, without practice.
   await page.goto('./#/level/N1?tab=kanji')

@@ -16,6 +16,7 @@ import {
   lessonExamples,
   lessonForms,
   lessonPool,
+  lessonsAt,
   targetAnswer,
   type LessonTarget,
   type LessonWord,
@@ -25,11 +26,13 @@ import { PASS_SHARE, doneKey } from '../lib/path.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { ENDING_JA } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
-import { Arrow, Furi, GroupName, LevelChip } from '../components/conj.tsx'
+import { Arrow, Furi, GroupName } from '../components/conj.tsx'
+import { ChevronRight } from '../components/icons.tsx'
 import { Ja } from '../components/Ja.tsx'
+import { LessonEnd, LessonHead, LessonNav, around } from '../components/lesson.tsx'
 import { LangText, Loc, Name } from '../components/Loc.tsx'
 import { Session } from '../components/Session.tsx'
-import { Card, PageHeader, btn } from '../components/ui.tsx'
+import { PageHeader } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
 
 const ref = conjReference
@@ -56,16 +59,19 @@ export function ConjLessonPage() {
   const p = useLessonParams()
   const state = useLessonContent(p?.level ?? 'N5', p?.lesson ?? 'groups')
   if (!p) return <NotFound />
-  const content = lessonContent(p.lesson)
+  const { level, lesson } = p
+  const lessons = lessonsAt(level)
   return (
     <div>
-      <PageHeader title={<Name text={content.title} />} back={`/path/${p.level}`} />
-      <Loaded state={state}>{(c) => <LessonBody level={p.level} lesson={p.lesson} taught={taughtBefore(c, p.level, p.lesson)} />}</Loaded>
-      <p className="mt-6 text-sm">
-        <Link to="/conjugation" className="font-semibold text-act underline-offset-2 hover:underline" data-testid="lesson-reference">
-          {t('conjLesson.reference')}
-        </Link>
-      </p>
+      <LessonHead title={<Name text={lessonContent(lesson).title} />} back={`/path/${level}`} where={[level, t('conjLesson.kind')]} />
+      <Loaded state={state}>
+        {(c) => (
+          <>
+            <LessonBody level={level} lesson={lesson} taught={taughtBefore(c, level, lesson)} />
+            <LessonNav {...around(lessons, lessons.indexOf(lesson), (id) => ({ to: `/level/${level}/conjugation/${id}`, name: <Name text={lessonContent(id).title} /> }))} />
+          </>
+        )}
+      </Loaded>
     </div>
   )
 }
@@ -80,7 +86,7 @@ function Examples({ items }: { items: ReactNode[] }) {
 }
 
 function Th({ children }: { children: ReactNode }) {
-  return <th className="border-b border-line py-2 pr-3 text-left text-xs font-semibold text-soft">{children}</th>
+  return <th className="whitespace-nowrap border-b border-line py-2 pr-3 text-left text-sm font-semibold text-soft">{children}</th>
 }
 
 function LessonBody({ level, lesson, taught }: { level: Level; lesson: ConjLessonId; taught: VocabItem[] }) {
@@ -92,37 +98,35 @@ function LessonBody({ level, lesson, taught }: { level: Level; lesson: ConjLesso
   const enough = pool.length >= 4
 
   return (
-    <div className="space-y-4" data-testid="conj-lesson">
-      <Card>
-        <div className="mb-2 flex flex-wrap items-center gap-2">
-          <LevelChip level={level} />
-          <span className="text-sm text-soft">{t('conjLesson.kind')}</span>
-        </div>
-        <p data-testid="lesson-rule">
-          <Loc text={content.rule} className="text-base leading-relaxed" />
-        </p>
-      </Card>
+    <div data-testid="conj-lesson">
+      <p className="lesson-rule" data-testid="lesson-rule">
+        <Loc text={content.rule} />
+      </p>
 
-      <Card>
-        <h2 className="font-semibold">{t(lesson === 'groups' ? 'conjLesson.groupsTable' : 'conjLesson.table')}</h2>
-        <div className="mt-2 overflow-x-auto" data-testid="lesson-table">
+      <section className="page-part">
+        <h2>{t(lesson === 'groups' ? 'conjLesson.groupsTable' : 'conjLesson.table')}</h2>
+        <div className="overflow-x-auto" data-testid="lesson-table">
           {lesson === 'groups' ? <GroupsTable pool={pool} /> : lesson === 'adj' ? <AdjTable pool={pool} /> : <VerbTable lesson={lesson} pool={pool} />}
         </div>
         {(lesson === 'te' || lesson === 'ta') && <SoundTable lesson={lesson} pool={pool} />}
-      </Card>
+        <Link to="/conjugation" className="mt-2 inline-flex min-h-11 items-center gap-1 font-semibold text-act" data-testid="lesson-reference">
+          {t('conjLesson.reference')}
+          <ChevronRight />
+        </Link>
+      </section>
 
       {examples.length > 0 && (
-        <Card>
-          <h2 className="font-semibold">{t('conjLesson.examples')}</h2>
-          <ul className="mt-2 space-y-2" data-testid="lesson-examples">
+        <section className="page-part">
+          <h2>{t('conjLesson.examples')}</h2>
+          <ul className="space-y-2" data-testid="lesson-examples">
             {examples.map(({ w, t: target, answer }) => (
               <li key={w.v.id} className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                <Arrow from={target.ending ? w.c : drillPrompt(w.c, target.form as ConjForm)} to={answer} className="text-lg" />
-                <span className="text-xs text-soft">
+                <Arrow from={target.ending ? w.c : drillPrompt(w.c, target.form as ConjForm)} to={answer} className="text-xl" />
+                <span className="text-sm text-soft">
                   <GroupName group={w.c.group} />
                   {answer.exception && (
                     <>
-                      {' · '}
+                      {' ‧ '}
                       <Loc text={ref.exceptions[answer.exception]} />
                     </>
                   )}
@@ -130,25 +134,24 @@ function LessonBody({ level, lesson, taught }: { level: Level; lesson: ConjLesso
               </li>
             ))}
           </ul>
-        </Card>
+        </section>
       )}
 
-      <Card>
-        <h2 className="font-semibold">{t('conjLesson.drill')}</h2>
-        <p className="mt-1 text-sm text-soft">
-          {enough ? t('conjLesson.drillAbout', { n: pool.length, pass: Math.round(PASS_SHARE * 100) }) : t('conjLesson.tooFew')}
-        </p>
-        {record && (
-          <p className="mt-2 text-sm font-semibold text-act" data-testid="lesson-passed">
-            {t('conjLesson.passed', { score: record.score ?? 100 })}
-          </p>
-        )}
-        {enough && (
-          <Link to={`/level/${level}/conjugation/${lesson}/drill`} className={btn('primary', 'mt-3 w-full sm:w-auto')} data-testid="lesson-start">
-            {t('conjLesson.start')}
-          </Link>
-        )}
-      </Card>
+      <LessonEnd
+        practice={enough ? `/level/${level}/conjugation/${lesson}/drill` : undefined}
+        label={t('conjLesson.start')}
+        testid="lesson-start"
+        about={
+          <>
+            <p>{enough ? t('conjLesson.drillAbout', { n: pool.length, pass: Math.round(PASS_SHARE * 100) }) : t('conjLesson.tooFew')}</p>
+            {record && (
+              <p className="mt-1 font-semibold text-act" data-testid="lesson-passed">
+                {t('conjLesson.passed', { score: record.score ?? 100 })}
+              </p>
+            )}
+          </>
+        }
+      />
     </div>
   )
 }
@@ -228,7 +231,7 @@ function VerbTable({ lesson, pool }: { lesson: ConjLessonId; pool: LessonWord[] 
           const w = pool.find((x) => x.c.group === g && targets.every((tg) => targetAnswer(x.c, tg)))
           return (
             <tr key={g} className="border-b border-line align-top last:border-b-0" data-group={g}>
-              <th scope="row" className="py-2 pr-3 text-left font-semibold">
+              <th scope="row" className="whitespace-nowrap py-2 pr-3 text-left font-semibold">
                 <GroupName group={g} />
               </th>
               {forms.map((f) => {
@@ -276,7 +279,7 @@ function AdjTable({ pool }: { pool: LessonWord[] }) {
           const w = pool.find((x) => x.c.group === type && !targetAnswer(x.c, targets[0])?.exception)
           return (
             <tr key={type} className="border-b border-line align-top last:border-b-0" data-group={type}>
-              <th scope="row" className="py-2 pr-3 text-left font-semibold">
+              <th scope="row" className="whitespace-nowrap py-2 pr-3 text-left font-semibold">
                 <GroupName group={type} />
               </th>
               {targets.map((tg) => {

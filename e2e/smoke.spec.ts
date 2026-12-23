@@ -63,18 +63,18 @@ test('a learner can pick a language, study a lesson and practise on a phone', { 
   await expect(picker).toBeHidden()
 
   // Home dashboard in Chinese; the header toggle switches to English at once, and back.
-  await expect(page.getByText(zh['home.levels'], { exact: true })).toBeVisible()
+  await expect(page.getByRole('navigation', { name: zh['home.levels'], exact: true })).toBeVisible()
   await expect(page.locator('html')).toHaveAttribute('lang', 'zh-Hant')
   await page.getByTestId('lang-toggle').click()
-  await expect(page.getByText(en['home.levels'], { exact: true })).toBeVisible()
+  await expect(page.getByRole('navigation', { name: en['home.levels'], exact: true })).toBeVisible()
   await expect(page.locator('html')).toHaveAttribute('lang', 'en')
   await page.getByTestId('lang-toggle').click()
-  await expect(page.getByText(zh['home.levels'], { exact: true })).toBeVisible()
+  await expect(page.getByRole('navigation', { name: zh['home.levels'], exact: true })).toBeVisible()
 
   // The choice survives a reload.
   await page.reload()
   await expect(page.getByRole('dialog')).toHaveCount(0)
-  await expect(page.getByText(zh['home.levels'], { exact: true })).toBeVisible()
+  await expect(page.getByRole('navigation', { name: zh['home.levels'], exact: true })).toBeVisible()
 
   // N5 → vocabulary lesson 1: twenty words, Japanese marked up as Japanese with furigana.
   await page.getByTestId('level-N5').click()
@@ -110,7 +110,7 @@ test('a learner can pick a language, study a lesson and practise on a phone', { 
   await page.getByRole('link', { name: zh['practice.summary.done'], exact: true }).click()
   await page.getByRole('link', { name: zh['nav.home'] }).first().click()
   await expect(page.getByTestId('stat-streak')).toContainText('1')
-  await expect(page.getByTestId('stat-words')).not.toHaveText(new RegExp(`^0${zh['home.learnedWords']}$`))
+  await expect(page.getByTestId('stat-words')).toHaveText(/[1-9]/)
 
   // Search by romaji finds the word.
   await page.getByRole('link', { name: zh['nav.search'] }).first().click()
@@ -120,7 +120,7 @@ test('a learner can pick a language, study a lesson and practise on a phone', { 
   // A grammar lesson opens and its practice starts.
   await page.goto('./#/level/N5/grammar/1')
   await page.getByRole('link', { name: /です/ }).first().click()
-  await expect(page.getByText(zh['grammar.examples'], { exact: true })).toBeVisible()
+  await expect(page.getByTestId('grammar-page')).toBeVisible()
   await page.getByTestId('practice').click()
   await expect(page.getByTestId('question')).toBeVisible()
 
@@ -175,7 +175,7 @@ test('the conjugation guide, a word table and the drill work on a phone', { tag:
   })
 
   // The guide: every form with its level, rules for the three groups, exceptions and grammar links.
-  await page.goto('./')
+  await page.goto('./#/learn')
   await page.getByTestId('conjugation-link').click()
   await expect(page.getByTestId('conjugation-page')).toBeVisible()
   for (const form of VERB_FORMS) await expect(page.getByTestId(`form-${form}`)).toBeVisible()
@@ -193,7 +193,7 @@ test('the conjugation guide, a word table and the drill work on a phone', { tag:
 
   // A grammar link from the guide opens that grammar point.
   await te.locator('a[href*="/grammar/"]').first().click()
-  await expect(page.getByText(en['grammar.examples'], { exact: true })).toBeVisible()
+  await expect(page.getByTestId('grammar-page')).toBeVisible()
 
   // A verb in a lesson links to its page with all fifteen forms.
   const iku = vocab.find((v) => v.word === '行く')!

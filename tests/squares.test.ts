@@ -2,7 +2,7 @@ import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { parseFurigana, stripFurigana } from '../src/lib/furigana.ts'
-import { bestCols, isShort, lineBreaks, PHONE_COLS, phrases, rowsOf, type Cell } from '../src/lib/squares.ts'
+import { bestCols, isShort, lineBreaks, PHONE_COLS, phrases, rowsOf, WORD_COLS, type Cell } from '../src/lib/squares.ts'
 import { taiwanForm } from '../src/lib/taiwanForms.ts'
 
 const row = (r: Cell[]) => r.map((c) => (c.blank === undefined ? c.ch : '□') + (c.hang ?? '')).join('')
@@ -102,5 +102,15 @@ describe('Taiwan forms', () => {
     expect(wrong).toEqual([])
     expect(n).toBeGreaterThan(300)
     expect(taiwanForm('覚えました')).toBe('覺えました')
+  })
+})
+
+describe('a headword', () => {
+  it('is in one row: it never breaks inside', () => {
+    const broken = words.filter((w) => {
+      const units = phrases(parseFurigana(w))
+      return rowsOf(units, bestCols(units, WORD_COLS, 1)).length > 1
+    })
+    expect(broken).toEqual([])
   })
 })

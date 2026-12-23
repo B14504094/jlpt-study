@@ -35,6 +35,9 @@ function useApplyTheme() {
 /** Width of the header and the page: the phone column, wider on a tablet, room for the sidebar and rail on a computer. */
 const WIDTH = 'max-w-3xl md:max-w-4xl lg:max-w-[80rem] wide:max-w-[96rem]'
 
+/** Home, the path, lessons and word pages stand alone on every screen: one column of at most 60rem, no sidebar and no rail. */
+const PLAIN = /^\/$|^\/(path|grammar|kanji|word)\/|^\/level\/[^/]+\/(vocab|grammar|kanji|conjugation)\//
+
 /** Width of a collapsed sidebar or rail: one button. */
 const STRIP = '2.25rem'
 
@@ -66,9 +69,8 @@ export function Layout() {
   const [side, setSide] = useSlotElement()
   const [rail, setRail] = useSlotElement()
   const { sideCollapsed, railCollapsed } = useLayout()
-  useBracketKey(desktop && !focus && chosen !== null, toggleSide)
-  // Home shows the learner's day in its own stats row: no second copy beside it.
-  const hasRail = location.pathname !== '/' || ownRail
+  const plain = PLAIN.test(location.pathname)
+  useBracketKey(desktop && !focus && !plain && chosen !== null, toggleSide)
 
   useEffect(() => {
     document.documentElement.lang = lang
@@ -120,19 +122,20 @@ export function Layout() {
       <header inert={chosen === null} hidden={focus} className="sticky top-0 z-30 border-b border-line bg-paper">
         <div className={`mx-auto flex h-14 items-center gap-2 px-4 ${WIDTH}`}>
           <Link to="/" className="flex min-h-11 items-center gap-2 font-bold">
-            <span lang="ja" className="flex h-8 w-8 items-center justify-center rounded-sm bg-act text-base text-on-act">
+            <span lang="ja" className="flex h-8 w-8 shrink-0 items-center justify-center rounded-sm bg-act text-base text-on-act">
               あ
             </span>
-            <span>{t('app.name')}</span>
+            {/* On a tablet the menu needs the room. */}
+            <span className="whitespace-nowrap sm:sr-only lg:not-sr-only">{t('app.name')}</span>
           </Link>
-          <nav className="ml-auto hidden items-center gap-1 sm:flex" aria-label={t('nav.main')}>
+          <nav className="ml-auto hidden items-center sm:flex md:gap-1" aria-label={t('nav.main')}>
             {items.map((it) => (
               <NavLink
                 key={it.to}
                 to={it.to}
                 end={it.end}
                 className={({ isActive }) =>
-                  `inline-flex min-h-11 items-center rounded-sm px-3 text-sm font-medium ${
+                  `inline-flex min-h-11 items-center whitespace-nowrap rounded-sm px-1.5 text-[13px] font-medium md:px-3 md:text-sm ${
                     isActive
                       ? 'bg-wash text-act'
                       : 'text-soft hover:bg-wash'
@@ -150,7 +153,7 @@ export function Layout() {
             to="/about"
             aria-label={t('nav.about')}
             title={t('nav.about')}
-            className="ml-auto inline-flex h-11 w-11 items-center justify-center rounded-sm text-soft hover:bg-wash sm:ml-1"
+            className="ml-auto inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-sm text-soft hover:bg-wash sm:ml-1"
           >
             <InfoIcon />
           </Link>
@@ -161,7 +164,7 @@ export function Layout() {
             aria-label={`${lang === 'en' ? t('lang.zh-Hant.short') : t('lang.en.short')} · ${t('nav.switchLanguage')}`}
             title={t('nav.switchLanguage')}
             data-testid="lang-toggle"
-            className="inline-flex h-11 min-w-12 items-center justify-center rounded-sm border border-edge px-3 text-sm font-semibold text-ink hover:bg-wash"
+            className="inline-flex h-11 min-w-12 shrink-0 items-center justify-center whitespace-nowrap rounded-sm border border-edge px-3 text-sm font-semibold text-ink hover:bg-wash"
           >
             {lang === 'en' ? <span lang="zh-Hant">{t('lang.zh-Hant.short')}</span> : <span lang="en">{t('lang.en.short')}</span>}
           </button>
@@ -218,12 +221,14 @@ export function Layout() {
         className={`mx-auto w-full flex-1 px-4 ${
           focus
             ? 'max-w-3xl lg:max-w-[64rem]'
-            : `${WIDTH} lg:grid lg:grid-cols-[var(--side,15rem)_minmax(0,1fr)] lg:gap-8 ${hasRail ? 'wide:grid-cols-[var(--side,16rem)_minmax(0,1fr)_var(--rail,18rem)]' : 'wide:grid-cols-[var(--side,16rem)_minmax(0,1fr)]'}`
+            : plain
+              ? 'max-w-3xl lg:max-w-[62rem]'
+              : `${WIDTH} lg:grid lg:grid-cols-[var(--side,15rem)_minmax(0,1fr)] lg:gap-8 wide:grid-cols-[var(--side,16rem)_minmax(0,1fr)_var(--rail,18rem)]`
         }`}
         style={{ ...(sideCollapsed && { '--side': STRIP }), ...(railCollapsed && { '--rail': STRIP }) } as CSSProperties}
       >
         <ShellSlots.Provider value={{ side, rail }}>
-          {!focus && (
+          {!focus && !plain && (
             <SideColumn side="left" label={t('shell.sections')} collapsed={sideCollapsed} onToggle={toggleSide} inert={chosen === null} className="hidden lg:block">
               <div ref={setSide} className="grid gap-4 empty:hidden" />
               {desktop && !ownSide && !sideCollapsed && <PathSidebar />}
@@ -234,7 +239,7 @@ export function Layout() {
               <Outlet />
             </ErrorBoundary>
           </main>
-          {!focus && hasRail && (
+          {!focus && !plain && (
             <SideColumn side="right" label={t('shell.related')} collapsed={railCollapsed} onToggle={toggleRail} inert={chosen === null} className="hidden wide:block">
               <div ref={setRail} className="grid gap-4 empty:hidden" />
               {wide && !ownRail && !railCollapsed && <DayRail />}

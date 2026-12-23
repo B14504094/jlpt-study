@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
+import { openStages } from './path.ts'
 
 // Steps teach before they use: Sentence basics teaches concepts only (word order, particles, です／ます), each
 // conjugated form comes in the lesson that teaches it, plain forms come after the lessons that teach them, and a
@@ -11,7 +12,7 @@ const start = (page: Page, lang: 'en' | 'zh-Hant') =>
 /** The path's step keys in order. */
 const order = async (page: Page, level: string) => {
   await page.goto(`./#/path/${level}`)
-  await expect(page.getByTestId('path')).toBeVisible()
+  await openStages(page)
   const ids = await page.locator('[data-testid^="step-"]').evaluateAll((els) => els.map((e) => e.getAttribute('data-testid')!.slice(5)))
   return (key: string) => {
     expect(ids, key).toContain(key)

@@ -53,7 +53,7 @@ test.describe('phone', () => {
     }
   })
 
-  test('level cards show the title and progress only; a finished path stage is folded', async ({ page }) => {
+  test('the levels are one row without descriptions; a finished path stage is folded', async ({ page }) => {
     const done = { kana: { at: 1 }, 'topic:pronunciation:N5': { at: 1 }, 'topic:sentence-basics:N5': { at: 1 }, 'guide:N5': { at: 1 } }
     await start(page, { progress: { cards: {}, done } })
     await page.goto('./#/')
@@ -138,10 +138,13 @@ test.describe('phone', () => {
 test.describe('computer', () => {
   test.use({ viewport: { width: 1280, height: 900 }, isMobile: false, hasTouch: false })
 
-  test('a sidebar with the level path; card grids; the topic contents in the sidebar', { tag: '@live' }, async ({ page }) => {
+  test('a sidebar with the level path; the topic contents in the sidebar; Home has its levels in one row', { tag: '@live' }, async ({ page }) => {
     await start(page, { lang: 'en' })
-    await page.goto('./#/')
+    await page.goto('./#/level/N5')
     await expect(page.getByTestId('side-path')).toBeVisible()
+    await page.goto('./#/')
+    await expect(page.getByTestId('next-step')).toBeVisible()
+    await expect(page.getByTestId('side-path')).toHaveCount(0)
     const n5 = await page.getByTestId('level-N5').boundingBox()
     const n4 = await page.getByTestId('level-N4').boundingBox()
     expect(n4!.y).toBe(n5!.y) // side by side

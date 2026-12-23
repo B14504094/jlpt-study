@@ -1,23 +1,26 @@
 import { useMemo } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router'
 import { levelInfo, levelOfId, loadKanji, loadKanjiLesson, loadKanjiStrokes, loadOutline, loadVocabItems, parseLevelParam, useLoad, type LevelOutline } from '../data/index.ts'
-import type { FalseFriend, Kanji, Level, StrokeFile, VocabItem } from '../data/schema.ts'
+import type { FalseFriend, Kanji, Level, PathStep, StrokeFile, VocabItem } from '../data/schema.ts'
 import { labelled, useLang, useT } from '../i18n/index.ts'
 import { stripFurigana, wordFurigana } from '../lib/furigana.ts'
 import { meaningText } from '../lib/meaning.ts'
 import { kanjiMeaning } from '../lib/kanjiDrill.ts'
 import { romaji } from '../lib/kana.ts'
-import { kanjiLessons, meaningKnown, readingsOnly, stepKanji, wordsToWatch, type KanjiTag, type Reader } from '../lib/readerPath.ts'
+import { stepLink } from '../lib/path.ts'
+import { kanjiLessons, meaningKnown, readerPath, readingsOnly, stepKanji, wordsToWatch, type Reader } from '../lib/readerPath.ts'
 import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
 import { Ja } from '../components/Ja.tsx'
 import { Loc } from '../components/Loc.tsx'
-import { VocabCard } from '../components/items.tsx'
+import { WordRow } from '../components/items.tsx'
+import { LessonEnd, LessonHead, LessonNav, around } from '../components/lesson.tsx'
 import { StrokeOrder } from '../components/study.tsx'
-import { Card, Chip, PageHeader, ProgressBar, SpeakButton, btn } from '../components/ui.tsx'
-import { Loaded, NotFound, SectionTitle, learnedCount } from './common.tsx'
+import { PageHeader, SpeakButton } from '../components/ui.tsx'
+import { Loaded, NotFound, learnedCount } from './common.tsx'
 import { SpeedLink } from './Speed.tsx'
-import { LessonNav } from './VocabLesson.tsx'
+
+type KanjiStep = Extract<PathStep, { kind: 'kanji' }>
 
 /** Kana reading without the KANJIDIC2 marks (`.` before okurigana, `-` for affixes). */
 const cleanReading = (r: string) => r.replace(/[.-]/g, '')
@@ -43,21 +46,27 @@ export function Readings({ kanji, className = '' }: { kanji: Pick<Kanji, 'on' | 
   )
 }
 
-const TAG_TONE: Record<KanjiTag, string> = {
-  formDiffers: 'bg-shade text-ink',
-  japanOnly: 'bg-shade text-ink',
-  meaningDiffers: 'bg-wash text-act',
+/** A kanji in a square of its own. */
+export function KanjiGlyph({ char }: { char: string }) {
+  return (
+    <span lang="ja" className="kanji-glyph">
+      {char}
+    </span>
+  )
 }
 
-/** Every way the kanji differs from Chinese, as small labels (only for a reader of Chinese). */
-function TagBadges({ kanji, reader }: { kanji: Kanji; reader: Reader }) {
+/** Every way the kanji differs from Chinese, in one line (only for a reader of Chinese). */
+function TagLine({ kanji, reader }: { kanji: Kanji; reader: Reader }) {
   const t = useT()
   if (reader !== 'chinese' || kanji.tags.length === 0) return null
   return (
-    <span className="flex flex-wrap gap-1">
-      {kanji.tags.map((tag) => (
-        <span key={tag} data-testid="kanji-tag" data-tag={tag} className={`inline-block rounded-sm px-2 py-0.5 text-xs font-semibold ${TAG_TONE[tag]}`}>
-          {t(`kanji.tag.${tag}`)}
+    <span className="block text-sm font-semibold text-act">
+      {kanji.tags.map((tag, i) => (
+        <span key={tag}>
+          {i > 0 && ' ‧ '}
+          <span data-testid="kanji-tag" data-tag={tag}>
+            {t(`kanji.tag.${tag}`)}
+          </span>
         </span>
       ))}
     </span>
@@ -76,90 +85,82 @@ export function kanjiLessonTitle(t: ReturnType<typeof useT>, level: Level, lesso
 }
 export const lessonRange = (lesson: number, to: number) => (to === lesson ? String(lesson) : `${lesson}–${to}`)
 
+/** "N3 kanji that differ from Chinese · Lessons 1–4": the numbers stay on one line. */
+function DiffersTitle({ level, lesson, to }: { level: Level; lesson: number; to: number }) {
+  const t = useT()
+  const [before, after = ''] = t('lesson.kanjiDiffersTitle', { level, n: '%N%' }).split('%N%')
+  return (
+    <>
+      {before}
+      <span className="whitespace-nowrap">
+        {lessonRange(lesson, to)}
+        {after}
+      </span>
+    </>
+  )
+}
+
 /** 気 · 氣: the Japanese form beside the one used in Taiwan. */
 function FormDifference({ kanji }: { kanji: Kanji }) {
   const t = useT()
   if (!kanji.tw) return null
   return (
-    <p className="mt-1 text-sm font-medium" data-testid="kanji-form">
+    <span className="block font-medium" data-testid="kanji-form">
       {t('kanji.form', { ja: kanji.char, tw: kanji.tw })}
-    </p>
+    </span>
   )
 }
 
-/** A reader of Chinese, a kanji they know: its readings and a few words, nothing more. */
-function ReadingCard({ kanji, words }: { kanji: Kanji; words: readonly VocabItem[] }) {
+/** One kanji of a lesson. A reader of Chinese who knows it gets its readings and a few words, nothing more. */
+function KanjiEntry({ kanji, reader, words }: { kanji: Kanji; reader: Reader; words: readonly VocabItem[] }) {
   const t = useT()
+  const known = meaningKnown(kanji, reader)
+  const formShown = reader === 'chinese' && kanji.tags.includes('formDiffers')
+  const watch = reader === 'chinese' && !known ? wordsToWatch(words) : []
   return (
-    <Link
-      to={`/kanji/${kanji.id}`}
-      className="flex gap-4 rounded-sm surface p-4 hover:border-act"
-      data-testid={`kanji-${kanji.id}`}
-      data-reading-only={readingsOnly(kanji, 'chinese') || undefined}
-    >
-      <span lang="ja" className="flex h-16 w-16 shrink-0 items-center justify-center rounded-sm bg-wash text-4xl font-semibold">
-        {kanji.char}
-      </span>
-      <div className="min-w-0 flex-1">
-        <TagBadges kanji={kanji} reader="chinese" />
-        {kanji.tags.includes('formDiffers') && <FormDifference kanji={kanji} />}
-        <Readings kanji={kanji} className="mt-1" />
-        {words.length > 0 && (
-          <p className="mt-1 text-sm" data-testid="key-words">
+    <Link to={`/kanji/${kanji.id}`} className="kanji-row" data-testid={`kanji-${kanji.id}`} data-reading-only={readingsOnly(kanji, reader) || undefined}>
+      <KanjiGlyph char={kanji.char} />
+      <span className="grid min-w-0 content-start gap-1">
+        {!known && <Loc text={kanjiMeaning(kanji)} block className="text-lg font-semibold leading-snug" />}
+        <TagLine kanji={kanji} reader={reader} />
+        {formShown && <FormDifference kanji={kanji} />}
+        <Readings kanji={kanji} />
+        {!known && (
+          <span className="text-sm text-soft">
+            {t('kanji.strokes', { n: kanji.strokes })}
+            {kanji.tw && !formShown && (
+              <>
+                {' ‧ '}
+                {t('kanji.tw', { char: '' })}
+                <span lang="zh-Hant">{kanji.tw}</span>
+              </>
+            )}
+          </span>
+        )}
+        {known && words.length > 0 && (
+          <span className="text-sm" data-testid="key-words">
             <span className="text-soft">{t('kanji.keyWords')}：</span>
             {words.map((w, i) => (
               <span key={w.id}>
                 {i > 0 && ' ‧ '}
-                <Ja text={`{${stripFurigana(w.word)}|${w.reading}}`} />
+                <Ja text={`{${stripFurigana(w.word)}|${w.reading}}`} tappable={false} />
               </span>
             ))}
-          </p>
+          </span>
         )}
-      </div>
-    </Link>
-  )
-}
-
-function KanjiCard({ kanji, reader, words }: { kanji: Kanji; reader: Reader; words: readonly VocabItem[] }) {
-  const t = useT()
-  const watch = reader === 'chinese' ? wordsToWatch(words) : []
-  return (
-    <Link
-      to={`/kanji/${kanji.id}`}
-      className="flex gap-4 rounded-sm surface p-4 hover:border-act"
-      data-testid={`kanji-${kanji.id}`}
-    >
-      <span lang="ja" className="flex h-20 w-20 shrink-0 items-center justify-center rounded-sm bg-wash text-5xl font-semibold">
-        {kanji.char}
-      </span>
-      <div className="min-w-0 flex-1">
-        <TagBadges kanji={kanji} reader={reader} />
-        {reader === 'chinese' && kanji.tags.includes('formDiffers') && <FormDifference kanji={kanji} />}
-        <Loc text={kanjiMeaning(kanji)} block className="text-lg font-semibold" />
-        <Readings kanji={kanji} className="mt-1" />
-        <p className="mt-1 text-xs text-soft">
-          {t('kanji.strokes', { n: kanji.strokes })}
-          {kanji.tw && !(reader === 'chinese' && kanji.tags.includes('formDiffers')) && (
-            <>
-              {' · '}
-              {t('kanji.tw', { char: '' })}
-              <span lang="zh-Hant">{kanji.tw}</span>
-            </>
-          )}
-        </p>
         {/* Its words that mislead a reader of Chinese. */}
         {watch.length > 0 && (
-          <div className="mt-1 text-sm" data-testid="words-to-watch">
+          <span className="text-sm" data-testid="words-to-watch">
             <span className="text-soft">{t('kanji.watch')}</span>
             {watch.map((w) => (
-              <p key={w.id}>
-                <Ja text={wordFurigana(w.word, w.reading)} className="mr-2" />
+              <span key={w.id} className="block">
+                <Ja text={wordFurigana(w.word, w.reading)} tappable={false} className="mr-2" />
                 <Loc text={meaningText(w)} />
-              </p>
+              </span>
             ))}
-          </div>
+          </span>
         )}
-      </div>
+      </span>
     </Link>
   )
 }
@@ -176,11 +177,13 @@ export function KanjiLessonPage() {
     // A step of readers of Chinese has only the kanji that differ from Chinese.
     const items = stepKanji({ lesson, to, read: to !== undefined && reader === 'chinese' ? true : undefined }, all)
     const ids = reader === 'chinese' ? items.flatMap((k) => (meaningKnown(k, reader) ? k.compounds.slice(0, KEY_WORDS) : k.compounds)) : []
-    const words = new Map((ids.length ? await loadVocabItems(ids) : []).map((v) => [v.id, v]))
-    return { items, words }
+    const [words, outline] = await Promise.all([ids.length ? loadVocabItems(ids) : [], to === undefined ? undefined : loadOutline(level!)])
+    // The kanji steps of their path, for the step before this one and the one after.
+    const steps = outline?.path ? readerPath(outline.path, reader).stages.flatMap((s) => s.steps.filter((x) => x.kind === 'kanji')) : []
+    return { items, words: new Map(words.map((v) => [v.id, v])), steps }
   })
   if (!level || !Number.isInteger(lesson) || lesson < 1) return <NotFound />
-  return <Loaded state={state}>{({ items, words }) => <KanjiLesson level={level} items={items} words={words} lesson={lesson} to={to} reader={reader} />}</Loaded>
+  return <Loaded state={state}>{(data) => <KanjiLesson level={level} {...data} lesson={lesson} to={to} reader={reader} />}</Loaded>
 }
 
 /** Words shown under a kanji a reader of Chinese knows. */
@@ -190,6 +193,7 @@ function KanjiLesson({
   level,
   items,
   words,
+  steps,
   lesson,
   to,
   reader,
@@ -197,6 +201,7 @@ function KanjiLesson({
   level: Level
   items: Kanji[]
   words: ReadonlyMap<string, VocabItem>
+  steps: readonly KanjiStep[]
   lesson: number
   to?: number
   reader: Reader
@@ -215,46 +220,45 @@ function KanjiLesson({
   )
   const other = !to && lesson > levelInfo(level).kanjiLessons
   // Kanji no word uses are only for reference to a reader of Chinese: nothing to practise.
-  const practice = (extra: string) => other && reader === 'chinese' ? null : (
-    <Link to={`/practice/${level}/kanji/${lesson}${to ? `?to=${to}` : ''}`} className={btn('primary', extra)} data-testid="practice">
-      {t('lesson.practice')}
-    </Link>
-  )
+  const practice = other && reader === 'chinese' ? undefined : `/practice/${level}/kanji/${lesson}${to ? `?to=${to}` : ''}`
+  const info = levelInfo(level)
+  const last = info.kanjiLessons
+  const near = to
+    ? around(steps, steps.findIndex((s) => s.lesson === lesson && s.to === to), (s) => ({
+        to: stepLink(s, level),
+        name: <DiffersTitle level={level} lesson={s.lesson} to={s.to ?? s.lesson} />,
+      }))
+    : around(
+        Array.from({ length: last + info.extraKanjiLessons }, (_, i) => i + 1),
+        lesson - 1,
+        (n) => ({ to: `/level/${level}/kanji/${n}`, name: n > last ? kanjiLessonTitle(t, level, n) : t('common.lesson', { n }) }),
+      )
+  const about = other ? 'kanji.otherAbout' : reader !== 'chinese' ? undefined : to ? 'kanji.stepAbout' : 'kanji.readerAbout'
   return (
     <div>
-      <PageHeader title={to ? t('lesson.kanjiDiffersTitle', { level, n: lessonRange(lesson, to) }) : kanjiLessonTitle(t, level, lesson)} back={`/level/${level}?tab=kanji`} />
-      {other && (
-        <p className="mb-3 text-sm text-soft" data-testid="other-about">
-          {t('kanji.otherAbout')}
+      <LessonHead
+        title={to ? <DiffersTitle level={level} lesson={lesson} to={to} /> : kanjiLessonTitle(t, level, lesson)}
+        back={`/level/${level}?tab=kanji`}
+        where={[t('common.kanji', { n: items.length }), done > 0 && t('lesson.learned', { n: done })]}
+        practice={practice}
+      />
+      {about && (
+        <p className="measure mb-5 text-soft" data-testid={other ? 'other-about' : 'reader-about'}>
+          {t(about)}
         </p>
       )}
-      {reader === 'chinese' && !other && (
-        <p className="mb-3 text-sm text-soft" data-testid="reader-about">
-          {t(to ? 'kanji.stepAbout' : 'kanji.readerAbout')}
-        </p>
-      )}
-      <div className="mb-4 flex items-center gap-3">
-        <div className="min-w-0 flex-1">
-          <ProgressBar value={done} max={items.length} />
-          <p className="mt-1 text-xs text-soft">{t('lesson.learned', { n: done, m: items.length })}</p>
-        </div>
-        {practice('shrink-0')}
-      </div>
-      <div className="grid gap-2.5 sm:grid-cols-2">
-        {sorted.map((k) =>
-          meaningKnown(k, reader) ? (
-            <ReadingCard key={k.id} kanji={k} words={k.compounds.slice(0, KEY_WORDS).flatMap((id) => words.get(id) ?? [])} />
-          ) : (
-            <KanjiCard key={k.id} kanji={k} reader={reader} words={k.compounds.flatMap((id) => words.get(id) ?? [])} />
-          ),
-        )}
-      </div>
-      <div className="mt-5 grid gap-2 sm:grid-cols-2">
-        {practice('w-full')}
+      <ul className="kanji-rows">
+        {sorted.map((k) => (
+          <li key={k.id}>
+            <KanjiEntry kanji={k} reader={reader} words={(meaningKnown(k, reader) ? k.compounds.slice(0, KEY_WORDS) : k.compounds).flatMap((id) => words.get(id) ?? [])} />
+          </li>
+        ))}
+      </ul>
+      <LessonEnd practice={practice}>
         {/* The speed round asks meanings: not for readers of Chinese, who know them. */}
-        {reader !== 'chinese' && <SpeedLink level={level} kind="kanji" lesson={lesson} className="w-full" />}
-      </div>
-      {!to && <LessonNav base={`/level/${level}/kanji`} lesson={lesson} count={levelInfo(level).kanjiLessons + levelInfo(level).extraKanjiLessons} />}
+        {reader !== 'chinese' && <SpeedLink level={level} kind="kanji" lesson={lesson} />}
+      </LessonEnd>
+      <LessonNav {...near} />
     </div>
   )
 }
@@ -292,86 +296,75 @@ function KanjiDetail({ outline, k, strokes, compounds }: { outline: LevelOutline
   const prev = outline.kanji[index - 1]
   const next = outline.kanji[index + 1]
   const paths = readOnly ? undefined : strokes[k.char]
+  const formShown = reader === 'chinese' && k.tags.includes('formDiffers')
+  const near = (x: { id: string; char: string } | undefined) => x && { to: `/kanji/${x.id}`, name: <span lang="ja">{x.char}</span> }
   return (
     <div data-testid="kanji-detail" data-reader={reader}>
-      <PageHeader title={<KanjiTitle char={k.char} />} back={`/level/${outline.level}/kanji/${k.lesson}`} />
-      <Card>
-        <div className="flex flex-col items-center gap-4 sm:flex-row sm:items-start">
-          {paths ? (
-            <StrokeOrder paths={paths} label={t('stroke.label', { char: k.char })} />
+      {/* The kanji once: drawn stroke by stroke, or as the heading itself. */}
+      <PageHeader
+        name={t('kanji.title', { char: k.char })}
+        title={
+          paths ? (
+            <KanjiTitle char={k.char} />
           ) : (
-            <span lang="ja" className="text-8xl font-semibold">
-              {k.char}
+            <span className="page-word">
+              <KanjiGlyph char={k.char} />
             </span>
+          )
+        }
+        back={`/level/${outline.level}/kanji/${k.lesson}`}
+      />
+      <div className="kanji-page">
+        {paths && <StrokeOrder paths={paths} label={t('stroke.label', { char: k.char })} />}
+        <div className="grid min-w-0 content-start gap-2">
+          {known ? (
+            <p className="text-soft" data-testid="kanji-known">
+              {t('kanji.readOnly')}
+            </p>
+          ) : (
+            <Loc text={kanjiMeaning(k)} block className="text-2xl font-bold leading-snug" />
           )}
-          <div className="w-full min-w-0 flex-1">
-            <TagBadges kanji={k} reader={reader} />
-            {known ? (
-              <p className="text-sm text-soft" data-testid="kanji-known">
-                {t('kanji.readOnly')}
-              </p>
-            ) : (
-              <Loc text={kanjiMeaning(k)} block className="text-2xl font-bold" />
-            )}
-            {reader === 'chinese' && k.tags.includes('formDiffers') && <FormDifference kanji={k} />}
-            <Readings kanji={k} className="mt-2 text-base" />
-            {showRomaji && (
-              <p className="mt-1 text-xs text-soft">
-                {[...k.on.map((r) => romaji(cleanReading(r))), ...k.kun.map((r) => romaji(cleanReading(r)))].join(', ')}
-              </p>
-            )}
-            {!readOnly && <div className="mt-3 flex flex-wrap gap-1.5">
-              <Chip>{t('kanji.strokes', { n: k.strokes })}</Chip>
-              <Chip>
-                {labelled(lang, t('kanji.radical'))}<span lang="ja">{k.radical.char}</span>
-                <span className="ml-1">(#{k.radical.number})</span>
-              </Chip>
-              <Chip>{k.level}</Chip>
-              {k.tw && !(reader === 'chinese' && k.tags.includes('formDiffers')) && (
-                <Chip className="bg-wash text-act">
+          <TagLine kanji={k} reader={reader} />
+          {formShown && <FormDifference kanji={k} />}
+          <Readings kanji={k} className="text-lg" />
+          {showRomaji && (
+            <p className="text-sm text-soft">{[...k.on.map((r) => romaji(cleanReading(r))), ...k.kun.map((r) => romaji(cleanReading(r)))].join(', ')}</p>
+          )}
+          {!readOnly && (
+            <p className="text-sm text-soft">
+              {t('kanji.strokes', { n: k.strokes })}
+              {' ‧ '}
+              {labelled(lang, t('kanji.radical'))}
+              <span lang="ja">{k.radical.char}</span> (#{k.radical.number})
+              {k.tw && !formShown && (
+                <>
+                  {' ‧ '}
                   {t('kanji.tw', { char: '' })}
-                  <span lang="zh-Hant" className="ml-1 text-base">
-                    {k.tw}
-                  </span>
-                </Chip>
+                  <span lang="zh-Hant">{k.tw}</span>
+                </>
               )}
-            </div>}
-          </div>
+            </p>
+          )}
         </div>
-        {k.note && (
-          <div className="mt-4 rounded-sm bg-shade p-3 text-sm leading-loose" data-testid="kanji-note">
-            <p className="mb-1 font-semibold">{t('kanji.note')}</p>
-            <Loc text={k.note} block />
-          </div>
-        )}
-        {paths && <p className="mt-3 text-xs text-soft">{t('stroke.credit')}</p>}
-      </Card>
-
-      {compounds.length > 0 && (
-        <>
-          <SectionTitle>{t('kanji.compounds')}</SectionTitle>
-          <div className="grid gap-2.5">
-            {compounds.map((v) => (
-              <VocabCard key={v.id} item={v} showExample={false} />
-            ))}
-          </div>
-        </>
-      )}
-
-      <div className="mt-5 grid grid-cols-2 gap-2">
-        {prev ? (
-          <Link to={`/kanji/${prev.id}`} className={btn('ghost')}>
-            ← <span lang="ja">{prev.char}</span>
-          </Link>
-        ) : (
-          <span />
-        )}
-        {next && (
-          <Link to={`/kanji/${next.id}`} className={btn('ghost')} data-testid="next-kanji">
-            <span lang="ja">{next.char}</span> →
-          </Link>
-        )}
       </div>
+      {k.note && (
+        <section className="page-part" data-testid="kanji-note">
+          <h2>{t('kanji.note')}</h2>
+          <Loc text={k.note} block className="measure leading-loose" />
+        </section>
+      )}
+      {compounds.length > 0 && (
+        <section className="page-part">
+          <h2>{t('kanji.compounds')}</h2>
+          <ul className="line-rows">
+            {compounds.map((v) => (
+              <WordRow key={v.id} item={v} />
+            ))}
+          </ul>
+        </section>
+      )}
+      {paths && <p className="mt-6 text-xs text-soft">{t('stroke.credit')}</p>}
+      <LessonNav prev={near(prev)} next={near(next)} labels={{ prev: t('kanji.prev'), next: t('kanji.next') }} />
     </div>
   )
 }

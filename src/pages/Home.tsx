@@ -1,163 +1,268 @@
 import type { ReactNode } from 'react'
 import { Link } from 'react-router'
-import { hasContent, levelInfo } from '../data/index.ts'
-import { LEVELS, type Level } from '../data/schema.ts'
-import { useT } from '../i18n/index.ts'
+import { hasContent, levelInfo, useOutline, type LevelOutline } from '../data/index.ts'
+import { LEVELS, type Level, type PathFile, type PathStep } from '../data/schema.ts'
+import { useT, type Key } from '../i18n/index.ts'
+import { nextStep, pathStepKey, stepLink, stepState, type PathInput } from '../lib/path.ts'
+import { stageInks } from '../lib/sheet.ts'
 import { dayNumber, dueIds, isLearned } from '../lib/srs.ts'
 import { currentStreak } from '../lib/streak.ts'
 import { useProgress } from '../store/progress.ts'
-import { BadgeIcon, ChevronRight, FlameIcon, LockIcon, ReviewIcon } from '../components/icons.tsx'
-import { Card, Chip, ProgressBar, btn } from '../components/ui.tsx'
-import { SectionTitle, useIsUnlocked } from './common.tsx'
-import { LevelPathProgress, NextStepCard } from './Path.tsx'
-import { ResumeQuizCard } from '../components/ResumeQuiz.tsx'
+import { useQuizRuns } from '../store/quizRuns.ts'
+import { CheckIcon, ChevronRight, LockIcon } from '../components/icons.tsx'
+import { Name } from '../components/Loc.tsx'
 import { PersistTip } from '../components/PersistTip.tsx'
+import { ResumeQuizCard } from '../components/ResumeQuiz.tsx'
+import { Sheet } from '../components/Sheet.tsx'
+import { DESKTOP, useMinWidth } from '../components/Shell.tsx'
+import { btn } from '../components/ui.tsx'
+import { useIsUnlocked } from './common.tsx'
+import { StepTitle, useForgetFinishedSkips, useLearnerPath, usePathInput } from './Path.tsx'
 
-function Stat({ icon, value, label, testid }: { icon?: ReactNode; value: number; label: string; testid: string }) {
+/** Home: the next step of the study path, then the reviews due, then where the learner is on the path. */
+export function HomePage() {
+  const t = useT()
+  const isUnlocked = useIsUnlocked()
+  const due = dueIds(
+    useProgress((s) => s.cards),
+    dayNumber(),
+  ).length
+  const resume = useQuizRuns((s) => s.runs.length > 0)
+  // The study path of the highest open level that has one.
+  const level = [...LEVELS].reverse().find((l) => hasContent(l) && levelInfo(l).path > 0 && isUnlocked(l))
   return (
-    <div className="rounded-sm surface p-3" data-testid={testid}>
-      <div className="flex items-center gap-1.5 text-2xl font-bold tabular-nums">
-        {icon}
-        {value}
+    <div className="home">
+      <h1 className="sr-only">{t('app.name')}</h1>
+      {level && (
+        <OnPath
+          level={level}
+          side={
+            (due > 0 || resume) && (
+              <div className="home-side">
+                {due > 0 && (
+                  <section className="home-due" data-testid="stat-due">
+                    <p>
+                      <strong>{due}</strong> {t('home.dueCount', { n: due })}
+                    </p>
+                    <Link to="/review" className={btn('secondary')}>
+                      {t('home.reviewNow')}
+                    </Link>
+                  </section>
+                )}
+                <ResumeQuizCard />
+              </div>
+            )
+          }
+        />
+      )}
+      <PersistTip />
+      <div className="home-foot">
+        <Levels current={level} />
+        {level === 'N5' && (
+          <p className="mt-3 text-soft">
+            {t('home.placement.title')}{' '}
+            <Link to="/placement" className="inline-flex min-h-11 items-center font-semibold text-act hover:underline" data-testid="placement-link">
+              {t('home.placement.cta')}
+            </Link>
+          </p>
+        )}
+        <Stats />
       </div>
-      <div className="text-xs text-soft">{label}</div>
     </div>
   )
 }
 
-export function HomePage() {
+function OnPath({ level, side }: { level: Level; side: ReactNode }) {
+  const state = useOutline(level)
+  // While the outline loads its space is kept, so the page below does not jump.
+  if (state.status === 'loading')
+    return (
+      <>
+        <div aria-hidden="true" className="home-next min-h-72" />
+        {side}
+        <div aria-hidden="true" className="home-list min-h-72" />
+      </>
+    )
+  if (state.status !== 'ready' || !state.data.path) return side
+  return <OnPathBody data={state.data} path={state.data.path} side={side} />
+}
+
+/** What the button of the next step says: what happens after the press. */
+export function stepAction(step: PathStep, started: boolean): Key {
+  switch (step.kind) {
+    case 'review':
+      return 'home.go.review'
+    case 'guide':
+      return 'home.go.guide'
+    case 'checkpoint':
+    case 'mock':
+      return 'home.go.test'
+    case 'reading':
+    case 'listening':
+      return started ? 'home.go.practiceOn' : 'home.go.practice'
+    default:
+      return started ? 'home.go.lessonOn' : 'home.go.lesson'
+  }
+}
+
+function OnPathBody({ data, path: written, side }: { data: LevelOutline; path: PathFile; side: ReactNode }) {
+  const t = useT()
+  const path = useLearnerPath(written)
+  const input = usePathInput(data)
+  useForgetFinishedSkips(path, input)
+  const desktop = useMinWidth(DESKTOP)
+  const tablet = useMinWidth(640)
+  const next = nextStep(path, input)
+  const passed = useProgress((s) => s.checkpoints[data.level]?.passed ?? false)
+  if (!next)
+    return (
+      <>
+        <section className="home-next">
+          <h2 className="home-step">{t('path.complete', { level: data.level })}</h2>
+          {passed ? (
+            <Link to={`/path/${data.level}`} className={btn('primary', 'home-go')} data-testid="path-link">
+              {t('home.readSheet')}
+            </Link>
+          ) : (
+            <Link to={`/checkpoint/${data.level}`} className={btn('primary', 'home-go')} data-testid="next-step">
+              {t('home.go.test')}
+            </Link>
+          )}
+        </section>
+        {side}
+      </>
+    )
+  const stage = path.stages[next.stage]
+  const step = stage.steps[next.step]
+  const inks = stageInks(stage, input, next.step)
+  const done = inks.filter((x) => x === 'done' || x === 'skipped').length
+  const all = path.stages.flatMap((s) => s.steps)
+  const now = all.indexOf(step)
+  return (
+    <>
+      <section className="home-next">
+        <p className="home-stage">
+          <span>
+            {t('path.stage', { n: next.stage + 1 })} ‧ <Name text={stage.title} />
+          </span>
+          <span className="tabular-nums">
+            {done} / {stage.steps.length}
+          </span>
+        </p>
+        <Sheet lines={[{ text: stage.sheet, inks }]} cols={desktop ? 16 : tablet ? 14 : 10} label={t('sheet.progress', { n: done, m: stage.steps.length })} />
+        {/* The first visit: what the squares are. */}
+        {now === 0 && <p className="home-hint">{t('sheet.hint', { level: data.level })}</p>}
+        <h2 className="home-step">
+          <StepTitle step={step} data={data} />
+        </h2>
+        <Link to={stepLink(step, data.level)} className={btn('primary', 'home-go')} data-testid="next-step">
+          {t(stepAction(step, stepState(step, input).done > 0))}
+        </Link>
+      </section>
+      {side}
+      <section className="home-list" aria-label={t('path.title', { level: data.level })}>
+        <ol>
+          {[now - 2, now - 1, now, now + 1, now + 2].flatMap((i) =>
+            all[i] ? [<Near key={pathStepKey(all[i])} step={all[i]} data={data} input={input} at={i - now} />] : [],
+          )}
+        </ol>
+        <Link to={`/path/${data.level}`} className="home-all" data-testid="path-link">
+          {t('path.open', { level: data.level })}
+          <ChevronRight />
+        </Link>
+      </section>
+    </>
+  )
+}
+
+/** A step around the next one: before it with what became of it, then "Now", then "Next". */
+function Near({ step, data, input, at }: { step: PathStep; data: LevelOutline; input: PathInput; at: number }) {
+  const t = useT()
+  const s = stepState(step, input)
+  const done = at !== 0 && s.complete
+  return (
+    <li className={at === 0 ? 'near-now' : done ? 'near-done' : undefined} data-far={at === -2 || undefined}>
+      <Link to={stepLink(step, data.level)} aria-current={at === 0 ? 'step' : undefined}>
+        <span className="near-mark">
+          {done ? (
+            s.skipped ? (
+              t('path.skipped')
+            ) : (
+              <>
+                <CheckIcon />
+                <span className="sr-only">{t('common.done')}</span>
+              </>
+            )
+          ) : at === 0 ? (
+            t('path.now')
+          ) : at === 1 ? (
+            t('path.next')
+          ) : null}
+        </span>
+        <span className="near-title">
+          <StepTitle step={step} data={data} />
+        </span>
+        {!done && s.done > 0 && (
+          <span className="near-count">
+            {s.done} / {s.total}
+          </span>
+        )}
+      </Link>
+    </li>
+  )
+}
+
+/** The five levels in one row: the one being studied, those passed and those still locked. */
+function Levels({ current }: { current: Level | undefined }) {
+  const t = useT()
+  const checkpoints = useProgress((s) => s.checkpoints)
+  const isUnlocked = useIsUnlocked()
+  const mark = (icon: ReactNode, text: string) => (
+    <>
+      {icon}
+      <span className="sr-only">{text}</span>
+    </>
+  )
+  return (
+    <nav className="home-levels" aria-label={t('home.levels')}>
+      {LEVELS.map((l) => (
+        <Link key={l} to={`/level/${l}`} data-testid={`level-${l}`} aria-current={l === current ? 'true' : undefined}>
+          {l}
+          {checkpoints[l]?.passed ? mark(<CheckIcon className="text-act" />, t('home.passed')) : !hasContent(l) ? mark(null, t('common.comingSoon')) : !isUnlocked(l) && mark(<LockIcon />, t('common.locked'))}
+        </Link>
+      ))}
+    </nav>
+  )
+}
+
+/** Days in a row and what has been learned, in one quiet line. A number that is 0 is left out. */
+function Stats() {
   const t = useT()
   const cards = useProgress((s) => s.cards)
   const days = useProgress((s) => s.days)
-  const checkpoints = useProgress((s) => s.checkpoints)
-  const isUnlocked = useIsUnlocked()
-
-  // Learned items per level and kind, read off the id prefix (`n5-v-0001`, `n5-g-001`).
-  const learned: Record<string, number> = {}
+  let words = 0
+  let grammar = 0
+  // Learned items by kind, read off the id (`n5-v-0001`, `n5-g-001`). A conjugation card (`n5-v-0123#te`) is practice on a word, not a word.
   for (const id of Object.keys(cards)) {
-    // Conjugation cards (`n5-v-0123#te`) are practice on a word, not a word learned.
     if (id.includes('#') || !isLearned(cards[id])) continue
-    const key = id.slice(0, 4)
-    learned[key] = (learned[key] ?? 0) + 1
+    if (id[3] === 'v') words++
+    else if (id[3] === 'g') grammar++
   }
-  const sum = (kind: 'v' | 'g') => LEVELS.reduce((n, l) => n + (learned[`${l.toLowerCase()}-${kind}`] ?? 0), 0)
-  const due = dueIds(cards, dayNumber()).length
-  const badges = LEVELS.filter((l) => checkpoints[l]?.passed)
-  // The study path of the highest open level that has one.
-  const pathLevel = [...LEVELS].reverse().find((l) => hasContent(l) && levelInfo(l).path > 0 && isUnlocked(l))
-
-  const levelCard = (level: Level) => {
-    const info = levelInfo(level)
-    const ready = hasContent(level)
-    const total = info.vocab + info.grammar
-    const code = level.toLowerCase()
-    const done = (learned[`${code}-v`] ?? 0) + (learned[`${code}-g`] ?? 0)
-    const locked = ready && !isUnlocked(level)
-    return (
-      <Link
-        key={level}
-        to={`/level/${level}`}
-        data-testid={`level-${level}`}
-        className="block rounded-sm surface p-4 hover:border-act"
-      >
-        <div className="flex items-center gap-3">
-          <span
-            className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-sm text-lg font-bold ${
-              ready && !locked ? 'bg-act text-on-act' : 'bg-line text-soft'
-            }`}
-          >
-            {locked ? <LockIcon /> : level}
-          </span>
-          <div className="min-w-0 flex-1">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="font-semibold">{t('level.title', { level })}</span>
-              {!ready && <Chip>{t('common.comingSoon')}</Chip>}
-              {locked && <Chip>{t('common.locked')}</Chip>}
-              {checkpoints[level]?.passed && (
-                <Chip className="bg-wash text-act">{t('home.passed')}</Chip>
-              )}
-            </div>
-          </div>
-          <ChevronRight className="shrink-0 text-soft" />
-        </div>
-        {ready &&
-          (info.path > 0 ? (
-            // A level's progress is its study path's: the path covers everything the level teaches.
-            <LevelPathProgress level={level} />
-          ) : (
-            <div className="mt-3">
-              <ProgressBar value={done} max={total} />
-              <p className="mt-1 text-xs text-soft">{t('home.progress', { learned: done, total })}</p>
-            </div>
-          ))}
-      </Link>
-    )
-  }
-
+  const shown = (
+    [
+      ['streak', currentStreak(days)],
+      ['words', words],
+      ['grammar', grammar],
+    ] as const
+  ).filter(([, n]) => n > 0)
+  if (!shown.length) return null
   return (
-    <div>
-      <h1 className="sr-only">{t('app.name')}</h1>
-      <p className="mb-3 text-sm text-soft">{t('app.tagline')}</p>
-      <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-        <Stat testid="stat-streak" icon={<FlameIcon className="text-act" />} value={currentStreak(days)} label={t('home.streak')} />
-        <Stat testid="stat-due" icon={<ReviewIcon className="text-act" />} value={due} label={t('home.due')} />
-        <Stat testid="stat-words" value={sum('v')} label={t('home.learnedWords')} />
-        <Stat testid="stat-grammar" value={sum('g')} label={t('home.learnedGrammar')} />
-      </div>
-      {due > 0 && (
-        <Link to="/review" className={btn('primary', 'mt-3 w-full')}>
-          {t('home.reviewNow')} · {due}
-        </Link>
-      )}
-
-      <PersistTip />
-
-      <ResumeQuizCard />
-
-      {pathLevel && <NextStepCard level={pathLevel} />}
-
-      <SectionTitle>{t('home.levels')}</SectionTitle>
-      <div className="grid gap-3 lg:grid-cols-2">{LEVELS.map(levelCard)}</div>
-
-      {badges.length > 0 && (
-        <>
-          <SectionTitle>{t('home.badges')}</SectionTitle>
-          <div className="flex flex-wrap gap-2">
-            {badges.map((l) => (
-              <span
-                key={l}
-                className="inline-flex items-center gap-1.5 rounded-sm bg-wash px-3 py-1.5 text-sm font-semibold text-act"
-              >
-                <BadgeIcon /> {t(`badge.${l}`)}
-              </span>
-            ))}
-          </div>
-        </>
-      )}
-
-      <div className="mt-6 grid gap-3 lg:grid-cols-2">
-      <Card>
-        <h2 className="font-semibold">{t('learn.title')}</h2>
-        <div className="mt-3 flex flex-wrap gap-2">
-          <Link to="/learn" className={btn('secondary')} data-testid="learn-link">
-            {t('home.learn.cta')}
-          </Link>
-          <Link to="/kana" className={btn('secondary')}>
-            {t('kana.title')}
-          </Link>
-          <Link to="/conjugation" className={btn('secondary')} data-testid="conjugation-link">
-            {t('conj.home.reference')}
-          </Link>
-        </div>
-      </Card>
-
-      <Card>
-        <h2 className="font-semibold">{t('home.placement.title')}</h2>
-        <Link to="/placement" className={btn('secondary', 'mt-3')} data-testid="placement-link">
-          {t('home.placement.cta')}
-        </Link>
-      </Card>
-      </div>
-    </div>
+    <p className="home-stats">
+      {shown.map(([kind, n]) => (
+        <span key={kind} data-testid={`stat-${kind}`}>
+          {t(`home.stat.${kind}`, { n })}
+        </span>
+      ))}
+    </p>
   )
 }

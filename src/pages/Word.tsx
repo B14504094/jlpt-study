@@ -7,11 +7,15 @@ import { isVerbGroup, looksIchidan } from '../lib/conjugate.ts'
 import { groupReason } from '../lib/conjDrill.ts'
 import { conjugableOf, type Conjugable } from '../lib/wordClass.ts'
 import { ConjTable } from '../components/conj.tsx'
-import { VocabCard } from '../components/items.tsx'
-import { Ja } from '../components/Ja.tsx'
+import { ChevronRight } from '../components/icons.tsx'
+import { ExampleLine, WordNotes, WordReading, targetMark } from '../components/items.tsx'
+import { LessonEnd } from '../components/lesson.tsx'
 import { Loc, Name } from '../components/Loc.tsx'
-import { Card, PageHeader, btn } from '../components/ui.tsx'
-import { Loaded, NotFound, SectionTitle } from './common.tsx'
+import { WordSquares } from '../components/Squares.tsx'
+import { Card, PageHeader, SpeakButton, btn } from '../components/ui.tsx'
+import { wordFurigana } from '../lib/furigana.ts'
+import { meaningText } from '../lib/meaning.ts'
+import { Loaded, NotFound } from './common.tsx'
 
 export function WordPage() {
   const t = useT()
@@ -47,15 +51,13 @@ function Forms({ word }: { word: Conjugable }) {
   // For 〜ずる verbs the reason is the exception note of the table. It is printed once, here, with the ※ of the marked forms.
   const noteAbove = reason === ref.exceptions.zuru ? ('zuru' as const) : undefined
   return (
-    <Card className="mt-2.5">
+    <div className="word-forms">
       <h3 className="font-semibold" data-testid="word-group">
         <Name text={name} />
       </h3>
-      {word.group === 1 && looksIchidan(word.reading) && (
-        <p className="mt-1 text-sm font-semibold text-ink">{t('conj.word.lookalike')}</p>
-      )}
+      {word.group === 1 && looksIchidan(word.reading) && <p className="mt-1 font-semibold">{t('conj.word.lookalike')}</p>}
       {reason && (
-        <div className="mt-1 flex gap-1.5 text-sm leading-relaxed text-soft" data-testid="word-group-reason">
+        <div className="measure mt-1 flex gap-1.5 text-soft" data-testid="word-group-reason">
           {noteAbove && (
             <span className="text-act" aria-hidden="true">
               ※
@@ -64,46 +66,67 @@ function Forms({ word }: { word: Conjugable }) {
           <Loc text={reason} block />
         </div>
       )}
-      <div className="mt-2">
+      <div className="mt-3">
         <ConjTable word={word} noteAbove={noteAbove} />
       </div>
-    </Card>
+    </div>
   )
 }
 
+/** The word, how it is read, what it means and a sentence; then its forms, when it has any. */
 function WordBody({ item }: { item: VocabItem }) {
   const t = useT()
   const suffix = item.word.includes('〜')
   const asVerb = suffix || item.verbGroup === undefined ? undefined : conjugableOf(item, 'verb')
   const asAdj = suffix || item.adjType === undefined ? undefined : conjugableOf(item, 'adj')
-  const lesson = `/level/${item.level}/vocab/${item.lesson}`
+  const conjugates = asVerb || asAdj
   return (
     <article data-testid="word-page">
-      <PageHeader title={<Ja text={item.word} furigana="never" />} back={lesson} />
-      <VocabCard item={item} detailLink={false} />
-
-      <SectionTitle>{t('conj.table.title')}</SectionTitle>
-      {asVerb && <Forms word={asVerb} />}
-      {asAdj && <Forms word={asAdj} />}
-      {!asVerb && !asAdj && (
-        <Card>
-          <p className="text-soft">{t('conj.word.none')}</p>
-        </Card>
-      )}
-
-      {(asVerb || asAdj) && (
-        <div className="mt-5 grid gap-2 sm:grid-cols-2">
-          <Link to="/conjugation" className={btn('secondary')}>
+      <PageHeader
+        name={item.word}
+        width={`calc(${[...item.word].length} * 4.5rem + 2px)`}
+        title={
+          <span className="page-word">
+            <WordSquares text={wordFurigana(item.word, item.reading)} />
+          </span>
+        }
+        back={`/level/${item.level}/vocab/${item.lesson}`}
+        right={<SpeakButton text={item.reading} className="-mr-2 sm:mx-1" />}
+      />
+      <div className="entry entry-own">
+        <div className="entry-head">
+          <WordReading item={item} />
+          <Loc text={meaningText(item)} block className="entry-mean" />
+          <WordNotes item={item} />
+        </div>
+        <div className="entry-body">
+          <ExampleLine
+            className="entry-ex"
+            furigana={item.example.furigana}
+            translation={{ en: item.example.en, zhHant: item.example.zhHant }}
+            mark={targetMark(item.example.ja, item.example.target)}
+            level={item.level}
+          />
+        </div>
+      </div>
+      {conjugates && (
+        <section className="page-part" data-testid="word-forms">
+          <h2>{t('conj.table.title')}</h2>
+          {asVerb && <Forms word={asVerb} />}
+          {asAdj && <Forms word={asAdj} />}
+          <Link to="/conjugation" className="mt-2 inline-flex min-h-11 items-center gap-1 font-semibold text-act">
             {t('conj.home.reference')}
+            <ChevronRight />
           </Link>
-          <Link to="/conjugation/drill" className={btn('primary')}>
+        </section>
+      )}
+      <LessonEnd practice={`/practice/${item.level}/vocab/${item.lesson}`}>
+        {conjugates && (
+          <Link to="/conjugation/drill" className={btn('secondary')}>
             {t('conj.drill')}
           </Link>
-        </div>
-      )}
-      <Link to={lesson} className={btn('ghost', 'mt-2 w-full')}>
-        ← {t('conj.word.lesson')}
-      </Link>
+        )}
+      </LessonEnd>
     </article>
   )
 }

@@ -1,8 +1,9 @@
 import { expect, test, type Page } from '@playwright/test'
+import { openStages } from './path.ts'
 import { answerHandsOn } from './handsOn.ts'
 
 // The N5 path: conjugation lessons (lesson page, drill with Skip, 80% finishes the step), review steps
-// (a quiz on the steps since the last review), and the Home level card showing the path progress.
+// (a quiz on the steps since the last review), and the level page showing the path progress.
 const start = (page: Page, lang: 'en' | 'zh-Hant' = 'en') =>
   page.addInitScript((lang) => {
     if (!localStorage.getItem('jlpt.settings.v1')) localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang }, version: 1 }))
@@ -63,6 +64,7 @@ async function answerAll(page: Page, known?: Map<string, string>): Promise<Map<s
 test('a conjugation lesson: rule, table and examples, a drill with Skip, and 80% finishes the step', { tag: '@live' }, async ({ page }) => {
   await start(page)
   await page.goto('./#/path/N5')
+  await openStages(page)
   const step = page.getByTestId('step-conjugation:te')
   await expect(step).toContainText('て-form')
   await expect(step).toHaveAttribute('data-complete', 'false')
@@ -94,6 +96,7 @@ test('a conjugation lesson: rule, table and examples, a drill with Skip, and 80%
   await page.goto('./#/level/N5/conjugation/te')
   await expect(page.getByTestId('lesson-passed')).toBeVisible()
   await page.goto('./#/path/N5')
+  await openStages(page)
   await expect(page.getByTestId('step-conjugation:te')).toHaveAttribute('data-complete', 'true')
   // The free drill of all forms is still there.
   await expect(page.getByTestId('step-conjugation')).toHaveCount(0)
@@ -114,6 +117,7 @@ test('the verb-groups lesson marks the Group 1 verbs that look like Group 2', as
 test('a review step quizzes the steps since the last review; passing it finishes the step', { tag: '@live' }, async ({ page }) => {
   await start(page)
   await page.goto('./#/path/N5')
+  await openStages(page)
   const review = page.getByTestId('step-review:2')
   await expect(review).toContainText('Review 2')
   await review.click()
@@ -135,14 +139,12 @@ test('a review step quizzes the steps since the last review; passing it finishes
   await expect(page.getByTestId('share')).toHaveCount(0)
   await page.getByTestId('quiz-leave').click()
   await expect(page).toHaveURL(/#\/path\/N5/)
+  await openStages(page)
   await expect(page.getByTestId('step-review:2')).toHaveAttribute('data-complete', 'true')
 
-  // The level card on Home shows the path progress.
-  await page.goto('./#/')
-  const card = page.getByTestId('level-progress-N5')
-  await expect(card).toHaveAttribute('data-done', '1')
-  await expect(card).toHaveAttribute('data-total', '119')
-  await expect(card).toContainText('1 / 119')
+  // The level page shows the path progress.
+  await page.goto('./#/level/N5')
+  await expect(page.locator('main')).toContainText('1 of 119 steps done')
 })
 
 test('a save from before the lessons keeps its conjugation step and gets the reviews it had passed', async ({ page }) => {
@@ -155,6 +157,7 @@ test('a save from before the lessons keeps its conjugation step and gets the rev
     localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang: 'en' }, version: 1 }))
   })
   await page.goto('./#/path/N5')
+  await openStages(page)
   for (const l of ['groups', 'masu', 'adj', 'te', 'nai', 'dict', 'ta']) await expect(page.getByTestId(`step-conjugation:${l}`)).toHaveAttribute('data-complete', 'true')
   // Review 1 came before the furthest step reached, review 2 after it.
   await expect(page.getByTestId('step-review:1')).toHaveAttribute('data-complete', 'true')
@@ -175,6 +178,7 @@ test('phone, dark: the lesson page fits the screen', async ({ page }) => {
 test('N4: each verb form has its lesson right before the grammar that uses it, and the mock exam is last', async ({ page }) => {
   await start(page, 'zh-Hant')
   await page.goto('./#/path/N4')
+  await openStages(page)
   // The whole path is on the page before it is read.
   await expect(page.getByTestId('step-mock')).toBeVisible()
   const keys = await page.locator('[data-testid^="step-"][data-complete]').evaluateAll((els) => els.map((e) => e.getAttribute('data-testid')!.slice(5)))

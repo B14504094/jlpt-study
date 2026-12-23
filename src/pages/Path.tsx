@@ -19,13 +19,16 @@ import {
   stepState,
   type PathInput,
 } from '../lib/path.ts'
+import { sheetLines } from '../lib/sheet.ts'
 import { isLearned } from '../lib/srs.ts'
 import { readerPath, stepCounts } from '../lib/readerPath.ts'
 import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
 import { CheckIcon, ChevronRight } from '../components/icons.tsx'
 import { Loc, Name } from '../components/Loc.tsx'
-import { Card, PageHeader, ProgressBar, btn } from '../components/ui.tsx'
+import { Sheet } from '../components/Sheet.tsx'
+import { DESKTOP, useMinWidth } from '../components/Shell.tsx'
+import { Card, ListRow, Menu, PageHeader, ProgressBar, btn } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
 import { useVocabLessonLabel } from './vocabLabel.ts'
 
@@ -79,7 +82,7 @@ function useCarryReviews(data: LevelOutline, input: PathInput) {
 }
 
 /** A skipped step the learner has since finished for real loses its skip (and its "Skipped" label for good). */
-function useForgetFinishedSkips(path: PathFile, input: PathInput) {
+export function useForgetFinishedSkips(path: PathFile, input: PathInput) {
   const unskip = useProgress((s) => s.unskipStep)
   const stale = finishedSkips(path, input).join('\n')
   useEffect(() => {
@@ -93,36 +96,6 @@ function ReviewSpan({ data, n }: { data: LevelOutline; n: number }) {
   const path = useLearnerPath(data.path)
   const covers = path ? reviewCovers(path, n).length : 0
   return <span>{t('path.reviewCovers', { n: covers })}</span>
-}
-
-/** "Skip" / "Unskip" on a step that is not finished for real. */
-function SkipButton({ step, level, skipped, describedBy }: { step: PathStep; level: Level; skipped: boolean; describedBy: string }) {
-  const t = useT()
-  const skip = useProgress((s) => s.skipStep)
-  const unskip = useProgress((s) => s.unskipStep)
-  const keys = skipKeys(level, step)
-  return (
-    <button
-      type="button"
-      // Smaller than btn(): one sits on every step. Still 44 px tall for a finger.
-      className="inline-flex min-h-11 shrink-0 items-center justify-center rounded-sm px-3 text-sm font-medium text-soft transition-colors hover:bg-wash hover:text-ink"
-      aria-describedby={describedBy}
-      data-testid={`${skipped ? 'unskip' : 'skip'}-${pathStepKey(step)}`}
-      onClick={() => (skipped ? unskip(...keys) : skip(...keys))}
-    >
-      {t(skipped ? 'path.unskip' : 'path.skip')}
-    </button>
-  )
-}
-
-/** Small "Skipped" label beside a skipped step's tick. */
-function SkippedLabel() {
-  const t = useT()
-  return (
-    <span data-testid="skipped-label" className="rounded-sm bg-wash px-2 py-0.5 text-xs font-semibold normal-case tracking-normal text-act">
-      {t('path.skipped')}
-    </span>
-  )
 }
 
 /** What a step is called: "Vocabulary 3", "Particles", "Reading: short passages"… */
@@ -169,86 +142,111 @@ export function StepTitle({ step, data }: { step: PathStep; data: LevelOutline }
   }
 }
 
-function StepRow({ step, data, input, current }: { step: PathStep; data: LevelOutline; input: PathInput; current: boolean }) {
+/** One step on the line: a mark for done, now or still to do, its name, how far it is, and a quiet menu to skip it. */
+function StepRow({ step, data, input, place }: { step: PathStep; data: LevelOutline; input: PathInput; place: 'now' | 'next' | undefined }) {
   const t = useT()
   const p = stepState(step, input)
   const titleId = `step-title-${pathStepKey(step)}`
+  const state = place === 'now' ? 'now' : p.complete ? (p.skipped ? 'skipped' : 'done') : 'todo'
   return (
-    <div
-      className={`surface flex items-center gap-2 rounded-sm pr-2 hover:border-act ${
-        current ? 'border-act! ring-2 ring-act' : ''
-      }`}
-    >
+    <li className={`step is-${state}`}>
       <Link
         to={stepLink(step, data.level)}
         data-testid={`step-${pathStepKey(step)}`}
         data-complete={p.complete}
         data-skipped={p.skipped}
-        className="flex min-w-0 flex-1 items-center gap-3 rounded-sm p-3"
+        aria-current={state === 'now' ? 'step' : undefined}
+        className="step-link"
       >
-        <span
-          className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm ${
-            p.complete ? 'bg-wash text-act' : 'bg-shade text-soft'
-          }`}
-        >
-          {p.complete ? (
-            <>
-              <CheckIcon />
-              <span className="sr-only">{t('common.done')}</span>
-            </>
-          ) : null}
+        <span className="step-mark" aria-hidden="true">
+          {state === 'done' && <CheckIcon />}
         </span>
-        <div className="min-w-0 flex-1">
-          {(p.skipped || step.kind === 'topic' || (step.kind === 'conjugation' && step.lesson) || step.kind === 'review') && (
-            <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs font-medium text-soft">
-              {p.skipped && <SkippedLabel />}
-              {(step.kind === 'topic' || step.kind === 'conjugation') && <span>{t(`path.kind.${step.kind}`)}</span>}
-              {step.kind === 'review' && <ReviewSpan data={data} n={step.n} />}
-            </div>
+        <span id={titleId} className="step-name">
+          <StepTitle step={step} data={data} />
+          {step.kind === 'review' && (
+            <span className="step-sub">
+              <ReviewSpan data={data} n={step.n} />
+            </span>
           )}
-          <div id={titleId} className="truncate font-semibold">
-            <StepTitle step={step} data={data} />
-          </div>
-          {p.total > 1 && <ProgressBar value={p.done} max={p.total} className="mt-1 h-1.5" />}
-        </div>
-        {p.total > 1 && <span className="shrink-0 text-xs tabular-nums text-soft">{t('level.lessonProgress', { n: p.done, m: p.total })}</span>}
-        <ChevronRight className="shrink-0 text-soft" />
+        </span>
+        {/* Said once: what the mark shows, or where the learner is. */}
+        {state === 'done' ? (
+          <span className="sr-only">{t('common.done')}</span>
+        ) : state === 'skipped' ? (
+          <span className="step-note" data-testid="skipped-label">
+            {t('path.skipped')}
+          </span>
+        ) : (
+          <>
+            {p.done > 0 && p.total > 1 && (
+              <span className="step-note tabular-nums">
+                {p.done} / {p.total}
+              </span>
+            )}
+            {place && <span className={`step-note ${place === 'now' ? 'font-bold text-act' : ''}`}>{t(`path.${place}`)}</span>}
+          </>
+        )}
       </Link>
-      {(!p.complete || p.skipped) && <SkipButton step={step} level={data.level} skipped={p.skipped} describedBy={titleId} />}
-    </div>
+      {(!p.complete || p.skipped) && <SkipMenu step={step} level={data.level} skipped={p.skipped} describedBy={titleId} />}
+    </li>
+  )
+}
+
+/** Skipping is rare, so it waits behind a button with three dots. */
+function SkipMenu({ step, level, skipped, describedBy }: { step: PathStep; level: Level; skipped: boolean; describedBy: string }) {
+  const t = useT()
+  const skip = useProgress((s) => s.skipStep)
+  const unskip = useProgress((s) => s.unskipStep)
+  const keys = skipKeys(level, step)
+  const key = pathStepKey(step)
+  return (
+    <Menu label={t('path.menu')} describedBy={describedBy} testid={`menu-${key}`}>
+      <button
+        type="button"
+        aria-describedby={describedBy}
+        data-testid={`${skipped ? 'unskip' : 'skip'}-${key}`}
+        onClick={() => (skipped ? unskip(...keys) : skip(...keys))}
+      >
+        {t(skipped ? 'path.unskip' : 'path.skip')}
+      </button>
+    </Menu>
   )
 }
 
 /** The steps the learner skipped, to come back to. */
 function SkippedList({ data, steps }: { data: LevelOutline; steps: PathStep[] }) {
   const t = useT()
+  const unskip = useProgress((s) => s.unskipStep)
   return (
-    <Card className="mt-6">
-      <section data-testid="skipped-steps" aria-labelledby="skipped-steps-title">
-        <h2 id="skipped-steps-title" tabIndex={-1} className="scroll-mt-20 font-semibold outline-none">
-          {t('path.skippedTitle')} <span className="tabular-nums text-soft">({steps.length})</span>
-        </h2>
-        <p className="mt-1 text-sm text-soft">{t('path.skippedAbout')}</p>
-        <ul className="mt-3 grid grid-cols-1 gap-2">
-          {steps.map((step) => {
-            const id = `skipped-title-${pathStepKey(step)}`
-            return (
-              <li key={pathStepKey(step)} className="flex items-center gap-2">
-                <Link
-                  to={stepLink(step, data.level)}
-                  id={id}
-                  data-testid={`skipped-${pathStepKey(step)}`}
-                  className="min-w-0 flex-1 truncate font-medium text-act underline-offset-2 hover:underline"
-                >
+    <section className="path-extra" data-testid="skipped-steps" aria-labelledby="skipped-steps-title">
+      <h2 id="skipped-steps-title" tabIndex={-1} className="scroll-mt-20 font-semibold outline-none">
+        {t('path.skippedTitle')} <span className="tabular-nums text-soft">({steps.length})</span>
+      </h2>
+      <p className="measure mt-1 text-sm text-soft">{t('path.skippedAbout')}</p>
+      <ul className="mt-2">
+        {steps.map((step) => {
+          const id = `skipped-title-${pathStepKey(step)}`
+          return (
+            <li key={pathStepKey(step)} className="flex items-center gap-3 border-b border-line">
+              <Link to={stepLink(step, data.level)} id={id} data-testid={`skipped-${pathStepKey(step)}`} className="flex min-h-12 min-w-0 flex-1 items-center py-1 hover:text-act">
+                <span>
                   <StepTitle step={step} data={data} />
-                </Link>
-                <SkipButton step={step} level={data.level} skipped describedBy={id} />
-              </li>
-            )
-          })}
-        </ul>
-      </section>
-    </Card>
+                </span>
+              </Link>
+              <button
+                type="button"
+                aria-describedby={id}
+                data-testid={`unskip-${pathStepKey(step)}`}
+                onClick={() => unskip(...skipKeys(data.level, step))}
+                className="min-h-11 shrink-0 px-2 text-sm font-semibold text-act hover:underline"
+              >
+                {t('path.unskip')}
+              </button>
+            </li>
+          )
+        })}
+      </ul>
+    </section>
   )
 }
 
@@ -259,11 +257,15 @@ export function PathPage() {
   if (!level) return <NotFound />
   return (
     <div>
-      <PageHeader title={t('path.title', { level })} back={`/level/${level}`} />
+      <PageHeader title={t('path.title', { level })} back="/" />
       <Loaded state={state}>{(data) => (data.path ? <PathBody data={data} path={data.path} /> : <NotFound />)}</Loaded>
     </div>
   )
 }
+
+/** Squares in a row of the sheet: a page of manuscript paper has 20; on a phone they would be too small to read. */
+const SHEET_COLS = 20
+const PHONE_SHEET_COLS = 14
 
 function PathBody({ data, path: written }: { data: LevelOutline; path: PathFile }) {
   const t = useT()
@@ -274,31 +276,33 @@ function PathBody({ data, path: written }: { data: LevelOutline; path: PathFile 
   const input = usePathInput(data)
   useForgetFinishedSkips(path, input)
   const next = nextStep(path, input)
+  const after = next && nextStep(path, input, next)
   const totals = pathTotals(path, input)
   const skipped = skippedSteps(path, input)
+  const lines = useMemo(() => sheetLines(path, input, next), [path, input, next?.stage, next?.step])
+  // On a computer the whole sheet lies beside the steps; on a phone each stage carries its line of it.
+  const desktop = useMinWidth(DESKTOP)
+  const tablet = useMinWidth(640)
   // ?stage=… (the sidebar on a computer) opens that stage and scrolls to it.
   const focusStage = useSearchParams()[0].get('stage') ?? undefined
   useEffect(() => {
     if (focusStage) document.getElementById(`stage-${focusStage}`)?.scrollIntoView({ block: 'start', behavior: 'instant' })
   }, [focusStage])
+  const place = (stage: number, step: number) =>
+    next?.stage === stage && next.step === step ? ('now' as const) : after?.stage === stage && after.step === step ? ('next' as const) : undefined
   return (
-    <div data-testid="path">
-      <Card className="mb-5">
-        <About className="-mt-1 mb-2">{t('path.intro')}</About>
-        <ProgressBar value={totals.done} max={totals.total} />
-        <p className="mt-1 text-sm text-soft" data-testid="path-steps" data-chinese={counts.chinese} data-other={counts.other}>
-          {t('path.profileSteps', { n: totals.total, c: counts.chinese, o: counts.other })}
-        </p>
-        <p className="mt-1 text-sm text-soft">
+    <div data-testid="path" className="path">
+      <div className="path-top">
+        <p className="text-soft">
           {t('path.progress', { n: totals.done, m: totals.total })}
           {skipped.length > 0 && (
             <>
-              {' · '}
+              {' ‧ '}
               {/* The list is at the end of the page, so skipping a step does not push the steps down. */}
               <button
                 type="button"
                 data-testid="skipped-jump"
-                className="font-medium text-act underline underline-offset-2"
+                className="inline-flex min-h-11 items-center text-act underline underline-offset-2"
                 onClick={() => {
                   const heading = document.getElementById('skipped-steps-title')
                   // A smooth scroll over the whole path is slow (and stalls in some webviews): jump.
@@ -312,20 +316,49 @@ function PathBody({ data, path: written }: { data: LevelOutline; path: PathFile 
           )}
         </p>
         {next ? (
-          <Link to={stepLink(path.stages[next.stage].steps[next.step], data.level)} className={btn('primary', 'mt-3 w-full')} data-testid="path-next">
-            {labelled(lang, t('path.continue'))}<StepTitle step={path.stages[next.stage].steps[next.step]} data={data} />
+          <Link to={stepLink(path.stages[next.stage].steps[next.step], data.level)} className={btn('primary', 'mt-3 w-full sm:w-auto')} data-testid="path-next">
+            <span>
+              {labelled(lang, t('path.continue'))}
+              <StepTitle step={path.stages[next.stage].steps[next.step]} data={data} />
+            </span>
           </Link>
         ) : (
-          <p className="mt-3 font-semibold text-act">{t('path.complete', { level: data.level })}</p>
+          <p className="mt-3 text-lg font-semibold">{t('path.complete', { level: data.level })}</p>
         )}
-      </Card>
-      <ol className="grid grid-cols-1 gap-6">
+        <About className="mt-1">
+          <p>{t('sheet.hint', { level: data.level })}</p>
+          <p className="mt-2">{t('path.intro')}</p>
+          <p className="mt-2" data-testid="path-steps" data-chinese={counts.chinese} data-other={counts.other}>
+            {t('path.profileSteps', { n: totals.total, c: counts.chinese, o: counts.other })}
+          </p>
+        </About>
+      </div>
+      <ol className="stages">
         {path.stages.map((stage, si) => (
-          <StageView key={stage.id} n={si + 1} stage={stage} data={data} input={input} current={next?.stage === si ? next.step : undefined} focus={focusStage === stage.id} />
+          <StageView
+            key={stage.id}
+            n={si + 1}
+            stage={stage}
+            data={data}
+            input={input}
+            place={(step) => place(si, step)}
+            current={next?.stage === si}
+            focus={focusStage === stage.id}
+            line={!desktop && lines[si].inks.some((x) => x !== 'todo') ? <Sheet lines={[lines[si]]} cols={tablet ? SHEET_COLS : PHONE_SHEET_COLS} label="" /> : undefined}
+          />
         ))}
       </ol>
-      {reader === 'other' && <OtherKanji data={data} />}
-      {skipped.length > 0 && <SkippedList data={data} steps={skipped} />}
+      {desktop && (
+        <aside className="path-sheet" aria-label={t('sheet.title', { level: data.level })}>
+          <Sheet lines={lines} cols={SHEET_COLS} label="" />
+        </aside>
+      )}
+      {(skipped.length > 0 || reader === 'other') && (
+        <div className="path-more">
+          {skipped.length > 0 && <SkippedList data={data} steps={skipped} />}
+          {reader === 'other' && <OtherKanji data={data} />}
+        </div>
+      )}
     </div>
   )
 }
@@ -346,40 +379,36 @@ function OtherKanji({ data }: { data: LevelOutline }) {
   if (extraKanjiLessons === 0) return null
   const all = data.kanji.filter((k) => k.lesson > kanjiLessons)
   return (
-    <Card className="mt-6">
-      <section data-testid="other-kanji" aria-labelledby={`${id}-title`}>
-        <h2 id={`${id}-title`} className="font-semibold">
-          {t('path.other')} <span className="text-sm font-normal text-soft">{t('path.optional')}</span>
-        </h2>
-        <p className="mt-1 text-sm text-soft">{t('path.otherAbout', { n: all.length, level: data.level })}</p>
-        <button type="button" aria-expanded={open} aria-controls={id} onClick={() => setOpen(!open)} className={btn('secondary', 'mt-3')} data-testid="other-kanji-toggle">
-          {t(open ? 'path.otherHide' : 'path.otherShow', { n: extraKanjiLessons })}
-        </button>
-        <ul id={id} hidden={!open} className="mt-3 grid grid-cols-1 gap-2 lg:grid-cols-2">
-          {open &&
-            Array.from({ length: extraKanjiLessons }, (_, i) => {
-              const lesson = kanjiLessons + i + 1
-              const items = all.filter((k) => k.lesson === lesson)
-              return (
-                <li key={lesson}>
-                  <Link
-                    to={`/level/${data.level}/kanji/${lesson}`}
-                    data-testid={`other-kanji-${i + 1}`}
-                    className="flex min-h-11 items-center gap-3 rounded-sm border border-line px-3 py-2 hover:border-act"
-                  >
-                    <span lang="ja" className="min-w-0 flex-1 truncate tracking-wider">
-                      {items.map((k) => k.char).join(' ')}
-                    </span>
-                    <span className="shrink-0 text-xs tabular-nums text-soft">
-                      {t('level.lessonProgress', { n: items.filter((k) => isLearned(cards[k.id])).length, m: items.length })}
-                    </span>
-                  </Link>
-                </li>
-              )
-            })}
-        </ul>
-      </section>
-    </Card>
+    <section className="path-extra" data-testid="other-kanji" aria-labelledby={`${id}-title`}>
+      <h2 id={`${id}-title`} className="font-semibold">
+        {t('path.other')} <span className="text-sm font-normal text-soft">{t('path.optional')}</span>
+      </h2>
+      <p className="measure mt-1 text-sm text-soft">{t('path.otherAbout', { n: all.length, level: data.level })}</p>
+      <button type="button" aria-expanded={open} aria-controls={id} onClick={() => setOpen(!open)} className="mt-1 inline-flex min-h-11 items-center gap-1 font-semibold text-act" data-testid="other-kanji-toggle">
+        {t(open ? 'path.otherHide' : 'path.otherShow', { n: extraKanjiLessons })}
+        <ChevronRight className={open ? 'rotate-90' : ''} />
+      </button>
+      <ul id={id} hidden={!open} className="border-t border-line">
+        {open &&
+          Array.from({ length: extraKanjiLessons }, (_, i) => {
+            const lesson = kanjiLessons + i + 1
+            const items = all.filter((k) => k.lesson === lesson)
+            return (
+              <li key={lesson}>
+                <ListRow
+                  to={`/level/${data.level}/kanji/${lesson}`}
+                  data-testid={`other-kanji-${i + 1}`}
+                  right={<span className="shrink-0 text-sm tabular-nums text-soft">{t('level.lessonProgress', { n: items.filter((k) => isLearned(cards[k.id])).length, m: items.length })}</span>}
+                >
+                  <span lang="ja" className="block truncate tracking-wider">
+                    {items.map((k) => k.char).join(' ')}
+                  </span>
+                </ListRow>
+              </li>
+            )
+          })}
+      </ul>
+    </section>
   )
 }
 
@@ -390,98 +419,81 @@ function About({ children, className = '' }: { children: ReactNode; className?: 
   const id = useId()
   return (
     <div className={className}>
-      <button
-        type="button"
-        aria-expanded={open}
-        aria-controls={id}
-        onClick={() => setOpen(!open)}
-        className="-mx-2 inline-flex min-h-11 items-center gap-1 rounded-sm px-2 text-sm font-medium text-soft hover:text-ink"
-      >
+      <button type="button" aria-expanded={open} aria-controls={id} onClick={() => setOpen(!open)} className="inline-flex min-h-11 items-center gap-1 text-sm text-soft hover:text-ink">
         {t('path.about')}
-        <ChevronRight className={`h-4 w-4 transition-transform ${open ? 'rotate-90' : ''}`} />
+        <ChevronRight className={open ? 'rotate-90' : ''} />
       </button>
-      <div id={id} hidden={!open} className="text-sm text-soft">
+      <div id={id} hidden={!open} className="measure pb-2 text-sm text-soft">
         {children}
       </div>
     </div>
   )
 }
 
-/**
- * One stage of the path. A finished stage is folded to its title and progress (tap to open it); the stage
- * the learner is in shows what it is about, the others keep that behind "About".
- */
+/** One stage of the path. The stage the learner is in is open; the others are folded to their title and progress (press to open). */
 function StageView({
   n,
   stage,
   data,
   input,
+  place,
   current,
   focus,
+  line,
 }: {
   n: number
   stage: PathFile['stages'][number]
   data: LevelOutline
   input: PathInput
-  /** Index of the next step when it is in this stage. */
-  current: number | undefined
+  place: (step: number) => 'now' | 'next' | undefined
+  current: boolean
   focus: boolean
+  /** The stage's line of the sheet. */
+  line?: ReactNode
 }) {
   const t = useT()
+  const id = useId()
   const done = stage.steps.filter((s) => stepState(s, input).complete).length
   const finished = done === stage.steps.length
-  const [open, setOpen] = useState(!finished || focus)
+  const [open, setOpen] = useState(current || focus)
   useEffect(() => {
-    if (focus) setOpen(true)
-  }, [focus])
-  const head = (
-    <>
-      <h2 className="min-w-0 flex-1 text-lg font-bold">
-        {n}. <Name text={stage.title} />
-      </h2>
-      {finished ? (
-        <CheckIcon className="shrink-0 text-act" />
-      ) : null}
-      <span className="shrink-0 text-xs tabular-nums text-soft">{t('level.lessonProgress', { n: done, m: stage.steps.length })}</span>
-    </>
-  )
+    if (current || focus) setOpen(true)
+  }, [current, focus])
   return (
-    <li id={`stage-${stage.id}`} data-testid={`stage-${stage.id}`} data-finished={finished} className="scroll-mt-20">
-      {finished ? (
-        <button
-          type="button"
-          aria-expanded={open}
-          onClick={() => setOpen(!open)}
-          className="flex w-full items-center gap-2 rounded-sm py-1 text-left"
-          data-testid={`stage-toggle-${stage.id}`}
-        >
-          <ChevronRight className={`h-4 w-4 shrink-0 text-soft transition-transform ${open ? 'rotate-90' : ''}`} />
-          {head}
+    <li id={`stage-${stage.id}`} data-testid={`stage-${stage.id}`} data-finished={finished} className={`stage-item ${finished ? 'is-done' : current ? 'is-now' : ''}`}>
+      <h2>
+        <button type="button" aria-expanded={open} aria-controls={id} onClick={() => setOpen(!open)} className="stage-head" data-testid={`stage-toggle-${stage.id}`}>
+          <span className="stage-mark" aria-hidden="true">
+            {finished ? <CheckIcon /> : n}
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="sr-only">{t('path.stage', { n })}: </span>
+            <Name text={stage.title} />
+          </span>
+          <span className="stage-count">
+            {done} / {stage.steps.length}
+          </span>
+          <ChevronRight className={`shrink-0 text-soft ${open ? 'rotate-90' : ''}`} />
         </button>
-      ) : (
-        <div className="flex items-baseline gap-2">{head}</div>
-      )}
-      {open && (
-        <>
-          {current !== undefined ? (
-            <Loc text={stage.about} block className="mb-2 text-sm text-soft" />
-          ) : (
-            <About className="mb-1">
-              <Loc text={stage.about} block />
-            </About>
-          )}
-          <div className="mt-1 grid grid-cols-1 gap-2.5 lg:grid-cols-2">
-            {stage.steps.map((step, ti) => (
-              <StepRow key={pathStepKey(step)} step={step} data={data} input={input} current={current === ti} />
-            ))}
-          </div>
-        </>
-      )}
+      </h2>
+      {line}
+      <div id={id} hidden={!open}>
+        {open && (
+          <>
+            <Loc text={stage.about} block className="stage-about" />
+            <ol className="steps">
+              {stage.steps.map((step, ti) => (
+                <StepRow key={pathStepKey(step)} step={step} data={data} input={input} place={place(ti)} />
+              ))}
+            </ol>
+          </>
+        )}
+      </div>
     </li>
   )
 }
 
-/** "Next step" card for the home and level pages. */
+/** "Next step" card for the level page. */
 export function NextStepCard({ level }: { level: Level }) {
   const state = useOutline(level)
   // While the outline loads the card's space is kept, so the page below does not jump.
@@ -508,7 +520,7 @@ function NextStepBody({ data, path: written }: { data: LevelOutline; path: PathF
       <ProgressBar value={totals.done} max={totals.total} className="mt-2" />
       {step && (
         <p className="mt-3 text-sm">
-          <span className="text-soft">{labelled(lang, t('path.next'))}</span>
+          <span className="text-soft">{labelled(lang, t('path.now'))}</span>
           <span className="font-semibold">
             <StepTitle step={step} data={data} />
           </span>
@@ -521,30 +533,9 @@ function NextStepBody({ data, path: written }: { data: LevelOutline; path: PathF
           </Link>
         )}
         <Link to={`/path/${data.level}`} className={btn('secondary')} data-testid="path-link">
-          {t('path.open')}
+          {t('path.open', { level: data.level })}
         </Link>
       </div>
     </Card>
-  )
-}
-
-/** A level's progress as its study path's: steps done of all steps, as a bar and a percentage. */
-export function LevelPathProgress({ level }: { level: Level }) {
-  const state = useOutline(level)
-  if (state.status !== 'ready' || !state.data.path) return <div className="mt-3 h-[1.875rem]" aria-hidden="true" />
-  return <LevelPathBar data={state.data} path={state.data.path} />
-}
-
-function LevelPathBar({ data, path: written }: { data: LevelOutline; path: PathFile }) {
-  const t = useT()
-  const path = useLearnerPath(written)
-  const input = usePathInput(data)
-  const { done, total } = pathTotals(path, input)
-  const pct = total ? Math.round((done / total) * 100) : 0
-  return (
-    <div className="mt-3" data-testid={`level-progress-${data.level}`} data-done={done} data-total={total}>
-      <ProgressBar value={done} max={total} />
-      <p className="mt-1 text-xs text-soft">{t('home.pathProgress', { n: done, m: total, pct })}</p>
-    </div>
   )
 }

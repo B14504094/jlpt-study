@@ -215,12 +215,12 @@ export interface PathPosition {
   index: number
 }
 
-/** The first step that is not complete (a skipped step is), or undefined when the whole path is done. */
-export function nextStep(path: PathFile, input: PathInput): PathPosition | undefined {
+/** The first step (after `after`) that is not complete (a skipped step is), or undefined when there is none. */
+export function nextStep(path: PathFile, input: PathInput, after?: PathPosition): PathPosition | undefined {
   let index = 0
   for (const [si, stage] of path.stages.entries()) {
     for (const [ti, step] of stage.steps.entries()) {
-      if (!stepState(step, input).complete) return { stage: si, step: ti, index }
+      if (index > (after?.index ?? -1) && !stepState(step, input).complete) return { stage: si, step: ti, index }
       index++
     }
   }

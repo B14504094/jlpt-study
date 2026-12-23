@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test'
+import { openStages } from './path.ts'
 
 // The long topic pages were split (src/data/topicSplits.ts): who finished the old page has finished every part,
 // and an old link opens the page that has the section now.
@@ -9,6 +10,7 @@ test('a finished Numbers and counters is finished in both parts, and an old link
     localStorage.setItem('jlpt.progress.v1', JSON.stringify({ state: { done: { 'topic:numbers:N5': { at: 5, score: 90 } } }, version: 3 }))
   })
   await page.goto('./#/path/N5')
+  await openStages(page)
   const numbers = page.getByTestId('step-topic:numbers')
   const counters = page.getByTestId('step-topic:counters')
   await expect(numbers).toHaveAttribute('data-complete', 'true')

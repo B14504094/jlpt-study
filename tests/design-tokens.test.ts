@@ -38,6 +38,7 @@ describe('design tokens', () => {
       ['on-act', 'act'],
       ['on-act', 'act-strong'],
       ...['paper', 'sheet'].flatMap((bg) => ['good', 'bad'].map((fg) => [fg, bg])),
+      ['faded', 'sheet'],
       ['good', 'good-wash'],
       ['bad', 'bad-wash'],
       ['ink', 'good-wash'],
@@ -55,5 +56,7 @@ describe('design tokens', () => {
     for (const line of ['grid', 'frame', 'line']) expect(contrast(c[line], c.sheet), line).toBeLessThan(2.2)
     expect(contrast(c.grid, c.sheet)).toBeLessThan(contrast(c.soft, c.sheet) / 3)
     for (const bg of ['paper', 'sheet']) expect(contrast(c.edge, c[bg]), bg).toBeGreaterThanOrEqual(3)
+    // The lighter ink of a skipped step reads clearly lighter than ink.
+    expect(contrast(c.faded, c.sheet)).toBeLessThan(contrast(c.ink, c.sheet) / 2.5)
   })
 })

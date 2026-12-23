@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
+import { fromMenu } from './path.ts'
 
 // A skipped path step counts as complete (tick, progress, Continue moves on) with a "Skipped" label,
 // can be unskipped from the step or from the "Skipped steps" list, and loses the label once finished for real.
@@ -16,20 +17,22 @@ test('a skipped step counts as done, is labelled, and can be unskipped', { tag: 
   await expect(kana).toHaveAttribute('data-complete', 'false')
   await expect(page.getByTestId('skipped-steps')).toHaveCount(0)
 
-  await page.getByTestId('skip-kana').click()
+  await fromMenu(page, 'kana', 'skip')
   await expect(kana).toHaveAttribute('data-complete', 'true')
   await expect(kana).toHaveAttribute('data-skipped', 'true')
-  await expect(kana.getByTestId('skipped-label')).toHaveText('已略過')
-  await expect(page.getByTestId('stage-start').getByTestId('unskip-kana')).toHaveText('取消略過')
+  await expect(kana.getByTestId('skipped-label')).toHaveText('已跳過')
+  await page.getByTestId('menu-kana').click()
+  await expect(page.getByTestId('stage-start').getByTestId('unskip-kana')).toHaveText('取消跳過')
+  await page.keyboard.press('Escape')
   await expect(next).toContainText('發音')
   await expect(page.getByTestId('path')).toContainText('已完成 1/119 步')
-  await expect(page.getByTestId('stage-start')).toContainText('1/4')
+  await expect(page.getByTestId('stage-start')).toContainText('1 / 4')
 
   // The list of skipped steps, reached from the progress line.
   await page.getByTestId('skipped-jump').click()
   const list = page.getByTestId('skipped-steps')
   await expect(list).toBeInViewport()
-  await expect(list).toContainText('略過的步驟')
+  await expect(list).toContainText('跳過的步驟')
   await expect(list.getByTestId('skipped-kana')).toHaveText('平假名與片假名')
   await expect(list.getByTestId('skipped-kana')).toHaveAttribute('href', '#/kana')
 
@@ -41,7 +44,7 @@ test('a skipped step counts as done, is labelled, and can be unskipped', { tag: 
   await expect(next).toContainText('平假名與片假名')
 
   // Skip again: it is saved, and the level and home pages count it too.
-  await page.getByTestId('skip-kana').click()
+  await fromMenu(page, 'kana', 'skip')
   await page.reload()
   await expect(kana).toHaveAttribute('data-skipped', 'true')
   await page.goto('./#/level/N5')
@@ -53,10 +56,11 @@ test('a skipped step counts as done, is labelled, and can be unskipped', { tag: 
 test('finishing a skipped step for real removes its Skipped label', async ({ page }) => {
   await start(page, 'en')
   await page.goto('./#/path/N5')
-  await page.getByTestId('skip-kana').click()
-  await page.getByTestId('skip-topic:pronunciation').click()
+  await fromMenu(page, 'kana', 'skip')
+  await fromMenu(page, 'topic:pronunciation', 'skip')
   await expect(page.getByTestId('step-kana').getByTestId('skipped-label')).toHaveText('Skipped')
   await expect(page.getByTestId('skipped-jump')).toHaveText('2 skipped')
+  await page.getByTestId('menu-kana').click()
   await expect(page.getByTestId('stage-start').getByTestId('unskip-kana')).toHaveText('Unskip')
 
   // The learner passes the kana test (as the test page records it).
@@ -70,8 +74,7 @@ test('finishing a skipped step for real removes its Skipped label', async ({ pag
   await expect(kana).toHaveAttribute('data-complete', 'true')
   await expect(kana).toHaveAttribute('data-skipped', 'false')
   await expect(kana.getByTestId('skipped-label')).toHaveCount(0)
-  await expect(page.getByTestId('skip-kana')).toHaveCount(0)
-  await expect(page.getByTestId('unskip-kana')).toHaveCount(0)
+  await expect(page.getByTestId('menu-kana')).toHaveCount(0)
   await expect(page.getByTestId('skipped-steps').getByTestId('skipped-kana')).toHaveCount(0)
   await expect(page.getByTestId('skipped-jump')).toHaveText('1 skipped')
   await expect(page.getByTestId('path')).toContainText('2 of 119 steps done')

@@ -201,7 +201,7 @@ export function TopicBlockView({ block, level }: { block: TopicBlock; level?: Le
       return (
         <ul className="grid gap-2">
           {block.items.map((ex, i) => (
-            <li key={i} className="flex items-start gap-1 rounded-sm bg-paper px-3 py-2">
+            <li key={i} className="flex items-start gap-1 py-1">
               <div className="min-w-0 flex-1">
                 <Ja text={ex.ja} block className="text-lg leading-loose" />
                 <Loc text={{ en: ex.en, zhHant: ex.zhHant }} block className="text-sm text-soft" />
@@ -219,7 +219,7 @@ export function TopicBlockView({ block, level }: { block: TopicBlock; level?: Le
       return (
         <dl className="grid gap-1.5">
           {block.items.map((it, i) => (
-            <div key={i} className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5 rounded-sm bg-paper px-3 py-2">
+            <div key={i} className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5 py-1">
               <dt className="flex items-center gap-1">
                 <Ja text={it.ja} className="text-lg font-semibold leading-loose" />
                 <SpeakButton text={stripFurigana(it.ja)} />
@@ -252,7 +252,7 @@ export function TopicBlockView({ block, level }: { block: TopicBlock; level?: Le
       return (
         <ul className="grid gap-2">
           {block.items.map((it, i) => (
-            <li key={i} className="flex flex-wrap items-center gap-3 rounded-sm bg-paper px-3 py-2">
+            <li key={i} className="flex flex-wrap items-center gap-3 py-1">
               <Ja text={it.word} className="w-16 text-lg font-semibold leading-loose" />
               <PitchWord reading={it.reading} accent={it.accent} />
               <Loc text={it.meaning} className="text-sm text-soft" />

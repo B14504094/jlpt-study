@@ -2,6 +2,7 @@
 @import './styles/tokens.css';
 @import './styles/squares.css';
 @import './styles/practice.css';
+@import './styles/pages.css';
 
 @custom-variant dark (&:where(.dark, .dark *));
 

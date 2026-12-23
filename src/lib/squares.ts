@@ -28,6 +28,8 @@ export interface Cell {
 
 /** Rows of a phone: 8 squares of 44 px. A sentence that needs more than two of them is written without squares. */
 export const PHONE_COLS = 8
+/** Squares of the longest headword (コミュニケーション has 9): a word stays in one row, it never breaks inside. */
+export const WORD_COLS = 10
 export const SHORT_ROWS = 2
 
 const CLOSING = /^[。、，．」』）】？！…ー〜ゃゅょっぁぃぅぇぉャュョッァィゥェォ]/

@@ -1,8 +1,8 @@
-import { useEffect, useRef, type ComponentProps, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type ComponentProps, type CSSProperties, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { useT } from '../i18n/index.ts'
 import { speak, useJapaneseVoice } from '../lib/speech.ts'
-import { ChevronLeft, ChevronRight, CrossIcon, SpeakerIcon } from './icons.tsx'
+import { ChevronLeft, ChevronRight, CrossIcon, DotsIcon, SpeakerIcon } from './icons.tsx'
 import { useFocus } from './Shell.tsx'
 
 type Variant = 'primary' | 'secondary' | 'ghost' | 'danger'
@@ -65,12 +65,26 @@ export function Chip({ children, className = '' }: { children: ReactNode; classN
   )
 }
 
-export function PageHeader({ title, back, right }: { title: ReactNode; back?: string; right?: ReactNode }) {
+export function PageHeader({
+  title,
+  name,
+  width,
+  back,
+  right,
+}: {
+  title: ReactNode
+  /** The title in plain text, when it is drawn in squares. */
+  name?: string
+  /** How wide such a title is, so that on a wider screen `right` stands beside it and not at the far edge. */
+  width?: string
+  back?: string
+  right?: ReactNode
+}) {
   const t = useT()
   const heading = useRef<HTMLHeadingElement>(null)
   // The tab title follows the page heading (WCAG 2.4.2).
   useEffect(() => {
-    const text = heading.current?.textContent?.trim()
+    const text = name ?? heading.current?.textContent?.trim()
     if (text) document.title = `${text} · ${t('app.name')}`
   })
   // A new page puts the keyboard and screen-reader position on its heading, unless a field in the page already has focus.
@@ -92,7 +106,12 @@ export function PageHeader({ title, back, right }: { title: ReactNode; back?: st
           <ChevronLeft />
         </Link>
       )}
-      <h1 ref={heading} tabIndex={-1} className="min-w-0 flex-1 text-title font-bold outline-none">
+      <h1
+        ref={heading}
+        tabIndex={-1}
+        className={`min-w-0 flex-1 text-title font-bold outline-none ${width ? 'sm:grow-0 sm:basis-(--w)' : ''}`}
+        style={width ? ({ '--w': width } as CSSProperties) : undefined}
+      >
         {title}
       </h1>
       {!focus && right}
@@ -180,6 +199,47 @@ export function Segmented<V extends string>({
           {o.label}
         </button>
       ))}
+    </div>
+  )
+}
+
+/** Actions that are seldom needed, behind a button with three dots. Esc, a press elsewhere or a chosen action closes it. */
+export function Menu({ label, describedBy, testid, children }: { label: string; describedBy?: string; testid?: string; children: ReactNode }) {
+  const [open, setOpen] = useState(false)
+  const box = useRef<HTMLDivElement>(null)
+  const button = useRef<HTMLButtonElement>(null)
+  useEffect(() => {
+    if (!open) return
+    const outside = (e: Event) => !box.current?.contains(e.target as Node) && setOpen(false)
+    document.addEventListener('pointerdown', outside)
+    document.addEventListener('focusin', outside)
+    return () => {
+      document.removeEventListener('pointerdown', outside)
+      document.removeEventListener('focusin', outside)
+    }
+  }, [open])
+  const close = () => {
+    setOpen(false)
+    button.current?.focus()
+  }
+  return (
+    <div
+      ref={box}
+      className="menu"
+      onKeyDown={(e) => {
+        if (e.key !== 'Escape' || !open) return
+        e.stopPropagation()
+        close()
+      }}
+    >
+      <button ref={button} type="button" aria-expanded={open} aria-label={label} aria-describedby={describedBy} data-testid={testid} onClick={() => setOpen(!open)} className="menu-button">
+        <DotsIcon />
+      </button>
+      {open && (
+        <div className="menu-list" onClick={close}>
+          {children}
+        </div>
+      )}
     </div>
   )
 }

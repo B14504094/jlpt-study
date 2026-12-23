@@ -125,6 +125,11 @@ export const FlameIcon = (p: P) => (
     <path d="M7 14a5 5 0 0 0 10 0" />
   </Svg>
 )
+export const DotsIcon = (p: P) => (
+  <Svg {...p}>
+    <path d="M5 12h.01M12 12h.01M19 12h.01" strokeWidth={3} />
+  </Svg>
+)
 export const ChevronRight = (p: P) => (
   <Svg {...p}>
     <path d="m9 6 6 6-6 6" />

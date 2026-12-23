@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
+import { openStages } from './path.ts'
 
 // N5's greetings words are vocabulary lesson 37 inside (so saved progress and the other lesson
 // numbers stay as they were) but are studied first, so they are shown by name, never as "Lesson 37".
@@ -10,7 +11,7 @@ const start = (page: Page, lang: 'en' | 'zh-Hant') =>
 test('the greetings lesson is named on the path, the lesson list, its page and its practice', async ({ page }) => {
   await start(page, 'zh-Hant')
   await page.goto('./#/path/N5')
-  await expect(page.getByTestId('path')).toBeVisible()
+  await openStages(page)
   const vocabSteps = page.locator('[data-testid^="step-vocab:"]')
   await expect(vocabSteps.first()).toHaveAttribute('data-testid', 'step-vocab:37')
   // ‧ (U+2027) is the site's middle dot in Chinese text (see wordingProblems).
@@ -41,6 +42,7 @@ test('the greetings lesson is named on the path, the lesson list, its page and i
 test('in English the greetings lesson is "Vocabulary · Greetings"', async ({ page }) => {
   await start(page, 'en')
   await page.goto('./#/path/N5')
+  await openStages(page)
   await expect(page.getByTestId('step-vocab:37')).toContainText('Vocabulary · Greetings')
   await page.goto('./#/level/N5/vocab/37')
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('N5 vocabulary · Greetings')

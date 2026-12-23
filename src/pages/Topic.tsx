@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, Navigate, useLocation, useParams, useSearchParams } from 'react-router'
-import { loadTopic, parseLevelParam, parseTopicParam, topicIndex, useLoad } from '../data/index.ts'
+import { loadTopic, parseLevelParam, parseTopicParam, topicIndex, topicsAt, useLoad } from '../data/index.ts'
 import type { Level, TopicFile, TopicId } from '../data/schema.ts'
 import { movedSection } from '../data/topicSplits.ts'
 import { useT } from '../i18n/index.ts'
@@ -13,13 +13,13 @@ import { useJapaneseVoice } from '../lib/speech.ts'
 import type { Question } from '../lib/types.ts'
 import { useSettings } from '../store/settings.ts'
 import { useProgress } from '../store/progress.ts'
-import { CheckIcon } from '../components/icons.tsx'
 import { Ja } from '../components/Ja.tsx'
+import { LessonEnd, LessonNav, around } from '../components/lesson.tsx'
 import { Loc, Name } from '../components/Loc.tsx'
 import { Session } from '../components/Session.tsx'
 import { QuizRow, SectionBody } from '../components/study.tsx'
 import { RailSlot, SideBox, SideSlot } from '../components/Shell.tsx'
-import { Card, Chip, PageHeader, Segmented, btn } from '../components/ui.tsx'
+import { PageHeader, Segmented } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
 
 const EMPTY = new Map()
@@ -53,30 +53,16 @@ function TopicBody({ file }: { file: TopicFile }) {
   const moved = hash ? movedSection(file.id, page.level, decodeURIComponent(hash.slice(1))) : undefined
   if (moved) return <Navigate to={`/topic/${moved.topic}?level=${page.level}#${moved.section}`} replace />
 
-  const drill = quizCount > 0 && (
-    <Card className="mt-6">
-      <div className="flex flex-wrap items-center gap-2">
-        <h2 className="font-semibold">{t('topic.drill', { level: page.level })}</h2>
-        {done && (
-          <Chip className="bg-wash text-act">
-            <CheckIcon /> {done.score !== undefined ? t('topic.best', { n: done.score }) : t('topic.done')}
-          </Chip>
-        )}
-      </div>
-      <p className="mt-1 text-sm text-soft">{t('topic.drillAbout', { n: quizCount, pct: Math.round(PASS_SHARE * 100) })}</p>
-      <Link to={`/topic/${file.id}/drill/${page.level}`} className={btn('primary', 'mt-3 w-full')} data-testid="topic-drill">
-        {t('common.start')}
-      </Link>
-    </Card>
-  )
+  // The topics of the level in their order, for the one before and the one after.
+  const topics = topicsAt(page.level)
 
   return (
     <div data-testid={`topic-${file.id}`}>
       <PageHeader title={<Name text={info.title} />} back="/learn" />
-      <p className="-mt-2 mb-1">
+      <p className="-mt-3 mb-1">
         <Ja text={info.ja} className="text-lg" />
       </p>
-      <Loc text={info.summary} block className="measure mb-4 text-sm text-soft" />
+      <Loc text={info.summary} block className="measure mb-5 text-soft" />
       {levels.length > 1 && (
         <div className="mb-4">
           <Segmented<Level>
@@ -116,12 +102,11 @@ function TopicBody({ file }: { file: TopicFile }) {
           </ul>
         </SideBox>
       </RailSlot>
-      <nav aria-label={t('topic.contents')} className="mb-4 rounded-sm surface p-3 lg:hidden">
-        <p className="mb-1 text-xs font-semibold text-soft">{t('topic.contents')}</p>
-        <ol className="grid gap-0.5 text-sm sm:grid-cols-2">
+      <nav aria-label={t('topic.contents')} className="topic-contents lg:hidden">
+        <ol className="sm:grid sm:grid-cols-2 sm:gap-x-8">
           {page.sections.map((s, i) => (
             <li key={s.id}>
-              <a href={`#${s.id}`} onClick={(e) => { e.preventDefault(); document.getElementById(s.id)?.scrollIntoView() }} className="text-act hover:underline">
+              <a href={`#${s.id}`} onClick={(e) => { e.preventDefault(); document.getElementById(s.id)?.scrollIntoView() }}>
                 {i + 1}. <Name text={s.title} />
               </a>
             </li>
@@ -129,14 +114,30 @@ function TopicBody({ file }: { file: TopicFile }) {
         </ol>
       </nav>
       {page.sections.map((s, i) => (
-        <section key={s.id} id={s.id} className="mb-8 scroll-mt-20">
-          <h2 className="mb-2 text-lg font-bold">
+        <section key={s.id} id={s.id} className="page-part scroll-mt-20">
+          <h2>
             {i + 1}. <Name text={s.title} />
           </h2>
           <SectionBody section={s} level={page.level} />
         </section>
       ))}
-      {drill}
+      <LessonEnd
+        practice={quizCount > 0 ? `/topic/${file.id}/drill/${page.level}` : undefined}
+        label={t('conjLesson.start')}
+        testid="topic-drill"
+        about={
+          quizCount > 0 && (
+            <>
+              <p>{t('topic.drillAbout', { n: quizCount, pct: Math.round(PASS_SHARE * 100) })}</p>
+              {done && <p className="mt-1 font-semibold text-act">{done.score !== undefined ? t('topic.best', { n: done.score }) : t('topic.done')}</p>}
+            </>
+          )
+        }
+      />
+      <LessonNav
+        {...around(topics, topics.findIndex((x) => x.id === file.id), (x) => ({ to: `/topic/${x.id}?level=${page.level}`, name: <Name text={x.title} /> }))}
+        labels={{ prev: t('topic.prev'), next: t('topic.next') }}
+      />
     </div>
   )
 }

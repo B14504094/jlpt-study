@@ -82,6 +82,27 @@ export function GroupName({ group }: { group: ConjGroup }) {
   return <LangText lang={lang}>{t(`conj.group.${group}` as Key)}</LangText>
 }
 
+/** The longest form that has room beside its name on a phone. */
+const FORM_MAX = 10
+
+/** A form is one word and stays on one line. A longer one (トレーニング‧しなかった) may break once, where its ending starts. */
+function FormText({ w, base, className }: { w: Written; base: string; className?: string }) {
+  const parts: Written[] = [w]
+  if (w.word.length > FORM_MAX) {
+    let same = 0
+    while (same < base.length && base[same] === w.word[same]) same++
+    const ending = w.word.length - same
+    if (same > 0 && ending > 0) parts.splice(0, 1, { word: w.word.slice(0, same), reading: w.reading.slice(0, -ending) }, { word: w.word.slice(same), reading: w.reading.slice(-ending) })
+  }
+  return (
+    <span className={className}>
+      {parts.map((p) => (
+        <Furi key={p.word} w={p} className="inline-block whitespace-nowrap" />
+      ))}
+    </span>
+  )
+}
+
 /** Every form of one word: form name, level, the form with furigana, alternatives and exception notes. */
 export function ConjTable({ word, levels = true, noteAbove }: { word: Conjugable; levels?: boolean; noteAbove?: ConjException }) {
   const t = useT()
@@ -113,13 +134,13 @@ export function ConjTable({ word, levels = true, noteAbove }: { word: Conjugable
                 </tr>
               )}
               <tr className="border-t border-line align-top first:border-t-0" data-form={form}>
-                <th scope="row" className="w-[42%] py-2.5 pr-2 font-normal">
+                <th scope="row" className="w-[42%] min-w-24 py-2.5 pr-2 font-normal">
                   <FormName form={form} />
                 </th>
                 <td className="py-2.5">
                   {result ? (
                     <>
-                      <Furi w={result} className="text-xl" />
+                      <FormText w={result} base={word.word} className="text-lg sm:text-xl" />
                       {result.exception && (
                         <sup className="ml-0.5 text-act" aria-hidden="true">
                           ※
@@ -131,7 +152,7 @@ export function ConjTable({ word, levels = true, noteAbove }: { word: Conjugable
                           {result.alt.map((a, k) => (
                             <span key={a.word}>
                               {k > 0 && '、'}
-                              <Furi w={a} />
+                              <FormText w={a} base={word.word} />
                             </span>
                           ))}
                         </div>
