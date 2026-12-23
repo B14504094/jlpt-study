@@ -12,7 +12,7 @@ export interface QuizRun {
   /** The quiz's address in the app (`/quiz/take/…?…`): its selection and seed. */
   path: string
   mode: 'practice' | 'test'
-  /** null: endless. */
+  /** null: left while there was still an endless mode; known again once it is picked up. */
   total: number | null
   answered: number
   at: number
@@ -43,10 +43,14 @@ export interface SavedAnswers {
 /** Unfinished quizzes kept; starting one more forgets the oldest. */
 export const MAX_RUNS = 5
 export const RUNS_KEY = 'jlpt.quizRuns.v1'
+const RUNS_VERSION = 1
 const answersKey = (id: string) => `jlpt.quizRun:${id}`
 
 const isObject = (x: unknown): x is Record<string, unknown> => !!x && typeof x === 'object' && !Array.isArray(x)
 const isCount = (x: unknown): x is number => Number.isInteger(x) && (x as number) >= 0
+
+/** The address a quiz is kept under: an old link to endless mode is the same quiz as one that goes through all. */
+export const runPath = (path: string) => path.replace(/([?&]n=)endless(?=&|$)/, '$1all')
 
 /** Keep the entries that make sense (an old or hand-edited save must not break Home). */
 export function cleanRuns(saved: unknown): QuizRun[] {
@@ -65,7 +69,7 @@ export function cleanRuns(saved: unknown): QuizRun[] {
     )
     .map((r) => ({
       id: r.id,
-      path: r.path,
+      path: runPath(r.path),
       mode: r.mode,
       total: r.total,
       answered: r.answered,
@@ -76,6 +80,46 @@ export function cleanRuns(saved: unknown): QuizRun[] {
       ...(typeof r.current === 'string' && { current: r.current }),
     }))
     .slice(0, MAX_RUNS)
+}
+
+/**
+ * Endless mode asked everything again and again; a later round marked its items `~1`, `~2` … Now a quiz goes through
+ * everything once, so one that is past its first round is over: its score is that of the first round. (Of a retry,
+ * each item counts once too.) One still in its first round goes on as it is.
+ */
+export function endRounds(run: QuizRun, saved: SavedAnswers): { run: QuizRun; saved: SavedAnswers } | undefined {
+  const later = (x: { id: string }) => /~\d+$/.test(x.id)
+  if (!saved.answers.some(later) && !saved.only?.some(later)) return undefined
+  if (!saved.only) {
+    const answers = saved.answers.filter((x) => !later(x))
+    return { run: { ...run, total: answers.length, answered: answers.length }, saved: { answers } }
+  }
+  const once = <T extends { id: string }>(list: T[]): T[] => {
+    const seen = new Set<string>()
+    return list.map((x) => ({ ...x, id: x.id.replace(/~\d+$/, '') })).filter((x) => !seen.has(x.id) && seen.add(x.id))
+  }
+  const only = once(saved.only)
+  const answers = once(saved.answers)
+  return { run: { ...run, total: only.length, answered: answers.length }, saved: { answers, only } }
+}
+
+/** The saved list, with the endless quizzes that are past their first round ended (and saved so). */
+function loadRuns(saved: unknown): QuizRun[] {
+  const ended: { id: string; saved: SavedAnswers }[] = []
+  const runs = cleanRuns(saved).map((run) => {
+    // Most saves have no such mark, and need not be read here.
+    if (!safeStorage.getItem(answersKey(run.id))?.includes('~')) return run
+    const end = endRounds(run, readAnswers(run.id))
+    if (!end) return run
+    ended.push({ id: run.id, saved: end.saved })
+    return end.run
+  })
+  if (ended.length) {
+    // The list first: the marks in the answers go last, so a save cut short is done again the next time.
+    safeStorage.setItem(RUNS_KEY, JSON.stringify({ state: { runs }, version: RUNS_VERSION }))
+    for (const x of ended) safeStorage.setItem(answersKey(x.id), JSON.stringify(x.saved))
+  }
+  return runs
 }
 
 interface QuizRunsStore {
@@ -106,10 +150,10 @@ export const useQuizRuns = create<QuizRunsStore>()(
     }),
     {
       name: RUNS_KEY,
-      version: 1,
+      version: RUNS_VERSION,
       storage: createJSONStorage(() => safeStorage),
       partialize: (s) => ({ runs: s.runs }),
-      merge: (saved, current) => ({ ...current, runs: cleanRuns(saved) }),
+      merge: (saved, current) => ({ ...current, runs: loadRuns(saved) }),
     },
   ),
 )

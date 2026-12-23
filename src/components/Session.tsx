@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useId, useRef, useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import type { GrammarPoint, VocabItem } from '../data/schema.ts'
-import { labelled, useLang, useT } from '../i18n/index.ts'
+import { labelled, num, useLang, useT } from '../i18n/index.ts'
 import { baseItemId, conjKeyOf } from '../lib/conjDrill.ts'
 import { chosenText, reportable } from '../lib/reports.ts'
 import { ReportButton } from './report.tsx'
@@ -25,8 +25,7 @@ import { Button, Card, ProgressBar, btn } from './ui.tsx'
 
 /** A quiz of any length: its questions are asked for one at a time, and its results are saved by the page. */
 export interface SessionDeck {
-  /** null: no end; the learner stops when they want. */
-  total: number | null
+  total: number
   at: (i: number) => Question | undefined
   /** The results so far (a quiz that is picked up again goes on after them). */
   results: readonly (boolean | null)[]
@@ -116,8 +115,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
   const clearMistake = mode === 'mistakes'
 
   const total = deck ? deck.total : questions.length
-  const endless = total === null
-  const done = stopped || (!endless && index >= total)
+  const done = stopped || index >= total
   const q = (deck ? deck.at(index) : questions[index])!
   const latestDeck = useRef(deck)
   latestDeck.current = deck
@@ -275,11 +273,14 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
     </Link>
   )
   const count = (
-    <span className="shrink-0 text-sm tabular-nums text-slate-600 dark:text-slate-400">{endless ? t('quiz.nth', { n: index + 1 }) : t('practice.progress', { a: index + 1, b: total })}</span>
+    <span className="shrink-0 text-sm tabular-nums text-slate-600 dark:text-slate-400" data-testid={deck && 'quiz-progress'}>
+      {t('practice.progress', { a: num(index + 1), b: num(total) })}
+      {deck && <span className="block text-xs">{t('quiz.left', { n: num(total - results.length) })}</span>}
+    </span>
   )
 
-  const bar = !endless && <ProgressBar value={index} max={total} />
-  const last = !endless && index + 1 >= total
+  const bar = <ProgressBar value={index} max={total} />
+  const last = index + 1 >= total
 
   // On a computer the question is centred and the progress, Quit and the keys sit in a side panel.
   return (
@@ -289,7 +290,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
           <div className="sticky top-6 grid gap-4">
             <SideBox>
               {bar}
-              <div className={`${bar ? 'mt-2 ' : ''}flex items-center justify-between gap-2`}>
+              <div className="mt-2 flex items-center justify-between gap-2">
                 {count}
                 {quit}
               </div>
@@ -309,7 +310,6 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
         <div className="mb-5 flex items-center gap-3">
           {bar}
           {count}
-          {endless && <span className="flex-1" />}
           {quit}
         </div>
       )}
@@ -506,9 +506,17 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
         </div>
       )}
 
-      {endless && results.length > 0 && (
+      {deck && results.length > 0 && !(last && feedback !== null) && (
         <div className="mt-4 text-center">
-          <Button variant="secondary" onClick={() => { setStopped(true); window.scrollTo(0, 0) }} data-testid="quiz-stop">
+          <Button
+            variant="secondary"
+            onClick={() => {
+              if (!window.confirm(t('quiz.stop.confirm', { n: num(results.length) }))) return
+              setStopped(true)
+              window.scrollTo(0, 0)
+            }}
+            data-testid="quiz-stop"
+          >
             {t('quiz.stop')}
           </Button>
         </div>

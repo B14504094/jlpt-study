@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test'
 
-// Custom quizzes of any size: 500, all, a number typed by hand, or endless; saved after every answer and picked up
+// Custom quizzes of any size: 500, a number typed by hand, or all; saved after every answer and picked up
 // from Home; a clock for each question or for the whole test; long results shown a page at a time; and a link that
 // gives a friend the same questions however many there are.
 const start = (page: Page, lang: 'en' | 'zh-Hant' = 'en') =>
@@ -38,7 +38,7 @@ async function chooseLevels(page: Page, levels: string[]) {
 }
 const availableNow = async (page: Page) => {
   await expect(page.getByTestId('available')).toContainText('available')
-  return Number((await page.getByTestId('available').innerText()).match(/\d+/)![0])
+  return Number((await page.getByTestId('available').innerText()).replaceAll(',', '').match(/\d+/)![0])
 }
 
 test('the size can be 500, all, or any number up to what the sources have', async ({ page }) => {
@@ -48,15 +48,15 @@ test('the size can be 500, all, or any number up to what the sources have', asyn
   const all = await availableNow(page)
   expect(all).toBeGreaterThan(5000)
   const sizes = page.getByRole('radiogroup', { name: 'Number of questions' })
-  expect(await sizes.getByRole('radio').allInnerTexts()).toEqual(['10', '20', '50', '100', '200', '500', 'All', 'Custom'])
+  expect(await sizes.getByRole('radio').allInnerTexts()).toEqual(['10', '20', '50', '100', '200', '500', 'Custom', 'Go through all'])
   await sizes.getByRole('radio', { name: '500' }).click()
   await expect(page.getByTestId('quiz-start')).toHaveText('Start: 500 questions')
-  await sizes.getByRole('radio', { name: 'All' }).click()
-  await expect(page.getByTestId('quiz-start')).toHaveText(`Start: ${all} questions`)
+  await sizes.getByRole('radio', { name: 'Go through all' }).click()
+  await expect(page.getByTestId('quiz-start')).toHaveText(`Start: ${all.toLocaleString('en-US')} questions`)
   await sizes.getByRole('radio', { name: 'Custom' }).click()
   const box = page.getByTestId('count-input')
   await box.fill('1234')
-  await expect(page.getByTestId('quiz-start')).toHaveText('Start: 1234 questions')
+  await expect(page.getByTestId('quiz-start')).toHaveText('Start: 1,234 questions')
   // No more than there are; and the box can be emptied while typing.
   await box.fill('99999')
   await expect(box).toHaveValue(String(all))
@@ -72,7 +72,7 @@ test('a quiz of 1,000 questions starts within a second', async ({ page }) => {
   await chooseLevels(page, ['N5', 'N4'])
   await page.getByRole('radiogroup', { name: 'Number of questions' }).getByRole('radio', { name: 'Custom' }).click()
   await page.getByTestId('count-input').fill('1000')
-  await expect(page.getByTestId('quiz-start')).toHaveText('Start: 1000 questions')
+  await expect(page.getByTestId('quiz-start')).toHaveText('Start: 1,000 questions')
   // Timed in the page, from the click to the first question on the screen.
   const timeTo = (click: string) =>
     page.evaluate(
@@ -86,14 +86,14 @@ test('a quiz of 1,000 questions starts within a second', async ({ page }) => {
       click,
     )
   const started = await timeTo('quiz-start')
-  await expect(page.getByText('1 / 1000').first()).toBeVisible()
+  await expect(page.getByText('1 / 1,000').first()).toBeVisible()
   expect(started).toBeLessThan(1000)
 
   // Opened again after a reload, from Home: the lessons are loaded again too.
   // (Any type of question can come first, also a typed one: skip them.)
   for (const n of [2, 3]) {
     await page.getByRole('button', { name: 'Skip' }).click()
-    await expect(page.getByText(`${n} / 1000`).first()).toBeVisible()
+    await expect(page.getByText(`${n} / 1,000`).first()).toBeVisible()
   }
   // Other tests running at the same time can only make it slower, so the best of three counts.
   let resumed = Infinity
@@ -102,7 +102,7 @@ test('a quiz of 1,000 questions starts within a second', async ({ page }) => {
     await page.reload()
     await expect(page.getByTestId('resume-quiz')).toBeVisible()
     resumed = Math.min(resumed, await timeTo('resume-quiz'))
-    await expect(page.getByText('3 / 1000').first()).toBeVisible()
+    await expect(page.getByText('3 / 1,000').first()).toBeVisible()
   }
   test.info().annotations.push({ type: 'time', description: `start ${Math.round(started)} ms, resume after a reload ${Math.round(resumed)} ms` })
   expect(resumed).toBeLessThan(1000)
@@ -229,36 +229,172 @@ test('New questions are made the new way and for the learner, also from an old l
   }
 })
 
-test('endless mode: no repeats until everything was asked, then on until Stop, and the results', { tag: '@live' }, async ({ page }) => {
-  await start(page)
+/** Only the exam's question types of the first N5 grammar lesson: a short quiz that has all of something. */
+async function smallPool(page: Page): Promise<number> {
   await page.goto('./#/quiz?level=N5')
   await page.getByTestId('src-grammar:N5:1').click()
   for (const box of await page.getByTestId('types-other').getByRole('checkbox').all()) await box.uncheck()
-  const all = await availableNow(page)
-  await page.getByTestId('endless').check()
-  // It takes the place of the number of questions, and is only for Practice.
-  await expect(page.getByRole('radiogroup', { name: 'Number of questions' })).toHaveCount(0)
-  await page.getByRole('radiogroup', { name: 'Mode' }).getByRole('radio', { name: 'Test' }).click()
+  return availableNow(page)
+}
+const chooseAll = (page: Page) => page.getByRole('radiogroup', { name: 'Number of questions' }).getByRole('radio', { name: 'Go through all' }).click()
+
+test('Go through all: every question exactly once, then the results come by themselves', { tag: '@live' }, async ({ page }) => {
+  await start(page)
+  const all = await smallPool(page)
+  // One option for everything, in both modes; no separate switch.
   await expect(page.getByTestId('endless')).toHaveCount(0)
-  await expect(page.getByRole('radiogroup', { name: 'Number of questions' })).toBeVisible()
+  await chooseAll(page)
+  await page.getByRole('radiogroup', { name: 'Mode' }).getByRole('radio', { name: 'Test' }).click()
+  await expect(page.getByTestId('quiz-start')).toHaveText(`Start: ${all} questions`)
   await page.getByRole('radiogroup', { name: 'Mode' }).getByRole('radio', { name: 'Practice' }).click()
-  await page.getByTestId('endless').check()
-  await expect(page.getByTestId('quiz-start')).toHaveText('Start endless mode')
+  await expect(page.getByTestId('quiz-start')).toHaveText(`Start: ${all} questions`)
   await page.getByTestId('quiz-start').click()
 
-  await expect(page.getByTestId('quiz-stop')).toHaveCount(0)
-  const seen = await answer(page, all + 2)
-  expect(new Set(seen.slice(0, all)).size).toBe(all)
-  expect(new Set(seen).size).toBe(all)
-  await expect(page.getByText(`Question ${all + 3}`).first()).toBeVisible()
+  const progress = page.getByTestId('quiz-progress')
+  await expect(progress).toContainText(`1 / ${all}`)
+  await expect(progress).toContainText(`${all} left`)
+  // Answered counts at once, before Next.
+  const seen = [(await question(page).getAttribute('data-items'))!]
+  await page.keyboard.press('1')
+  await expect(page.getByTestId('feedback')).toBeVisible()
+  await expect(progress).toContainText(`${all - 1} left`)
+  await page.getByTestId('next').click()
+  seen.push(...(await answer(page, 1)))
+  await expect(progress).toContainText(`3 / ${all}`)
+  await expect(progress).toContainText(`${all - 2} left`)
   // It can be left and resumed like any quiz.
   await page.reload()
-  await expect(page.getByText(`Question ${all + 3}`).first()).toBeVisible()
-  await page.getByTestId('quiz-stop').click()
-  await expect(page.getByTestId('quiz-score')).toContainText(`of ${all + 2} correct`)
+  await expect(progress).toContainText(`3 / ${all}`)
+  seen.push(...(await answer(page, all - 2)))
+  expect(new Set(seen).size).toBe(all)
+  // No Stop, no further question: the results.
+  await expect(page.getByTestId('quiz-score')).toContainText(`of ${all} correct`)
+  await expect(question(page)).toHaveCount(0)
   await page.goto('./#/')
   await expect(page.getByTestId('level-N5')).toBeVisible()
   await expect(page.getByTestId('resume-card')).toHaveCount(0)
+})
+
+test('Go through all as a test: every question once, and the last one is the end', async ({ page }) => {
+  await start(page)
+  const all = await smallPool(page)
+  await chooseAll(page)
+  await page.getByRole('radiogroup', { name: 'Mode' }).getByRole('radio', { name: 'Test' }).click()
+  await page.getByTestId('quiz-start').click()
+  // Its address says so too, for Recent quizzes and Change the quiz.
+  await expect(page.getByTestId('question')).toBeVisible()
+  expect(page.url()).toContain('n=all')
+  const seen: string[] = []
+  for (let i = 1; i <= all; i++) {
+    await expect(page.getByTestId('quiz-progress').first()).toContainText(`${i} / ${all}`)
+    await expect(page.getByTestId('quiz-progress').first()).toContainText(`${all - i + 1} left`)
+    seen.push(await asked(page))
+    await page.getByTestId('option-0').click()
+    await expect(page.getByTestId('quiz-progress').first()).toContainText(`${all - i} left`)
+    if (i < all) await page.getByTestId('test-next').click()
+  }
+  expect(new Set(seen).size).toBe(all)
+  await expect(page.getByTestId('test-next')).toHaveCount(0)
+  await page.getByRole('button', { name: 'Finish test' }).last().click()
+  await expect(page.getByTestId('quiz-score')).toContainText(`of ${all} correct`)
+})
+
+test('Stop ends a practice quiz early: results for what was answered, and the wrong ones again', async ({ page }) => {
+  await start(page, 'zh-Hant')
+  await page.goto(link('vocab:N5:3-4', 'all'))
+  await expect(page.getByTestId('quiz-about')).toContainText('全部做完')
+  await page.getByTestId('quiz-begin').click()
+  const stop = page.getByTestId('quiz-stop')
+  await expect(question(page)).toBeVisible()
+  await expect(stop).toHaveCount(0)
+  await answer(page, 6)
+  // Changing one's mind keeps the place.
+  page.once('dialog', (d) => d.dismiss())
+  await stop.click()
+  await expect(page.getByTestId('quiz-progress')).toContainText('7 / ')
+  page.once('dialog', (d) => d.accept())
+  await stop.click()
+  await expect(page.getByTestId('quiz-score')).toContainText('共 6 題')
+  const retry = page.getByTestId('quiz-retry-wrong')
+  await expect(retry).toContainText('只練錯題')
+  const wrong = Number((await retry.innerText()).match(/\d+/)![0])
+  await retry.click()
+  await expect(page.getByTestId('quiz-progress')).toContainText(`1 / ${wrong}`)
+})
+
+test('an unfinished quiz of the old endless mode goes on in its first round, and past it shows the results', async ({ page }) => {
+  await start(page)
+  // A small quiz shared from endless mode, with the mark it had then: it opens as Go through all, as the same quiz.
+  await page.goto('./#/quiz/take/3?src=vocab:N5:3&types=meaning,wordListen&n=endless&order=mixed&mode=practice&v=2&rd=other&seed=3&fp=1krs5sm')
+  await expect(page.getByTestId('quiz-about')).toContainText('Go through all')
+  await expect(page.getByTestId('quiz-differs')).toHaveCount(0)
+  const url = link('vocab:N5:5', 'endless')
+  await page.goto(url)
+  await expect(page.getByTestId('quiz-about')).toContainText('Go through all')
+  await page.getByTestId('quiz-begin').click()
+  const first = await answer(page, 3)
+  const all = Number((await page.getByTestId('quiz-progress').innerText()).match(/\/ (\d+)/)![1])
+  /** The save as endless mode wrote it: no total, its own address, and a mark on the items of a later round. */
+  const asBefore = (rounds: boolean) =>
+    page.evaluate((rounds) => {
+      const s = JSON.parse(localStorage.getItem('jlpt.quizRuns.v1')!)
+      const run = s.state.runs[0]
+      const key = `jlpt.quizRun:${run.id}`
+      const { answers } = JSON.parse(localStorage.getItem(key)!)
+      if (rounds) answers.push(...answers.slice(0, 2).map((x: { id: string }) => ({ ...x, id: `${x.id}~1` })))
+      Object.assign(run, { total: null, answered: answers.length, path: run.path.replace('n=all', 'n=endless') })
+      localStorage.setItem(key, JSON.stringify({ answers }))
+      localStorage.setItem('jlpt.quizRuns.v1', JSON.stringify(s))
+    }, rounds)
+
+  await page.goto('./#/')
+  await expect(page.getByTestId('resume-card')).toBeVisible()
+  await asBefore(false)
+  await page.reload()
+  await expect(page.getByTestId('resume-progress')).toHaveText('3 questions answered')
+  await page.getByTestId('resume-quiz').click()
+  await expect(page.getByTestId('quiz-progress')).toContainText(`4 / ${all}`)
+  const rest = await answer(page, all - 4)
+  // The last question is left open: all but one of them are different so far.
+  const last = (await question(page).getAttribute('data-items'))!
+  expect(new Set([...first, ...rest, last]).size).toBe(all)
+  await page.keyboard.press('s')
+  await expect(page.getByTestId('quiz-score')).toContainText(`of ${all} correct`)
+
+  // Again, but this one is in its second round.
+  await page.goto(url)
+  await page.getByTestId('quiz-begin').click()
+  for (let i = 1; i < all; i++) {
+    await expect(page.getByTestId('quiz-progress')).toContainText(`${i} / ${all}`)
+    await page.keyboard.press('s')
+  }
+  await page.keyboard.press('1')
+  await expect(page.getByTestId('feedback')).toBeVisible()
+  await page.goto('./#/')
+  await expect(page.getByTestId('resume-card')).toBeVisible()
+  await asBefore(true)
+  await page.reload()
+  await expect(page.getByTestId('resume-progress')).toHaveText(`${all} of ${all} answered`)
+  await expect(page.getByTestId('resume-quiz')).toHaveText('See results')
+  await page.getByTestId('resume-quiz').click()
+  await expect(page.getByTestId('quiz-score')).toContainText(`of ${all} correct`)
+  await page.goto('./#/')
+  await expect(page.getByTestId('level-N5')).toBeVisible()
+  await expect(page.getByTestId('resume-card')).toHaveCount(0)
+})
+
+test('a preset of the old endless mode opens as Go through all', async ({ page }) => {
+  await start(page)
+  await page.addInitScript(() => {
+    const config = { sources: ['grammar:N5:1'], types: ['grammarFill'], order: 'mixed', mode: 'practice', count: 'endless', v: 2 }
+    localStorage.setItem('jlpt.quizzes.v1', JSON.stringify({ state: { presets: [{ id: 'p', name: 'mine', at: 1, config }], recent: [] }, version: 3 }))
+  })
+  await page.goto('./#/quiz')
+  const preset = page.getByTestId('presets').locator('li')
+  await expect(preset).toContainText('Go through all')
+  await preset.getByRole('button', { name: 'Start' }).click()
+  await expect(page.getByTestId('quiz-progress')).toContainText('1 / ')
+  expect(page.url()).toContain('n=all')
 })
 
 test('a link to 1,000 questions gives a friend with the other reader profile the same ones', { tag: '@live' }, async ({ page, browser }) => {
@@ -281,7 +417,7 @@ test('a link to 1,000 questions gives a friend with the other reader profile the
     const pager = p.getByTestId('numbers-pager')
     await expect(pager).toContainText('1–50')
     for (let k = 0; k < 19; k++) await pager.getByRole('button').last().click()
-    await expect(pager).toContainText('951–1000')
+    await expect(pager).toContainText('951–1,000')
     await p.getByRole('button', { name: /1000/ }).last().click()
     out.push(await asked(p))
     return out
@@ -293,7 +429,7 @@ test('a link to 1,000 questions gives a friend with the other reader profile the
   const other = await friend.newPage()
   await other.addInitScript(() => localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang: 'en', reader: 'chinese' }, version: 1 })))
   await other.goto(url)
-  await expect(other.getByTestId('quiz-about')).toContainText('1000 questions')
+  await expect(other.getByTestId('quiz-about')).toContainText('1,000 questions')
   await expect(other.getByTestId('quiz-differs')).toHaveCount(0)
   await other.getByTestId('quiz-begin').click()
   expect(await look(other)).toEqual(mine)
@@ -377,9 +513,9 @@ test('a clock for each question goes on to the next one when the time is up, and
   await page.getByTestId('test-next').click()
   // The next question gets the full time, then time runs out on it.
   await expect(page.getByRole('timer')).toHaveText(/^0:(20|19)$/)
-  await expect(page.getByText('Question 2 of 3').first()).toBeVisible()
+  await expect(page.getByText('2 / 3').first()).toBeVisible()
   await page.clock.runFor(21_000)
-  await expect(page.getByText('Question 3 of 3').first()).toBeVisible()
+  await expect(page.getByText('3 / 3').first()).toBeVisible()
   await page.clock.runFor(21_000)
   await expect(page.getByTestId('quiz-score')).toContainText('of 3 correct')
   await expect(page.getByTestId('quiz-score')).toContainText('2 skipped')

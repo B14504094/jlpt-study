@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router'
-import { useT, type Key } from '../i18n/index.ts'
+import { num, useT, type Key } from '../i18n/index.ts'
 import { useProgress } from '../store/progress.ts'
 import { secondsLeft } from '../lib/clock.ts'
 import { chosenText, reportable } from '../lib/reports.ts'
@@ -217,7 +217,16 @@ export function Test<A extends TestAnswer = number | null>({ questions, deck, mi
       {clock(Math.max(left, 0), (minutes ?? 0) > 180)}
     </span>
   )
-  const count = <span className="whitespace-nowrap font-semibold">{t('checkpoint.q', { a: index + 1, b: total })}</span>
+  // With a clock for each question what was passed cannot be answered any more: only what is still to come is left.
+  const toDo = perQuestion ? total - index - (answers[index] === null ? 0 : 1) : total - answered
+  const count = deck ? (
+    <span className="whitespace-nowrap font-semibold tabular-nums" data-testid="quiz-progress">
+      {t('practice.progress', { a: num(index + 1), b: num(total) })}
+      <span className="block text-xs font-normal text-slate-600 dark:text-slate-400">{t('quiz.left', { n: num(toDo) })}</span>
+    </span>
+  ) : (
+    <span className="whitespace-nowrap font-semibold">{t('checkpoint.q', { a: index + 1, b: total })}</span>
+  )
   const about = (
     <>
       {q.section && <span>· {t(`section.${q.section}` as Key)} </span>}
@@ -313,7 +322,7 @@ export function Test<A extends TestAnswer = number | null>({ questions, deck, mi
       {t('checkpoint.finish')}
     </Button>
   )
-  const leftText = <p className="mt-5 text-sm text-slate-600 dark:text-slate-300">{t('checkpoint.left', { n: total - answered })}</p>
+  const leftText = !deck && <p className="mt-5 text-sm text-slate-600 dark:text-slate-300">{t('checkpoint.left', { n: total - answered })}</p>
 
   // On a computer the question is centred; the clock, progress and question list sit in a side panel.
   if (desktop)
@@ -322,7 +331,7 @@ export function Test<A extends TestAnswer = number | null>({ questions, deck, mi
         {guard && <LeaveGuard active message={t('checkpoint.quitConfirm')} />}
         <div className="mx-auto w-full max-w-2xl">
           <p className="mb-3 text-sm text-slate-600 dark:text-slate-400">
-            {count} {about}
+            {!deck && count} {about}
           </p>
           {question}
           {prevNext}

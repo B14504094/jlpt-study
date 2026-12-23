@@ -161,47 +161,70 @@ describe('a quiz of any size', () => {
   })
 })
 
-describe('endless mode', () => {
-  const cfg = config({ sources: WORDS, types: ['meaning', 'wordListen'], count: 'endless' })
-
-  it('asks everything once before anything comes again, and then goes on', () => {
-    const deck = quizDeck(cfg, content, 11)
-    expect(deck.total).toBeNull()
-    const n = deck.available
-    const key = (i: number) => deck.slot(i)!.id.split('~')[0]
-    for (let round = 0; round < 4; round++) {
-      const keys = Array.from({ length: n }, (_, i) => key(round * n + i))
-      expect(new Set(keys).size, `round ${round + 1}`).toBe(n)
+describe('going through all', () => {
+  it.each(['practice', 'test'] as const)('%s: asks every available question exactly once, then ends', (mode) => {
+    for (const order of ['mixed', 'grouped'] as const) {
+      const cfg = config({ count: 'all', mode, order })
+      const deck = quizDeck(cfg, content, 11)
+      expect(deck.total).toBe(deck.available)
+      expect(deck.total).toBeGreaterThan(5000)
+      const list = ids(deck)
+      expect(new Set(list).size).toBe(list.length)
+      // Every item of every source that can be asked at all, and no other.
+      const units = [...availableUnits(cfg, content).values()].flat()
+      const can = units.filter((u) => u.types.some((t) => u.make(t, mulberry32(1)))).map((u) => u.key)
+      expect(new Set(list)).toEqual(new Set(can))
+      // No second round.
+      expect(deck.slot(deck.total)).toBeUndefined()
+      expect(deck.at(deck.total)).toBeUndefined()
+      expect(deck.at(deck.total - 1)).toBeDefined()
     }
-    // Another order each time, and what ended a round does not start the next.
-    expect(Array.from({ length: n }, (_, i) => key(n + i))).not.toEqual(Array.from({ length: n }, (_, i) => key(i)))
-    for (let round = 1; round < 4; round++) {
-      const last = new Set(Array.from({ length: 10 }, (_, i) => key(round * n - 1 - i)))
-      for (let i = 0; i < 10; i++) expect(last.has(key(round * n + i))).toBe(false)
-    }
-    expect(new Set(ids(deck, 3 * n)).size).toBe(3 * n)
   })
 
-  it('asks an item in another way the next time, where it has one', () => {
-    const deck = quizDeck(cfg, content, 12)
-    const n = deck.available
-    const as = (round: number) => new Map(Array.from({ length: n }, (_, i) => deck.slot(round * n + i)!).map((s) => [s.id.split('~')[0], s.type]))
-    const [a, b] = [as(0), as(1)]
-    for (const [k, type] of a) expect(b.get(k), k).not.toBe(type)
+  it('a quiz with a number ends at that number', () => {
+    for (const count of [1, 10, 333]) {
+      const deck = quizDeck(config({ count }), content, 5)
+      expect(deck.total).toBe(count)
+      expect(deck.slot(count - 1)).toBeDefined()
+      expect(deck.slot(count)).toBeUndefined()
+    }
   })
 
-  it('goes on with a pool of one, and stops at once with an empty one', () => {
-    const one = quizDeck(config({ sources: ['mistakes'], lists: { mistakes: [N5.vocab[0].id] }, count: 'endless' }), content, 1)
-    expect(one.available).toBe(1)
-    expect(one.at(40)).toBeDefined()
-    const none = quizDeck(config({ sources: ['vocab:N5:999'], count: 'endless' }), content, 1)
+  it('comes in another order with another seed', () => {
+    const cfg = config({ sources: WORDS, count: 'all' })
+    const [a, b] = [ids(quizDeck(cfg, content, 1)), ids(quizDeck(cfg, content, 2))]
+    expect(a).not.toEqual(b)
+    expect(new Set(a)).toEqual(new Set(b))
+  })
+
+  it('works with one question, and with none', () => {
+    const one = quizDeck(config({ sources: ['mistakes'], lists: { mistakes: [N5.vocab[0].id] }, count: 'all' }), content, 1)
+    expect(one.total).toBe(1)
+    expect(one.at(0)).toBeDefined()
+    expect(one.at(1)).toBeUndefined()
+    const none = quizDeck(config({ sources: ['vocab:N5:999'], count: 'all' }), content, 1)
     expect(none.total).toBe(0)
     expect(none.at(0)).toBeUndefined()
+  })
+
+  it('a link to the old endless mode goes through all, with the questions its first round had', () => {
+    const cfg = config({ sources: WORDS, count: 'all' })
+    const mine = quizDeck(cfg, content, 3)
+    for (const mode of ['practice', 'test'] as const) {
+      const old = encodeQuiz({ config: { ...cfg, mode }, seed: 3, fingerprint: mine.fingerprint() }).replace('n=all', 'n=endless')
+      expect(old).toContain('n=endless')
+      expect(decodeQuiz(old)!.config).toEqual(decodeQuiz(old.replace('n=endless', 'n=all'))!.config)
+      expect(decodeQuiz(old)!.config.count).toBe('all')
+    }
+    // The first questions of such a link, as they were when there was an endless mode.
+    const link = 'src=vocab:N5:3-4&types=meaning,wordListen&n=endless&order=mixed&mode=practice&v=2&rd=other&seed=3&fp=1j4diij'
+    const shared = decodeQuiz(link)!
+    expect(quizDeck(shared.config, content, shared.seed).fingerprint()).toBe(shared.fingerprint)
   })
 })
 
 describe('share links of long quizzes', () => {
-  it.each([250, 1000, 5000, 'all', 'endless'] as const)('%s: a friend gets exactly the same questions', (count) => {
+  it.each([250, 1000, 5000, 'all'] as const)('%s: a friend gets exactly the same questions', (count) => {
     const cfg = config({ count, reader: 'other' })
     const mine = quizDeck(cfg, content, 2024)
     const link = encodeQuiz({ config: cfg, seed: 2024, fingerprint: mine.fingerprint() })
@@ -209,7 +232,7 @@ describe('share links of long quizzes', () => {
     expect(friend.config.count).toBe(count)
     const theirs = quizDeck(friend.config, content, friend.seed)
     expect(theirs.fingerprint()).toBe(friend.fingerprint)
-    const n = Math.min(mine.total ?? 1500, 1500)
+    const n = Math.min(mine.total, 1500)
     expect(ids(theirs, n)).toEqual(ids(mine, n))
     // Also when they jump ahead: a question does not depend on the ones made before it.
     for (const i of [n - 1, 777 % n, 0]) expect(theirs.at(i)).toEqual(mine.at(i))
@@ -262,8 +285,8 @@ describe('share links of long quizzes', () => {
     expect(decodeQuiz(`${base}&n=1500`)!.config.count).toBe(1500)
     expect(decodeQuiz(`${base}&n=${MAX_COUNT + 1}`)).toBeUndefined()
     expect(decodeQuiz(`${base}&n=lots`)).toBeUndefined()
-    // A test must end.
-    expect(decodeQuiz(`${base}&n=endless&mode=test`)).toBeUndefined()
+    // Links from before the long quizzes had no such words.
+    expect(decodeQuiz('src=vocab:N5:3&types=meaning&seed=1&n=endless')).toBeUndefined()
     expect(decodeQuiz(`${base}&n=50&mode=test&sec=30`)!.config).toMatchObject({ perQuestion: 30 })
     expect(decodeQuiz(`${base}&n=50&mode=test&min=600`)!.config).toMatchObject({ minutes: 600 })
     expect(decodeQuiz(`${base}&n=50&mode=practice&sec=30`)!.config.perQuestion).toBeUndefined()
@@ -310,14 +333,18 @@ describe('picking a quiz up again', () => {
     expect(questions(deck).every(Boolean)).toBe(true)
   })
 
-  it('works without an end too', () => {
-    const endless = config({ sources: ['vocab:N5:3'], types: ['meaning', 'wordListen'], count: 'endless' })
-    const deck = quizDeck(endless, content, 9)
-    const done = [3, 1, 2].map((i) => deck.slot(i)!)
-    const again = resumeDeck(quizDeck(endless, content, 9), done).deck
-    expect(again.total).toBeNull()
-    expect(ids(again, 4)).toEqual([...done.map((s) => s.id), deck.slot(0)!.id])
-    expect(new Set(ids(again, 2 * deck.available)).size).toBe(2 * deck.available)
+  it('a quiz that was all answered stays over, also when the lessons have more by now', () => {
+    const all = config({ sources: WORDS, count: 'all' })
+    const fewer: QuizContent = { ...content, levels: new Map([['N5', { ...N5, vocab: N5.vocab.filter((v) => v.id !== N5.vocab.find((x) => x.lesson === 3)!.id) }]]) }
+    const done = allSlots(quizDeck(all, fewer, 9))
+    const now = quizDeck(all, content, 9)
+    expect(now.total).toBe(done.length + 1)
+    const over = resumeDeck(now, done, true).deck
+    expect(over.total).toBe(done.length)
+    expect(over.at(done.length)).toBeUndefined()
+    expect(ids(over)).toEqual(done.map((s) => s.id))
+    // One that was still going on asks the new question too.
+    expect(resumeDeck(now, done.slice(0, 5)).deck.total).toBe(done.length + 1)
   })
 
   it('the wrong ones are asked again as they were', () => {

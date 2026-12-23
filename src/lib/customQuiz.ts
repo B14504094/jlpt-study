@@ -207,8 +207,11 @@ export function canonicalSources(keys: readonly string[]): string[] {
 export type QuizMode = 'practice' | 'test'
 export type QuizOrder = 'mixed' | 'grouped'
 
-/** How many questions: a number, everything the sources have, or (Practice) questions until the learner stops. */
-export type QuizCount = number | 'all' | 'endless'
+/** How many questions: a number, or everything the sources have, each once. */
+export type QuizCount = number | 'all'
+
+/** `endless` is what the first long quizzes had for "until the learner stops": such links and saves go through all once. */
+export const asCount = <T>(count: T | 'endless'): T | 'all' => (count === 'endless' ? 'all' : (count as T))
 
 export interface QuizConfig {
   /** Source keys (`vocab:N5:3` …), `mistakes` and `due`. */
@@ -868,13 +871,12 @@ export function decodeQuiz(search: string | URLSearchParams): SharedQuiz | undef
   const p = typeof search === 'string' ? new URLSearchParams(search) : search
   const sources = canonicalSources(unpackSources((p.get('src') ?? '').split(',').filter(Boolean)))
   const types = (p.get('types') ?? '').split(',').filter((t): t is QType => (QTYPES as readonly string[]).includes(t))
-  const n = p.get('n')
+  const n = asCount(p.get('n'))
   const v2 = p.get('v') === '2'
   const seed = clampInt(p.get('seed'), 0, 0xffffffff)
   const mode: QuizMode = p.get('mode') === 'test' ? 'test' : 'practice'
   const order: QuizOrder = p.get('order') === 'grouped' ? 'grouped' : 'mixed'
-  // Questions without end are for Practice: a test has to end to be marked.
-  const count = v2 && n === 'all' ? n : v2 && n === 'endless' && mode === 'practice' ? n : clampInt(n, 1, v2 ? MAX_COUNT : SHORT_MAX)
+  const count = v2 && n === 'all' ? n : clampInt(n, 1, v2 ? MAX_COUNT : SHORT_MAX)
   if (!sources.length || !types.length || count === undefined || seed === undefined) return undefined
   // A link carries the items behind the sharer's mistakes and due cards; a list without them is dropped.
   const lists: Partial<Record<Personal, string[]>> = {}

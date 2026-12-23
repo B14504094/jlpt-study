@@ -1,5 +1,5 @@
 /**
- * The questions of a custom quiz of any size, or without end.
+ * The questions of a custom quiz of any size.
  *
  * First a plan: which item is asked, from which source, as which type and in what order. It is a light list, so
  * thousands of questions take a few milliseconds. The questions themselves are made in chunks, when the learner gets
@@ -32,8 +32,7 @@ export interface Slot {
 }
 
 export interface QuizDeck {
-  /** null: no end (Practice until the learner stops). */
-  total: number | null
+  total: number
   /** How many questions the sources have, each asked once. */
   available: number
   slot: (i: number) => Slot | undefined
@@ -84,14 +83,9 @@ interface Planned extends Slot {
   kind: PracticeType
 }
 
-/** A later round of an endless quiz asks an item again under another id. */
-const slotId = (key: string, round: number) => (round ? `${key}~${round}` : key)
-
 function plannedDeck(config: QuizConfig, content: QuizContent, seed: number): QuizDeck {
   const pool = cachedPool(config, content)
-  const endless = config.count === 'endless' && pool.size > 0
-  const want = typeof config.count === 'number' ? Math.min(config.count, pool.size) : pool.size
-  const total = endless ? null : want
+  const total = typeof config.count === 'number' ? Math.min(config.count, pool.size) : pool.size
   const types = typesForMode(config.types, config.mode)
   const units = new Map<string, { unit: Unit; source: string }>()
   for (const { source, units: us } of pool.sources) for (const unit of us) units.set(unit.key, { unit, source })
@@ -101,7 +95,7 @@ function plannedDeck(config: QuizConfig, content: QuizContent, seed: number): Qu
     return q && { q: { ...q, qid: `cq-${id}-${type}` }, source, type }
   }
 
-  // Each source takes its types in turn, in an order of its own, and goes on with them in the next round.
+  // Each source takes its types in turn, in an order of its own.
   const queues = pool.sources.map(({ source, units: us }) => ({
     source,
     units: us,
@@ -111,78 +105,49 @@ function plannedDeck(config: QuizConfig, content: QuizContent, seed: number): Qu
     ),
     turn: 0,
   }))
-  const askedAs = new Map<string, QType>()
-  const slots: Planned[] = []
-  let round = 0
 
-  /** Plan every item once more (an endless quiz), or the questions of the quiz. */
-  const planRound = () => {
-    const r = round++
-    const order = new Map(queues.map((q) => [q, mix(seed, r, 'source', q.source)]))
+  // The 0 is part of the random numbers since the first version: without it every link would give other questions.
+  const plan = (): Planned[] => {
+    const order = new Map(queues.map((q) => [q, mix(seed, 0, 'source', q.source)]))
     let open = queues
       .map((q) => {
-        const rank = new Map(q.units.map((u) => [u, mix(seed, r, u.key)]))
+        const rank = new Map(q.units.map((u) => [u, mix(seed, 0, u.key)]))
         return { q, units: [...q.units].sort((a, b) => rank.get(a)! - rank.get(b)! || (a.key < b.key ? -1 : 1)), next: 0 }
       })
       .sort((a, b) => order.get(a.q)! - order.get(b.q)! || (a.q.source < b.q.source ? -1 : 1))
     const picked: Planned[] = []
     // Sources take turns, so the questions spread evenly; one that runs out leaves its turns to the others.
-    while (picked.length < want && open.length) {
+    while (picked.length < total && open.length) {
       for (const o of open) {
-        if (picked.length >= want) break
+        if (picked.length >= total) break
         const unit = o.units[o.next++]
         const { rotation } = o.q
-        // Another type than the last time this item was asked, where it has one.
-        let type: QType | undefined
-        for (let k = 0; k < rotation.length; k++) {
-          const t = rotation[(o.q.turn + k) % rotation.length]
-          if (!makeable(unit, t)) continue
-          type ??= t
-          if (t !== askedAs.get(unit.key)) {
-            type = t
-            break
-          }
-        }
+        const type = rotation.map((_, k) => rotation[(o.q.turn + k) % rotation.length]).find((t) => makeable(unit, t))
         o.q.turn++
         if (!type) continue
-        askedAs.set(unit.key, type)
-        const id = slotId(unit.key, r)
+        const id = unit.key
         // A kanji question can take several forms: only the question itself tells its kind.
         const made = unit.key.includes('-k-') ? make(id, unit, o.q.source, type) : undefined
         picked.push({ id, source: o.q.source, type, unit, kind: made ? practiceType(made.q) : practiceKindOf(type) })
       }
       open = open.filter((o) => o.next < o.units.length)
     }
-    let out: Planned[]
     if (config.order === 'grouped') {
       const at = new Map(pool.sources.map((s, i) => [s.source, i]))
-      out = picked.sort((a, b) => at.get(a.source)! - at.get(b.source)!)
-    } else {
-      // Mixed: never more than two questions of one kind in a row, where the kinds allow it.
-      out = []
-      for (let i = 0; i < picked.length; i += WINDOW) {
-        const rng = mulberry32(mix(seed, r, 'mix', i))
-        const before = [...slots.slice(-2), ...out.slice(-2)].slice(-2).map((x) => x.kind)
-        out.push(...mixBy(shuffle(picked.slice(i, i + WINDOW), rng), (x) => x.kind, rng, undefined, before))
-      }
+      return picked.sort((a, b) => at.get(a.source)! - at.get(b.source)!)
     }
-    if (r > 0) {
-      // What was asked at the end of the last round does not come back at the start of this one.
-      const gap = Math.min(10, Math.floor(pool.size / 2))
-      const recent = new Set(slots.slice(slots.length - gap).map((x) => x.unit.key))
-      const first = out.filter((x) => !recent.has(x.unit.key)).slice(0, gap)
-      const taken = new Set(first)
-      out = [...first, ...out.filter((x) => !taken.has(x))]
+    // Mixed: never more than two questions of one kind in a row, where the kinds allow it.
+    const out: Planned[] = []
+    for (let i = 0; i < picked.length; i += WINDOW) {
+      const rng = mulberry32(mix(seed, 0, 'mix', i))
+      out.push(...mixBy(shuffle(picked.slice(i, i + WINDOW), rng), (x) => x.kind, rng, undefined, out.slice(-2).map((x) => x.kind)))
     }
-    slots.push(...out)
+    return out
   }
 
-  const planned = (i: number): Planned | undefined => {
-    if (i < 0 || pool.size === 0) return undefined
-    if (!round) planRound()
-    while (endless && i >= slots.length) planRound()
-    return slots[i]
-  }
+  // Planned when the first question is needed: the builder only wants the numbers.
+  let slots: Planned[] | undefined
+  const planned = (i: number): Planned | undefined => (slots ??= plan())[i]
 
   const chunks = new Map<number, (QuizQuestion | undefined)[]>()
   const at = (i: number) => {
@@ -208,13 +173,12 @@ function plannedDeck(config: QuizConfig, content: QuizContent, seed: number): Qu
     slot: planned,
     at,
     find: (id, type) => {
-      const found = units.get(id.split('~')[0])
+      const found = units.get(id)
       return found && makeable(found.unit, type) ? make(id, found.unit, found.source, type) : undefined
     },
     fingerprint: () => {
-      planned(0)
       const first = Array.from({ length: CHUNK }, (_, i) => at(i)).filter((x) => x !== undefined)
-      return fnv(`${slots.slice(0, pool.size).map((s) => `${s.source}|${s.id}|${s.type}`).join('\n')}\n${quizFingerprint(first)}`).toString(36)
+      return fnv(`${(slots ??= plan()).map((s) => `${s.source}|${s.id}|${s.type}`).join('\n')}\n${quizFingerprint(first)}`).toString(36)
     },
   }
 }
@@ -249,18 +213,19 @@ export function pickDeck(deck: QuizDeck, picked: readonly Slot[]): QuizDeck {
   return { ...deck, total: slots.length, available: slots.length, slot: (i) => slots[i], at: (i) => slots[i] && deck.find(slots[i].id, slots[i].type) }
 }
 
-/** Every slot of a quiz that has an end. */
+/** Every slot of a quiz. */
 export function allSlots(deck: QuizDeck): Slot[] {
-  return Array.from({ length: deck.total ?? 0 }, (_, i) => deck.slot(i)!)
+  return Array.from({ length: deck.total }, (_, i) => deck.slot(i)!)
 }
 
 /**
  * A quiz picked up again: first the questions that were answered, then the rest. Usually that is the quiz as it is;
  * after an update of the lessons its order may differ, and then nothing answered is asked twice.
- * `kept` says which of the answers still have their question.
+ * `kept` says which of the answers still have their question. With `over` everything was answered already: nothing is
+ * added to it, also when the lessons have more by now.
  */
-export function resumeDeck(deck: QuizDeck, done: readonly Pick<Slot, 'id' | 'type'>[]): { deck: QuizDeck; kept: boolean[] } {
-  if (done.every((d, i) => deck.slot(i)?.id === d.id && deck.slot(i)?.type === d.type)) return { deck, kept: done.map(() => true) }
+export function resumeDeck(deck: QuizDeck, done: readonly Pick<Slot, 'id' | 'type'>[], over = false): { deck: QuizDeck; kept: boolean[] } {
+  if (!over && done.every((d, i) => deck.slot(i)?.id === d.id && deck.slot(i)?.type === d.type)) return { deck, kept: done.map(() => true) }
   const list: Slot[] = []
   const kept = done.map((d) => {
     const x = deck.find(d.id, d.type)
@@ -277,8 +242,8 @@ export function resumeDeck(deck: QuizDeck, done: readonly Pick<Slot, 'id' | 'typ
     }
     return list[i]
   }
-  const total = deck.total === null ? null : Math.max(asked.size, deck.total)
-  const cut = (i: number) => (total !== null && i >= total ? undefined : slot(i))
+  const total = over && list.length ? list.length : Math.max(asked.size, deck.total)
+  const cut = (i: number) => (i >= total ? undefined : slot(i))
   return {
     deck: {
       ...deck,

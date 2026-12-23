@@ -1,4 +1,4 @@
-import { useT } from '../i18n/index.ts'
+import { num, useT } from '../i18n/index.ts'
 import { Button } from './ui.tsx'
 
 /** "51–100 of 1000" with a button each way, for a list shown a part at a time. Nothing when one part holds it all. */
@@ -13,7 +13,7 @@ export function Pager({ page, size, total, onPage, testid }: { page: number; siz
         <span aria-hidden="true" className="text-2xl leading-none">‹</span>
       </Button>
       <span className="text-sm tabular-nums" aria-live="polite">
-        {t('quiz.page.range', { a: from + 1, b: to, n: total })}
+        {t('quiz.page.range', { a: num(from + 1), b: num(to), n: num(total) })}
       </span>
       <Button variant="ghost" className="!min-h-11 !px-4" disabled={to >= total} onClick={() => onPage(page + 1)} aria-label={t('quiz.page.next')}>
         <span aria-hidden="true" className="text-2xl leading-none">›</span>

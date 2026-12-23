@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it } from 'vitest'
 import { safeStorage } from '../src/store/safeStorage.ts'
-import { MAX_RUNS, RUNS_KEY, cleanRuns, readAnswers, useQuizRuns, type QuizRun } from '../src/store/quizRuns.ts'
+import { MAX_RUNS, RUNS_KEY, cleanRuns, endRounds, readAnswers, runPath, useQuizRuns, type QuizRun } from '../src/store/quizRuns.ts'
 import { cleanQuizzes, migrateQuizzes } from '../src/store/quizzes.ts'
 
 // Unfinished quizzes (src/store/quizRuns.ts): saved after every answer, a few at a time, and a damaged save must
@@ -71,13 +71,66 @@ it('a damaged list in the storage loads as what is left of it', async () => {
   expect(store().runs).toEqual([])
 })
 
+describe('unfinished quizzes from the old endless mode', () => {
+  const ENDLESS = '/quiz/take/7?src=vocab:N5:3&types=meaning&n=endless&order=mixed&mode=practice&v=2&seed=7'
+  const load = async (runs: object[], answers: Record<string, object>) => {
+    for (const [id, a] of Object.entries(answers)) safeStorage.setItem(`jlpt.quizRun:${id}`, JSON.stringify(a))
+    safeStorage.setItem(RUNS_KEY, JSON.stringify({ state: { runs }, version: 1 }))
+    await useQuizRuns.persist.rehydrate()
+  }
+  const old = (patch: object) => ({ id: 'e', path: ENDLESS, mode: 'practice', total: null, at: 5, ...patch })
+
+  it('one in its first round goes on: nothing answered is lost', async () => {
+    const answers = [answer('a'), answer('b', false), answer('c', null)]
+    await load([old({ answered: 3 })], { e: { answers } })
+    expect(store().runs).toEqual([{ ...old({ answered: 3 }), path: ENDLESS.replace('n=endless', 'n=all') }])
+    expect(readAnswers('e').answers).toEqual(answers)
+  })
+
+  it('one that is past its first round is over, with the answers of that round', async () => {
+    const first = [answer('a'), answer('b', false), answer('c', null)]
+    await load([old({ answered: 5 })], { e: { answers: [...first, answer('b~1'), answer('a~1', false)] } })
+    expect(store().runs[0]).toMatchObject({ total: 3, answered: 3 })
+    expect(readAnswers('e').answers).toEqual(first)
+    // Loaded again, nothing changes any more.
+    await useQuizRuns.persist.rehydrate()
+    expect(store().runs[0]).toMatchObject({ total: 3, answered: 3 })
+    expect(readAnswers('e').answers).toEqual(first)
+  })
+
+  it('a retry of its wrong ones asks each item once', () => {
+    const slot = (id: string) => ({ id, type: 'meaning', source: 'vocab:N5:3' })
+    const saved = { answers: [answer('a', false), answer('b~1'), answer('a~2')], only: ['a', 'b~1', 'a~2', 'c~3'].map(slot) }
+    const { run: r, saved: s } = endRounds({ ...run(1, { retry: true, total: 4, answered: 3 }), at: 1 }, saved)!
+    expect(s.only!.map((x) => x.id)).toEqual(['a', 'b', 'c'])
+    expect(s.answers).toEqual([answer('a', false), answer('b')])
+    expect(r).toMatchObject({ total: 3, answered: 2, retry: true })
+  })
+
+  it('leaves every other quiz alone', () => {
+    // A typed answer may hold such a mark too.
+    expect(endRounds({ ...run(1), at: 1 }, { answers: [{ id: 'a', type: 'typedReading', a: 'x~1' }] })).toBeUndefined()
+    expect(runPath('/quiz/take/1?n=20&seed=1')).toBe('/quiz/take/1?n=20&seed=1')
+    expect(runPath('/quiz/take/1?n=endless')).toBe('/quiz/take/1?n=all')
+  })
+})
+
 describe('saved and recent quizzes of any size', () => {
   const config = { sources: ['vocab:N5:3'], types: ['meaning'], order: 'mixed', mode: 'practice', count: 50 }
   const preset = (patch: object) => ({ id: 'p', name: 'mine', at: 1, config: { ...config, ...patch } })
 
-  it('keeps all, endless, large numbers and the clock for each question', () => {
-    const presets = [preset({ count: 'all', v: 2 }), preset({ count: 'endless', v: 2 }), preset({ count: 5000, v: 2 }), preset({ mode: 'test', perQuestion: 30, v: 2, reader: 'chinese' }), preset({ mode: 'test', minutes: 600 })]
+  it('keeps all, large numbers and the clock for each question', () => {
+    const presets = [preset({ count: 'all', v: 2 }), preset({ count: 5000, v: 2 }), preset({ mode: 'test', perQuestion: 30, v: 2, reader: 'chinese' }), preset({ mode: 'test', minutes: 600 })]
     expect(cleanQuizzes({ presets, recent: [] }).presets).toEqual(presets)
+  })
+
+  it('a preset or recent quiz of the old endless mode goes through all', () => {
+    const { presets, recent } = cleanQuizzes({
+      presets: [preset({ count: 'endless', v: 2 })],
+      recent: [{ id: 'r', seed: 4, at: 1, config: { ...config, count: 'endless', v: 2 }, score: { correct: 3, total: 9 } }],
+    })
+    expect(presets).toEqual([preset({ count: 'all', v: 2 })])
+    expect(recent).toEqual([{ id: 'r', seed: 4, at: 1, config: { ...config, count: 'all', v: 2 }, score: { correct: 3, total: 9 } }])
   })
 
   it('keeps the quizzes saved before, and refuses nonsense', () => {

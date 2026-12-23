@@ -5,7 +5,7 @@ import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'reac
 import { availableLevels, levelInfo, loadOutline, parseLevelParam, topicIndex, topicsAt, useLoad, vocabLessonName, vocabLessonOrder, type LevelOutline } from '../data/index.ts'
 import { useQuizContent } from '../data/quizContent.ts'
 import { LISTENING_FORMATS, READING_FORMATS, type Level, type PathStep, type TopicId } from '../data/schema.ts'
-import { useLang, useT, type Key } from '../i18n/index.ts'
+import { num, useLang, useT, type Key } from '../i18n/index.ts'
 import {
   COUNT_CHOICES,
   MAX_COUNT,
@@ -16,6 +16,7 @@ import {
   SECONDS_CHOICES,
   SOURCE_KINDS,
   TYPED,
+  asCount,
   canonicalSources,
   compareScores,
   conjFormsAt,
@@ -38,7 +39,7 @@ import {
   type Tally,
 } from '../lib/customQuiz.ts'
 import { isJlptType, type TypeScope } from '../lib/jlptFormat.ts'
-import { allSlots, pickDeck, quizDeck, resumeDeck, suggestedTime, type QuizDeck, type Slot } from '../lib/quizDeck.ts'
+import { CHUNK, allSlots, pickDeck, quizDeck, resumeDeck, suggestedTime, type QuizDeck, type Slot } from '../lib/quizDeck.ts'
 import { gradeAnswer, isTestable, type TestAnswer, type TestQuestion } from '../lib/testAnswers.ts'
 import { PASS_SHARE, stepProgress, stepState, type PathInput } from '../lib/path.ts'
 import { randomSeed } from '../lib/rng.ts'
@@ -47,7 +48,7 @@ import { useJapaneseVoice } from '../lib/speech.ts'
 import { dayNumber, dueIds } from '../lib/srs.ts'
 import { ja, type Question } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
-import { newRunId, readAnswers, useQuizRuns, type QuizRun as SavedRun, type SavedAnswer } from '../store/quizRuns.ts'
+import { newRunId, readAnswers, runPath, useQuizRuns, type QuizRun as SavedRun, type SavedAnswer } from '../store/quizRuns.ts'
 import { useQuizzes, type QuizPreset, type RecentQuiz } from '../store/quizzes.ts'
 import { CheckIcon, CrossIcon } from '../components/icons.tsx'
 import { Pager } from '../components/Pager.tsx'
@@ -253,7 +254,9 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
   const recent = useQuizzes((s) => s.recent)
 
   const fromState = (location.state as { config?: QuizConfig } | null)?.config
-  const [draft, setDraft] = useResumable<Draft>('draft', fromState ? withoutLists(fromState) : DEFAULT_CONFIG)
+  const [kept, setDraft] = useResumable<Draft>('draft', fromState ? withoutLists(fromState) : DEFAULT_CONFIG)
+  // (A draft from when there was an endless mode may still be open.)
+  const draft = useMemo(() => ({ ...kept, count: asCount(kept.count) }), [kept])
   // A preset or a recent quiz opened with Edit replaces the draft once.
   const applied = useRef(false)
   useEffect(() => {
@@ -322,7 +325,6 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
     return data && c.sources.length && c.types.length ? quizDeck(c, data, seed) : undefined
   }, [planKey, data, seed])
   const available = deck?.available ?? 0
-  const endless = draft.count === 'endless'
   const size = deck?.total ?? 0
   // Only the exam's types, and not enough of them for the count asked for.
   const short = scope === 'jlpt' && !!data && chosenTypes.length > 0 && typeof draft.count === 'number' && available < draft.count
@@ -330,12 +332,6 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
   const suggested = useMemo(() => suggestedTime(deck && test ? allSlots(deck) : []), [deck, test])
   const minutes = draft.minutes && autoTime ? suggested.minutes : draft.minutes
   const effective: QuizConfig = { ...planned, minutes: test ? minutes : undefined, perQuestion: test ? draft.perQuestion : undefined }
-  // The size to go back to when endless mode is switched off, or a test is chosen.
-  const sizeBefore = useRef<QuizConfig['count']>(20)
-  const setEndless = (on: boolean) => {
-    if (on && !endless) sizeBefore.current = draft.count
-    update({ count: on ? 'endless' : sizeBefore.current })
-  }
 
   const [shareLink, setShareLink] = useState<string>()
   const [presetName, setPresetName] = useState('')
@@ -345,7 +341,7 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
   useEffect(() => setShareLink(undefined), [draft])
 
   const ready = available > 0
-  const runConfig: QuizConfig = { ...effective, count: endless ? 'endless' : size || draft.count }
+  const runConfig: QuizConfig = { ...effective, count: draft.count === 'all' ? 'all' : size || draft.count }
   const start = () => {
     navigate(quizPath(runConfig, seed), { state: { start: true } })
     setSeed(randomSeed())
@@ -491,47 +487,37 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
       <h3 className="mb-1.5 mt-4 text-sm font-semibold text-slate-700 dark:text-slate-300" id="quiz-count">
         {t('quiz.count')}
       </h3>
-      {!endless && (
-        <div className="flex flex-wrap items-center gap-2">
-          <Segmented<string>
-            label={t('quiz.count')}
-            value={custom ? 'custom' : String(draft.count)}
-            onChange={(v) => update({ count: v === 'all' ? v : v === 'custom' ? (custom ? draft.count : Math.min(15, countLimit)) : Number(v) })}
-            options={[
-              ...COUNT_CHOICES.map((n) => ({ value: String(n), label: String(n) })),
-              { value: 'all', label: t('quiz.count.all') },
-              { value: 'custom', label: t('quiz.count.custom') },
-            ]}
+      <div className="flex flex-wrap items-center gap-2">
+        <Segmented<string>
+          label={t('quiz.count')}
+          value={custom ? 'custom' : String(draft.count)}
+          onChange={(v) => update({ count: v === 'all' ? v : v === 'custom' ? (custom ? draft.count : Math.min(15, countLimit)) : Number(v) })}
+          options={[
+            ...COUNT_CHOICES.map((n) => ({ value: String(n), label: String(n) })),
+            { value: 'custom', label: t('quiz.count.custom') },
+            { value: 'all', label: t('quiz.count.all') },
+          ]}
+        />
+        {custom && (
+          <NumberInput
+            value={draft.count as number}
+            max={countLimit}
+            label={available ? t('quiz.count.ofAll', { n: num(available) }) : t('quiz.count.customLabel')}
+            testid="count-input"
+            onChange={(count) => update({ count })}
           />
-          {custom && (
-            <NumberInput
-              value={draft.count as number}
-              max={countLimit}
-              label={available ? t('quiz.count.ofAll', { n: available }) : t('quiz.count.customLabel')}
-              testid="count-input"
-              onChange={(count) => update({ count })}
-            />
-          )}
-        </div>
-      )}
+        )}
+      </div>
       <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-400" data-testid="available">
         {draft.sources.length === 0
           ? t('quiz.pickSources')
           : content.status === 'ready'
-            ? t('quiz.available', { n: available })
+            ? t('quiz.available', { n: num(available) })
             : content.status === 'error'
               ? t('common.error')
               : t('quiz.counting')}
       </p>
-      {!test && (
-        <label className="mt-1 flex min-h-11 items-center gap-3 rounded-lg px-1 py-1">
-          <input type="checkbox" className="h-5 w-5 shrink-0 accent-indigo-600" checked={endless} data-testid="endless" onChange={(e) => setEndless(e.target.checked)} />
-          <span>
-            {t('quiz.endless')}
-            <span className="block text-xs text-slate-600 dark:text-slate-400">{t('quiz.endless.about')}</span>
-          </span>
-        </label>
-      )}
+      {draft.count === 'all' && <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">{t('quiz.count.allAbout')}</p>}
 
       {short && (
         <p className="mt-1.5 rounded-lg bg-amber-50 p-2 text-sm text-amber-900 dark:bg-amber-950 dark:text-amber-200" data-testid="scope-short">
@@ -608,7 +594,7 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
       <Segmented<QuizConfig['mode']>
         label={t('quiz.mode')}
         value={draft.mode}
-        onChange={(mode) => update({ mode, ...(mode === 'test' && endless && { count: sizeBefore.current }) })}
+        onChange={(mode) => update({ mode })}
         options={[
           { value: 'practice', label: t('quiz.mode.practice') },
           { value: 'test', label: t('quiz.mode.test') },
@@ -659,7 +645,7 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
               </div>
               {size > 0 && (
                 <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-400" data-testid="timer-suggested">
-                  {t('quiz.timer.suggested', { n: size, m: suggested.minutes })}
+                  {t('quiz.timer.suggested', { n: num(size), m: num(suggested.minutes) })}
                 </p>
               )}
             </div>
@@ -669,7 +655,7 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
 
       <div className="mt-5 grid gap-2">
         <Button onClick={start} disabled={!ready} data-testid="quiz-start">
-          {!ready ? t('quiz.startDisabled') : endless ? t('quiz.start.endless') : t('quiz.start', { n: size })}
+          {ready ? t('quiz.start', { n: num(size) }) : t('quiz.startDisabled')}
         </Button>
         <div className="grid grid-cols-2 gap-2">
           <Button variant="secondary" onClick={share} disabled={!ready} data-testid="quiz-share">
@@ -755,7 +741,7 @@ function SelectedList({ sources, label, onRemove }: { sources: string[]; label: 
 }
 
 function countSummary(t: ReturnType<typeof useT>, count: QuizConfig['count']): string {
-  return count === 'endless' ? t('quiz.endless') : count === 'all' ? t('quiz.summary.all') : t('quiz.summary.questions', { n: count })
+  return count === 'all' ? t('quiz.count.all') : t('quiz.summary.questions', { n: num(count) })
 }
 
 function timeSummary(t: ReturnType<typeof useT>, config: QuizConfig): string[] {
@@ -975,9 +961,11 @@ export function QuizRun({ shared, content, review }: { shared: NonNullable<Retur
   const location = useLocation()
   const labels = useSourceLabels()
   const { config, seed } = shared
-  const path = `${location.pathname}${location.search}`
+  const path = runPath(`${location.pathname}${location.search}`)
   const deck = useMemo(() => quizDeck(config, content, seed), [config, content, seed])
-  const differs = useMemo(() => !!shared.fingerprint && shared.fingerprint !== deck.fingerprint(), [shared, deck])
+  // (A link to the old endless mode with fewer questions than a chunk also counted the start of its second round.)
+  const uncertain = /[?&]n=endless(&|$)/.test(location.search) && deck.total < CHUNK
+  const differs = useMemo(() => !!shared.fingerprint && !uncertain && shared.fingerprint !== deck.fingerprint(), [shared, uncertain, deck])
   const addRecent = useQuizzes((s) => s.addRecent)
   // This quiz, when it was left half done. Read once: from here on this page is what changes it.
   const [left] = useState(() => (review ? undefined : useQuizRuns.getState().runs.find((r) => r.path === path)))
@@ -998,7 +986,7 @@ export function QuizRun({ shared, content, review }: { shared: NonNullable<Retur
       })
       setRun({ ...again, deck: own, answers: kept, at: { left: saved.left, current: saved.current }, lost: answers.length - kept.length })
     } else {
-      const r = resumeDeck(own, answers as { id: string; type: QType }[])
+      const r = resumeDeck(own, answers as { id: string; type: QType }[], saved.total !== null && saved.answered >= saved.total)
       setRun({ ...again, deck: r.deck, answers: answers.filter((_, i) => r.kept[i]), lost: r.kept.filter((k) => !k).length })
     }
   }
@@ -1045,7 +1033,7 @@ export function QuizRun({ shared, content, review }: { shared: NonNullable<Retur
       <Card>
         <h2 className="text-xl font-bold">{t(shared.fingerprint ? 'quiz.sharedTitle' : 'quiz.readyTitle')}</h2>
         <p className="mt-1 text-slate-600 dark:text-slate-300" data-testid="quiz-about">
-          {[countSummary(t, deck.total ?? 'endless'), t(`quiz.mode.${config.mode}`), ...timeSummary(t, config)].join(t('quiz.sep'))}
+          {[...(config.count === 'all' ? [t('quiz.count.all')] : []), countSummary(t, deck.total), t(`quiz.mode.${config.mode}`), ...timeSummary(t, config)].join(t('quiz.sep'))}
         </p>
         <ul className="mt-3 flex flex-wrap gap-1.5">
           {shown.slice(0, 12).map((k) => (
@@ -1067,7 +1055,7 @@ export function QuizRun({ shared, content, review }: { shared: NonNullable<Retur
         )}
         {left && (
           <p className="mt-3 text-sm" data-testid="quiz-left">
-            {t('quiz.resume.here')} {left.total === null ? t('quiz.resume.endless', { n: left.answered }) : t('quiz.resume.progress', { a: left.answered, b: left.total })}
+            {t('quiz.resume.here')} {t('quiz.resume.progress', { a: num(left.answered), b: num(left.total ?? deck.total) })}
           </p>
         )}
         <div className="mt-4 grid gap-2 sm:grid-cols-2">
@@ -1162,7 +1150,7 @@ function QuizSession({
     }
   })
   // A path review has at most 15 questions, made at once.
-  const [reviewQuestions] = useState(() => (review ? Array.from({ length: deck.total ?? 0 }, (_, i) => question(i)!) : []))
+  const [reviewQuestions] = useState(() => (review ? Array.from({ length: deck.total }, (_, i) => question(i)!) : []))
 
   /** Where this quiz is. The answers are written only when one has changed. */
   const save = (answers: SavedAnswer[], changed: boolean, at: Pick<SavedRun, 'left' | 'current'> = {}) => {
@@ -1222,7 +1210,7 @@ function QuizSession({
         <Test<TestAnswer>
           questions={[]}
           deck={{
-            total: deck.total ?? 0,
+            total: deck.total,
             // Every kind a quiz asks can be answered in a test (flash cards and games are never in a quiz).
             at: (i) => question(i) as TestQuestion,
             saved: testStart,
@@ -1347,7 +1335,7 @@ function QuizResults({
   const savePreset = useQuizzes((s) => s.savePreset)
   const reader = useSettings((s) => s.reader)
   const { recentId } = run
-  // Counted once (the results are final): what was asked is all of it, or in endless mode as far as the learner got.
+  // Counted once (the results are final): what was asked is all of it, or as far as the learner got before Stop.
   const [{ score, wrong, sources }] = useState(() => {
     const asked = results.map((_, i) => run.deck.slot(i)!)
     const score = scoreQuiz(asked, results)
@@ -1389,11 +1377,11 @@ function QuizResults({
           {percent(score.overall)}%
         </p>
         <p className="mt-1 text-slate-600 dark:text-slate-300" data-testid="quiz-score">
-          {t('quiz.result.score', { correct: score.overall.correct, total: score.overall.total })}
+          {t('quiz.result.score', { correct: num(score.overall.correct), total: num(score.overall.total) })}
           {score.skipped > 0 && (
             <>
               {t('quiz.sep')}
-              {t('quiz.result.skipped', { n: score.skipped })}
+              {t('quiz.result.skipped', { n: num(score.skipped) })}
             </>
           )}
         </p>
@@ -1417,7 +1405,7 @@ function QuizResults({
         <div className="mt-5 grid gap-2 sm:grid-cols-2">
           {wrong.length > 0 && (
             <Button onClick={() => onRetry(wrong)} data-testid="quiz-retry-wrong">
-              {t('quiz.result.retryWrong', { n: wrong.length })}
+              {t('quiz.result.retryWrong', { n: num(wrong.length) })}
             </Button>
           )}
           <Button variant={wrong.length > 0 ? 'secondary' : 'primary'} onClick={onAgain} data-testid="quiz-again">

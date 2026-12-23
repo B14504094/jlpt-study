@@ -1,5 +1,5 @@
 import { Link } from 'react-router'
-import { useT } from '../i18n/index.ts'
+import { num, useT } from '../i18n/index.ts'
 import { useQuizRuns, type QuizRun } from '../store/quizRuns.ts'
 import { Button, Card, Chip, ProgressBar, btn } from './ui.tsx'
 
@@ -13,9 +13,9 @@ export function UnfinishedQuiz({ run }: { run: QuizRun }) {
       <div className="min-w-0 flex-1 basis-48">
         <p className="flex flex-wrap items-center gap-2 text-sm text-slate-600 dark:text-slate-300">
           <span className="tabular-nums" data-testid="resume-progress">
-            {run.total === null ? t('quiz.resume.endless', { n: run.answered }) : t('quiz.resume.progress', { a: run.answered, b: run.total })}
+            {run.total === null ? t('quiz.resume.answered', { n: num(run.answered) }) : t('quiz.resume.progress', { a: num(run.answered), b: num(run.total) })}
           </span>
-          <Chip>{t(run.total === null ? 'quiz.endless' : run.mode === 'test' ? 'quiz.mode.test' : 'quiz.mode.practice')}</Chip>
+          <Chip>{t(run.mode === 'test' ? 'quiz.mode.test' : 'quiz.mode.practice')}</Chip>
           {run.retry && <Chip>{t('quiz.resume.retry')}</Chip>}
         </p>
         {run.total !== null && <ProgressBar value={run.answered} max={run.total} className="mt-2" />}

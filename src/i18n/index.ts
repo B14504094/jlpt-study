@@ -31,6 +31,9 @@ export function detectLang(languages: readonly string[]): Lang {
   return 'en'
 }
 
+/** 4,567: for numbers that can be large. */
+export const num = (n: number): string => n.toLocaleString('en-US')
+
 export type T = (key: Key, vars?: Vars) => string
 
 /** A label followed by its value: "Also written: …" in English, with a full-width colon in Chinese. */

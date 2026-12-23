@@ -1,7 +1,7 @@
 import { create } from 'zustand'
 import { createJSONStorage, persist } from 'zustand/middleware'
 import { z } from 'zod'
-import { MAX_COUNT, MAX_MINUTES, MAX_SECONDS, PERSONAL, QTYPES, encodeQuiz, type QuizConfig } from '../lib/customQuiz.ts'
+import { MAX_COUNT, MAX_MINUTES, MAX_SECONDS, PERSONAL, QTYPES, asCount, encodeQuiz, type QuizConfig } from '../lib/customQuiz.ts'
 import { movedId, newKanjiLessons } from '../data/movedIds.ts'
 import { splitParts } from '../data/topicSplits.ts'
 import { safeStorage, syncAcrossTabs } from './safeStorage.ts'
@@ -36,7 +36,7 @@ const ConfigSchema = z.object({
   sources: z.array(z.string().max(80)).max(2000),
   lists: z.partialRecord(z.enum(PERSONAL), z.array(z.string().max(80)).max(5000)).optional(),
   types: z.array(z.enum(QTYPES)).min(1),
-  count: z.union([z.number().int().min(1).max(MAX_COUNT), z.literal('all'), z.literal('endless')]),
+  count: z.preprocess(asCount, z.union([z.number().int().min(1).max(MAX_COUNT), z.literal('all')])),
   order: z.enum(['mixed', 'grouped']),
   mode: z.enum(['practice', 'test']),
   minutes: z.number().int().min(1).max(MAX_MINUTES).optional(),
