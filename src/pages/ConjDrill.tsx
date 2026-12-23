@@ -23,7 +23,7 @@ import { useProgress } from '../store/progress.ts'
 import { FormName, LevelChip } from '../components/conj.tsx'
 import { LangText } from '../components/Loc.tsx'
 import { Session } from '../components/Session.tsx'
-import { Button, Card, PageHeader, ProgressBar, Segmented, btn } from '../components/ui.tsx'
+import { Button, PageHeader, ProgressBar, Segmented, btn } from '../components/ui.tsx'
 import { Loaded, SectionTitle } from './common.tsx'
 
 /**
@@ -54,10 +54,10 @@ function Pick({ on, onClick, children, testid }: { on: boolean; onClick: () => v
       aria-checked={on}
       data-testid={testid}
       onClick={onClick}
-      className={`inline-flex min-h-11 items-center gap-1.5 rounded-xl border-2 px-3 py-1 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 ${
+      className={`inline-flex min-h-11 items-center gap-1.5 rounded-sm border-2 px-3 py-1 text-sm font-medium transition-colors ${
         on
-          ? 'border-indigo-600 bg-indigo-50 text-indigo-800 dark:border-indigo-400 dark:bg-indigo-950 dark:text-indigo-100'
-          : 'border-slate-200 bg-white text-slate-600 hover:border-indigo-300 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300'
+          ? 'border-act bg-wash text-act'
+          : 'border-line bg-sheet text-soft hover:border-act'
       }`}
     >
       {children}
@@ -118,7 +118,7 @@ function Setup() {
       type="button"
       data-testid={testid}
       onClick={() => set({ verbForms: [...forms] })}
-      className="inline-flex min-h-11 min-w-11 items-center justify-center px-1 text-sm font-semibold text-indigo-600 hover:underline dark:text-indigo-400"
+      className="inline-flex min-h-11 min-w-11 items-center justify-center px-1 text-sm font-semibold text-act hover:underline"
     >
       {t(label)}
     </button>
@@ -126,8 +126,8 @@ function Setup() {
 
   return (
     <div data-testid="drill-setup">
-      <p className="-mt-2 mb-4 text-sm text-slate-600 dark:text-slate-300">{t('conj.drill.intro')}</p>
-      <Card>
+      <p className="measure -mt-2 mb-6 text-soft">{t('conj.drill.intro')}</p>
+      <div>
         <Group title={t('conj.drill.levels')}>
           {LEVELS.map((level) => {
             const available = availableLevels.includes(level)
@@ -138,7 +138,7 @@ function Setup() {
             ) : (
               <span
                 key={level}
-                className="inline-flex min-h-11 items-center rounded-xl border-2 border-dashed border-slate-200 px-3 text-sm text-slate-400 dark:border-slate-700 dark:text-slate-500"
+                className="inline-flex min-h-11 items-center rounded-sm border border-dashed border-line px-3 text-sm text-soft"
                 title={t('common.comingSoon')}
               >
                 {level}
@@ -146,7 +146,7 @@ function Setup() {
             )
           })}
         </Group>
-        <p className="mt-1.5 min-h-4 text-xs text-slate-600 dark:text-slate-400" data-testid="drill-words" aria-live="polite">
+        <p className="mt-1.5 min-h-4 text-xs text-soft" data-testid="drill-words" aria-live="polite">
           {pool ? t('conj.drill.words', { verbs: pool.verbs.length, adjs: pool.adjs.length }) : t('common.loading')}
         </p>
 
@@ -170,7 +170,7 @@ function Setup() {
               <span lang="ja" className="font-ja">
                 {FORM_JA[form]}
               </span>
-              <LangText lang={lang} className="text-xs text-slate-600 dark:text-slate-400">
+              <LangText lang={lang} className="text-xs text-soft">
                 {t(`conj.form.${form}` as Key)}
               </LangText>
               <LevelChip level={VERB_FORM_LEVEL[form]} />
@@ -189,7 +189,7 @@ function Setup() {
               <span lang="ja" className="font-ja">
                 {FORM_JA[form]}
               </span>
-              <LangText lang={lang} className="text-xs text-slate-600 dark:text-slate-400">
+              <LangText lang={lang} className="text-xs text-soft">
                 {t(`conj.form.${form}` as Key)}
               </LangText>
             </Pick>
@@ -210,10 +210,10 @@ function Setup() {
         </Group>
 
         <label className="mt-4 flex min-h-11 items-center gap-3">
-          <input type="checkbox" className="h-5 w-5 shrink-0 accent-indigo-600" checked={settings.allVerbs} data-testid="all-verbs" onChange={(e) => set({ allVerbs: e.target.checked })} />
+          <input type="checkbox" className="h-5 w-5 shrink-0 accent-act" checked={settings.allVerbs} data-testid="all-verbs" onChange={(e) => set({ allVerbs: e.target.checked })} />
           <span className="text-sm">
             {t('quiz.allVerbs')}
-            <span className="block text-xs text-slate-600 dark:text-slate-400">{t('quiz.allVerbs.about')}</span>
+            <span className="block text-xs text-soft">{t('quiz.allVerbs.about')}</span>
           </span>
         </label>
 
@@ -228,23 +228,23 @@ function Setup() {
         </div>
 
         {ready ? (
-          <Link to="/conjugation/drill/run" className={btn('primary', 'mt-4 w-full')} data-testid="drill-start">
+          <Link to="/conjugation/drill/run" className={btn('primary', 'mt-6 w-full sm:w-52')} data-testid="drill-start">
             {t('conj.drill.start')}
           </Link>
         ) : (
           <>
-            <Button className="mt-4 w-full" disabled data-testid="drill-start">
+            <Button className="mt-6 w-full sm:w-52" disabled data-testid="drill-start">
               {t('conj.drill.start')}
             </Button>
-            <p className="mt-2 text-sm text-rose-700 dark:text-rose-300">{t('conj.drill.empty')}</p>
+            <p className="mt-2 text-sm text-ink">{t('conj.drill.empty')}</p>
           </>
         )}
-      </Card>
+      </div>
 
       <SectionTitle>{t('conj.accuracy.title')}</SectionTitle>
       <Accuracy />
 
-      <Link to="/conjugation" className={btn('ghost', 'mt-4 w-full')}>
+      <Link to="/conjugation" className={btn('ghost', 'mt-4 -ml-5')}>
         {t('conj.home.reference')}
       </Link>
     </div>
@@ -261,22 +261,20 @@ function Accuracy() {
     .filter((r) => r.total > 0)
   if (rows.length === 0) {
     return (
-      <Card>
-        <p className="text-sm text-slate-600 dark:text-slate-300" data-testid="accuracy-none">
-          {t('conj.accuracy.none')}
-        </p>
-      </Card>
+      <p className="text-soft" data-testid="accuracy-none">
+        {t('conj.accuracy.none')}
+      </p>
     )
   }
   return (
-    <Card className="grid gap-3" >
+    <div className="grid gap-3">
       {rows.map((r) => {
         const pct = Math.round((r.right / r.total) * 100)
         return (
           <div key={r.key} data-testid={`accuracy-${r.key}`}>
             <div className="mb-1 flex items-baseline justify-between gap-2 text-sm">
               {r.key === GROUP_KEY ? <span className="font-semibold">{t('conj.drill.kind.group')}</span> : <FormName form={r.key as ConjForm} />}
-              <span className="shrink-0 tabular-nums text-slate-600 dark:text-slate-400">
+              <span className="shrink-0 tabular-nums text-soft">
                 {t('conj.accuracy.row', { right: r.right, total: r.total })} · {pct}%
               </span>
             </div>
@@ -284,7 +282,7 @@ function Accuracy() {
           </div>
         )
       })}
-    </Card>
+    </div>
   )
 }
 

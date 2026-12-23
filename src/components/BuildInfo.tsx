@@ -27,7 +27,7 @@ export function BuildInfo({ className = '' }: { className?: string }) {
   return (
     <div className={className} data-testid="build-info">
       <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
-        <p className="text-sm tabular-nums text-slate-600 dark:text-slate-300" data-testid="build-version">
+        <p className="text-sm tabular-nums text-soft" data-testid="build-version">
           {time ? t('build.version', { commit: BUILD_COMMIT, time }) : t('build.versionNoTime', { commit: BUILD_COMMIT })}
         </p>
         <Button variant="secondary" className="shrink-0" onClick={() => void check()} disabled={state === 'checking'} data-testid="check-updates">
@@ -37,7 +37,7 @@ export function BuildInfo({ className = '' }: { className?: string }) {
       <p
         role="status"
         data-testid="update-status"
-        className={`text-sm font-medium empty:hidden ${result === 'offline' ? 'text-rose-600 dark:text-rose-400' : result === 'available' || result === 'downloading' ? 'text-indigo-700 dark:text-indigo-300' : 'text-emerald-700 dark:text-emerald-400'} ${result === 'idle' || result === 'checking' ? '' : 'mt-2'}`}
+        className={`text-sm font-medium empty:hidden ${result === 'offline' ? 'text-ink' : result === 'available' || result === 'downloading' ? 'text-act' : 'text-act'} ${result === 'idle' || result === 'checking' ? '' : 'mt-2'}`}
       >
         {result === 'idle' || result === 'checking' ? '' : t(MESSAGE[result])}
       </p>

@@ -76,11 +76,11 @@ export function Loc({ text, className = '', inline = false, block = false }: Loc
       <LangText lang={lang}>{value(lang)}</LangText>
       {both &&
         (inline ? (
-          <LangText lang={other} className={`${LOC_OTHER} ml-2 text-[0.9em] text-slate-600 dark:text-slate-400`}>
+          <LangText lang={other} className={`${LOC_OTHER} ml-2 text-[0.9em] text-soft`}>
             {value(other)}
           </LangText>
         ) : (
-          <LangText lang={other} className={`${LOC_OTHER} mt-1.5 block text-[0.9em] text-slate-600 dark:text-slate-300`}>
+          <LangText lang={other} className={`${LOC_OTHER} mt-1.5 block text-[0.9em] text-soft`}>
             {value(other)}
           </LangText>
         ))}

@@ -15,23 +15,16 @@ export function ReportButton({ question, chosen = null }: { question: Reportable
   const [note, setNote] = useState('')
   const id = useId()
   return (
-    <div className="mt-4 text-sm" data-testid="report" data-report-id={question.id}>
+    <div className={state === 'open' ? 'basis-full' : undefined} data-testid="report" data-report-id={question.id}>
       {state === 'idle' && (
-        <div className="flex justify-end">
-          <button
-            type="button"
-            data-testid="report-open"
-            onClick={() => setState('open')}
-            className="inline-flex min-h-11 items-center gap-1.5 rounded-xl px-2 text-slate-600 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white"
-          >
-            <FlagIcon className="h-4 w-4" />
-            {t('report.open')}
-          </button>
-        </div>
+        <button type="button" data-testid="report-open" onClick={() => setState('open')} className="quiet">
+          <FlagIcon className="h-4 w-4" />
+          {t('report.open')}
+        </button>
       )}
       {state === 'open' && (
         <form
-          className="rounded-2xl border border-slate-200 p-4 dark:border-slate-700"
+          className="surface max-w-xl p-4"
           onSubmit={(e) => {
             e.preventDefault()
             add(question, chosen, note)
@@ -50,7 +43,7 @@ export function ReportButton({ question, chosen = null }: { question: Reportable
             data-testid="report-note"
             placeholder={t('report.placeholder')}
             onChange={(e) => setNote(e.target.value)}
-            className="mt-2 w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-base dark:border-slate-600 dark:bg-slate-900"
+            className="field mt-2 w-full py-2"
           />
           <div className="mt-2 flex justify-end gap-2">
             <Button variant="ghost" onClick={() => setState('idle')}>
@@ -62,7 +55,7 @@ export function ReportButton({ question, chosen = null }: { question: Reportable
           </div>
         </form>
       )}
-      <p role="status" className={state === 'sent' ? 'text-right text-slate-600 dark:text-slate-300' : 'sr-only'} data-testid="report-done">
+      <p role="status" className={state === 'sent' ? 'py-2 text-soft' : 'sr-only'} data-testid="report-done">
         {state === 'sent' ? t('report.done') : ''}
       </p>
     </div>

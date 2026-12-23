@@ -56,7 +56,7 @@ import { UnfinishedQuiz } from '../components/ResumeQuiz.tsx'
 import { Session } from '../components/Session.tsx'
 import { KanjiRow } from '../components/study.tsx'
 import { Test } from '../components/Test.tsx'
-import { Button, Card, Chip, PageHeader, ProgressBar, Segmented, btn } from '../components/ui.tsx'
+import { Button, Card, Chip, EmptyState, PageHeader, ProgressBar, Result, Segmented, btn } from '../components/ui.tsx'
 import { AnswerReview } from './Checkpoint.tsx'
 import { Loaded, SectionTitle } from './common.tsx'
 
@@ -221,7 +221,7 @@ function NumberInput({ value, max, label, testid, onChange }: { value: number; m
         onChange(ok)
       }}
       onBlur={() => setText(String(value))}
-      className="min-h-11 w-28 rounded-xl border border-slate-300 bg-white px-3 text-base dark:border-slate-600 dark:bg-slate-900"
+      className="min-h-11 w-28 rounded-sm border border-edge bg-sheet px-3 text-base"
     />
   )
 }
@@ -234,7 +234,7 @@ export function QuizBuilderPage() {
   return (
     <div>
       <PageHeader title={t('quiz.title')} back="/learn" />
-      <p className="-mt-2 mb-4 text-sm text-slate-600 dark:text-slate-300">{t('quiz.intro')}</p>
+      <p className="-mt-2 mb-4 text-sm text-soft">{t('quiz.intro')}</p>
       <Loaded state={state}>{(outlines) => <QuizBuilder outlines={outlines} />}</Loaded>
     </div>
   )
@@ -400,13 +400,13 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
           const keys = items.map((x) => x.key)
           const on = keys.filter((k) => selected.has(k)).length
           return (
-            <fieldset key={kind} className="rounded-2xl surface p-3.5" data-testid={`group-${kind}`}>
+            <fieldset key={kind} className="rounded-sm surface p-3.5" data-testid={`group-${kind}`}>
               <legend className="sr-only">{t(KIND_LABEL[kind])}</legend>
               <div className="mb-2 flex flex-wrap items-center gap-2">
                 <h3 className="font-semibold" aria-hidden="true">
                   {t(KIND_LABEL[kind])}
                 </h3>
-                <span className="text-sm tabular-nums text-slate-600 dark:text-slate-400">
+                <span className="text-sm tabular-nums text-soft">
                   {on}/{keys.length}
                 </span>
                 <span className="ml-auto flex gap-1">
@@ -432,13 +432,13 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
                       title={labels.full(it.key)}
                       aria-label={`${labels.full(it.key)}${fin ? `, ${t('common.done')}` : skip ? `, ${t('path.skipped')}` : ''}`}
                       onClick={() => toggle([it.key], !isOn)}
-                      className={`inline-flex min-h-11 min-w-11 items-center justify-center gap-1 rounded-xl border px-2.5 text-sm font-medium tabular-nums focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 ${
+                      className={`inline-flex min-h-11 min-w-11 items-center justify-center gap-1 rounded-sm border px-2.5 text-sm font-medium tabular-nums ${
                         isOn
-                          ? 'border-indigo-600 bg-indigo-600 text-white dark:border-indigo-500 dark:bg-indigo-600'
-                          : 'border-slate-300 bg-white text-slate-800 hover:border-indigo-400 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100'
+                          ? 'border-act bg-act text-on-act'
+                          : 'border-edge bg-sheet text-ink hover:border-act'
                       }`}
                     >
-                      {fin && <CheckIcon className={`h-3.5 w-3.5 ${isOn ? '' : 'text-emerald-700 dark:text-emerald-400'}`} />}
+                      {fin && <CheckIcon className={`h-3.5 w-3.5 ${isOn ? '' : 'text-act'}`} />}
                       {skip && <span aria-hidden="true">↷</span>}
                       <span>{labels.short(it.key)}</span>
                     </button>
@@ -448,7 +448,7 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
             </fieldset>
           )
         })}
-        <fieldset className="rounded-2xl surface p-3.5" data-testid="group-personal">
+        <fieldset className="rounded-sm surface p-3.5" data-testid="group-personal">
           <legend className="sr-only">{t('quiz.personal')}</legend>
           <h3 className="mb-2 font-semibold" aria-hidden="true">
             {t('quiz.personal')}
@@ -464,10 +464,10 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
                   data-testid={`src-${p}`}
                   disabled={lists[p].length === 0 && !isOn}
                   onClick={() => toggle([p], !isOn)}
-                  className={`inline-flex min-h-11 items-center gap-1 rounded-xl border px-3 text-sm font-medium disabled:opacity-50 ${
+                  className={`inline-flex min-h-11 items-center gap-1 rounded-sm border px-3 text-sm font-medium disabled:opacity-50 ${
                     isOn
-                      ? 'border-indigo-600 bg-indigo-600 text-white'
-                      : 'border-slate-300 bg-white text-slate-800 hover:border-indigo-400 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100'
+                      ? 'border-act bg-act text-on-act'
+                      : 'border-edge bg-sheet text-ink hover:border-act'
                   }`}
                 >
                   {labels.short(p)} · {lists[p].length}
@@ -484,7 +484,7 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
     <Card>
       <h2 className="font-semibold">{t('quiz.options')}</h2>
 
-      <h3 className="mb-1.5 mt-4 text-sm font-semibold text-slate-700 dark:text-slate-300" id="quiz-count">
+      <h3 className="mb-1.5 mt-4 text-sm font-semibold text-ink" id="quiz-count">
         {t('quiz.count')}
       </h3>
       <div className="flex flex-wrap items-center gap-2">
@@ -508,7 +508,7 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
           />
         )}
       </div>
-      <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-400" data-testid="available">
+      <p className="mt-1.5 text-sm text-soft" data-testid="available">
         {draft.sources.length === 0
           ? t('quiz.pickSources')
           : content.status === 'ready'
@@ -517,15 +517,15 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
               ? t('common.error')
               : t('quiz.counting')}
       </p>
-      {draft.count === 'all' && <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">{t('quiz.count.allAbout')}</p>}
+      {draft.count === 'all' && <p className="mt-1 text-sm text-soft">{t('quiz.count.allAbout')}</p>}
 
       {short && (
-        <p className="mt-1.5 rounded-lg bg-amber-50 p-2 text-sm text-amber-900 dark:bg-amber-950 dark:text-amber-200" data-testid="scope-short">
+        <p className="mt-1.5 rounded-sm bg-shade p-2 text-sm text-ink" data-testid="scope-short">
           {t('quiz.scope.short', { n: available })}
         </p>
       )}
 
-      <h3 className="mb-1.5 mt-4 text-sm font-semibold text-slate-700 dark:text-slate-300">{t('quiz.scope')}</h3>
+      <h3 className="mb-1.5 mt-4 text-sm font-semibold text-ink">{t('quiz.scope')}</h3>
       <div data-testid="quiz-scope">
         <Segmented<TypeScope | 'custom'>
           label={t('quiz.scope')}
@@ -538,9 +538,9 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
         />
       </div>
 
-      <h3 className="mb-1.5 mt-4 text-sm font-semibold text-slate-700 dark:text-slate-300">{t('quiz.types')}</h3>
+      <h3 className="mb-1.5 mt-4 text-sm font-semibold text-ink">{t('quiz.types')}</h3>
       {relevant.length === 0 ? (
-        <p className="text-sm text-slate-600 dark:text-slate-400">{t('quiz.pickSources')}</p>
+        <p className="text-sm text-soft">{t('quiz.pickSources')}</p>
       ) : (
         ([true, false] as const).map((jlpt) => {
           const group = relevant.filter((x) => isJlptType(x) === jlpt)
@@ -548,15 +548,15 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
           const name = t(jlpt ? 'quiz.types.jlpt' : 'quiz.types.other')
           return (
             <div key={String(jlpt)} className="mt-2" data-testid={jlpt ? 'types-jlpt' : 'types-other'}>
-              <h4 className="mb-0.5 text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">{name}</h4>
+              <h4 className="mb-0.5 text-xs font-semibold text-soft">{name}</h4>
               <div className="grid gap-1 sm:grid-cols-2" role="group" aria-label={name}>
                 {group.map((type) => {
                   const checked = draft.types.includes(type)
                   return (
-                    <label key={type} className="flex min-h-11 items-center gap-3 rounded-lg px-1">
+                    <label key={type} className="flex min-h-11 items-center gap-3 rounded-sm px-1">
                       <input
                         type="checkbox"
-                        className="h-5 w-5 shrink-0 accent-indigo-600"
+                        className="h-5 w-5 shrink-0 accent-act"
                         checked={checked}
                         data-testid={`type-${type}`}
                         onChange={(e) => update({ types: e.target.checked ? [...new Set([...draft.types, type])] : draft.types.filter((x) => x !== type) })}
@@ -564,10 +564,10 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
                       <span>
                         {t(`quiz.type.${type}` as Key)}
                         {TYPED.has(type) && draft.mode === 'test' && checked && (
-                          <span className="block text-xs text-slate-600 dark:text-slate-400">{t('quiz.typedTest')}</span>
+                          <span className="block text-xs text-soft">{t('quiz.typedTest')}</span>
                         )}
                         {NEEDS_VOICE.has(type) && !voice && checked && (
-                          <span className="block text-xs text-slate-600 dark:text-slate-400">{t('quiz.noVoice')}</span>
+                          <span className="block text-xs text-soft">{t('quiz.noVoice')}</span>
                         )}
                       </span>
                     </label>
@@ -581,24 +581,24 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
 
       {draft.sources.some((k) => parseSource(k)?.kind === 'conj') && (
         <>
-          <h3 className="mb-1.5 mt-4 text-sm font-semibold text-slate-700 dark:text-slate-300">{t('quiz.conj')}</h3>
-          <label className="flex min-h-11 items-center gap-3 rounded-lg px-1">
+          <h3 className="mb-1.5 mt-4 text-sm font-semibold text-ink">{t('quiz.conj')}</h3>
+          <label className="flex min-h-11 items-center gap-3 rounded-sm px-1">
             <input
               type="checkbox"
-              className="h-5 w-5 shrink-0 accent-indigo-600"
+              className="h-5 w-5 shrink-0 accent-act"
               checked={!!draft.allVerbs}
               data-testid="all-verbs"
               onChange={(e) => update({ allVerbs: e.target.checked || undefined })}
             />
             <span>
               {t('quiz.allVerbs')}
-              <span className="block text-xs text-slate-600 dark:text-slate-400">{t('quiz.allVerbs.about')}</span>
+              <span className="block text-xs text-soft">{t('quiz.allVerbs.about')}</span>
             </span>
           </label>
         </>
       )}
 
-      <h3 className="mb-1.5 mt-4 text-sm font-semibold text-slate-700 dark:text-slate-300">{t('quiz.order')}</h3>
+      <h3 className="mb-1.5 mt-4 text-sm font-semibold text-ink">{t('quiz.order')}</h3>
       <Segmented<QuizConfig['order']>
         label={t('quiz.order')}
         value={draft.order}
@@ -609,7 +609,7 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
         ]}
       />
 
-      <h3 className="mb-1.5 mt-4 text-sm font-semibold text-slate-700 dark:text-slate-300">{t('quiz.mode')}</h3>
+      <h3 className="mb-1.5 mt-4 text-sm font-semibold text-ink">{t('quiz.mode')}</h3>
       <Segmented<QuizConfig['mode']>
         label={t('quiz.mode')}
         value={draft.mode}
@@ -619,10 +619,10 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
           { value: 'test', label: t('quiz.mode.test') },
         ]}
       />
-      <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-400">{t(draft.mode === 'practice' ? 'quiz.mode.practiceAbout' : draft.perQuestion ? 'quiz.mode.testAboutTimed' : 'quiz.mode.testAbout')}</p>
+      <p className="mt-1.5 text-sm text-soft">{t(draft.mode === 'practice' ? 'quiz.mode.practiceAbout' : draft.perQuestion ? 'quiz.mode.testAboutTimed' : 'quiz.mode.testAbout')}</p>
       {draft.mode === 'test' && (
         <>
-          <h3 className="mb-1.5 mt-4 text-sm font-semibold text-slate-700 dark:text-slate-300">{t('quiz.timer')}</h3>
+          <h3 className="mb-1.5 mt-4 text-sm font-semibold text-ink">{t('quiz.timer')}</h3>
           <Segmented<string>
             label={t('quiz.timer')}
             value={draft.perQuestion ? 'question' : draft.minutes ? 'total' : 'off'}
@@ -647,7 +647,7 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
                 onChange={(v) => update({ perQuestion: Number(v) })}
                 options={SECONDS_CHOICES.map((s) => ({ value: String(s), label: t('quiz.seconds', { n: s }) }))}
               />
-              <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-400" data-testid="timer-suggested">
+              <p className="mt-1.5 text-sm text-soft" data-testid="timer-suggested">
                 {t('quiz.timer.suggestedSeconds', { n: suggested.seconds })}
               </p>
             </div>
@@ -663,7 +663,7 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
                 )}
               </div>
               {size > 0 && (
-                <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-400" data-testid="timer-suggested">
+                <p className="mt-1.5 text-sm text-soft" data-testid="timer-suggested">
                   {t('quiz.timer.suggested', { n: num(size), m: num(suggested.minutes) })}
                 </p>
               )}
@@ -696,7 +696,7 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
               placeholder={t('quiz.presetName')}
               aria-label={t('quiz.presetName')}
               data-testid="preset-name"
-              className="min-h-11 min-w-0 rounded-xl border border-slate-300 bg-white px-3 text-base dark:border-slate-600 dark:bg-slate-900"
+              className="min-h-11 min-w-0 rounded-sm border border-edge bg-sheet px-3 text-base"
             />
             <Button type="submit" variant="secondary" className="col-span-2" disabled={!presetName.trim() || draft.sources.length === 0} data-testid="preset-save">
               {t('quiz.savePreset')}
@@ -743,7 +743,7 @@ function SelectedList({ sources, label, onRemove }: { sources: string[]; label: 
               type="button"
               onClick={() => onRemove(k)}
               aria-label={t('quiz.remove', { name: label(k) })}
-              className="inline-flex min-h-9 items-center gap-1 rounded-full bg-indigo-50 px-3 text-sm text-indigo-800 hover:bg-indigo-100 dark:bg-indigo-950 dark:text-indigo-200 dark:hover:bg-indigo-900"
+              className="inline-flex min-h-9 items-center gap-1 rounded-sm bg-wash px-3 text-sm text-act hover:bg-wash"
             >
               {label(k)} <CrossIcon className="h-3.5 w-3.5" />
             </button>
@@ -780,7 +780,7 @@ function UnfinishedQuizzes() {
   return (
     <Card className="mb-4" data-testid="unfinished">
       <h2 className="font-semibold">{t('quiz.resume.list')}</h2>
-      <ul className="mt-2 divide-y divide-slate-200 dark:divide-slate-800">
+      <ul className="mt-2 divide-y divide-line">
         {runs.map((r) => (
           <li key={r.id} className="py-2">
             <UnfinishedQuiz run={r} />
@@ -815,12 +815,12 @@ function SavedQuizzes({
       {presets.length > 0 && (
         <Card>
           <h2 className="font-semibold">{t('quiz.presets')}</h2>
-          <ul className="mt-2 divide-y divide-slate-200 dark:divide-slate-800" data-testid="presets">
+          <ul className="mt-2 divide-y divide-line" data-testid="presets">
             {presets.map((p) => (
               <li key={p.id} className="flex flex-wrap items-center gap-2 py-2">
                 <div className="min-w-0 flex-1">
                   <div className="truncate font-semibold">{p.name}</div>
-                  <div className="text-sm text-slate-600 dark:text-slate-400">{configSummary(t, p.config)}</div>
+                  <div className="text-sm text-soft">{configSummary(t, p.config)}</div>
                 </div>
                 <Button
                   className="!min-h-10"
@@ -855,19 +855,19 @@ function SavedQuizzes({
               {t('quiz.clear')}
             </Button>
           </div>
-          <ul className="mt-2 divide-y divide-slate-200 dark:divide-slate-800" data-testid="recent">
+          <ul className="mt-2 divide-y divide-line" data-testid="recent">
             {recent.map((r) => (
               <li key={r.id} className="flex flex-wrap items-center gap-2 py-2">
                 <div className="min-w-0 flex-1">
                   <div className="font-semibold">
                     {when(r.at)}
                     {r.score && (
-                      <span className="ml-2 font-normal tabular-nums text-slate-600 dark:text-slate-400">
+                      <span className="ml-2 font-normal tabular-nums text-soft">
                         {t('quiz.result.score', { correct: r.score.correct, total: r.score.total })}
                       </span>
                     )}
                   </div>
-                  <div className="text-sm text-slate-600 dark:text-slate-400">{configSummary(t, r.config)}</div>
+                  <div className="text-sm text-soft">{configSummary(t, r.config)}</div>
                 </div>
                 <Link to={quizPath(r.config, r.seed)} state={{ start: true }} className={btn('secondary', '!min-h-10')}>
                   {t('quiz.retake')}
@@ -889,7 +889,7 @@ function SharePanel({ link, score }: { link: string; score?: Tally }) {
   const [copied, setCopied] = useState(false)
   const input = useRef<HTMLInputElement>(null)
   return (
-    <div className="rounded-xl bg-slate-100 p-3 dark:bg-slate-800/70" data-testid="share-panel">
+    <div className="rounded-sm bg-shade p-3" data-testid="share-panel">
       <p className="text-sm">{score ? t('quiz.share.withScore', { correct: score.correct, total: score.total }) : t('quiz.share.about')}</p>
       <div className="mt-2 flex gap-2">
         <input
@@ -899,7 +899,7 @@ function SharePanel({ link, score }: { link: string; score?: Tally }) {
           aria-label={t('quiz.share.link')}
           data-testid="share-link"
           onFocus={(e) => e.currentTarget.select()}
-          className="min-h-11 min-w-0 flex-1 rounded-xl border border-slate-300 bg-white px-3 text-sm dark:border-slate-600 dark:bg-slate-900"
+          className="min-h-11 min-w-0 flex-1 rounded-sm border border-edge bg-sheet px-3 text-sm"
         />
         <Button
           variant="secondary"
@@ -934,7 +934,7 @@ export function QuizRunPage() {
       <PageHeader title={t('quiz.title')} back="/quiz" />
       {!shared || String(shared.seed) !== seedParam ? (
         <Card className="text-center" >
-          <p className="py-6 text-slate-600 dark:text-slate-300" data-testid="quiz-bad-link">
+          <p className="py-6 text-soft" data-testid="quiz-bad-link">
             {t('quiz.badLink')}
           </p>
           <Link to="/quiz" className={btn('secondary')}>
@@ -1024,37 +1024,40 @@ export function QuizRun({ shared, content, review }: { shared: NonNullable<Retur
 
   if (deck.total === 0) {
     return (
-      <Card className="text-center">
-        <p className="py-6 text-slate-600 dark:text-slate-300" data-testid="quiz-empty">
-          {t('quiz.empty')}
-        </p>
-        <Link to={review?.exitTo ?? '/quiz'} className={btn('secondary')}>
-          {review ? t('quiz.backToPath') : t('quiz.title')}
-        </Link>
-      </Card>
+      <EmptyState
+        action={
+          <Link to={review?.exitTo ?? '/quiz'} className={btn('secondary')}>
+            {review ? t('quiz.backToPath') : t('quiz.title')}
+          </Link>
+        }
+      >
+        <p data-testid="quiz-empty">{t('quiz.empty')}</p>
+      </EmptyState>
     )
   }
 
   if (!run && review) {
     return (
-      <Card>
-        <h2 className="text-xl font-bold">{review.title}</h2>
-        <div className="mt-1 text-slate-600 dark:text-slate-300" data-testid="quiz-about">
+      <div className="measure">
+        <h2 className="text-title font-bold">{review.title}</h2>
+        <div className="mt-1 text-soft" data-testid="quiz-about">
           {review.about}
         </div>
-        <Button onClick={begin} className="mt-4 w-full sm:w-auto" data-testid="quiz-begin">
-          {t('quiz.begin')}
-        </Button>
-      </Card>
+        <div className="actions">
+          <Button onClick={begin} data-testid="quiz-begin">
+            {t('quiz.begin')}
+          </Button>
+        </div>
+      </div>
     )
   }
 
   if (!run) {
     const shown = canonicalSources(config.sources)
     return (
-      <Card>
-        <h2 className="text-xl font-bold">{t(shared.fingerprint ? 'quiz.sharedTitle' : 'quiz.readyTitle')}</h2>
-        <p className="mt-1 text-slate-600 dark:text-slate-300" data-testid="quiz-about">
+      <div className="measure">
+        <h2 className="text-title font-bold">{t(shared.fingerprint ? 'quiz.sharedTitle' : 'quiz.readyTitle')}</h2>
+        <p className="mt-1 text-soft" data-testid="quiz-about">
           {[...(config.count === 'all' ? [t('quiz.count.all')] : []), countSummary(t, deck.total), t(`quiz.mode.${config.mode}`), ...timeSummary(t, config)].join(t('quiz.sep'))}
         </p>
         <ul className="mt-3 flex flex-wrap gap-1.5">
@@ -1063,24 +1066,24 @@ export function QuizRun({ shared, content, review }: { shared: NonNullable<Retur
               <Chip>{labels.full(k)}</Chip>
             </li>
           ))}
-          {shown.length > 12 && <li className="text-sm text-slate-600 dark:text-slate-400">{t('quiz.andMore', { n: shown.length - 12 })}</li>}
+          {shown.length > 12 && <li className="text-sm text-soft">{t('quiz.andMore', { n: shown.length - 12 })}</li>}
         </ul>
         {shared.vs && (
-          <p className="mt-3 rounded-xl bg-indigo-50 p-3 font-semibold text-indigo-900 dark:bg-indigo-950 dark:text-indigo-100" data-testid="quiz-vs">
+          <p className="mt-4 border-l-2 border-act pl-4 font-semibold" data-testid="quiz-vs">
             {t('quiz.vs.intro', { correct: shared.vs.correct, total: shared.vs.total })}
           </p>
         )}
         {differs && (
-          <p className="mt-3 rounded-xl bg-amber-50 p-3 text-sm text-amber-900 dark:bg-amber-950 dark:text-amber-100" data-testid="quiz-differs" role="status">
+          <p className="mt-4 border-l-2 border-edge pl-4" data-testid="quiz-differs" role="status">
             {t('quiz.differs')}
           </p>
         )}
         {left && (
-          <p className="mt-3 text-sm" data-testid="quiz-left">
+          <p className="mt-4" data-testid="quiz-left">
             {t('quiz.resume.here')} {t('quiz.resume.progress', { a: num(left.answered), b: num(left.total ?? deck.total) })}
           </p>
         )}
-        <div className="mt-4 grid gap-2 sm:grid-cols-2">
+        <div className="actions">
           {left && (
             <Button onClick={() => resume(left)} data-testid="quiz-resume">
               {t('quiz.resume.go')}
@@ -1089,11 +1092,11 @@ export function QuizRun({ shared, content, review }: { shared: NonNullable<Retur
           <Button variant={left ? 'secondary' : 'primary'} onClick={begin} data-testid="quiz-begin">
             {t(left ? 'quiz.resume.restart' : 'quiz.begin')}
           </Button>
-          <Link to="/quiz" state={{ config }} className={btn('secondary')}>
+          <Link to="/quiz" state={{ config }} className={btn('ghost')}>
             {t('quiz.editCopy')}
           </Link>
         </div>
-      </Card>
+      </div>
     )
   }
 
@@ -1219,7 +1222,7 @@ function QuizSession({
     />
   )
   const lost = !!run.lost && (
-    <p className="mb-4 rounded-xl bg-amber-50 p-3 text-sm text-amber-900 dark:bg-amber-950 dark:text-amber-100" data-testid="quiz-lost" role="status">
+    <p className="border-l-2 border-edge py-1 pl-4 text-sm" data-testid="quiz-lost" role="status">
       {t('quiz.resume.changed', { n: run.lost })}
     </p>
   )
@@ -1315,7 +1318,7 @@ function TallyRow({ label, tally, testid }: { label: ReactNode; tally: Tally; te
   return (
     <li className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-3 gap-y-1 py-2" data-testid={testid}>
       <span className="min-w-0 truncate">{label}</span>
-      <span className="text-sm tabular-nums text-slate-600 dark:text-slate-400">
+      <span className="text-sm tabular-nums text-soft">
         {tally.correct}/{tally.total}
         {t('quiz.sep')}
         {percent(tally)}%
@@ -1393,82 +1396,90 @@ function QuizResults({
 
   return (
     <div data-testid="quiz-results">
-      <Card className="text-center">
-        <h2 className="text-2xl font-bold">{t(run.only ? 'quiz.result.retryTitle' : 'quiz.result.title')}</h2>
-        <p className="mt-2 text-4xl font-bold text-indigo-600 dark:text-indigo-400" data-testid="quiz-percent">
-          {percent(score.overall)}%
-        </p>
-        <p className="mt-1 text-slate-600 dark:text-slate-300" data-testid="quiz-score">
-          {t('quiz.result.score', { correct: num(score.overall.correct), total: num(score.overall.total) })}
-          {score.skipped > 0 && (
-            <>
-              {t('quiz.sep')}
-              {t('quiz.result.skipped', { n: num(score.skipped) })}
-            </>
-          )}
-        </p>
-        {wrong.length === 0 && <p className="mt-2 font-semibold text-emerald-700 dark:text-emerald-400">{t('practice.summary.perfect')}</p>}
+      <Result
+        title={t(run.only ? 'quiz.result.retryTitle' : 'quiz.result.title')}
+        value={`${percent(score.overall)}%`}
+        valueProps={{ 'data-testid': 'quiz-percent' }}
+        note={
+          <>
+            {t('quiz.result.score', { correct: num(score.overall.correct), total: num(score.overall.total) })}
+            {score.skipped > 0 && (
+              <>
+                {t('quiz.sep')}
+                {t('quiz.result.skipped', { n: num(score.skipped) })}
+              </>
+            )}
+          </>
+        }
+        noteProps={{ 'data-testid': 'quiz-score' }}
+        actions={
+          <>
+            {wrong.length > 0 && (
+              <Button onClick={() => onRetry(wrong)} data-testid="quiz-retry-wrong">
+                {t('quiz.result.retryWrong', { n: num(wrong.length) })}
+              </Button>
+            )}
+            <Button
+              variant={wrong.length > 0 ? 'secondary' : 'primary'}
+              onClick={() => navigate(pathReview ? pathReview.newPath(randomSeed()) : quizPath(forNewQuestions(config, reader), randomSeed()), { state: { start: true } })}
+              data-testid="quiz-new"
+            >
+              {t('quiz.result.newQuestions')}
+            </Button>
+            {/* Less often wanted: links, not two more buttons. */}
+            <div className="stage-quiet">
+              <button type="button" className="quiet" onClick={onAgain} data-testid="quiz-again">
+                {t('quiz.result.again')}
+              </button>
+              <Link to={pathReview?.exitTo ?? '/quiz'} className="quiet" data-testid="quiz-leave">
+                {pathReview ? t('quiz.backToPath') : t('quiz.result.builder')}
+              </Link>
+            </div>
+          </>
+        }
+      >
+        {wrong.length === 0 && <p className="mt-3 font-semibold">{t('practice.summary.perfect')}</p>}
         {vs && !run.only && (
-          <div className="mt-3 rounded-xl bg-indigo-50 p-3 dark:bg-indigo-950" data-testid="quiz-vs-result" data-verdict={compareScores(score.overall, vs)}>
+          <div className="mt-4 max-w-md border-l-2 border-act pl-4" data-testid="quiz-vs-result" data-verdict={compareScores(score.overall, vs)}>
             <p className="tabular-nums">{t('quiz.vs.line', { theirs: percent(vs), mine: percent(score.overall) })}</p>
             <p className="font-semibold">{t(`quiz.vs.${compareScores(score.overall, vs)}`)}</p>
           </div>
         )}
         {pathReview && !run.only && (
           <p
-            className={`mt-2 font-semibold ${passed ? 'text-emerald-700 dark:text-emerald-400' : 'text-amber-700 dark:text-amber-400'}`}
+            className="mt-3 font-semibold"
             data-testid="review-verdict"
             data-passed={passed}
           >
             {t(passed ? 'quiz.review.passed' : 'quiz.review.notYet', { pass: PASS_SHARE * 100 })}
           </p>
         )}
-        {wrong.length > 0 && <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">{t('quiz.result.toMistakes')}</p>}
-        <div className="mt-5 grid gap-2 sm:grid-cols-2">
-          {wrong.length > 0 && (
-            <Button onClick={() => onRetry(wrong)} data-testid="quiz-retry-wrong">
-              {t('quiz.result.retryWrong', { n: num(wrong.length) })}
-            </Button>
-          )}
-          <Button variant={wrong.length > 0 ? 'secondary' : 'primary'} onClick={onAgain} data-testid="quiz-again">
-            {t('quiz.result.again')}
-          </Button>
-          <Button
-            variant="secondary"
-            onClick={() => navigate(pathReview ? pathReview.newPath(randomSeed()) : quizPath(forNewQuestions(config, reader), randomSeed()), { state: { start: true } })}
-            data-testid="quiz-new"
-          >
-            {t('quiz.result.newQuestions')}
-          </Button>
-          <Link to={pathReview?.exitTo ?? '/quiz'} className={btn('secondary')} data-testid="quiz-leave">
-            {pathReview ? t('quiz.backToPath') : t('quiz.result.builder')}
-          </Link>
-        </div>
-      </Card>
+        {results.includes(false) && <p className="mt-3">{t('quiz.result.toMistakes')}</p>}
+      </Result>
 
-      <div className="mt-4 grid gap-4 lg:grid-cols-2">
-        <Card>
-          <h3 className="font-semibold">{t('quiz.result.bySource')}</h3>
-          <ul className="divide-y divide-slate-200 dark:divide-slate-800" data-testid="by-source">
+      <div className="mt-10 grid gap-x-12 gap-y-8 lg:grid-cols-2">
+        <section>
+          <h3 className="mb-1 text-lg font-bold">{t('quiz.result.bySource')}</h3>
+          <ul className="divide-y divide-line" data-testid="by-source">
             {sources.slice(page * SOURCES_PAGE, (page + 1) * SOURCES_PAGE).map((k) => (
               <TallyRow key={k} label={labels.full(k)} tally={score.bySource.get(k)!} testid={`by-source-${k}`} />
             ))}
           </ul>
           <Pager page={page} size={SOURCES_PAGE} total={sources.length} onPage={setPage} testid="sources-pager" />
-        </Card>
-        <Card>
-          <h3 className="font-semibold">{t('quiz.result.byType')}</h3>
-          <ul className="divide-y divide-slate-200 dark:divide-slate-800" data-testid="by-type">
+        </section>
+        <section>
+          <h3 className="mb-1 text-lg font-bold">{t('quiz.result.byType')}</h3>
+          <ul className="divide-y divide-line" data-testid="by-type">
             {QTYPES.filter((x) => score.byType.has(x)).map((x) => (
               <TallyRow key={x} label={t(`quiz.type.${x}` as Key)} tally={score.byType.get(x)!} testid={`by-type-${x}`} />
             ))}
           </ul>
-        </Card>
+        </section>
       </div>
 
       {!run.only && !pathReview && (
-        <Card className="mt-4">
-          <h3 className="font-semibold">{t('quiz.result.shareTitle')}</h3>
+        <section className="mt-10">
+          <h3 className="text-lg font-bold">{t('quiz.result.shareTitle')}</h3>
           {showShare ? (
             <div className="mt-2">
               <SharePanel link={quizLink(config, seed, run.deck.fingerprint(), score.overall)} score={score.overall} />
@@ -1479,7 +1490,7 @@ function QuizResults({
             </Button>
           )}
           <form
-            className="mt-3 flex gap-2"
+            className="mt-3 flex max-w-xl gap-2"
             onSubmit={(e) => {
               e.preventDefault()
               if (!presetName.trim()) return
@@ -1497,13 +1508,13 @@ function QuizResults({
               maxLength={60}
               placeholder={t('quiz.presetName')}
               aria-label={t('quiz.presetName')}
-              className="min-h-11 min-w-0 flex-1 rounded-xl border border-slate-300 bg-white px-3 text-base dark:border-slate-600 dark:bg-slate-900"
+              className="min-h-11 min-w-0 flex-1 rounded-sm border border-edge bg-sheet px-3 text-base"
             />
             <Button type="submit" variant="secondary" disabled={!presetName.trim()}>
               {saved ? t('quiz.saved') : t('quiz.savePreset')}
             </Button>
           </form>
-        </Card>
+        </section>
       )}
       {review}
     </div>

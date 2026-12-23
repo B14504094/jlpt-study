@@ -21,7 +21,7 @@ export function LoadFailed() {
   const t = useT()
   return (
     <Card className="text-center" data-testid="load-failed">
-      <p className="py-4 text-slate-600 dark:text-slate-300">{t('common.error')}</p>
+      <p className="py-4 text-soft">{t('common.error')}</p>
       <Button variant="secondary" onClick={reloadPage}>
         {t('common.retry')}
       </Button>
@@ -56,7 +56,7 @@ export function useStart(make: () => Promise<void>): { start: () => void; busy: 
     busy: state === 'busy',
     error:
       state === 'failed' ? (
-        <p role="alert" className="mt-3 text-sm text-rose-700 dark:text-rose-300" data-testid="start-failed">
+        <p role="alert" className="mt-3 text-sm text-ink" data-testid="start-failed">
           {t('common.error')}
         </p>
       ) : null,
@@ -67,7 +67,7 @@ export function NotFound() {
   const t = useT()
   return (
     <Card className="text-center">
-      <p className="py-6 text-slate-600 dark:text-slate-300">{t('common.notFound')}</p>
+      <p className="py-6 text-soft">{t('common.notFound')}</p>
       <Link to="/" className={btn('secondary')}>
         {t('common.goHome')}
       </Link>
@@ -111,5 +111,5 @@ export function lookupOf(all: AllData): ItemLookup {
 }
 
 export function SectionTitle({ children }: { children: ReactNode }) {
-  return <h2 className="mb-2 mt-6 text-sm font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">{children}</h2>
+  return <h2 className="mb-2 mt-6 text-sm font-semibold text-soft">{children}</h2>
 }

@@ -24,7 +24,7 @@ export function SearchPage() {
     <div>
       <PageHeader title={t('search.title')} />
       <label className="relative block">
-        <span className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-lg text-slate-400">
+        <span className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-lg text-soft">
           <SearchIcon />
         </span>
         <input
@@ -38,7 +38,7 @@ export function SearchPage() {
           autoCapitalize="none"
           spellCheck={false}
           data-testid="search-input"
-          className="h-12 w-full appearance-none rounded-2xl border border-slate-300 bg-white pl-11 pr-12 text-lg outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 dark:border-slate-700 dark:bg-slate-900 dark:focus:ring-indigo-900 [&::-webkit-search-cancel-button]:appearance-none"
+          className="h-12 w-full appearance-none rounded-sm border border-edge bg-sheet pl-11 pr-12 text-lg outline-none focus:border-act focus:ring-2 focus:ring-act [&::-webkit-search-cancel-button]:appearance-none"
         />
         {/* Our own clear button: the browser's is tiny and dim on a dark field. */}
         {query && (
@@ -47,7 +47,7 @@ export function SearchPage() {
             onClick={() => setParams({}, { replace: true })}
             aria-label={t('search.clear')}
             data-testid="search-clear"
-            className="absolute right-1 top-1/2 inline-flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
+            className="absolute right-1 top-1/2 inline-flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-sm text-soft hover:bg-wash"
           >
             <CrossIcon />
           </button>
@@ -58,7 +58,7 @@ export function SearchPage() {
           {({ index, missing }) => (
             <>
               {missing.length > 0 && (
-                <p role="status" className="mb-3 text-sm text-slate-600 dark:text-slate-300" data-testid="search-missing">
+                <p role="status" className="mb-3 text-sm text-soft" data-testid="search-missing">
                   {t('search.missing', { levels: missing.join(t('offline.sep')) })}
                 </p>
               )}
@@ -67,7 +67,7 @@ export function SearchPage() {
           )}
         </Loaded>
       ) : (
-        <p className="mt-4 text-sm text-slate-600 dark:text-slate-300">{t('search.hint')}</p>
+        <p className="mt-4 text-sm text-soft">{t('search.hint')}</p>
       )}
     </div>
   )
@@ -114,10 +114,10 @@ function Results({ index, query }: { index: SearchIndex; query: string }) {
   const result = useMemo(() => search(index, deferred, LIMIT), [index, deferred])
   const details = useDetails(result)
 
-  if (!deferred.trim()) return <p className="mt-4 text-sm text-slate-600 dark:text-slate-300">{t('search.hint')}</p>
+  if (!deferred.trim()) return <p className="mt-4 text-sm text-soft">{t('search.hint')}</p>
   if (!result.vocab.length && !result.grammar.length && !result.kanji.length && !result.topics.length) {
     return (
-      <p className="mt-6 text-center text-slate-600 [overflow-wrap:anywhere] dark:text-slate-300" data-testid="search-none">
+      <p className="mt-6 text-center text-soft [overflow-wrap:anywhere]" data-testid="search-none">
         {t('search.none', { q: deferred.trim() })}
       </p>
     )
@@ -137,7 +137,7 @@ function Results({ index, query }: { index: SearchIndex; query: string }) {
   const kanjiFirst = result.kanji[0]?.text === deferred.trim()
   return (
     <div data-testid="search-results">
-      {result.more && <p className="mt-3 text-sm text-slate-600 dark:text-slate-400">{t('search.more', { n: LIMIT })}</p>}
+      {result.more && <p className="mt-3 text-sm text-soft">{t('search.more', { n: LIMIT })}</p>}
       {kanjiFirst && kanji}
       {section(t('search.grammar'), result.grammar, 'search-grammar', (d) => (
         <GrammarRow point={{ id: d.id, pattern: d.text, meaning: { en: d.en[0], zhHant: d.zh[0] } }} badge={<Chip>{d.level}</Chip>} />
@@ -163,21 +163,21 @@ function IndexRow({ doc, to }: { doc: SearchDoc; to: string }) {
     <Link
       to={to}
       data-testid="search-index-row"
-      className="flex items-center gap-3 rounded-2xl surface p-4 hover:border-indigo-300 dark:hover:border-indigo-700"
+      className="flex items-center gap-3 rounded-sm surface p-4 hover:border-act"
     >
       <div className="min-w-0 flex-1">
         <div lang="ja" className="text-xl font-semibold">
           {doc.text}
         </div>
         {reading && (
-          <div lang="ja" className="truncate text-sm text-slate-600 dark:text-slate-400">
+          <div lang="ja" className="truncate text-sm text-soft">
             {reading}
           </div>
         )}
-        <Loc text={meaningOf(doc)} block className="text-sm text-slate-600 dark:text-slate-300" />
+        <Loc text={meaningOf(doc)} block className="text-sm text-soft" />
       </div>
       <Chip>{doc.level}</Chip>
-      <ChevronRight className="shrink-0 text-slate-400" />
+      <ChevronRight className="shrink-0 text-soft" />
     </Link>
   )
 }
@@ -190,14 +190,14 @@ function TopicRow({ doc }: { doc: SearchDoc }) {
     <Link
       to={`/topic/${topic}?level=${doc.level}${sectionId ? `#${sectionId}` : ''}`}
       data-testid="search-topic-row"
-      className="flex items-center gap-3 rounded-2xl surface p-4 hover:border-indigo-300 dark:hover:border-indigo-700"
+      className="flex items-center gap-3 rounded-sm surface p-4 hover:border-act"
     >
       <div className="min-w-0 flex-1">
-        {sectionId && page && <Name text={page.title} block className="text-xs font-semibold text-slate-600 dark:text-slate-400" />}
+        {sectionId && page && <Name text={page.title} block className="text-xs font-semibold text-soft" />}
         <Name text={{ en: doc.en[0], zhHant: doc.zh[0] }} block className="font-semibold" />
       </div>
       <Chip>{doc.level}</Chip>
-      <ChevronRight className="shrink-0 text-slate-400" />
+      <ChevronRight className="shrink-0 text-soft" />
     </Link>
   )
 }

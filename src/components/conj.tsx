@@ -35,7 +35,7 @@ export function Arrow({ from, to, className = '' }: { from: Written; to: Written
   return (
     <span className={`inline-flex flex-wrap items-baseline gap-x-1.5 ${className}`}>
       <Furi w={from} />
-      <span aria-hidden="true" className="text-slate-400">
+      <span aria-hidden="true" className="text-soft">
         →
       </span>
       <Furi w={to} className="font-semibold" />
@@ -53,7 +53,7 @@ export function FormName({ form, className = '', gloss = true }: { form: ConjFor
         {FORM_JA[form]}
       </span>
       {gloss && (
-        <LangText lang={lang} className="text-[0.8em] font-normal text-slate-600 dark:text-slate-400">
+        <LangText lang={lang} className="text-[0.8em] font-normal text-soft">
           {t(`conj.form.${form}` as Key)}
         </LangText>
       )}
@@ -64,10 +64,10 @@ export function FormName({ form, className = '', gloss = true }: { form: ConjFor
 export function LevelChip({ level }: { level: string }) {
   return (
     <span
-      className={`inline-flex items-center rounded-full px-2 py-0.5 text-xs font-semibold ${
+      className={`inline-flex items-center rounded-sm px-2 py-0.5 text-xs font-semibold ${
         level === 'N5'
-          ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-900/60 dark:text-emerald-200'
-          : 'bg-sky-100 text-sky-800 dark:bg-sky-900/60 dark:text-sky-200'
+          ? 'bg-wash text-act'
+          : 'bg-shade text-ink'
       }`}
     >
       {level}
@@ -104,7 +104,7 @@ export function ConjTable({ word, levels = true, noteAbove }: { word: Conjugable
             <Fragment key={form}>
               {heading && (
                 <tr>
-                  <th colSpan={3} scope="colgroup" className={`pb-1.5 text-xs font-normal text-slate-600 dark:text-slate-400 ${i === 0 ? '' : 'pt-4'}`}>
+                  <th colSpan={3} scope="colgroup" className={`pb-1.5 text-xs font-normal text-soft ${i === 0 ? '' : 'pt-4'}`}>
                     <span className="flex items-center gap-1.5">
                       <LevelChip level={heading} />
                       <LangText lang={lang}>{t('conj.level', { level: heading })}</LangText>
@@ -112,7 +112,7 @@ export function ConjTable({ word, levels = true, noteAbove }: { word: Conjugable
                   </th>
                 </tr>
               )}
-              <tr className="border-t border-slate-100 align-top first:border-t-0 dark:border-slate-800" data-form={form}>
+              <tr className="border-t border-line align-top first:border-t-0" data-form={form}>
                 <th scope="row" className="w-[42%] py-2.5 pr-2 font-normal">
                   <FormName form={form} />
                 </th>
@@ -121,12 +121,12 @@ export function ConjTable({ word, levels = true, noteAbove }: { word: Conjugable
                     <>
                       <Furi w={result} className="text-xl" />
                       {result.exception && (
-                        <sup className="ml-0.5 text-amber-600 dark:text-amber-400" aria-hidden="true">
+                        <sup className="ml-0.5 text-act" aria-hidden="true">
                           ※
                         </sup>
                       )}
                       {result.alt.length > 0 && (
-                        <div className="text-sm text-slate-600 dark:text-slate-400">
+                        <div className="text-sm text-soft">
                           {t('conj.table.also')}{' '}
                           {result.alt.map((a, k) => (
                             <span key={a.word}>
@@ -138,7 +138,7 @@ export function ConjTable({ word, levels = true, noteAbove }: { word: Conjugable
                       )}
                     </>
                   ) : (
-                    <span className="text-slate-400">—</span>
+                    <span className="text-soft">—</span>
                   )}
                 </td>
                 <td className="w-10 py-1.5 text-right">{result && <SpeakButton text={result.reading} />}</td>
@@ -148,8 +148,8 @@ export function ConjTable({ word, levels = true, noteAbove }: { word: Conjugable
         </tbody>
       </table>
       {exceptions.map((e) => (
-        <p key={e} className="mt-2 flex gap-1.5 text-sm leading-relaxed text-slate-700 dark:text-slate-200">
-          <span className="text-amber-600 dark:text-amber-400" aria-hidden="true">
+        <p key={e} className="mt-2 flex gap-1.5 text-sm leading-relaxed text-ink">
+          <span className="text-act" aria-hidden="true">
             ※
           </span>
           <Loc text={conjReference.exceptions[e]} />
@@ -166,12 +166,12 @@ export function ConjItemRow({ id, vocab }: { id: string; vocab: ReadonlyMap<stri
   return (
     <Link
       to={`/word/${d.item.id}`}
-      className="flex items-center gap-3 rounded-2xl surface p-4 hover:border-indigo-300 dark:hover:border-indigo-700"
+      className="flex items-center gap-3 rounded-sm surface p-4 hover:border-act"
     >
       <div className="min-w-0 flex-1">
         <div className="flex flex-wrap items-baseline gap-x-1.5 text-xl">
           <Furi w={d.prompt} />
-          <span aria-hidden="true" className="text-slate-400">
+          <span aria-hidden="true" className="text-soft">
             →
           </span>
           {d.target === GROUP_KEY ? (
@@ -182,12 +182,12 @@ export function ConjItemRow({ id, vocab }: { id: string; vocab: ReadonlyMap<stri
             d.answer && <Furi w={d.answer} className="font-semibold" />
           )}
         </div>
-        <div className="mt-0.5 flex flex-wrap items-baseline gap-x-2 text-sm text-slate-600 dark:text-slate-300">
+        <div className="mt-0.5 flex flex-wrap items-baseline gap-x-2 text-sm text-soft">
           {d.target !== GROUP_KEY && <FormName form={d.target} />}
           <Loc text={meaningText(d.item)} />
         </div>
       </div>
-      <ChevronRight className="shrink-0 text-slate-400" />
+      <ChevronRight className="shrink-0 text-soft" />
     </Link>
   )
 }

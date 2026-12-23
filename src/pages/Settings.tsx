@@ -21,7 +21,7 @@ function Row({ title, desc, children }: { title: string; desc?: string; children
     <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 py-3">
       <div className="min-w-0 flex-1 basis-48">
         <div className="font-medium">{title}</div>
-        {desc && <div className="text-sm text-slate-600 dark:text-slate-400">{desc}</div>}
+        {desc && <div className="text-sm text-soft">{desc}</div>}
       </div>
       {children}
     </div>
@@ -69,7 +69,7 @@ export function SettingsPage() {
       <PageHeader title={t('settings.title')} />
 
       <SectionTitle>{t('settings.language')}</SectionTitle>
-      <Card className="divide-y divide-slate-100 py-1 dark:divide-slate-800">
+      <Card className="divide-y divide-line py-1">
         <Row title={t('settings.language')} desc={t('settings.language.desc')}>
           <Segmented<LangCode>
             label={t('settings.language')}
@@ -90,7 +90,7 @@ export function SettingsPage() {
       </Card>
 
       <SectionTitle>{t('settings.display')}</SectionTitle>
-      <Card className="divide-y divide-slate-100 py-1 dark:divide-slate-800">
+      <Card className="divide-y divide-line py-1">
         <Row
           title={t('settings.furigana')}
           desc={s.furigana === 'unlearned' ? `${t('settings.furigana.desc')} ${t('settings.furigana.unlearnedDesc')}` : t('settings.furigana.desc')}
@@ -144,10 +144,10 @@ export function SettingsPage() {
             ]}
           />
         </Row>
-        <p className="pt-1 text-sm text-slate-600 dark:text-slate-400">{t('settings.types.desc')}</p>
+        <p className="pt-1 text-sm text-soft">{t('settings.types.desc')}</p>
         {([true, false] as const).map((jlpt) => (
           <div key={String(jlpt)} data-testid={jlpt ? 'switches-jlpt' : 'switches-other'}>
-            <h3 className="mt-4 text-sm font-semibold text-slate-700 dark:text-slate-300">{t(jlpt ? 'quiz.types.jlpt' : 'quiz.types.other')}</h3>
+            <h3 className="mt-4 text-sm font-semibold text-ink">{t(jlpt ? 'quiz.types.jlpt' : 'quiz.types.other')}</h3>
             <div className="grid sm:grid-cols-2 sm:gap-x-6">
               {SWITCHABLE.filter((k) => isJlptPractice(k) === jlpt).map((k) => (
                 <Row key={k} title={t(TYPE_LABEL[k] as Key)} desc={NEEDS_VOICE.has(k) ? t('settings.types.voice') : undefined}>
@@ -172,9 +172,9 @@ export function SettingsPage() {
 
       <SectionTitle>{t('settings.data')}</SectionTitle>
       <Card>
-        <p className="text-sm text-slate-600 dark:text-slate-300">{t('settings.data.desc')}</p>
+        <p className="text-sm text-soft">{t('settings.data.desc')}</p>
         {persistence !== 'unknown' && (
-          <p className="mt-1 text-sm text-slate-600 dark:text-slate-300" data-testid="persist-status">
+          <p className="mt-1 text-sm text-soft" data-testid="persist-status">
             {t(persistence === 'persisted' ? 'persist.status.persisted' : 'persist.status.maybe')}
           </p>
         )}
@@ -209,7 +209,7 @@ export function SettingsPage() {
           }}
         />
         {message && (
-          <p role="status" className={`mt-3 text-sm font-medium ${message.ok ? 'text-emerald-700 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'}`}>
+          <p role="status" className={`mt-3 text-sm font-medium ${message.ok ? 'text-act' : 'text-ink'}`}>
             {message.text}
           </p>
         )}
@@ -222,7 +222,7 @@ export function SettingsPage() {
 
       <SectionTitle>{t('settings.reports')}</SectionTitle>
       <Card>
-        <p className="text-sm text-slate-600 dark:text-slate-300">{t('settings.reports.desc')}</p>
+        <p className="text-sm text-soft">{t('settings.reports.desc')}</p>
         <p className="mt-1 text-sm font-medium" data-testid="reports-count">
           {reports.length ? t('settings.reports.count', { n: reports.length }) : t('settings.reports.none')}
         </p>

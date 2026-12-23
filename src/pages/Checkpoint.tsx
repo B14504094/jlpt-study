@@ -18,14 +18,15 @@ import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
 import { ConjItemRow } from '../components/conj.tsx'
 import { BadgeIcon, CheckIcon } from '../components/icons.tsx'
+import { Reason } from '../components/Feedback.tsx'
 import { GrammarRow, VocabCard } from '../components/items.tsx'
 import { Loc, TxtView } from '../components/Loc.tsx'
 import { PartsView } from '../components/handsOn.tsx'
 import { Ja } from '../components/Ja.tsx'
-import { BuildView, McView, OrderView, SpotView, builtSentence } from '../components/questions.tsx'
+import { BuildView, McView, OrderView, SpotFix, SpotView, builtSentence } from '../components/questions.tsx'
 import { Test, type Answers } from '../components/Test.tsx'
 import { Pager } from '../components/Pager.tsx'
-import { Button, Card, Chip, PageHeader, ProgressBar, Toggle, btn } from '../components/ui.tsx'
+import { Button, Chip, EmptyState, PageHeader, ProgressBar, Result, Toggle, btn } from '../components/ui.tsx'
 import { Loaded, NotFound, SectionTitle, useStart } from './common.tsx'
 
 export function CheckpointPage() {
@@ -63,10 +64,10 @@ export function AnswerReview({ questions, answers }: { questions: readonly TestQ
     />
   )
   return (
-    <details ref={list} onToggle={(e) => setOpen(e.currentTarget.open)} className="mt-6 rounded-2xl surface">
-      <summary className="cursor-pointer px-4 py-3 font-semibold">{t('checkpoint.result.answers')}</summary>
+    <details ref={list} onToggle={(e) => setOpen(e.currentTarget.open)} className="mt-10 border-y border-line">
+      <summary className="flex min-h-14 cursor-pointer items-center py-3 text-lg font-bold">{t('checkpoint.result.answers')}</summary>
       {open && pager}
-      <div className="divide-y divide-slate-200 dark:divide-slate-800">
+      <div className="divide-y divide-line">
         {shown.map((i) => {
           const q = at(i)
           const a = answers[i] ?? null
@@ -74,20 +75,23 @@ export function AnswerReview({ questions, answers }: { questions: readonly TestQ
           const text = typeof a === 'string' ? a : ''
           const right = gradeAnswer(q, a)
           return (
-            <div key={q.qid} className="p-4" data-testid="review-item" data-kind={q.kind} data-correct={right ?? undefined}>
-              <p className="mb-2 flex items-center gap-2 text-sm font-semibold text-slate-600 dark:text-slate-400">
+            <div key={q.qid} className="py-6" data-testid="review-item" data-kind={q.kind} data-correct={right ?? undefined}>
+              <p className="mb-2 flex items-center gap-2 text-sm font-semibold text-soft">
                 {t('checkpoint.q', { a: i + 1, b: total })}
                 {a === null && <Chip>{t('checkpoint.result.noAnswer')}</Chip>}
               </p>
               {q.kind === 'mc' ? (
-                <McView q={q} selected={choice} revealed locked quiet onSelect={() => {}} />
+                <McView q={q} compact selected={choice} revealed locked quiet onSelect={() => {}} />
               ) : q.kind === 'order' ? (
-                <OrderView q={q} selected={choice} revealed locked onSelect={() => {}} />
+                <OrderView q={q} compact selected={choice} revealed locked onSelect={() => {}} />
               ) : q.kind === 'spot' ? (
-                <SpotView q={q} selected={choice} revealed locked onSelect={() => {}} />
+                <>
+                  <SpotView q={q} compact selected={choice} revealed locked onSelect={() => {}} />
+                  <SpotFix q={q} />
+                </>
               ) : q.kind === 'build' ? (
                 <>
-                  <BuildView q={q} picked={indexesOf(text)} revealed correct={!!right} onSubmit={() => {}} />
+                  <BuildView q={q} compact picked={indexesOf(text)} revealed correct={!!right} onSubmit={() => {}} />
                   {!right && (
                     <p className="text-sm" data-testid="review-answer">
                       {t('practice.answer')}
@@ -97,7 +101,7 @@ export function AnswerReview({ questions, answers }: { questions: readonly TestQ
                   )}
                 </>
               ) : q.kind === 'parts' ? (
-                <PartsView q={q} picked={indexesOf(text)} revealed onSubmit={() => {}} />
+                <PartsView q={q} compact picked={indexesOf(text)} revealed onSubmit={() => {}} />
               ) : q.kind === 'write' ? (
                 <p className="text-lg" data-testid="review-answer">
                   <span lang="ja" className="mr-3 text-4xl">
@@ -109,15 +113,15 @@ export function AnswerReview({ questions, answers }: { questions: readonly TestQ
                 <div data-testid="review-answer">
                   {q.sentence ? <TxtView value={q.sentence} className="text-lg leading-loose" /> : <Ja text={q.word} furigana="never" className="text-2xl font-semibold" />}
                   {(q.base || q.pattern) && (
-                    <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
+                    <p className="mt-1 text-sm text-soft">
                       {q.base && <Ja text={q.base} className="mr-3 font-semibold" />}
                       {q.pattern && <Ja text={q.pattern} className="font-semibold" />}
                     </p>
                   )}
-                  {q.hint && <Loc text={q.hint} block className="mt-1 text-sm text-slate-600 dark:text-slate-300" />}
+                  {q.hint && <Loc text={q.hint} block className="mt-1 text-sm text-soft" />}
                   <p className="mt-1">
                     {text && (
-                      <span lang="ja" className={`mr-3 ${right ? 'font-semibold text-emerald-700 dark:text-emerald-400' : 'text-rose-700 line-through dark:text-rose-400'}`}>
+                      <span lang="ja" className={`mr-3 ${right ? 'font-semibold text-good' : 'text-bad line-through'}`}>
                         {text}
                       </span>
                     )}
@@ -140,9 +144,9 @@ export function AnswerReview({ questions, answers }: { questions: readonly TestQ
                 </div>
               )}
               {q.kind !== 'type' && q.kind !== 'parts' && q.kind !== 'write' && q.translation && (
-                <Loc text={q.translation} block className="mt-2 text-sm text-slate-600 dark:text-slate-300" />
+                <Loc text={q.translation} block className="mt-2" />
               )}
-              {(q.kind === 'mc' || q.kind === 'type') && q.explain && <Loc text={q.explain} block className="mt-2 text-sm leading-relaxed" />}
+              {(q.kind === 'mc' || q.kind === 'type') && q.explain && <Reason text={q.explain} />}
               <ReportButton question={reportable(q)} chosen={chosenText(q, a)} />
             </div>
           )
@@ -181,9 +185,7 @@ function CheckpointBody({ data }: { data: LevelData }) {
     return (
       <>
         <PageHeader title={title} back={back} />
-        <Card className="text-center">
-          <p className="py-6 text-slate-600 dark:text-slate-300">{t('checkpoint.unavailable')}</p>
-        </Card>
+        <EmptyState>{t('checkpoint.unavailable')}</EmptyState>
       </>
     )
   }
@@ -231,42 +233,43 @@ function CheckpointBody({ data }: { data: LevelData }) {
   return (
     <>
       <PageHeader title={title} back={back} />
-      <Card>
-        {next && <p className="text-sm font-semibold text-indigo-600 dark:text-indigo-400">{t('checkpoint.route', { from: level, to: next })}</p>}
-        <p className="mt-1 leading-relaxed">
+      <div className="measure">
+        <p>
           {next ? t('checkpoint.intro', { level, pass: PASS_MARK, next }) : t('checkpoint.introFinal', { pass: PASS_MARK })}
         </p>
-        <p className="mt-3 text-sm font-semibold">{t('checkpoint.sections')}</p>
-        <ul className="mt-1 flex flex-wrap gap-1.5" data-testid="checkpoint-sections">
+        <h2 className="mt-6 font-semibold">{t('checkpoint.sections')}</h2>
+        <ul className="mt-2 flex flex-wrap gap-1.5" data-testid="checkpoint-sections">
           {listed.map((id) => (
             <li key={id} data-section={id}>
-              <Chip className={id === 'conjugation' ? 'ring-1 ring-inset ring-slate-400 dark:ring-slate-500' : undefined}>{t(`section.${id}`)}</Chip>
+              <Chip className={id === 'conjugation' ? 'ring-1 ring-inset ring-edge' : undefined}>{t(`section.${id}`)}</Chip>
             </li>
           ))}
         </ul>
         {conj && (
-          <p className="mt-2 text-sm text-slate-600 dark:text-slate-300" data-testid="checkpoint-conj-note">
+          <p className="mt-2 text-sm text-soft" data-testid="checkpoint-conj-note">
             {t('checkpoint.introConj', { pass: PASS_MARK })}
           </p>
         )}
-        <p className="mt-3 text-sm text-slate-600 dark:text-slate-300">{t('checkpoint.questions', { n: approx })}</p>
-        <label className="mt-4 flex items-center justify-between gap-3">
+        <p className="mt-3 text-sm text-soft">{t('checkpoint.questions', { n: approx })}</p>
+        <label className="mt-4 flex items-center justify-between gap-3 border-y border-line py-2">
           <span>{t('checkpoint.timer', { n: CHECKPOINT_MINUTES })}</span>
           <Toggle checked={timer} onChange={(v) => setSettings({ timer: v })} label={t('checkpoint.timer', { n: CHECKPOINT_MINUTES })} />
         </label>
         {record && (
-          <p className="mt-3 flex items-center gap-2 text-sm text-slate-600 dark:text-slate-300">
+          <p className="mt-3 flex items-center gap-2 text-sm text-soft">
             {t('checkpoint.best', { n: record.best })}
             {record.passed && (
-              <Chip className="bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300">{t('checkpoint.passed')}</Chip>
+              <Chip className="bg-wash text-act">{t('checkpoint.passed')}</Chip>
             )}
           </p>
         )}
-        <Button className="mt-4 w-full" onClick={start} disabled={busy} data-testid="checkpoint-start">
-          {t('checkpoint.start')}
-        </Button>
+        <div className="actions">
+          <Button onClick={start} disabled={busy} data-testid="checkpoint-start">
+            {t('checkpoint.start')}
+          </Button>
+        </div>
         {error}
-      </Card>
+      </div>
     </>
   )
 }
@@ -301,88 +304,88 @@ function ResultView({
   return (
     <div data-testid="checkpoint-result" data-passed={result.passed}>
       <PageHeader title={title} back={`/level/${level}`} />
-      <Card className="text-center">
-        <h2 className={`text-2xl font-bold ${result.passed ? 'text-emerald-700 dark:text-emerald-400' : ''}`}>
-          {t(result.passed ? 'checkpoint.result.pass' : 'checkpoint.result.fail')}
-        </h2>
-        {conj && <p className="mt-2 text-sm font-semibold text-slate-600 dark:text-slate-300">{t('checkpoint.result.jlpt')}</p>}
-        <p className={`${conj ? 'mt-1' : 'mt-2'} text-5xl font-bold tabular-nums text-indigo-600 dark:text-indigo-400`} data-testid="checkpoint-percent">
-          {result.percent}%
-        </p>
-        <p className="mt-1 text-slate-600 dark:text-slate-300">
-          {t('checkpoint.result.score', { correct: result.correct, total: result.total, pct: result.percent })}
-        </p>
+      <Result
+        title={t(result.passed ? 'checkpoint.result.pass' : 'checkpoint.result.fail')}
+        value={`${result.percent}%`}
+        valueProps={{ 'data-testid': 'checkpoint-percent' }}
+        note={
+          <>
+            {conj && `${t('checkpoint.result.jlpt')} `}
+            {t('checkpoint.result.score', { correct: result.correct, total: result.total, pct: result.percent })}
+          </>
+        }
+        actions={
+          <>
+            {/* After a pass the next level is the main step; after a miss it is another try. */}
+            {result.passed && next ? (
+              <Link to={`/level/${next}`} className={btn('primary')}>
+                {t('checkpoint.result.toLevel', { level: next })}
+              </Link>
+            ) : result.passed ? (
+              <Link to={`/level/${level}`} className={btn('primary')}>
+                {t('checkpoint.result.toLevel', { level })}
+              </Link>
+            ) : (
+              <Button onClick={onRetake} data-testid="checkpoint-retake">
+                {t('checkpoint.result.retake')}
+              </Button>
+            )}
+            {result.passed ? (
+              <Button variant="secondary" onClick={onRetake} data-testid="checkpoint-retake">
+                {t('checkpoint.result.retake')}
+              </Button>
+            ) : (
+              <Link to={`/level/${level}`} className={btn('secondary')}>
+                {t('checkpoint.result.toLevel', { level })}
+              </Link>
+            )}
+          </>
+        }
+      >
         {conj && (
-          <div className="mx-auto mt-4 max-w-sm rounded-xl bg-slate-100 p-3 dark:bg-slate-800" data-testid="checkpoint-conj" data-passed={conj.percent >= PASS_MARK}>
+          <div className="mt-4 max-w-md border-l-2 border-line pl-4" data-testid="checkpoint-conj" data-passed={conj.percent >= PASS_MARK}>
             <p className="text-sm font-semibold">{t('section.conjugation')}</p>
             <p className="mt-0.5 text-2xl font-bold tabular-nums">{conj.percent}%</p>
-            <p className="text-sm text-slate-600 dark:text-slate-300">{t('checkpoint.result.score', { correct: conj.correct, total: conj.total, pct: conj.percent })}</p>
-            <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">{t('checkpoint.result.conjAbout', { pass: PASS_MARK })}</p>
+            <p className="text-sm text-soft">{t('checkpoint.result.score', { correct: conj.correct, total: conj.total, pct: conj.percent })}</p>
+            <p className="mt-1 text-xs text-soft">{t('checkpoint.result.conjAbout', { pass: PASS_MARK })}</p>
           </div>
         )}
         {!result.passed && (
-          <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">{t(conj ? 'checkpoint.result.needBoth' : 'checkpoint.result.need', { pass: PASS_MARK })}</p>
+          <p className="mt-3">{t(conj ? 'checkpoint.result.needBoth' : 'checkpoint.result.need', { pass: PASS_MARK })}</p>
         )}
         {result.passed && (
           <div className="mt-3 space-y-1">
-            <p className="inline-flex items-center gap-1.5 rounded-full bg-amber-100 px-3 py-1.5 text-sm font-semibold text-amber-800 dark:bg-amber-400/20 dark:text-amber-200">
+            <p className="inline-flex items-center gap-1.5 rounded-sm bg-wash px-3 py-1.5 text-sm font-semibold text-act">
               <BadgeIcon /> {t('checkpoint.result.badge', { name: t(`badge.${level}`) })}
             </p>
-            {next && <p className="text-sm font-medium">{t('checkpoint.result.unlocked', { level: next })}</p>}
+            {next && <p>{t('checkpoint.result.unlocked', { level: next })}</p>}
           </div>
         )}
-        {/* After a pass the next level is the main step; after a miss it is another try. */}
-        <div className="mt-5 grid gap-2 sm:grid-cols-2">
-          {result.passed && next ? (
-            <Link to={`/level/${next}`} className={btn('primary')}>
-              {t('checkpoint.result.toLevel', { level: next })}
-            </Link>
-          ) : result.passed ? (
-            <Link to={`/level/${level}`} className={btn('primary')}>
-              {t('checkpoint.result.toLevel', { level })}
-            </Link>
-          ) : (
-            <Button onClick={onRetake} data-testid="checkpoint-retake">
-              {t('checkpoint.result.retake')}
-            </Button>
-          )}
-          {result.passed ? (
-            <Button variant="secondary" onClick={onRetake} data-testid="checkpoint-retake">
-              {t('checkpoint.result.retake')}
-            </Button>
-          ) : (
-            <Link to={`/level/${level}`} className={btn('secondary')}>
-              {t('checkpoint.result.toLevel', { level })}
-            </Link>
-          )}
-        </div>
-      </Card>
+      </Result>
 
       <SectionTitle>{t('checkpoint.result.sections')}</SectionTitle>
-      <Card className="grid gap-3" data-testid="checkpoint-section-scores">
+      <div className="grid gap-3" data-testid="checkpoint-section-scores">
         {result.sections.map((s) => (
           <div key={s.id} data-section={s.id}>
             <div className="mb-1 flex justify-between text-sm">
               <span>{t(`section.${s.id}`)}</span>
-              <span className="tabular-nums text-slate-600 dark:text-slate-400">
+              <span className="tabular-nums text-soft">
                 {s.correct} / {s.total}
               </span>
             </div>
             <ProgressBar value={s.correct} max={s.total} />
           </div>
         ))}
-      </Card>
+      </div>
 
       <SectionTitle>{t('checkpoint.result.weak')}</SectionTitle>
       {weak.length === 0 ? (
-        <Card>
-          <p className="text-slate-600 dark:text-slate-300">{t('checkpoint.result.weakNone')}</p>
-        </Card>
+        <p className="text-soft">{t('checkpoint.result.weakNone')}</p>
       ) : (
         <>
           <Button
             variant="secondary"
-            className="mb-3 w-full"
+            className="mb-3 w-full sm:w-auto"
             disabled={added}
             onClick={() => {
               addMistakes(weak)

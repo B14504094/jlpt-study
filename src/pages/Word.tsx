@@ -27,7 +27,7 @@ export function WordPage() {
           <WordBody key={item.id} item={item} />
         ) : (
           <Card className="text-center">
-            <p className="py-6 text-slate-600 dark:text-slate-300">{t('conj.word.notFound')}</p>
+            <p className="py-6 text-soft">{t('conj.word.notFound')}</p>
             <Link to="/" className={btn('secondary')}>
               {t('common.goHome')}
             </Link>
@@ -52,12 +52,12 @@ function Forms({ word }: { word: Conjugable }) {
         <Name text={name} />
       </h3>
       {word.group === 1 && looksIchidan(word.reading) && (
-        <p className="mt-1 text-sm font-semibold text-amber-700 dark:text-amber-300">{t('conj.word.lookalike')}</p>
+        <p className="mt-1 text-sm font-semibold text-ink">{t('conj.word.lookalike')}</p>
       )}
       {reason && (
-        <div className="mt-1 flex gap-1.5 text-sm leading-relaxed text-slate-600 dark:text-slate-300" data-testid="word-group-reason">
+        <div className="mt-1 flex gap-1.5 text-sm leading-relaxed text-soft" data-testid="word-group-reason">
           {noteAbove && (
-            <span className="text-amber-600 dark:text-amber-400" aria-hidden="true">
+            <span className="text-act" aria-hidden="true">
               ※
             </span>
           )}
@@ -87,7 +87,7 @@ function WordBody({ item }: { item: VocabItem }) {
       {asAdj && <Forms word={asAdj} />}
       {!asVerb && !asAdj && (
         <Card>
-          <p className="text-slate-600 dark:text-slate-300">{t('conj.word.none')}</p>
+          <p className="text-soft">{t('conj.word.none')}</p>
         </Card>
       )}
 

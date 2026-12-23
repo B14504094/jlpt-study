@@ -1,0 +1,661 @@
+/*
+ * One question on the screen (components/Stage.tsx): a bar, the question with its answers as one group in the middle,
+ * and the room under it for the feedback. The feedback hangs in that room without a size of its own, so answering never
+ * moves the question.
+ */
+@layer components {
+  .stage {
+    --room: 15.5rem;
+    display: flex;
+    flex-direction: column;
+    min-height: 100svh;
+  }
+  .stage-bar {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    width: 100%;
+    max-width: 60rem;
+    min-height: 3.5rem;
+    margin-inline: auto;
+  }
+  .stage-main {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    width: 100%;
+    max-width: 60rem;
+    margin-inline: auto;
+  }
+  /* The group is in the middle, or higher when the room under it would be less than the feedback needs. */
+  .stage-main::before {
+    flex: 1 1 0;
+    min-height: 0.5rem;
+    content: '';
+  }
+  .stage-group {
+    flex: none;
+  }
+  .stage-after {
+    position: relative;
+    flex: 1 1 0;
+    min-height: var(--room);
+  }
+  .stage-under {
+    position: absolute;
+    inset: 0 0 auto;
+    padding: 1rem 0 6rem;
+  }
+  /* Typing brings up the keyboard, and a card that is turned grows: those start near the top of a phone. */
+  .stage[data-top] .stage-main::before {
+    flex: none;
+    height: clamp(0.75rem, 7svh, 5rem);
+  }
+  .stage-next {
+    position: fixed;
+    z-index: 20;
+    inset: auto 0 0;
+    padding: 0.625rem 1rem calc(0.625rem + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--color-line);
+    background: var(--color-paper);
+  }
+  @media (min-width: 1024px) {
+    .stage {
+      --room: 18rem;
+    }
+    .feedback,
+    .q-do {
+      font-size: 1.125rem;
+    }
+    .stage-bar {
+      min-height: 4.5rem;
+    }
+    .stage[data-top='phone'] .stage-main::before {
+      flex: 1 1 0;
+      height: auto;
+    }
+    .stage-under {
+      padding-top: 1.75rem;
+    }
+    .stage-next {
+      position: absolute;
+      inset: 1.75rem 0 auto auto;
+      padding: 0;
+      border: 0;
+      background: none;
+    }
+    .stage-under:has(.stage-next) > .feedback {
+      padding-right: 14rem;
+    }
+  }
+
+  /* Links that are rarely needed. */
+  .stage-quiet {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0 1.5rem;
+  }
+  .stage-under > :not(:empty) + .stage-quiet {
+    margin-top: 0.75rem;
+  }
+  .quiet {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    color: var(--color-soft);
+  }
+  @media (hover: hover) {
+    .quiet:hover {
+      color: var(--color-ink);
+      text-decoration: underline;
+    }
+  }
+
+  .q-do {
+    margin-bottom: 0.875rem;
+    color: var(--color-soft);
+  }
+  .q-text {
+    /* Its own block: else Chrome gives the readings of the first line 6 px, and takes them back on the next layout. */
+    display: flow-root;
+    font-size: var(--text-question);
+    line-height: var(--text-question--line-height);
+  }
+  .q {
+    container-type: inline-size;
+  }
+  /* A passage and its question: side by side on a computer. */
+  @media (min-width: 1024px) {
+    .q-split {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      column-gap: 2.5rem;
+      align-items: start;
+    }
+    .q-split > .q-do {
+      grid-column: 1 / -1;
+    }
+    .q-side > .answers {
+      margin-top: 1.25rem;
+    }
+    .q-side > .answers[data-n='4'][data-size='long'],
+    .q-side > .answers[data-n='4'][data-size='short'] {
+      grid-template-columns: 1fr;
+    }
+    .q-side > .answers[data-n='4'] .answer {
+      min-height: 4rem;
+    }
+    .q-side > .answers[data-n='4'] .answer + .answer {
+      border-top: 1px solid var(--color-line);
+      border-left: 0;
+    }
+  }
+  .q .sheet,
+  .sheet-fit {
+    --c: min(var(--c-max, 5.25rem), calc((100cqw - 2px) / var(--cols)));
+  }
+  .affixed {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+  }
+  .affixed .affix {
+    flex: none;
+    color: var(--color-soft);
+    font-family: var(--font-kyo);
+    font-size: 2.25rem;
+    line-height: 1;
+  }
+  .q .affixed .sheet {
+    --c: min(var(--c-max, 5.25rem), calc((100cqw - 3rem) / var(--cols)));
+  }
+  .q-word .sheet {
+    --c-max: 5.5rem;
+  }
+  .q-one .sheet {
+    --c-max: 9rem;
+  }
+  @media (min-width: 1024px) {
+    .q-word .sheet {
+      --c-max: 7rem;
+    }
+    .q-one .sheet {
+      --c-max: 11rem;
+    }
+  }
+  /* Several questions on a page (a passage, the answers of a test): everything a size smaller. */
+  .q-compact .sheet {
+    --c-max: 2.75rem;
+  }
+  .q-compact .q-one .sheet {
+    --c-max: 5rem;
+  }
+  .q-compact .q-text {
+    font-size: 1.5rem;
+  }
+  .q-compact .answers {
+    margin-top: 1rem;
+  }
+
+  /* A grammar pattern: strips of squares on one line; 〜 and ／ are not in squares. */
+  .pattern {
+    --c: min(5rem, calc((100cqw - 0.5rem) / var(--n)));
+    display: flex;
+    align-items: center;
+    padding-block: 0.25rem;
+    font-family: var(--font-kyo);
+  }
+  .q .pattern .sheet {
+    --c: inherit;
+    flex: none;
+  }
+  .pattern-mark {
+    width: calc(var(--c) * 0.6);
+    flex: none;
+    color: var(--color-soft);
+    font-size: calc(var(--c) * 0.6);
+    line-height: 1;
+    text-align: center;
+  }
+  /* ★ questions: the four places. */
+  .slot {
+    display: inline-grid;
+    place-items: center;
+    width: 1.7em;
+    height: 1.3em;
+    margin-inline: 0.12em;
+    border: 1px solid var(--color-edge);
+    background: var(--color-sheet);
+    color: var(--color-soft);
+    font-family: var(--font-sans);
+    font-size: 0.8em;
+    line-height: 1;
+  }
+  .slot[data-star] {
+    border: 2px solid var(--color-act);
+    background: var(--color-wash);
+    color: var(--color-act);
+  }
+  .slot[data-done][data-star] {
+    border-color: var(--color-good);
+    background: var(--color-good-wash);
+    color: var(--color-good);
+    font-weight: 700;
+  }
+
+  /* Find the mistake: the sentence itself is what is tapped. */
+  .spot {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 0.25rem;
+    font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.25rem);
+    line-height: 1.8;
+  }
+  .spot-part {
+    position: relative;
+    min-width: 2.75rem;
+    padding: 0.375rem 0.375rem 0;
+    border: 1px solid var(--color-edge);
+    background: var(--color-sheet);
+    line-height: inherit;
+  }
+  /* The number (for the keyboard) and the mark sit on the upper edge, clear of the readings. */
+  .spot-n,
+  .spot-mark {
+    position: absolute;
+    bottom: calc(100% - 0.375rem);
+    padding-inline: 0.2rem;
+    background: var(--color-paper);
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    line-height: 1.2;
+  }
+  .spot-n {
+    left: 0.25rem;
+    display: none;
+    color: var(--color-soft);
+  }
+  .spot-mark {
+    right: -1px;
+    display: inline-flex;
+    align-items: center;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  @media (min-width: 1024px) {
+    .spot-n {
+      display: block;
+    }
+  }
+  .spot-part[data-state='selected'] {
+    background: var(--color-wash);
+  }
+  .spot-part[data-state='selected'] {
+    border-color: var(--color-act);
+    box-shadow: inset 0 0 0 1px var(--color-act);
+  }
+  .spot-part[data-state='correct'] {
+    border-color: var(--color-good);
+    background: var(--color-good-wash);
+  }
+  .spot-part[data-state='wrong'] {
+    border-color: var(--color-bad);
+    background: var(--color-bad-wash);
+  }
+  .spot-part[data-state='correct'] .spot-mark {
+    color: var(--color-good);
+  }
+  .spot-part[data-state='wrong'] .spot-mark {
+    color: var(--color-bad);
+  }
+  .spot-part[data-state='dim'] {
+    border-color: var(--color-line);
+    background: none;
+  }
+
+  /* A single character, with the guides of a writing practice book. */
+  .q-one .sq {
+    background:
+      linear-gradient(var(--color-grid), var(--color-grid)) center / 1px 100% no-repeat,
+      linear-gradient(var(--color-grid), var(--color-grid)) center / 100% 1px no-repeat;
+  }
+
+  /* Answers: one ruled block close under the question. */
+  .answers {
+    display: grid;
+    margin-top: 1.5rem;
+    border: 1px solid var(--color-edge);
+    background: var(--color-sheet);
+  }
+  .answers[data-size='short'] {
+    grid-template-columns: 1fr 1fr;
+  }
+  .answer {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    min-width: 0;
+    min-height: 3.75rem;
+    padding: 0.5rem 3rem 0.5rem 0.875rem;
+    text-align: left;
+    font-size: 1.0625rem;
+    line-height: 1.55;
+  }
+  .answer + .answer {
+    border-top: 1px solid var(--color-line);
+  }
+  .answers[data-size='short'] .answer {
+    min-height: 4.5rem;
+  }
+  .answers[data-size='short'] .answer:nth-child(2) {
+    border-top: 0;
+  }
+  .answers[data-size='short'] .answer:nth-child(even) {
+    border-left: 1px solid var(--color-line);
+  }
+  .answer [lang='ja'] {
+    font-size: min(1.375rem, 5.6cqw);
+    line-height: 1.8;
+  }
+  .answers[data-size='clause'] .answer [lang='ja'] {
+    font-size: 1.1875rem;
+    line-height: 1.75;
+  }
+  .answers[data-look='glyphs'] .answer [lang='ja'] {
+    font-family: var(--font-kyo);
+    font-size: 2.25rem;
+    line-height: 1.35;
+  }
+  .answers[data-look='glyphs'] .answer .sheet {
+    --c: 3rem;
+  }
+  .answers[data-look='glyphs'] .answer {
+    min-height: 4.5rem;
+  }
+  .answer-n {
+    flex: none;
+    width: 0.75rem;
+    color: var(--color-soft);
+    font-size: 0.875rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .answer[data-state='selected'] {
+    background: var(--color-wash);
+  }
+  .answer[data-state='selected'] {
+    box-shadow: inset 0 0 0 2px var(--color-act);
+  }
+  .answer[data-state='correct'] {
+    background: var(--color-good-wash);
+    color: var(--color-good);
+    font-weight: 700;
+  }
+  .answer[data-state='wrong'] {
+    background: var(--color-bad-wash);
+    color: var(--color-bad);
+  }
+  .answer[data-state='wrong'] .answer-text {
+    text-decoration: line-through;
+    text-decoration-thickness: 2px;
+  }
+  .answer[data-state='dim'] {
+    color: var(--color-soft);
+  }
+  .answer[data-state='correct'] .answer-n,
+  .answer[data-state='wrong'] .answer-n {
+    color: inherit;
+  }
+  .answer rt {
+    color: inherit;
+  }
+  .mark {
+    position: absolute;
+    top: 50%;
+    right: 0.625rem;
+    display: grid;
+    justify-items: center;
+    font-size: 0.75rem;
+    font-weight: 700;
+    line-height: 1.3;
+    white-space: nowrap;
+    transform: translateY(-50%);
+  }
+  @media (min-width: 1024px) {
+    .answers {
+      margin-top: 2rem;
+    }
+    /* Four in a row only where four characters fit beside the number and the mark: else two by two, as on a phone. */
+    @container (min-width: 56rem) {
+      .answers[data-size='short'][data-n='4'] {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+      .answers[data-size='short'][data-n='4'] .answer + .answer {
+        border-top: 0;
+        border-left: 1px solid var(--color-line);
+      }
+    }
+    .answers[data-size='long'][data-n='4'] {
+      grid-template-columns: 1fr 1fr;
+    }
+    .answers[data-size='long'][data-n='4'] .answer:nth-child(2) {
+      border-top: 0;
+    }
+    .answers[data-size='long'][data-n='4'] .answer:nth-child(even) {
+      border-left: 1px solid var(--color-line);
+    }
+    .answer {
+      min-height: 5rem;
+      padding: 0.75rem 4rem 0.75rem 1.25rem;
+      font-size: 1.125rem;
+    }
+    .answers[data-size='short'] .answer {
+      min-height: 5.5rem;
+    }
+    .answer [lang='ja'] {
+      font-size: 1.75rem;
+    }
+    .answers[data-size='clause'] .answer [lang='ja'] {
+      font-size: 1.375rem;
+    }
+    .answers[data-look='glyphs'] .answer .sheet {
+      --c: 4rem;
+    }
+  }
+
+  /* A typed answer: one square, and one more with every character. */
+  .typed {
+    position: relative;
+    display: flex;
+    --c: 2.75rem;
+    margin-top: 1.25rem;
+  }
+  .typed-squares {
+    display: inline-flex;
+    flex-wrap: wrap;
+    max-width: 100%;
+    font-family: var(--font-kyo);
+  }
+  .typed-squares .sq {
+    margin-right: -1px;
+    margin-bottom: -1px;
+    border: 1px solid var(--color-edge);
+    background: var(--color-sheet);
+  }
+  .typed-squares .sq-now {
+    z-index: 1;
+    background: var(--color-wash);
+    box-shadow: inset 0 0 0 1px var(--color-act);
+    border-color: var(--color-act);
+  }
+  .typed input {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    color: transparent;
+    background: transparent;
+    caret-color: transparent;
+    font-size: 1.25rem;
+    outline: none;
+  }
+  .typed input::selection {
+    color: transparent;
+    background: transparent;
+  }
+  .typed:has(input:focus-visible) .typed-squares {
+    outline: 3px solid var(--color-act);
+    outline-offset: 3px;
+  }
+  .typed[data-state='right'] .sq {
+    background: var(--color-good-wash);
+    color: var(--color-good);
+  }
+  .typed[data-state='wrong'] .sq {
+    background: var(--color-bad-wash);
+    color: var(--color-bad);
+  }
+  @media (min-width: 1024px) {
+    .typed {
+      --c: 4rem;
+    }
+  }
+  /* Pieces to tap: sentence building, kanji parts, matching, cards. */
+  .tile {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.375rem;
+    min-height: 3rem;
+    padding: 0.25rem 0.75rem;
+    border: 1px solid var(--color-edge);
+    background: var(--color-sheet);
+    font-size: 1.25rem;
+    line-height: 1.8;
+  }
+  .part {
+    position: relative;
+    min-height: 5rem;
+    font-size: 2.25rem;
+    font-family: var(--font-kyo);
+  }
+  .card {
+    min-height: 5rem;
+    padding: 0.25rem;
+    text-align: center;
+  }
+  .card-back {
+    width: 1.5rem;
+    height: 1.5rem;
+    border: 1px solid var(--color-frame);
+    background:
+      linear-gradient(var(--color-grid), var(--color-grid)) center / 1px 100% no-repeat,
+      linear-gradient(var(--color-grid), var(--color-grid)) center / 100% 1px no-repeat;
+  }
+  @media (hover: hover) {
+    .answer:enabled:hover,
+    .spot-part:enabled:hover,
+    .tile:enabled:hover {
+      background: var(--color-wash);
+    }
+  }
+  .tile[data-state='on'] {
+    border-color: var(--color-act);
+    background: var(--color-wash);
+    box-shadow: inset 0 0 0 1px var(--color-act);
+  }
+  .tile[data-state='right'] {
+    border-color: var(--color-good);
+    background: var(--color-good-wash);
+    color: var(--color-good);
+  }
+  .tile[data-state='wrong'] {
+    border-color: var(--color-bad);
+    background: var(--color-bad-wash);
+    color: var(--color-bad);
+  }
+  .tile[data-state='gone'] {
+    border-color: var(--color-line);
+    background: none;
+  }
+  .tile[data-state='dim'] {
+    border-color: transparent;
+    background: none;
+    color: var(--color-soft);
+  }
+
+  .feedback {
+    animation: write 140ms ease-out;
+  }
+  .verdict {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+  .verdict[data-right='true'] {
+    color: var(--color-good);
+  }
+  .verdict[data-right='false'] {
+    color: var(--color-bad);
+  }
+
+  .more {
+    margin-top: 0.25rem;
+  }
+  .more > summary {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    color: var(--color-act);
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+  }
+  .more > summary::-webkit-details-marker {
+    display: none;
+  }
+  .more > summary::after {
+    width: 0.5em;
+    height: 0.5em;
+    margin: -0.25em 0 0 0.5em;
+    border: solid currentcolor;
+    border-width: 0 2px 2px 0;
+    content: '';
+    transform: rotate(45deg);
+  }
+  .more[open] > summary::after {
+    margin-top: 0.2em;
+    transform: rotate(225deg);
+  }
+
+  /* Two things side by side: Japanese and Chinese forms or meanings. */
+  .versus {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 30rem;
+    margin-top: 0.5rem;
+    border: 1px solid var(--color-frame);
+    background: var(--color-sheet);
+  }
+  .versus > * {
+    min-width: 0;
+    padding: 0.5rem 0.75rem;
+  }
+  .versus > * + * {
+    border-left: 1px solid var(--color-line);
+  }
+  .versus .sheet {
+    --c: min(3.5rem, calc((50cqw - 2rem) / var(--cols)));
+  }
+  .feedback {
+    container-type: inline-size;
+  }
+  .sheet[lang='zh-Hant'] {
+    font-family: var(--font-zh);
+  }
+}

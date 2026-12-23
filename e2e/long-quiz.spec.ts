@@ -413,7 +413,8 @@ test('a link to 1,000 questions gives a friend with the other reader profile the
     const out = [await asked(p)]
     await p.getByTestId('test-next').click()
     out.push(await asked(p))
-    // The numbers are shown a part at a time: the last part, and the last question.
+    // The numbers are listed in a dialog, a part at a time: the last part, and the last question.
+    await p.getByTestId('test-list').click()
     const pager = p.getByTestId('numbers-pager')
     await expect(pager).toContainText('1–50')
     for (let k = 0; k < 19; k++) await pager.getByRole('button').last().click()
@@ -462,7 +463,8 @@ test('a long test: the suggested time grows with the questions, and the review i
   await page.getByTestId('quiz-start').click()
   await expect(page.getByTestId('test')).toBeVisible()
   page.once('dialog', (d) => d.accept())
-  await page.getByRole('button', { name: 'Finish test' }).last().click()
+  await page.getByTestId('test-list').click()
+  await page.getByTestId('finish-early').click()
   await expect(page.getByTestId('quiz-score')).toContainText('0 of 100 correct')
   await page.getByText('Review every question').click()
   const items = page.getByTestId('review-item')

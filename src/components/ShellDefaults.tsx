@@ -49,11 +49,11 @@ function PathSidebarBody({ data, path: written }: { data: LevelOutline; path: Pa
   const totals = pathTotals(path, input)
   return (
     <nav aria-label={t('path.title', { level: data.level })} data-testid="side-path">
-      <Link to={`/path/${data.level}`} className="block font-semibold hover:text-indigo-700 dark:hover:text-indigo-300">
+      <Link to={`/path/${data.level}`} className="block font-semibold hover:text-act">
         {t('path.title', { level: data.level })}
       </Link>
       <ProgressBar value={totals.done} max={totals.total} className="mt-2 h-1.5" />
-      <p className="mt-1 text-xs tabular-nums text-slate-600 dark:text-slate-400">{t('path.progress', { n: totals.done, m: totals.total })}</p>
+      <p className="mt-1 text-xs tabular-nums text-soft">{t('path.progress', { n: totals.done, m: totals.total })}</p>
       <ol className="mt-4 grid gap-1">
         {path.stages.map((stage, si) => {
           const done = stage.steps.filter((s) => stepState(s, input).complete).length
@@ -62,23 +62,23 @@ function PathSidebarBody({ data, path: written }: { data: LevelOutline; path: Pa
             <li key={stage.id}>
               <Link
                 to={`/path/${data.level}?stage=${stage.id}`}
-                className={`flex items-baseline gap-2 rounded-lg px-2 py-1.5 text-sm ${
-                  current ? 'bg-indigo-50 font-semibold text-indigo-800 dark:bg-indigo-950 dark:text-indigo-200' : 'hover:bg-slate-100 dark:hover:bg-slate-800'
+                className={`flex items-baseline gap-2 rounded-sm px-2 py-1.5 text-sm ${
+                  current ? 'bg-wash font-semibold text-act' : 'hover:bg-wash'
                 }`}
               >
                 <span className="min-w-0 flex-1">
                   {si + 1}. <Name text={stage.title} />
                 </span>
                 {done === stage.steps.length ? (
-                  <CheckIcon className="h-4 w-4 shrink-0 text-emerald-600 dark:text-emerald-400" />
+                  <CheckIcon className="h-4 w-4 shrink-0 text-act" />
                 ) : (
-                  <span className="shrink-0 text-xs tabular-nums text-slate-600 dark:text-slate-400">
+                  <span className="shrink-0 text-xs tabular-nums text-soft">
                     {done}/{stage.steps.length}
                   </span>
                 )}
               </Link>
               {current && (
-                <ol className="mb-2 ml-4 mt-1 grid gap-0.5 border-l border-slate-200 pl-2 dark:border-slate-700">
+                <ol className="mb-2 ml-4 mt-1 grid gap-0.5 border-l border-line pl-2">
                   {stage.steps.map((step, ti) => {
                     const p = stepState(step, input)
                     const here = next?.step === ti
@@ -87,11 +87,11 @@ function PathSidebarBody({ data, path: written }: { data: LevelOutline; path: Pa
                         <Link
                           to={stepLink(step, data.level)}
                           aria-current={here ? 'step' : undefined}
-                          className={`flex items-center gap-1.5 rounded-md px-1.5 py-1 text-sm ${
-                            here ? 'font-semibold text-indigo-700 dark:text-indigo-300' : p.complete ? 'text-slate-500 dark:text-slate-400' : 'text-slate-700 dark:text-slate-200'
-                          } hover:bg-slate-100 dark:hover:bg-slate-800`}
+                          className={`flex items-center gap-1.5 rounded-sm px-1.5 py-1 text-sm ${
+                            here ? 'font-semibold text-act' : p.complete ? 'text-soft' : 'text-ink'
+                          } hover:bg-wash`}
                         >
-                          {p.complete ? <CheckIcon className="h-3.5 w-3.5 shrink-0 text-emerald-600 dark:text-emerald-400" /> : <span className="h-3.5 w-3.5 shrink-0" />}
+                          {p.complete ? <CheckIcon className="h-3.5 w-3.5 shrink-0 text-act" /> : <span className="h-3.5 w-3.5 shrink-0" />}
                           <span className="truncate">
                             <StepTitle step={step} data={data} />
                           </span>
@@ -125,7 +125,7 @@ export function DayRail() {
       </>
     )
     return to ? (
-      <Link to={to} className="flex items-center gap-2 rounded-lg px-2 py-2 hover:bg-slate-100 dark:hover:bg-slate-800">
+      <Link to={to} className="flex items-center gap-2 rounded-sm px-2 py-2 hover:bg-wash">
         {body}
       </Link>
     ) : (
@@ -134,9 +134,9 @@ export function DayRail() {
   }
   return (
     <SideBox title={t('shell.today')} testid="rail-day">
-      {row(<FlameIcon className="text-amber-500" />, t('home.streak'), currentStreak(days))}
-      {row(<ReviewIcon className="text-indigo-500" />, t('home.due'), due, '/review')}
-      {row(<MistakeIcon className="text-rose-600" />, t('nav.mistakes'), mistakes, '/mistakes')}
+      {row(<FlameIcon className="text-act" />, t('home.streak'), currentStreak(days))}
+      {row(<ReviewIcon className="text-act" />, t('home.due'), due, '/review')}
+      {row(<MistakeIcon className="text-act" />, t('nav.mistakes'), mistakes, '/mistakes')}
     </SideBox>
   )
 }

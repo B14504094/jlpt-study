@@ -1,0 +1,157 @@
+/*
+ * Squares (components/Squares.tsx). --c is the side of a square, --g the gap for readings above each row.
+ * The lines are always much fainter than the ink. Every glyph sits in the middle of its square on every device:
+ * --lift is measured once from the font in use (lib/glyphLift.ts).
+ */
+@layer components {
+  .sheet {
+    --g: calc(var(--c) * 0.36);
+    display: block;
+    width: calc(var(--c) * var(--cols) + 2px);
+    max-width: 100%;
+    border: 1px solid var(--color-frame);
+    background: var(--color-sheet);
+    font-family: var(--font-kyo);
+    line-break: auto;
+    word-break: normal;
+  }
+  .sheet-line {
+    display: flex;
+    margin-top: var(--g);
+    border-top: 1px solid var(--color-grid);
+  }
+  .sheet-line:not(:last-child) {
+    border-bottom: 1px solid var(--color-grid);
+  }
+  .sheet-end .sheet-line + .sheet-line:last-child {
+    border-bottom: 1px solid var(--color-grid);
+    margin-bottom: var(--g);
+  }
+  /* A headword or a single row without readings: just the squares. */
+  .sheet-tight .sheet-line {
+    margin-top: 0;
+    border-top: 0;
+  }
+  .sheet-tight .sheet-line + .sheet-line {
+    border-top: 1px solid var(--color-grid);
+  }
+  .sq {
+    position: relative;
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: var(--c);
+    height: var(--c);
+    border-left: 1px solid var(--color-grid);
+  }
+  .sheet-line .sq:first-child {
+    border-left: 0;
+  }
+  .sq-ch {
+    font-size: calc(var(--c) * 0.75);
+    font-weight: 500;
+    line-height: 1;
+    transform: translateY(calc(var(--lift, 0) * 1em));
+  }
+  .sq-hang {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    font-size: calc(var(--c) * 0.5);
+    line-height: 1;
+  }
+  .sq-rt {
+    position: absolute;
+    bottom: 100%;
+    left: 0;
+    display: grid;
+    height: var(--g);
+    place-items: center;
+    color: var(--color-soft);
+    font-size: max(10px, calc(var(--c) * 0.24));
+    line-height: 1;
+    white-space: nowrap;
+    user-select: none;
+  }
+  .furi-concealed .sq-rt {
+    visibility: hidden;
+  }
+  /* The word the question is about. */
+  .sq-mark::after {
+    position: absolute;
+    inset: auto 0 0;
+    height: 3px;
+    background: var(--color-act);
+    content: '';
+  }
+  .sq-lit {
+    background: var(--color-wash);
+  }
+  /* The blank: open squares, then the answer written into them. What the answer does not need stays as it was. */
+  .sq-blank {
+    background: var(--color-wash);
+    box-shadow:
+      inset 0 2px var(--color-act),
+      inset 0 -2px var(--color-act);
+  }
+  .sq-blank.sq-first {
+    box-shadow:
+      inset 2px 0 var(--color-act),
+      inset 0 2px var(--color-act),
+      inset 0 -2px var(--color-act);
+  }
+  .sq-blank.sq-last {
+    box-shadow:
+      inset -2px 0 var(--color-act),
+      inset 0 2px var(--color-act),
+      inset 0 -2px var(--color-act);
+  }
+  .sq-blank.sq-first.sq-last {
+    box-shadow: inset 0 0 0 2px var(--color-act);
+  }
+  .sq-answer {
+    background: var(--color-good-wash);
+    color: var(--color-good);
+    box-shadow: none !important;
+  }
+  .sq-answer .sq-rt {
+    color: var(--color-good);
+  }
+  .sq-answer .sq-ch {
+    animation: write 160ms ease-out;
+  }
+  .sq-unused {
+    border-left-color: transparent;
+  }
+
+  /* The blank inside plain text: the same squares, in the line. */
+  .blank-run {
+    display: inline-flex;
+    margin-inline: 0.12em;
+    border: 1px solid var(--color-act);
+    background: var(--color-wash);
+    vertical-align: baseline;
+    line-height: 1;
+  }
+  .blank-run > span {
+    display: grid;
+    place-items: center;
+    width: 1.2em;
+    height: 1.2em;
+    border-left: 1px solid var(--color-grid);
+  }
+  .blank-run > span:first-child {
+    border-left: 0;
+  }
+  .blank-run.sq-answer {
+    border-color: transparent;
+    background: var(--color-good-wash);
+  }
+
+  @keyframes write {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+  }
+}

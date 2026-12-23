@@ -35,10 +35,12 @@ test('the speed round of a reader of Chinese asks readings, never with the readi
   for (let i = 0; i < 12; i++) {
     const item = page.getByTestId('speed-item')
     const text = await item.innerText()
-    if (/\p{Script=Han}/u.test(text.split('\n')[0])) {
+    // The word, as text (its squares are only a picture of it).
+    const word = (await item.locator('.sheet .sr-only, .q-text').first().textContent())!
+    if (/\p{Script=Han}/u.test(word)) {
       kinds.add('reading')
       expect(text).toMatch(/reading|read /i)
-      await expect(item.locator('rt')).toHaveCount(0)
+      await expect(item.locator('rt, .sq-rt')).toHaveCount(0)
     }
     await page.keyboard.press('s')
     await expect(item).not.toHaveText(text)

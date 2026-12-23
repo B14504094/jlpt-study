@@ -19,7 +19,7 @@ import { Loc, Term } from '../components/Loc.tsx'
 import { Session } from '../components/Session.tsx'
 import { StrokeOrder } from '../components/study.tsx'
 import { Test, type Answers } from '../components/Test.tsx'
-import { Button, Card, Chip, PageHeader, Segmented, SpeakButton, btn } from '../components/ui.tsx'
+import { Button, Card, Chip, PageHeader, Result, Segmented, SpeakButton, btn } from '../components/ui.tsx'
 import { AnswerReview } from './Checkpoint.tsx'
 import { Loaded, SectionTitle } from './common.tsx'
 
@@ -52,7 +52,7 @@ function KanaBody({ notes, strokes }: { notes: KanaNotes; strokes: StrokeFile })
         <Loc text={notes.intro} block className="leading-relaxed" />
         {done && (
           <p className="mt-2">
-            <Chip className="bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300">
+            <Chip className="bg-wash text-act">
               <CheckIcon /> {t('kana.done')}
             </Chip>
           </p>
@@ -67,7 +67,7 @@ function KanaBody({ notes, strokes }: { notes: KanaNotes; strokes: StrokeFile })
         </div>
       </Card>
 
-      <div className="sticky top-14 z-10 -mx-4 mt-4 bg-slate-50/95 px-4 py-2 backdrop-blur dark:bg-slate-950/95">
+      <div className="sticky top-14 z-10 -mx-4 mt-4 bg-paper/95 px-4 py-2">
         <Segmented<Script>
           label={t('kana.script')}
           value={script}
@@ -86,13 +86,13 @@ function KanaBody({ notes, strokes }: { notes: KanaNotes; strokes: StrokeFile })
             <h2 className="flex flex-wrap items-baseline gap-2 text-lg font-bold">
               <Term title={group.title} ja={group.ja} />
             </h2>
-            <Loc text={group.about} block className="mt-1 text-sm leading-relaxed text-slate-700 dark:text-slate-200" />
+            <Loc text={group.about} block className="mt-1 text-sm leading-relaxed text-ink" />
             {table.symbol ? null : <KanaChart table={table} script={script} onOpen={setOpen} />}
             <div className="mt-3 flex flex-wrap gap-2">
               {examplesFor(group.id, group.examples, script).map((ex, i) => (
-                <span key={i} className="inline-flex items-center gap-1 rounded-xl bg-white px-3 py-1.5 shadow-sm dark:bg-slate-900">
+                <span key={i} className="inline-flex items-center gap-1 rounded-sm bg-sheet px-3 py-1.5">
                   <Ja text={ex.ja} className="text-lg" />
-                  <Loc text={{ en: ex.en, zhHant: ex.zhHant }} className="text-sm text-slate-600 dark:text-slate-400" />
+                  <Loc text={{ en: ex.en, zhHant: ex.zhHant }} className="text-sm text-soft" />
                   <SpeakButton text={ex.ja} />
                 </span>
               ))}
@@ -116,7 +116,7 @@ function KanaBody({ notes, strokes }: { notes: KanaNotes; strokes: StrokeFile })
       <SectionTitle>{t('kana.typing')}</SectionTitle>
       <Card className="overflow-x-auto p-0">
         <table className="w-full text-left text-sm">
-          <thead className="bg-slate-100 dark:bg-slate-800">
+          <thead className="bg-shade">
             <tr>
               <th className="px-3 py-2">{t('kana.typing.keys')}</th>
               <th className="min-w-[5rem] whitespace-nowrap px-3 py-2">{t('kana.typing.kana')}</th>
@@ -125,7 +125,7 @@ function KanaBody({ notes, strokes }: { notes: KanaNotes; strokes: StrokeFile })
           </thead>
           <tbody>
             {notes.typing.map((r, i) => (
-              <tr key={i} className="border-t border-slate-200 align-top dark:border-slate-800">
+              <tr key={i} className="border-t border-line align-top">
                 <td className="px-3 py-2 font-mono">{r.keys}</td>
                 <td lang="ja" className="whitespace-nowrap px-3 py-2 text-lg">
                   {r.kana}
@@ -161,12 +161,12 @@ function KanaChart({ table, script, onOpen }: { table: KanaTable; script: Script
           onOpen(kana)
         }}
         data-testid={`kana-${kana}`}
-        className="flex min-h-16 flex-col items-center justify-center rounded-xl surface hover:border-indigo-400"
+        className="flex min-h-16 flex-col items-center justify-center rounded-sm surface hover:border-act"
       >
         <span lang="ja" className="text-2xl font-semibold leading-tight">
           {kana}
         </span>
-        <span className="text-xs text-slate-600 dark:text-slate-400">{c.romaji}</span>
+        <span className="text-xs text-soft">{c.romaji}</span>
       </button>
     )
   }
@@ -193,7 +193,7 @@ function KanaDetail({ kana, strokes, onClose }: { kana: string; strokes: StrokeF
         role="dialog"
         aria-modal="true"
         aria-label={kana}
-        className="max-h-[90dvh] outline-none w-full max-w-md overflow-y-auto rounded-t-3xl bg-white p-5 sm:rounded-3xl dark:bg-slate-900"
+        className="max-h-[90dvh] outline-none w-full max-w-md overflow-y-auto bg-sheet p-5 sm:rounded-sm"
         onClick={(e) => e.stopPropagation()}
         data-testid="kana-detail"
       >
@@ -203,7 +203,7 @@ function KanaDetail({ kana, strokes, onClose }: { kana: string; strokes: StrokeF
           </span>
           <div className="flex-1">
             <p className="text-2xl font-semibold">{cell?.romaji}</p>
-            {cell?.sameSound && <p className="text-sm text-slate-600 dark:text-slate-400">{t('kana.sameSound', { kana: cell.sameSound })}</p>}
+            {cell?.sameSound && <p className="text-sm text-soft">{t('kana.sameSound', { kana: cell.sameSound })}</p>}
           </div>
           <SpeakButton text={kana} size="lg" />
         </div>
@@ -212,7 +212,7 @@ function KanaDetail({ kana, strokes, onClose }: { kana: string; strokes: StrokeF
             <StrokeOrder key={c} paths={strokes[c]} size={chars.length > 1 ? 140 : 180} label={t('stroke.label', { char: c })} showCount />
           ))}
         </div>
-        <p className="mt-3 text-center text-xs text-slate-600 dark:text-slate-400">{t('stroke.credit')}</p>
+        <p className="mt-3 text-center text-xs text-soft">{t('stroke.credit')}</p>
         <Button variant="secondary" className="mt-4 w-full" onClick={onClose}>
           {t('common.close')}
         </Button>
@@ -272,9 +272,9 @@ function KanaDrill({ notes, strokes }: { notes: KanaNotes; strokes?: StrokeFile 
     )
   }
   return (
-    <Card className="grid gap-4">
+    <div className="grid justify-items-start gap-6">
       <div>
-        <p className="mb-1.5 text-sm font-semibold">{t('kana.script')}</p>
+        <p className="mb-1.5 font-semibold">{t('kana.script')}</p>
         <Segmented<ScriptChoice>
           label={t('kana.script')}
           value={scripts}
@@ -287,7 +287,7 @@ function KanaDrill({ notes, strokes }: { notes: KanaNotes; strokes?: StrokeFile 
         />
       </div>
       <div>
-        <p className="mb-1.5 text-sm font-semibold">{t('kana.drill.groups')}</p>
+        <p className="mb-1.5 font-semibold">{t('kana.drill.groups')}</p>
         <div className="flex flex-wrap gap-2">
           {choosable.map((g) => {
             const on = groups.includes(g)
@@ -298,39 +298,39 @@ function KanaDrill({ notes, strokes }: { notes: KanaNotes; strokes?: StrokeFile 
                 type="button"
                 aria-pressed={on}
                 onClick={() => setGroups(on ? groups.filter((x) => x !== g) : [...groups, g])}
-                className={`min-h-11 rounded-full border px-3 py-2 text-sm ${on ? 'border-indigo-600 bg-indigo-50 text-indigo-700 dark:border-indigo-400 dark:bg-indigo-950 dark:text-indigo-300' : 'border-slate-300 dark:border-slate-600'}`}
+                className={`min-h-11 rounded-sm border px-3 py-2 text-sm ${on ? 'border-act bg-wash text-act' : 'border-edge'}`}
               >
                 <Term title={title.title} ja={title.ja} sep=" · " />
               </button>
             )
           })}
         </div>
-        {groups.includes('extended') && scripts === 'hiragana' && <p className="mt-1 text-sm text-amber-700 dark:text-amber-300">{t('kana.drill.extendedNote')}</p>}
+        {groups.includes('extended') && scripts === 'hiragana' && <p className="mt-1 text-sm text-ink">{t('kana.drill.extendedNote')}</p>}
       </div>
       <div>
-        <p className="mb-1.5 text-sm font-semibold">{t('kana.drill.mode')}</p>
+        <p className="mb-1.5 font-semibold">{t('kana.drill.mode')}</p>
         <Segmented<KanaMode>
           label={t('kana.drill.mode')}
           value={mode}
           onChange={setMode}
           options={KANA_MODES.map((m) => ({ value: m, label: t(`kana.mode.${m}` as Key) }))}
         />
-        <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">{t(`kana.mode.${mode}.about` as Key)}</p>
-        {mode === 'listen' && !voice && <p className="mt-1 text-sm text-amber-700 dark:text-amber-300">{t('listen.noVoice')}</p>}
+        <p className="mt-1 text-sm text-soft">{t(`kana.mode.${mode}.about` as Key)}</p>
+        {mode === 'listen' && !voice && <p className="mt-1 text-sm text-ink">{t('listen.noVoice')}</p>}
       </div>
       <div>
-        <p className="mb-1.5 text-sm font-semibold">{t('kana.drill.size')}</p>
+        <p className="mb-1.5 font-semibold">{t('kana.drill.size')}</p>
         <Segmented label={t('kana.drill.size')} value={size} onChange={setSize} options={SIZES.map((s) => ({ value: s, label: s }))} />
       </div>
       {empty && (
-        <p className="text-sm text-amber-700 dark:text-amber-300" role="status" data-testid="kana-drill-empty">
+        <p className="text-sm text-ink" role="status" data-testid="kana-drill-empty">
           {t(groups.length === 0 ? 'kana.drill.noGroup' : 'kana.drill.empty')}
         </p>
       )}
-      <Button onClick={build} disabled={empty || (mode === 'listen' && !voice)} data-testid="kana-drill-start">
+      <Button className="w-full sm:w-52" onClick={build} disabled={empty || (mode === 'listen' && !voice)} data-testid="kana-drill-start">
         {t('common.start')}
       </Button>
-    </Card>
+    </div>
   )
 }
 
@@ -357,19 +357,21 @@ export function KanaTestPage() {
     return (
       <div data-testid="kana-test-result" data-passed={passed}>
         <PageHeader title={t('kana.test')} back="/kana" />
-        <Card className="text-center">
-          <p className="text-5xl font-bold tabular-nums text-indigo-600 dark:text-indigo-400">{result.pct}%</p>
-          <p className="mt-1 text-slate-600 dark:text-slate-300">{t('practice.summary.score', { correct: result.correct, total: result.total })}</p>
-          <p className="mt-3 font-semibold">{t(passed ? 'kana.test.pass' : 'kana.test.fail')}</p>
-          <div className="mt-4 grid gap-2 sm:grid-cols-2">
-            <Link to={passed ? '/path/N5' : '/kana'} className={btn('primary')}>
-              {t(passed ? 'kana.test.next' : 'kana.test.study')}
-            </Link>
-            <Button variant="secondary" onClick={start}>
-              {t('checkpoint.result.retake')}
-            </Button>
-          </div>
-        </Card>
+        <Result
+          title={t(passed ? 'kana.test.pass' : 'kana.test.fail')}
+          value={`${result.pct}%`}
+          note={t('practice.summary.score', { correct: result.correct, total: result.total })}
+          actions={
+            <>
+              <Link to={passed ? '/path/N5' : '/kana'} className={btn('primary')}>
+                {t(passed ? 'kana.test.next' : 'kana.test.study')}
+              </Link>
+              <Button variant="secondary" onClick={start}>
+                {t('checkpoint.result.retake')}
+              </Button>
+            </>
+          }
+        />
         <AnswerReview questions={run.questions} answers={answers} />
       </div>
     )
@@ -395,12 +397,12 @@ export function KanaTestPage() {
   return (
     <div>
       <PageHeader title={t('kana.test')} back="/kana" />
-      <Card>
-        <p className="leading-relaxed">{t('kana.test.intro', { n: SKIP_TEST_SIZE, pct: Math.round(SKIP_PASS * 100) })}</p>
-        <Button className="mt-4 w-full" onClick={start} data-testid="kana-test-start">
+      <p className="measure">{t('kana.test.intro', { n: SKIP_TEST_SIZE, pct: Math.round(SKIP_PASS * 100) })}</p>
+      <div className="actions">
+        <Button onClick={start} data-testid="kana-test-start">
           {t('checkpoint.start')}
         </Button>
-      </Card>
+      </div>
     </div>
   )
 }

@@ -1,40 +1,41 @@
-import { useEffect, useRef, type ButtonHTMLAttributes, type ReactNode } from 'react'
+import { useEffect, useRef, type ComponentProps, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { useT } from '../i18n/index.ts'
 import { speak, useJapaneseVoice } from '../lib/speech.ts'
-import { ChevronLeft, SpeakerIcon } from './icons.tsx'
+import { ChevronLeft, ChevronRight, CrossIcon, SpeakerIcon } from './icons.tsx'
+import { useFocus } from './Shell.tsx'
 
 type Variant = 'primary' | 'secondary' | 'ghost' | 'danger'
 
 /**
  * For a control filled with a strong colour and white text: the second-language line of a Loc
- * inside it (grey by default, nearly invisible on indigo) becomes white at 80 %. A disabled
- * control has a light grey fill, so it keeps the default grey.
+ * inside it (grey by default, nearly invisible on the accent) takes the button's text colour at 85 %. A
+ * disabled control has a light fill, so it keeps the default grey.
  */
-export const ON_FILL = '[&:not(:disabled)_.loc-other]:text-white/80'
+export const ON_FILL = '[&:not(:disabled)_.loc-other]:text-on-act/85'
 
 const VARIANTS: Record<Variant, string> = {
-  primary: `bg-indigo-600 text-white hover:bg-indigo-700 active:bg-indigo-800 disabled:bg-slate-200 disabled:text-slate-600 dark:disabled:bg-slate-700 dark:disabled:text-slate-300 ${ON_FILL}`,
+  primary: `bg-act text-on-act hover:bg-act-strong disabled:bg-shade disabled:text-soft ${ON_FILL}`,
   secondary:
-    'border border-slate-300 bg-white text-slate-800 hover:bg-slate-100 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700 disabled:opacity-50',
-  ghost: 'text-slate-700 hover:bg-slate-200/70 dark:text-slate-200 dark:hover:bg-slate-800 disabled:opacity-50',
-  danger: 'border border-red-300 bg-white text-red-700 hover:bg-red-50 dark:border-red-500/50 dark:bg-slate-900 dark:text-red-300 dark:hover:bg-red-950',
+    'border border-edge bg-sheet text-ink enabled:hover:bg-wash [a&]:hover:bg-wash disabled:border-line disabled:text-soft',
+  ghost: 'text-soft enabled:hover:text-ink enabled:hover:underline [a&]:hover:text-ink [a&]:hover:underline',
+  danger: 'border border-bad bg-sheet text-bad hover:bg-bad-wash',
 }
 
 export const btn = (variant: Variant = 'primary', extra = '') =>
-  `inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-4 py-2 text-base font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 ${VARIANTS[variant]} ${extra}`
+  `inline-flex min-h-12 items-center justify-center gap-2 rounded-sm px-5 py-2 text-center text-base font-semibold ${VARIANTS[variant]} ${extra}`
 
 export function Button({
   variant = 'primary',
   className = '',
   ...props
-}: ButtonHTMLAttributes<HTMLButtonElement> & { variant?: Variant }) {
+}: ComponentProps<'button'> & { variant?: Variant }) {
   return <button type="button" {...props} className={btn(variant, className)} />
 }
 
 export function Card({ children, className = '', 'data-testid': testid }: { children: ReactNode; className?: string; 'data-testid'?: string }) {
   return (
-    <div className={`rounded-2xl surface p-4 ${className}`} data-testid={testid}>
+    <div className={`surface p-4 ${className}`} data-testid={testid}>
       {children}
     </div>
   )
@@ -44,21 +45,21 @@ export function ProgressBar({ value, max, className = '', label }: { value: numb
   const pct = max > 0 ? Math.min(100, Math.round((value / max) * 100)) : 0
   return (
     <div
-      className={`h-2 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-700 ${className}`}
+      className={`h-1.5 w-full overflow-hidden bg-line ${className}`}
       role="progressbar"
       aria-label={label ?? `${value} / ${max}`}
       aria-valuemin={0}
       aria-valuemax={max}
       aria-valuenow={value}
     >
-      <div className="h-full rounded-full bg-indigo-500 transition-[width] duration-300" style={{ width: `${pct}%` }} />
+      <div className="h-full bg-act transition-[width]" style={{ width: `${pct}%` }} />
     </div>
   )
 }
 
 export function Chip({ children, className = '' }: { children: ReactNode; className?: string }) {
   return (
-    <span className={`inline-flex items-center rounded-full bg-slate-100 px-2 py-0.5 text-xs text-slate-600 dark:bg-slate-800 dark:text-slate-300 ${className}`}>
+    <span className={`inline-flex items-center rounded-sm bg-shade px-2 py-0.5 text-xs text-soft ${className}`}>
       {children}
     </span>
   )
@@ -78,21 +79,23 @@ export function PageHeader({ title, back, right }: { title: ReactNode; back?: st
     if (active && active !== document.body && active.closest('main')) return
     heading.current?.focus({ preventScroll: true })
   }, [])
+  // While a practice session or a test runs, the question has the screen to itself: the heading stays for screen readers.
+  const focus = useFocus()
   return (
-    <div className="mb-4 flex items-center gap-2">
-      {back && (
+    <div className={focus ? 'sr-only' : 'mb-6 flex items-center gap-2'}>
+      {back && !focus && (
         <Link
           to={back}
           aria-label={t('common.back')}
-          className="-ml-2 inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-slate-600 hover:bg-slate-200 dark:text-slate-300 dark:hover:bg-slate-800"
+          className="-ml-3 inline-flex h-11 w-11 shrink-0 items-center justify-center text-soft hover:text-ink"
         >
           <ChevronLeft />
         </Link>
       )}
-      <h1 ref={heading} tabIndex={-1} className="min-w-0 flex-1 text-xl font-bold leading-tight outline-none sm:text-2xl">
+      <h1 ref={heading} tabIndex={-1} className="min-w-0 flex-1 text-title font-bold outline-none">
         {title}
       </h1>
-      {right}
+      {!focus && right}
     </div>
   )
 }
@@ -100,8 +103,8 @@ export function PageHeader({ title, back, right }: { title: ReactNode; back?: st
 export function Spinner() {
   const t = useT()
   return (
-    <div className="flex items-center justify-center gap-3 py-16 text-slate-600" role="status">
-      <span className="h-5 w-5 animate-spin rounded-full border-2 border-slate-300 border-t-indigo-500" />
+    <div className="flex items-center justify-center gap-3 py-16 text-soft" role="status">
+      <span className="h-5 w-5 animate-spin rounded-full border-2 border-line border-t-act" />
       {t('common.loading')}
     </div>
   )
@@ -122,8 +125,8 @@ export function SpeakButton({ text, className = '', size = 'md' }: { text: strin
         e.preventDefault()
         speak(text)
       }}
-      className={`inline-flex shrink-0 items-center justify-center rounded-full text-indigo-600 hover:bg-indigo-50 dark:text-indigo-300 dark:hover:bg-indigo-950 ${
-        size === 'lg' ? 'h-14 w-14 bg-indigo-50 text-2xl dark:bg-indigo-950' : 'h-11 w-11'
+      className={`inline-flex shrink-0 items-center justify-center rounded-sm text-act hover:bg-wash ${
+        size === 'lg' ? 'h-20 w-20 border border-edge bg-sheet text-4xl' : 'h-11 w-11 text-xl'
       } ${className}`}
     >
       <SpeakerIcon />
@@ -140,10 +143,10 @@ export function Toggle({ checked, onChange, label }: { checked: boolean; onChang
       aria-label={label}
       onClick={() => onChange(!checked)}
       // The hit area is 44 px high; the drawn track inside it is smaller.
-      className="group relative inline-flex h-11 w-14 shrink-0 items-center justify-center rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500"
+      className="group relative inline-flex h-11 w-14 shrink-0 items-center justify-center rounded-full"
     >
-      <span className={`relative block h-7 w-12 rounded-full transition-colors ${checked ? 'bg-indigo-600' : 'bg-slate-300 dark:bg-slate-600'}`}>
-        <span className={`absolute top-0.5 h-6 w-6 rounded-full bg-white shadow transition-[left] ${checked ? 'left-[22px]' : 'left-0.5'}`} />
+      <span className={`relative block h-7 w-12 rounded-full transition-colors ${checked ? 'bg-act' : 'bg-edge'}`}>
+        <span className={`absolute top-0.5 h-6 w-6 rounded-full bg-sheet transition-[left] ${checked ? 'left-[22px]' : 'left-0.5'}`} />
       </span>
     </button>
   )
@@ -161,7 +164,7 @@ export function Segmented<V extends string>({
   label: string
 }) {
   return (
-    <div role="radiogroup" aria-label={label} className="inline-flex flex-wrap rounded-xl bg-slate-200 p-1 dark:bg-slate-800">
+    <div role="radiogroup" aria-label={label} className="inline-flex flex-wrap border border-edge bg-sheet">
       {options.map((o) => (
         <button
           key={o.value}
@@ -170,15 +173,104 @@ export function Segmented<V extends string>({
           aria-checked={o.value === value}
           lang={o.lang}
           onClick={() => onChange(o.value)}
-          className={`min-h-11 min-w-11 whitespace-nowrap rounded-lg px-2.5 text-sm font-medium sm:px-3 ${
-            o.value === value
-              ? 'bg-white text-indigo-700 shadow-sm dark:bg-slate-950 dark:text-indigo-300'
-              : 'text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white'
+          className={`min-h-11 min-w-11 whitespace-nowrap px-3 ${
+            o.value === value ? 'bg-act font-semibold text-on-act' : 'text-soft hover:bg-wash hover:text-ink'
           }`}
         >
           {o.label}
         </button>
       ))}
     </div>
+  )
+}
+
+/** A row of a list that opens a page: its text, then what is known about it (progress, a badge). */
+export function ListRow({ to, children, right, className = '', ...rest }: { to: string; children: ReactNode; right?: ReactNode; className?: string; 'data-testid'?: string }) {
+  return (
+    <Link to={to} className={`flex min-h-14 items-center gap-3 border-b border-line py-3 hover:bg-wash ${className}`} {...rest}>
+      <span className="min-w-0 flex-1">{children}</span>
+      {right}
+      <ChevronRight className="shrink-0 text-soft" />
+    </Link>
+  )
+}
+
+/** How a test or a quiz went: the number first, then what it means, then one clear next step (the first action). */
+export function Result({
+  title,
+  value,
+  of,
+  note,
+  actions,
+  children,
+  valueProps,
+  noteProps,
+}: {
+  title: ReactNode
+  value: ReactNode
+  /** The most it can be, when it is not a percentage. */
+  of?: ReactNode
+  note?: ReactNode
+  actions: ReactNode
+  children?: ReactNode
+  valueProps?: Record<`data-${string}`, string | number | undefined>
+  noteProps?: Record<`data-${string}`, string | number | undefined>
+}) {
+  return (
+    <section>
+      <h2 className="text-title font-bold">{title}</h2>
+      <p className="mt-3 text-6xl font-bold leading-tight tabular-nums" {...valueProps}>
+        {value}
+        {of !== undefined && <span className="text-2xl font-normal text-soft"> / {of}</span>}
+      </p>
+      {note && (
+        <p className="mt-1 text-lg text-soft" {...noteProps}>
+          {note}
+        </p>
+      )}
+      {children}
+      <div className="actions">{actions}</div>
+    </section>
+  )
+}
+
+/** Nothing to show here: why, and what to do instead. */
+export function EmptyState({ children, action, ...rest }: { children: ReactNode; action?: ReactNode; 'data-testid'?: string }) {
+  return (
+    <div className="grid justify-items-start gap-4 border-y border-line py-10" {...rest}>
+      <div className="measure text-soft">{children}</div>
+      {action}
+    </div>
+  )
+}
+
+/** A dialog over the page (the browser's own: focus stays inside, Esc closes it). */
+export function Dialog({ open, onClose, title, children, testid }: { open: boolean; onClose: () => void; title: string; children: ReactNode; testid?: string }) {
+  const t = useT()
+  const ref = useRef<HTMLDialogElement>(null)
+  useEffect(() => {
+    const d = ref.current
+    if (!d) return
+    if (open && !d.open) d.showModal()
+    if (!open && d.open) d.close()
+  }, [open])
+  if (!open) return null
+  return (
+    <dialog
+      ref={ref}
+      aria-label={title}
+      data-testid={testid}
+      onClose={onClose}
+      onClick={(e) => e.target === e.currentTarget && onClose()}
+      className="m-0 mt-auto max-h-[85dvh] w-full max-w-none overflow-y-auto border border-line bg-paper p-4 text-ink backdrop:bg-black/45 sm:m-auto sm:max-w-2xl sm:p-6"
+    >
+      <div className="mb-3 flex items-center justify-between gap-3">
+        <h2 className="text-lg font-bold">{title}</h2>
+        <button type="button" onClick={onClose} aria-label={t('common.close')} className="-mr-2 inline-flex h-11 w-11 items-center justify-center text-soft hover:text-ink">
+          <CrossIcon />
+        </button>
+      </div>
+      {children}
+    </dialog>
   )
 }

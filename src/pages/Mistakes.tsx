@@ -23,7 +23,7 @@ import { GrammarRow, VocabCard } from '../components/items.tsx'
 import { Session } from '../components/Session.tsx'
 import { KanjiRow, QuizRow } from '../components/study.tsx'
 import { Name } from '../components/Loc.tsx'
-import { Button, Card, PageHeader, btn } from '../components/ui.tsx'
+import { Button, Card, EmptyState, PageHeader, btn } from '../components/ui.tsx'
 import { Loaded, lookupOf } from './common.tsx'
 import { topicTitle } from './Topic.tsx'
 import { quizRefs } from '../lib/topicDrill.ts'
@@ -76,7 +76,7 @@ function NumberRow({ id }: { id: `num:${string}` }) {
   return (
     <Card className="flex items-center justify-between gap-3 py-3">
       <span className="font-semibold">{t('quiz.type.numbers')}</span>
-      <Link to="/topic/numbers" className="text-sm text-indigo-700 underline dark:text-indigo-300">
+      <Link to="/topic/numbers" className="text-sm text-act underline">
         {t(kind === 'number' ? 'q.number' : (`q.number.${kind}` as Key))}
       </Link>
     </Card>
@@ -94,22 +94,20 @@ function MistakesList({ all }: { all: AllData }) {
 
   if (ids.length === 0) {
     return (
-      <Card className="text-center">
-        <p className="py-6 text-slate-600 dark:text-slate-300" data-testid="mistakes-none">
-          {t('mistakes.none')}
-        </p>
-      </Card>
+      <EmptyState>
+        <p data-testid="mistakes-none">{t('mistakes.none')}</p>
+      </EmptyState>
     )
   }
   return (
     <div>
-      <p className="mb-3 text-sm text-slate-600 dark:text-slate-300">{t('mistakes.intro')}</p>
-      <div className="mb-4 grid gap-2 sm:grid-cols-2">
+      <p className="measure text-soft">{t('mistakes.intro')}</p>
+      <div className="actions mb-8">
         <Link to="/mistakes/practice" className={btn('primary')} data-testid="mistakes-practice">
           {t('mistakes.practice')} · {ids.length}
         </Link>
         <Button
-          variant="danger"
+          variant="ghost"
           onClick={() => {
             if (window.confirm(t('mistakes.clearConfirm'))) clear()
           }}
@@ -121,9 +119,9 @@ function MistakesList({ all }: { all: AllData }) {
         {ids.map((id) => {
           return (
             <div key={id}>
-              <div className="flex items-center justify-between px-1 text-xs text-slate-600 dark:text-slate-400">
+              <div className="flex items-center justify-between px-1 text-xs text-soft">
                 <span>{t('mistakes.count', { n: mistakes[id].n })}</span>
-                <button type="button" onClick={() => remove(id)} className="-mr-2 inline-flex min-h-11 items-center gap-1 px-2 font-semibold hover:text-rose-600">
+                <button type="button" onClick={() => remove(id)} className="-mr-2 inline-flex min-h-11 items-center gap-1 px-2 font-semibold hover:text-ink">
                   <CrossIcon /> {t('mistakes.remove')}
                 </button>
               </div>

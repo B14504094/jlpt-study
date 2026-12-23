@@ -179,7 +179,8 @@ test('a shared link gives a friend the same questions; presets are saved; the qu
   await page.getByTestId('option-0').click()
   // Finish early: the test asks before ending with questions unanswered.
   page.once('dialog', (d) => d.accept())
-  await page.getByRole('button', { name: 'Finish' }).last().click()
+  await page.getByTestId('test-list').click()
+  await page.getByTestId('finish-early').click()
   await expect(page.getByTestId('quiz-results')).toBeVisible()
   await expect(page.getByTestId('quiz-score')).toContainText('skipped')
   await page.context().setOffline(false)

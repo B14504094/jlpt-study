@@ -12,7 +12,7 @@ import { dayNumber, dueIds } from '../lib/srs.ts'
 import type { Question } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
 import { Session } from '../components/Session.tsx'
-import { Button, Card, PageHeader, btn } from '../components/ui.tsx'
+import { Button, EmptyState, PageHeader, btn } from '../components/ui.tsx'
 import { Loaded, lookupOf, useStart } from './common.tsx'
 import { ItemRow } from './Mistakes.tsx'
 
@@ -55,32 +55,32 @@ function ReviewBody({ all }: { all: AllData }) {
       />
     )
   }
-  return (
-    <Card>
-      <p className="text-sm text-slate-600 dark:text-slate-300">{t('review.explain')}</p>
-      {due.length > 0 ? (
-        <>
-          <p className="mt-3 text-lg font-semibold" data-testid="review-count">
-            {t('review.intro', { n: due.length })}
-          </p>
-          <Button
-            className="mt-3 w-full"
-            data-testid="review-start"
-            disabled={busy}
-            onClick={start}
-          >
-            {t('review.start')}
-          </Button>
-          {error}
-        </>
-      ) : (
-        <>
-          <p className="mt-3 font-medium">{t('review.none')}</p>
-          <Link to="/" className={btn('secondary', 'mt-3')}>
+  if (due.length === 0) {
+    return (
+      <EmptyState
+        action={
+          <Link to="/" className={btn('secondary')}>
             {t('nav.home')}
           </Link>
-        </>
-      )}
-    </Card>
+        }
+      >
+        <p className="font-semibold text-ink">{t('review.none')}</p>
+        <p className="mt-1">{t('review.explain')}</p>
+      </EmptyState>
+    )
+  }
+  return (
+    <div className="measure">
+      <p className="text-title font-bold" data-testid="review-count">
+        {t('review.intro', { n: due.length })}
+      </p>
+      <p className="mt-2 text-soft">{t('review.explain')}</p>
+      <div className="actions">
+        <Button data-testid="review-start" disabled={busy} onClick={start}>
+          {t('review.start')}
+        </Button>
+      </div>
+      {error}
+    </div>
   )
 }

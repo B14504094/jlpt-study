@@ -11,7 +11,7 @@ export function UnfinishedQuiz({ run }: { run: QuizRun }) {
   return (
     <div className="flex flex-wrap items-center gap-x-3 gap-y-2" data-testid="unfinished-quiz">
       <div className="min-w-0 flex-1 basis-48">
-        <p className="flex flex-wrap items-center gap-2 text-sm text-slate-600 dark:text-slate-300">
+        <p className="flex flex-wrap items-center gap-2 text-sm text-soft">
           <span className="tabular-nums" data-testid="resume-progress">
             {run.total === null ? t('quiz.resume.answered', { n: num(run.answered) }) : t('quiz.resume.progress', { a: num(run.answered), b: num(run.total) })}
           </span>
@@ -48,7 +48,7 @@ export function ResumeQuizCard() {
       <h2 className="mb-2 font-semibold">{t('quiz.resume.title')}</h2>
       <UnfinishedQuiz run={runs[0]} />
       {runs.length > 1 && (
-        <Link to="/quiz" className="mt-2 inline-flex min-h-11 items-center text-sm font-semibold text-indigo-700 hover:underline dark:text-indigo-300" data-testid="resume-more">
+        <Link to="/quiz" className="mt-2 inline-flex min-h-11 items-center text-sm font-semibold text-act hover:underline" data-testid="resume-more">
           {t('quiz.resume.more', { n: runs.length })}
         </Link>
       )}

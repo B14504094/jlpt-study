@@ -25,20 +25,20 @@ const LINKS = [
 ] as const
 
 function Para({ children }: { children: ReactNode }) {
-  return <p className="leading-relaxed text-slate-700 dark:text-slate-200">{children}</p>
+  return <p className="leading-relaxed text-ink">{children}</p>
 }
 
 export function AboutPage() {
   const t = useT()
-  const link = 'font-semibold text-indigo-600 underline underline-offset-2 dark:text-indigo-400'
+  const link = 'font-semibold text-act underline underline-offset-2'
   return (
     <div>
       <PageHeader title={t('about.title')} back="/" />
       <Para>{t('about.intro')}</Para>
       {availableLevels.length < LEVELS.length && (
-        <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{t('about.status', { levels: availableLevels.join(', ') })}</p>
+        <p className="mt-2 text-sm text-soft">{t('about.status', { levels: availableLevels.join(', ') })}</p>
       )}
-      <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{t('about.version', { date: manifest.generatedAt })}</p>
+      <p className="mt-2 text-sm text-soft">{t('about.version', { date: manifest.generatedAt })}</p>
       <BuildInfo className="mt-2" />
 
       <SectionTitle>{t('about.lists.title')}</SectionTitle>

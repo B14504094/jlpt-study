@@ -10,9 +10,9 @@ import { pickSettings, useSettings } from '../store/settings.ts'
 function Fallback() {
   const t = useT()
   const btn =
-    'inline-flex min-h-11 items-center rounded-xl border border-slate-300 px-4 font-semibold hover:bg-slate-100 dark:border-slate-600 dark:hover:bg-slate-800'
+    'inline-flex min-h-11 items-center rounded-sm border border-edge px-4 font-semibold hover:bg-wash'
   return (
-    <div role="alert" data-testid="error-boundary" className="rounded-2xl border border-rose-200 bg-rose-50 p-5 dark:border-rose-900 dark:bg-rose-950">
+    <div role="alert" data-testid="error-boundary" className="rounded-sm border border-edge bg-sheet p-5">
       <h1 className="text-lg font-bold">{t('error.title')}</h1>
       <p className="mt-2 text-sm">{t('error.body')}</p>
       <div className="mt-4 flex flex-wrap gap-2">

@@ -1,7 +1,7 @@
-import { useCallback, useEffect, useId, useRef, useState, type ReactNode } from 'react'
+import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import type { GrammarPoint, VocabItem } from '../data/schema.ts'
-import { labelled, num, useLang, useT } from '../i18n/index.ts'
+import { num, useLang, useT } from '../i18n/index.ts'
 import { baseItemId, conjKeyOf } from '../lib/conjDrill.ts'
 import { chosenText, reportable } from '../lib/reports.ts'
 import { ReportButton } from './report.tsx'
@@ -11,17 +11,16 @@ import { readResume, useForgetOnUnmount, useForgetRoute, useRouteKey, writeResum
 import { gradeFromAnswer, type Grade } from '../lib/srs.ts'
 import type { Question } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
-import { Ja } from './Ja.tsx'
-import { allowNextLeave, useLeaveGuard } from './leaveGuard.ts'
-import { Loc } from './Loc.tsx'
 import { ConjItemRow } from './conj.tsx'
-import { CheckIcon, CrossIcon } from './icons.tsx'
-import { GrammarBrief, GrammarRow, VocabCard } from './items.tsx'
+import { Feedback } from './Feedback.tsx'
 import { MemoryView, PartsView, WriteView } from './handsOn.tsx'
+import { GrammarRow, VocabCard } from './items.tsx'
+import { allowNextLeave, useLeaveGuard } from './leaveGuard.ts'
+import { BuildView, FlashView, MatchView, McView, OrderView, SpotView, TypeView, onControl } from './questions.tsx'
+import { useFocusMode } from './Shell.tsx'
+import { Keys, Stage, StageBar } from './Stage.tsx'
+import { Button, EmptyState, Result, btn } from './ui.tsx'
 import { partsCorrect } from '../lib/kanjiPractice.ts'
-import { BuildView, FlashView, MatchView, McView, OrderView, SpotView, TypeView, builtSentence, completedSentence, onControl, spotFixed } from './questions.tsx'
-import { DESKTOP, SideBox, useFocusMode, useMinWidth } from './Shell.tsx'
-import { Button, Card, ProgressBar, btn } from './ui.tsx'
 
 /** A quiz of any length: its questions are asked for one at a time, and its results are saved by the page. */
 export interface SessionDeck {
@@ -56,6 +55,8 @@ export interface SessionProps {
    * skipped) in question order.
    */
   summary?: (results: (boolean | null)[]) => ReactNode
+  /** Something to know before starting, shown with the first question. */
+  note?: ReactNode
 }
 
 interface Result {
@@ -90,10 +91,9 @@ function isSavedSession(s: SavedSession | undefined): s is SavedSession {
 }
 
 /** Runs a practice session: one question at a time with feedback, then a summary. */
-export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, onRestart: restart, track = true, onComplete, renderMissed, allowSkip = false, summary }: SessionProps) {
+export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, onRestart: restart, track = true, onComplete, renderMissed, allowSkip = false, summary, note }: SessionProps) {
   const t = useT()
   const lang = useLang()
-  const verdictId = useId()
   const answer = useProgress((s) => s.answer)
   const recordConj = useProgress((s) => s.recordConj)
   const resumeKey = useRouteKey('session')
@@ -111,7 +111,6 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
   const [typed, setTyped] = useState(saved?.typed ?? '')
   const [feedback, setFeedback] = useState<boolean | null>(saved?.feedback ?? null)
   const [results, setResults] = useState<Result[]>(() => saved?.results ?? deck?.results.map((r) => ({ correct: r === true, missedIds: [], ...(r === null && { skipped: true }) })) ?? [])
-  const feedbackRef = useRef<HTMLDivElement>(null)
   const clearMistake = mode === 'mistakes'
 
   const total = deck ? deck.total : questions.length
@@ -122,7 +121,6 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
   useLeaveGuard(!deck && !done && results.length > 0, t('practice.leaveConfirm'))
   // One question on the screen and nothing else: no navigation while the session runs.
   useFocusMode(!done && total !== 0)
-  const desktop = useMinWidth(DESKTOP)
 
   useEffect(() => {
     if (latestDeck.current) return
@@ -139,7 +137,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
     setTyped('')
     setFeedback(null)
     setIndex((i) => i + 1)
-    window.scrollTo(0, 0)
+    window.scrollTo({ top: 0, behavior: 'instant' })
   }, [])
 
   const record = (question: Question, correct: boolean) => {
@@ -157,7 +155,6 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
 
   useEffect(() => {
     if (feedback === null) return
-    feedbackRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' })
     const listener = (e: KeyboardEvent) => {
       if (e.key === 'Enter' && !onControl(e.target)) {
         e.preventDefault()
@@ -204,12 +201,15 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
 
   if (total === 0) {
     return (
-      <Card className="text-center">
-        <p className="py-6 text-slate-600 dark:text-slate-300">{t('practice.empty')}</p>
-        <Link to={exitTo} className={btn('secondary')}>
-          {t('common.back')}
-        </Link>
-      </Card>
+      <EmptyState
+        action={
+          <Link to={exitTo} className={btn('secondary')}>
+            {t('common.back')}
+          </Link>
+        }
+      >
+        {t('practice.empty')}
+      </EmptyState>
     )
   }
 
@@ -220,25 +220,22 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
     const missed = [...new Set(results.flatMap((r) => r.missedIds))]
     return (
       <div data-testid="session-summary">
-        <Card className="text-center">
-          <h2 className="text-2xl font-bold">{t('practice.summary.title')}</h2>
-          <p className="mt-2 text-4xl font-bold text-indigo-600 dark:text-indigo-400">
-            {Math.round((correct / results.length) * 100)}%
-          </p>
-          <p className="mt-1 text-slate-600 dark:text-slate-300">
-            {t('practice.summary.score', { correct, total: results.length })}
-          </p>
-          {missed.length === 0 && <p className="mt-2 font-semibold text-emerald-700 dark:text-emerald-400">{t('practice.summary.perfect')}</p>}
-          <div className="mt-5 grid gap-2 sm:grid-cols-2">
-            <Button onClick={onRestart}>{t('practice.summary.again')}</Button>
-            <Link to={exitTo} className={btn('secondary')}>
-              {t('practice.summary.done')}
-            </Link>
-          </div>
-        </Card>
+        <Result
+          title={t('practice.summary.title')}
+          value={`${Math.round((correct / results.length) * 100)}%`}
+          note={t(correct === results.length ? 'practice.summary.perfect' : 'practice.summary.score', { correct, total: results.length })}
+          actions={
+            <>
+              <Button onClick={onRestart}>{t('practice.summary.again')}</Button>
+              <Link to={exitTo} className={btn('secondary')}>
+                {t('practice.summary.done')}
+              </Link>
+            </>
+          }
+        />
         {missed.length > 0 && (
-          <section className="mt-6">
-            <h3 className="mb-2 text-lg font-bold">{t('practice.summary.missed')}</h3>
+          <section className="mt-10">
+            <h3 className="mb-3 text-lg font-bold">{t('practice.summary.missed')}</h3>
             <div className="grid gap-2.5">
               {missed.map((id) => {
                 if (id.includes('#')) return <ConjItemRow key={id} id={id} vocab={vocab} />
@@ -257,8 +254,6 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
   const firstId: string | undefined = q.itemIds[0]
   const v = firstId ? vocab.get(baseItemId(firstId)) : undefined
   const g = firstId ? grammar.get(firstId) : undefined
-  const sentence =
-    q.kind === 'mc' || q.kind === 'order' ? completedSentence(q) : q.kind === 'build' ? builtSentence(q) : q.kind === 'spot' ? spotFixed(q) : undefined
   const picked = (q.kind === 'build' || q.kind === 'parts') && typed ? typed.split(',').map(Number) : undefined
 
   const quit = (
@@ -268,52 +263,78 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
         allowNextLeave()
         forgetRoute()
       }}
-      className="-my-2 inline-flex min-h-11 shrink-0 items-center px-2 text-sm font-semibold text-slate-600 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white">
+      className="-ml-1 inline-flex min-h-11 min-w-11 shrink-0 items-center px-1 text-soft hover:text-ink hover:underline"
+    >
       {t(deck ? 'quiz.leave' : 'practice.quit')}
     </Link>
   )
   const count = (
-    <span className="shrink-0 text-sm tabular-nums text-slate-600 dark:text-slate-400" data-testid={deck && 'quiz-progress'}>
-      {t('practice.progress', { a: num(index + 1), b: num(total) })}
+    <span className="shrink-0 text-right text-sm leading-tight tabular-nums text-soft" data-testid={deck && 'quiz-progress'}>
+      <span className="font-semibold text-ink">{t('practice.progress', { a: num(index + 1), b: num(total) })}</span>
       {deck && <span className="block text-xs">{t('quiz.left', { n: num(total - results.length) })}</span>}
     </span>
   )
-
-  const bar = <ProgressBar value={index} max={total} />
   const last = index + 1 >= total
+  const answered = feedback !== null
+  // The least of the links under a question: what is rarely needed.
+  const quiet = (
+    <div className="stage-quiet">
+      {allowSkip && !answered && (
+        <button type="button" className="quiet" onClick={skip} data-testid="skip">
+          {t('practice.skip')}
+        </button>
+      )}
+      {deck && results.length > 0 && !(last && answered) && (
+        <button
+          type="button"
+          className="quiet"
+          onClick={() => {
+            if (!window.confirm(t('quiz.stop.confirm', { n: num(results.length) }))) return
+            setStopped(true)
+            window.scrollTo({ top: 0, behavior: 'instant' })
+          }}
+          data-testid="quiz-stop"
+        >
+          {t('quiz.stop')}
+        </button>
+      )}
+      <ReportButton key={`report-${q.qid}`} question={reportable(q)} chosen={chosenText(q, selected ?? typed)} />
+    </div>
+  )
 
-  // On a computer the question is centred and the progress, Quit and the keys sit in a side panel.
   return (
-    <div className={desktop ? 'grid grid-cols-[minmax(0,1fr)_15rem] gap-10' : undefined}>
-      {desktop && (
-        <aside className="order-last" data-testid="session-side">
-          <div className="sticky top-6 grid gap-4">
-            <SideBox>
-              {bar}
-              <div className="mt-2 flex items-center justify-between gap-2">
-                {count}
-                {quit}
-              </div>
-            </SideBox>
-            <SideBox title={t('practice.keysTitle')}>
-              <ul className="grid gap-1 text-sm text-slate-600 dark:text-slate-300">
-                <li>{t('practice.keysChoose')}</li>
-                <li>{t('practice.keysNext')}</li>
-                {allowSkip && <li>{t('practice.keysSkip')}</li>}
-              </ul>
-            </SideBox>
-          </div>
-        </aside>
-      )}
-      <div className={desktop ? 'mx-auto w-full max-w-2xl' : undefined}>
-      {!desktop && (
-        <div className="mb-5 flex items-center gap-3">
-          {bar}
-          {count}
-          {quit}
-        </div>
-      )}
-
+    <Stage
+      top={q.kind === 'flash' ? 'always' : q.kind === 'type' ? 'phone' : undefined}
+      room={q.kind === 'build' ? '23rem' : q.kind === 'order' || q.kind === 'spot' ? '19rem' : q.kind === 'match' || q.kind === 'memory' ? '9rem' : undefined}
+      bar={<StageBar quit={quit} value={index} max={total} count={count} />}
+      under={
+        answered ? (
+          <Feedback
+            key={q.qid}
+            q={q}
+            correct={feedback}
+            typed={typed}
+            item={v}
+            point={g}
+            card={!v && !g && firstId && renderMissed && /-k-/.test(firstId) ? renderMissed(firstId) : undefined}
+            last={last}
+            onNext={next}
+          >
+            {quiet}
+          </Feedback>
+        ) : (
+          <>
+            {quiet}
+            {index === 0 && note}
+            {(q.kind === 'mc' || q.kind === 'order' || q.kind === 'spot' || q.kind === 'build') && (
+              <Keys>
+                {q.kind === 'build' ? t('q.build.keys') : [t('practice.keysChoose'), t('practice.keysNext'), ...(allowSkip ? [t('practice.keysSkip')] : [])].join(lang === 'en' ? ' · ' : ' ‧ ')}
+              </Keys>
+            )}
+          </>
+        )
+      }
+    >
       <div key={q.qid} data-testid="question" data-kind={q.kind} data-type={practiceType(q)} data-items={q.itemIds.join(",")}>
         {q.kind === 'mc' && (
           <McView
@@ -341,7 +362,10 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
           <TypeView
             q={q}
             item={v}
+            // After a reload on the feedback: what was typed is still there.
+            initial={typed}
             revealed={feedback !== null}
+            correct={feedback ?? undefined}
             onSubmit={(input) => {
               setTyped(input)
               record(q, checkTyped(q, input))
@@ -424,104 +448,6 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
           />
         )}
       </div>
-
-      <ReportButton key={`report-${q.qid}`} question={reportable(q)} chosen={chosenText(q, selected ?? typed)} />
-
-      {allowSkip && feedback === null && (
-        <div className="mt-4 text-center">
-          <Button variant="ghost" onClick={skip} data-testid="skip">
-            {t('practice.skip')}
-          </Button>
-        </div>
-      )}
-
-      {feedback !== null && (
-        <div ref={feedbackRef} className="mt-5 scroll-mb-28" data-testid="feedback" data-correct={feedback}>
-          <div
-            className={`rounded-2xl p-4 ${
-              feedback
-                ? 'bg-emerald-50 text-emerald-900 dark:bg-emerald-950 dark:text-emerald-100'
-                : 'bg-rose-50 text-rose-900 dark:bg-rose-950 dark:text-rose-100'
-            }`}
-          >
-            <p id={verdictId} className="flex items-center gap-2 text-lg font-bold">
-              {feedback ? <CheckIcon /> : <CrossIcon />}
-              {t(feedback ? 'practice.correct' : 'practice.wrong')}
-            </p>
-            {q.kind === 'type' && (
-              <p className="mt-1" data-testid="type-answer" data-reading={q.reading}>
-                {!feedback && typed && (
-                  <span lang="ja" className="mr-3 line-through">
-                    {typed}
-                  </span>
-                )}
-                {labelled(lang, t('practice.answer'))}
-                {q.input === 'romaji' ? (
-                  <span className="text-xl font-semibold">{q.accept?.[0]}</span>
-                ) : q.input === 'digits' ? (
-                  <span className="text-xl font-semibold">
-                    {q.reading}
-                    <span lang="ja" className="ml-2 text-base font-normal">
-                      （{q.word}）
-                    </span>
-                  </span>
-                ) : q.answer ? (
-                  <Ja text={q.answer} className="text-xl font-semibold" />
-                ) : (
-                  <span lang="ja" className="text-xl font-semibold">
-                    {q.reading}
-                  </span>
-                )}
-              </p>
-            )}
-            {q.kind === 'write' && (
-              <p className="mt-1" data-testid="write-result">
-                {feedback ? t('q.write.clean') : t('q.write.slips', { n: Number(typed) || 0 })}
-              </p>
-            )}
-            {sentence && (
-              <div className="mt-2">
-                <p className="mb-1.5 text-xs font-semibold uppercase tracking-wide">{t('practice.fullSentence')}</p>
-                <Ja text={sentence} block className="pt-1 text-lg leading-loose" />
-              </div>
-            )}
-            {(q.kind === 'mc' || q.kind === 'order' || q.kind === 'build' || q.kind === 'spot') && q.translation && <Loc text={q.translation} block className="mt-1 text-sm" />}
-            {(q.kind === 'mc' || q.kind === 'type') && q.explain && (
-              <div className="mt-2 text-sm leading-relaxed" data-testid="explain">
-                <Loc text={q.explain} block />
-              </div>
-            )}
-            <Button className="mt-3 w-full" onClick={next} data-testid="next" autoFocus aria-describedby={verdictId}>
-              {last ? t('practice.results') : t('common.next')}
-            </Button>
-            {!desktop && (
-              <p className="mt-2 hidden text-center text-xs opacity-60 sm:block">
-                {t(q.kind === 'mc' || q.kind === 'order' || q.kind === 'spot' ? 'practice.kbd' : 'practice.kbdType')}
-              </p>
-            )}
-          </div>
-          <div className="mt-3">
-            {v ? <VocabCard item={v} detailLink={false} /> : g ? <GrammarBrief point={g} /> : firstId && renderMissed && /-k-/.test(firstId) ? renderMissed(firstId) : null}
-          </div>
-        </div>
-      )}
-
-      {deck && results.length > 0 && !(last && feedback !== null) && (
-        <div className="mt-4 text-center">
-          <Button
-            variant="secondary"
-            onClick={() => {
-              if (!window.confirm(t('quiz.stop.confirm', { n: num(results.length) }))) return
-              setStopped(true)
-              window.scrollTo(0, 0)
-            }}
-            data-testid="quiz-stop"
-          >
-            {t('quiz.stop')}
-          </Button>
-        </div>
-      )}
-      </div>
-    </div>
+    </Stage>
   )
 }

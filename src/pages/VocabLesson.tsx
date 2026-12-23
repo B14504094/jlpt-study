@@ -66,7 +66,7 @@ function LessonKanji({ folded, items }: { folded: readonly FoldedKanji[]; items:
   return (
     <section className="mt-6" data-testid="lesson-kanji">
       <h2 className="font-semibold">{t('lesson.kanjiHere')}</h2>
-      <p className="mb-2 text-sm text-slate-600 dark:text-slate-300">{t('lesson.kanjiHere.about')}</p>
+      <p className="mb-2 text-sm text-soft">{t('lesson.kanjiHere.about')}</p>
       <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
         {folded.map((k) => {
           const word = items.find((v) => v.id === k.word)
@@ -74,7 +74,7 @@ function LessonKanji({ folded, items }: { folded: readonly FoldedKanji[]; items:
             <li key={k.id}>
               <Link
                 to={`/kanji/${k.id}`}
-                className="flex h-full items-center gap-3 rounded-2xl surface p-3 hover:border-indigo-300 dark:hover:border-indigo-700"
+                className="flex h-full items-center gap-3 rounded-sm surface p-3 hover:border-act"
                 data-testid={`lesson-kanji-${k.id}`}
               >
                 <span lang="ja" className="text-3xl font-semibold">
@@ -117,7 +117,7 @@ function VocabLessonBody({ level, items, folded, lesson }: { level: Level; items
       <div className="mb-4 flex items-center gap-3">
         <div className="min-w-0 flex-1">
           <ProgressBar value={done} max={items.length} />
-          <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">{t('lesson.learned', { n: done, m: items.length })}</p>
+          <p className="mt-1 text-xs text-soft">{t('lesson.learned', { n: done, m: items.length })}</p>
         </div>
         {practice('shrink-0')}
       </div>

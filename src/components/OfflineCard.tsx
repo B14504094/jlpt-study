@@ -11,13 +11,13 @@ export function OfflineCard() {
   useEffect(() => {
     void refreshOffline().catch(() => {})
   }, [])
-  if (state === 'unsupported') return <p className="text-sm text-slate-600 dark:text-slate-300">{t('offline.unsupported')}</p>
+  if (state === 'unsupported') return <p className="text-sm text-soft">{t('offline.unsupported')}</p>
   const all = !!state && state.saved.length === LEVELS.length
   // One decimal, as download sizes are usually given (1 MB = 1,000,000 bytes).
   const size = state ? Math.max(0.1, state.bytes / 1e6).toFixed(1) : undefined
   return (
     <>
-      <p className="text-sm text-slate-600 dark:text-slate-300">{t('offline.desc')}</p>
+      <p className="text-sm text-soft">{t('offline.desc')}</p>
       {state && (
         <p className="mt-1 text-sm font-medium" data-testid="offline-saved">
           {all ? t('offline.all') : t('offline.saved', { levels: state.saved.join(t('offline.sep')) })}
@@ -26,7 +26,7 @@ export function OfflineCard() {
       {progress ? (
         <div className="mt-3" data-testid="offline-progress">
           <ProgressBar value={progress.done} max={Math.max(1, progress.total)} />
-          <p role="status" className="mt-1 text-sm text-slate-600 dark:text-slate-300">
+          <p role="status" className="mt-1 text-sm text-soft">
             {t('offline.progress', { p: progress.total ? Math.floor((progress.done / progress.total) * 100) : 0 })}
           </p>
         </div>
@@ -38,7 +38,7 @@ export function OfflineCard() {
         )
       )}
       {failed && !progress && (
-        <p role="alert" className="mt-3 text-sm text-rose-700 dark:text-rose-300">
+        <p role="alert" className="mt-3 text-sm text-ink">
           {t('offline.failed')}
         </p>
       )}

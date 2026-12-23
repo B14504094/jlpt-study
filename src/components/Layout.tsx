@@ -24,7 +24,7 @@ function useApplyTheme() {
     const apply = () => {
       const dark = theme === 'dark' || (theme === 'system' && media.matches)
       document.documentElement.classList.toggle('dark', dark)
-      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#020617' : '#4338ca')
+      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#16181c' : '#fbfbf9')
     }
     apply()
     media.addEventListener('change', apply)
@@ -108,7 +108,7 @@ export function Layout() {
   const badge = (n?: number, inline = false) =>
     n ? (
       <span
-        className={`${inline ? 'ml-1 inline-block align-text-top' : 'absolute -right-2.5 -top-1.5'} min-w-4.5 rounded-full bg-rose-700 px-1 text-center text-[10px] font-bold leading-4.5 text-white`}
+        className={`${inline ? 'ml-1 inline-block align-text-top' : 'absolute -right-2.5 -top-1.5'} min-w-4.5 rounded-full bg-act px-1 text-center text-[10px] font-bold leading-4.5 text-on-act`}
       >
         {n > 99 ? '99+' : n}
       </span>
@@ -117,10 +117,10 @@ export function Layout() {
   return (
     <div lang={lang} className="flex min-h-dvh flex-col">
       {/* Opaque and as wide as the page, so text scrolling underneath never shows through. */}
-      <header inert={chosen === null} hidden={focus} className="sticky top-0 z-30 border-b border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-950">
+      <header inert={chosen === null} hidden={focus} className="sticky top-0 z-30 border-b border-line bg-paper">
         <div className={`mx-auto flex h-14 items-center gap-2 px-4 ${WIDTH}`}>
           <Link to="/" className="flex min-h-11 items-center gap-2 font-bold">
-            <span lang="ja" className="flex h-8 w-8 items-center justify-center rounded-lg bg-indigo-600 text-base text-white">
+            <span lang="ja" className="flex h-8 w-8 items-center justify-center rounded-sm bg-act text-base text-on-act">
               あ
             </span>
             <span>{t('app.name')}</span>
@@ -132,10 +132,10 @@ export function Layout() {
                 to={it.to}
                 end={it.end}
                 className={({ isActive }) =>
-                  `inline-flex min-h-11 items-center rounded-lg px-3 text-sm font-medium ${
+                  `inline-flex min-h-11 items-center rounded-sm px-3 text-sm font-medium ${
                     isActive
-                      ? 'bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300'
-                      : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800'
+                      ? 'bg-wash text-act'
+                      : 'text-soft hover:bg-wash'
                   }`
                 }
               >
@@ -150,7 +150,7 @@ export function Layout() {
             to="/about"
             aria-label={t('nav.about')}
             title={t('nav.about')}
-            className="ml-auto inline-flex h-11 w-11 items-center justify-center rounded-full text-slate-600 hover:bg-slate-100 sm:ml-1 dark:text-slate-300 dark:hover:bg-slate-800"
+            className="ml-auto inline-flex h-11 w-11 items-center justify-center rounded-sm text-soft hover:bg-wash sm:ml-1"
           >
             <InfoIcon />
           </Link>
@@ -161,7 +161,7 @@ export function Layout() {
             aria-label={`${lang === 'en' ? t('lang.zh-Hant.short') : t('lang.en.short')} · ${t('nav.switchLanguage')}`}
             title={t('nav.switchLanguage')}
             data-testid="lang-toggle"
-            className="inline-flex h-11 min-w-12 items-center justify-center rounded-full border border-slate-300 px-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-200 dark:hover:bg-slate-800"
+            className="inline-flex h-11 min-w-12 items-center justify-center rounded-sm border border-edge px-3 text-sm font-semibold text-ink hover:bg-wash"
           >
             {lang === 'en' ? <span lang="zh-Hant">{t('lang.zh-Hant.short')}</span> : <span lang="en">{t('lang.en.short')}</span>}
           </button>
@@ -171,7 +171,7 @@ export function Layout() {
       {updateAvailable && (
         // A bar as wide as the page that stays under the header on every page until the learner updates:
         // the small floating message it replaces was easy to miss, and the old version stayed in use.
-        <div role="status" data-testid="update-available" className="sticky top-14 z-20 bg-indigo-700 text-white shadow-md">
+        <div role="status" data-testid="update-available" className="sticky top-14 z-20 bg-act text-on-act">
           <div className={`mx-auto flex flex-wrap items-center gap-x-3 gap-y-2 px-4 py-2.5 text-sm ${WIDTH}`}>
             <p className="min-w-0 flex-1 basis-56">
               <strong className="font-semibold">{t('update.title')}</strong>
@@ -182,7 +182,7 @@ export function Layout() {
               type="button"
               onClick={applyUpdate}
               data-testid="update-apply"
-              className="inline-flex min-h-11 shrink-0 items-center rounded-xl bg-white px-4 font-semibold text-indigo-800 hover:bg-indigo-50"
+              className="inline-flex min-h-11 shrink-0 items-center rounded-sm bg-on-act px-4 font-semibold text-act hover:bg-wash"
             >
               {t('update.apply')}
             </button>
@@ -195,14 +195,14 @@ export function Layout() {
         <div
           role="alert"
           data-testid="storage-warning"
-          className="flex flex-wrap items-center gap-3 border-b border-amber-300 bg-amber-100 px-4 py-3 text-sm text-amber-950 dark:border-amber-800 dark:bg-amber-950 dark:text-amber-100"
+          className="flex flex-wrap items-center gap-3 border-b border-line bg-shade px-4 py-3 text-sm text-ink"
         >
           <p className="min-w-0 flex-1">{t('storage.warning')}</p>
           <button
             type="button"
             data-testid="storage-export"
             onClick={() => downloadExport(pickProgress(useProgress.getState()), pickSettings(useSettings.getState()), dayKey())}
-            className="inline-flex min-h-11 shrink-0 items-center rounded-xl bg-amber-700 px-4 font-semibold text-white hover:bg-amber-800"
+            className="inline-flex min-h-11 shrink-0 items-center rounded-sm bg-act px-4 font-semibold text-on-act hover:bg-act-strong"
           >
             {t('storage.export')}
           </button>
@@ -217,7 +217,7 @@ export function Layout() {
       <div
         className={`mx-auto w-full flex-1 px-4 ${
           focus
-            ? 'max-w-3xl lg:max-w-5xl'
+            ? 'max-w-3xl lg:max-w-[64rem]'
             : `${WIDTH} lg:grid lg:grid-cols-[var(--side,15rem)_minmax(0,1fr)] lg:gap-8 ${hasRail ? 'wide:grid-cols-[var(--side,16rem)_minmax(0,1fr)_var(--rail,18rem)]' : 'wide:grid-cols-[var(--side,16rem)_minmax(0,1fr)]'}`
         }`}
         style={{ ...(sideCollapsed && { '--side': STRIP }), ...(railCollapsed && { '--rail': STRIP }) } as CSSProperties}
@@ -229,7 +229,7 @@ export function Layout() {
               {desktop && !ownSide && !sideCollapsed && <PathSidebar />}
             </SideColumn>
           )}
-          <main inert={chosen === null} className={`min-w-0 pt-5 ${focus ? 'pb-10' : 'pb-28 sm:pb-10'}`}>
+          <main inert={chosen === null} className={`min-w-0 ${focus ? '' : 'pt-5 pb-28 sm:pb-10'}`}>
             <ErrorBoundary key={location.pathname}>
               <Outlet />
             </ErrorBoundary>
@@ -247,7 +247,7 @@ export function Layout() {
         inert={chosen === null}
         hidden={focus}
         aria-label={t('nav.main')}
-        className="fixed inset-x-0 bottom-0 z-30 border-t border-slate-200 bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur sm:hidden dark:border-slate-800 dark:bg-slate-950/95"
+        className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-paper pb-[env(safe-area-inset-bottom)] sm:hidden"
       >
         <div className="mx-auto flex max-w-3xl">
           {items.map((it) => (
@@ -257,7 +257,7 @@ export function Layout() {
               end={it.end}
               className={({ isActive }) =>
                 `flex min-h-14 flex-1 flex-col items-center justify-center gap-0.5 text-[11px] font-medium ${
-                  isActive ? 'text-indigo-600 dark:text-indigo-400' : 'text-slate-600 dark:text-slate-400'
+                  isActive ? 'text-act' : 'text-soft'
                 }`
               }
             >

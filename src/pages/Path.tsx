@@ -105,7 +105,7 @@ function SkipButton({ step, level, skipped, describedBy }: { step: PathStep; lev
     <button
       type="button"
       // Smaller than btn(): one sits on every step. Still 44 px tall for a finger.
-      className="inline-flex min-h-11 shrink-0 items-center justify-center rounded-xl px-3 text-sm font-medium text-slate-600 transition-colors hover:bg-slate-100 hover:text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white"
+      className="inline-flex min-h-11 shrink-0 items-center justify-center rounded-sm px-3 text-sm font-medium text-soft transition-colors hover:bg-wash hover:text-ink"
       aria-describedby={describedBy}
       data-testid={`${skipped ? 'unskip' : 'skip'}-${pathStepKey(step)}`}
       onClick={() => (skipped ? unskip(...keys) : skip(...keys))}
@@ -119,7 +119,7 @@ function SkipButton({ step, level, skipped, describedBy }: { step: PathStep; lev
 function SkippedLabel() {
   const t = useT()
   return (
-    <span data-testid="skipped-label" className="rounded-full bg-amber-100 px-2 py-0.5 text-xs font-semibold normal-case tracking-normal text-amber-800 dark:bg-amber-950 dark:text-amber-300">
+    <span data-testid="skipped-label" className="rounded-sm bg-wash px-2 py-0.5 text-xs font-semibold normal-case tracking-normal text-act">
       {t('path.skipped')}
     </span>
   )
@@ -175,8 +175,8 @@ function StepRow({ step, data, input, current }: { step: PathStep; data: LevelOu
   const titleId = `step-title-${pathStepKey(step)}`
   return (
     <div
-      className={`surface flex items-center gap-2 rounded-2xl pr-2 hover:border-indigo-300 dark:hover:border-indigo-700 ${
-        current ? 'border-indigo-500! ring-2 ring-indigo-200 dark:border-indigo-400! dark:ring-indigo-900' : ''
+      className={`surface flex items-center gap-2 rounded-sm pr-2 hover:border-act ${
+        current ? 'border-act! ring-2 ring-act' : ''
       }`}
     >
       <Link
@@ -184,11 +184,11 @@ function StepRow({ step, data, input, current }: { step: PathStep; data: LevelOu
         data-testid={`step-${pathStepKey(step)}`}
         data-complete={p.complete}
         data-skipped={p.skipped}
-        className="flex min-w-0 flex-1 items-center gap-3 rounded-2xl p-3"
+        className="flex min-w-0 flex-1 items-center gap-3 rounded-sm p-3"
       >
         <span
           className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm ${
-            p.complete ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300' : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-400'
+            p.complete ? 'bg-wash text-act' : 'bg-shade text-soft'
           }`}
         >
           {p.complete ? (
@@ -200,7 +200,7 @@ function StepRow({ step, data, input, current }: { step: PathStep; data: LevelOu
         </span>
         <div className="min-w-0 flex-1">
           {(p.skipped || step.kind === 'topic' || (step.kind === 'conjugation' && step.lesson) || step.kind === 'review') && (
-            <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs font-medium text-slate-600 dark:text-slate-400">
+            <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs font-medium text-soft">
               {p.skipped && <SkippedLabel />}
               {(step.kind === 'topic' || step.kind === 'conjugation') && <span>{t(`path.kind.${step.kind}`)}</span>}
               {step.kind === 'review' && <ReviewSpan data={data} n={step.n} />}
@@ -211,8 +211,8 @@ function StepRow({ step, data, input, current }: { step: PathStep; data: LevelOu
           </div>
           {p.total > 1 && <ProgressBar value={p.done} max={p.total} className="mt-1 h-1.5" />}
         </div>
-        {p.total > 1 && <span className="shrink-0 text-xs tabular-nums text-slate-600 dark:text-slate-400">{t('level.lessonProgress', { n: p.done, m: p.total })}</span>}
-        <ChevronRight className="shrink-0 text-slate-400" />
+        {p.total > 1 && <span className="shrink-0 text-xs tabular-nums text-soft">{t('level.lessonProgress', { n: p.done, m: p.total })}</span>}
+        <ChevronRight className="shrink-0 text-soft" />
       </Link>
       {(!p.complete || p.skipped) && <SkipButton step={step} level={data.level} skipped={p.skipped} describedBy={titleId} />}
     </div>
@@ -226,9 +226,9 @@ function SkippedList({ data, steps }: { data: LevelOutline; steps: PathStep[] })
     <Card className="mt-6">
       <section data-testid="skipped-steps" aria-labelledby="skipped-steps-title">
         <h2 id="skipped-steps-title" tabIndex={-1} className="scroll-mt-20 font-semibold outline-none">
-          {t('path.skippedTitle')} <span className="tabular-nums text-slate-600 dark:text-slate-400">({steps.length})</span>
+          {t('path.skippedTitle')} <span className="tabular-nums text-soft">({steps.length})</span>
         </h2>
-        <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{t('path.skippedAbout')}</p>
+        <p className="mt-1 text-sm text-soft">{t('path.skippedAbout')}</p>
         <ul className="mt-3 grid grid-cols-1 gap-2">
           {steps.map((step) => {
             const id = `skipped-title-${pathStepKey(step)}`
@@ -238,7 +238,7 @@ function SkippedList({ data, steps }: { data: LevelOutline; steps: PathStep[] })
                   to={stepLink(step, data.level)}
                   id={id}
                   data-testid={`skipped-${pathStepKey(step)}`}
-                  className="min-w-0 flex-1 truncate font-medium text-indigo-700 underline-offset-2 hover:underline dark:text-indigo-300"
+                  className="min-w-0 flex-1 truncate font-medium text-act underline-offset-2 hover:underline"
                 >
                   <StepTitle step={step} data={data} />
                 </Link>
@@ -286,10 +286,10 @@ function PathBody({ data, path: written }: { data: LevelOutline; path: PathFile 
       <Card className="mb-5">
         <About className="-mt-1 mb-2">{t('path.intro')}</About>
         <ProgressBar value={totals.done} max={totals.total} />
-        <p className="mt-1 text-sm text-slate-600 dark:text-slate-300" data-testid="path-steps" data-chinese={counts.chinese} data-other={counts.other}>
+        <p className="mt-1 text-sm text-soft" data-testid="path-steps" data-chinese={counts.chinese} data-other={counts.other}>
           {t('path.profileSteps', { n: totals.total, c: counts.chinese, o: counts.other })}
         </p>
-        <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
+        <p className="mt-1 text-sm text-soft">
           {t('path.progress', { n: totals.done, m: totals.total })}
           {skipped.length > 0 && (
             <>
@@ -298,7 +298,7 @@ function PathBody({ data, path: written }: { data: LevelOutline; path: PathFile 
               <button
                 type="button"
                 data-testid="skipped-jump"
-                className="font-medium text-indigo-700 underline underline-offset-2 dark:text-indigo-300"
+                className="font-medium text-act underline underline-offset-2"
                 onClick={() => {
                   const heading = document.getElementById('skipped-steps-title')
                   // A smooth scroll over the whole path is slow (and stalls in some webviews): jump.
@@ -316,7 +316,7 @@ function PathBody({ data, path: written }: { data: LevelOutline; path: PathFile 
             {labelled(lang, t('path.continue'))}<StepTitle step={path.stages[next.stage].steps[next.step]} data={data} />
           </Link>
         ) : (
-          <p className="mt-3 font-semibold text-emerald-700 dark:text-emerald-400">{t('path.complete', { level: data.level })}</p>
+          <p className="mt-3 font-semibold text-act">{t('path.complete', { level: data.level })}</p>
         )}
       </Card>
       <ol className="grid grid-cols-1 gap-6">
@@ -349,9 +349,9 @@ function OtherKanji({ data }: { data: LevelOutline }) {
     <Card className="mt-6">
       <section data-testid="other-kanji" aria-labelledby={`${id}-title`}>
         <h2 id={`${id}-title`} className="font-semibold">
-          {t('path.other')} <span className="text-sm font-normal text-slate-600 dark:text-slate-400">{t('path.optional')}</span>
+          {t('path.other')} <span className="text-sm font-normal text-soft">{t('path.optional')}</span>
         </h2>
-        <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{t('path.otherAbout', { n: all.length, level: data.level })}</p>
+        <p className="mt-1 text-sm text-soft">{t('path.otherAbout', { n: all.length, level: data.level })}</p>
         <button type="button" aria-expanded={open} aria-controls={id} onClick={() => setOpen(!open)} className={btn('secondary', 'mt-3')} data-testid="other-kanji-toggle">
           {t(open ? 'path.otherHide' : 'path.otherShow', { n: extraKanjiLessons })}
         </button>
@@ -365,12 +365,12 @@ function OtherKanji({ data }: { data: LevelOutline }) {
                   <Link
                     to={`/level/${data.level}/kanji/${lesson}`}
                     data-testid={`other-kanji-${i + 1}`}
-                    className="flex min-h-11 items-center gap-3 rounded-xl border border-slate-200 px-3 py-2 hover:border-indigo-300 dark:border-slate-700 dark:hover:border-indigo-700"
+                    className="flex min-h-11 items-center gap-3 rounded-sm border border-line px-3 py-2 hover:border-act"
                   >
                     <span lang="ja" className="min-w-0 flex-1 truncate tracking-wider">
                       {items.map((k) => k.char).join(' ')}
                     </span>
-                    <span className="shrink-0 text-xs tabular-nums text-slate-600 dark:text-slate-400">
+                    <span className="shrink-0 text-xs tabular-nums text-soft">
                       {t('level.lessonProgress', { n: items.filter((k) => isLearned(cards[k.id])).length, m: items.length })}
                     </span>
                   </Link>
@@ -395,12 +395,12 @@ function About({ children, className = '' }: { children: ReactNode; className?: 
         aria-expanded={open}
         aria-controls={id}
         onClick={() => setOpen(!open)}
-        className="-mx-2 inline-flex min-h-11 items-center gap-1 rounded-lg px-2 text-sm font-medium text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white"
+        className="-mx-2 inline-flex min-h-11 items-center gap-1 rounded-sm px-2 text-sm font-medium text-soft hover:text-ink"
       >
         {t('path.about')}
         <ChevronRight className={`h-4 w-4 transition-transform ${open ? 'rotate-90' : ''}`} />
       </button>
-      <div id={id} hidden={!open} className="text-sm text-slate-600 dark:text-slate-300">
+      <div id={id} hidden={!open} className="text-sm text-soft">
         {children}
       </div>
     </div>
@@ -440,9 +440,9 @@ function StageView({
         {n}. <Name text={stage.title} />
       </h2>
       {finished ? (
-        <CheckIcon className="shrink-0 text-emerald-600 dark:text-emerald-400" />
+        <CheckIcon className="shrink-0 text-act" />
       ) : null}
-      <span className="shrink-0 text-xs tabular-nums text-slate-600 dark:text-slate-400">{t('level.lessonProgress', { n: done, m: stage.steps.length })}</span>
+      <span className="shrink-0 text-xs tabular-nums text-soft">{t('level.lessonProgress', { n: done, m: stage.steps.length })}</span>
     </>
   )
   return (
@@ -452,10 +452,10 @@ function StageView({
           type="button"
           aria-expanded={open}
           onClick={() => setOpen(!open)}
-          className="flex w-full items-center gap-2 rounded-xl py-1 text-left"
+          className="flex w-full items-center gap-2 rounded-sm py-1 text-left"
           data-testid={`stage-toggle-${stage.id}`}
         >
-          <ChevronRight className={`h-4 w-4 shrink-0 text-slate-500 transition-transform ${open ? 'rotate-90' : ''}`} />
+          <ChevronRight className={`h-4 w-4 shrink-0 text-soft transition-transform ${open ? 'rotate-90' : ''}`} />
           {head}
         </button>
       ) : (
@@ -464,7 +464,7 @@ function StageView({
       {open && (
         <>
           {current !== undefined ? (
-            <Loc text={stage.about} block className="mb-2 text-sm text-slate-600 dark:text-slate-300" />
+            <Loc text={stage.about} block className="mb-2 text-sm text-soft" />
           ) : (
             <About className="mb-1">
               <Loc text={stage.about} block />
@@ -503,12 +503,12 @@ function NextStepBody({ data, path: written }: { data: LevelOutline; path: PathF
     <Card className="mt-3" >
       <div className="flex items-center justify-between gap-2">
         <h2 className="font-semibold">{t('path.title', { level: data.level })}</h2>
-        <span className="text-xs tabular-nums text-slate-600 dark:text-slate-400">{t('path.progress', { n: totals.done, m: totals.total })}</span>
+        <span className="text-xs tabular-nums text-soft">{t('path.progress', { n: totals.done, m: totals.total })}</span>
       </div>
       <ProgressBar value={totals.done} max={totals.total} className="mt-2" />
       {step && (
         <p className="mt-3 text-sm">
-          <span className="text-slate-600 dark:text-slate-400">{labelled(lang, t('path.next'))}</span>
+          <span className="text-soft">{labelled(lang, t('path.next'))}</span>
           <span className="font-semibold">
             <StepTitle step={step} data={data} />
           </span>
@@ -544,7 +544,7 @@ function LevelPathBar({ data, path: written }: { data: LevelOutline; path: PathF
   return (
     <div className="mt-3" data-testid={`level-progress-${data.level}`} data-done={done} data-total={total}>
       <ProgressBar value={done} max={total} />
-      <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">{t('home.pathProgress', { n: done, m: total, pct })}</p>
+      <p className="mt-1 text-xs text-soft">{t('home.pathProgress', { n: done, m: total, pct })}</p>
     </div>
   )
 }

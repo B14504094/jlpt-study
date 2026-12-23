@@ -3,9 +3,10 @@ import { useT } from '../i18n/index.ts'
 import { mulberry32, shuffle } from '../lib/rng.ts'
 import { BOX, judgeStroke, strokeStart, type Pt, type StrokeVerdict } from '../lib/strokes.ts'
 import type { MemoryQuestion, PartsQuestion, WriteQuestion } from '../lib/types.ts'
-import { CheckIcon, CrossIcon } from './icons.tsx'
+import { ResultMark } from './answers.tsx'
 import { Loc, TxtView } from './Loc.tsx'
 import { Instruction, onControl } from './questions.tsx'
+import { Under } from './Stage.tsx'
 import { Button } from './ui.tsx'
 
 /** Attempts at one stroke before it is drawn in for the learner. */
@@ -123,23 +124,23 @@ export function WriteView({ q, revealed, onDone }: { q: WriteQuestion; revealed:
   const why = verdict && !verdict.ok ? verdict.why : null
 
   return (
-    <div>
+    <div className="q">
       <Instruction>{t(q.meaning ? 'q.write.kanji' : 'q.write.kana')}</Instruction>
-      <div className="mb-3 text-center" data-testid="write-prompt">
+      <div className="mb-3 flex flex-wrap items-baseline gap-x-4" data-testid="write-prompt">
         {q.meaning ? (
           <>
-            <Loc text={q.meaning} className="text-lg font-semibold" />
-            <p lang="ja" className="mt-1 text-sm text-slate-600 dark:text-slate-300">
+            <Loc text={q.meaning} className="text-title font-semibold" />
+            <span lang="ja" className="text-soft">
               {q.readings.slice(0, 4).join('、')}
-            </p>
+            </span>
           </>
         ) : (
-          <p className="text-2xl font-semibold">{q.readings[0]}</p>
+          <span className="text-title font-semibold">{q.readings[0]}</span>
         )}
       </div>
-      <div className="relative mx-auto aspect-square w-full max-w-[18rem] sm:max-w-[20rem]" data-testid="write-pad" data-done={done} data-strokes={q.strokes.length}>
-        <svg viewBox={`0 0 ${BOX} ${BOX}`} className="absolute inset-0 h-full w-full rounded-2xl surface" aria-hidden>
-          <path d="M54.5 2v105M2 54.5h105" className="stroke-slate-200 dark:stroke-slate-700" strokeWidth={0.6} strokeDasharray="2 2" fill="none" />
+      <div className="relative aspect-square w-full max-w-[19rem] lg:max-w-[22rem]" data-testid="write-pad" data-done={done} data-strokes={q.strokes.length}>
+        <svg viewBox={`0 0 ${BOX} ${BOX}`} className="absolute inset-0 h-full w-full border border-frame bg-sheet" aria-hidden>
+          <path d="M54.5 0v109M0 54.5h109" className="stroke-grid" strokeWidth={0.4} fill="none" />
           {q.strokes.map((d, i) => (
             <path
               key={i}
@@ -150,14 +151,14 @@ export function WriteView({ q, revealed, onDone }: { q: WriteQuestion; revealed:
               strokeLinejoin="round"
               className={
                 i < done || finished
-                  ? 'stroke-slate-900 dark:stroke-slate-100'
+                  ? 'stroke-ink'
                   : hint && i === done
-                    ? 'stroke-amber-500 dark:stroke-amber-400'
-                    : 'stroke-slate-200 dark:stroke-slate-700'
+                    ? 'stroke-act'
+                    : 'stroke-frame'
               }
             />
           ))}
-          {hint && start && <circle cx={start.x} cy={start.y} r={3.4} className="fill-rose-600 dark:fill-rose-400" data-testid="write-start" />}
+          {hint && start && <circle cx={start.x} cy={start.y} r={3.4} className="fill-bad" data-testid="write-start" />}
         </svg>
         <canvas
           ref={canvas}
@@ -165,7 +166,7 @@ export function WriteView({ q, revealed, onDone }: { q: WriteQuestion; revealed:
           height={436}
           role="img"
           aria-label={t('q.write.pad', { char: q.char })}
-          className="absolute inset-0 h-full w-full touch-none text-indigo-600 dark:text-indigo-400"
+          className="absolute inset-0 h-full w-full touch-none text-act"
           style={{ cursor: finished ? 'default' : 'crosshair' }}
           onPointerDown={down}
           onPointerMove={move}
@@ -177,20 +178,21 @@ export function WriteView({ q, revealed, onDone }: { q: WriteQuestion; revealed:
           data-testid="write-canvas"
         />
       </div>
-      <p className="mt-2 min-h-6 text-center text-sm" role="status" data-testid="write-status" data-why={why ?? ''}>
-        {why ? (
-          <span className="font-semibold text-rose-700 dark:text-rose-400">{t(`q.write.${why}`)}</span>
-        ) : (
-          !finished && <span className="text-slate-600 dark:text-slate-300">{t('q.write.progress', { a: done, b: q.strokes.length })}</span>
-        )}
-      </p>
-      {!finished && (
-        <div className="mt-2 text-center">
+      {/* Under the question: it goes when the last stroke is written. */}
+      <Under>
+        <p className="mb-3" role="status" data-testid="write-status" data-why={why ?? ''}>
+          {why ? (
+            <span className="font-semibold text-bad">{t(`q.write.${why}`)}</span>
+          ) : (
+            !finished && <span className="text-soft">{t('q.write.progress', { a: done, b: q.strokes.length })}</span>
+          )}
+        </p>
+        {!finished && (
           <Button variant="secondary" onClick={showNext} data-testid="write-hint">
             {t('q.write.hint')}
           </Button>
-        </div>
-      )}
+        )}
+      </Under>
     </div>
   )
 }
@@ -202,8 +204,10 @@ export function PartsView({
   revealed,
   onSubmit,
   onChange,
+  compact = false,
 }: {
   q: PartsQuestion
+  compact?: boolean
   picked?: readonly number[]
   revealed: boolean
   onSubmit: (picked: number[]) => void
@@ -236,22 +240,19 @@ export function PartsView({
   }, [q, onSubmit])
 
   return (
-    <div>
+    <div className={compact ? 'q q-compact' : 'q'}>
       <Instruction>{t('q.parts')}</Instruction>
-      <div className="mb-4 text-center" data-testid="parts-prompt">
-        <Loc text={q.meaning} className="text-xl font-semibold" />
-        <p lang="ja" className="mt-1 text-sm text-slate-600 dark:text-slate-300">
+      <div className="mb-5 flex flex-wrap items-baseline gap-x-4" data-testid="parts-prompt">
+        <Loc text={q.meaning} className="text-title font-semibold" />
+        <span lang="ja" className="text-soft">
           {q.readings.slice(0, 4).join('、')}
-        </p>
+        </span>
       </div>
-      <div className="grid grid-cols-3 gap-2.5" data-testid="parts-tiles" data-answer={revealed ? q.answer.join(',') : undefined}>
+      <div className="grid max-w-xl grid-cols-3 gap-2" data-testid="parts-tiles" data-answer={revealed ? q.answer.join(',') : undefined}>
         {q.tiles.map((tile, i) => {
           const on = chosen.includes(i)
           const right = q.answer.includes(i)
-          let cls = 'border-slate-200 bg-white hover:border-indigo-300 dark:border-slate-700 dark:bg-slate-900'
-          if (revealed && right) cls = 'border-emerald-500 bg-emerald-50 dark:border-emerald-600 dark:bg-emerald-950'
-          else if (revealed && on) cls = 'border-rose-500 bg-rose-50 dark:bg-rose-950'
-          else if (on) cls = 'border-indigo-600 bg-indigo-50 dark:border-indigo-400 dark:bg-indigo-950'
+          const state = revealed ? (right ? 'right' : on ? 'wrong' : 'dim') : on ? 'on' : undefined
           return (
             <button
               key={i}
@@ -261,26 +262,24 @@ export function PartsView({
               onClick={() => toggle(i)}
               data-testid={`part-${i}`}
               data-correct={revealed ? right : undefined}
-              className={`relative flex min-h-20 items-center justify-center rounded-2xl border-2 text-4xl transition-colors ${cls}`}
+              className="tile part"
+              data-state={state}
             >
-              <span className="absolute left-2 top-1 text-xs font-semibold text-slate-500 dark:text-slate-400">{i + 1}</span>
+              <span className="answer-n absolute left-2 top-1.5">{i + 1}</span>
               <span lang="ja">{tile}</span>
-              {revealed && right && <CheckIcon className="absolute right-2 top-2 text-emerald-700 dark:text-emerald-400" aria-hidden />}
-              {revealed && on && !right && <CrossIcon className="absolute right-2 top-2 text-rose-700 dark:text-rose-400" aria-hidden />}
+              <span className="absolute right-1.5 top-1.5 text-base">
+                <ResultMark state={state === 'right' ? 'correct' : state === 'wrong' ? 'wrong' : 'idle'} small />
+              </span>
             </button>
           )
         })}
       </div>
-      {revealed ? (
-        <p lang="ja" className="mt-4 text-center text-3xl" data-testid="parts-result">
-          {q.answer.map((i) => q.tiles[i]).join(' + ')} → <span className="font-semibold">{q.char}</span>
-        </p>
-      ) : (
-        !onChange && (
-          <Button className="mt-4 w-full" disabled={!chosen.length} onClick={() => onSubmit(chosen)} data-testid="parts-check">
+      {!revealed && !onChange && (
+        <Under>
+          <Button className="w-full sm:w-56" disabled={!chosen.length} onClick={() => onSubmit(chosen)} data-testid="parts-check">
             {t('practice.check')}
           </Button>
-        )
+        </Under>
       )}
     </div>
   )
@@ -344,12 +343,10 @@ export function MemoryView({ q, onDone }: { q: MemoryQuestion; onDone: (missed: 
   }
 
   return (
-    <div>
+    <div className="q">
       <div className="flex items-start justify-between gap-3">
         <Instruction>{t('q.memory')}</Instruction>
-        <span className="shrink-0 rounded-full bg-slate-200 px-3 py-1 text-sm font-semibold tabular-nums text-slate-700 dark:bg-slate-800 dark:text-slate-200">
-          {t('q.memory.turns', { n: turns })}
-        </span>
+        <span className="shrink-0 tabular-nums text-soft">{t('q.memory.turns', { n: turns })}</span>
       </div>
       <div className="grid grid-cols-4 gap-2" data-testid="memory-grid">
         {cards.map((c, i) => {
@@ -371,33 +368,31 @@ export function MemoryView({ q, onDone }: { q: MemoryQuestion; onDone: (missed: 
               disabled={isMatched || over}
               onClick={() => flip(i)}
               onKeyDown={(e) => onKey(e, i)}
-              className={`flex min-h-20 items-center justify-center rounded-xl border-2 p-1 text-center transition-colors ${
-                isMatched
-                  ? 'border-emerald-400 bg-emerald-50 text-emerald-900 dark:border-emerald-600 dark:bg-emerald-950 dark:text-emerald-100'
-                  : face
-                    ? 'border-indigo-600 bg-indigo-50 dark:border-indigo-400 dark:bg-indigo-950'
-                    : 'border-indigo-200 bg-indigo-100 hover:border-indigo-400 dark:border-slate-700 dark:bg-slate-800'
-              }`}
+              className="tile card"
+              data-state={isMatched ? 'right' : face ? 'on' : undefined}
             >
               {face ? (
-                <TxtView value={c.side === 'left' ? p.left : p.right} className={c.side === 'left' ? 'text-lg leading-loose' : 'text-xs leading-snug sm:text-sm'} tappable={false} />
+                <TxtView value={c.side === 'left' ? p.left : p.right} className={c.side === 'left' ? undefined : 'text-sm leading-snug sm:text-base'} tappable={false} />
               ) : (
-                <span aria-hidden className="text-xl text-indigo-400 dark:text-slate-500">
-                  ?
-                </span>
+                <span aria-hidden className="card-back" />
               )}
+              {isMatched && <ResultMark state="correct" small />}
             </button>
           )
         })}
       </div>
       {over && (
-        <div className="mt-4 rounded-2xl bg-slate-100 p-4 text-center dark:bg-slate-800" data-testid="memory-done">
-          <p className="text-lg font-semibold">{t('q.memory.done', { n: turns })}</p>
-          {missed.size > 0 && <p className="text-sm text-slate-600 dark:text-slate-300">{t('practice.match.missed', { n: missed.size })}</p>}
-          <Button className="mt-3 w-full" onClick={() => onDone([...missed].map((k) => q.pairs[k].itemId))} data-testid="next" autoFocus>
-            {t('common.continue')}
-          </Button>
-        </div>
+        <Under>
+          <div className="feedback" data-testid="memory-done">
+            <p className="text-xl font-bold">{t('q.memory.done', { n: turns })}</p>
+            {missed.size > 0 && <p className="text-soft">{t('practice.match.missed', { n: missed.size })}</p>}
+          </div>
+          <div className="stage-next">
+            <Button className="w-full lg:w-56" onClick={() => onDone([...missed].map((k) => q.pairs[k].itemId))} data-testid="next" autoFocus>
+              {t('common.continue')}
+            </Button>
+          </div>
+        </Under>
       )}
     </div>
   )

@@ -1,58 +1,62 @@
 @import 'tailwindcss';
+@import './styles/tokens.css';
+@import './styles/squares.css';
+@import './styles/practice.css';
 
 @custom-variant dark (&:where(.dark, .dark *));
-
-/*
- * System fonts only. The Noto web fonts came first in these lists, so every page downloaded
- * about 1.5 MB of font subsets before its text settled (LCP 11-21 s on a phone). Phones and
- * computers all have CJK fonts; with the lang attribute the browser picks the Japanese glyph
- * forms for Japanese text (Android chooses its Japanese fallback by lang) and Traditional forms
- * for Chinese.
- */
-@theme {
-  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang TC', 'Microsoft JhengHei',
-    'Noto Sans TC', sans-serif;
-  --font-ja: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Yu Gothic', YuGothic, Meiryo, 'Noto Sans JP',
-    'Noto Sans CJK JP', sans-serif;
-  --font-zh: 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', 'Noto Sans CJK TC', sans-serif;
-
-  /*
-   * Readable text: body text (text-base and text-sm) is 16px with roomy lines; text-xs (13px) is
-   * for labels and badges only. Japanese is at least 18px (see the base layer below).
-   */
-  --text-xs: 0.8125rem;
-  --text-xs--line-height: 1.5;
-  --text-sm: 1rem;
-  --text-sm--line-height: 1.65;
-  --text-base: 1rem;
-  --text-base--line-height: 1.7;
-
-  /* Phone below 768px (md), tablet 768-1023, desktop from 1024 (lg), wide from 1440. */
-  --breakpoint-wide: 90rem;
-}
 
 @layer base {
   /* Japanese at least 18px, unless a class sets the size (labels, small print). */
   :where([lang='ja']) {
     font-size: max(1em, 1.125rem);
   }
+  /* Japanese always uses Japanese glyph forms; Chinese always uses Traditional forms. */
+  [lang='ja'] {
+    font-family: var(--font-ja);
+  }
+  [lang='zh-Hant'] {
+    font-family: var(--font-zh);
+  }
+  [lang='en'] {
+    font-family: var(--font-sans);
+  }
   body {
     line-height: 1.7;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-act);
+    outline-offset: 2px;
   }
 }
 
 @layer components {
-  /* A card: white on the grey page, a soft shadow instead of a border (a hover may still colour the edge). */
+  /* A sheet on the page: a hairline, no shadow. */
   .surface {
-    border: 1px solid transparent;
-    background-color: #fff;
-    box-shadow:
-      0 1px 2px rgb(15 23 42 / 0.05),
-      0 1px 3px rgb(15 23 42 / 0.07);
+    border: 1px solid var(--color-line);
+    background-color: var(--color-sheet);
   }
-  .dark .surface {
-    background-color: var(--color-slate-900);
-    box-shadow: none;
+  /* The main step and its alternatives: under each other on a phone (thumb width), in a row on anything wider. */
+  .actions {
+    display: grid;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+  }
+  @media (min-width: 640px) {
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+    }
+    .actions > :first-child {
+      min-width: 13rem;
+    }
+  }
+  /* A text field or a menu. */
+  .field {
+    min-height: 3rem;
+    padding-inline: 0.75rem;
+    border: 1px solid var(--color-edge);
+    background-color: var(--color-sheet);
+    font-size: 1rem;
   }
   /* Prose at a comfortable reading width: about 70 Latin or 38 Chinese characters a line. */
   .measure {
@@ -63,24 +67,15 @@
   }
 }
 
-/* Japanese always uses Japanese glyph forms; Chinese always uses Traditional forms. */
-:lang(ja) {
-  font-family: var(--font-ja);
-}
-:lang(zh-Hant) {
-  font-family: var(--font-zh);
-}
-:lang(en) {
-  font-family: var(--font-sans);
-}
-
 html {
   -webkit-text-size-adjust: 100%;
   scroll-behavior: smooth;
 }
 
 body {
-  @apply bg-slate-50 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100;
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
   min-height: 100dvh;
 }
 
@@ -93,7 +88,7 @@ rt {
   font-weight: 400;
   line-height: 1.1;
   user-select: none;
-  @apply text-slate-600 dark:text-slate-400;
+  color: var(--color-soft);
 }
 .furi-concealed rt {
   visibility: hidden;
@@ -103,18 +98,18 @@ rt {
   text-decoration: underline;
   text-decoration-thickness: 2px;
   text-underline-offset: 0.3em;
-  @apply decoration-indigo-600 dark:decoration-indigo-400;
+  text-decoration-color: var(--color-act);
 }
 .ja-highlight {
-  padding-inline: 0.1em;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
-  @apply rounded bg-amber-100 text-amber-950 dark:bg-amber-400/20 dark:text-amber-100;
+  background: none;
+  color: var(--color-act);
+  font-weight: 700;
 }
 
 button {
   -webkit-tap-highlight-color: transparent;
 }
+
 
 @media (prefers-reduced-motion: reduce) {
   * {
@@ -151,6 +146,10 @@ button {
   line-break: strict;
   word-break: auto-phrase;
   overflow-wrap: anywhere;
+}
+/* components/Ja.tsx marks where a line may break. */
+.phrased {
+  word-break: keep-all;
 }
 body {
   text-wrap: pretty;

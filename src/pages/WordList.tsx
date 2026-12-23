@@ -72,11 +72,11 @@ function WordListLoader({ kind }: { kind: ListKind }) {
 }
 
 const selectClass =
-  'h-11 w-full rounded-xl border border-slate-300 bg-white px-3 text-base dark:border-slate-600 dark:bg-slate-900'
+  'h-11 w-full rounded-sm border border-edge bg-sheet px-3 text-base'
 
 function Field({ label, children }: { label: string; children: ReactNode }) {
   return (
-    <label className="grid gap-1 text-sm font-medium text-slate-700 dark:text-slate-200">
+    <label className="grid gap-1 text-sm font-medium text-ink">
       {label}
       {children}
     </label>
@@ -92,7 +92,7 @@ function Check({ label, checked, onChange, testid, disabled }: { label: string; 
         disabled={disabled}
         onChange={(e) => onChange(e.target.checked)}
         data-testid={testid}
-        className="h-5 w-5 shrink-0 accent-indigo-600"
+        className="h-5 w-5 shrink-0 accent-act"
       />
       {label}
     </label>
@@ -231,7 +231,7 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
         key={group + c.id}
         data-col={c.id}
         data-blank={c.blank ? 'true' : undefined}
-        className={`${vis(c.id)} ${group && c.id === firstOnSheet ? 'list-gap' : ''} px-3 py-2 align-top ${c.id === 'meaning' ? 'min-w-40' : ''} ${c.id === 'done' ? 'text-emerald-700 dark:text-emerald-400' : ''}`}
+        className={`${vis(c.id)} ${group && c.id === firstOnSheet ? 'list-gap' : ''} px-3 py-2 align-top ${c.id === 'meaning' ? 'min-w-40' : ''} ${c.id === 'done' ? 'text-act' : ''}`}
       >
         {r && cell(r, c.id, c.blank)}
       </td>
@@ -245,7 +245,7 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
   return (
     <div>
       <div className="print:hidden">
-        <p className="-mt-2 mb-3 text-sm text-slate-600 dark:text-slate-300">{t('list.about')}</p>
+        <p className="-mt-2 mb-3 text-sm text-soft">{t('list.about')}</p>
         <div className="mb-3 overflow-x-auto">
           <Segmented<ListKind>
             label={t('list.kind')}
@@ -355,7 +355,7 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
 
           <fieldset className="mt-3 flex flex-wrap items-center gap-x-6">
             <legend className="sr-only">{t('list.selfTest')}</legend>
-            <span className="text-sm font-medium text-slate-700 dark:text-slate-200" aria-hidden="true">
+            <span className="text-sm font-medium text-ink" aria-hidden="true">
               {t('list.selfTest')}
             </span>
             {kind !== 'grammar' && (
@@ -366,7 +366,7 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
         </Card>
 
         {missing.length > 0 && (
-          <p role="status" className="mt-3 text-sm text-slate-600 dark:text-slate-300" data-testid="list-missing">
+          <p role="status" className="mt-3 text-sm text-soft" data-testid="list-missing">
             {t('list.missing', { levels: missing.join(t('offline.sep')) })}
           </p>
         )}
@@ -375,7 +375,7 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
           <Button onClick={() => setPrintOpen((o) => !o)} aria-expanded={printOpen} data-testid="list-print">
             {t('list.print')}
           </Button>
-          <p className="text-sm text-slate-600 dark:text-slate-300" data-testid="list-count" role="status">
+          <p className="text-sm text-soft" data-testid="list-count" role="status">
             {t('list.count', { n: visible.length, m: shown.length })}
           </p>
         </div>
@@ -384,8 +384,8 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
           <Card className="mt-3">
             <div data-testid="list-print-options" role="group" aria-label={t('list.print.title')}>
               <h2 className="font-semibold">{t('list.print.title')}</h2>
-              <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{t('list.print.about')}</p>
-              <h3 className="mt-3 text-sm font-medium text-slate-700 dark:text-slate-200">{t('list.print.columns')}</h3>
+              <p className="mt-1 text-sm text-soft">{t('list.print.about')}</p>
+              <h3 className="mt-3 text-sm font-medium text-ink">{t('list.print.columns')}</h3>
               <div className="grid grid-cols-1 gap-x-4 sm:grid-cols-2">
                 {OPTIONAL_COLUMNS(kind).map((c) => (
                   <Check
@@ -397,7 +397,7 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
                   />
                 ))}
               </div>
-              <div className="mt-1 border-t border-slate-200 pt-1 dark:border-slate-700">
+              <div className="mt-1 border-t border-line pt-1">
                 <Check label={t('list.print.compact')} checked={compact} onChange={setCompact} testid="print-compact" />
                 <Check label={t('list.print.hideMeanings')} checked={hide.meaning} onChange={(v) => setHide((h) => ({ ...h, meaning: v }))} testid="print-hide-meanings" />
                 {kind !== 'grammar' && (
@@ -409,7 +409,7 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
                   />
                 )}
               </div>
-              <p className="mt-2 text-sm text-slate-600 dark:text-slate-300" data-testid="print-tip">
+              <p className="mt-2 text-sm text-soft" data-testid="print-tip">
                 {t('list.print.tip')}
               </p>
               <div className="mt-3 flex flex-wrap gap-2">
@@ -438,17 +438,17 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
         </div>
 
         {docs.length === 0 ? null : shown.length === 0 ? (
-          <p className="rounded-2xl surface p-6 text-center text-slate-600 dark:text-slate-300" data-testid="list-empty">
+          <p className="rounded-sm surface p-6 text-center text-soft" data-testid="list-empty">
             {t('list.empty')}
           </p>
         ) : (
-          <div className="list-wrap overflow-x-auto rounded-2xl surface" data-testid="list-table-wrap">
+          <div className="list-wrap overflow-x-auto rounded-sm surface" data-testid="list-table-wrap">
             <table
               data-testid="list-table"
               data-kind={kind}
               className={`list-table w-full border-collapse text-left ${compactSheet ? 'list-compact' : ''} ${anyBlank ? 'list-test' : ''}`}
             >
-              <thead className="bg-slate-100 text-sm text-slate-700 dark:bg-slate-800 dark:text-slate-200">
+              <thead className="bg-shade text-sm text-ink">
                 <tr>
                   {head('')}
                   {compactSheet && head('b')}
@@ -457,13 +457,13 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
               <tbody>
                 {compactSheet
                   ? pairRows(visible).map(([a, b]) => (
-                      <tr key={a.id} data-testid="list-row" className="border-t border-slate-200 dark:border-slate-700">
+                      <tr key={a.id} data-testid="list-row" className="border-t border-line">
                         {body(a, '')}
                         {body(b, 'b')}
                       </tr>
                     ))
                   : visible.map((r) => (
-                      <tr key={r.id} data-testid="list-row" data-id={r.id} className="border-t border-slate-200 dark:border-slate-700">
+                      <tr key={r.id} data-testid="list-row" data-id={r.id} className="border-t border-line">
                         {body(r, '')}
                       </tr>
                     ))}

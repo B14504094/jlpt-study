@@ -65,11 +65,11 @@ export function StrokeOrder({ paths, size = 168, label, showCount = false }: { p
         height={size}
         role="img"
         aria-label={label}
-        className="rounded-2xl surface text-slate-900 dark:text-slate-100"
+        className="rounded-sm surface text-ink"
       >
-        <path d="M54.5 2v105M2 54.5h105" className="stroke-slate-200 dark:stroke-slate-700" strokeWidth={0.6} strokeDasharray="2 2" fill="none" />
+        <path d="M54.5 2v105M2 54.5h105" className="stroke-line" strokeWidth={0.6} strokeDasharray="2 2" fill="none" />
         {paths.map((d, i) => (
-          <path key={`g${i}`} d={d} fill="none" className="stroke-slate-200 dark:stroke-slate-700" strokeWidth={3.2} strokeLinecap="round" strokeLinejoin="round" />
+          <path key={`g${i}`} d={d} fill="none" className="stroke-line" strokeWidth={3.2} strokeLinecap="round" strokeLinejoin="round" />
         ))}
         {paths.map((d, i) => (
           <path
@@ -97,7 +97,7 @@ export function StrokeOrder({ paths, size = 168, label, showCount = false }: { p
                 strokeWidth={2.4}
                 paintOrder="stroke"
                 strokeLinejoin="round"
-                className="fill-rose-700 stroke-white font-sans dark:fill-rose-300 dark:stroke-slate-900"
+                className="fill-act stroke-sheet font-sans"
                 aria-hidden="true"
               >
                 {i + 1}
@@ -108,7 +108,7 @@ export function StrokeOrder({ paths, size = 168, label, showCount = false }: { p
       <figcaption className="flex flex-wrap items-center justify-center gap-x-2 text-sm">
         <button
           type="button"
-          className="inline-flex min-h-11 items-center px-2 font-semibold text-indigo-600 dark:text-indigo-400"
+          className="inline-flex min-h-11 items-center px-2 font-semibold text-act"
           onClick={() => setRun((r) => r + 1)}
           data-testid="stroke-replay"
         >
@@ -116,13 +116,13 @@ export function StrokeOrder({ paths, size = 168, label, showCount = false }: { p
         </button>
         <button
           type="button"
-          className="inline-flex min-h-11 items-center px-2 text-slate-600 dark:text-slate-400"
+          className="inline-flex min-h-11 items-center px-2 text-soft"
           onClick={() => setNumbers(!numbers)}
           aria-pressed={numbers}
         >
           {t(numbers ? 'stroke.hideNumbers' : 'stroke.showNumbers')}
         </button>
-        {showCount && <span className="basis-full text-center text-slate-600 dark:text-slate-400">{t('stroke.count', { n: paths.length })}</span>}
+        {showCount && <span className="basis-full text-center text-soft">{t('stroke.count', { n: paths.length })}</span>}
       </figcaption>
     </figure>
   )
@@ -170,8 +170,8 @@ export function PitchWord({ reading, accent }: { reading: string; accent: number
             lang="ja"
             aria-hidden="true"
             className={`relative inline-block min-w-7 px-0.5 pb-0.5 pt-1 text-center text-lg leading-tight ${
-              high ? 'border-t-2 border-rose-500' : 'border-b-2 border-sky-500'
-            } ${drop ? 'border-r-2 border-r-rose-500' : ''} ${particle ? 'text-slate-400 dark:text-slate-500' : ''}`}
+              high ? 'border-t-2 border-act' : 'border-b-2 border-edge'
+            } ${drop ? 'border-r-2 border-r-act' : ''} ${particle ? 'text-soft' : ''}`}
           >
             {mora}
           </span>
@@ -183,7 +183,7 @@ export function PitchWord({ reading, accent }: { reading: string; accent: number
 
 // ---------- topic page blocks ----------
 
-const cellClass = 'border border-slate-200 px-2 py-1.5 align-middle dark:border-slate-700'
+const cellClass = 'border border-line px-2 py-1.5 align-middle'
 
 
 /**
@@ -201,11 +201,11 @@ export function TopicBlockView({ block, level }: { block: TopicBlock; level?: Le
       return (
         <ul className="grid gap-2">
           {block.items.map((ex, i) => (
-            <li key={i} className="flex items-start gap-1 rounded-xl bg-slate-50 px-3 py-2 dark:bg-slate-800/60">
+            <li key={i} className="flex items-start gap-1 rounded-sm bg-paper px-3 py-2">
               <div className="min-w-0 flex-1">
                 <Ja text={ex.ja} block className="text-lg leading-loose" />
-                <Loc text={{ en: ex.en, zhHant: ex.zhHant }} block className="text-sm text-slate-600 dark:text-slate-300" />
-                {ex.note && <Loc text={ex.note} block className="mt-1 text-sm text-indigo-700 dark:text-indigo-300" />}
+                <Loc text={{ en: ex.en, zhHant: ex.zhHant }} block className="text-sm text-soft" />
+                {ex.note && <Loc text={ex.note} block className="mt-1 text-sm text-act" />}
                 <AheadNotes level={level} ja={ex.ja} className="mt-1" />
               </div>
               <SpeakButton text={stripFurigana(ex.ja)} />
@@ -219,14 +219,14 @@ export function TopicBlockView({ block, level }: { block: TopicBlock; level?: Le
       return (
         <dl className="grid gap-1.5">
           {block.items.map((it, i) => (
-            <div key={i} className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5 rounded-xl bg-slate-50 px-3 py-2 dark:bg-slate-800/60">
+            <div key={i} className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5 rounded-sm bg-paper px-3 py-2">
               <dt className="flex items-center gap-1">
                 <Ja text={it.ja} className="text-lg font-semibold leading-loose" />
                 <SpeakButton text={stripFurigana(it.ja)} />
               </dt>
               <dd className="min-w-0 flex-1 basis-40 break-words [overflow-wrap:anywhere]">
                 <Loc text={it.meaning} />
-                {it.note && <Loc text={it.note} block className="text-sm text-slate-600 dark:text-slate-400" />}
+                {it.note && <Loc text={it.note} block className="text-sm text-soft" />}
               </dd>
             </div>
           ))}
@@ -234,13 +234,13 @@ export function TopicBlockView({ block, level }: { block: TopicBlock; level?: Le
       )
     case 'dialogue':
       return (
-        <div className="grid gap-2 rounded-xl border border-slate-200 p-3 dark:border-slate-700">
+        <div className="grid gap-2 rounded-sm border border-line p-3">
           {block.lines.map((l, i) => (
             <div key={i} className="flex items-start gap-2">
-              <Ja text={l.speaker} className="w-10 shrink-0 pt-1 sm:w-14 text-sm font-semibold text-slate-600 dark:text-slate-400" />
+              <Ja text={l.speaker} className="w-10 shrink-0 pt-1 sm:w-14 text-sm font-semibold text-soft" />
               <div className="min-w-0 flex-1">
                 <Ja text={l.ja} block className="text-lg leading-loose" />
-                <Loc text={{ en: l.en, zhHant: l.zhHant }} block className="text-sm text-slate-600 dark:text-slate-300" />
+                <Loc text={{ en: l.en, zhHant: l.zhHant }} block className="text-sm text-soft" />
                 <AheadNotes level={level} ja={l.ja} className="mt-1" />
               </div>
               <SpeakButton text={stripFurigana(l.ja)} />
@@ -252,10 +252,10 @@ export function TopicBlockView({ block, level }: { block: TopicBlock; level?: Le
       return (
         <ul className="grid gap-2">
           {block.items.map((it, i) => (
-            <li key={i} className="flex flex-wrap items-center gap-3 rounded-xl bg-slate-50 px-3 py-2 dark:bg-slate-800/60">
+            <li key={i} className="flex flex-wrap items-center gap-3 rounded-sm bg-paper px-3 py-2">
               <Ja text={it.word} className="w-16 text-lg font-semibold leading-loose" />
               <PitchWord reading={it.reading} accent={it.accent} />
-              <Loc text={it.meaning} className="text-sm text-slate-600 dark:text-slate-300" />
+              <Loc text={it.meaning} className="text-sm text-soft" />
               <SpeakButton text={stripFurigana(it.word)} />
             </li>
           ))}
@@ -276,14 +276,14 @@ function TableBlock({ block, level, label }: { block: Extract<TopicBlock, { type
     <div className="overflow-x-auto" tabIndex={0} role="region" aria-label={label}>
       <table className={`w-full border-collapse text-left text-sm ${block.head.length >= 4 ? 'min-w-[34rem]' : block.head.length === 3 ? 'min-w-[26rem]' : ''}`}>
         {block.caption && (
-          <caption className="mb-1 text-left text-sm font-semibold text-slate-600 dark:text-slate-300">
+          <caption className="mb-1 text-left text-sm font-semibold text-soft">
             <Name text={block.caption} />
           </caption>
         )}
         <thead>
           <tr>
             {block.head.map((h, i) => (
-              <th key={i} className={`${cellClass} bg-slate-100 font-semibold dark:bg-slate-800`}>
+              <th key={i} className={`${cellClass} bg-shade font-semibold`}>
                 <Name text={h} />
               </th>
             ))}
@@ -311,7 +311,7 @@ function TableBlock({ block, level, label }: { block: Extract<TopicBlock, { type
           type="button"
           aria-expanded={all}
           onClick={() => setAll(!all)}
-          className="mt-1 inline-flex min-h-11 items-center px-1 text-sm font-semibold text-indigo-700 dark:text-indigo-300"
+          className="mt-1 inline-flex min-h-11 items-center px-1 text-sm font-semibold text-act"
           data-testid="table-all"
         >
           {all ? t('common.showLess') : t('common.showAll', { n: block.rows.length })}
@@ -327,7 +327,7 @@ export function More({ children, count }: { children: ReactNode; count?: number 
   const t = useT()
   return (
     <details className="group mt-3" data-testid="more">
-      <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-1 rounded-lg px-1 font-semibold text-indigo-700 marker:hidden dark:text-indigo-300 [&::-webkit-details-marker]:hidden">
+      <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-1 rounded-sm px-1 font-semibold text-act marker:hidden [&::-webkit-details-marker]:hidden">
         <ChevronRight className="h-4 w-4 transition-transform group-open:rotate-90" />
         {count ? t('common.moreCount', { n: count }) : t('common.more')}
       </summary>
@@ -394,19 +394,19 @@ export function KanjiRow({ kanji }: { kanji: Kanji }) {
   return (
     <Link
       to={`/kanji/${kanji.id}`}
-      className="flex items-center gap-3 rounded-2xl surface p-3.5 hover:border-indigo-300 dark:hover:border-indigo-700"
+      className="flex items-center gap-3 rounded-sm surface p-3.5 hover:border-act"
       data-testid={`kanji-row-${kanji.id}`}
     >
-      <span lang="ja" className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-indigo-50 text-4xl font-semibold dark:bg-indigo-950">
+      <span lang="ja" className="flex h-14 w-14 shrink-0 items-center justify-center rounded-sm bg-wash text-4xl font-semibold">
         {kanji.char}
       </span>
       <div className="min-w-0 flex-1">
         <Loc text={kanjiMeaning(kanji)} block className="font-semibold" />
-        <div lang="ja" className="truncate text-sm text-slate-600 dark:text-slate-400">
+        <div lang="ja" className="truncate text-sm text-soft">
           {readings}
         </div>
       </div>
-      <ChevronRight className="shrink-0 text-slate-400" />
+      <ChevronRight className="shrink-0 text-soft" />
     </Link>
   )
 }
@@ -415,12 +415,12 @@ export function QuizRow({ quiz, to, title }: { quiz: TopicQuiz; to: string; titl
   return (
     <Link
       to={to}
-      className="block rounded-2xl surface p-3.5 hover:border-indigo-300 dark:hover:border-indigo-700"
+      className="block rounded-sm surface p-3.5 hover:border-act"
     >
-      <div className="text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">{title}</div>
+      <div className="text-xs font-semibold text-soft">{title}</div>
       {quiz.ask && <Loc text={quiz.ask} block className="mt-1 font-medium" />}
       {quiz.ja && <Ja text={quiz.ja} block className="mt-1 text-lg leading-loose" />}
-      <Loc text={quiz.explain} block className="mt-1 text-sm text-slate-600 dark:text-slate-300" />
+      <Loc text={quiz.explain} block className="mt-1 text-sm text-soft" />
     </Link>
   )
 }

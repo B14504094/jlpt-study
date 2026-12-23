@@ -3,8 +3,8 @@ import { answerHandsOn } from './handsOn.ts'
 import en from '../src/i18n/en.json' with { type: 'json' }
 
 // Leaving a test or a practice session that is under way asks first (a data router with useBlocker).
-// Sessions and tests run in focus mode: no navigation bars, so the ways out are the page's Back link,
-// Quit and the browser's Back button. A plain 375 px window.
+// Sessions and tests run in focus mode: no navigation bars, so the ways out are Quit
+// and the browser's Back button. A plain 375 px window.
 test.use({ isMobile: false, viewport: { width: 375, height: 812 } })
 
 async function englishUi(page: Page) {
@@ -12,8 +12,6 @@ async function englishUi(page: Page) {
     if (!localStorage.getItem('jlpt.settings.v1')) localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang: 'en' }, version: 1 }))
   })
 }
-
-const backLink = (page: Page) => page.getByRole('link', { name: en['common.back'] })
 
 /** Focus mode: neither navigation bar is shown while a session or a test runs. */
 async function noNavigation(page: Page) {
@@ -67,7 +65,7 @@ test('a practice session asks before leaving once something is answered, and Qui
     asked = true
     void d.dismiss()
   })
-  await backLink(page).click()
+  await page.getByRole('link', { name: en['practice.quit'] }).click()
   await expect(page).not.toHaveURL(/#\/practice\//)
   await expect(page.getByRole('navigation', { name: en['nav.main'] }).first()).toBeVisible()
   expect(asked).toBe(false)
@@ -77,14 +75,10 @@ test('a practice session asks before leaving once something is answered, and Qui
   await expect(page.getByTestId('question')).toBeVisible()
   await answerOne(page)
 
-  // Stay: the session is still there.
-  expect(await leave(page, () => backLink(page).click(), false)).toBe(en['practice.leaveConfirm'])
+  // The browser's Back button asks. Stay: the session is still there.
+  expect(await leave(page, () => page.goBack().then(() => undefined), false)).toBe(en['practice.leaveConfirm'])
   await expect(page).toHaveURL(/#\/practice\/N5\/vocab\/1/)
   await expect(page.getByTestId('question')).toBeVisible()
-
-  // The browser's Back button asks too.
-  await leave(page, () => page.goBack().then(() => undefined), false)
-  await expect(page).toHaveURL(/#\/practice\/N5\/vocab\/1/)
 
   // Quit is a deliberate exit: no question.
   page.on('dialog', (d) => {
@@ -127,6 +121,7 @@ test('a mock exam asks before leaving, in a section and between sections', async
   await expect(page).toHaveURL(/#\/mock\/N5/)
 
   // Finish the first section (blank answers are confirmed), then try to leave from the pause screen.
+  await page.getByTestId('test-list').click()
   await page.getByRole('group', { name: en['checkpoint.sections'] }).getByRole('button').last().click()
   page.once('dialog', (d) => void d.accept())
   await page.getByTestId('finish').click()

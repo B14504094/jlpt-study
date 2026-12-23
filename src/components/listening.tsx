@@ -81,7 +81,7 @@ export function ListeningPlayer({
   }, [clip.id, hasVoice]) // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
-    <div className="mb-4 rounded-2xl surface p-4" data-testid="player">
+    <div className="mb-4 rounded-sm surface p-4" data-testid="player">
       <div className="flex flex-wrap items-center gap-3">
         <Button
           onClick={() => {
@@ -104,18 +104,18 @@ export function ListeningPlayer({
         />
       </div>
       {!hasVoice && (
-        <p className="mt-2 text-sm text-amber-700 dark:text-amber-300">
+        <p className="mt-2 text-sm text-ink">
           <LangText lang={lang}>{t('listen.noVoice')}</LangText>
         </p>
       )}
-      <p className="mt-2 text-xs text-slate-600 dark:text-slate-400">
-        <LangText lang={lang}>{t('listen.ttsNote')}</LangText>
+      <p className="mt-2 text-xs text-soft">
+        <LangText lang={lang}>{t('listen.device')}</LangText>
       </p>
       {transcript && (
         <div className="mt-3">
           <button
             type="button"
-            className="inline-flex min-h-11 items-center text-sm font-semibold text-indigo-600 dark:text-indigo-400"
+            className="inline-flex min-h-11 items-center text-sm font-semibold text-act"
             onClick={() => setShow(!show)}
             aria-expanded={show}
             data-testid="transcript-toggle"
@@ -125,8 +125,8 @@ export function ListeningPlayer({
           {show && (
             <ol className="mt-2 grid gap-1.5" data-testid="transcript">
               {lines.map((l, i) => (
-                <li key={i} className={`-mx-2 flex flex-col rounded-lg px-2 py-1 sm:flex-row sm:gap-2 ${i === current ? 'bg-indigo-50 dark:bg-indigo-950' : ''}`}>
-                  <span className="shrink-0 text-xs sm:w-12 font-semibold text-slate-600 dark:text-slate-400">{t(`listen.speaker.${l.speaker}` as Key)}</span>
+                <li key={i} className={`-mx-2 flex flex-col rounded-sm px-2 py-1 sm:flex-row sm:gap-2 ${i === current ? 'bg-wash' : ''}`}>
+                  <span className="shrink-0 text-xs sm:w-12 font-semibold text-soft">{t(`listen.speaker.${l.speaker}` as Key)}</span>
                   <div className="min-w-0">
                     <Ja text={l.ja} className="leading-loose" />
                     <AheadNotes level={clip.id.slice(0, 2).toUpperCase() as Level} ja={l.ja} />

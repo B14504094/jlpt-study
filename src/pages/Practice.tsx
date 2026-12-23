@@ -139,14 +139,6 @@ function PracticeRun({
         }
         back={exitTo}
       />
-      {short && (
-        <p className="mb-4 rounded-lg bg-amber-50 p-3 text-sm text-amber-900 dark:bg-amber-950 dark:text-amber-200" data-testid="scope-short">
-          {t('practice.scope.short', { n: questions.length })}{' '}
-          <Link to="/settings" className="font-semibold underline">
-            {t('nav.settings')}
-          </Link>
-        </p>
-      )}
       <Session
         key={seed}
         questions={questions}
@@ -154,6 +146,16 @@ function PracticeRun({
         grammar={data.grammarById}
         mode="practice"
         exitTo={exitTo}
+        note={
+          short && (
+            <p className="measure mt-2 text-sm text-soft" data-testid="scope-short">
+              {t('practice.scope.short', { n: questions.length })}{' '}
+              <Link to="/settings" className="font-semibold text-act underline">
+                {t('nav.settings')}
+              </Link>
+            </p>
+          )
+        }
         onRestart={() => setSeed(randomSeed())}
         renderMissed={(id) => {
           const k = data.kanjiById.get(id)

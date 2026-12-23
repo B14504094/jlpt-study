@@ -62,7 +62,7 @@ export function ConjLessonPage() {
       <PageHeader title={<Name text={content.title} />} back={`/path/${p.level}`} />
       <Loaded state={state}>{(c) => <LessonBody level={p.level} lesson={p.lesson} taught={taughtBefore(c, p.level, p.lesson)} />}</Loaded>
       <p className="mt-6 text-sm">
-        <Link to="/conjugation" className="font-semibold text-indigo-700 underline-offset-2 hover:underline dark:text-indigo-300" data-testid="lesson-reference">
+        <Link to="/conjugation" className="font-semibold text-act underline-offset-2 hover:underline" data-testid="lesson-reference">
           {t('conjLesson.reference')}
         </Link>
       </p>
@@ -76,11 +76,11 @@ function Rule({ text }: { text: Localized }) {
 
 /** A table cell: one or more worked examples, or a dash when none of the words taught so far fits. */
 function Examples({ items }: { items: ReactNode[] }) {
-  return items.length ? <span className="flex flex-col gap-1">{items}</span> : <span className="text-slate-400">—</span>
+  return items.length ? <span className="flex flex-col gap-1">{items}</span> : <span className="text-soft">—</span>
 }
 
 function Th({ children }: { children: ReactNode }) {
-  return <th className="border-b border-slate-200 py-2 pr-3 text-left text-xs font-semibold uppercase tracking-wide text-slate-600 dark:border-slate-700 dark:text-slate-400">{children}</th>
+  return <th className="border-b border-line py-2 pr-3 text-left text-xs font-semibold text-soft">{children}</th>
 }
 
 function LessonBody({ level, lesson, taught }: { level: Level; lesson: ConjLessonId; taught: VocabItem[] }) {
@@ -96,7 +96,7 @@ function LessonBody({ level, lesson, taught }: { level: Level; lesson: ConjLesso
       <Card>
         <div className="mb-2 flex flex-wrap items-center gap-2">
           <LevelChip level={level} />
-          <span className="text-sm text-slate-600 dark:text-slate-400">{t('conjLesson.kind')}</span>
+          <span className="text-sm text-soft">{t('conjLesson.kind')}</span>
         </div>
         <p data-testid="lesson-rule">
           <Loc text={content.rule} className="text-base leading-relaxed" />
@@ -118,7 +118,7 @@ function LessonBody({ level, lesson, taught }: { level: Level; lesson: ConjLesso
             {examples.map(({ w, t: target, answer }) => (
               <li key={w.v.id} className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
                 <Arrow from={target.ending ? w.c : drillPrompt(w.c, target.form as ConjForm)} to={answer} className="text-lg" />
-                <span className="text-xs text-slate-600 dark:text-slate-400">
+                <span className="text-xs text-soft">
                   <GroupName group={w.c.group} />
                   {answer.exception && (
                     <>
@@ -135,11 +135,11 @@ function LessonBody({ level, lesson, taught }: { level: Level; lesson: ConjLesso
 
       <Card>
         <h2 className="font-semibold">{t('conjLesson.drill')}</h2>
-        <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
+        <p className="mt-1 text-sm text-soft">
           {enough ? t('conjLesson.drillAbout', { n: pool.length, pass: Math.round(PASS_SHARE * 100) }) : t('conjLesson.tooFew')}
         </p>
         {record && (
-          <p className="mt-2 text-sm font-semibold text-emerald-700 dark:text-emerald-400" data-testid="lesson-passed">
+          <p className="mt-2 text-sm font-semibold text-act" data-testid="lesson-passed">
             {t('conjLesson.passed', { score: record.score ?? 100 })}
           </p>
         )}
@@ -171,11 +171,11 @@ function GroupsTable({ pool }: { pool: LessonWord[] }) {
           const words = pool.filter((w) => w.c.group === g)
           const shown = [...words.filter((w) => g === 1 && looksIchidan(w.c.reading)), ...words].filter((w, i, all) => all.indexOf(w) === i).slice(0, 4)
           return (
-            <tr key={g} className="border-b border-slate-100 align-top last:border-b-0 dark:border-slate-800" data-group={g}>
+            <tr key={g} className="border-b border-line align-top last:border-b-0" data-group={g}>
               <th scope="row" className="whitespace-nowrap py-2 pr-3 text-left font-semibold">
                 <span className="flex flex-col">
                   <GroupName group={g} />
-                  <Ja text={ref.groups[g - 1].ja} className="text-xs font-normal text-slate-600 dark:text-slate-400" />
+                  <Ja text={ref.groups[g - 1].ja} className="text-xs font-normal text-soft" />
                 </span>
               </th>
               <td className="py-2 pr-3">
@@ -187,7 +187,7 @@ function GroupsTable({ pool }: { pool: LessonWord[] }) {
                     <span key={w.v.id} className="inline-flex items-baseline gap-1.5 whitespace-nowrap">
                       <Furi w={w.c} />
                       {g === 1 && looksIchidan(w.c.reading) && (
-                        <span className="rounded bg-amber-100 px-1 text-[0.7rem] text-amber-900 dark:bg-amber-950 dark:text-amber-200" data-testid="lookalike">
+                        <span className="rounded bg-wash px-1 text-[0.7rem] text-ink" data-testid="lookalike">
                           {t('conjLesson.lookalike')}
                         </span>
                       )}
@@ -227,7 +227,7 @@ function VerbTable({ lesson, pool }: { lesson: ConjLessonId; pool: LessonWord[] 
         {([1, 2, 3] as const).map((g) => {
           const w = pool.find((x) => x.c.group === g && targets.every((tg) => targetAnswer(x.c, tg)))
           return (
-            <tr key={g} className="border-b border-slate-100 align-top last:border-b-0 dark:border-slate-800" data-group={g}>
+            <tr key={g} className="border-b border-line align-top last:border-b-0" data-group={g}>
               <th scope="row" className="py-2 pr-3 text-left font-semibold">
                 <GroupName group={g} />
               </th>
@@ -275,7 +275,7 @@ function AdjTable({ pool }: { pool: LessonWord[] }) {
         {types.map((type) => {
           const w = pool.find((x) => x.c.group === type && !targetAnswer(x.c, targets[0])?.exception)
           return (
-            <tr key={type} className="border-b border-slate-100 align-top last:border-b-0 dark:border-slate-800" data-group={type}>
+            <tr key={type} className="border-b border-line align-top last:border-b-0" data-group={type}>
               <th scope="row" className="py-2 pr-3 text-left font-semibold">
                 <GroupName group={type} />
               </th>
@@ -297,7 +297,7 @@ function AdjTable({ pool }: { pool: LessonWord[] }) {
           )
         })}
       </tbody>
-      <caption className="caption-bottom pt-2 text-left text-sm text-slate-600 dark:text-slate-400">
+      <caption className="caption-bottom pt-2 text-left text-sm text-soft">
         <Loc text={ref.adjectives.types.i.about} />
       </caption>
     </table>
@@ -328,7 +328,7 @@ function SoundTable({ lesson, pool }: { lesson: 'te' | 'ta'; pool: LessonWord[] 
           {ref.teTa.rows.map((row) => {
             const words = pool.filter((w) => w.c.group === 1 && row.endings.includes(w.c.reading.slice(-1)) && !targetAnswer(w.c, { form })?.exception)
             return (
-              <tr key={row.endings.join()} className="border-b border-slate-100 align-top last:border-b-0 dark:border-slate-800">
+              <tr key={row.endings.join()} className="border-b border-line align-top last:border-b-0">
                 <td className="py-2 pr-3">
                   <Ja text={row.endings.join('・')} />
                 </td>

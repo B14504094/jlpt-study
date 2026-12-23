@@ -130,7 +130,8 @@ test.describe('phone', () => {
     await expect(page.getByTestId('side-path')).toHaveCount(0)
     await page.goto('./#/practice/N5/vocab/1')
     await expect(page.getByTestId('question')).toBeVisible()
-    await expect(page.getByTestId('session-side')).toHaveCount(0)
+    // The keys are for a keyboard: a phone does not list them.
+    await expect(page.getByTestId('session-keys')).toBeHidden()
   })
 })
 
@@ -152,11 +153,11 @@ test.describe('computer', () => {
     expect(prose!.width).toBeLessThan(700)
   })
 
-  test('practice: the question centred, four answers in a 2 × 2 grid, progress and keys in a side panel', async ({ page }) => {
+  test('practice: one question alone on the page, its answers side by side, the keys under it', async ({ page }) => {
     await start(page, { lang: 'en' })
     await page.goto('./#/practice/N5/grammar/1')
     await expect(page.getByTestId('question')).toBeVisible()
-    await expect(page.getByTestId('session-side')).toContainText(en['practice.keysChoose'])
+    await expect(page.getByTestId('session-keys')).toContainText(en['practice.keysChoose'])
     await expect(page.getByRole('navigation', { name: en['nav.main'] })).toHaveCount(0)
     const q = page.getByTestId('question')
     if ((await q.getAttribute('data-kind')) === 'mc' && (await page.getByTestId('option-3').count())) {
@@ -166,11 +167,12 @@ test.describe('computer', () => {
     }
   })
 
-  test('a checkpoint test keeps its clock and question list in a side panel', async ({ page }) => {
+  test('a checkpoint test keeps its question list one press away', async ({ page }) => {
     await start(page, { lang: 'en' })
     await page.goto('./#/checkpoint/N5')
     await page.getByTestId('checkpoint-start').click()
-    await expect(page.getByTestId('test-side')).toBeVisible()
-    await expect(page.getByTestId('test-side').getByRole('group', { name: en['checkpoint.sections'] })).toBeVisible()
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+    await page.getByTestId('test-list').click()
+    await expect(page.getByRole('dialog').getByRole('group', { name: en['checkpoint.sections'] })).toBeVisible()
   })
 })

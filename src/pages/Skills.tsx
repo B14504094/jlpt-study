@@ -17,9 +17,10 @@ import { useProgress } from '../store/progress.ts'
 import { CheckIcon, ChevronRight } from '../components/icons.tsx'
 import { Ja } from '../components/Ja.tsx'
 import { LangText, Loc, Name } from '../components/Loc.tsx'
+import { Reason, Verdict } from '../components/Feedback.tsx'
 import { McView } from '../components/questions.tsx'
 import { PassageBlock } from '../components/reading.tsx'
-import { Button, Card, PageHeader, btn } from '../components/ui.tsx'
+import { Button, EmptyState, PageHeader, btn } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
 
 interface Entry {
@@ -52,11 +53,11 @@ function EntryList({ entries }: { entries: Entry[] }) {
             key={e.id}
             to={e.to}
             data-testid={`entry-${e.id}`}
-            className="flex items-center gap-3 rounded-2xl surface p-3.5 hover:border-indigo-300 dark:hover:border-indigo-700"
+            className="flex items-center gap-3 rounded-sm surface p-3.5 hover:border-act"
           >
             <span
-              className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-sm font-bold ${
-                passed ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300' : 'bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300'
+              className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-sm text-sm font-bold ${
+                passed ? 'bg-wash text-act' : 'bg-wash text-act'
               }`}
             >
               {passed ? (
@@ -69,8 +70,8 @@ function EntryList({ entries }: { entries: Entry[] }) {
               )}
             </span>
             <Name text={e.title} className="min-w-0 flex-1 font-semibold" />
-            {d?.score !== undefined && <span className="text-xs tabular-nums text-slate-600 dark:text-slate-400">{t('skills.score', { n: d.score })}</span>}
-            <ChevronRight className="shrink-0 text-slate-400" />
+            {d?.score !== undefined && <span className="text-xs tabular-nums text-soft">{t('skills.score', { n: d.score })}</span>}
+            <ChevronRight className="shrink-0 text-soft" />
           </Link>
         )
       })}
@@ -97,14 +98,14 @@ export function SkillFormats({ data, skill }: { data: SkillLists; skill: 'readin
               key={f}
               to={`/level/${data.level}/${skill}/${f}`}
               data-testid={`${skill}-${f}`}
-              className="flex items-center gap-3 rounded-2xl surface p-3.5 hover:border-indigo-300 dark:hover:border-indigo-700"
+              className="flex items-center gap-3 rounded-sm surface p-3.5 hover:border-act"
             >
               <div className="min-w-0 flex-1">
                 <div className="font-semibold">{t(`${skill}.format.${f}` as Key)}</div>
-                <div className="text-sm text-slate-600 dark:text-slate-400">{t(`${skill}.format.${f}.about` as Key)}</div>
+                <div className="text-sm text-soft">{t(`${skill}.format.${f}.about` as Key)}</div>
               </div>
-              <span className="shrink-0 text-xs tabular-nums text-slate-600 dark:text-slate-400">{t('level.lessonProgress', { n, m: entries.length })}</span>
-              <ChevronRight className="shrink-0 text-slate-400" />
+              <span className="shrink-0 text-xs tabular-nums text-soft">{t('level.lessonProgress', { n, m: entries.length })}</span>
+              <ChevronRight className="shrink-0 text-soft" />
             </Link>
           )
         })}
@@ -123,17 +124,15 @@ export function SkillListPage({ skill }: { skill: 'reading' | 'listening' }) {
   return (
     <div>
       <PageHeader title={`${t(`${skill}.format.${format}` as Key)} · ${level}`} back={`/level/${level}?tab=${skill}`} />
-      <p className="-mt-1 mb-4 text-sm text-slate-600 dark:text-slate-300">{t(`${skill}.format.${format}.about` as Key)}</p>
-      {skill === 'listening' && <p className="mb-4 text-sm text-slate-600 dark:text-slate-400">{t('listen.ttsNote')}</p>}
+      <p className="-mt-1 mb-4 text-sm text-soft">{t(`${skill}.format.${format}.about` as Key)}</p>
+      {skill === 'listening' && <p className="mb-4 text-sm text-soft">{t('listen.ttsNote')}</p>}
       <Loaded state={state}>
         {(data) => {
           const entries = skill === 'reading' ? readingEntries(data, format as ManifestReading) : listeningEntries(data, format as ListeningFormat)
           return entries.length ? (
             <EntryList entries={entries} />
           ) : (
-            <Card className="text-center">
-              <p className="py-6 text-slate-600 dark:text-slate-300">{t('common.comingSoon')}</p>
-            </Card>
+            <EmptyState>{t('common.comingSoon')}</EmptyState>
           )
         }}
       </Loaded>
@@ -183,9 +182,9 @@ function ReadingRun({ data, id }: { data: SkillData; id: string }) {
       <PageHeader title={t(`reading.format.${format}` as Key)} back={back} />
       <PassageBlock passage={view} translation={checked} />
       {passage && (
-        <details className="mb-4 rounded-2xl surface text-sm">
-          <summary className="cursor-pointer px-4 py-3 font-semibold">{t('reading.glossary', { n: passage.glossary.length })}</summary>
-          <dl className="grid grid-cols-[minmax(5.5rem,8rem)_1fr] items-baseline gap-x-3 gap-y-1.5 px-4 pb-3">
+        <details className="more mb-4">
+          <summary>{t('reading.glossary', { n: passage.glossary.length })}</summary>
+          <dl className="grid grid-cols-[minmax(5.5rem,8rem)_1fr] items-baseline gap-x-3 gap-y-1.5 pb-3">
             {passage.glossary.map((g, i) => (
               <div key={i} className="contents">
                 <dt>
@@ -201,19 +200,20 @@ function ReadingRun({ data, id }: { data: SkillData; id: string }) {
       )}
       <div className="grid gap-5">
         {questions.map((q, i) => (
-          <Card key={q.qid}>
-            <p className="mb-1 text-sm font-semibold text-slate-600 dark:text-slate-400">{t('checkpoint.q', { a: i + 1, b: questions.length })}</p>
+          <section key={q.qid} className="border-t border-line pt-5">
+            <p className="mb-1 text-sm font-semibold text-soft">{t('checkpoint.q', { a: i + 1, b: questions.length })}</p>
             <McView
               q={{ ...q, passage: undefined }}
               numberKeys={false}
+              compact
               selected={answers[i]}
               revealed={checked}
               locked={checked}
               onSelect={(n) => setAnswers((a) => a.map((x, k) => (k === i ? n : x)))}
             />
-            {checked && q.explain && <Loc text={q.explain} block className="mt-3 text-sm leading-relaxed" />}
+            {checked && q.explain && <Reason text={q.explain} />}
             <ReportButton question={reportable(q)} chosen={chosenText(q, answers[i])} />
-          </Card>
+          </section>
         ))}
       </div>
       {/* Always mounted so screen readers announce the score when it appears. */}
@@ -222,7 +222,7 @@ function ReadingRun({ data, id }: { data: SkillData; id: string }) {
       </p>
       {!checked ? (
         <Button
-          className="mt-5 w-full"
+          className="mt-5 w-full sm:w-auto sm:min-w-52"
           disabled={answers.some((a) => a === null)}
           data-testid="reading-check"
           onClick={() => {
@@ -234,11 +234,11 @@ function ReadingRun({ data, id }: { data: SkillData; id: string }) {
           {t('skills.check')}
         </Button>
       ) : (
-        <Card className="mt-5 text-center" >
-          <p className="text-lg font-semibold" data-testid="reading-score">
+        <div className="mt-8 border-t border-line pt-6">
+          <p className="text-title font-bold" data-testid="reading-score">
             {t('practice.summary.score', { correct, total: questions.length })}
           </p>
-          <div className="mt-3 grid gap-2 sm:grid-cols-2">
+          <div className="actions">
             {next ? (
               <Link to={next.to} className={btn('primary')} data-testid="reading-next">
                 {t('common.next')}
@@ -260,7 +260,7 @@ function ReadingRun({ data, id }: { data: SkillData; id: string }) {
               {t('practice.summary.again')}
             </Button>
           </div>
-        </Card>
+        </div>
       )}
     </div>
   )
@@ -308,14 +308,12 @@ function ListeningRun({ data, id }: { data: SkillData; id: string }) {
         {revealed ? t(selected === q.answer ? 'practice.correct' : 'practice.wrong') : ''}
       </p>
       {revealed && (
-        <div className={`mt-5 rounded-2xl p-4 ${selected === q.answer ? 'bg-emerald-50 dark:bg-emerald-950' : 'bg-rose-50 dark:bg-rose-950'}`} data-testid="feedback">
-          <p className="text-lg font-bold">{t(selected === q.answer ? 'practice.correct' : 'practice.wrong')}</p>
-          <Loc text={item.explain} block className="mt-2 text-sm leading-relaxed" />
-          <details className="mt-3 text-sm">
-            <summary className="cursor-pointer font-semibold">{t('listen.translation')}</summary>
-            <Loc text={item.translation} block className="mt-2 whitespace-pre-line leading-relaxed" />
-          </details>
-          <div className="mt-4 grid gap-2 sm:grid-cols-2">
+        <div className="feedback mt-5" data-testid="feedback">
+          <Verdict correct={selected === q.answer} />
+          <Reason text={item.explain}>
+            <Loc text={item.translation} block className="measure whitespace-pre-line text-soft" />
+          </Reason>
+          <div className="actions">
             {next ? (
               <Link to={next.to} className={btn('primary')} data-testid="listening-next">
                 {t('common.next')}
@@ -332,7 +330,7 @@ function ListeningRun({ data, id }: { data: SkillData; id: string }) {
         </div>
       )}
       <ReportButton question={reportable(q)} chosen={chosenText(q, selected)} />
-      {!revealed && <p className="mt-4 rounded-xl bg-slate-100 px-3 py-2 text-xs text-slate-600 dark:bg-slate-800 dark:text-slate-300"><LangText lang={lang}>{t('listen.hint')}</LangText></p>}
+      {!revealed && <p className="mt-2 text-xs text-soft"><LangText lang={lang}>{t('listen.hint')}</LangText></p>}
     </div>
   )
 }

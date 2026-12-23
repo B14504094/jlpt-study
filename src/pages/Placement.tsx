@@ -10,7 +10,7 @@ import type { ChoiceQuestion } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
 import { Test, type Answers } from '../components/Test.tsx'
-import { Button, Card, PageHeader, ProgressBar } from '../components/ui.tsx'
+import { Button, EmptyState, PageHeader, ProgressBar } from '../components/ui.tsx'
 import { AnswerReview } from './Checkpoint.tsx'
 import { Loaded, useStart } from './common.tsx'
 
@@ -45,9 +45,7 @@ function PlacementBody({ all }: { all: AllData }) {
 
   if (availableLevels.length === 0) {
     return (
-      <Card className="text-center">
-        <p className="py-6 text-slate-600 dark:text-slate-300">{t('placement.unavailable')}</p>
-      </Card>
+      <EmptyState>{t('placement.unavailable')}</EmptyState>
     )
   }
 
@@ -61,17 +59,16 @@ function PlacementBody({ all }: { all: AllData }) {
     const open = LEVELS.slice(0, LEVELS.indexOf(after ?? from) + 1)
     return (
       <div data-testid="placement-result">
-        <Card>
-          <h2 className="text-xl font-bold">{t('placement.result.title')}</h2>
-          <p className="mt-2 text-lg font-semibold text-indigo-600 dark:text-indigo-400">
+        <section>
+          <h2 className="text-title font-bold">
             {result.clearedAll ? t('placement.result.cleared', { level: from }) : t('placement.result.recommend', { level: from })}
-          </p>
-          <div className="mt-4 grid gap-3">
+          </h2>
+          <div className="mt-6 grid gap-3">
             {result.levels.map((l) => (
               <div key={l.level}>
                 <div className="mb-1 flex justify-between text-sm">
                   <span className="font-semibold">{l.level}</span>
-                  <span className="tabular-nums text-slate-600 dark:text-slate-400">
+                  <span className="tabular-nums text-soft">
                     {t('placement.result.row', { correct: l.correct, total: l.total })}
                   </span>
                 </div>
@@ -79,7 +76,7 @@ function PlacementBody({ all }: { all: AllData }) {
               </div>
             ))}
           </div>
-          <div className="mt-5 grid gap-2 sm:grid-cols-2">
+          <div className="actions">
             <Button
               data-testid="placement-apply"
               onClick={() => {
@@ -93,7 +90,7 @@ function PlacementBody({ all }: { all: AllData }) {
               {t('checkpoint.result.retake')}
             </Button>
           </div>
-        </Card>
+        </section>
         <AnswerReview questions={run.questions} answers={done.answers} />
       </div>
     )
@@ -114,19 +111,21 @@ function PlacementBody({ all }: { all: AllData }) {
   }
 
   return (
-    <Card>
-      <p className="leading-relaxed">{t('placement.intro')}</p>
+    <div className="measure">
+      <p>{t('placement.intro')}</p>
       {availableLevels.length < LEVELS.length && (
-        <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{t('placement.coverage', { levels: availableLevels.join(', ') })}</p>
+        <p className="mt-2 text-sm text-soft">{t('placement.coverage', { levels: availableLevels.join(', ') })}</p>
       )}
-      <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">
+      <p className="mt-2 text-sm text-soft">
         {t('placement.count', { n: availableLevels.length * PLACEMENT_PER_LEVEL })}
       </p>
-      <Button className="mt-4 w-full" onClick={start} disabled={busy} data-testid="placement-start">
-        {t('placement.start')}
-      </Button>
+      <div className="actions">
+        <Button onClick={start} disabled={busy} data-testid="placement-start">
+          {t('placement.start')}
+        </Button>
+      </div>
       {error}
-    </Card>
+    </div>
   )
 
 }

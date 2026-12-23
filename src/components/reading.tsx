@@ -7,7 +7,7 @@ import { Loc, Name } from './Loc.tsx'
 /** A notice, timetable or price list for information retrieval. */
 export function NoticeBlock({ notice }: { notice: NonNullable<PassageView['notice']> }) {
   return (
-    <div className="rounded-xl border-2 border-slate-300 p-2 sm:p-3 dark:border-slate-600" data-testid="notice">
+    <div className="rounded-sm border-2 border-edge p-2 sm:p-3" data-testid="notice">
       <Ja text={notice.title} block className="mb-2 text-center text-lg font-bold leading-loose" />
       {notice.lines.map((l, i) => (
         <Ja key={i} text={l} block className="leading-loose" />
@@ -18,7 +18,7 @@ export function NoticeBlock({ notice }: { notice: NonNullable<PassageView['notic
             <thead>
               <tr>
                 {notice.table.head.map((h, i) => (
-                  <th key={i} className="whitespace-nowrap border border-slate-300 bg-slate-100 px-2 py-1 font-semibold dark:border-slate-600 dark:bg-slate-800">
+                  <th key={i} className="whitespace-nowrap border border-edge bg-shade px-2 py-1 font-semibold">
                     <Ja text={h} />
                   </th>
                 ))}
@@ -28,7 +28,7 @@ export function NoticeBlock({ notice }: { notice: NonNullable<PassageView['notic
               {notice.table.rows.map((row, i) => (
                 <tr key={i}>
                   {row.map((c, j) => (
-                    <td key={j} className="whitespace-nowrap border border-slate-300 px-2 py-1 align-top dark:border-slate-600">
+                    <td key={j} className="whitespace-nowrap border border-edge px-2 py-1 align-top">
                       <Ja text={c} />
                     </td>
                   ))}
@@ -47,8 +47,8 @@ export function PassageBlock({ passage, translation = false }: { passage: Passag
   const t = useT()
   const [open, setOpen] = useState(false)
   return (
-    <div className="mb-4 rounded-2xl surface p-4" data-testid="passage">
-      <Name text={passage.title} block className="mb-2 text-sm font-semibold text-slate-600 dark:text-slate-400" />
+    <div className="mb-4 rounded-sm surface p-4" data-testid="passage">
+      <Name text={passage.title} block className="mb-2 text-sm font-semibold text-soft" />
       {passage.textB && <p className="mb-1 text-sm font-bold">A</p>}
       {passage.paragraphs.map((p, i) => (
         <Ja key={i} text={p} block className="mb-2 text-lg leading-loose last:mb-0" />
@@ -67,8 +67,8 @@ export function PassageBlock({ passage, translation = false }: { passage: Passag
         </div>
       )}
       {translation && (
-        <div className="mt-3 text-sm text-slate-600 dark:text-slate-300">
-          <button type="button" className="inline-flex min-h-11 items-center font-semibold text-indigo-600 dark:text-indigo-400" onClick={() => setOpen(!open)} aria-expanded={open}>
+        <div className="mt-3 text-sm text-soft">
+          <button type="button" className="inline-flex min-h-11 items-center font-semibold text-act" onClick={() => setOpen(!open)} aria-expanded={open}>
             {t(open ? 'q.hideTranslation' : 'q.showTranslation')}
           </button>
           {open && <Loc text={passage.translation} block className="mt-2 whitespace-pre-line leading-relaxed" />}

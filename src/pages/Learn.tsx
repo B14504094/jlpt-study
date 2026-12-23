@@ -17,14 +17,14 @@ function Row({ to, title, sub, right, testid }: { to: string; title: ReactNode; 
     <Link
       to={to}
       data-testid={testid}
-      className="flex items-center gap-3 rounded-2xl surface p-3.5 hover:border-indigo-300 dark:hover:border-indigo-700"
+      className="flex items-center gap-3 rounded-sm surface p-3.5 hover:border-act"
     >
       <div className="min-w-0 flex-1">
         <div className="font-semibold">{title}</div>
-        {sub && <div className="line-clamp-1 text-sm text-slate-600 dark:text-slate-400">{sub}</div>}
+        {sub && <div className="line-clamp-1 text-sm text-soft">{sub}</div>}
       </div>
       {right}
-      <ChevronRight className="shrink-0 text-slate-400" />
+      <ChevronRight className="shrink-0 text-soft" />
     </Link>
   )
 }
@@ -32,7 +32,7 @@ function Row({ to, title, sub, right, testid }: { to: string; title: ReactNode; 
 function DoneMark() {
   const t = useT()
   return (
-    <span className="shrink-0 text-emerald-700 dark:text-emerald-400">
+    <span className="shrink-0 text-act">
       <CheckIcon />
       <span className="sr-only">{t('common.done')}</span>
     </span>
@@ -61,7 +61,7 @@ export function LearnPage() {
             testid={`topic-link-${x.id}`}
             title={
               <>
-                <Term title={x.title} ja={x.ja} className="ml-1 text-sm font-normal text-slate-600 dark:text-slate-400" />
+                <Term title={x.title} ja={x.ja} className="ml-1 text-sm font-normal text-soft" />
               </>
             }
             sub={
@@ -84,7 +84,7 @@ export function LearnPage() {
   return (
     <div>
       <PageHeader title={t('learn.title')} />
-      <p className="-mt-2 mb-3 text-sm text-slate-600 dark:text-slate-300">{t('learn.intro')}</p>
+      <p className="-mt-2 mb-3 text-sm text-soft">{t('learn.intro')}</p>
 
       <SectionTitle>{t('learn.path')}</SectionTitle>
       <div className="grid grid-cols-1 gap-2.5 lg:grid-cols-2 xl:grid-cols-3">
@@ -100,7 +100,7 @@ export function LearnPage() {
 
       <SectionTitle>{t('list.section')}</SectionTitle>
       <Card>
-        <p className="mb-3 text-sm text-slate-600 dark:text-slate-300">{t('list.about')}</p>
+        <p className="mb-3 text-sm text-soft">{t('list.about')}</p>
         <ListLinks testid="list-link" />
       </Card>
 
@@ -111,7 +111,7 @@ export function LearnPage() {
           testid="kana-link"
           title={
             <>
-              {t('kana.title')} <Ja text="ひらがな・カタカナ" className="ml-1 text-sm font-normal text-slate-600 dark:text-slate-400" />
+              {t('kana.title')} <Ja text="ひらがな・カタカナ" className="ml-1 text-sm font-normal text-soft" />
             </>
           }
           sub={t('learn.kanaAbout')}
@@ -122,7 +122,7 @@ export function LearnPage() {
 
       <SectionTitle>{t('learn.conjugation')}</SectionTitle>
       <Card>
-        <p className="text-sm text-slate-600 dark:text-slate-300">
+        <p className="text-sm text-soft">
           <LangText lang={lang}>{t('conj.home.body')}</LangText>
         </p>
         <div className="mt-3 flex flex-wrap gap-2">

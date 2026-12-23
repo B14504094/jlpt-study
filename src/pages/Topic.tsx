@@ -58,12 +58,12 @@ function TopicBody({ file }: { file: TopicFile }) {
       <div className="flex flex-wrap items-center gap-2">
         <h2 className="font-semibold">{t('topic.drill', { level: page.level })}</h2>
         {done && (
-          <Chip className="bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300">
+          <Chip className="bg-wash text-act">
             <CheckIcon /> {done.score !== undefined ? t('topic.best', { n: done.score }) : t('topic.done')}
           </Chip>
         )}
       </div>
-      <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{t('topic.drillAbout', { n: quizCount, pct: Math.round(PASS_SHARE * 100) })}</p>
+      <p className="mt-1 text-sm text-soft">{t('topic.drillAbout', { n: quizCount, pct: Math.round(PASS_SHARE * 100) })}</p>
       <Link to={`/topic/${file.id}/drill/${page.level}`} className={btn('primary', 'mt-3 w-full')} data-testid="topic-drill">
         {t('common.start')}
       </Link>
@@ -76,7 +76,7 @@ function TopicBody({ file }: { file: TopicFile }) {
       <p className="-mt-2 mb-1">
         <Ja text={info.ja} className="text-lg" />
       </p>
-      <Loc text={info.summary} block className="measure mb-4 text-sm text-slate-600 dark:text-slate-300" />
+      <Loc text={info.summary} block className="measure mb-4 text-sm text-soft" />
       {levels.length > 1 && (
         <div className="mb-4">
           <Segmented<Level>
@@ -93,7 +93,7 @@ function TopicBody({ file }: { file: TopicFile }) {
           <ol className="grid gap-0.5 text-sm">
             {page.sections.map((s, i) => (
               <li key={s.id}>
-                <a href={`#${s.id}`} onClick={(e) => { e.preventDefault(); document.getElementById(s.id)?.scrollIntoView() }} className="block rounded-md px-1.5 py-1 hover:bg-slate-100 dark:hover:bg-slate-800">
+                <a href={`#${s.id}`} onClick={(e) => { e.preventDefault(); document.getElementById(s.id)?.scrollIntoView() }} className="block rounded-sm px-1.5 py-1 hover:bg-wash">
                   {i + 1}. <Name text={s.title} />
                 </a>
               </li>
@@ -108,7 +108,7 @@ function TopicBody({ file }: { file: TopicFile }) {
               .filter((x) => x.group === info.group && x.id !== file.id)
               .map((x) => (
                 <li key={x.id}>
-                  <Link to={`/topic/${x.id}`} className="block rounded-md px-1.5 py-1 hover:bg-slate-100 dark:hover:bg-slate-800">
+                  <Link to={`/topic/${x.id}`} className="block rounded-sm px-1.5 py-1 hover:bg-wash">
                     <Name text={x.title} />
                   </Link>
                 </li>
@@ -116,12 +116,12 @@ function TopicBody({ file }: { file: TopicFile }) {
           </ul>
         </SideBox>
       </RailSlot>
-      <nav aria-label={t('topic.contents')} className="mb-4 rounded-2xl surface p-3 lg:hidden">
-        <p className="mb-1 text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">{t('topic.contents')}</p>
+      <nav aria-label={t('topic.contents')} className="mb-4 rounded-sm surface p-3 lg:hidden">
+        <p className="mb-1 text-xs font-semibold text-soft">{t('topic.contents')}</p>
         <ol className="grid gap-0.5 text-sm sm:grid-cols-2">
           {page.sections.map((s, i) => (
             <li key={s.id}>
-              <a href={`#${s.id}`} onClick={(e) => { e.preventDefault(); document.getElementById(s.id)?.scrollIntoView() }} className="text-indigo-600 hover:underline dark:text-indigo-400">
+              <a href={`#${s.id}`} onClick={(e) => { e.preventDefault(); document.getElementById(s.id)?.scrollIntoView() }} className="text-act hover:underline">
                 {i + 1}. <Name text={s.title} />
               </a>
             </li>
@@ -190,7 +190,7 @@ function TopicDrill({ file, level }: { file: TopicFile; level: Level }) {
           return r ? <QuizRow quiz={r.quiz} to={`${back}#${r.section.id}`} title={<Name text={r.section.title} />} /> : null
         }}
       />
-      <p className="mt-4 text-center text-sm text-slate-600 dark:text-slate-400">{t('topic.drillPass', { pct: Math.round(PASS_SHARE * 100) })}</p>
+      <p className="mt-4 text-center text-sm text-soft">{t('topic.drillPass', { pct: Math.round(PASS_SHARE * 100) })}</p>
     </div>
   )
 }

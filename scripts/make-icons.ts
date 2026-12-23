@@ -9,7 +9,7 @@ import { join } from 'node:path'
 import { chromium } from '@playwright/test'
 import { ROOT } from './lib/paths.ts'
 
-const BG = '#4338ca'
+const BG = '#1d3f73'
 
 /** `inset` is the share of the canvas kept clear on each side (maskable icons need a safe zone). */
 function page(size: number, radius: number, inset: number): string {

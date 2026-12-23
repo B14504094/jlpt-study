@@ -1,0 +1,81 @@
+/*
+ * The design tokens (原稿用紙): colour, type, space, shape and motion, in one place.
+ *
+ * Colour: ink on paper. One accent for actions (藍黑墨水, `act`); green and red only for right and wrong. A pair
+ * `x` / `x-wash` is a text colour and the tint behind it. Dark mode changes the values, so pages need no `dark:` classes.
+ */
+@theme {
+  --color-paper: #fbfbf9; /* the page */
+  --color-sheet: #ffffff; /* squares, fields, options, dialogs */
+  --color-ink: #1d1b1a;
+  --color-soft: #5e5853; /* second text: translations, labels, readings */
+  --color-grid: #eadfd6; /* lines between squares */
+  --color-frame: #d6c3b5; /* around squares */
+  --color-line: #e2ddd8; /* between rows of a page */
+  --color-edge: #94806f; /* outline of a control */
+  --color-act: #1d3f73;
+  --color-act-strong: #142f59;
+  --color-on-act: #ffffff;
+  --color-wash: #e9eff8; /* chosen, current, the blank */
+  --color-good: #17734a;
+  --color-good-wash: #e4f3ea;
+  --color-bad: #b8261f;
+  --color-bad-wash: #fcebe9;
+  --color-shade: #f3f1ed; /* a quiet surface: table heads, tracks */
+
+  /*
+   * System fonts only: web fonts once made every page wait 11-21 s for its text on a phone. `ja` is for Japanese
+   * inside text, `kyo` for the large Japanese of a page: a textbook face (教科書体) where the device has one (Windows,
+   * Mac), else the device's own Japanese font. With lang="ja" Android picks the Japanese forms of Noto Sans CJK.
+   */
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang TC', 'Microsoft JhengHei',
+    'Noto Sans TC', sans-serif;
+  --font-ja: 'UD Digi Kyokasho NP', 'YuKyokasho Yoko', YuKyokasho, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI',
+    'Yu Gothic', Meiryo, 'Noto Sans JP', 'Noto Sans CJK JP', sans-serif;
+  --font-kyo: 'UD Digi Kyokasho N', YuKyokasho, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', Meiryo, 'Noto Sans JP',
+    'Noto Sans CJK JP', sans-serif;
+  --font-zh: 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', 'Noto Sans CJK TC', sans-serif;
+
+  /* Type: body 16, labels 14, Japanese in text at least 18 (index.css), examples 20-24, titles 24-32, questions 28-40. */
+  --text-xs: 0.875rem;
+  --text-xs--line-height: 1.5;
+  --text-sm: 1rem;
+  --text-sm--line-height: 1.65;
+  --text-base: 1rem;
+  --text-base--line-height: 1.7;
+  --text-ex: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --text-ex--line-height: 1.95;
+  --text-title: clamp(1.5rem, 1.3rem + 0.9vw, 2rem);
+  --text-title--line-height: 1.35;
+  --text-question: clamp(1.75rem, 1.25rem + 2vw, 2.5rem);
+  --text-question--line-height: 1.95;
+
+  /* Shape: paper has corners. 2 px on what is pressed, none on paper; round only for a switch and a badge. */
+  --radius-sm: 2px;
+
+  /* Phone below 768px (md), tablet 768-1023, desktop from 1024 (lg), wide from 1440. */
+  --breakpoint-wide: 90rem;
+
+  /* Motion: only for a result or a change, and off with reduced motion (index.css). */
+  --default-transition-duration: 120ms;
+}
+
+.dark {
+  --color-paper: #16181c;
+  --color-sheet: #1d2025;
+  --color-ink: #f1ede6;
+  --color-soft: #b5ada4;
+  --color-grid: #33302f;
+  --color-frame: #4d443d;
+  --color-line: #33363c;
+  --color-edge: #8c7d70;
+  --color-act: #a9c5f2;
+  --color-act-strong: #c6d9f8;
+  --color-on-act: #10203a;
+  --color-wash: #243149;
+  --color-good: #6fd3a0;
+  --color-good-wash: #18301f;
+  --color-bad: #ff9a90;
+  --color-bad-wash: #3a201e;
+  --color-shade: #24272d;
+}

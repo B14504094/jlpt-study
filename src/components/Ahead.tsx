@@ -41,7 +41,7 @@ export function AheadNotes({ level, ja, className = '' }: { level: Level | undef
   const notes = (typeof ja === 'string' ? [ja] : ja).flatMap((x) => file[level]?.[stripFurigana(x)] ?? [])
   if (notes.length === 0) return null
   return (
-    <p className={`text-sm text-slate-600 dark:text-slate-300 ${className}`} data-testid="ahead-note">
+    <p className={`text-sm text-soft ${className}`} data-testid="ahead-note">
       <span className="font-semibold">{t('ahead.label')}</span>{' '}
       {notes.map((n, i) => (
         <span key={i}>
@@ -50,7 +50,7 @@ export function AheadNotes({ level, ja, className = '' }: { level: Level | undef
           {lang === 'en' ? ': ' : '：'}
           <Name text={n.what} />
           {lang === 'en' ? ', ' : '，'}
-          <Link to={n.to} className="font-semibold text-indigo-700 underline underline-offset-2 dark:text-indigo-300">
+          <Link to={n.to} className="font-semibold text-act underline underline-offset-2">
             <Name text={n.where} />
           </Link>
         </span>

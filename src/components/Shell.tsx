@@ -114,7 +114,7 @@ export function SideColumn({
           aria-keyshortcuts={side === 'left' ? '[' : undefined}
           title={side === 'left' ? `${name} [` : name}
           data-testid={`toggle-${side}`}
-          className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800 ${
+          className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-sm text-soft hover:bg-wash ${
             collapsed ? 'self-center' : side === 'left' ? 'mb-1 self-end' : 'mb-1 self-start'
           }`}
         >
@@ -149,8 +149,8 @@ export function useBracketKey(on: boolean, action: () => void) {
 /** A titled box in the sidebar or rail. */
 export function SideBox({ title, children, testid }: { title?: ReactNode; children: ReactNode; testid?: string }) {
   return (
-    <section className="surface rounded-2xl p-4" data-testid={testid}>
-      {title && <h2 className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">{title}</h2>}
+    <section className="surface rounded-sm p-4" data-testid={testid}>
+      {title && <h2 className="mb-2 text-xs font-semibold text-soft">{title}</h2>}
       {children}
     </section>
   )

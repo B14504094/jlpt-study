@@ -15,12 +15,12 @@ import { PersistTip } from '../components/PersistTip.tsx'
 
 function Stat({ icon, value, label, testid }: { icon?: ReactNode; value: number; label: string; testid: string }) {
   return (
-    <div className="rounded-2xl surface p-3" data-testid={testid}>
+    <div className="rounded-sm surface p-3" data-testid={testid}>
       <div className="flex items-center gap-1.5 text-2xl font-bold tabular-nums">
         {icon}
         {value}
       </div>
-      <div className="text-xs text-slate-600 dark:text-slate-400">{label}</div>
+      <div className="text-xs text-soft">{label}</div>
     </div>
   )
 }
@@ -58,12 +58,12 @@ export function HomePage() {
         key={level}
         to={`/level/${level}`}
         data-testid={`level-${level}`}
-        className="block rounded-2xl surface p-4 hover:border-indigo-300 dark:hover:border-indigo-700"
+        className="block rounded-sm surface p-4 hover:border-act"
       >
         <div className="flex items-center gap-3">
           <span
-            className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-xl text-lg font-bold ${
-              ready && !locked ? 'bg-indigo-600 text-white' : 'bg-slate-200 text-slate-600 dark:bg-slate-800 dark:text-slate-400'
+            className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-sm text-lg font-bold ${
+              ready && !locked ? 'bg-act text-on-act' : 'bg-line text-soft'
             }`}
           >
             {locked ? <LockIcon /> : level}
@@ -74,11 +74,11 @@ export function HomePage() {
               {!ready && <Chip>{t('common.comingSoon')}</Chip>}
               {locked && <Chip>{t('common.locked')}</Chip>}
               {checkpoints[level]?.passed && (
-                <Chip className="bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300">{t('home.passed')}</Chip>
+                <Chip className="bg-wash text-act">{t('home.passed')}</Chip>
               )}
             </div>
           </div>
-          <ChevronRight className="shrink-0 text-slate-400" />
+          <ChevronRight className="shrink-0 text-soft" />
         </div>
         {ready &&
           (info.path > 0 ? (
@@ -87,7 +87,7 @@ export function HomePage() {
           ) : (
             <div className="mt-3">
               <ProgressBar value={done} max={total} />
-              <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">{t('home.progress', { learned: done, total })}</p>
+              <p className="mt-1 text-xs text-soft">{t('home.progress', { learned: done, total })}</p>
             </div>
           ))}
       </Link>
@@ -97,10 +97,10 @@ export function HomePage() {
   return (
     <div>
       <h1 className="sr-only">{t('app.name')}</h1>
-      <p className="mb-3 text-sm text-slate-600 dark:text-slate-300">{t('app.tagline')}</p>
+      <p className="mb-3 text-sm text-soft">{t('app.tagline')}</p>
       <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-        <Stat testid="stat-streak" icon={<FlameIcon className="text-amber-500" />} value={currentStreak(days)} label={t('home.streak')} />
-        <Stat testid="stat-due" icon={<ReviewIcon className="text-indigo-500" />} value={due} label={t('home.due')} />
+        <Stat testid="stat-streak" icon={<FlameIcon className="text-act" />} value={currentStreak(days)} label={t('home.streak')} />
+        <Stat testid="stat-due" icon={<ReviewIcon className="text-act" />} value={due} label={t('home.due')} />
         <Stat testid="stat-words" value={sum('v')} label={t('home.learnedWords')} />
         <Stat testid="stat-grammar" value={sum('g')} label={t('home.learnedGrammar')} />
       </div>
@@ -126,7 +126,7 @@ export function HomePage() {
             {badges.map((l) => (
               <span
                 key={l}
-                className="inline-flex items-center gap-1.5 rounded-full bg-amber-100 px-3 py-1.5 text-sm font-semibold text-amber-800 dark:bg-amber-400/20 dark:text-amber-200"
+                className="inline-flex items-center gap-1.5 rounded-sm bg-wash px-3 py-1.5 text-sm font-semibold text-act"
               >
                 <BadgeIcon /> {t(`badge.${l}`)}
               </span>

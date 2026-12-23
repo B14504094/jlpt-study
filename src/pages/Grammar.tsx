@@ -41,11 +41,11 @@ function GrammarLessonBody({ data, lesson }: { data: LevelOutline; lesson: numbe
   return (
     <div>
       <PageHeader title={t('lesson.grammarTitle', { level, n: lesson })} back={`/level/${level}?tab=grammar`} />
-      {title && <Name text={title} block className="-mt-2 mb-4 text-slate-600 dark:text-slate-300" />}
+      {title && <Name text={title} block className="-mt-2 mb-4 text-soft" />}
       <div className="mb-4 flex items-center gap-3">
         <div className="min-w-0 flex-1">
           <ProgressBar value={done} max={points.length} />
-          <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">{t('lesson.learned', { n: done, m: points.length })}</p>
+          <p className="mt-1 text-xs text-soft">{t('lesson.learned', { n: done, m: points.length })}</p>
         </div>
         {practice('shrink-0')}
       </div>
@@ -74,7 +74,7 @@ export function GrammarPointPage() {
           <GrammarPointBody key={point.id} point={point} />
         ) : (
           <Card className="text-center">
-            <p className="py-6 text-slate-600 dark:text-slate-300">{t('grammar.notFound')}</p>
+            <p className="py-6 text-soft">{t('grammar.notFound')}</p>
             <Link to="/" className={btn('secondary')}>
               {t('common.goHome')}
             </Link>
@@ -147,20 +147,20 @@ function GrammarPointBody({ point }: { point: GrammarPoint }) {
 
         <div>
           <SectionTitle>{t('grammar.examples')}</SectionTitle>
-          <Card className="divide-y divide-slate-100 py-1 dark:divide-slate-800">{keyExamples.map(example)}</Card>
+          <Card className="divide-y divide-line py-1">{keyExamples.map(example)}</Card>
         </div>
       </div>
 
       {/* Notes, more examples and similar points: under "More". */}
       <More>
         <div>
-          <h2 className="mb-1 text-sm font-semibold text-slate-600 dark:text-slate-400">{t('grammar.notes')}</h2>
-          <Loc text={point.notes} block className="measure leading-relaxed text-slate-700 dark:text-slate-200" />
+          <h2 className="mb-1 text-sm font-semibold text-soft">{t('grammar.notes')}</h2>
+          <Loc text={point.notes} block className="measure leading-relaxed text-ink" />
         </div>
         {moreExamples.length > 0 && (
           <div>
-            <h2 className="mb-1 text-sm font-semibold text-slate-600 dark:text-slate-400">{t('grammar.moreExamples')}</h2>
-            <Card className="divide-y divide-slate-100 py-1 dark:divide-slate-800">{moreExamples.map(example)}</Card>
+            <h2 className="mb-1 text-sm font-semibold text-soft">{t('grammar.moreExamples')}</h2>
+            <Card className="divide-y divide-line py-1">{moreExamples.map(example)}</Card>
           </div>
         )}
       </More>

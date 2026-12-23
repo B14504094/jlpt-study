@@ -27,7 +27,7 @@ export function PersistTip() {
     <section
       data-testid="persist-tip"
       aria-labelledby="persist-tip-title"
-      className="mt-3 rounded-2xl border border-sky-200 bg-sky-50 p-4 text-sm text-slate-800 dark:border-sky-900 dark:bg-sky-950/60 dark:text-slate-100"
+      className="mt-3 rounded-sm border border-line bg-sheet p-4 text-sm text-ink"
     >
       <h2 id="persist-tip-title" className="font-semibold">
         {t('persist.title')}

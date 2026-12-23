@@ -148,7 +148,7 @@ test('typing a reading in romaji converts to kana and is accepted', { tag: '@liv
       expect(await answerOne(page)).toBe(true)
       continue
     }
-    const word = (await question.locator('[lang="ja"]').first().textContent()) ?? ''
+    const word = (await question.locator('.sheet .sr-only, .q-text').first().textContent()) ?? ''
     const item = vocab.find((v) => v.lesson === lesson && v.word === word)
     expect(item, `word on screen: ${word}`).toBeTruthy()
     const input = page.getByTestId('reading-input')
@@ -221,7 +221,8 @@ test('the conjugation guide, a word table and the drill work on a phone', { tag:
     // The word on screen, without its furigana.
     const word = await page.getByTestId('type-word').locator('[lang="ja"]').first().evaluate((el) => {
       const copy = el.cloneNode(true) as HTMLElement
-      copy.querySelectorAll('rt').forEach((rt) => rt.remove())
+      // The squares are a picture of the word, which stands once in the page as text.
+      copy.querySelectorAll('rt, [aria-hidden="true"]').forEach((x) => x.remove())
       return copy.textContent ?? ''
     })
     const item = vocab.find((v) => v.verbGroup !== undefined && (v.word === word || `${v.word}する` === word))
@@ -338,7 +339,7 @@ test('the foundations, kanji, topics, exam skills, mock test and study path work
   await page.getByTestId('listening-task').click()
   await page.locator('[data-testid^="entry-n5-ls-"]').first().click()
   const player = page.getByTestId('player')
-  await expect(player).toContainText(en['listen.ttsNote'])
+  await expect(player).toContainText(en['listen.device'])
   await player.getByTestId('transcript-toggle').click()
   await expect(player.getByTestId('transcript')).toBeVisible()
   await page.getByTestId('option-0').click()
@@ -361,6 +362,7 @@ test('the foundations, kanji, topics, exam skills, mock test and study path work
     await expect(test.or(page.getByTestId('mock-result'))).toBeVisible()
     if (await page.getByTestId('mock-result').isVisible()) break
     await expect(test.getByLabel(en['checkpoint.timeLeft'])).toBeVisible()
+    await page.getByTestId('test-list').click()
     await test.getByLabel(en['checkpoint.sections']).locator('button').last().click()
     await page.getByTestId('finish').click()
     const result = page.getByTestId('mock-result')

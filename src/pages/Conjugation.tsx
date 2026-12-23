@@ -73,8 +73,8 @@ function Prose({ text, className = '' }: { text: Localized; className?: string }
 
 function ExceptionNote({ id }: { id: ConjException }) {
   return (
-    <p className="flex gap-1.5 text-sm leading-relaxed text-slate-700 dark:text-slate-200">
-      <span className="text-amber-600 dark:text-amber-400" aria-hidden="true">
+    <p className="flex gap-1.5 text-sm leading-relaxed text-ink">
+      <span className="text-act" aria-hidden="true">
         ※
       </span>
       <Loc text={ref.exceptions[id]} />
@@ -91,7 +91,7 @@ function FormArrow({ w, group, form }: { w: Written; group: ConjGroup; form: Con
     <span className="inline-flex flex-wrap items-baseline gap-x-1.5">
       {from.word === result.word ? <Furi w={result} className="font-semibold" /> : <Arrow from={from} to={result} />}
       {result.alt.map((a) => (
-        <span key={a.word} className="text-slate-600 dark:text-slate-400">
+        <span key={a.word} className="text-soft">
           ／<Furi w={a} />
         </span>
       ))}
@@ -102,11 +102,11 @@ function FormArrow({ w, group, form }: { w: Written; group: ConjGroup; form: Con
 function GrammarLinks({ ids, grammar, later }: { ids: readonly string[]; grammar: GrammarMap | undefined; later?: string }) {
   const t = useT()
   if (ids.length === 0) {
-    return later ? <p className="mt-3 text-sm text-slate-600 dark:text-slate-400">{t('conj.grammar.later', { level: later })}</p> : null
+    return later ? <p className="mt-3 text-sm text-soft">{t('conj.grammar.later', { level: later })}</p> : null
   }
   return (
     <div className="mt-3">
-      <p className="text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">{t('conj.grammar')}</p>
+      <p className="text-xs font-semibold text-soft">{t('conj.grammar')}</p>
       <div className="mt-1.5 flex flex-wrap gap-1.5">
         {ids.map((id) => {
           const point = grammar?.get(id)
@@ -115,7 +115,7 @@ function GrammarLinks({ ids, grammar, later }: { ids: readonly string[]; grammar
               key={id}
               to={`/grammar/${id}`}
               lang="ja"
-              className="inline-flex min-h-11 items-center rounded-full border border-indigo-200 bg-indigo-50 px-3 text-sm font-medium text-indigo-700 hover:border-indigo-400 dark:border-indigo-800 dark:bg-indigo-950 dark:text-indigo-300"
+              className="inline-flex min-h-11 items-center rounded-sm border border-line bg-wash px-3 text-sm font-medium text-act hover:border-act"
             >
               {point.pattern}
             </Link>
@@ -128,7 +128,7 @@ function GrammarLinks({ ids, grammar, later }: { ids: readonly string[]; grammar
 
 function GroupLabel({ group }: { group: ConjGroup }) {
   return (
-    <div className="text-xs font-semibold uppercase tracking-wide text-indigo-600 dark:text-indigo-400">
+    <div className="text-xs font-semibold text-act">
       <GroupName group={group} />
     </div>
   )
@@ -137,13 +137,13 @@ function GroupLabel({ group }: { group: ConjGroup }) {
 /** A verb with its meaning and two telling forms: 帰る — 帰ります・帰って. */
 function VerbNote({ w, group, forms, tag }: { w: ConjGlossedWord; group: ConjGroup; forms: readonly ConjForm[]; tag?: ReactNode }) {
   return (
-    <div className="rounded-xl surface p-3">
+    <div className="rounded-sm surface p-3">
       <div className="flex flex-wrap items-baseline gap-x-2">
         <Furi w={w} className="text-xl font-semibold" />
-        <Loc text={w.meaning} inline className="text-sm text-slate-600 dark:text-slate-300" />
+        <Loc text={w.meaning} inline className="text-sm text-soft" />
         {tag}
       </div>
-      <div className="mt-0.5 flex flex-wrap gap-x-3 text-slate-700 dark:text-slate-200">
+      <div className="mt-0.5 flex flex-wrap gap-x-3 text-ink">
         {forms.map((form) => {
           const r = conjugate(w.word, w.reading, group, form)
           return r ? <Furi key={form} w={r} /> : null
@@ -174,8 +174,8 @@ function FormCard({ form, grammar }: { form: VerbForm; grammar: GrammarMap | und
             <LevelChip level={level} />
           </span>
         </div>
-        <Prose text={f.use} className="mt-1 text-sm text-slate-700 dark:text-slate-200" />
-        <div className="mt-2 divide-y divide-slate-100 dark:divide-slate-800">
+        <Prose text={f.use} className="mt-1 text-sm text-ink" />
+        <div className="mt-2 divide-y divide-line">
           {rows.map((r) => (
             <div key={r.group} className="py-2.5">
               <GroupLabel group={r.group} />
@@ -225,7 +225,7 @@ export function ConjugationPage() {
             key={id}
             type="button"
             onClick={() => jump(`conj-${id}`)}
-            className="min-h-11 rounded-full border border-slate-300 bg-white px-3 text-sm font-medium text-slate-700 hover:border-indigo-400 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-200"
+            className="min-h-11 rounded-sm border border-edge bg-sheet px-3 text-sm font-medium text-ink hover:border-act"
           >
             <LangText lang={lang}>{t(`conj.toc.${id}` as Key)}</LangText>
           </button>
@@ -244,7 +244,7 @@ export function ConjugationPage() {
                   <span lang="ja">{g.ja}</span>
                 </Chip>
               </div>
-              <Prose text={g.about} className="mt-1 text-sm text-slate-700 dark:text-slate-200" />
+              <Prose text={g.about} className="mt-1 text-sm text-ink" />
               <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-lg">
                 {g.examples.map((e) => (
                   <Furi key={e.word} w={e} />
@@ -264,8 +264,8 @@ export function ConjugationPage() {
               </li>
             ))}
           </ol>
-          <div className="mt-3 rounded-xl bg-slate-50 p-3 dark:bg-slate-800/60">
-            <p className="text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">
+          <div className="mt-3 rounded-sm bg-paper p-3">
+            <p className="text-xs font-semibold text-soft">
               <LangText lang={lang}>{t('conj.identify.masu')}</LangText>
             </p>
             <Prose text={ref.identify.fromMasu} className="mt-1 text-sm" />
@@ -273,7 +273,7 @@ export function ConjugationPage() {
         </Card>
 
         <SubTitle>{t('conj.lookalikes.title')}</SubTitle>
-        <Prose text={ref.lookalikes.intro} className="mb-2.5 text-sm text-slate-700 dark:text-slate-200" />
+        <Prose text={ref.lookalikes.intro} className="mb-2.5 text-sm text-ink" />
         <div className="grid gap-2 sm:grid-cols-2" data-testid="lookalikes">
           {ref.lookalikes.verbs.map((v) => (
             <VerbNote key={v.word} w={v} group={1} forms={['masu', 'te']} />
@@ -313,18 +313,18 @@ export function ConjugationPage() {
 
       <Section id="teTa" title={t('conj.teTa.title')}>
         <Card>
-          <Prose text={ref.teTa.intro} className="text-sm text-slate-700 dark:text-slate-200" />
-          <div className="mt-2 divide-y divide-slate-100 dark:divide-slate-800" data-testid="te-ta">
+          <Prose text={ref.teTa.intro} className="text-sm text-ink" />
+          <div className="mt-2 divide-y divide-line" data-testid="te-ta">
             {ref.teTa.rows.map((row) => (
               <div key={row.te} className="py-3">
                 <div lang="ja" className="flex flex-wrap items-baseline gap-x-2 font-ja text-xl">
                   <span className="font-semibold">{row.endings.join('・')}</span>
-                  <span aria-hidden="true" className="text-slate-400">
+                  <span aria-hidden="true" className="text-soft">
                     →
                   </span>
-                  <span className="font-bold text-indigo-600 dark:text-indigo-400">{row.te}</span>
-                  <span className="text-slate-400">／</span>
-                  <span className="font-bold text-indigo-600 dark:text-indigo-400">{row.ta}</span>
+                  <span className="font-bold text-act">{row.te}</span>
+                  <span className="text-soft">／</span>
+                  <span className="font-bold text-act">{row.ta}</span>
                 </div>
                 <div className="mt-1 flex flex-wrap gap-x-5 gap-y-1 text-lg">
                   {row.examples.map((e) => (
@@ -334,7 +334,7 @@ export function ConjugationPage() {
               </div>
             ))}
           </div>
-          <div className="grid gap-1.5 border-t border-slate-100 pt-3 dark:border-slate-800">
+          <div className="grid gap-1.5 border-t border-line pt-3">
             <ExceptionNote id="iku" />
             <ExceptionNote id="tou" />
           </div>
@@ -342,7 +342,7 @@ export function ConjugationPage() {
       </Section>
 
       <Section id="irregular" title={t('conj.irregular.title')}>
-        <Prose text={ref.irregular.intro} className="mb-2.5 text-sm text-slate-700 dark:text-slate-200" />
+        <Prose text={ref.irregular.intro} className="mb-2.5 text-sm text-ink" />
         <Card>
           <ul className="grid gap-2.5">
             {[ref.irregular.suru, ref.irregular.kuru, ref.irregular.aru].map((note) => (
@@ -371,7 +371,7 @@ export function ConjugationPage() {
             </thead>
             <tbody>
               {VERB_FORMS.map((form) => (
-                <tr key={form} className="border-t border-slate-100 align-top dark:border-slate-800">
+                <tr key={form} className="border-t border-line align-top">
                   <th scope="row" className="w-[7.5rem] py-2 pr-2 text-sm font-normal sm:w-[38%]">
                     <FormName form={form} />
                   </th>
@@ -390,7 +390,7 @@ export function ConjugationPage() {
         </Card>
 
         <SubTitle>{t('conj.honorific.title')}</SubTitle>
-        <Prose text={ref.honorific.intro} className="mb-2.5 text-sm text-slate-700 dark:text-slate-200" />
+        <Prose text={ref.honorific.intro} className="mb-2.5 text-sm text-ink" />
         <div className="grid gap-2 sm:grid-cols-2">
           {ref.honorific.verbs.map((v) => (
             <VerbNote key={v.word} w={v} group={1} forms={['masu', 'imperative']} />
@@ -399,7 +399,7 @@ export function ConjugationPage() {
       </Section>
 
       <Section id="adjectives" title={t('conj.adjectives.title')}>
-        <Prose text={ref.adjectives.intro} className="mb-2.5 text-sm text-slate-700 dark:text-slate-200" />
+        <Prose text={ref.adjectives.intro} className="mb-2.5 text-sm text-ink" />
         <div className="grid gap-2.5 sm:grid-cols-2">
           {(['i', 'na'] as const).map((type) => {
             const info = ref.adjectives.types[type]
@@ -413,7 +413,7 @@ export function ConjugationPage() {
                     <span lang="ja">{info.ja}</span>
                   </Chip>
                 </div>
-                <Prose text={info.about} className="mt-1 text-sm text-slate-700 dark:text-slate-200" />
+                <Prose text={info.about} className="mt-1 text-sm text-ink" />
               </Card>
             )
           })}
@@ -428,7 +428,7 @@ export function ConjugationPage() {
                   <h3 className="text-xl">
                     <FormName form={form} />
                   </h3>
-                  <div className="mt-1 divide-y divide-slate-100 dark:divide-slate-800">
+                  <div className="mt-1 divide-y divide-line">
                     {(['i', 'na'] as const).map((type) => (
                       <div key={type} className="py-2.5">
                         <GroupLabel group={type} />
@@ -448,11 +448,11 @@ export function ConjugationPage() {
 
         <SubTitle>{t('conj.noun.title')}</SubTitle>
         <Card data-testid="noun-table">
-          <p className="mb-2 text-sm text-slate-700 dark:text-slate-200">
+          <p className="mb-2 text-sm text-ink">
             <LangText lang={lang}>{t('conj.noun.about')}</LangText>
           </p>
           <ConjTable word={NOUN} levels={false} />
-          <p className="mt-2 text-sm text-slate-700 dark:text-slate-200">
+          <p className="mt-2 text-sm text-ink">
             <LangText lang={lang}>{t('conj.noun.polite')}</LangText>
           </p>
         </Card>
@@ -483,7 +483,7 @@ export function ConjugationPage() {
 /** Small "Group 1" / "Group 2" tag next to a verb. */
 function LevelTag({ group }: { group: ConjGroup }) {
   return (
-    <Chip className="bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300">
+    <Chip className="bg-wash text-act">
       <GroupName group={group} />
     </Chip>
   )
