@@ -311,7 +311,8 @@ function shortenDrills() {
     const file = `content/drills/${l.toLowerCase()}.json`
     const drills = readJson<Drill[]>(file, [])
     if (!drills.some((d) => shorter.has(d.id))) continue
-    for (const d of drills) d.wrong = (d.wrong as string[]).filter((_, i) => shorter.get(d.id)?.[i] ?? true)
+    // Only while the question still has all the options the judges read: applying a set twice takes nothing more away.
+    for (const d of drills) if (shorter.get(d.id)?.length === d.wrong.length) d.wrong = (d.wrong as string[]).filter((_, i) => shorter.get(d.id)![i])
     for (const f of [file, `src/data/drills/${l.toLowerCase()}.json`]) writeFileSync(f, drillsText(drills))
   }
   console.log(`${shorter.size} written questions lost an option`)
