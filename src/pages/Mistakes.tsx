@@ -13,9 +13,11 @@ import { buildMistakesPractice } from '../lib/practiceSession.ts'
 import { typePrefs } from '../lib/practiceTypes.ts'
 import type { ListeningItem } from '../data/schema.ts'
 import { useSettings } from '../store/settings.ts'
+import { memoryOf } from '../lib/asked.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { useJapaneseVoice } from '../lib/speech.ts'
 import type { Question } from '../lib/types.ts'
+import { useAsked } from '../store/asked.ts'
 import { useProgress } from '../store/progress.ts'
 import { ConjItemRow } from '../components/conj.tsx'
 import { ChevronRight } from '../components/icons.tsx'
@@ -204,7 +206,7 @@ function MistakesRun({ all, drills, hands }: { all: ItemData; drills: ReadonlyMa
       questions: buildMistakesPractice(
         ids,
         lookupOf(all),
-        { prefs, ctxOf, listening: (id) => listening.get(id), kanji, parts: hands.parts, strokes: hands.strokes, reader, drillsOf: drills },
+        { prefs, ctxOf, listening: (id) => listening.get(id), kanji, parts: hands.parts, strokes: hands.strokes, reader, drillsOf: drills, memory: memoryOf(useAsked.getState().map) },
         mulberry32(seed),
       ),
     }

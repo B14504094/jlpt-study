@@ -3,12 +3,14 @@ import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'reac
 import { useQuizContent } from '../data/quizContent.ts'
 import { num, useT, type Key } from '../i18n/index.ts'
 import { QTYPES, canonicalSources, compareScores, decodeQuiz, percent, quizFingerprint, scoreQuiz, type QType, type QuizConfig, type QuizContent, type Tally } from '../lib/customQuiz.ts'
-import { CHUNK, allSlots, pickDeck, quizDeck, resumeDeck, type QuizDeck, type Slot } from '../lib/quizDeck.ts'
+import { CHUNK, allSlots, pickDeck, pickUnseen, quizDeck, resumeDeck, type QuizDeck, type Slot } from '../lib/quizDeck.ts'
+import { memoryOf } from '../lib/asked.ts'
 import { gradeAnswer, isTestable, type TestAnswer, type TestQuestion } from '../lib/testAnswers.ts'
 import { PASS_SHARE } from '../lib/path.ts'
 import { randomSeed } from '../lib/rng.ts'
 import { useJapaneseVoice } from '../lib/speech.ts'
 import { ja, type Question } from '../lib/types.ts'
+import { beginRound, useAsked } from '../store/asked.ts'
 import { useProgress } from '../store/progress.ts'
 import { newRunId, readAnswers, runPath, useQuizRuns, type QuizRun as SavedRun, type SavedAnswer } from '../store/quizRuns.ts'
 import { useQuizzes } from '../store/quizzes.ts'
@@ -114,13 +116,19 @@ export function QuizRun({ shared, content, review }: { shared: NonNullable<Retur
     }
   }
   // Started from the builder, a preset or a recent quiz, or picked up from Home: no intro. A reload goes on too.
-  const from = location.state as { start?: boolean; resume?: boolean } | null
+  // `fresh`: a new quiz, not one that was made before. It asks what the learner was not asked yet, or longest ago.
+  const from = location.state as { start?: boolean; resume?: boolean; fresh?: boolean } | null
+  const navigate = useNavigate()
   const started = useRef(false)
   useEffect(() => {
     if (started.current || deck.total === 0 || !(from?.start || from?.resume)) return
     started.current = true
     if (left) resume(left)
-    else if (from.start) begin()
+    else if (from.start) {
+      const pick = from.fresh && !review ? pickUnseen(config, content, seed, memoryOf(useAsked.getState().map)) : undefined
+      if (pick) navigate(quizPath({ ...config, pick }, seed), { replace: true, state: { start: true } })
+      else begin()
+    }
   }) // eslint-disable-line react-hooks/exhaustive-deps
 
   if (deck.total === 0) {
@@ -373,6 +381,8 @@ function QuizSession({
               return ok
             })
             addMistakes([...wrong])
+            const round = beginRound()
+            answers.forEach((_, i) => useAsked.getState().add(question(i)!, res[i] === null ? 'skipped' : res[i] ? 'right' : 'wrong', round))
             setTestResult({ answers, results: res })
             window.scrollTo(0, 0)
           }}
@@ -497,7 +507,7 @@ function QuizResults({
   const passed = percent(score.overall) >= PASS_SHARE * 100
   // A passed review step: the main button goes on along the path.
   const onwards = !!pathReview && passed && !run.only
-  const newQuestions = () => navigate(pathReview ? pathReview.newPath(randomSeed()) : quizPath(forNewQuestions(config, reader), randomSeed()), { state: { start: true } })
+  const newQuestions = () => navigate(pathReview ? pathReview.newPath(randomSeed()) : quizPath(forNewQuestions(config, reader), randomSeed()), { state: { start: true, fresh: true } })
 
   return (
     <div data-testid="quiz-results">

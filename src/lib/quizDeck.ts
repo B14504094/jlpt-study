@@ -9,6 +9,9 @@
  */
 import {
   readingsApart,
+  PICK_MAX,
+  PICK_WIDTH,
+  QTYPES,
   SHORT_MAX,
   availableUnits,
   buildQuiz,
@@ -22,6 +25,8 @@ import {
   type QuizQuestion,
   type Unit,
 } from './customQuiz.ts'
+import { freshness, type Memory } from './asked.ts'
+import { signature } from './practiceMix.ts'
 import { mixBy, practiceType, type PracticeType } from './practiceTypes.ts'
 import { mulberry32, shuffle } from './rng.ts'
 
@@ -129,6 +134,25 @@ function plannedDeck(config: QuizConfig, content: QuizContent, seed: number): Qu
     turn: 0,
   }))
 
+  const placed = (id: string, unit: Unit, source: string, type: QType): Planned => {
+    // A kanji question can take several forms: only the question itself tells its kind.
+    const made = unit.key.includes('-k-') ? make(id, unit, source, type) : undefined
+    return { id, source, type, unit, kind: made ? practiceType(made.q) : practiceKindOf(type) }
+  }
+
+  /** The questions named in the quiz itself (`pick`), as far as they are still there. */
+  const picks = (): Planned[] => {
+    if (!config.pick) return []
+    const byHash = new Map([...units].map(([id, x]) => [unitHash(id), { id, ...x }]))
+    const out: Planned[] = []
+    for (let i = 0; i < config.pick.length && out.length < total; i += PICK_WIDTH) {
+      const x = byHash.get(config.pick.slice(i, i + PICK_WIDTH - 1))
+      const type = QTYPES[parseInt(config.pick[i + PICK_WIDTH - 1], 36)]
+      if (x && type && makeable(x.unit, type) && !out.some((o) => o.id === x.id)) out.push(placed(x.id, x.unit, x.source, type))
+    }
+    return out
+  }
+
   // The 0 is part of the random numbers since the first version: without it every link would give other questions.
   const plan = (): Planned[] => {
     const order = new Map(queues.map((q) => [q, mix(seed, 0, 'source', q.source)]))
@@ -138,21 +162,20 @@ function plannedDeck(config: QuizConfig, content: QuizContent, seed: number): Qu
         return { q, units: [...q.units].sort((a, b) => rank.get(a)! - rank.get(b)! || (a.key < b.key ? -1 : 1)), next: 0 }
       })
       .sort((a, b) => order.get(a.q)! - order.get(b.q)! || (a.q.source < b.q.source ? -1 : 1))
-    const picked: Planned[] = []
+    const picked: Planned[] = picks()
+    const named = new Set(picked.map((p) => p.id))
     // Sources take turns, so the questions spread evenly; one that runs out leaves its turns to the others.
     while (picked.length < total && open.length) {
       for (const o of open) {
         if (picked.length >= total) break
         const unit = o.units[o.next++]
+        if (named.has(unit.key)) continue
         const { rotation } = o.q
         const turn = rotation.map((_, k) => rotation[(o.q.turn + k) % rotation.length])
         const type = (unit.prefer && rotation.includes(unit.prefer) ? [unit.prefer, ...turn] : turn).find((t) => makeable(unit, t))
         o.q.turn++
         if (!type) continue
-        const id = unit.key
-        // A kanji question can take several forms: only the question itself tells its kind.
-        const made = unit.key.includes('-k-') ? make(id, unit, o.q.source, type) : undefined
-        picked.push({ id, source: o.q.source, type, unit, kind: made ? practiceType(made.q) : practiceKindOf(type) })
+        picked.push(placed(unit.key, unit, o.q.source, type))
       }
       open = open.filter((o) => o.next < o.units.length)
     }
@@ -205,6 +228,74 @@ function plannedDeck(config: QuizConfig, content: QuizContent, seed: number): Qu
       return fnv(`${(slots ??= plan()).map((s) => `${s.source}|${s.id}|${s.type}`).join('\n')}\n${quizFingerprint(first)}`).toString(36)
     },
   }
+}
+
+const unitHash = (id: string) => fnv(id).toString(36).padStart(PICK_WIDTH - 1, '0').slice(-(PICK_WIDTH - 1))
+
+/**
+ * For a new quiz with a number of questions, some of which the learner was asked before: which ones to ask (`pick`), so
+ * that new ones come first and then those from longest ago. The sources and the types take turns as in every quiz.
+ * Undefined when there is nothing to choose: all of them are asked, or none was asked before.
+ */
+export function pickUnseen(config: QuizConfig, content: QuizContent, seed: number, memory: Memory): string | undefined {
+  if (config.v !== 3 || typeof config.count !== 'number' || config.count > PICK_MAX || config.pick) return undefined
+  const rules = withRules(content, { reader: config.reader ?? content.reader, legacy: false, allVerbs: !!config.allVerbs })
+  const pool = cachedPool(config, rules)
+  const total = Math.min(config.count, pool.size)
+  if (total === pool.size) return undefined
+  const types = typesForMode(config.types, config.mode)
+  const words = readingsApart(pool.sources.flatMap((s) => s.units), new Set(types), (key) => mulberry32(mix(seed, 'word', key)))
+  const by = <T>(xs: readonly T[], rank: (x: T) => number) => xs.map((x) => [x, rank(x)] as const).sort((a, b) => a[1] - b[1]).map(([x]) => x)
+  type Choice = { id: string; type: QType; round: number }
+  let met = false
+  let open = by(
+    pool.sources.map(({ source, units }) => ({
+      units: by(units, (u) => mix(seed, 0, u.key)),
+      rotation: shuffle(types.filter((t) => units.some((u) => u.types.includes(t))), mulberry32(mix(seed, 'types', source))),
+      source,
+      turn: 0,
+      next: 0,
+      old: [] as Choice[],
+    })),
+    (o) => mix(seed, 0, 'source', o.source),
+  )
+  /** The next item of a source with a question that is new; those without one wait. */
+  const nextNew = (o: (typeof open)[number]): Choice | undefined => {
+    while (o.next < o.units.length) {
+      const unit = o.units[o.next++]
+      const turn = o.rotation.map((_, k) => o.rotation[(o.turn + k) % o.rotation.length])
+      let oldest: Choice | undefined
+      for (const type of unit.prefer && o.rotation.includes(unit.prefer) ? [unit.prefer, ...turn] : turn) {
+        const q = unit.types.includes(type) ? unit.make(type, mulberry32(mix(seed, 'q', unit.key)), words.get(unit.key)) : undefined
+        if (!q) continue
+        const round = freshness(signature(q), memory)
+        if (round) met = true
+        if (!oldest || round < oldest.round) oldest = { id: unit.key, type, round }
+        if (!round) break
+      }
+      if (!oldest) continue
+      if (oldest.round === 0) {
+        o.turn++
+        return oldest
+      }
+      o.old.push(oldest)
+    }
+    return undefined
+  }
+  const out: Choice[] = []
+  const waiting: Choice[] = []
+  while (out.length < total && open.length) {
+    open = open.filter((o) => {
+      if (out.length >= total) return true
+      const x = nextNew(o)
+      if (x) out.push(x)
+      else waiting.push(...o.old)
+      return !!x
+    })
+  }
+  if (!met) return undefined
+  out.push(...waiting.sort((a, b) => a.round - b.round).slice(0, total - out.length))
+  return out.map((x) => `${unitHash(x.id)}${QTYPES.indexOf(x.type).toString(36)}`).join('')
 }
 
 /** Questions that were made all at once: path reviews, and links from before the long quizzes. */

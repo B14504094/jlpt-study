@@ -11,6 +11,7 @@ import {
   LESSON_LEVEL,
   LESSON_TARGETS,
   buildLessonDrill,
+  freshLessonDrill,
   isConjLesson,
   lessonContent,
   lessonExamples,
@@ -22,8 +23,10 @@ import {
 } from '../lib/conjLessons.ts'
 import { taughtBefore, type QuizContent } from '../lib/customQuiz.ts'
 import { PASS_SHARE, doneKey } from '../lib/path.ts'
+import { memoryOf } from '../lib/asked.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { ENDING_JA } from '../lib/types.ts'
+import { useAsked } from '../store/asked.ts'
 import { useProgress } from '../store/progress.ts'
 import { Arrow, Furi, GroupName } from '../components/conj.tsx'
 import { ChevronRight } from '../components/icons.tsx'
@@ -377,7 +380,11 @@ function LessonDrill({ level, lesson, content }: { level: Level; lesson: ConjLes
   // ?seed= gives the same questions again (a shared link, a test); Restart always draws new ones.
   const [params] = useSearchParams()
   const given = Number(params.get('seed'))
-  const build = (seed = randomSeed()) => ({ seed, questions: buildLessonDrill(lesson, taught, mulberry32(seed)) })
+  // (A link with a seed is always the same drill.)
+  const build = (given?: number) => {
+    const seed = given ?? randomSeed()
+    return { seed, questions: given ? buildLessonDrill(lesson, taught, mulberry32(seed)) : freshLessonDrill(lesson, taught, mulberry32(seed), memoryOf(useAsked.getState().map)) }
+  }
   const [run, setRun] = useState(() => build(Number.isInteger(given) && given > 0 ? given : undefined))
   const markDone = useProgress((s) => s.markDone)
   const grammar = useMemo(() => new Map(), [])

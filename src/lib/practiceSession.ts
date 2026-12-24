@@ -6,7 +6,7 @@
 import type { Reader } from './readerPath.ts'
 import { falseFriend, patternFits, vocabKindFits } from './readerRules.ts'
 import type { FoldedKanji } from './foldedKanji.ts'
-import { NO_MEMORY, freshness, pairKey, type Memory } from './asked.ts'
+import { NO_MEMORY, freshness, oldestFirst, pairKey, type Memory } from './asked.ts'
 import { Round, allAsked, candidate, type Candidate } from './freshPick.ts'
 import { drillAllowed, drillQuestion } from './drills.ts'
 import { kanjiQuestionForId, kanjiTypedReadingQuestion, TYPED_KANJI_MAX, wordAsked } from './kanjiDrill.ts'
@@ -181,10 +181,13 @@ function fillSlots(slots: number, itemAt: (i: number) => { kinds: readonly Pract
     for (;;) {
       const kind = pickType(kinds, used, prefs, rng)
       if (!kind) break
-      const q = it.make(kind)
-      // Asked before: another kind, or else the one asked longest ago.
-      const round = q && (memory.of(signature(q))?.round ?? 0)
-      if (q && round !== undefined && (!best || round < best.round)) best = { q, kind, round }
+      // Asked before: another sentence or another kind, or else the one asked longest ago.
+      for (let n = 0; n < (memory === NO_MEMORY ? 1 : 4) && best?.round !== 0; n++) {
+        const q = it.make(kind)
+        if (!q) break
+        const round = memory.of(signature(q))?.round ?? 0
+        if (!best || round < best.round) best = { q, kind, round }
+      }
       if (best?.round === 0) break
       kinds = kinds.filter((k) => k !== kind)
     }
@@ -379,6 +382,21 @@ export function buildGrammarPractice(lesson: readonly GrammarPoint[], opts: Prac
   round.again(left(), mixed)
   round.again(left(), () => true)
   return mixTypes(shuffle(round.out.map((c) => c.q), rng), rng)
+}
+
+/**
+ * A due word that was known the last time comes back with its reading to type or to write from hearing, whichever was
+ * asked longest ago: turning its card over again would test the same thing.
+ */
+export function harderReview(v: VocabItem, prefs: TypePrefs | undefined, memory: Memory): Question | undefined {
+  const flash = flashQuestion(v.id)
+  if (memory.of(signature(flash))?.result !== 'right') return undefined
+  const typed = [
+    typeAllowed('typedReading', prefs) && canTypeReading(v) ? vocabTypeQuestion(v) : undefined,
+    typeAllowed('dictation', prefs) ? dictationWordQuestion(v) : undefined,
+  ].filter((q) => q !== undefined)
+  const [first] = oldestFirst([...typed, flash], memory)
+  return first === flash ? undefined : first
 }
 
 /** Has the learner answered every question of this lesson? */

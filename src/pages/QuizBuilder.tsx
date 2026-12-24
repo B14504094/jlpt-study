@@ -309,7 +309,7 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
   const ready = available > 0
   const runConfig: QuizConfig = { ...effective, count: draft.count === 'all' ? 'all' : size || draft.count }
   const start = () => {
-    navigate(quizPath(runConfig, seed), { state: { start: true } })
+    navigate(quizPath(runConfig, seed), { state: { start: true, fresh: true } })
     setSeed(randomSeed())
   }
 
@@ -719,7 +719,7 @@ function SavedQuizzes({ onEdit }: { onEdit: (config: QuizConfig) => void }) {
       </span>
       <Button
         variant="secondary"
-        onClick={() => navigate(quizPath(forNewQuestions(freezePersonal(p.config, lists), reader), randomSeed()), { state: { start: true } })}
+        onClick={() => navigate(quizPath(forNewQuestions(freezePersonal(p.config, lists), reader), randomSeed()), { state: { start: true, fresh: true } })}
         data-testid="preset-start"
       >
         {t('quiz.go')}

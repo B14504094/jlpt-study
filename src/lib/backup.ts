@@ -2,9 +2,11 @@
 import { z } from 'zod'
 import { migrateMovedIds, migrateProgress } from '../data/movedIds.ts'
 import { LEVELS } from '../data/schema.ts'
+import { useAsked } from '../store/asked.ts'
 import { cleanDrill, useDrill, type DrillSettings } from '../store/drill.ts'
 import type { ProgressState } from '../store/progress.ts'
 import type { SettingsState } from '../store/settings.ts'
+import type { AskedMap } from './asked.ts'
 import { MIN_EASE, dayNumber } from './srs.ts'
 
 const levelSchema = z.enum(LEVELS)
@@ -55,6 +57,8 @@ export const ExportSchema = z.object({
     })
     .partial()
     .optional(),
+  // Which questions were asked, when and how it went (lib/asked.ts); older exports do not have it.
+  asked: z.record(z.string(), z.number()).optional(),
   progress: z.object({
     cards: z.record(z.string(), cardSchema),
     // `t` (the kind of question it was missed in) was added with the mixed question types.
@@ -79,13 +83,14 @@ export const ExportSchema = z.object({
 })
 export type ExportFile = z.infer<typeof ExportSchema>
 
-export function buildExport(progress: ProgressState, settings: SettingsState, now = new Date(), drill?: DrillSettings): ExportFile {
+export function buildExport(progress: ProgressState, settings: SettingsState, now = new Date(), drill?: DrillSettings, asked?: AskedMap): ExportFile {
   return {
     app: 'jlpt-study',
     version: 6,
     exportedAt: now.toISOString(),
     settings: { ...settings },
     ...(drill ? { drill: { ...drill } } : {}),
+    ...(asked && Object.keys(asked).length ? { asked: { ...asked } } : {}),
     progress: {
       cards: progress.cards,
       mistakes: progress.mistakes,
@@ -116,7 +121,7 @@ export function parseExport(textIn: string): ExportFile | undefined {
 
 /** Save the progress and settings as a JSON file download. */
 export function downloadExport(progress: ProgressState, settings: SettingsState, fileDay: string) {
-  downloadJson(buildExport(progress, settings, new Date(), cleanDrill(useDrill.getState())), `jlpt-study-progress-${fileDay}.json`)
+  downloadJson(buildExport(progress, settings, new Date(), cleanDrill(useDrill.getState()), useAsked.getState().map), `jlpt-study-progress-${fileDay}.json`)
 }
 
 /** Save some data as a JSON file download. */

@@ -362,26 +362,39 @@ export function isKnownItem(id: string, known: KnownItems): boolean {
   )
 }
 
-/** Written questions in one review. */
+/** Written questions in one review, and words to type. */
 export const REVIEW_DRILLS = 6
+export const REVIEW_TYPED = 5
 
 /**
  * Spaced-repetition review: flashcards for words, a blank for grammar, the form again for conjugations. `other`: another
- * question about an item (a written one of a lesson studied), for the first few items that have one.
+ * question about an item (a written one of a lesson studied), for the first few items that have one. `harder`: a word
+ * that was known the last time, to type. `best`: which of several questions to ask (the one asked longest ago).
  */
-export function buildReviewSession(ids: readonly string[], lookup: ItemLookup, rng: Rng, limit = 20, other?: (id: string) => Question | undefined): Question[] {
+export function buildReviewSession(
+  ids: readonly string[],
+  lookup: ItemLookup,
+  rng: Rng,
+  limit = 20,
+  other?: (id: string) => Question | undefined,
+  { harder, best = (qs) => qs[0] }: { harder?: (v: VocabItem) => Question | undefined; best?: (qs: Question[]) => Question } = {},
+): Question[] {
   const out: Question[] = []
   let others = 0
+  let typed = 0
   for (const id of ids) {
     if (out.length >= limit) break
     const written = others < REVIEW_DRILLS ? other?.(id) : undefined
     if (written) {
       others++
       out.push(written)
-    } else if (lookup.vocab.has(id)) out.push(flashQuestion(id))
-    else {
+    } else if (lookup.vocab.has(id)) {
+      const more = typed < REVIEW_TYPED ? harder?.(lookup.vocab.get(id)!) : undefined
+      if (more) typed++
+      out.push(more ?? flashQuestion(id))
+    } else {
       const p = lookup.grammar.get(id)
-      if (p) out.push(grammarFillQuestion(p, p.fill[Math.floor(rng() * p.fill.length)], rng))
+      if (p) out.push(best(shuffle(p.fill, rng).map((f) => grammarFillQuestion(p, f, rng))))
       else {
         const q = conjQuestionForId(id, lookup.vocab, rng) ?? lookup.other?.(id, rng)
         if (q) out.push(q)

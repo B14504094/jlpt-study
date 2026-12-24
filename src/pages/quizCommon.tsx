@@ -77,12 +77,12 @@ export function quizPath(config: QuizConfig, seed: number, fingerprint?: string,
 }
 
 /** A config to edit: `mistakes` and `due` mean the learner's own lists again, and the questions are for this learner. */
-export function withoutLists({ lists: _lists, reader: _reader, ...config }: QuizConfig): QuizConfig {
+export function withoutLists({ lists: _lists, reader: _reader, pick: _pick, ...config }: QuizConfig): QuizConfig {
   return config
 }
 
 /** A config for new questions: made the new way, for this learner. (The same questions again keep the config as it is.) */
-export const forNewQuestions = (config: QuizConfig, reader: Reader): QuizConfig => ({ ...config, v: 3, reader })
+export const forNewQuestions = ({ pick: _pick, ...config }: QuizConfig, reader: Reader): QuizConfig => ({ ...config, v: 3, reader })
 
 export function countSummary(t: ReturnType<typeof useT>, count: QuizConfig['count']): string {
   return count === 'all' ? t('quiz.count.all') : t('quiz.summary.questions', { n: num(count) })

@@ -25,6 +25,7 @@ import {
   type VerbForm,
   type Written,
 } from './conjugate.ts'
+import { freshen, type Memory } from './asked.ts'
 import { wordFurigana } from './furigana.ts'
 import { mulberry32, shuffle, type Rng } from './rng.ts'
 import { ja, loc, type McQuestion, type Question, type TypeQuestion } from './types.ts'
@@ -625,6 +626,14 @@ export function buildConjSession(vocab: readonly VocabItem[], cfg: DrillConfig, 
   }
   return out
 }
+
+/** The same drill with verbs the learner was not asked for in that form before, where there are any. */
+export function freshConjSession(vocab: readonly VocabItem[], cfg: DrillConfig, rng: Rng, memory: Memory): Question[] {
+  return freshen(() => buildConjSession(vocab, cfg, rng), memory, conjShape, (a, b) => a.itemIds[0] === b.itemIds[0])
+}
+
+/** What may take the place of a conjugation question: one of the same kind about the same form. */
+export const conjShape = (q: Question): string => `${q.kind}|${q.kind === 'mc' ? q.variant : ''}|${'form' in q ? q.form : ''}|${'ending' in q ? q.ending : ''}`
 
 // ---------- checkpoints ----------
 

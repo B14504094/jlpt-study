@@ -1,6 +1,7 @@
 import { useMemo } from 'react'
 import { Link } from 'react-router'
 import { goneIds } from '../data/index.ts'
+import type { VocabItem } from '../data/schema.ts'
 import { useItems, type ItemData } from '../data/items.ts'
 import { loadDrillsOf, loadOptions } from '../data/options.ts'
 import { useT } from '../i18n/index.ts'
@@ -8,11 +9,15 @@ import { drillAllowed, drillQuestion } from '../lib/drills.ts'
 import { reviewOptionItems } from '../lib/optionScope.ts'
 import { buildReviewSession, isKnownItem } from '../lib/questions.ts'
 import { typePrefs } from '../lib/practiceTypes.ts'
+import { memoryOf, oldestFirst } from '../lib/asked.ts'
+import { signature } from '../lib/practiceMix.ts'
+import { harderReview } from '../lib/practiceSession.ts'
 import { mulberry32, randomSeed, shuffle } from '../lib/rng.ts'
 import { useResumable } from '../lib/resume.ts'
 import { useJapaneseVoice } from '../lib/speech.ts'
 import { dayNumber, dueIds } from '../lib/srs.ts'
 import type { Question } from '../lib/types.ts'
+import { useAsked } from '../store/asked.ts'
 import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
 import { Session } from '../components/Session.tsx'
@@ -49,13 +54,16 @@ function ReviewBody({ all }: { all: ItemData }) {
     const rng = mulberry32(seed)
     const { offTypes, typeScope } = useSettings.getState()
     const prefs = typePrefs(offTypes, {}, voice, typeScope)
+    const memory = memoryOf(useAsked.getState().map)
     const [drills] = await Promise.all([loadDrillsOf(due.slice(0, REVIEW_SIZE), studiedIn(all, cards)), loadOptions(reviewOptionItems(due, all))])
     // Some of the words and grammar points come back in a written question of a lesson studied.
     const written = (id: string) => {
-      const d = shuffle(drills.get(id) ?? [], rng).find((x) => drillAllowed(x, prefs))
-      return d && drillQuestion(d, rng)
+      const [q] = oldestFirst(shuffle(drills.get(id) ?? [], rng).filter((x) => drillAllowed(x, prefs)).map((d) => drillQuestion(d, rng)), memory)
+      // (One that was right already leaves the place to another word's.)
+      return q && memory.of(signature(q))?.result !== 'right' ? q : undefined
     }
-    setRun({ seed, questions: buildReviewSession(due, lookupOf(all), rng, REVIEW_SIZE, written) })
+    const more = { harder: (v: VocabItem) => harderReview(v, prefs, memory), best: (qs: Question[]) => oldestFirst(qs, memory)[0] }
+    setRun({ seed, questions: buildReviewSession(due, lookupOf(all), rng, REVIEW_SIZE, written, more) })
   })
 
   if (run) {

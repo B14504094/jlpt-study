@@ -10,16 +10,18 @@ import {
   DRILL_KINDS,
   GROUP_KEY,
   N5_VERB_FORMS,
-  buildConjSession,
+  freshConjSession,
   checkpointVerbForms,
   drillPool,
   type ConjTarget,
   type DrillConfig,
 } from '../lib/conjDrill.ts'
 import { PASS_SHARE, doneKey } from '../lib/path.ts'
+import { memoryOf } from '../lib/asked.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import type { Question } from '../lib/types.ts'
 import { DRILL_SIZES, cleanDrill, useDrill, type DrillSettings } from '../store/drill.ts'
+import { useAsked } from '../store/asked.ts'
 import { useProgress } from '../store/progress.ts'
 import { FormName } from '../components/conj.tsx'
 import { LangText } from '../components/Loc.tsx'
@@ -313,7 +315,7 @@ function Run({ words }: { words: readonly VocabItem[] }) {
   const build = (): { seed: number; questions: Question[] } => {
     const seed = randomSeed()
     const settings = cleanDrill(useDrill.getState())
-    const questions = canStart(settings) ? buildConjSession(words, toConfig(settings), mulberry32(seed)) : []
+    const questions = canStart(settings) ? freshConjSession(words, toConfig(settings), mulberry32(seed), memoryOf(useAsked.getState().map)) : []
     return { seed, questions }
   }
   const [run, setRun] = useState(build)

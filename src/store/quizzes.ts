@@ -1,7 +1,7 @@
 import { create } from 'zustand'
 import { createJSONStorage, persist } from 'zustand/middleware'
 import { z } from 'zod'
-import { MAX_COUNT, MAX_MINUTES, MAX_SECONDS, PERSONAL, QTYPES, asCount, encodeQuiz, type QuizConfig } from '../lib/customQuiz.ts'
+import { MAX_COUNT, MAX_MINUTES, MAX_SECONDS, PERSONAL, QTYPES, isPick, asCount, encodeQuiz, type QuizConfig } from '../lib/customQuiz.ts'
 import { movedId, newKanjiLessons } from '../data/movedIds.ts'
 import { splitParts } from '../data/topicSplits.ts'
 import { safeStorage, syncAcrossTabs } from './safeStorage.ts'
@@ -44,6 +44,7 @@ const ConfigSchema = z.object({
   v: z.union([z.literal(2), z.literal(3)]).optional(),
   allVerbs: z.boolean().optional(),
   reader: z.enum(['chinese', 'other']).optional(),
+  pick: z.string().refine(isPick).optional(),
 })
 
 const PresetSchema = z.object({ id: z.string(), name: z.string().max(60), config: ConfigSchema, at: z.number() })
@@ -108,7 +109,7 @@ export const useQuizzes = create<QuizzesState & QuizzesActions>()(
         set((s) => {
           const clean = name.trim().slice(0, 60)
           // Saving under a name that exists replaces that preset. The lists and the reader are not kept: a preset uses the live ones.
-          const { lists: _lists, reader: _reader, ...live } = config
+          const { lists: _lists, reader: _reader, pick: _pick, ...live } = config
           const preset: QuizPreset = { id: newId(), name: clean, config: live, at: Date.now() }
           return { presets: [preset, ...s.presets.filter((p) => p.name !== clean)].slice(0, MAX_PRESETS) }
         }),

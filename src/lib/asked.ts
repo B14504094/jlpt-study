@@ -125,6 +125,10 @@ export function freshen<Q extends Question>(draw: () => Q[], memory: Memory, sha
   return out
 }
 
+/** The same questions, the ones to ask first at the front: never asked or missed, then those asked longest ago. */
+export const oldestFirst = <Q extends Question>(qs: readonly Q[], memory: Memory): Q[] =>
+  qs.map((q) => [q, freshness(signature(q), memory)] as const).sort((a, b) => a[1] - b[1]).map(([q]) => q)
+
 /** Of several whole draws, the one with the fewest questions asked before (and those asked longest ago). */
 export function freshestOf<T>(draw: (i: number) => T, questions: (x: T) => readonly Question[], memory: Memory, draws = 16): T {
   let best = draw(0)

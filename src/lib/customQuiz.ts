@@ -250,7 +250,17 @@ export interface QuizConfig {
   allVerbs?: boolean
   /** Whose questions these are (QuizContent.reader), frozen when the quiz is run or shared. */
   reader?: Reader
+  /**
+   * The questions of a quiz with a number of them (`v` 3), when some of its sources' were asked before: `PICK_WIDTH`
+   * characters each, a hash of the item and the type (quizDeck.ts: pickUnseen).
+   */
+  pick?: string
 }
+/** 5 characters for the item, 1 for the type. */
+export const PICK_WIDTH = 6
+/** Above this many questions a link would get too long. */
+export const PICK_MAX = 200
+export const isPick = (x: string) => x.length > 0 && x.length % PICK_WIDTH === 0 && x.length <= PICK_WIDTH * PICK_MAX && /^[0-9a-z]+$/.test(x)
 
 export const COUNT_CHOICES = [10, 20, 50, 100, 200, 500] as const
 /** Only to refuse nonsense in a link or a save: above everything the app has. */
@@ -943,6 +953,7 @@ export function encodeQuiz({ config, seed, fingerprint, vs }: SharedQuiz): strin
   if (config.v) p.set('v', String(config.v))
   if (config.allVerbs) p.set('av', '1')
   if (config.reader) p.set('rd', config.reader)
+  if (config.v === 3 && config.pick) p.set('pick', config.pick)
   p.set('seed', String(seed >>> 0))
   if (fingerprint) p.set('fp', fingerprint)
   if (vs) p.set('vs', `${vs.correct}-${vs.total}`)
@@ -987,6 +998,8 @@ export function decodeQuiz(search: string | URLSearchParams): SharedQuiz | undef
   if (v === 3 && p.get('av') === '1') config.allVerbs = true
   const reader = p.get('rd')
   if (reader === 'chinese' || reader === 'other') config.reader = reader
+  const pick = p.get('pick')
+  if (v === 3 && typeof count === 'number' && pick && isPick(pick)) config.pick = pick
   const fp = p.get('fp')
   const vs = /^(\d{1,6})-(\d{1,6})$/.exec(p.get('vs') ?? '')
   const score = vs && { correct: Number(vs[1]), total: Number(vs[2]) }

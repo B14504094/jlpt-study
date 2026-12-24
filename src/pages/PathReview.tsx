@@ -1,13 +1,15 @@
-import { useMemo } from 'react'
-import { Navigate, useParams } from 'react-router'
+import { useEffect, useMemo } from 'react'
+import { Navigate, useLocation, useNavigate, useParams } from 'react-router'
 import { parseLevelParam, useOutline, type LevelOutline } from '../data/index.ts'
 import { useQuizContent } from '../data/quizContent.ts'
 import type { Level } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { quizFingerprint, buildQuiz, reviewConfig, type QuizContent } from '../lib/customQuiz.ts'
+import { freshestOf, memoryOf } from '../lib/asked.ts'
 import { effectiveOff } from '../lib/practiceTypes.ts'
 import { PASS_SHARE, doneKey, reviewCovers } from '../lib/path.ts'
 import { randomSeed } from '../lib/rng.ts'
+import { useAsked } from '../store/asked.ts'
 import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
 import { PageHeader } from '../components/ui.tsx'
@@ -17,6 +19,9 @@ import { QuizRun } from './Quiz.tsx'
 import { StepNav } from './StepNav.tsx'
 
 const reviewPath = (level: Level, n: number, seed: number) => `/level/${level}/review/${n}/${seed}`
+
+/** Draws of a new review to choose from. */
+const REVIEW_DRAWS = 8
 
 /**
  * A review step of the study path: a short quiz (the custom quiz engine, Practice mode) on the steps since the
@@ -29,7 +34,7 @@ export function PathReviewPage() {
   const n = Number(params.n)
   const state = useOutline(level)
   if (!level || !Number.isInteger(n) || n < 1) return <NotFound />
-  if (!params.seed) return <Navigate to={reviewPath(level, n, randomSeed())} replace />
+  if (!params.seed) return <Navigate to={reviewPath(level, n, randomSeed())} state={{ fresh: true }} replace />
   const seed = Number(params.seed)
   if (!Number.isInteger(seed) || seed < 0) return <NotFound />
   return (
@@ -66,11 +71,21 @@ function Review({ data, n, seed, content: loaded }: { data: LevelOutline; n: num
   const off = useReviewOff()
   const config = useMemo(() => reviewConfig(level, covers, n, off), [level, covers, n, off])
   const markDone = useProgress((s) => s.markDone)
+  // A new review: of a few, the one with the fewest questions that were asked before. (A reload keeps its own.)
+  const navigate = useNavigate()
+  const { state } = useLocation() as { state: { fresh?: boolean; start?: boolean } | null }
+  useEffect(() => {
+    if (!state?.fresh) return
+    const seeds = [seed, ...Array.from({ length: REVIEW_DRAWS - 1 }, () => randomSeed())]
+    const best = freshestOf((i) => seeds[i], (s) => buildQuiz(config, content, s).map((x) => x.q), memoryOf(useAsked.getState().map), seeds.length)
+    navigate(reviewPath(level, n, best), { replace: true, state: { start: state.start } })
+  }, [state, seed, config, content, level, n, navigate])
   const built = useMemo(() => buildQuiz(config, content, seed), [config, content, seed])
   const fingerprint = useMemo(() => quizFingerprint(built), [built])
   // Only the exam's types (Settings) can make a review shorter than it should be.
   const scope = useSettings((s) => s.typeScope)
   const short = scope === 'jlpt' && built.length < config.count
+  if (state?.fresh) return null
   return (
     <QuizRun
       key={seed}

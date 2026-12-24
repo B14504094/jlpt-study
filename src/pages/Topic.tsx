@@ -6,6 +6,7 @@ import { movedSection } from '../data/topicSplits.ts'
 import { useLang, useT } from '../i18n/index.ts'
 import { readingOf, stripFurigana } from '../lib/furigana.ts'
 import { PASS_SHARE, doneKey } from '../lib/path.ts'
+import { memoryOf, oldestFirst } from '../lib/asked.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { buildTopicSession, quizRefs } from '../lib/topicDrill.ts'
 import { topicFor } from '../lib/topicReader.ts'
@@ -14,6 +15,7 @@ import { mixTypes, typeAllowed, type PracticeType } from '../lib/practiceTypes.t
 import { useJapaneseVoice } from '../lib/speech.ts'
 import type { Question } from '../lib/types.ts'
 import { useSettings } from '../store/settings.ts'
+import { useAsked } from '../store/asked.ts'
 import { useProgress } from '../store/progress.ts'
 import { Ja } from '../components/Ja.tsx'
 import { LessonEnd, around } from '../components/lesson.tsx'
@@ -157,7 +159,8 @@ function TopicDrill({ whole, level }: { whole: TopicFile; level: Level }) {
   voiceNow.current = voice
   const questions = useMemo(() => {
     const rng = mulberry32(seed)
-    const base: Question[] = buildTopicSession(file, level, rng)
+    // A drill asks all of them: new ones and missed ones first, then those from longest ago.
+    const base: Question[] = oldestFirst(buildTopicSession(file, level, rng), memoryOf(useAsked.getState().map))
     // The numbers page also asks numbers, times, dates and prices by ear (with a Japanese voice).
     if (file.id !== 'numbers' || !typeAllowed('numbers', { off: new Set(useSettings.getState().offTypes as PracticeType[]), voice: voiceNow.current })) return base
     return mixTypes([...base, ...numberQuestions(level, 4, rng)], rng)

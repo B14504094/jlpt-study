@@ -144,7 +144,7 @@ export class Round {
       this.noise.get(c)! +
       here * 300 +
       (c.sentence && this.sentences.has(c.sentence) ? 2000 : 0) +
-      (c.sentence && this.since > 0 && (this.seenAt.get(c.sentence) ?? 0) >= this.since ? 500 : 0) +
+      (c.sentence && this.since > 0 && (this.seenAt.get(c.sentence) ?? 0) >= this.since ? (past && !past.right ? 300 : 900) : 0) +
       (past && !past.right && !here ? -400 : 0) +
       Math.min(400, (past?.n ?? 0) * 40) +
       (!past && known?.has(c.item) ? 100 : 0) +

@@ -7,6 +7,7 @@ import { downloadExport, downloadJson, parseExport } from '../lib/backup.ts'
 import { reportsFile, useReports } from '../lib/reports.ts'
 import { speak, useJapaneseVoice } from '../lib/speech.ts'
 import { dayKey } from '../lib/srs.ts'
+import { useAsked } from '../store/asked.ts'
 import { cleanDrill, useDrill, type DrillSettings } from '../store/drill.ts'
 import { pickProgress, useProgress } from '../store/progress.ts'
 import { useStorageStatus } from '../store/safeStorage.ts'
@@ -53,6 +54,7 @@ export function SettingsPage() {
       useProgress.getState().replace({ ...parsed.progress, unlocked: [...new Set(['N5' as const, ...parsed.progress.unlocked])] })
       // Display preferences travel with the file; the language in use on this device stays.
       if (parsed.settings) s.set({ ...parsed.settings, lang: s.lang })
+      useAsked.getState().replace(parsed.asked)
       if (parsed.drill) useDrill.getState().set(cleanDrill(parsed.drill as Partial<DrillSettings>))
       // The store saves synchronously; a refused write (storage full) leaves the import in memory only.
       if (useStorageStatus.getState().failing) setMessage({ ok: false, text: t('settings.import.unsaved') })
@@ -186,6 +188,7 @@ export function SettingsPage() {
             onClick={() => {
               if (!window.confirm(t('settings.reset.confirm'))) return
               useProgress.getState().reset()
+              useAsked.getState().replace({})
               setMessage({ ok: true, text: t('settings.reset.done') })
             }}
           >

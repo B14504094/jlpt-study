@@ -25,6 +25,8 @@ import {
   wrongForms,
   type ConjTarget,
 } from './conjDrill.ts'
+import { freshen, type Memory } from './asked.ts'
+import { conjShape } from './conjDrill.ts'
 import { wordFurigana } from './furigana.ts'
 import { shuffle, type Rng } from './rng.ts'
 import { ENDING_JA, POLITE_ENDINGS, ja, type McQuestion, type PoliteEnding, type Question, type TypeQuestion } from './types.ts'
@@ -381,6 +383,12 @@ export function buildLessonDrill(id: ConjLessonId, taught: readonly VocabItem[],
     out.push(q)
   }
   return out
+}
+
+/** The same drill with words the learner was not asked for before, where there are any. */
+export function freshLessonDrill(id: ConjLessonId, taught: readonly VocabItem[], rng: Rng, memory: Memory): Question[] {
+  const slot = (q: Question) => `${q.itemIds[0]}|${'ending' in q ? q.ending : ''}`
+  return freshen(() => buildLessonDrill(id, taught, rng), memory, conjShape, (a, b) => slot(a) === slot(b))
 }
 
 /** Example words for a lesson: one per group (or adjective type), with an irregular form when there is one. */
