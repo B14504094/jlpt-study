@@ -10,7 +10,7 @@ Status is kept in "Where the plan stands" right below; the plan itself follows w
 
 - [x] Plan saved here; hourly task set in the session ("If the repeat-rate plan in PROGRESS.md isn't finished, carry on…"; cancel it when all is done).
 - [x] Part 1: built, tested (1,113 unit tests, 398 browser tests), LIVE since 2026-12-25 02:32 (commit b2ba75a, live smoke suite passed); the version before is tagged `before-asked`
-- [ ] Part 2 (N5): written and judged (1,420 sentences, 48 dropped; 53 dialogues with 106 questions); full check, then deploy
+- [ ] Part 2 (N5): written and judged (1,419 sentences, 49 dropped; 51 dialogues with 100 questions, 2 dropped), checked (1,137 unit tests, 400 browser tests), pushed to main for deploying; the version before is tagged `before-n5-sentences`
 - [ ] Part 3 (N4): written, judged, deployed
 - [ ] Part 4 (N3–N1 grammar): written, judged, deployed
 - [ ] Measured again after each part; final report given; hourly task cancelled
@@ -32,7 +32,7 @@ Repeats in rounds 2 to 6 (reader of Chinese; `npx tsx scripts/repeat-rate.ts`):
 
 | | before | after part 1 |
 |---|---|---|
-| N5 words | 34 53 63 65 69% | 0 0 0 4 12% |
+| N5 words | 34 53 63 65 69% | 0 0 0 4 12%, with part 2: 0 0 0 0 7% (10.3 rounds of different questions instead of 7.4) |
 | N4 words | 40 59 62 67 70% | 0 0 2 3 5% |
 | N3 words | 33 49 60 64 69% | 0 0 1 1 1% |
 | N2 words | 35 51 60 64 68% | 0 0 0 0 1% |

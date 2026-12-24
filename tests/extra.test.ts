@@ -190,6 +190,8 @@ wrong: {切手|きって} / {雑誌|ざっし} / {時計|とけい}`
     expect((await check(good.replace('{雑誌|ざっし}', '{切手|きって}'))).join()).toContain('not all different')
     expect((await check(good.replace('。\nmean', '\nmean'))).join()).toContain('no 。')
     expect((await check(good.replace(' | 早餐後我吃藥。', ''))).join()).toContain('English and Chinese')
+    expect((await check(good.replace('早餐後我吃藥。', '早上說『おはよう』。'))).join()).toContain('stands in 「 」')
+    expect(await check(good.replace('早餐後我吃藥。', '他說『我吃藥』。'))).toEqual([])
   })
 
   it('refuses a talk whose right answer is the longest, or stands there in characters', async () => {

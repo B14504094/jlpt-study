@@ -49,6 +49,8 @@ export function sameScene(a: string, b: string, own: string, tokenizer: FullToke
 
 const loc = (label: string, l: Localized, max?: { en: number; zhHant: number }): string[] => [
   ...proseProblems(label, l, false),
+  // (A 『 』 inside 「 」 is the nested form.)
+  ...(/『[^』]*[ぁ-ヿ][^』]*』/.test(l.zhHant.replace(/「[^」]*」/g, '')) ? [`${label}: Japanese inside Chinese stands in 「 」, not 『 』`] : []),
   ...(max && plain(l.en).length > max.en ? [`${label}: the English is too long (${plain(l.en).length}, at most ${max.en})`] : []),
   ...(max && plain(l.zhHant).length > max.zhHant ? [`${label}: the Chinese is too long (${plain(l.zhHant).length}, at most ${max.zhHant})`] : []),
 ]

@@ -24,6 +24,9 @@ ja: この《{薬|くすり}》は{苦|にが}いですから、{子供|こど�
 - `wrong`: **four** other words in the same form (verbs with verbs in the same ending, nouns with nouns), words of this level or an
   easier one. Put each into the sentence: a native must say "nobody says that". Not a word that is only less likely (「（パン）を
   {買|か}います」 can take anything one can buy; make the sentence point to the word instead: トースト, バター…).
+- **Not silly**: at least two of the four belong to the same area as the word (for メール: {電話|でんわ}, {手紙|てがみ}, {切手|きって}; for a verb: verbs of the same kind of
+  action), and the sentence still rules them out for certain. 「パソコンで（　）を{読|よ}みました」 with トマト / {傘|かさ} / {靴|くつ} needs no Japanese. Not the same
+  four options for word after word. If a closer option would be arguable, take the safe one.
 - **Different from the example** the list shows, and the two of a word different from each other: another everyday situation, or another
   use of the word. Another name, number, place or day does not count.
 - **Short**: 8 to 22 characters, one idea. Real life: home, school, work, shops, trains, phone, weather, health, friends, travel.
