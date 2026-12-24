@@ -343,6 +343,9 @@ export function buildVocabPractice(lesson: readonly VocabItem[], opts: PracticeO
   round.take(left(), (c) => traps.has(c.item) && c.type === 'meaning')
   // Words in sentences, some readings and a few other kinds; then whatever is left to ask.
   const plain = (c: Candidate) => c.group !== 'written' && c.group !== 'typedKanji' && readOk(c)
+  // Some of the words are learned and some are not: those that are not each get a question, also one without a sentence.
+  const learned = lesson.filter((v) => opts.known?.has(v.id)).length
+  if (learned > 0 && learned < lesson.length) for (const v of shuffle(lesson, rng)) if (!opts.known!.has(v.id) && left() > 0 && !round.out.some((c) => c.item === v.id)) round.take(1, (c) => c.item === v.id && plain(c))
   round.take(left(), (c) => plain(c) && (c.group !== 'other' || round.count((x) => x.group === 'other') < BARE_MAX))
   round.take(left(), plain)
   // All asked: again, those from longest ago first.

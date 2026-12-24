@@ -147,7 +147,7 @@ export class Round {
       (c.sentence && this.since > 0 && (this.seenAt.get(c.sentence) ?? 0) >= this.since ? (past && !past.right ? 300 : 900) : 0) +
       (past && !past.right && !here ? -400 : 0) +
       Math.min(400, (past?.n ?? 0) * 40) +
-      (!past && known?.has(c.item) ? 100 : 0) +
+      (!past && known?.has(c.item) ? 300 : 0) +
       (!past && !here && c.type === first ? -300 : 0) +
       Math.abs(tierOf(c.type) - want) * (past ? 60 : 15) +
       80 * Math.log(1 + (this.types.get(c.type) ?? 0)) -

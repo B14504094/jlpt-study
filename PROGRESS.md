@@ -9,13 +9,38 @@ Status is kept in "Where the plan stands" right below; the plan itself follows w
 ### Where the plan stands
 
 - [x] Plan saved here; hourly task set in the session ("If the repeat-rate plan in PROGRESS.md isn't finished, carry on…"; cancel it when all is done).
-- [ ] Part 1: built, tested, deployed
+- [x] Part 1: built, tested (1,113 unit tests, 398 browser tests), pushed to main for deploying; the version before is tagged `before-asked`
 - [ ] Part 2 (N5): written, judged, deployed
 - [ ] Part 3 (N4): written, judged, deployed
 - [ ] Part 4 (N3–N1 grammar): written, judged, deployed
 - [ ] Measured again after each part; final report given; hourly task cancelled
 
 Decisions taken alone, and things skipped (for the report):
+
+- **What is remembered** (`src/lib/asked.ts`, `src/store/asked.ts`, browser storage `jlpt.asked.v1`): a short hash of each question and one number (the minute its round began, and right / wrong / skipped). At most 8,000 questions (under 200 KB); the oldest go. It is in the export file (`asked`, optional: older files still load), and Settings → reset clears it.
+- **How a round is picked** (`src/lib/freshPick.ts`): everything a lesson can ask is laid out; never asked first, then asked longest ago. A missed question counts as new again only when its word has no other question left. "Ask again soon" means first thing in the next round or review, with another question; it is not pushed back into the same round.
+- **Skipped** questions count as seen but not as answered, so a lesson is "done" only when each one was answered.
+- **Review**: a word known the last time comes back to be typed (reading or dictation), at most 5 a review, then as a card again. Path reviews take the best of 8 draws.
+- **Custom quizzes with a number** (up to 200): a new quiz keeps its choice in the address (`pick=`), so a reload, resume or shared link has the same questions. "Go through all", links and recent quizzes without it are untouched.
+- **Not remembered**: kana drills, speed rounds, checkpoints and mock exams (they are tests, or have no fixed questions).
+- **Limits in the test** (`tests/repeat-rate.test.ts`): words 5% in round 2 and 10% in round 6, measured over all lessons of a level; N5 has 13% in round 6 until part 2 is in, because lessons 1, 2, 36 and 37 have only 51 to 64 questions.
+
+Repeats in rounds 2 to 6 (reader of Chinese; `npx tsx scripts/repeat-rate.ts`):
+
+| | before | after part 1 |
+|---|---|---|
+| N5 words | 34 53 63 65 69% | 0 0 0 4 12% |
+| N4 words | 40 59 62 67 70% | 0 0 2 3 5% |
+| N3 words | 33 49 60 64 69% | 0 0 1 1 1% |
+| N2 words | 35 51 60 64 68% | 0 0 0 0 1% |
+| N1 words | 32 51 57 63 68% | 0 0 0 0 1% |
+| N5 grammar | 34 52 55 70 75% | 0 0 0 0 2% |
+| N4 grammar | 25 53 61 67 80% | 0 0 0 5 19% |
+| N3 grammar | 53 64 80 85 88% | 0 0 11 64 100% |
+| N2 grammar | 56 71 82 87 92% | 0 0 10 39 88% |
+| N1 grammar | 50 69 82 89 89% | 0 0 2 50 99% |
+
+(N3 to N1 grammar still repeats from round 4 on because a lesson has only about 4.5 rounds of questions: part 4.)
 
 ### The plan, word for word
 
