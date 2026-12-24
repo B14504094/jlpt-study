@@ -657,6 +657,9 @@ again once, 21 of those passed: **464 questions** (12 dropped).
 
 ## Lessons in packs: few files a page (2026-12-24)
 
+**Live** since 2026-12-24 (commit ae74fe9; live smoke suite 54 of 54 at the first try, 3.3 min). Counted on the live site: placement test 38 files
+(it draws its lessons at random: 36 to 38), practice of N1 vocab 5 7 files.
+
 Every lesson was a file of its own, and so were its options and strokes. A page that asks questions loaded a whole level of them, and
 GitHub Pages answers 429 ("too many requests") after several hundred files from one address.
 
