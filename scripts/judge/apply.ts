@@ -289,7 +289,7 @@ function applyRow(r: Row, A: Verdict, B: Verdict) {
     case 'drill': {
       // Fewer options are still a question; anything else the judges say needs another text (scripts/drills.ts fails).
       const w = keep(r.w, L, 9)
-      if ([...flagged].some((f) => !L.includes(f)) || w.length < MIN_WRONG) return fail()
+      if ([...flagged].some((f) => !L.includes(f)) || w.length < DRILL_WRONG) return fail()
       if (!bothOk && w.length === r.w.length) return fail()
       if (w.length < r.w.length) shorter.set(id, r.w.map((_, i) => !flagged.has(L[i])))
       passed.set(r.key, { ...r, w })
@@ -301,6 +301,8 @@ function applyRow(r: Row, A: Verdict, B: Verdict) {
   }
 }
 
+/** The fewest wrong options of a written question of a lesson (scripts/lib/drills.ts). */
+const DRILL_WRONG = 2
 /** Written questions of the lessons that lose an option: which of their wrong ones stay. */
 const shorter = new Map<string, boolean[]>()
 function shortenDrills() {
@@ -329,11 +331,15 @@ const sets = process.argv.slice(2)
 for (const set of sets) {
   const index = load<Index>(set, 'index.json')
   const rows = new Map(load<Row[]>(set, 'rows.json').map((r) => [r.key, r]))
-  const controls = new Map(controlRows([...new Set(index.map((b) => b.type))]).map((r) => [r.key, (r.data as { bad: string }).bad]))
+  const planted = controlRows([...new Set(index.map((b) => b.type))])
+  const controls = new Map(planted.map((r) => [r.key, (r.data as { bad: string }).bad]))
+  const answers = new Map([...planted, ...rows.values()].map((r) => [r.key, r.a]))
   for (const b of index) {
     const A = readVerdicts(set, 'A', b.batch)
     const B = readVerdicts(set, 'B', b.batch)
-    const p = batchProblem(b.keys, A, controls) ?? batchProblem(b.keys, B, controls)
+    const copied = b.type === 'drill' ? answers : undefined
+    const [a, z] = [batchProblem(b.keys, A, controls, copied), batchProblem(b.keys, B, controls, copied)]
+    const p = [a && `A: ${a}`, z && `B: ${z}`].filter(Boolean).join('; ')
     if (p) {
       console.log(`skipped ${set} ${b.batch}: ${p}`)
       continue

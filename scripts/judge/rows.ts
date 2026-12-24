@@ -6,7 +6,7 @@
  * Sets: `authored` (written questions), `words`, `kanji`, `forms` (generated ones), `derived` (made from authored
  * sentences: typed cloze, error spotting, transformation), and `redo` (questions changed since they were judged).
  */
-import { mkdirSync, rmSync, writeFileSync } from 'node:fs'
+import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { LEVELS, type Level, type VocabItem } from '../../src/data/schema.ts'
 import { stripFurigana } from '../../src/lib/furigana.ts'
@@ -20,6 +20,8 @@ const OUT = '.judge'
 
 /** Batch size in characters: about 150–300 questions. */
 const MAX = 15000
+/** … and of the lessons' written questions, which take longer to read: a judge gets two of these at most. */
+const DRILL_CHARS = 13000
 
 export function writeBatches(set: string, rows: readonly Row[], max = MAX) {
   const dir = join(OUT, set)
@@ -32,7 +34,7 @@ export function writeBatches(set: string, rows: readonly Row[], max = MAX) {
     let cur: (typeof batches)[number] | undefined
     for (const r of rows.filter((x) => x.type === type)) {
       const size = r.line.length + (r.head?.length ?? 0)
-      if (!cur || cur.size + size > max) batches.push((cur = { type, rows: [], size: 0 }))
+      if (!cur || cur.size + size > (type === 'drill' ? Math.min(max, DRILL_CHARS) : max)) batches.push((cur = { type, rows: [], size: 0 }))
       cur.rows.push(r)
       cur.size += size
     }
@@ -70,7 +72,9 @@ function changed(): Row[] {
   const rows = [...authored(), ...(process.argv.includes('derived') ? derived() : [])]
   const bad = new Set(storedAuthored(checked, rows.filter((r) => !DERIVED.includes(r.type))).filter((x) => ledgerProblem(x, ledger)).map((x) => x.key))
   const ok = new Set(storedDerived(checked).filter((x) => !ledgerProblem(x, ledger)).map((x) => x.key))
-  return rows.filter((r) => (DERIVED.includes(r.type) ? !ok.has(r.key) : bad.has(r.key)))
+  // `--not=redo1`: another set is with the judges already.
+  const others = new Set(process.argv.flatMap((a) => (a.startsWith('--not=') ? (JSON.parse(readFileSync(join(OUT, a.slice(6), 'rows.json'), 'utf8')) as Row[]).map((r) => r.key) : [])))
+  return rows.filter((r) => !others.has(r.key) && (DERIVED.includes(r.type) ? !ok.has(r.key) : bad.has(r.key)))
 }
 /** The questions of a set that did not pass, or were changed since (`ff2`: false friends with another trap). */
 function again(set: string): Row[] {
@@ -92,7 +96,7 @@ function newForms(): Row[] {
 const DERIVED = ['cz', 'typed', 'spot', 'rewrite']
 
 if (process.argv[1]?.endsWith('rows.ts')) {
-  for (const set of process.argv.slice(2)) {
+  for (const set of process.argv.slice(2).filter((a) => !a.startsWith('--'))) {
     const rows = set.startsWith('redo') ? changed() : set === 'new-forms' ? newForms() : /^(ko|ff|kz|odk)\d$/.test(set) ? again(set.slice(0, -1)) : allRows(set)
     const batches = writeBatches(set, rows)
     const n: Record<string, number> = {}

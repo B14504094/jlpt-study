@@ -75,7 +75,7 @@ export function drillRows(level: Level): Row[] {
   return dataFile<Drill[]>(`drills/${level.toLowerCase()}.json`).map((d) => {
     const q = [
       d.kind === 'life' ? `life-${d.mode}` : d.kind,
-      d.parts?.map((p, i) => (i === d.bad ? `【${P(p)}】` : P(p))).join(''),
+      d.parts?.map((p, i) => (i === d.bad ? `【${P(p)}】` : P(p))).join('／'),
       d.ja && (d.read ? P(d.ja).replace(d.read, `【${d.read}】`) : P(d.ja)),
       d.ask && `ask: ${loc(d.ask)}`,
       d.mean && `meaning: ${loc(d.mean)}`,
@@ -598,9 +598,9 @@ export function controlRows(types: readonly string[]): Row[] {
     ['similar ## 駅まで歩い（　）行きます。 ## ask: You say how you get to the station. | 你在說怎麼去車站。 ## meaning: I go to the station by bus. | 我搭公車去車站。 ## why: 歩いて行く means to go on foot. | 「歩いて行く」是走路去。', 'て', ['に', 'を'], 'order'],
     ['similar ## 時間がない（　）、タクシーで行きましょう。 ## ask: You are late and suggest a taxi. | 你們快遲到了，你提議搭計程車。 ## meaning: There is no time, so let us take a taxi. | 沒時間了，搭計程車去吧。 ## why: から gives the reason. | 「から」表示理由。', 'から', ['ので', 'けど', 'まで'], 'a'],
     ['similar ## 図書館は九時（　）開きます。 ## ask: Someone asks about the library. | 有人問圖書館的事。 ## meaning: The library opens at nine. | 圖書館九點開門。 ## why: に marks a point in time. | 「に」表示時間點。', 'に', ['を', 'から', 'が'], 'b'],
-    ['mistake ## 私は【毎日】日本語を勉強します。 ## meaning: I study Japanese every day. | 我每天念日文。 ## why: Words for a point in time take に. | 表示時間的詞要加「に」。', '毎日に', ['毎日で', '毎日を'], 'order'],
-    ['mistake ## 昨日【友達に】会いました。 ## meaning: I met a friend yesterday. | 我昨天和朋友見面。 ## why: 会う takes を. | 「会う」前面要用「を」。', '友達を', ['友達で', '友達へ'], 'order'],
-    ['mistake ## 兄は【医者だ】です。 ## meaning: My older brother is a doctor. | 我哥哥是醫生。 ## why: だ and です are not used together. | 「だ」和「です」不能一起用。', '医者', ['医者の', '医者と'], 'order'],
+    ['mistake ## 私は／【毎日】／日本語を／勉強します。 ## meaning: I study Japanese every day. | 我每天念日文。 ## why: Words for a point in time take に. | 表示時間的詞要加「に」。', '毎日に', ['毎日で', '毎日を'], 'order'],
+    ['mistake ## 昨日／【友達に】／会いました。 ## meaning: I met a friend yesterday. | 我昨天和朋友見面。 ## why: 会う takes を. | 「会う」前面要用「を」。', '友達を', ['友達で', '友達へ'], 'order'],
+    ['mistake ## 弟は／【本に】／読みます。 ## meaning: My younger brother reads books. | 我弟弟看書。 ## why: What you read takes が. | 閱讀的對象用「が」。', '本が', ['本で', '本へ'], 'order'],
     ['sameKanji ## 【明日】、友達に会います。 ## meaning: I will meet a friend tomorrow. | 我明天和朋友見面。 ## why: 明日 is read あした here. | 這裡的「明日」唸「あした」。', 'あした', ['あす', 'めいじつ'], 'a'],
     ['sameKanji ## 山の【上】に家があります。 ## meaning: There is a house on top of the mountain. | 山下有一間房子。 ## why: 上 alone is read うえ. | 「上」單獨出現時唸「うえ」。', 'うえ', ['じょう', 'あが'], 'order'],
     ['life-hear ## お会計は別々になさいますか。 ## ask: At a restaurant. What is the waiter asking? | 在餐廳，店員在問什麼？ ## meaning: Would you like to pay separately? | 要分開結帳嗎？ ## why: 別々に means “separately”. | 「別々に」是分開的意思。', 'Whether you will pay separately | 要不要分開付', ['Whether you want one bill each | 要不要各付各的', 'Whether you want dessert | 要不要甜點'], 'a'],

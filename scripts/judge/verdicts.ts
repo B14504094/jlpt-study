@@ -7,6 +7,8 @@ export interface Verdict {
   /** Flagged letters, numbers, orders or words. */
   flags: string[]
   why: string
+  /** The start of the right answer as the judge copied it (`12 ok = 飲みます`): shows that the numbering did not slip. */
+  echo?: string
 }
 
 /** A third reading (`third1`, `third2` …) of options two judges passed: one fresh judge, C, whose word is enough to drop one. */
@@ -17,10 +19,10 @@ export function readVerdicts(set: string, judge: string, batch: string): Map<num
   if (!existsSync(file)) return undefined
   const out = new Map<number, Verdict>()
   for (const line of readFileSync(file, 'utf8').split(/\r?\n/)) {
-    const m = /^\s*(\d+)\.?\s+(ok|x)\b\s*([^|]*)(?:\|\s*(.*))?$/i.exec(line)
+    const m = /^\s*(\d+)\.?\s+(ok|x)\b\s*([^|=]*)(?:=\s*([^|]*))?(?:\|\s*(.*))?$/i.exec(line)
     if (!m) continue
     const flags = m[3].trim().split(/[,、\s]+/).filter(Boolean)
-    out.set(Number(m[1]), { ok: m[2].toLowerCase() === 'ok', flags, why: (m[4] ?? '').trim() })
+    out.set(Number(m[1]), { ok: m[2].toLowerCase() === 'ok', flags, why: (m[5] ?? '').trim(), ...(m[4]?.trim() && { echo: m[4].trim() }) })
   }
   return out
 }
@@ -31,10 +33,15 @@ export const lettersOf = (flags: readonly string[]) => flags.flatMap((f) => (/^[
 export const load = <T,>(set: string, file: string) => JSON.parse(readFileSync(join('.judge', set, file), 'utf8')) as T
 export type Index = { batch: string; type: string; keys: string[] }[]
 
-export function batchProblem(keys: readonly string[], v: ReadonlyMap<number, Verdict> | undefined, controls: ReadonlyMap<string, string>): string | undefined {
+const bare = (s: string) => s.replace(/[\s。、.,!?！？「」|]/g, '')
+/** `answers`: the right answer of every question, where the judges copy its start. */
+export function batchProblem(keys: readonly string[], v: ReadonlyMap<number, Verdict> | undefined, controls: ReadonlyMap<string, string>, answers?: ReadonlyMap<string, string>): string | undefined {
   if (!v) return 'missing'
   const gone = keys.filter((_, i) => !v.has(i + 1)).length
   if (gone > 0) return `${gone} of ${keys.length} questions without a verdict`
+  // (A judge who copied none at all: the planted questions have to show it.)
+  const slip = answers && [...v.values()].some((x) => x.echo) ? keys.findIndex((k, i) => !v.get(i + 1)!.echo || !bare(answers.get(k) ?? '').startsWith(bare(v.get(i + 1)!.echo!).slice(0, 4))) : -1
+  if (slip >= 0) return `question ${slip + 1} has the answer of another one (${v.get(slip + 1)!.echo ?? 'none'})`
   const mine = keys.map((k, i) => ({ k, n: i + 1 })).filter((x) => x.k.startsWith('control:'))
   const missed = mine.filter(({ k, n }) => {
     const bad = controls.get(k) ?? ''

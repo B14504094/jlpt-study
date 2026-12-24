@@ -16,6 +16,7 @@ import type { McQuestion, Question } from '../src/lib/types.ts'
 import { DEFAULT_SETTINGS, mergeSaved, pickSettings } from '../src/store/settings.ts'
 import { drillProblems, itemsOf, parseDraft } from '../scripts/lib/drills.ts'
 import { loadLevel, type LevelData } from '../scripts/lib/taught.ts'
+import { batchProblem } from '../scripts/judge/verdicts.ts'
 import { dataFile, levelFiles, n5, txt } from './helpers.ts'
 
 const why = { en: 'why', zhHant: '原因' }
@@ -238,6 +239,17 @@ wrong: きょう / こんひ
 mean: It is hot today. | 今天很熱。
 why: It is read きょう. | 唸「きょう」。`
     expect(draft(x).all.join()).toMatch(/says きょう, the answer こんにち/)
+  })
+})
+
+describe('the verdicts of a judge', () => {
+  it('count only when every line has the answer of its own question: a slip by one line is found', () => {
+    const keys = ['drill:a', 'drill:b', 'drill:c']
+    const answers = new Map([['drill:a', '飲みます'], ['drill:b', 'かけます。'], ['drill:c', 'To heat it up | 加熱']])
+    const v = (...echo: string[]) => new Map(echo.map((e, i) => [i + 1, { ok: true, flags: [], why: '', echo: e }]))
+    expect(batchProblem(keys, v('飲みま', 'かけます', 'To h'), new Map(), answers)).toBeUndefined()
+    expect(batchProblem(keys, v('飲みま', '飲みま', 'かけます'), new Map(), answers)).toMatch(/question 2/)
+    expect(batchProblem(keys, v('飲みま', 'かけます'), new Map(), answers)).toMatch(/1 of 3 questions without/)
   })
 })
 
