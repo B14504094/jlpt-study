@@ -183,6 +183,7 @@ function TopicDrill({ whole, level }: { whole: TopicFile; level: Level }) {
         vocab={EMPTY}
         grammar={EMPTY}
         mode="practice"
+        level={level}
         exitTo={back}
         onRestart={() => setSeed(randomSeed())}
         onComplete={onComplete}

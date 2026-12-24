@@ -141,6 +141,7 @@ function MockBody({ data, guide }: { data: LevelData; guide: Guide }) {
               const all = run.sections.flatMap(questionsOf)
               const score = scoreMock(level, info, all, map)
               markDone(doneKey.mock(level), Math.round((score.total.score / score.total.max) * 100))
+              useProgress.getState().studied(level)
             }
             setRun({ ...run, answers: map, at, pause: at < run.sections.length })
             window.scrollTo(0, 0)

@@ -22,8 +22,8 @@ export const ExportSchema = z.object({
   app: z.literal('jlpt-study'),
   // Version 2: made after the N5 Sentence basics split; version 3: after the conjugation lessons and review
   // steps were added; version 4: after the long topics were split; version 5: after the kanji no
-  // word uses left the numbered lessons. Older files are converted on import.
-  version: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4), z.literal(5)]),
+  // word uses left the numbered lessons; version 6: with the level studied last. Older files are converted on import.
+  version: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4), z.literal(5), z.literal(6)]),
   exportedAt: z.string(),
   settings: z
     .object({
@@ -73,6 +73,8 @@ export const ExportSchema = z.object({
     skipped: z.record(z.string(), z.number()).default({}),
     // Best speed-round scores; older exports do not have them.
     speed: z.record(z.string(), z.number().int().min(0)).default({}),
+    // The level studied last; not there before the first lesson.
+    last: levelSchema.optional(),
   }),
 })
 export type ExportFile = z.infer<typeof ExportSchema>
@@ -80,7 +82,7 @@ export type ExportFile = z.infer<typeof ExportSchema>
 export function buildExport(progress: ProgressState, settings: SettingsState, now = new Date(), drill?: DrillSettings): ExportFile {
   return {
     app: 'jlpt-study',
-    version: 5,
+    version: 6,
     exportedAt: now.toISOString(),
     settings: { ...settings },
     ...(drill ? { drill: { ...drill } } : {}),
@@ -94,6 +96,7 @@ export function buildExport(progress: ProgressState, settings: SettingsState, no
       done: progress.done ?? {},
       skipped: progress.skipped ?? {},
       speed: progress.speed ?? {},
+      ...(progress.last && { last: progress.last }),
     },
   }
 }

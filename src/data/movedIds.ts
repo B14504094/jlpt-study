@@ -2,6 +2,7 @@
  * Vocabulary ids that changed when an item moved to another level. The everyday greetings were filed as
  * N3/N2 words and now sit in N5 (M-101). Saved progress and imported backups may still hold the old ids.
  */
+import { studiedLast } from '../lib/lastLevel.ts'
 import type { Card } from '../lib/srs.ts'
 import { KANJI_LESSON_MOVES, REVIEW_MOVES } from './kanjiLessonMoves.ts'
 import { MOVED_QUIZ_IDS, TOPIC_SPLITS } from './topicSplits.ts'
@@ -190,6 +191,13 @@ export function migrateKanjiLessons<T extends StepKeyed>(state: T): T {
 export const newKanjiLessons = (level: string, old: number): number[] =>
   KANJI_LESSON_MOVES[level]?.flatMap((from, i) => (from.includes(old) ? [i + 1] : [])) ?? [old]
 
+/** Version 6: the level studied last, which Home shows, is saved; before, Home showed the hardest open level. */
+function withLastLevel<T extends StepKeyed>(state: T): T {
+  if (!isRecord(state)) return state
+  const last = studiedLast(state)
+  return last ? { ...state, last } : state
+}
+
 /** Every migration a save or backup of `version` still needs, in order. */
 export function migrateProgress<T extends StepKeyed>(state: T, version: number): T {
   let out = state
@@ -197,5 +205,6 @@ export function migrateProgress<T extends StepKeyed>(state: T, version: number):
   if (version < 3) out = migrateConjLessons(out)
   if (version < 4) out = migrateTopicSplits(out)
   if (version < 5) out = migrateKanjiLessons(out)
+  if (version < 6) out = withLastLevel(out)
   return out
 }

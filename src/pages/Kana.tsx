@@ -371,7 +371,10 @@ export function KanaTestPage() {
           quitTo="/kana"
           onFinish={(a) => {
             const correct = run.questions.filter((q, i) => a[i] === q.answer).length
-            if (correct / run.questions.length >= SKIP_PASS) markDone(doneKey.kana(), Math.round((correct / run.questions.length) * 100))
+            if (correct / run.questions.length >= SKIP_PASS) {
+              markDone(doneKey.kana(), Math.round((correct / run.questions.length) * 100))
+              useProgress.getState().studied('N5')
+            }
             setAnswers(a)
             window.scrollTo(0, 0)
           }}

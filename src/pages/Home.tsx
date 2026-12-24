@@ -1,8 +1,9 @@
 import type { ReactNode } from 'react'
 import { Link } from 'react-router'
-import { hasContent, goneIds, levelInfo, useOutline, type LevelOutline } from '../data/index.ts'
+import { hasContent, goneIds, useOutline, type LevelOutline } from '../data/index.ts'
 import { LEVELS, type Level, type PathFile, type PathStep } from '../data/schema.ts'
 import { useT, type Key } from '../i18n/index.ts'
+import { homeLevel } from '../lib/homeLevel.ts'
 import { nextStep, pathStepKey, stepLink, stepState, type PathInput } from '../lib/path.ts'
 import { stageInks } from '../lib/sheet.ts'
 import { dayNumber, dueIds, isLearned } from '../lib/srs.ts'
@@ -23,15 +24,13 @@ import { StepTitle, useForgetFinishedSkips, useLearnerPath, usePathInput } from 
 /** Home: the next step of the study path, then the reviews due, then where the learner is on the path. */
 export function HomePage() {
   const t = useT()
-  const isUnlocked = useIsUnlocked()
   const due = dueIds(
     useProgress((s) => s.cards),
     dayNumber(),
     goneIds(useSettings((s) => s.reader)),
   ).length
   const resume = useQuizRuns((s) => s.runs.length > 0)
-  // The study path of the highest open level that has one.
-  const level = [...LEVELS].reverse().find((l) => hasContent(l) && levelInfo(l).path > 0 && isUnlocked(l))
+  const level = useProgress(homeLevel)
   return (
     <div className="home">
       <h1 className="sr-only">{t('app.name')}</h1>

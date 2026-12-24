@@ -234,3 +234,141 @@ test('the builder and results fit a 375 px phone, in dark mode too, and Start is
   await expect(page.getByTestId('quiz-start')).toBeInViewport({ ratio: 1 })
   await expect(page.getByTestId('quiz-summary')).toBeInViewport({ ratio: 1 })
 })
+
+// The page proposes lessons so that a quiz can be started at once (the first word lessons, or the last ones finished). Who
+// chose something else got both: "all of N4" was N5 words 1–5 and all of N4.
+test.describe('the lessons proposed at first', () => {
+  const PROPOSED = [1, 2, 3, 4, 5].map((n) => `vocab:N5:${n}`)
+  const level = (page: Page, l: string) => page.getByRole('radiogroup', { name: 'Level' }).getByRole('radio', { name: l, exact: true }).click()
+  /** The lessons ticked, from the draft that is kept for a reload: over all levels and in order. */
+  const chosen = (page: Page) => page.evaluate(() => (JSON.parse(sessionStorage.getItem('jlpt.resume:/quiz:draft') ?? '{}') as { sources?: string[] }).sources)
+  const tick = async (page: Page, key: string) => {
+    const [kind, l] = key.split(':')
+    await level(page, l)
+    await unfold(page, `group-${kind}`)
+    await page.getByTestId(`src-${key}`).click()
+  }
+  const summary = (page: Page) => page.getByTestId('quiz-summary')
+  const open = async (page: Page, route = 'quiz') => {
+    await start(page, 'en')
+    await page.goto(`./#/${route}`)
+    await expect(page.getByTestId('quiz-start')).toBeEnabled()
+  }
+
+  test('“All of N4” is all of N4 and nothing else; what is chosen after that is added', { tag: '@live' }, async ({ page }) => {
+    await open(page)
+    await expect(summary(page)).toContainText('N5')
+    expect(await chosen(page)).toEqual(PROPOSED)
+    await level(page, 'N4')
+    // (To look at another level is not to choose.)
+    expect(await chosen(page)).toEqual(PROPOSED)
+    await page.getByTestId('quick-level').click()
+    await expect(summary(page)).toContainText('All of N4')
+    await expect(summary(page)).not.toContainText('N5')
+    expect((await chosen(page))!.filter((k) => !k.includes(':N4:'))).toEqual([])
+    // Mixed on purpose.
+    await tick(page, 'vocab:N5:2')
+    await tick(page, 'grammar:N3:1')
+    const all = (await chosen(page))!
+    expect(all.filter((k) => !k.includes(':N4:'))).toEqual(['vocab:N5:2', 'grammar:N3:1'])
+    expect(all.length).toBeGreaterThan(50)
+    await expect(page.getByTestId('quiz-start')).toBeEnabled()
+  })
+
+  test('one lesson, or all of a kind, takes their place as well, also after the size, the mode and a reload', async ({ page }) => {
+    await open(page)
+    await page.getByRole('radiogroup', { name: 'Number of questions' }).getByRole('radio', { name: '10', exact: true }).click()
+    await page.getByRole('radiogroup', { name: 'Mode' }).getByRole('radio', { name: 'Test' }).click()
+    await page.reload()
+    await expect(page.getByTestId('quiz-start')).toBeEnabled()
+    await tick(page, 'vocab:N5:7')
+    expect(await chosen(page)).toEqual(['vocab:N5:7'])
+    await expectCount(page, '10 questions')
+    await expect(page.getByTestId('src-vocab:N5:1').getByRole('checkbox')).not.toBeChecked()
+    // Chosen by the learner now: a reload keeps it, and the next one is added.
+    await page.reload()
+    await tick(page, 'vocab:N5:8')
+    expect(await chosen(page)).toEqual(['vocab:N5:7', 'vocab:N5:8'])
+
+    // Left and opened again: proposed anew.
+    await page.goto('./#/')
+    await page.goto('./#/quiz?level=N4')
+    await expect(page.getByTestId('quiz-start')).toBeEnabled()
+    expect(await chosen(page)).toEqual(PROPOSED.map((k) => k.replace('N5', 'N4')))
+    await unfold(page, 'group-grammar')
+    await page.getByTestId('group-grammar').getByRole('button', { name: /^Select all/ }).click()
+    const all = (await chosen(page))!
+    expect(all.length).toBeGreaterThan(10)
+    expect(all.every((k) => k.startsWith('grammar:N4:'))).toBe(true)
+  })
+
+  test('two quick choices are both kept', async ({ page }) => {
+    await open(page)
+    await unfold(page, 'group-kanji')
+    await page.evaluate(() => {
+      for (const id of ['src-kanji:N5:1', 'src-kanji:N5:2']) document.querySelector<HTMLElement>(`[data-testid="${id}"] input`)!.click()
+    })
+    expect(await chosen(page)).toEqual(['kanji:N5:1', 'kanji:N5:2'])
+  })
+
+  test('a learner who took one of them out keeps the others', async ({ page }) => {
+    await open(page)
+    await tick(page, 'vocab:N5:3')
+    const left = PROPOSED.filter((k) => k !== 'vocab:N5:3')
+    expect(await chosen(page)).toEqual(left)
+    await tick(page, 'vocab:N4:1')
+    expect(await chosen(page)).toEqual([...left, 'vocab:N4:1'])
+  })
+
+  test('the last lessons finished give way too', async ({ page }) => {
+    const { default: words } = await import('../src/data/vocab/n5.json', { with: { type: 'json' } })
+    const ids = (words as { id: string; lesson: number }[]).filter((v) => v.lesson === 1).map((v) => v.id)
+    await page.addInitScript(
+      (cards) => localStorage.setItem('jlpt.progress.v1', JSON.stringify({ state: { cards, unlocked: ['N5'] }, version: 6 })),
+      Object.fromEntries(ids.map((id) => [id, { ef: 2.5, iv: 1, reps: 1, due: 30_000, lapses: 0 }])),
+    )
+    await open(page)
+    expect(await chosen(page)).toEqual(['vocab:N5:1'])
+    await level(page, 'N4')
+    await page.getByTestId('quick-level').click()
+    expect((await chosen(page))!.filter((k) => !k.includes(':N4:'))).toEqual([])
+  })
+
+  test('a shared link, a saved quiz and a recent one are kept when something is added', async ({ page }) => {
+    await start(page, 'en')
+    // From a link: "Change it".
+    await page.goto('./#/quiz/take/12?src=vocab:N5:1,vocab:N5:2&types=meaning&n=10&order=mixed&mode=practice&v=3&rd=other&seed=12')
+    await page.getByRole('link', { name: 'Change it' }).click()
+    await expect(page.getByTestId('quiz-start')).toBeEnabled()
+    await tick(page, 'vocab:N4:1')
+    expect(await chosen(page)).toEqual(['vocab:N5:1', 'vocab:N5:2', 'vocab:N4:1'])
+    await unfold(page, 'quiz-keep')
+    await page.getByTestId('preset-name').fill('Mine')
+    await page.getByTestId('preset-save').click()
+    await expect(page.getByTestId('presets')).toContainText('Mine')
+
+    // The saved quiz, opened over lessons that were only proposed.
+    await page.goto('./#/')
+    await page.goto('./#/quiz')
+    await expect(page.getByTestId('quiz-start')).toBeEnabled()
+    expect(await chosen(page)).toEqual(PROPOSED)
+    const row = page.getByTestId('presets').getByRole('listitem')
+    await row.getByRole('button', { name: /Mine/ }).click()
+    await page.getByRole('button', { name: 'Edit', exact: true }).click()
+    expect(await chosen(page)).toEqual(['vocab:N5:1', 'vocab:N5:2', 'vocab:N4:1'])
+    await tick(page, 'kanji:N3:1')
+    expect(await chosen(page)).toEqual(['vocab:N5:1', 'vocab:N5:2', 'vocab:N4:1', 'kanji:N3:1'])
+  })
+
+  test('that they were proposed is not part of the quiz: its link and the saved quiz do not have it', async ({ page }) => {
+    await open(page)
+    await unfold(page, 'quiz-keep')
+    await page.getByTestId('preset-name').fill('As proposed')
+    await page.getByTestId('preset-save').click()
+    const saved = await page.evaluate(() => Object.values(localStorage).filter((x) => x.includes('As proposed')).join())
+    expect(saved).toContain('vocab:N5:5')
+    expect(saved).not.toContain('proposed":')
+    await page.getByTestId('quiz-share').click()
+    expect(await page.getByTestId('share-link').inputValue()).not.toContain('proposed')
+  })
+})

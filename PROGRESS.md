@@ -735,3 +735,21 @@ site saves in the browser is cleared before each test. Counted on a local server
 
 A bug found on the way: a practice of N3 lesson 29 also counted N5 words of *their* lesson 29 as its own, because the lesson number was compared
 without the level (`withItems` in `src/data/index.ts`).
+
+## Home follows the learner; the proposed quiz gives way (2026-12-24)
+
+**Home.** It showed the hardest open level, so 「解鎖所有級別」 sent a beginner to N1. Now it shows the level of the lesson or path step studied last
+(`homeLevel` in `src/lib/homeLevel.ts`); before the first one, the highest level a checkpoint or the placement test opened, or N5. Only Home
+and the level pages read the setting, and the level pages only ask it whether they are open.
+- Studied means: a question answered in a lesson's practice, speed round, topic or conjugation lesson, a reading or listening item, a review of the
+  path, a mock exam finished, the kana test passed. Not: looking at a page, Review, Mistakes and custom quizzes (they mix levels).
+- A checkpoint or placement test that opens a harder level still moves Home there, as before. It never moves it back.
+- It is saved as `last` in the progress (version 6, also in backups). For older saves it is worked out once from the days in the cards and finished
+  steps (`studiedLast` in `src/lib/lastLevel.ts`): the level with the newest lesson, old words reviewed today do not count.
+
+**Custom quiz.** The lessons the page proposes (the first five, or the last ones finished) are marked `proposed` in the draft. The first
+choice replaces them; everything after is added, so levels can still be mixed. Taking one of them out is a choice too and keeps the others.
+Size, mode, question types and looking at another level are not choices of lessons. Quizzes from a link, saved or recent ones never have the mark.
+
+**Tests.** `tests/home-level.test.ts`, `e2e/home-level.spec.ts`, "the lessons proposed at first" in `e2e/custom-quiz.spec.ts`; run against the version
+before, they fail with the two reported faults. The tag before it is `before-home-level` = ae74fe9.

@@ -100,6 +100,7 @@ function PracticeRun({ data, words, strokes, parts, folded, drills, kind, lesson
         vocab={data.vocabById}
         grammar={data.grammarById}
         mode="practice"
+        level={level}
         exitTo={exitTo}
         note={
           short && (

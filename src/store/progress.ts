@@ -3,6 +3,7 @@ import { createJSONStorage, persist } from 'zustand/middleware'
 import { migrateMovedIds, migrateProgress } from '../data/movedIds.ts'
 import { LEVELS, type Level } from '../data/schema.ts'
 import { ExportSchema } from '../lib/backup.ts'
+import { afterOpening } from '../lib/lastLevel.ts'
 import { dayKey, dayNumber, review, type Card, type Grade } from '../lib/srs.ts'
 import { safeStorage, syncAcrossTabs, type SyncStorage } from './safeStorage.ts'
 
@@ -39,6 +40,8 @@ export interface ProgressState {
   skipped: Record<string, number>
   /** Best speed-round score per lesson, keyed `<level>:<vocab|kanji>:<lesson>` (lib/speedRound.ts speedKey). */
   speed: Record<string, number>
+  /** The level of the lesson or path step studied last: the one Home shows (lib/homeLevel.ts). */
+  last?: Level
 }
 
 export interface DoneRecord {
@@ -61,11 +64,14 @@ export const EMPTY_PROGRESS: ProgressState = {
   done: {},
   skipped: {},
   speed: {},
+  last: undefined,
 }
 
 interface ProgressActions {
-  /** Record one answer for each item: updates SRS, the streak and the mistakes list. */
-  answer: (itemIds: string[], grade: Grade, opts?: { clearMistake?: boolean; kind?: string }) => void
+  /** Record one answer for each item: updates SRS, the streak and the mistakes list. `level`: in a lesson of it. */
+  answer: (itemIds: string[], grade: Grade, opts?: { clearMistake?: boolean; kind?: string; level?: Level }) => void
+  /** A lesson or path step of this level was studied (not a review or a quiz, which mix levels). */
+  studied: (level: Level) => void
   /** Count a day of study without touching the cards (a test, a reading or listening item). */
   touchDay: (n?: number) => void
   addMistakes: (itemIds: string[], kind?: string) => void
@@ -90,7 +96,7 @@ interface ProgressActions {
 
 export const PROGRESS_KEY = 'jlpt.progress.v1'
 
-const FIELDS = ['cards', 'mistakes', 'days', 'checkpoints', 'unlocked', 'conj', 'done', 'skipped', 'speed'] as const
+const FIELDS = ['cards', 'mistakes', 'days', 'checkpoints', 'unlocked', 'conj', 'done', 'skipped', 'speed', 'last'] as const
 
 /** The fields of a saved state that pass the same checks as an imported file; the rest fall back to empty. */
 function validFields(saved: unknown): { good: Partial<ProgressState>; bad: boolean } {
@@ -150,7 +156,7 @@ const guardedStorage: SyncStorage = {
 
 export const useProgress = create<ProgressState & ProgressActions>()(
   persist(
-    (set) => ({
+    (set, get) => ({
       ...EMPTY_PROGRESS,
       answer: (itemIds, grade, opts) =>
         set((s) => {
@@ -166,8 +172,11 @@ export const useProgress = create<ProgressState & ProgressActions>()(
             if (grade < 3) mistakes[id] = { n: (mistakes[id]?.n ?? 0) + 1, at: Date.now(), ...(opts?.kind && { t: opts.kind }) }
             else if (opts?.clearMistake) delete mistakes[id]
           }
-          return { cards, mistakes, days: { ...s.days, [key]: (s.days[key] ?? 0) + 1 } }
+          return { cards, mistakes, days: { ...s.days, [key]: (s.days[key] ?? 0) + 1 }, ...(opts?.level && { last: opts.level }) }
         }),
+      studied: (level) => {
+        if (get().last !== level) set({ last: level })
+      },
       touchDay: (n = 1) =>
         set((s) => {
           const key = dayKey()
@@ -196,15 +205,16 @@ export const useProgress = create<ProgressState & ProgressActions>()(
             at: Date.now(),
           }
           const next = LEVELS[LEVELS.indexOf(level) + 1]
-          const unlocked = passed && next && !s.unlocked.includes(next) ? [...s.unlocked, next] : s.unlocked
-          return { checkpoints: { ...s.checkpoints, [level]: record }, unlocked }
+          const opened = passed && next && !s.unlocked.includes(next) ? [next] : []
+          return { checkpoints: { ...s.checkpoints, [level]: record }, unlocked: [...s.unlocked, ...opened], last: afterOpening(s.last, opened) }
         }),
       recordConj: (key, correct) =>
         set((s) => {
           const prev = s.conj[key] ?? { right: 0, wrong: 0 }
           return { conj: { ...s.conj, [key]: { right: prev.right + (correct ? 1 : 0), wrong: prev.wrong + (correct ? 0 : 1) } } }
         }),
-      unlock: (levels) => set((s) => ({ unlocked: [...new Set([...s.unlocked, ...levels])] })),
+      unlock: (levels) =>
+        set((s) => ({ unlocked: [...new Set([...s.unlocked, ...levels])], last: afterOpening(s.last, levels.filter((l) => !s.unlocked.includes(l))) })),
       markDone: (key, score) =>
         set((s) => {
           const prev = s.done[key]
@@ -234,8 +244,8 @@ export const useProgress = create<ProgressState & ProgressActions>()(
       name: PROGRESS_KEY,
       // Version 2: the N5 Sentence basics topic was split; version 3: the conjugation lessons and the review
       // steps; version 4: the long topics were split; version 5: the kanji no word uses left the numbered lessons
-      // (data/movedIds.ts). A later bump must convert here as well instead of dropping the save.
-      version: 5,
+      // (data/movedIds.ts); version 6: the level studied last. A later bump must convert here as well instead of dropping the save.
+      version: 6,
       storage: createJSONStorage(() => guardedStorage),
       migrate: (state, version) => migrateProgress((state ?? {}) as ProgressState, version) as ProgressState,
       // Ids of items that moved to another level are renamed on load (data/movedIds.ts).
@@ -247,6 +257,6 @@ export const useProgress = create<ProgressState & ProgressActions>()(
 syncAcrossTabs(PROGRESS_KEY, () => useProgress.persist.rehydrate(), true)
 
 export function pickProgress(s: ProgressState): ProgressState {
-  const { cards, mistakes, days, checkpoints, unlocked, conj, done, skipped, speed } = s
-  return { cards, mistakes, days, checkpoints, unlocked, conj: conj ?? {}, done: done ?? {}, skipped: skipped ?? {}, speed: speed ?? {} }
+  const { cards, mistakes, days, checkpoints, unlocked, conj, done, skipped, speed, last } = s
+  return { cards, mistakes, days, checkpoints, unlocked, conj: conj ?? {}, done: done ?? {}, skipped: skipped ?? {}, speed: speed ?? {}, last }
 }

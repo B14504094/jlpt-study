@@ -3,6 +3,7 @@ import { Link, useSearchParams } from 'react-router'
 import { availableLevels, loadConjVocabOf, parseLevelParam, useLoad } from '../data/index.ts'
 import { LEVELS, type GrammarPoint, type Level, type VocabItem } from '../data/schema.ts'
 import { useLang, useT, type Key } from '../i18n/index.ts'
+import { lessonsAt } from '../lib/conjLessons.ts'
 import { FORM_JA, VERB_FORMS, VERB_FORM_LEVEL, type ConjForm } from '../lib/conjugate.ts'
 import {
   DRILL_ADJ_FORMS,
@@ -317,6 +318,11 @@ function Run({ words }: { words: readonly VocabItem[] }) {
   }
   const [run, setRun] = useState(build)
   const markDone = useProgress((s) => s.markDone)
+  // The path step of N3 to N1 is this drill with their level ticked; N5 and N4 have lessons instead.
+  const [step] = useState(() => {
+    const { levels } = cleanDrill(useDrill.getState())
+    return levels.length === 1 && !lessonsAt(levels[0]).length ? levels[0] : undefined
+  })
   return (
     <Session
       key={run.seed}
@@ -324,6 +330,7 @@ function Run({ words }: { words: readonly VocabItem[] }) {
       vocab={vocab}
       grammar={NO_GRAMMAR}
       mode="practice"
+      level={step}
       exitTo="/conjugation/drill"
       onRestart={() => setRun(build())}
       onComplete={(correct, total) => {

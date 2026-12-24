@@ -129,13 +129,13 @@ function SpeedRun({ data, kind, lesson }: { data: LevelData; kind: Kind; lesson:
     (choice: 0 | 1) => {
       if (phase !== 'run' || !item) return
       const ok = choice === item.answer
-      answer([item.itemId], gradeFromAnswer(ok), { kind: 'speed' })
+      answer([item.itemId], gradeFromAnswer(ok), { kind: 'speed', level })
       if (ok) setRight((n) => n + 1)
       else setMissed((m) => [...m, item.itemId])
       setFlash({ n: index, ok })
       setIndex((i) => i + 1)
     },
-    [phase, item, index, answer],
+    [phase, item, index, answer, level],
   )
   const skip = useCallback(() => {
     if (phase === 'run') setIndex((i) => i + 1)

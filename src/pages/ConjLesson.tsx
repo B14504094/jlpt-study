@@ -388,6 +388,7 @@ function LessonDrill({ level, lesson, content }: { level: Level; lesson: ConjLes
       vocab={content.words}
       grammar={grammar}
       mode="practice"
+      level={level}
       exitTo={`/level/${level}/conjugation/${lesson}`}
       onRestart={() => setRun(build())}
       onComplete={(correct, total) => {

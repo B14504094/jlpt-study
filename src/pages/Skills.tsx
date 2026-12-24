@@ -221,6 +221,7 @@ function ReadingRun({ data, id }: { data: SkillData; id: string }) {
           onClick={() => {
             setChecked(true)
             markDone(id, Math.round((correct / questions.length) * 100))
+            useProgress.getState().studied(data.level)
             touchDay()
           }}
         >
@@ -294,6 +295,7 @@ function ListeningRun({ data, id }: { data: SkillData; id: string }) {
         onSelect={(n) => {
           setSelected(n)
           markDone(id, n === q.answer ? 100 : 0)
+          useProgress.getState().studied(data.level)
           touchDay()
         }}
       />

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
-import type { GrammarPoint, VocabItem } from '../data/schema.ts'
+import type { GrammarPoint, Level, VocabItem } from '../data/schema.ts'
 import { num, useLang, useT } from '../i18n/index.ts'
 import { baseItemId, conjKeyOf } from '../lib/conjDrill.ts'
 import { chosenText, reportable } from '../lib/reports.ts'
@@ -43,6 +43,8 @@ export interface SessionProps {
   mode: 'practice' | 'review' | 'mistakes'
   exitTo: string
   onRestart: () => void
+  /** The questions are of a lesson or path step of this level: it is the one studied last. */
+  level?: Level
   /** Record answers in spaced repetition and the mistakes list (kana drills do not). Default true. */
   track?: boolean
   /** Called once when the last question is answered. */
@@ -93,7 +95,7 @@ function isSavedSession(s: SavedSession | undefined): s is SavedSession {
  * Runs a practice session: one question at a time with feedback, then a summary. Any question can be skipped (the
  * button, or S): its answer is shown, and nothing is recorded in spaced repetition or the mistakes list.
  */
-export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, onRestart: restart, track = true, onComplete, renderMissed, summary, note }: SessionProps) {
+export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, onRestart: restart, level, track = true, onComplete, renderMissed, summary, note }: SessionProps) {
   const t = useT()
   const lang = useLang()
   const answer = useProgress((s) => s.answer)
@@ -152,7 +154,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
     setFeedback(correct)
     deck?.onResult(index, correct)
     // Untracked answers still count towards the day's streak.
-    answer(itemIds, gradeFromAnswer(correct), { clearMistake, kind: practiceType(question) })
+    answer(itemIds, gradeFromAnswer(correct), { clearMistake, kind: practiceType(question), level })
     // Conjugation questions also count towards the accuracy of their form.
     const form = conjKeyOf(question)
     if (form) recordConj(form, correct)
@@ -452,7 +454,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
             revealed={feedback !== null}
             onOver={ended}
             onDone={(missed) => {
-              for (const id of q.itemIds) answer([id], gradeFromAnswer(!missed.includes(id)), { clearMistake, kind: 'memory' })
+              for (const id of q.itemIds) answer([id], gradeFromAnswer(!missed.includes(id)), { clearMistake, kind: 'memory', level })
               setResults((r) => [...r, { correct: missed.length === 0, missedIds: missed }])
               next()
             }}
@@ -464,7 +466,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
             grammar={g}
             revealed={feedback !== null}
             onGrade={(grade: Grade) => {
-              answer(q.itemIds, grade, { clearMistake })
+              answer(q.itemIds, grade, { clearMistake, level })
               setResults((r) => [...r, { correct: grade >= 3, missedIds: grade >= 3 ? [] : q.itemIds }])
               next()
             }}
@@ -476,7 +478,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
             revealed={feedback !== null}
             onOver={ended}
             onDone={(missed) => {
-              for (const id of q.itemIds) answer([id], gradeFromAnswer(!missed.includes(id)), { clearMistake, kind: 'match' })
+              for (const id of q.itemIds) answer([id], gradeFromAnswer(!missed.includes(id)), { clearMistake, kind: 'match', level })
               setResults((r) => [...r, { correct: missed.length === 0, missedIds: missed }])
               next()
             }}

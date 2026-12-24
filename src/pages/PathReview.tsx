@@ -98,6 +98,7 @@ function Review({ data, n, seed, content: loaded }: { data: LevelOutline; n: num
         exitTo: `/path/${level}`,
         newPath: (s) => reviewPath(level, n, s),
         onScore: (percent) => {
+          useProgress.getState().studied(level)
           if (percent >= PASS_SHARE * 100) markDone(doneKey.review(level, n), percent)
         },
       }}

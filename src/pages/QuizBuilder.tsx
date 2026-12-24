@@ -98,6 +98,8 @@ function usePathInput() {
 /** What the builder edits: `minutes` follows the suggested time until the learner sets it. */
 interface Draft extends QuizConfig {
   autoTime?: boolean
+  /** The lessons are the ones the page proposed, and the learner has not touched them: the first choice replaces them. */
+  proposed?: boolean
 }
 
 /** Lessons a new quiz starts with. */
@@ -113,7 +115,7 @@ function firstDraft(o: LevelOutline, reader: Reader, input: PathInput, off: Read
   const sources = finished.length
     ? finished.map((s) => sourceKey({ kind: s.kind, level: o.level, id: String(s.lesson) }))
     : Array.from({ length: Math.min(FIRST_LESSONS, levelInfo(o.level).vocabLessons) }, (_, i) => sourceKey({ kind: 'vocab', level: o.level, id: String(i + 1) }))
-  return { sources, types: QTYPES.filter((x) => !off.has(practiceKindOf(x))), count: 20, order: 'mixed', mode: 'practice' }
+  return { sources, types: QTYPES.filter((x) => !off.has(practiceKindOf(x))), count: 20, order: 'mixed', mode: 'practice', proposed: true }
 }
 
 /** Types the selected sources can give. */
@@ -232,9 +234,14 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
   const sourcesOf = useMemo(() => new Map(outlines.map((o) => [o.level, levelSources(o, reader)])), [outlines, reader])
 
   const selected = new Set(draft.sources)
-  // From the latest draft: several quick clicks before a render must all count.
+  // From the latest draft: several quick clicks before a render must all count. What the learner chooses first takes the
+  // place of the lessons proposed; to take one of those out is a choice too, and keeps the others.
   const toggle = (keys: string[], on: boolean) =>
-    setDraft((d) => ({ ...d, sources: on ? [...new Set([...d.sources, ...keys])] : d.sources.filter((k) => !keys.includes(k)) }))
+    setDraft((d) => ({
+      ...d,
+      proposed: undefined,
+      sources: on ? [...new Set([...(d.proposed ? [] : d.sources), ...keys])] : d.sources.filter((k) => !keys.includes(k)),
+    }))
 
   // Which sources are finished or skipped on the study path.
   const status = useMemo(() => {
@@ -257,7 +264,7 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
   const relevant = relevantTypes(draft.sources)
   const modeTypes = typesForMode(relevant, draft.mode)
   const chosenTypes = modeTypes.filter((x) => draft.types.includes(x))
-  const { autoTime, ...untimed } = frozen as Draft
+  const { autoTime, proposed: _proposed, ...untimed } = frozen as Draft
   const [seed, setSeed] = useState(randomSeed)
 
   const content = useQuizContent(draft.sources.length ? frozen : undefined)
@@ -408,7 +415,7 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
         {quick('level', levelKeys(tab), t('quiz.quick.level', { level: tab }))}
         {status.skipped.size > 0 && quick('skipped', [...status.skipped], t('quiz.quick.skipped'))}
         {draft.sources.length > 0 && (
-          <button type="button" className="quiet" data-testid="quick-clear" onClick={() => update({ sources: [] })}>
+          <button type="button" className="quiet" data-testid="quick-clear" onClick={() => update({ sources: [], proposed: undefined })}>
             {t('quiz.clear')}
           </button>
         )}
