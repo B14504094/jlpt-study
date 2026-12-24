@@ -1383,6 +1383,36 @@ They could be answered without knowing Japanese. Other learners still get them.
    - Meaning: 現在人非常多，大約要請您等一個小時，可以嗎？ / It is very busy just now, and you will have to wait for about an hour. Is that all right?
    - Reason: 「お待ちいただく」是請對方等候的客氣說法。 / お待ちいただく: you are asked to wait.
 
+### More sentences for practice
+
+382 sentences for 116 grammar points; 13 sentences were dropped because a judge had a doubt. They are asked in practice only, never shown on the lesson pages, and a sentence with words of later lessons waits until those are learned. (`content/extra/n3.json`)
+
+| Item | Sentence | Wrong options | 中文 | English |
+| --- | --- | --- | --- | --- |
+| 〜ないことはない | 納豆は**食べないことはない**けど、自分では買いません。 | 食べることはない / 食べないわけがない / 食べないことになっている / 食べないことだ | 納豆我也不是不吃，只是自己不會買。 | It's not that I won't eat natto, but I never buy it myself. |
+| 〜ことだ（忠告） | 太りたくなければ、夜遅く食べ**ないことだ**。 | ないわけだ / ないはずだ / ないところだ / ないことになる | 不想變胖的話，最好別在深夜吃東西。 | If you don't want to gain weight, you shouldn't eat late at night. |
+| 〜ばいいのに／〜たらいいのに | 今日もまた雨だ。早く**晴れればいいのに**。 | 晴れるところなのに / 晴れるくせに / 晴れたばかりなのに / 晴れたとおりに | 今天又下雨。要是早點放晴就好了。 | Rain again today. I wish it would clear up soon. |
+| 〜きる／〜きれない | こんなにたくさんの宿題は、今日中には**やりきれない**。 | やりかけない / やり合えない / やり込まない / やりがちではない | 這麼多作業，今天之內做不完。 | I can't possibly finish this much homework today. |
+| 〜直す | この色は部屋に合わないから、別の色を**選び直そう**。 | 選び合おう / 選びかけよう / 選びっぱなしにしよう / 選びがちになろう | 這個顏色跟房間不搭，重新挑別的顏色吧。 | This colour doesn't suit the room, so let's choose a different one. |
+| 〜気味 | 雨が多かったせいで、野菜の値段が少し**上がり気味**だ。 | 上がり向き / 上がりだらけ / 上がり直し / 上がり合い | 因為雨下得多，蔬菜價格有點上漲的趨勢。 | Because of all the rain, vegetable prices are creeping up a little. |
+| 〜げ | その子は、知らない人を**不思議げ**に見ていた。 | 不思議がち / 不思議気味 / 不思議向け / 不思議だらけ | 那孩子一臉好奇地看著陌生人。 | The child was looking curiously at the stranger. |
+| 〜とともに | 先生も生徒**とともに**、教室を掃除しました。 | につれて / をもとに / にしたがって / に対して | 老師也和學生一起打掃了教室。 | The teacher cleaned the classroom together with the students. |
+| 〜ということだ（伝聞） | 天気予報によると、週末は晴れる**ということです**。 | というつもりです / というふりです / ということにします / というところです | 氣象預報說週末會放晴。 | According to the weather forecast, it will be sunny at the weekend. |
+| 〜てたまらない | のどがかわいて**たまらない**。水をください。 | かまわない / もいい / はじめて / からでないと | 我渴得受不了，請給我水。 | I'm dying of thirst. Please give me some water. |
+
+116 more questions about grammar: 46 common mistakes and 70 on similar grammar; 5 were dropped. (`content/drills/n3.json`)
+
+| Grammar | Question | Right | Wrong options |
+| --- | --- | --- | --- |
+| 〜つつある | 世界の森は、毎年少なくなり（　）。 | つつあります | かけます / きります / 合います |
+| 〜たところ（結果） | お店のホームページを見た（　）、その日は休みでした。 | ところ | まま / ばかり / ついで |
+| 〜としても | 社長に頼まれた（　）、その仕事は断ります。 | としても | ばかりに / おかげで / わりに |
+| 〜せいで／〜せいか | 風邪を ／ ひいた原因に、 ／ 旅行に ／ 行けませんでした。 | ひいたせいで、 | ひいたわりに、 / ひいたくせに、 |
+| 〜にしては | 外国人 ／ にとっては、 ／ 日本語が ／ 上手ですね。 | にしては、 | に対しては、 / については、 |
+| 〜こそ | 今日（　）、部屋を片付けるぞ。 | こそ | さえ / ほど / しか |
+| 〜といい（願望） | 無理しないでください。早く元気に（　）。 | なるといいですね | なるふりですね / なるつもりですね / なりっぱなしですね |
+| 〜とのことだ | 受付の人によると、課長は三時に戻る（　）。 | とのことです | ふりです / ことにします / ようにします |
+
 ## N2
 
 ### Words added (39)
@@ -1849,6 +1879,36 @@ They could be answered without knowing Japanese. Other learners still get them.
    - Meaning: 十日下午我們會到府檢查瓦斯，因為需要進入室內，請安排人在家。 / On the afternoon of the 10th we will come to check the gas. We have to enter your room, so please see that somebody is there.
    - Reason: 「どなたかいらっしゃるように」是請讓某個人在場。 / どなたかいらっしゃるように: so that somebody is there.
 
+### More sentences for practice
+
+429 sentences for 138 grammar points; 18 sentences were dropped because a judge had a doubt. They are asked in practice only, never shown on the lesson pages, and a sentence with words of later lessons waits until those are learned. (`content/extra/n2.json`)
+
+| Item | Sentence | Wrong options | 中文 | English |
+| --- | --- | --- | --- | --- |
+| 〜ものなら | 鳥のように空を飛べる**ものなら**、飛んでみたい。 | ものの / ものか / ことなく / どころか | 要是能像鳥一樣在天上飛，我真想飛飛看。 | If I could fly through the sky like a bird, I'd love to try. |
+| 〜（よ）うものなら | この犬は、知らない人が近づこう**ものなら**、大声でほえる。 | ものの / ものか / ことなく / どころか | 只要有陌生人敢靠近，這隻狗就大聲吠叫。 | If a stranger so much as tries to come near, this dog barks loudly. |
+| 〜を問わず | あの歌手は、年齢**を問わず**人気がある。 | をこめて / をめぐって / を通じて / を頼りに | 那位歌手不分年齡都很受歡迎。 | That singer is popular with people of all ages. |
+| 〜にかかわる | この結果は、私の進学**にかかわる**から心配だ。 | にこたえる / に沿う / に限る / に際する | 這個結果關係到我能否升學，所以很擔心。 | I'm worried because this result affects whether I can go on to further study. |
+| 〜にほかならない | 戦争は、多くの命を奪うこと**にほかならない**。 | に限らない / に反する / に越したことはない | 戰爭無非就是奪走許多性命。 | War means nothing less than taking many lives. |
+| 〜というものだ／〜というものではない | 苦しい時に支えてくれてこそ、家族**というものだ**。 | どころではない / かねない / わけがない / おそれがある | 在痛苦時支持你，這才叫家人。 | Being there in hard times is what family is all about. |
+| 〜ことか | この道を、何度一緒に歩いた**ことか**。 | ことだ / ほどだ / ところだ | 這條路我們不知道一起走過多少次了。 | How many times we walked this road together! |
+| 〜ところだった | 信号をよく見ていなくて、車にぶつかる**ところだった**。 | ばかりだった / までだった / ことだった / ものだった | 沒看清楚紅綠燈，差點撞上車子。 | I wasn't watching the light and nearly got hit by a car. |
+| 〜もかまわず | 彼女は化粧が落ちるの**もかまわず**、大声で泣き続けた。 | を問わず / にこたえて / をめぐって / にかかわる | 她不顧妝都花了，一直放聲大哭。 | She went on crying loudly, not caring that her make-up was coming off. |
+| 〜ときたら | 今度のアルバイトの子**ときたら**、あいさつもろくにできないんだから。 | にしたら / にかけては / に際して / によれば | 說到這次的工讀生，連招呼都不會好好打，真是的。 | As for the new part-timer, they can't even greet people properly! |
+
+139 more questions about grammar: 87 common mistakes and 52 on similar grammar; 4 were dropped. (`content/drills/n2.json`)
+
+| Grammar | Question | Right | Wrong options |
+| --- | --- | --- | --- |
+| 〜ばかりか | 彼はうそを ／ ついたばかりか、 ／ 友達を失った。 | ついたばかりに、 | ついたばかりで、 / ついたからには、 |
+| 〜上（に） | あの店は ／ 高い上で、 ／ まずいです。 | 高い上に、 | 高い上は、 / 高い上から、 |
+| 〜ないことには | 説明を ／ 聞かないことには、 ／ 分かります。 | 分かりません。 | 分かりました。 / 分かるでしょう。 |
+| 〜あまり（に） | 試合に負けた ／ 悔しさの ／ わりに、 ／ 泣いてしまいました。 | あまり、 | くせに、 / ついでに、 |
+| 〜を問わず | このコンテストは、 ／ 国籍 ／ をめぐって、 ／ 参加できます。 | を問わず | をこめて / を頼りに |
+| 〜たいものだ／〜てほしいものだ | 子供たちには、 ／ 平和な世界で育って ／ ほしがる ／ ものだ。 | ほしい | ほしかった / ほしがりの |
+| 〜かのようだ／〜かのように | 弟は ／ すべてを知っている ／ かのために ／ 話した。 | かのように | かどうかに / からのように |
+| 〜にかかわる | この病気は、 ／ 治さないと ／ 命を ／ かかわります。 | 命に | 命で / 命へ |
+
 ## N1
 
 ### Words added (30)
@@ -2307,3 +2367,33 @@ They could be answered without knowing Japanese. Other learners still get them.
    - Answer: **你不在家的時候有人來過 / They came while you were out**
    - Meaning: 今天送包裹過去，因您不在家，明天上午會再過去。 / We came to deliver a parcel today, but as you were out, we will come again tomorrow morning.
    - Reason: 「ご不在」是『不在家』的客氣說法。 / ご不在: a polite word for “not at home”.
+
+### More sentences for practice
+
+420 sentences for 132 grammar points; 10 sentences were dropped because a judge had a doubt. They are asked in practice only, never shown on the lesson pages, and a sentence with words of later lessons waits until those are learned. (`content/extra/n1.json`)
+
+| Item | Sentence | Wrong options | 中文 | English |
+| --- | --- | --- | --- | --- |
+| 〜とあれば | 親友の結婚式**とあれば**、海外からでも帰ってきたい。 | と思いきや / といえども / ならいざしらず / をよそに | 如果是摯友的婚禮，就算人在國外我也想趕回來。 | If it's my best friend's wedding, I want to rush back even from abroad. |
+| 〜ようでは | 自分の部屋も**片付けられないようでは**、一人暮らしは無理だ。 | 片付けられないとはいえ / 片付けられないものを / 片付けられないと思いきや / 片付けられないながらも | 要是連自己的房間都整理不好，獨自生活是不可能的。 | If you can't even tidy your own room, living alone is out of the question. |
+| 〜に値する | 貴重な記録が多く、この資料は**研究するに値する**。 | 研究するには及ばない / 研究するに堪えない / 研究するべくもない | 這份資料有許多珍貴的紀錄，值得研究。 | With many valuable records, these materials are well worth studying. |
+| 〜には当たらない | 若いうちの失敗は、恥じる**には当たらない**。 | に堪えない / に足る / べくもない | 年輕時的失敗，沒什麼好羞愧的。 | Mistakes made while you are young are nothing to be ashamed of. |
+| 〜を余儀なくされる／〜を余儀なくさせる | たび重なる水害は、住民に高台への移住**を余儀なくさせた**。 | を余儀なくされた / を禁じ得なかった / をものともしなかった / に越したことはなかった | 一再發生的水災迫使居民遷往高地。 | Repeated floods forced the residents to move to higher ground. |
+| 〜べからず／〜べからざる | 看板には「ここに自転車を置く**べからず**」とある。 | べし / まじき / ごとし / んがため | 告示牌上寫著『此處禁停腳踏車』。 | The sign says, "Do not leave bicycles here." |
+| 〜てかなわない | 花粉の季節は、目がかゆく**てかなわん**なあ。 | てはばからん / てしかるべきだ / てやまない | 花粉季節，眼睛癢得受不了啊。 | During pollen season my eyes itch like crazy. |
+| 〜がましい | 何度断られても会いに行くなんて、未練**がましい**。 | まみれだ / ずくめだ / ぶっている / ならではだ | 被拒絕好幾次還去找人家，未免太死纏爛打了。 | Going to see them after being turned down again and again is so clingy. |
+| 〜といったところだ | この畑でとれる米は、年にせいぜい三百キロ**といったところだ**。 | の至りだ / の極みだ / を限りだ / にほかならない | 這塊田一年收的米頂多三百公斤左右。 | This field yields about 300 kilos of rice a year at most. |
+| 〜もなにも | 「発表の準備した？」「準備**もなにも**、テーマも決まってないよ。」 | ならでは / ずくめ / ともなく / にもまして | 『報告準備好了嗎？』『哪談得上準備，連題目都還沒決定。』 | "Is your presentation ready?" "Ready? I haven't even picked a topic." |
+
+112 more questions about grammar: 90 common mistakes and 22 on similar grammar; 3 were dropped. (`content/drills/n1.json`)
+
+| Grammar | Question | Right | Wrong options |
+| --- | --- | --- | --- |
+| 〜がてら / 〜ずくめ | 運動 ／ なりに、 ／ 自転車で図書館へ行った。 | がてら、 | ずくめで、 / ながらに、 |
+| 〜とて / 〜なりに／〜なりの | 王様 ／ なりに、 ／ 法律は守らなければならない。 | とて、 | ながらに、 / ならでは、 |
+| 〜ならいざしらず／〜はいざしらず / 〜とあって | 冬 ／ ともなると、 ／ 夏にこんなに寒いのはおかしい。 | ならいざしらず、 | はおろか、 / とあって、 |
+| 〜んばかりに／〜んばかりの / 〜んがため（に） | 会場は ／ 割れんがための ／ 拍手に包まれた。 | 割れんばかりの | 割れるまじき / 割れるべき |
+| 〜をして〜させる / 〜をよそに | その小説は、読者（　）涙を流させた。 | をして | をよそに / をおいて / にあって |
+| 〜に足る／〜に足りない / 〜にかたくない | 彼の証言は、信用 ／ にかたくない ／ ものではない。 | するに足る | するべくもない / するには及ばない |
+| 〜には当たらない / 〜に足る／〜に足りない | 彼の実力なら当然で、 ／ 感心するにかたくない。 | 感心するには当たらない。 | 感心するに堪えない。 / 感心するに足る。 |
+| 〜とみえる | 弟はよほど ／ 疲れたとみて、 ／ すぐ寝てしまった。 | 疲れたとみえて、 | 疲れたとみせて、 / 疲れたとみれば、 |

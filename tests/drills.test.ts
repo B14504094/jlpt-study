@@ -317,6 +317,10 @@ describe('the verdicts of a judge', () => {
     expect(batchProblem(keys, v('飲みま', 'かけます', 'To h'), new Map(), answers)).toBeUndefined()
     expect(batchProblem(keys, v('飲みま', '飲みま', 'かけます'), new Map(), answers)).toMatch(/question 2/)
     expect(batchProblem(keys, v('飲みま', 'かけます'), new Map(), answers)).toMatch(/1 of 3 questions without/)
+    // Four characters of an answer with a reading, and the bracket closed.
+    const read = new Map([['a', '入[はい]るが早いか'], ['b', '営[いとな]むかたわら']])
+    expect(batchProblem(['a', 'b'], v('入[は]', '営[い]'), new Map(), read)).toBeUndefined()
+    expect(batchProblem(['a', 'b'], v('入[は]', '入[は]'), new Map(), read)).toMatch(/question 2/)
   })
 
   it('counts a planted fault of the question itself (its code), not only the letter of a second right answer', () => {

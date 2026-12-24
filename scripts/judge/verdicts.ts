@@ -41,7 +41,8 @@ export const lettersOf = (flags: readonly string[]) => flags.flatMap((f) => (/^[
 export const load = <T,>(set: string, file: string) => JSON.parse(readFileSync(join('.judge', set, file), 'utf8')) as T
 export type Index = { batch: string; type: string; keys: string[] }[]
 
-const bare = (s: string) => s.replace(/[\s。、.,!?！？「」|]/g, '')
+// (Without the brackets of a reading: a judge who copies four characters may close them, 「入[は]」 for 「入[はい]るが早いか」.)
+const bare = (s: string) => s.replace(/[\s。、.,!?！？「」|[\]]/g, '')
 /** `answers`: the right answer of every question, where the judges copy its start. */
 export function batchProblem(keys: readonly string[], v: ReadonlyMap<number, Verdict> | undefined, controls: ReadonlyMap<string, string>, answers?: ReadonlyMap<string, string>): string | undefined {
   if (!v) return 'missing'
