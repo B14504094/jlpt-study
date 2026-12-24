@@ -14,7 +14,7 @@ import { REVIEW_DRILLS, buildReviewSession } from '../src/lib/questions.ts'
 import { mulberry32 } from '../src/lib/rng.ts'
 import type { McQuestion, Question } from '../src/lib/types.ts'
 import { DEFAULT_SETTINGS, mergeSaved, pickSettings } from '../src/store/settings.ts'
-import { drillProblems, itemsOf, lostWords, parseDraft } from '../scripts/lib/drills.ts'
+import { drillProblems, itemsOf, lostWords, parseDraft, readingSaidProblems } from '../scripts/lib/drills.ts'
 import { drillTexts, loadLevel, type LevelData } from '../scripts/lib/taught.ts'
 import { batchProblem } from '../scripts/judge/verdicts.ts'
 import { dataFile, levelFiles, n5, txt } from './helpers.ts'
@@ -68,6 +68,16 @@ describe('a written question', () => {
     expect(hear.said).toContain('{温|あたた}')
     const read = drillQuestion(of('n5-d-9004'), mulberry32(1)) as McQuestion
     expect(read.prompt).toMatchObject({ mark: { start: 0, end: 2, mode: 'nofuri' } })
+  })
+})
+
+describe('a kanji whose reading is explained', () => {
+  it('shows the reading it is said to have', () => {
+    expect(readingSaidProblems({ en: '{気|き} is け here.', zhHant: '這裡的「{気|き}」唸「け」。' })).toHaveLength(2)
+    expect(readingSaidProblems({ en: '{気|け} is け here; it is き in {元気|げんき}.', zhHant: '「{気|け}」唸「け」，「{大切|たいせつ}」唸「せつ」。' })).toEqual([])
+  })
+  it('in every question', () => {
+    for (const l of LEVELS) for (const d of dataFile<Drill[]>(`drills/${l.toLowerCase()}.json`)) expect(readingSaidProblems(d.why), d.id).toEqual([])
   })
 })
 

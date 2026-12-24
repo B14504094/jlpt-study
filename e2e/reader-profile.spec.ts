@@ -4,6 +4,7 @@ import { openStages } from './path.ts'
 import { answerHandsOn } from './handsOn.ts'
 import en from '../src/i18n/en.json' with { type: 'json' }
 import zh from '../src/i18n/zh-Hant.json' with { type: 'json' }
+import kanjiN1 from '../src/data/kanji/n1.json' with { type: 'json' }
 import kanjiN4 from '../src/data/kanji/n4.json' with { type: 'json' }
 import kanjiN5 from '../src/data/kanji/n5.json' with { type: 'json' }
 import vocabN5 from '../src/data/vocab/n5.json' with { type: 'json' }
@@ -224,7 +225,7 @@ test('the kanji no word uses: optional after the N1 path, and off the path of re
   await page.goto('./#/path/N1')
   const other = page.getByTestId('other-kanji')
   await expect(other).toContainText(zh['path.other'])
-  await expect(other).toContainText('486')
+  await expect(other).toContainText(String(kanjiN1.kanji.filter((k) => 'extra' in k).length))
   // Folded, after the last stage, and no step of the path.
   await expect(page.getByTestId('other-kanji-1')).toHaveCount(0)
   await expect(page.locator('[data-testid="stage-exam"] ~ *')).toHaveCount(0)

@@ -58,6 +58,18 @@ export function lostWords(d: Drill, tokenizer?: FullTokenizer): string[] {
 }
 
 /** What is wrong with a question, apart from where it stands. */
+/**
+ * 「{気|き}」唸「け」: a kanji that is said to be read け shows き above it. (`X is け` in English.) A word of more kanji may be
+ * named for one of its sounds (「{大切|たいせつ}」唸「せつ」), so only single kanji are looked at.
+ */
+export function readingSaidProblems(why: Localized): string[] {
+  const said = [
+    ...why.zhHant.matchAll(/「\{([一-鿿])\|([^}]+)\}」(?:才|也|都|就)?唸(?:成|作)?「([ぁ-んー]+)」/g),
+    ...why.en.matchAll(/\{([一-鿿])\|([^}]+)\} is (?:read )?([ぁ-んー]+)(?=[ ,;:.]|$)/g),
+  ]
+  return said.filter((m) => m[2] !== m[3]).map((m) => `why: ${m[1]} is said to be read ${m[3]}, but shows ${m[2]}`)
+}
+
 export function drillProblems(d: Drill, level: Level, items: Items): string[] {
   const parsed = DrillSchema.safeParse(d)
   if (!parsed.success) return zodProblems(parsed.error)
@@ -96,6 +108,7 @@ export function drillProblems(d: Drill, level: Level, items: Items): string[] {
   if (d.ask) loc('ask', d.ask)
   if (d.mean) loc('mean', d.mean)
   loc('why', d.why, WHY_MAX)
+  out.push(...readingSaidProblems(d.why))
   const blanks = (d.ja ?? '').split(BLANK).length - 1
   switch (d.kind) {
     case 'mistake':
