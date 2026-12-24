@@ -707,7 +707,7 @@ They could be answered without knowing Japanese. Other learners still get them.
    - Meaning: 在京都我住日式旅館。 / In Kyoto I stayed at a Japanese inn.
    - Reason: 「泊まる」是住宿過夜；長期居住是「住む」。 / 泊まる is to stay for a night or a few. Living somewhere is 住む.
 10. 新聞（しんぶん）
-   - Options: 今、テレビで地震の新聞を見ています。 ／ 父は毎朝新聞を読みます。 ／ 七時になったので、ラジオで新聞を聞きましょう。 ／ いい新聞があります。私たちは来月結婚します。
+   - Options: 今、テレビで地震の新聞を見ています。 ／ 父は毎朝新聞を読みます。 ／ 七時になったので、ラジオで新聞を聞きましょう。 ／ 友達が結婚するという新聞を聞いて、びっくりしました。
    - Answer: **父は毎朝新聞を読みます。**
    - Meaning: 爸爸每天早上看報紙。 / My father reads the newspaper every morning.
    - Reason: 「新聞」是報紙；電視上的新聞是「ニュース」。 / 新聞 is the paper itself. What you hear on TV is ニュース.
@@ -1167,10 +1167,10 @@ They could be answered without knowing Japanese. Other learners still get them.
    - Meaning: 那麼小的孩子會自己收拾房間，我很佩服。 / The small child tidies the room without being told, and I was impressed.
    - Reason: 「感心」是佩服；擔心是「心配」，有興趣是「関心」。 / 感心 is being impressed. Worrying is 心配, interest is 関心.
 7. 贅沢（ぜいたく）
-   - Options: 水を贅沢しないで、大切に使ってください。 ／ 一人でこんな広い部屋に住むなんて、贅沢ですね。 ／ 並んで待つのは、時間の贅沢です。
+   - Options: 水を贅沢しないで、大切に使ってください。 ／ 一人でこんな広い部屋に住むなんて、贅沢ですね。 ／ 電車はもう出たので、今から走っても贅沢です。
    - Answer: **一人でこんな広い部屋に住むなんて、贅沢ですね。**
    - Meaning: 一個人住這麼大的房間，真奢侈。 / Living alone in such a big room is a real luxury.
-   - Reason: 「贅沢」是奢侈；浪費是「無駄にする」「もったいない」。 / 贅沢 is luxury. Wasting is 無駄.
+   - Reason: 「贅沢」是奢侈；浪費、白費力氣是「無駄」。 / 贅沢 is luxury. Wasting, or trying in vain, is 無駄.
 8. 整理（せいり）
    - Options: 壊れた時計を整理してもらいました。 ／ 病気が治るまで、家で体を整理します。 ／ 机の中を整理したら、古い手紙が出てきました。 ／ 朝、鏡の前で髪を整理しました。
    - Answer: **机の中を整理したら、古い手紙が出てきました。**
@@ -1603,10 +1603,10 @@ They could be answered without knowing Japanese. Other learners still get them.
 ### Examples: 用法 · Word usage
 
 1. 皮肉（ひにく）
-   - Options: 転んで、足の皮肉から血が出ました。 ／ 「早いね」と言われたが、遅刻した私への皮肉だった。 ／ 冬は寒くて、手の皮肉が痛くなります。 ／ この魚の皮肉は、焼くとおいしいです。
+   - Options: りんごの皮肉をむいて、小さく切ってください。 ／ 「早いね」と言われたが、遅刻した私への皮肉だった。 ／ 母は皮肉がきれいなので、いつも若く見られます。 ／ この黒いかばんは、牛の皮肉で作られています。
    - Answer: **「早いね」と言われたが、遅刻した私への皮肉だった。**
    - Meaning: 人家對我說『來得真早』，其實是在挖苦遲到的我。 / “You’re early,” I was told, but that was sarcasm, since I was late.
-   - Reason: 「皮肉」是諷刺、挖苦，不是皮膚。 / 皮肉 is irony or sarcasm, never skin.
+   - Reason: 「皮肉」是諷刺、挖苦；皮膚是「肌」，皮革是「革」。 / 皮肉 is irony or sarcasm. Skin is 肌, leather is 革.
 2. 接（せっ）する
    - Options: このホテルの人は、だれにでも笑顔で接してくれる。 ／ 駅まで友達を接しに行きました。 ／ このコードを、パソコンに接してください。 ／ 電話が鳴ったので、すぐに接しました。
    - Answer: **このホテルの人は、だれにでも笑顔で接してくれる。**
@@ -1623,7 +1623,7 @@ They could be answered without knowing Japanese. Other learners still get them.
    - Meaning: 整理庭院是爸爸的興趣。 / Looking after the garden is my father’s hobby.
    - Reason: 「手入れ」是保養、整理；輸入是「入力」。 / 手入れ is keeping something in good shape. Typing in is 入力.
 5. 要領（ようりょう）
-   - Options: スーツケースの要領は、三十リットルです。 ／ 会社の要領は、社長が決めました。五十歳の人です。 ／ 彼は要領がいいので、仕事がいつも早く終わる。 ／ 大切な要領を、赤い字で書きました。明日の時間です。
+   - Options: スーツケースの要領は、三十リットルです。 ／ 旅行に行くには、パスポートが要領です。 ／ 彼は要領がいいので、仕事がいつも早く終わる。 ／ 客の要領を聞いて、メニューを増やした。
    - Answer: **彼は要領がいいので、仕事がいつも早く終わる。**
    - Meaning: 他做事很有要領，工作總是很快就做完。 / He knows how to go about things, so his work is always finished early.
    - Reason: 「要領がいい」是抓得到訣竅；容量是同音的「容量」。 / 要領がいい: knowing the knack. How much a case holds is 容量.
@@ -1643,7 +1643,7 @@ They could be answered without knowing Japanese. Other learners still get them.
    - Meaning: 很危險，請不要靠近機器。 / It is dangerous, so please don’t go near the machine.
    - Reason: 人、動物靠近是「近寄る」；日子接近是「近づく」。 / People and animals 近寄る. A date 近づく.
 9. 勝手（かって）に
-   - Options: 来週は、必ず勝手に来てください。待っています。 ／ 先生に言われたとおり、勝手に漢字を十回書きました。 ／ 試合に勝手に、みんなで喜びました。 ／ 弟が、私のパソコンを勝手に使った。
+   - Options: 部長の許可をもらって、勝手に会社を休んだ。 ／ 先生に言われたとおり、勝手に漢字を十回書きました。 ／ 試合に勝手に、みんなで喜びました。 ／ 弟が、私のパソコンを勝手に使った。
    - Answer: **弟が、私のパソコンを勝手に使った。**
    - Meaning: 弟弟擅自用了我的電腦。 / My brother used my computer without asking.
    - Reason: 「勝手に」是擅自，和『勝』無關；贏了是「勝つ」。 / 勝手に: without asking, or against what was said.
@@ -1879,13 +1879,13 @@ They could be answered without knowing Japanese. Other learners still get them.
 - `yojijukugo` 中文說『日新月異』，日語的寫法是哪一個？ / Chinese has a saying “new every day, different every month” for fast progress. What is it in Japanese? 医学は（　）で進歩している。 → 日進月歩
 - `yojijukugo` 畫線的單字怎麼唸？ / How is the underlined word read? 信頼は一朝一夕には築けない。 → いっちょういっせき
 
-### New questions by type (338)
+### New questions by type (337)
 
 | Type | Questions |
 | --- | --- |
 | 中文式日文 · Common mistakes | 12 |
 | 相似文法 · Similar grammar | 118 |
-| 搭配 · Word partners | 69 |
+| 搭配 · Word partners | 68 |
 | 用法 · Word usage | 73 |
 | 同字不同音 · Same kanji, other reading | 39 |
 | 生活日語 · Daily life | 27 |
@@ -2023,41 +2023,41 @@ They could be answered without knowing Japanese. Other learners still get them.
    - Answer: **かいた**
    - Meaning: 在大家面前跌倒，丟臉死了。 / I fell over in front of everybody and felt so ashamed.
    - Reason: 『丟』臉說「恥をかく」。 / 恥をかく: to be put to shame.
-4. 彼（かれ）は自分（じぶん）のことは（　）に上（あ）げて、人（ひと）を悪（わる）く言（い）う。
+4. 兄（あに）の会社（かいしゃ）は、外国（がいこく）の会社（かいしゃ）と契約（けいやく）を（　）。
+   - Options: 開いた ／ 付けた ／ 巻いた ／ 結んだ
+   - Answer: **結んだ**
+   - Meaning: 哥哥的公司和外國公司簽了約。 / My brother’s company signed a contract with a foreign company.
+   - Reason: 『簽』約說「契約を結ぶ」。 / A contract is “tied”: 契約を結ぶ.
+5. 彼（かれ）は自分（じぶん）のことは（　）に上（あ）げて、人（ひと）を悪（わる）く言（い）う。
    - Options: 山 ／ 棚 ／ 屋根 ／ 空
    - Answer: **棚**
    - Meaning: 他對自己的事避而不談，卻老是批評別人。 / He speaks ill of others and says nothing about his own faults.
    - Reason: 「棚に上げる」是對自己的缺點避而不提。 / 棚に上げる: to put your own faults on the shelf.
-5. 一日中（いちにちじゅう）歩（ある）いて、足（あし）が（　）になった。
+6. 一日中（いちにちじゅう）歩（ある）いて、足（あし）が（　）になった。
    - Options: 箸 ／ 棒 ／ 枝 ／ 石
    - Answer: **棒**
    - Meaning: 走了一整天，腿都僵掉了。 / I walked about all day, and my legs were as stiff as sticks.
    - Reason: 走到腿很痠說「足が棒になる」。 / 足が棒になる: your legs are worn out.
-6. 人気（にんき）の店（みせ）の前（まえ）には、朝（あさ）から長（なが）い行列（ぎょうれつ）が（　）いた。
-   - Options: できて ／ 立って ／ 起きて ／ 開いて
-   - Answer: **できて**
-   - Meaning: 人氣店門口從早上就大排長龍。 / There had been a long queue in front of the popular shop since morning.
-   - Reason: 大排長龍說「行列ができる」。 / A queue “forms”: 行列ができる.
-7. お金（かね）を借（か）りれば、利子（りし）が（　）のは当然（とうぜん）だ。
-   - Options: 起きる ／ つく ／ 立つ ／ 届く
-   - Answer: **つく**
-   - Meaning: 借了錢，要付利息是理所當然的。 / If you borrow money, it is only natural that interest is added.
-   - Reason: 『產生』利息說「利子がつく」。 / Interest is “attached”: 利子がつく.
-8. 今（いま）は忙（いそが）しくて手（て）が（　）ので、後（あと）で電話（でんわ）します。
+7. 今（いま）は忙（いそが）しくて手（て）が（　）ので、後（あと）で電話（でんわ）します。
    - Options: 下がらない ／ 切れない ／ 離せない
    - Answer: **離せない**
    - Meaning: 現在忙得分不開身，待會再打電話。 / I can’t leave what I’m doing just now, so I’ll ring you later.
    - Reason: 『分不開身』說「手が離せない」。 / 手が離せない: you can’t stop what you are doing.
-9. 父（ちち）は、娘（むすめ）の留学（りゅうがく）の話（はなし）に、なかなか首（くび）を縦（たて）に（　）。
-   - Options: 振らない ／ 動かない ／ 回らない ／ 押さない
-   - Answer: **振らない**
-   - Meaning: 女兒說要去留學，爸爸怎麼也不肯點頭。 / My father just won’t agree to his daughter studying abroad.
-   - Reason: 『點頭答應』說「首を縦に振る」。 / 首を縦に振る: to nod, to agree.
-10. 忙（いそが）しくても、たまには家（いえ）に顔（かお）を（　）なさい。
-   - Options: 上げ ／ 送り ／ 出し ／ 置き
-   - Answer: **出し**
-   - Meaning: 就算忙，偶爾也要回家露個臉。 / Even if you’re busy, come and see us now and then.
-   - Reason: 『露臉』說「顔を出す」。 / 顔を出す: to look in.
+8. 先生（せんせい）は、生徒（せいと）がけがをしないように目（め）を（　）いる。
+   - Options: 上げて ／ 送って ／ 投げて ／ 配って
+   - Answer: **配って**
+   - Meaning: 老師四處留意，以免學生受傷。 / The teacher keeps an eye on everything so that no pupil gets hurt.
+   - Reason: 『四處留意』說「目を配る」。 / 目を配る: to watch every side.
+9. 祖父（そふ）は甘（あま）い物（もの）が嫌（きら）いで、ケーキはまったく口（くち）に（　）。
+   - Options: しない ／ 食べない ／ 開けない ／ 置かない
+   - Answer: **しない**
+   - Meaning: 爺爺不喜歡甜食，蛋糕一口都不吃。 / My grandfather dislikes sweet things and never eats cake.
+   - Reason: 「口にする」是吃、喝，也指說出口。 / 口にする: to eat, drink or say something.
+10. 三週間（さんしゅうかん）続（つづ）いた大会（たいかい）が、昨日（きのう）幕（まく）を（　）。
+   - Options: 終わった ／ 切った ／ 閉じた ／ 消した
+   - Answer: **閉じた**
+   - Meaning: 為期三週的大賽，昨天落幕了。 / The three-week event came to an end yesterday.
+   - Reason: 『落幕』說「幕を閉じる」。 / 幕を閉じる: the curtain falls, it ends.
 
 ### Examples: 用法 · Word usage
 
@@ -2082,7 +2082,7 @@ They could be answered without knowing Japanese. Other learners still get them.
    - Meaning: 他年紀輕輕就升上部長。 / He rose to be a department head while still young.
    - Reason: 「出世」是出人頭地、升遷；出生是「生まれる」。 / 出世 is rising in the world. Being born is 生まれる.
 5. 切実（せつじつ）
-   - Options: 彼は切実な人だから、嘘をつかない。 ／ 子どもが減っていることは、この町の切実な問題だ。 ／ 約束は、切実に守ってください。
+   - Options: 彼は切実な人だから、嘘をついたことが一度もない。 ／ 子どもが減っていることは、この町の切実な問題だ。 ／ 友達と約束したことは、必ず切実に守ってください。
    - Answer: **子どもが減っていることは、この町の切実な問題だ。**
    - Meaning: 孩子減少，是這座城鎮迫切的問題。 / The falling number of children is a pressing problem for this town.
    - Reason: 「切実」是迫切；人誠實是「誠実」，務必是「必ず」。 / 切実 is pressing, deeply felt. An honest person is 誠実.
@@ -2102,10 +2102,10 @@ They could be answered without knowing Japanese. Other learners still get them.
    - Meaning: 這個月有三場婚禮，開銷很大。 / There are three weddings this month, so I have a lot of expenses.
    - Reason: 「出費」是名詞『開銷』；付錢是「払う」。 / 出費 is money that goes out. To pay is 払う.
 9. 取引（とりひき）
-   - Options: 銀行の機械で、お金を取引した。三万円だ。 ／ この会社とは、もう十年も取引がある。 ／ スーパーで、野菜と肉を取引した。 ／ 友達と、プレゼントを取引した。クリスマスだから。
+   - Options: 駅前の銀行で三万円を取引して、財布に入れた。 ／ この会社とは、もう十年も取引がある。 ／ 夕飯のために、スーパーで肉を取引した。 ／ 電車に忘れた傘を、駅で取引してきた。
    - Answer: **この会社とは、もう十年も取引がある。**
    - Meaning: 我們和這家公司往來已經十年了。 / We have done business with this company for ten years.
-   - Reason: 「取引」是生意往來；領錢是「下ろす」，交換禮物是「交換する」。 / 取引 is business between companies. Presents are 交換.
+   - Reason: 「取引」是生意往來；領錢是「下ろす」，領回失物是「引き取る」。 / 取引 is business between companies. Collecting lost property is 引き取る.
 10. 融通（ゆうずう）
    - Options: 彼は規則ばかり言って、融通が利かない。 ／ 氷が融通して、水になった。 ／ 外国人とも、言葉がよく融通した。 ／ この道は、駅まで融通しています。
    - Answer: **彼は規則ばかり言って、融通が利かない。**

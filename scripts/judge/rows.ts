@@ -42,7 +42,9 @@ export function writeBatches(set: string, rows: readonly Row[], max = MAX) {
   // Control questions: known to have a second right answer. A judge who passes one has not read carefully.
   const controls = controlRows(types)
   for (const [i, b] of batches.entries()) {
-    const mine = controls.filter((c) => c.type === b.type)
+    // (Of the kinds the batch holds: a judge of 用法 questions gets faulty 用法 questions.)
+    const kinds = new Set(b.rows.map((r) => r.line.split(' ')[0]))
+    const mine = controls.filter((c) => c.type === b.type && (b.type !== 'drill' || kinds.has(c.line.split(' ')[0])))
     const rng = rngOf(`${set}${i}`)
     for (let k = 0; k < Math.min(b.type === 'drill' ? 5 : 3, mine.length); k++) {
       const c = mine[Math.floor(rng() * mine.length)]

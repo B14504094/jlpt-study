@@ -148,6 +148,9 @@ Real phrases as they are said in Japan. The item is a word (or a grammar point) 
 - **usage**: the three wrong sentences are what a Chinese speaker would really write with the Chinese meaning of the word, or with the word
   that is confused with it. Good: うちは駅から最近です。／遅れた理由を部長に紹介しました。 Bad (nonsense): 注意がおいしい, 真面目を洗います.
   The wrong sentences must be clear and possible situations in which another Japanese word is needed, and `why` names that word.
+  Every option is ONE sentence that shows its mistake by itself: a second short sentence that explains it (…赴任する。留学生だ。) tells
+  the learner which options are wrong. The right sentence is not clearly the longest (at most 4 characters longer than the longest wrong
+  one). A sentence that is only odd in tone, or right with another reading (余計な時間, 光を和らげる), is not a wrong option.
 - **sameKanji**: only kanji whose readings really get mixed up: a word with two readings in use (開く, 十分, 間), two words with
   the same kanji (通う／通る, 下りる／下がる), or a reading that a sister word leads astray (人形／人口). No plain "how is it read"
   (神社, 入学, 手袋). The wrong options are real readings of those kanji, never invented ones.

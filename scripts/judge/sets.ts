@@ -613,6 +613,12 @@ export function controlRows(types: readonly string[]): Row[] {
     ['life-read ## 入口 ## ask: A sign on a door. What does it say? | 門上的牌子，寫的是什麼？ ## meaning: Entrance | 入口 ## why: 入口 is the entrance. | 「入口」就是入口。', 'Entrance | 入口', ['Exit | 出口', 'Toilet | 廁所'], 'order'],
     ['usage ## 趣味 ## meaning: My hobby is taking photographs. | 我的興趣是拍照。 ## why: 趣味 is something you like doing in your free time. | 「趣味」是空閒時喜歡做的事。', '私の趣味は写真を撮ることです。', ['母の趣味は料理です。', 'この映画はとても趣味でした。', '彼は仕事に趣味があります。'], 'a'],
     ['usage ## 約束 ## meaning: I promised my child to go to the zoo. | 我答應孩子去動物園。 ## why: 約束 is a promise between people. | 「約束」是人與人之間的約定。', '子供と動物園に行く約束をしました。', ['友達との約束を忘れてしまいました。', '医者は薬を約束しました。', '会社の約束を守って働きます。'], 'a'],
+    ['usage ## 影響 ## meaning: The trains stopped because of the typhoon. | 受颱風影響，電車停駛了。 ## why: 影響 is the effect one thing has on another. | 「影響」是一件事對另一件事的作用。', '台風の影響で、電車が止まりました。', ['先生に、宿題をたくさん影響しました。', 'この道は、大きな駅に影響しています。', '父の影響で、私も音楽が好きになりました。'], 'c'],
+    ['usage ## 無理 ## meaning: I think it is impossible to do everything alone. | 我覺得一個人做完全部是不可能的。 ## why: 無理 is something that cannot be done. | 「無理」是做不到。', '一人で全部するのは、無理だと思います。', ['無理をして働いて、病気になりました。', 'この道は無理なので、右に曲がりましょう。', '彼はとても無理で、友達がいません。'], 'a'],
+    ['usage ## 苦労 ## meaning: I had a hard time over money when I was young. | 我年輕時為錢吃了不少苦。 ## why: 苦労 is hardship. | 「苦労」是辛苦、吃苦。', '若いとき、お金で苦労しました。', ['苦労な薬を飲んで、水が欲しくなりました。', '初めての町で、駅を探すのに苦労しました。', '昨日から、頭がとても苦労です。'], 'b'],
+    ['usage ## 経験 ## meaning: I would like to work abroad some day. | 我以後想在國外工作。 ## why: 経験 is what somebody has done or lived through. | 「経験」是親身做過的事。', '外国で働いた経験があります。', ['この店は、駅から経験が近いです。', '昨日の晩、経験の夢を見ました。'], 'order'],
+    ['usage ## 丁寧 ## meaning: The shop assistant explained it to me politely. | 店員很有禮貌地為我說明。 ## why: 丁寧 is polite, or done with care. | 「丁寧」是有禮貌、仔細。', '店の人が、丁寧に説明してくれました。', ['このスープは、とても丁寧で甘いです。', '母はいつも、一字一字丁寧に手紙を書きます。', '丁寧なお金がないので、買えません。'], 'b'],
+    ['usage ## 都合 ## meaning: Next Monday does not suit me. | 下星期一我不方便。 ## why: 都合 is the weather on a day. | 「都合」是當天的天氣。', '来週の月曜日は、都合が悪いです。', ['このカメラは、都合が悪くて写真が撮れません。', '昨日から、おなかの都合が悪いです。'], 'order'],
   ]
   for (const [q, a, w, bad] of DRILLS) add('drill', q, a, w, `${q} ✔ ${a} ✘ ${opts(w)}`, bad)
   const PROBE: [string, string, string, string[], string, string?][] = [

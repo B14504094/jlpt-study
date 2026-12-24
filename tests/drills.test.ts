@@ -14,7 +14,7 @@ import { REVIEW_DRILLS, buildReviewSession } from '../src/lib/questions.ts'
 import { mulberry32 } from '../src/lib/rng.ts'
 import type { McQuestion, Question } from '../src/lib/types.ts'
 import { DEFAULT_SETTINGS, mergeSaved, pickSettings } from '../src/store/settings.ts'
-import { drillProblems, itemsOf, lostWords, parseDraft, readingSaidProblems } from '../scripts/lib/drills.ts'
+import { drillProblems, itemsOf, lostWords, parseDraft, readingSaidProblems, usageShapeProblems } from '../scripts/lib/drills.ts'
 import { drillTexts, loadLevel, type LevelData } from '../scripts/lib/taught.ts'
 import { batchProblem } from '../scripts/judge/verdicts.ts'
 import { dataFile, levelFiles, n5, txt } from './helpers.ts'
@@ -78,6 +78,21 @@ describe('a kanji whose reading is explained', () => {
   })
   it('in every question', () => {
     for (const l of LEVELS) for (const d of dataFile<Drill[]>(`drills/${l.toLowerCase()}.json`)) expect(readingSaidProblems(d.why), d.id).toEqual([])
+  })
+})
+
+describe('the shape of a 用法 question', () => {
+  it('does not give the answer away: one sentence an option, the right one not clearly the longest', () => {
+    // What n1-d-0150 looked like: only the wrong option had a second sentence.
+    expect(usageShapeProblems('{父|ちち}は{来月|らいげつ}から{支店|してん}に{赴任|ふにん}する。', ['{弟|おとうと}は{大学|だいがく}に{赴任|ふにん}する。{留学生|りゅうがくせい}だ。', '{駅|えき}まで{歩|ある}いて{赴任|ふにん}している。'])).toHaveLength(1)
+    expect(usageShapeProblems('{父|ちち}は{支店|してん}に{赴任|ふにん}した。{来月|らいげつ}からだ。', ['{弟|おとうと}は、{来年|らいねん}から{大学|だいがく}に{赴任|ふにん}する。'])).toHaveLength(1)
+    expect(usageShapeProblems('あいうえおかきくけこ。', ['あいうえお。', 'あいうえ。'])).toHaveLength(1)
+    expect(usageShapeProblems('あいうえおかきくけ。', ['あいうえお。', 'あいうえ。'])).toEqual([])
+    // What somebody says is part of the sentence, and furigana is no length.
+    expect(usageShapeProblems('{先生|せんせい}は「よし。{行|い}こう。」と{言|い}った。', ['{先生|せんせい}は「よし。{行|い}こう。」と{食|た}べた。'])).toEqual([])
+  })
+  it('in every question', () => {
+    for (const l of LEVELS) for (const d of dataFile<Drill[]>(`drills/${l.toLowerCase()}.json`)) if (d.kind === 'usage') expect(usageShapeProblems(d.right as string, d.wrong as string[]), d.id).toEqual([])
   })
 })
 

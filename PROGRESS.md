@@ -518,7 +518,14 @@ the next begins, and gets its part in `CONTENT-REVIEW.md`. Work is on branch `co
 - The N5 path has 121 steps now (two more word lessons).
 
 ### Where it stands (2026-12-24)
-- **All five levels are done and live.** Nothing of this request is left to do.
+- **All five levels are done and live.** No more questions are added; the new types may stay below a third in word lessons.
+- **Last round (2026-12-24), the shape of the 用法 questions**: in 50 of them only a wrong option had a second short sentence, so "two
+  sentences" always meant wrong, and in 16 the right option was clearly the longest. 69 用法 questions and one 相似文法 question were
+  changed, n1-d-0276 (気に入る) was removed. New rule in the validator (`usageShapeProblems` in `scripts/lib/drills.ts`, also in
+  `WRITER-PROMPT.md`): every option of a 用法 question is one sentence, the right one at most 4 characters longer than the longest wrong
+  one. Two judges read all 70; what either of them doubted was dropped (12 options) or written again (9 questions, passed the second
+  time). Both caught every planted question (9 of 9, 5 of 5, 3 of 3). Six planted 用法 questions are new, and a batch now only gets planted
+  questions of the kinds it holds. The tag before it is `before-usage-shape` = 080dd29. Question ids are the same.
 - **N5 is live** (commit 281feee, deployed 2026-12-24; live smoke suite 52 of 52). The tag before it is `before-n5-content` = 5f1118e.
 - **N4 is live** together with the N5 fixes, the new practice mix and the ★ questions cut again (commit 566ed91, deployed 2026-12-24;
   live smoke suite 54 of 54). The tag before it is `before-n4-content` = 5c3309a.

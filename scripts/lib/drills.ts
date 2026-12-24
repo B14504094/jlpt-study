@@ -129,6 +129,7 @@ export function drillProblems(d: Drill, level: Level, items: Items): string[] {
     case 'usage':
       need('ja', 'mean')
       never('parts', 'bad', 'mode', 'read', 'ask')
+      out.push(...usageShapeProblems(options.filter(isText)[0] ?? '', options.filter(isText).slice(1)))
       break
     case 'sameKanji': {
       need('ja', 'read', 'mean')
@@ -161,6 +162,24 @@ export function drillProblems(d: Drill, level: Level, items: Items): string[] {
     const seen = options.map((o) => (isText(o) ? o : o.zhHant))
     if (japanese.length ? isFreeByKanji(prompt, seen, 0) : isFree(prompt, seen, 0)) out.push('its kanji match the right option alone: change the options, or write "free: no" when they do not give it away')
   }
+  return out
+}
+
+/** The right sentence of a 用法 question may be this many characters longer than the longest wrong one. */
+export const USAGE_LONGER = 4
+
+/**
+ * The shape of a 用法 question must not give its answer away: every option is one sentence (what is quoted in 「」 does not
+ * count), and the right one is not clearly the longest.
+ */
+export function usageShapeProblems(right: string, wrong: readonly string[]): string[] {
+  const out: string[] = []
+  for (const o of [right, ...wrong]) {
+    const s = plain(o)
+    if (/[。！？!?][^。！？!?]/.test(s.replace(/「[^」]*」/g, ''))) out.push(`an option of a 用法 question is one sentence: 「${s}」`)
+  }
+  const longer = plain(right).length - Math.max(...wrong.map((w) => plain(w).length))
+  if (longer > USAGE_LONGER) out.push(`the right option is clearly the longest (by ${longer} characters, at most ${USAGE_LONGER})`)
   return out
 }
 
