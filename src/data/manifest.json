@@ -648,18 +648,70 @@
     },
     {
       "level": "N1",
-      "vocab": 2698,
-      "vocabLessons": 135,
+      "vocab": 2703,
+      "vocabLessons": 137,
       "vocabNames": {
         "135": {
           "en": "Extra everyday words",
           "zhHant": "補充常用單字"
+        },
+        "136": {
+          "en": "Work and society",
+          "zhHant": "職場與社會"
+        },
+        "137": {
+          "en": "Technology and the environment",
+          "zhHant": "科技與環境"
         }
       },
-      "oldWords": [],
+      "oldWords": [
+        "n1-v-1043",
+        "n1-v-0136",
+        "n1-v-1306",
+        "n1-v-2458",
+        "n1-v-0362",
+        "n1-v-1474",
+        "n1-v-0503",
+        "n1-v-2633",
+        "n1-v-0990",
+        "n1-v-0482",
+        "n1-v-1704",
+        "n1-v-2441",
+        "n1-v-0235",
+        "n1-v-1073",
+        "n1-v-1599",
+        "n1-v-2408",
+        "n1-v-0368",
+        "n1-v-0949",
+        "n1-v-0675",
+        "n1-v-0270",
+        "n1-v-2381",
+        "n1-v-0440",
+        "n1-v-1842",
+        "n1-v-0055",
+        "n1-v-1534"
+      ],
       "notAsked": {
         "chinese": [
-          "n1-q-yojijukugo-01"
+          "n1-q-proverbs-02",
+          "n1-q-proverbs-04",
+          "n1-q-proverbs-05",
+          "n1-q-proverbs-07",
+          "n1-q-yojijukugo-01",
+          "n1-q-yojijukugo-02",
+          "n1-q-yojijukugo-03",
+          "n1-q-yojijukugo-04",
+          "n1-q-yojijukugo-06",
+          "n1-q-yojijukugo-07",
+          "n1-q-yojijukugo-08",
+          "n1-q-yojijukugo-10",
+          "n1-q-yojijukugo-14",
+          "n1-q-confusables-02",
+          "n1-q-confusables-03",
+          "n1-q-confusables-07",
+          "n1-q-confusables-11",
+          "n1-q-near-synonyms-02",
+          "n1-q-near-synonyms-06"
         ],
         "other": []
       },
@@ -668,7 +720,7 @@
       "checkpoint": true,
       "kanji": 1232,
       "kanjiLessons": 75,
-      "extraKanjiLessons": 49,
+      "extraKanjiLessons": 48,
       "reading": {
         "short": 6,
         "medium": 4,
@@ -720,11 +772,11 @@
         },
         "proverbs": {
           "sections": 5,
-          "quiz": 13
+          "quiz": 17
         },
         "yojijukugo": {
           "sections": 5,
-          "quiz": 14
+          "quiz": 21
         },
         "loanwords": {
           "sections": 5,
@@ -732,14 +784,14 @@
         },
         "confusables": {
           "sections": 3,
-          "quiz": 8
+          "quiz": 13
         },
         "near-synonyms": {
           "sections": 3,
-          "quiz": 8
+          "quiz": 11
         }
       },
-      "path": 284
+      "path": 287
     }
   ]
 }

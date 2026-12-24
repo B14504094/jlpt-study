@@ -126,6 +126,7 @@
             { "en": "The law has no penalties, but everyone obeys it.", "zhHant": "這條法律沒有罰則，但大家都遵守。" }
           ],
           "answer": 0,
+          "free": true,
           "explain": {
             "en": "{有名無実|ゆうめいむじつ} means \"in name only\": with no penalties, the law exists on paper but does nothing. {有名|ゆうめい} here is not \"famous\", nothing is said about the law being new, and the point is that people do not obey it.",
             "zhHant": "「{有名無実|ゆうめいむじつ}」是『有名無實』：因為沒有罰則，法律只存在於紙上，毫無作用。這裡的「{有名|ゆうめい}」不是『有名氣』；句中也沒提到法律是新的；而作者的重點正是大家不遵守。"
@@ -136,6 +137,7 @@
           "ja": "{彼|かれ}の{言|い}い{訳|わけ}は{前後|ぜんご}で{話|はなし}が{矛盾|むじゅん}していて、まさに（　）だった。",
           "options": ["{支離滅裂|しりめつれつ}", "{厚顔無恥|こうがんむち}", "{付和雷同|ふわらいどう}", "{馬耳東風|ばじとうふう}"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "His excuse contradicted itself from start to finish; it made no sense at all.",
             "zhHant": "他的藉口前後矛盾，簡直是語無倫次。"
@@ -144,6 +146,16 @@
             "en": "An excuse that contradicts itself is incoherent: {支離滅裂|しりめつれつ}. {厚顔無恥|こうがんむち} is about having no shame, not about contradictions; {付和雷同|ふわらいどう} is following the crowd and {馬耳東風|ばじとうふう} is ignoring advice.",
             "zhHant": "前後矛盾的藉口就是「{支離滅裂|しりめつれつ}」。「{厚顔無恥|こうがんむち}」講的是不知羞恥，不是矛盾；「{付和雷同|ふわらいどう}」是隨聲附和，「{馬耳東風|ばじとうふう}」是把忠告當耳邊風。"
           }
+        },
+        {
+          "id": "n1-q-yojijukugo-21",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "その{規則|きそく}は{有名無実|ゆうめいむじつ}になっている。",
+          "read": "有名無実",
+          "options": ["ゆうめいむじつ", "ゆうめいぶじつ", "ゆうみょうむじつ", "ゆうなむじつ"],
+          "answer": 0,
+          "translation": { "en": "That rule exists in name only.", "zhHant": "那條規則已經有名無實了。" },
+          "explain": { "en": "{無|む} is む here; ぶ is heard in words such as {無事|ぶじ}.", "zhHant": "這裡的「{無|む}」唸「む」；「{無事|ぶじ}」等字才唸「ぶ」。" }
         }
       ]
     },
@@ -256,6 +268,7 @@
           "ja": "{彼女|かのじょ}は{目標|もくひょう}を{口|くち}にすることはないが、やるべきことは{黙|だま}ってやり{遂|と}げる（　）の{人|ひと}だ。",
           "options": ["{不言実行|ふげんじっこう}", "{有言実行|ゆうげんじっこう}", "{東奔西走|とうほんせいそう}", "{温故知新|おんこちしん}"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "She never talks about her goals, but she quietly gets done whatever needs doing.",
             "zhHant": "她從不把目標掛在嘴上，該做的事卻都默默完成。"
@@ -285,6 +298,7 @@
           "ja": "{記者|きしゃ}{会見|かいけん}で{社長|しゃちょう}は「{被害|ひがい}に{遭|あ}われた{皆様|みなさま}には（　）{対応|たいおう}いたします」と{頭|あたま}を{下|さ}げた。",
           "options": ["{誠心誠意|せいしんせいい}", "{大器晩成|たいきばんせい}", "{初志貫徹|しょしかんてつ}", "{東奔西走|とうほんせいそう}"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "At the press conference the president bowed and said, \"We will deal with everyone affected sincerely and wholeheartedly.\"",
             "zhHant": "社長在記者會上低頭致歉，表示『對所有受害的各位，我們將誠心誠意處理』。"
@@ -293,6 +307,16 @@
             "en": "In a formal apology a company promises to respond {誠心誠意|せいしんせいい}, \"with complete sincerity\", and it can sit directly before {対応|たいおう}いたします. {大器晩成|たいきばんせい} is about late success, {初志貫徹|しょしかんてつ} about keeping to your first aim, and {東奔西走|とうほんせいそう} about rushing around; none of them describes how a company handles victims.",
             "zhHant": "正式道歉時，公司會承諾「{誠心誠意|せいしんせいい}」處理，而且可以直接放在「{対応|たいおう}いたします」前面。「{大器晩成|たいきばんせい}」是大器晚成，「{初志貫徹|しょしかんてつ}」是貫徹初衷，「{東奔西走|とうほんせいそう}」是四處奔走，都不能形容公司如何對待受害者。"
           }
+        },
+        {
+          "id": "n1-q-yojijukugo-22",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{誠心誠意|せいしんせいい}、{対応|たいおう}いたします。",
+          "read": "誠心誠意",
+          "options": ["せいしんせいい", "せいしんせいぎ", "じょうしんじょうい", "せいじんせいい"],
+          "answer": 0,
+          "translation": { "en": "We will deal with it in all sincerity.", "zhHant": "我們會誠心誠意地處理。" },
+          "explain": { "en": "{誠|せい} is せい and {意|い} is い: せいしんせいい.", "zhHant": "「{誠|せい}」唸「せい」，「{意|い}」唸「い」：「せいしんせいい」。" }
         }
       ]
     },
@@ -405,6 +429,7 @@
           "ja": "{憧|あこが}れの{監督|かんとく}の{映画|えいが}に{出演|しゅつえん}できるなんて、（　）のチャンスだ。",
           "options": ["{千載一遇|せんざいいちぐう}", "{一触即発|いっしょくそくはつ}", "{右往左往|うおうさおう}", "{紆余曲折|うよきょくせつ}"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "A part in a film by the director I've always admired: this is the chance of a lifetime.",
             "zhHant": "竟然能演出崇拜已久的導演的電影，真是千載難逢的機會。"
@@ -419,6 +444,7 @@
           "ask": { "en": "Which is the correct way to write せんざいいちぐう?", "zhHant": "「せんざいいちぐう」的正確寫法是哪一個？" },
           "options": ["{千載一遇|せんざいいちぐう}", "{千載一偶|せんざいいちぐう}", "{千載一隅|せんざいいちぐう}", "{千歳一遇|せんざいいちぐう}"],
           "answer": 0,
+          "free": true,
           "explain": {
             "en": "The idiom means meeting (\"{遇|ぐう}\") a chance once in a thousand years ({千載|せんざい}). {偶|ぐう} is the kanji of {偶然|ぐうぜん} and {偶数|ぐうすう}, and {隅|ぐう} means a corner; {再|さい} (again) makes no sense for \"a thousand years\".",
             "zhHant": "意思是一千年（「{千載|せんざい}」）才遇到（「{遇|ぐう}」）一次。「{偶|ぐう}」是「{偶然|ぐうぜん}」「{偶数|ぐうすう}」的字，「{隅|ぐう}」是角落；「{再|さい}」（再次）也無法表示『一千年』。"
@@ -590,6 +616,7 @@
           "ja": "{手段|しゅだん}にすぎない{会議|かいぎ}を{開|ひら}くこと{自体|じたい}が{目的|もくてき}になってしまっては、（　）だ。",
           "options": ["{本末転倒|ほんまつてんとう}", "{公明正大|こうめいせいだい}", "{日進月歩|にっしんげっぽ}", "{八面六臂|はちめんろっぴ}"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "Meetings are only a means; if holding them becomes the goal in itself, that is putting the cart before the horse.",
             "zhHant": "會議只是手段，如果開會本身變成了目的，那就本末倒置了。"
@@ -630,6 +657,48 @@
           "explain": {
             "en": "Making a small mistake sound huge is {針小棒大|しんしょうぼうだい}, and it often takes に with verbs like {報道|ほうどう}する. {慇懃無礼|いんぎんぶれい} is politeness that hides contempt, {八面六臂|はちめんろっぴ} is praise for an all-rounder, and {日進月歩|にっしんげっぽ} is rapid progress.",
             "zhHant": "把小失誤說得很嚴重，就是「{針小棒大|しんしょうぼうだい}」，常接「に」再接「{報道|ほうどう}する」之類的動詞。「{慇懃無礼|いんぎんぶれい}」是表面客氣、實則無禮，「{八面六臂|はちめんろっぴ}」是稱讚多才多藝的人，「{日進月歩|にっしんげっぽ}」是日新月異。"
+          }
+        },
+        {
+          "id": "n1-q-yojijukugo-23",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{会議|かいぎ}のための{会議|かいぎ}では{本末転倒|ほんまつてんとう}だ。",
+          "read": "本末転倒",
+          "options": ["ほんまつてんとう", "ほんすえてんとう", "もとすえてんどう", "ほんまつてんどう"],
+          "answer": 0,
+          "translation": { "en": "A meeting for the sake of meetings puts the cart before the horse.", "zhHant": "為了開會而開會，根本是本末倒置。" },
+          "explain": {
+            "en": "{転倒|てんとう} ends in とう, without a voiced sound. The Chinese saying turns the last two characters round in another way.",
+            "zhHant": "「{転倒|てんとう}」唸「とう」，不是濁音。中文寫『本末倒置』，日語用「{転倒|てんとう}」。"
+          }
+        },
+        {
+          "id": "n1-q-yojijukugo-24",
+          "ask": {
+            "en": "Chinese has a saying “new every day, different every month” for fast progress. What is it in Japanese?",
+            "zhHant": "中文說『日新月異』，日語的寫法是哪一個？"
+          },
+          "ja": "{医学|いがく}は（　）で{進歩|しんぽ}している。",
+          "options": ["{日進月歩|にっしんげっぽ}", "{日新月異|にっしんげつい}", "{日進月異|にっしんげつい}"],
+          "answer": 0,
+          "translation": { "en": "Medicine is making progress day by day.", "zhHant": "醫學日新月異。" },
+          "explain": { "en": "Japanese says {日進月歩|にっしんげっぽ}: forward every day, a step every month.", "zhHant": "日語說「{日進月歩|にっしんげっぽ}」：每天前進、每月進步。" }
+        },
+        {
+          "id": "n1-q-yojijukugo-25",
+          "ask": { "en": "In Japanese, what does {朝三暮四|ちょうさんぼし} say about the plan?", "zhHant": "在日語裡，「{朝三暮四|ちょうさんぼし}」是怎麼批評這個方案的？" },
+          "ja": "{税金|ぜいきん}を{下|さ}げても{料金|りょうきん}を{上|あ}げるのでは、{朝三暮四|ちょうさんぼし}だ。",
+          "options": [
+            { "en": "It only looks different; in the end it is the same.", "zhHant": "只是表面上不同，結果其實一樣。" },
+            { "en": "It changes from day to day.", "zhHant": "朝令夕改，一直變來變去。" },
+            { "en": "It takes far too much time.", "zhHant": "花費的時間太長。" },
+            { "en": "It has been thought out with care.", "zhHant": "考慮得十分周到。" }
+          ],
+          "answer": 0,
+          "translation": { "en": "Lowering taxes but raising charges is the same thing in another form.", "zhHant": "稅金調降了，費用卻調漲，只是換個方式，結果一樣。" },
+          "explain": {
+            "en": "In Japanese it keeps the meaning of the old story: being taken in by a difference on the surface. For “always changing”, say {朝令暮改|ちょうれいぼかい}.",
+            "zhHant": "日語保留原來故事的意思：被表面的差別蒙騙。中文現在多指『反覆無常』，日語要說「{朝令暮改|ちょうれいぼかい}」。"
           }
         }
       ]
@@ -773,6 +842,7 @@
           "ja": "{取引先|とりひきさき}との{信頼|しんらい}{関係|かんけい}は、（　）には{築|きず}けない。",
           "options": ["{一朝一夕|いっちょういっせき}", "{老若男女|ろうにゃくなんにょ}", "{大言壮語|たいげんそうご}", "{興味津々|きょうみしんしん}"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "Trust with business partners cannot be built overnight.",
             "zhHant": "和客戶之間的信任關係，不是一朝一夕就能建立的。"
@@ -780,6 +850,29 @@
           "explain": {
             "en": "{一朝一夕|いっちょういっせき}には〜ない means something cannot be done in a short time, which suits building trust. {老若男女|ろうにゃくなんにょ} means people of every age, {大言壮語|たいげんそうご} is boasting, and {興味津々|きょうみしんしん} is being fascinated; none of them fits before には{築|きず}けない.",
             "zhHant": "「{一朝一夕|いっちょういっせき}には〜ない」表示不是短時間就能做到，正適合用在建立信任上。「{老若男女|ろうにゃくなんにょ}」是男女老少，「{大言壮語|たいげんそうご}」是說大話，「{興味津々|きょうみしんしん}」是充滿興趣，都不能放在「には{築|きず}けない」前面。"
+          }
+        },
+        {
+          "id": "n1-q-yojijukugo-26",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{信頼|しんらい}は{一朝一夕|いっちょういっせき}には{築|きず}けない。",
+          "read": "一朝一夕",
+          "options": ["いっちょういっせき", "いっちょういちゆう", "ひとあさひとゆう", "いっちょういっさく"],
+          "answer": 0,
+          "translation": { "en": "Trust cannot be built in a day.", "zhHant": "信任不是一朝一夕就能建立的。" },
+          "explain": { "en": "{夕|ゆう} is せき here: いっせき. It is a rare Chinese reading of this kanji.", "zhHant": "這裡的「{夕|ゆう}」唸「せき」：「いっせき」，是很少見的音讀。" }
+        },
+        {
+          "id": "n1-q-yojijukugo-27",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{企画|きかく}は{竜頭蛇尾|りゅうとうだび}に{終|お}わった。",
+          "read": "竜頭蛇尾",
+          "options": ["りゅうとうだび", "りゅうずじゃび", "りゅうとうじゃび", "たつがしらへびお"],
+          "answer": 0,
+          "translation": { "en": "The project started grandly and fizzled out.", "zhHant": "這個企劃虎頭蛇尾地結束了。" },
+          "explain": {
+            "en": "{蛇|じゃ} is だ in this saying. Japanese has a dragon where Chinese has a tiger.",
+            "zhHant": "這裡的「{蛇|じゃ}」唸「だ」。中文是『虎頭蛇尾』，日語開頭是「{竜|りゅう}」。"
           }
         }
       ]

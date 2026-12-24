@@ -6,6 +6,7 @@ import { readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { describe, expect, it } from 'vitest'
 import { oldWordProblems } from '../scripts/lib/checks.ts'
+import { readPinned } from '../scripts/lib/manifest.ts'
 import { readOldWords } from '../scripts/lib/oldWords.ts'
 import { LEVELS, ManifestSchema, type OldWord, type VocabItem } from '../src/data/schema.ts'
 import { searchDocs } from '../src/lib/search.ts'
@@ -30,6 +31,15 @@ describe('words people no longer say', () => {
     }
     const nurse = levels.flatMap((l) => l.old).find((v) => v.word === '看護婦')!
     expect(nurse.now).toEqual(['{看護師|かんごし}'])
+  })
+
+  it('give their place only to a new word, so that no other word changes its lesson', () => {
+    const pinned = new Set(Object.values(readPinned()).flatMap((ls) => ls.flatMap((l) => l.ids)))
+    for (const l of levels) {
+      const by = Object.entries(listed).flatMap(([id, o]) => (o.by && id.startsWith(l.code) ? [o.by] : []))
+      const last = l.vocab.map((v) => v.id).filter((id) => !pinned.has(id) && !by.includes(id)).sort().at(-1)!
+      expect(by.filter((id) => id <= last), `${l.level}: words up to ${last} have a lesson of their own`).toEqual([])
+    }
   })
 
   it('are in no lesson, and no question shows them', () => {

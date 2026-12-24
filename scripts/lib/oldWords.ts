@@ -11,7 +11,10 @@ export interface OldWordEntry {
   now: string[]
   /** One sentence: why it is on the list. */
   note: Localized
-  /** The new word that takes its place in the lesson. */
+  /**
+   * A new word that takes its place in the lesson. Never a word that has a lesson already: it would leave a gap there,
+   * and every word after it would move to another lesson.
+   */
   by?: string
 }
 

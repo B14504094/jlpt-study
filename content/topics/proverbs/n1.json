@@ -145,6 +145,7 @@
             "{李下|りか}に{冠|かんむり}を{正|ただ}さず"
           ],
           "answer": 0,
+          "free": true,
           "explain": {
             "en": "Choosing to lead in a small place rather than follow in a big one is {鶏口|けいこう}となるも{牛後|ぎゅうご}となるなかれ. {虎|とら}の{威|い}を{借|か}る{狐|きつね} is showing off with someone else's power, {羹|あつもの}に{懲|こ}りて{膾|なます}を{吹|ふ}く is overcaution after a bad experience, and {李下|りか}に{冠|かんむり}を{正|ただ}さず is avoiding suspicion.",
             "zhHant": "寧可在小地方當領袖，也不在大地方當跟班，是「{鶏口|けいこう}となるも{牛後|ぎゅうご}となるなかれ」。「{虎|とら}の{威|い}を{借|か}る{狐|きつね}」是仗勢欺人，「{羹|あつもの}に{懲|こ}りて{膾|なます}を{吹|ふ}く」是吃過虧後過度小心，「{李下|りか}に{冠|かんむり}を{正|ただ}さず」是避免嫌疑。"
@@ -168,6 +169,15 @@
             "en": "Being far too careful because of one bad experience is {羹|あつもの}に{懲|こ}りて{膾|なます}を{吹|ふ}く. {背水|はいすい}の{陣|じん} is having no way back, {虎|とら}の{威|い}を{借|か}る{狐|きつね} is borrowing someone's power, and {虎穴|こけつ}に{入|い}らずんば… encourages taking risks, the opposite of what the manager does.",
             "zhHant": "因為一次不好的經驗而過度小心，是「{羹|あつもの}に{懲|こ}りて{膾|なます}を{吹|ふ}く」。「{背水|はいすい}の{陣|じん}」是沒有退路，「{虎|とら}の{威|い}を{借|か}る{狐|きつね}」是狐假虎威，「{虎穴|こけつ}に{入|い}らずんば…」是鼓勵冒險，正好和經理的做法相反。"
           }
+        },
+        {
+          "id": "n1-q-proverbs-21",
+          "ask": { "en": "How does this saying end?", "zhHant": "這句諺語怎麼結尾？" },
+          "ja": "{鶏口|けいこう}となるも{牛後|ぎゅうご}となる（　）",
+          "options": ["なかれ", "なし", "まじき", "ごとし"],
+          "answer": 0,
+          "translation": { "en": "Better the head of a small group than the tail of a big one.", "zhHant": "寧為雞首，不為牛後。" },
+          "explain": { "en": "なかれ is the old way of saying “do not”: となるなかれ = となるな.", "zhHant": "「なかれ」是文言的禁止：「となるなかれ」等於「となるな」（不要成為）。" }
         }
       ]
     },
@@ -277,6 +287,7 @@
           "ja": "{全力|ぜんりょく}で{準備|じゅんび}したので、あとは{人事|じんじ}を{尽|つ}くして{天命|てんめい}を（　）だけです。",
           "options": ["{待|ま}つ", "{聞|き}く", "{知|し}る", "{尽|つ}くす"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "I prepared with everything I had, so now I've done my part and can only wait for fate to decide.",
             "zhHant": "我已經全力準備了，接下來就是盡人事，聽天命。"
@@ -296,6 +307,7 @@
             "{杞憂|きゆう}"
           ],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "If the team lost this match it would be dissolved, so the manager went into the game with his back to the wall.",
             "zhHant": "這場比賽輸了球隊就解散了，所以總教練抱著背水一戰的決心上場。"
@@ -304,6 +316,28 @@
             "en": "Facing a challenge with no way to retreat is {背水|はいすい}の{陣|じん}. {枯|か}れ{木|き}も{山|やま}の{賑|にぎ}わい is a modest person joining in just to add numbers, {弘法|こうぼう}{筆|ふで}を{選|えら}ばず is an expert who manages with any tool, and {杞憂|きゆう} is a worry that turns out to be groundless; none of them describes fighting with no way back.",
             "zhHant": "沒有退路、拚死面對挑戰，是「{背水|はいすい}の{陣|じん}」。「{枯|か}れ{木|き}も{山|やま}の{賑|にぎ}わい」是謙稱自己只是來湊人數，「{弘法|こうぼう}{筆|ふで}を{選|えら}ばず」是高手用什麼工具都行，「{杞憂|きゆう}」是不必要的擔心，都不是在形容沒有退路的奮戰。"
           }
+        },
+        {
+          "id": "n1-q-proverbs-22",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{人事|じんじ}を{尽|つ}くして{天命|てんめい}を{待|ま}つ",
+          "read": "人事",
+          "options": ["じんじ", "ひとごと", "にんじ", "じんこと"],
+          "answer": 0,
+          "translation": { "en": "Do all you can and leave the rest to fate.", "zhHant": "盡人事，聽天命。" },
+          "explain": {
+            "en": "Here it is what people can do: じんじ. Read ひとごと it means “somebody else’s business”.",
+            "zhHant": "這裡是『人能做的事』，唸「じんじ」。唸成「ひとごと」就變成『別人的事』。"
+          }
+        },
+        {
+          "id": "n1-q-proverbs-23",
+          "ask": { "en": "They fight with no way back. Which verb goes with {背水|はいすい}の{陣|じん}?", "zhHant": "背水一戰。「{背水|はいすい}の{陣|じん}」要配哪一個動詞？" },
+          "ja": "{最後|さいご}の{試験|しけん}に、{彼|かれ}は{背水|はいすい}の{陣|じん}を（　）{臨|のぞ}んだ。",
+          "options": ["{敷|し}いて", "{開|ひら}いて", "{掛|か}けて", "{立|た}てて"],
+          "answer": 0,
+          "translation": { "en": "He went into the last exam with no way back.", "zhHant": "他抱著背水一戰的決心迎接最後一次考試。" },
+          "explain": { "en": "Drawing up a formation is {陣|じん}を{敷|し}く.", "zhHant": "『擺陣』在日語是「{陣|じん}を{敷|し}く」。" }
         }
       ]
     },
@@ -422,6 +456,7 @@
           "ja": "{試験|しけん}に{落|お}ちるのではないかと{心配|しんぱい}していましたが、それは（　）に{終|お}わりました。",
           "options": ["{杞憂|きゆう}", "{蛇足|だそく}", "{背水|はいすい}の{陣|じん}", "{他山|たざん}の{石|いし}"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "I was worried that I might fail the exam, but the worry came to nothing.",
             "zhHant": "我本來擔心考試會不及格，結果是白擔心了。"
@@ -430,6 +465,15 @@
             "en": "A worry that proved unfounded is {杞憂|きゆう}に{終|お}わる. {蛇足|だそく} (N2) is something unnecessary that was added, {背水|はいすい}の{陣|じん} is a position with no retreat, and {他山|たざん}の{石|いし} (N2) is someone else's mistake used as a lesson.",
             "zhHant": "事後證明是多餘的擔心，是「{杞憂|きゆう}に{終|お}わる」。「{蛇足|だそく}」（N2）是多餘的添加，「{背水|はいすい}の{陣|じん}」是沒有退路，「{他山|たざん}の{石|いし}」（N2）是把別人的失敗當作借鏡。"
           }
+        },
+        {
+          "id": "n1-q-proverbs-24",
+          "ask": { "en": "The worry was for nothing. Which verb goes with {杞憂|きゆう}?", "zhHant": "原來是白擔心一場。「{杞憂|きゆう}」要配哪一個動詞？" },
+          "ja": "{間|ま}に{合|あ}わないかと{心配|しんぱい}したが、{杞憂|きゆう}に（　）。",
+          "options": ["{終|お}わった", "{消|き}えた", "{止|と}まった", "{閉|と}じた"],
+          "answer": 0,
+          "translation": { "en": "I was afraid we would be late, but the worry was for nothing.", "zhHant": "我擔心會來不及，結果只是杞人憂天。" },
+          "explain": { "en": "The set phrase is {杞憂|きゆう}に{終|お}わる, “to turn out to be a needless worry”.", "zhHant": "固定說法是「{杞憂|きゆう}に{終|お}わる」（結果是白擔心）。" }
         }
       ]
     },

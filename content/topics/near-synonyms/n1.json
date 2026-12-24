@@ -88,6 +88,7 @@
           "ja": "この{案|あん}に（　）のある{方|かた}は、{手|て}を{挙|あ}げてください。",
           "options": ["{異議|いぎ}", "{意義|いぎ}", "{異義|いぎ}"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "Would anyone who objects to this proposal please raise their hand?",
             "zhHant": "對這個提案有異議的人，請舉手。"
@@ -107,6 +108,15 @@
             "en": "Prices and fares are {改定|かいてい}. {規程|きてい} is the name of a set of rules, {異議|いぎ} is an objection and {意義|いぎ} is significance; none of them takes される.",
             "zhHant": "價錢和票價的調整是「{改定|かいてい}」。「{規程|きてい}」是整套規章的名稱，「{異議|いぎ}」是反對意見，「{意義|いぎ}」是價值，都不能接「される」。"
           }
+        },
+        {
+          "id": "n1-q-near-synonyms-21",
+          "ask": { "en": "Some people raised an objection. Which verb goes with {異議|いぎ}?", "zhHant": "有人提出反對。「{異議|いぎ}」要配哪一個動詞？" },
+          "ja": "{計画|けいかく}の{変更|へんこう}に{異議|いぎ}を（　）{住民|じゅうみん}もいた。",
+          "options": ["{唱|とな}える", "{鳴|な}らす", "{歌|うた}う", "しゃべる"],
+          "answer": 0,
+          "translation": { "en": "Some residents objected to the change of plan.", "zhHant": "也有居民對變更計畫提出異議。" },
+          "explain": { "en": "To raise an objection is {異議|いぎ}を{唱|とな}える.", "zhHant": "『提出異議』的固定說法是「{異議|いぎ}を{唱|とな}える」。" }
         }
       ]
     },
@@ -211,10 +221,33 @@
           "ja": "{新|あたら}しい{橋|はし}は{来年|らいねん}（　）し、{三年後|さんねんご}に{完成|かんせい}する{予定|よてい}だ。",
           "options": ["{着工|ちゃっこう}", "{竣工|しゅんこう}", "{聴取|ちょうしゅ}", "{必至|ひっし}"],
           "answer": 0,
+          "free": true,
           "translation": { "en": "Work on the new bridge is due to start next year and finish three years later.", "zhHant": "新的橋預計明年動工，三年後完工。" },
           "explain": {
             "en": "{着工|ちゃっこう} is starting construction. {竣工|しゅんこう} is its completion, which here comes three years later; {聴取|ちょうしゅ} is hearing what someone has to say, and {必至|ひっし} means unavoidable.",
             "zhHant": "「{着工|ちゃっこう}」是動工。「{竣工|しゅんこう}」是完工，在這裡是三年後的事；「{聴取|ちょうしゅ}」是聽取說明，「{必至|ひっし}」是勢必發生。"
+          }
+        },
+        {
+          "id": "n1-q-near-synonyms-22",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{新|あたら}しい{橋|はし}は{来年|らいねん}{着工|ちゃっこう}する。",
+          "read": "着工",
+          "options": ["ちゃっこう", "ちゃくこう", "きっこう", "ちゃっく"],
+          "answer": 0,
+          "translation": { "en": "Work on the new bridge starts next year.", "zhHant": "新橋明年動工。" },
+          "explain": { "en": "{着|ちゃく} becomes ちゃっ before {工|こう}: ちゃっこう.", "zhHant": "「{着|ちゃく}」在「{工|こう}」前面變成「ちゃっ」：「ちゃっこう」。" }
+        },
+        {
+          "id": "n1-q-near-synonyms-23",
+          "ask": { "en": "You went further than your ticket allows. What is written on the machine?", "zhHant": "你坐過站了，票的金額不夠。機器上寫的是哪一個？" },
+          "ja": "{乗|の}り{越|こ}した{分|ぶん}は、{改札|かいさつ}の{横|よこ}の（　）{機|き}で{払|はら}ってください。",
+          "options": ["{精算|せいさん}", "{清算|せいさん}", "{決算|けっさん}"],
+          "answer": 0,
+          "translation": { "en": "Please pay the extra fare at the machine beside the ticket gate.", "zhHant": "坐過站的車資，請在驗票口旁的補票機支付。" },
+          "explain": {
+            "en": "{精算|せいさん} is working out the exact amount, such as an extra fare. {清算|せいさん} is settling debts or leaving the past behind, and {決算|けっさん} is a company’s accounts.",
+            "zhHant": "「{精算|せいさん}」是精確算出該付的錢，例如補票。「{清算|せいさん}」是還清債務或了結過去，「{決算|けっさん}」是公司的年度結算。"
           }
         }
       ]

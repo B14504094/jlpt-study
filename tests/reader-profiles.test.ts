@@ -271,7 +271,7 @@ describe('kanji that no word in the app uses', () => {
         expect(x.lesson > last, x.char).toBe(!!x.extra)
       }
     }
-    expect(kanjiOf('N1').filter((x) => x.extra)).toHaveLength(485)
+    expect(kanjiOf('N1').filter((x) => x.extra)).toHaveLength(484)
     expect(kanjiOf('N1').find((x) => x.char === '藤')!.extra).toBe(true)
   })
 
@@ -326,18 +326,18 @@ describe('saves from before the kanji lessons were renumbered', () => {
 
   it('a lesson is skipped, and a review done, only when all it was made from was', () => {
     const save = {
-      skipped: { 'N1:kanji:1': 3, 'N1:kanji:4': 1, 'N1:kanji:5': 2, 'N1:kanji:123': 9, 'N5:kanji:8': 4, 'N1:vocab:7': 5 },
+      skipped: { 'N1:kanji:1': 3, 'N1:kanji:4': 1, 'N1:kanji:5': 2, 'N1:kanji:122': 8, 'N1:kanji:123': 9, 'N5:kanji:8': 4, 'N1:vocab:7': 5 },
       speed: { 'N1:kanji:4': 30, 'N1:kanji:5': 20, 'N1:vocab:1': 9 },
       done: { 'review:N1:1': { at: 1, score: 90 }, 'review:N1:4': { at: 2, score: 80 }, 'review:N1:5': { at: 3, score: 60 }, 'review:N1:34': { at: 4 }, 'review:N2:7': { at: 5 } },
     }
     const out = migrateProgress(save, 4)
-    // New lesson 4 is old 4 and 5; the last optional lesson is all from old 123.
+    // New lesson 4 is old 4 and 5; the last optional lesson is from old 122 and 123.
     const last = KANJI_LESSON_MOVES.N1.length
-    expect(KANJI_LESSON_MOVES.N1[last - 1]).toEqual([123])
+    expect(KANJI_LESSON_MOVES.N1[last - 1]).toEqual([122, 123])
     expect(KANJI_LESSON_MOVES.N1[3]).toEqual([4, 5])
     expect(out.skipped).toEqual({ 'N1:kanji:1': 3, 'N1:kanji:4': 2, [`N1:kanji:${last}`]: 9, 'N5:kanji:8': 4, 'N1:vocab:7': 5 })
     expect(out.speed).toEqual({ 'N1:kanji:4': 20, 'N1:vocab:1': 9 })
-    expect(out.done).toEqual({ 'review:N1:1': { at: 1, score: 90 }, 'review:N1:4': { at: 3, score: 60 }, 'review:N2:7': { at: 5 } })
+    expect(out.done).toEqual({ 'review:N1:1': { at: 1, score: 90 }, 'review:N1:4': { at: 3, score: 60 }, [`review:N1:${REVIEW_MOVES.N1.length}`]: { at: 4 }, 'review:N2:7': { at: 5 } })
     expect(migrateProgress(save, 5)).toBe(save)
   })
 
@@ -367,7 +367,9 @@ describe('kanji in the vocabulary lessons of readers of Chinese', () => {
   const all = [...folded].flatMap(([level, f]) => Object.entries(f).flatMap(([lesson, ks]) => ks.map((x) => ({ level, lesson: Number(lesson), ...x }))))
 
   it('are all the kanji of words that are the same as in Chinese, each once', () => {
-    expect(all.map((x) => x.char).sort()).toEqual([...allKanji.values()].filter((x) => !differs(x) && !x.extra).map((x) => x.char).sort())
+    // 賦 and 汽 keep their kanji lesson, but the only word written with them went to the 舊詞 list: no word brings them here.
+    const inWords = new Set(LEVELS.flatMap((l) => levelFiles(l).vocab.flatMap((v) => [...v.word])))
+    expect(all.map((x) => x.char).sort()).toEqual([...allKanji.values()].filter((x) => !differs(x) && !x.extra && inWords.has(x.char)).map((x) => x.char).sort())
   })
 
   it('come where a word first uses them, with that word', () => {

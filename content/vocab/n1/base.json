@@ -43384,5 +43384,386 @@
       "volunteer work"
     ],
     "hint": "volunteer"
+  },
+  {
+    "id": "n1-v-2705",
+    "word": "個人事業主",
+    "reading": "こじんじぎょうぬし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sole trader",
+      "self-employed person"
+    ],
+    "hint": "sole trader"
+  },
+  {
+    "id": "n1-v-2706",
+    "word": "副業",
+    "reading": "ふくぎょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "side job"
+    ],
+    "hint": "side job"
+  },
+  {
+    "id": "n1-v-2707",
+    "word": "起業",
+    "reading": "きぎょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "starting a business"
+    ],
+    "hint": "starting a business"
+  },
+  {
+    "id": "n1-v-2708",
+    "word": "有給休暇",
+    "reading": "ゆうきゅうきゅうか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "paid leave"
+    ],
+    "hint": "paid leave"
+  },
+  {
+    "id": "n1-v-2709",
+    "word": "育休",
+    "reading": "いくきゅう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "parental leave"
+    ],
+    "hint": "parental leave"
+  },
+  {
+    "id": "n1-v-2710",
+    "word": "非正規",
+    "reading": "ひせいき",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "adjType": "na",
+    "en": [
+      "non-regular (employment)"
+    ],
+    "hint": "non-regular (employment)"
+  },
+  {
+    "id": "n1-v-2711",
+    "word": "ハラスメント",
+    "reading": "ハラスメント",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "harassment"
+    ],
+    "hint": "harassment"
+  },
+  {
+    "id": "n1-v-2712",
+    "word": "多様性",
+    "reading": "たようせい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "diversity"
+    ],
+    "hint": "diversity"
+  },
+  {
+    "id": "n1-v-2713",
+    "word": "少子高齢化",
+    "reading": "しょうしこうれいか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "falling birth rate and ageing population"
+    ],
+    "hint": "falling birth rate and ageing population"
+  },
+  {
+    "id": "n1-v-2714",
+    "word": "過疎化",
+    "reading": "かそか",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "depopulation (of rural areas)"
+    ],
+    "hint": "depopulation (of rural areas)"
+  },
+  {
+    "id": "n1-v-2715",
+    "word": "空き家",
+    "reading": "あきや",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "empty house",
+      "vacant house"
+    ],
+    "hint": "empty house"
+  },
+  {
+    "id": "n1-v-2716",
+    "word": "待機児童",
+    "reading": "たいきじどう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "children on a waiting list for nursery"
+    ],
+    "hint": "children on a waiting list for nursery"
+  },
+  {
+    "id": "n1-v-2717",
+    "word": "不登校",
+    "reading": "ふとうこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "not attending school",
+      "school refusal"
+    ],
+    "hint": "not attending school"
+  },
+  {
+    "id": "n1-v-2718",
+    "word": "認知症",
+    "reading": "にんちしょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "dementia"
+    ],
+    "hint": "dementia"
+  },
+  {
+    "id": "n1-v-2719",
+    "word": "バリアフリー",
+    "reading": "バリアフリー",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "barrier-free",
+      "accessible"
+    ],
+    "hint": "barrier-free"
+  },
+  {
+    "id": "n1-v-2720",
+    "word": "人工知能",
+    "reading": "じんこうちのう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "artificial intelligence"
+    ],
+    "hint": "artificial intelligence"
+  },
+  {
+    "id": "n1-v-2721",
+    "word": "生成AI",
+    "reading": "せいせいエーアイ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "generative AI"
+    ],
+    "hint": "generative AI"
+  },
+  {
+    "id": "n1-v-2722",
+    "word": "著作権",
+    "reading": "ちょさくけん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "copyright"
+    ],
+    "hint": "copyright"
+  },
+  {
+    "id": "n1-v-2723",
+    "word": "炎上",
+    "reading": "えんじょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "being flamed online",
+      "online backlash"
+    ],
+    "hint": "being flamed online"
+  },
+  {
+    "id": "n1-v-2724",
+    "word": "仮想通貨",
+    "reading": "かそうつうか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cryptocurrency"
+    ],
+    "hint": "cryptocurrency"
+  },
+  {
+    "id": "n1-v-2725",
+    "word": "指紋",
+    "reading": "しもん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fingerprint"
+    ],
+    "hint": "fingerprint"
+  },
+  {
+    "id": "n1-v-2726",
+    "word": "持続可能",
+    "reading": "じぞくかのう",
+    "pos": [
+      "adj-na",
+      "n"
+    ],
+    "adjType": "na",
+    "en": [
+      "sustainable"
+    ],
+    "hint": "sustainable"
+  },
+  {
+    "id": "n1-v-2727",
+    "word": "再生可能エネルギー",
+    "reading": "さいせいかのうエネルギー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "renewable energy"
+    ],
+    "hint": "renewable energy"
+  },
+  {
+    "id": "n1-v-2728",
+    "word": "食品ロス",
+    "reading": "しょくひんロス",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "food waste"
+    ],
+    "hint": "food waste"
+  },
+  {
+    "id": "n1-v-2729",
+    "word": "被災地",
+    "reading": "ひさいち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "disaster area",
+      "stricken area"
+    ],
+    "hint": "disaster area"
+  },
+  {
+    "id": "n1-v-2730",
+    "word": "土砂災害",
+    "reading": "どしゃさいがい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "landslide disaster"
+    ],
+    "hint": "landslide disaster"
+  },
+  {
+    "id": "n1-v-2731",
+    "word": "熱帯夜",
+    "reading": "ねったいや",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tropical night (over 25°C)"
+    ],
+    "hint": "tropical night (over 25°C)"
+  },
+  {
+    "id": "n1-v-2732",
+    "word": "臓器移植",
+    "reading": "ぞうきいしょく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "organ transplant"
+    ],
+    "hint": "organ transplant"
+  },
+  {
+    "id": "n1-v-2733",
+    "word": "インバウンド",
+    "reading": "インバウンド",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "inbound tourism",
+      "foreign visitors to Japan"
+    ],
+    "hint": "inbound tourism"
+  },
+  {
+    "id": "n1-v-2734",
+    "word": "推し",
+    "reading": "おし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "one's favourite (idol, character)"
+    ],
+    "hint": "one's favourite (idol, character)"
   }
 ]

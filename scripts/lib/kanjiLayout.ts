@@ -20,7 +20,7 @@ export interface PlacedKanji<T> {
  * Kanji whose first word came after the lessons were numbered (准: 准教授). They close the last lesson of the path, so
  * that no other kanji changes its lesson under saved progress. Add a kanji here when a new word brings one in.
  */
-export const LATE: readonly string[] = ['准']
+export const LATE: readonly string[] = ['准', '紋']
 
 const lessonsOf = (n: number) => Math.max(1, Math.round(n / KANJI_LESSON_SIZE))
 

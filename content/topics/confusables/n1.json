@@ -92,6 +92,7 @@
           "ja": "{目先|めさき}の{利益|りえき}ばかりを（　）すると、{客|きゃく}の{信頼|しんらい}を{失|うしな}いかねない。",
           "options": ["{追求|ついきゅう}", "{追及|ついきゅう}", "{追究|ついきゅう}"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "If you chase nothing but short-term profit, you may well lose your customers' trust.",
             "zhHant": "如果只追求眼前的利益，很可能會失去顧客的信任。"
@@ -106,6 +107,7 @@
           "ja": "{工事|こうじ}の{騒音|そうおん}で{被害|ひがい}を{受|う}けた{住民|じゅうみん}に、{会社|かいしゃ}は{損害|そんがい}を（　）した。",
           "options": ["{補償|ほしょう}", "{保障|ほしょう}", "{保証|ほしょう}"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "The company compensated the residents who had suffered from the construction noise.",
             "zhHant": "公司對因施工噪音而受害的居民賠償了損失。"
@@ -113,6 +115,19 @@
           "explain": {
             "en": "Making up for damage already done is {補償|ほしょう}: {損害|そんがい}を{補償|ほしょう}する. {保障|ほしょう} protects rights or safety in advance, and {保証|ほしょう} vouches for quality or a person; neither pays for a loss.",
             "zhHant": "彌補已經造成的損害是「{補償|ほしょう}」：「{損害|そんがい}を{補償|ほしょう}する」。「{保障|ほしょう}」是事先守護權利或安全，「{保証|ほしょう}」是擔保品質或人，都不是賠償損失。"
+          }
+        },
+        {
+          "id": "n1-q-confusables-21",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{彼|かれ}は{一生|いっしょう}をかけて{罪|つみ}を{償|つぐな}うと{誓|ちか}った。",
+          "read": "償う",
+          "options": ["つぐなう", "おぎなう", "まかなう", "やしなう"],
+          "answer": 0,
+          "translation": { "en": "He swore to spend his whole life making up for his crime.", "zhHant": "他發誓要用一生來贖罪。" },
+          "explain": {
+            "en": "{償|つぐな}う is to make amends, {補|おぎな}う to fill a gap, {賄|まかな}う to cover costs and {養|やしな}う to support a family.",
+            "zhHant": "「{償|つぐな}う」是賠償、贖罪；「{補|おぎな}う」是補足；「{賄|まかな}う」是籌措、供應；「{養|やしな}う」是養育。"
           }
         }
       ]
@@ -205,6 +220,7 @@
           "ja": "SNSで{批判|ひはん}が{次々|つぎつぎ}に{広|ひろ}がり、{会社|かいしゃ}は{事態|じたい}の（　）に{追|お}われた。",
           "options": ["{収拾|しゅうしゅう}", "{収集|しゅうしゅう}"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "Criticism spread rapidly on social media, and the company was kept busy trying to get the situation under control.",
             "zhHant": "批評在社群網站上接連擴散，公司忙著平息事態。"
@@ -227,6 +243,24 @@
             "en": "Spending money in a proper, correct way is {適正|てきせい}に{使|つか}う. {適性|てきせい} is a person's aptitude, as in {適性|てきせい}{検査|けんさ}, and does not describe how money is used.",
             "zhHant": "正確、適當地使用金錢是「{適正|てきせい}に{使|つか}う」。「{適性|てきせい}」是人的資質，例如「{適性|てきせい}{検査|けんさ}」，不能形容錢的用法。"
           }
+        },
+        {
+          "id": "n1-q-confusables-22",
+          "ask": { "en": "A discussion got out of hand. Which one completes the set phrase?", "zhHant": "討論已經無法收場了。哪一個能構成固定說法？" },
+          "ja": "{全員|ぜんいん}が{勝手|かって}なことを{言|い}い{出|だ}し、{議論|ぎろん}は{収拾|しゅうしゅう}が（　）なった。",
+          "options": ["つかなく", "きかなく", "とれなく", "あわなく"],
+          "answer": 0,
+          "translation": { "en": "Everyone started saying whatever they liked, and the discussion got out of hand.", "zhHant": "所有人開始各說各話，討論變得不可收拾。" },
+          "explain": { "en": "The set phrase is {収拾|しゅうしゅう}がつかない, “cannot be brought under control”.", "zhHant": "固定說法是「{収拾|しゅうしゅう}がつかない」（無法收拾）。" }
+        },
+        {
+          "id": "n1-q-confusables-23",
+          "ask": { "en": "The city gets everything ready for the typhoon. Which verb goes with {態勢|たいせい}?", "zhHant": "市政府為颱風做好準備。「{態勢|たいせい}」要配哪一個動詞？" },
+          "ja": "{市|し}は{台風|たいふう}に{備|そな}えて、{万全|ばんぜん}の{態勢|たいせい}を（　）。",
+          "options": ["{整|ととの}えた", "{片付|かたづ}けた", "{並|なら}べた", "{飾|かざ}った"],
+          "answer": 0,
+          "translation": { "en": "The city made itself fully ready for the typhoon.", "zhHant": "市政府為了因應颱風，做好了萬全的準備。" },
+          "explain": { "en": "{態勢|たいせい}を{整|ととの}える: to put oneself in a state of readiness.", "zhHant": "「{態勢|たいせい}を{整|ととの}える」表示做好應變的準備。" }
         }
       ]
     },
@@ -310,6 +344,7 @@
           "ja": "{長|なが}い{打撃|だげき}（　）に{苦|くる}しんでいた{選手|せんしゅ}が、{久|ひさ}しぶりに{点|てん}を{取|と}った。",
           "options": ["{不振|ふしん}", "{不審|ふしん}", "{不信|ふしん}"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "The player, who had been struggling through a long batting slump, scored for the first time in ages.",
             "zhHant": "長期打擊低迷的選手，久違地得分了。"
@@ -331,6 +366,35 @@
           "explain": {
             "en": "Leaning strongly toward success and promotion is {上昇|じょうしょう}{志向|しこう}, a fixed phrase. {嗜好|しこう} is a taste in food or drink, and {施行|しこう} is putting a law into force.",
             "zhHant": "強烈想要往上爬、追求升遷，是固定說法「{上昇|じょうしょう}{志向|しこう}」。「{嗜好|しこう}」是飲食上的喜好，「{施行|しこう}」是法律開始實施。"
+          }
+        },
+        {
+          "id": "n1-q-confusables-24",
+          "ask": { "en": "A company has been doing badly. Which verb goes with {不振|ふしん}?", "zhHant": "公司的業績變得很差。「{不振|ふしん}」要配哪一個動詞？" },
+          "ja": "{円高|えんだか}の{影響|えいきょう}で、{輸出|ゆしゅつ}{産業|さんぎょう}は{不振|ふしん}に（　）。",
+          "options": ["{陥|おちい}った", "{倒|たお}れた", "{転|ころ}んだ", "{崩|くず}れた"],
+          "answer": 0,
+          "translation": { "en": "Because of the strong yen, export industries fell into a slump.", "zhHant": "受日圓升值影響，出口產業陷入低迷。" },
+          "explain": {
+            "en": "Falling into a bad state is {陥|おちい}る: {不振|ふしん}に{陥|おちい}る, {危機|きき}に{陥|おちい}る.",
+            "zhHant": "陷入不好的狀態用「{陥|おちい}る」：「{不振|ふしん}に{陥|おちい}る」、「{危機|きき}に{陥|おちい}る」。"
+          }
+        },
+        {
+          "id": "n1-q-confusables-25",
+          "ask": { "en": "What does {嗜好品|しこうひん} mean in this sentence?", "zhHant": "這句話裡的「{嗜好品|しこうひん}」指什麼？" },
+          "ja": "{健康|けんこう}のため、{嗜好品|しこうひん}を{控|ひか}えるように{医者|いしゃ}に{言|い}われた。",
+          "options": [
+            { "en": "things such as alcohol, tobacco and coffee", "zhHant": "菸、酒、咖啡這類東西" },
+            { "en": "things collected as a hobby", "zhHant": "因為興趣而收藏的東西" },
+            { "en": "expensive brand goods", "zhHant": "昂貴的名牌商品" },
+            { "en": "sweet and oily dishes", "zhHant": "又甜又油的菜餚" }
+          ],
+          "answer": 0,
+          "translation": { "en": "For my health, the doctor told me to cut down on things like alcohol, tobacco and coffee.", "zhHant": "醫生叫我為了健康，少碰菸酒咖啡之類的東西。" },
+          "explain": {
+            "en": "{嗜好品|しこうひん} are things taken for pleasure and not for nutrition: alcohol, tobacco, coffee, tea. A hobby is {趣味|しゅみ}.",
+            "zhHant": "「{嗜好品|しこうひん}」是為了享受而不是為了營養才吃喝的東西，例如菸、酒、咖啡、茶。『興趣、愛好』是「{趣味|しゅみ}」。"
           }
         }
       ]
