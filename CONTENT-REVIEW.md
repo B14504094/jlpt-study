@@ -868,6 +868,46 @@ They could be answered without knowing Japanese. Other learners still get them.
    - Meaning: 前往東京站的旅客，請在下一站換車。 / Passengers for Tokyo Station, please change at the next station.
    - Reason: 「お乗り換えください」是請你換車。 / お乗り換えください asks you to change to another train.
 
+### More sentences and short dialogues for practice
+
+1351 sentences for 712 words and 52 short dialogues with 103 questions; 63 sentences and 1 dialogues were dropped because a judge had a doubt. They are asked in practice only, never shown on the lesson pages, and a sentence with words of later lessons waits until those are learned. (`content/extra/n4.json`)
+
+| Item | Sentence | Wrong options | 中文 | English |
+| --- | --- | --- | --- | --- |
+| いっぱい | 春は公園に花が**いっぱい**咲きます。 | 多い / なかなか / さっき / 全然 | 春天公園裡開很多花。 | In spring lots of flowers bloom in the park. |
+| 正しい | この答えは**正しい**ですか、間違っていますか。 | 難しい / 新しい / 長い | 這個答案是對的還是錯的？ | Is this answer right or wrong? |
+| 匂い | 魚を焼く**匂い**がして、おなかがすいた。 | 味 / 火 / 用 / 住所 | 聞到烤魚的味道，肚子餓了。 | I smelled fish grilling and got hungry. |
+| 残る | 作りすぎて、ご飯がたくさん**残りました**。 | 逃げました / 寄りました / 開きました / 打ちました | 煮太多，飯剩了很多。 | I made too much, and a lot of rice was left over. |
+| 道具 | 庭の仕事に使う**道具**を買いました。 | 日記 / 帰り / 世話 / 邪魔 | 我買了整理庭院用的工具。 | I bought some tools for gardening. |
+| 湯 | 寒いから、お**湯**で顔を洗います。 | 皿 / 世話 / 日記 / 帰り | 天氣冷，我用熱水洗臉。 | It's cold, so I wash my face with hot water. |
+| だいぶ | 一週間休んだので、足はもう**だいぶ**よくなりました。 | ちっとも / 決して / もうすぐ / まっすぐ | 休息了一個星期，腳已經好很多了。 | I rested for a week, so my leg is much better now. |
+| 裏 | 表は写真ですが、**裏**には何も書いてありません。 | 隅 / 周り / 遠く | 正面是照片，背面什麼都沒寫。 | The front is a photo, but nothing is written on the back. |
+| 建て | うちは二階**建て**の古い家です。 | 代 / 製 / 目 / 枚 | 我家是兩層樓的老房子。 | Ours is an old two-storey house. |
+| 貿易 | この港は昔から**貿易**が盛んで、外国の舟がよく来ます。 | 戦争 / 水泳 / 政治 / 踊り | 這個港口自古貿易興盛，外國船隻常來。 | Trade has long flourished at this port, and foreign ships often come. |
+
+An announcement at a station. 車站的廣播。 (vocab:25)
+
+- みなさんにお知らせします。
+- コンピュータの故障で、電車が遅れています。
+- 次の電車は、あと二十分ほどでまいります。
+- 危険ですから、線の内側でお待ちください。
+
+Why are the trains late? 列車為什麼誤點？ — ✔ A computer is out of order ／ 電腦出了問題 ✘ Someone was on the line; Heavy rain; There are too many trains
+
+What are passengers asked to do? 廣播請旅客怎麼做？ — ✔ Wait behind the line ／ 在線內等車 ✘ Go to another platform; Come back in twenty minutes; Use a different train
+
+A man buys fruit at a shop. 在店裡買水果。 (grammar:13)
+
+- 客：このりんごは、一人何個まで買えますか。
+- 店員：お一人三個までです。
+- 客：三個しか買えないんですか。
+- 店員：ええ。でも、奥さんも買えますよ。
+- 客：じゃあ、妻と三個ずつ買います。
+
+How many apples do the customer and his wife buy together? 客人和太太兩個人一共買幾個蘋果？ — ✔ Six ／ 六個 ✘ Three; Two; As many as they like
+
+What does the customer think of the limit? 客人覺得能買的數量怎麼樣？ — ✔ Too few ／ 太少了 ✘ Too many; Just right; Too hard to understand
+
 ## N3
 
 ### Words added (85)

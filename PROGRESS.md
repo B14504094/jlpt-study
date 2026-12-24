@@ -11,7 +11,7 @@ Status is kept in "Where the plan stands" right below; the plan itself follows w
 - [x] Plan saved here; hourly task set in the session ("If the repeat-rate plan in PROGRESS.md isn't finished, carry on…"; cancel it when all is done).
 - [x] Part 1: built, tested (1,113 unit tests, 398 browser tests), LIVE since 2026-12-25 02:32 (commit b2ba75a, live smoke suite passed); the version before is tagged `before-asked`
 - [x] Part 2 (N5), LIVE since 2026-12-25 03:40 (commit 73556ff, live smoke suite passed): written and judged (1,419 sentences, 49 dropped; 51 dialogues with 100 questions, 2 dropped), checked (1,137 unit tests, 400 browser tests), pushed to main for deploying; the version before is tagged `before-n5-sentences`
-- [ ] Part 3 (N4): sentences being written and judged
+- [ ] Part 3 (N4): written and judged (1,351 sentences, 63 dropped; 52 dialogues with 103 questions, 1 dialogue and 1 question dropped), checked (1,138 unit tests, 400 browser tests), pushed to main for deploying; the version before is tagged `before-n4-sentences`
 - [ ] Part 4 (N3–N1 grammar): written, judged, deployed
 - [ ] Measured again after each part; final report given; hourly task cancelled
 
