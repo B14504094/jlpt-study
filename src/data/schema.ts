@@ -547,6 +547,8 @@ export const DrillSchema = z.strictObject({
   wrong: z.union([z.array(text).min(1).max(5), z.array(LocalizedSchema).min(1).max(5)]),
   /** What the right sentence means. */
   mean: LocalizedSchema.optional(),
+  /** Daily life: words of a real announcement or sign that no lesson has taught yet, shown with their meaning. */
+  gloss: z.array(z.strictObject({ ja: text, meaning: LocalizedSchema })).min(1).max(3).optional(),
   /** Why, in one line. */
   why: LocalizedSchema,
   /** Checked by hand: its kanji match the right option, but do not give it away. */

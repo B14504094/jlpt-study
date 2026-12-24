@@ -519,7 +519,7 @@ the next begins, and gets its part in `CONTENT-REVIEW.md`. Work is on branch `co
 
 ### Where it stands (2026-12-24, stopped at the usage limit in the middle of N4)
 - **N5 is live** (commit 281feee, deployed 2026-12-24; live smoke suite 52 of 52). The tag before it is `before-n5-content` = 5f1118e.
-- **N4** is on the branch `content-questions` only, not on `main`. Its words and topics are done and already live with N5. `content/drills/n4.json`
+- (older note, see the review below for the state now) **N4** is on the branch `content-questions` only, not on `main`. Its words and topics are done and already live with N5. `content/drills/n4.json`
   holds 395 drafts for the grammar points (mistake, similar) that **no two judges have passed yet**, and N5 has 4 rewrites
   that are not judged either (n5-d-0477 to 0480), so `validate` and `tests/judged.test.ts` fail on this branch until that is done.
 - **Next steps for N4**
@@ -576,3 +576,12 @@ N1     vocab     other        1755           0%       21%        0%       20%   
 N1     grammar   chinese       204           0%        0%        0%       92%        0%        8%           0%
 N1     grammar   other         204           0%        0%        0%       91%        0%        9%           0%
 ```
+
+**Part 3, the N4 drafts repaired: done, not judged yet.** 476 drafts now: mistake 153, similar 195, 搭配 38, 用法 38, 同字不同音 30, 生活日語 22.
+- About 120 mistakes were only broken verb forms. 49 went, 70 were written again as real confusions or as `similar` questions; about 50 are
+  left, a third of the mistakes. All sentences the reviewer named are replaced.
+- 用法 is new from the ground up: the wrong sentences use the word with its Chinese meaning, or in place of the word it is confused with.
+- 同字不同音 keeps words with two readings and pairs that share a kanji (通う／通る, 下りる／下がる, 人形／人口); the plain readings went.
+- 生活日語 may explain up to three words no lesson teaches (`gloss:`, shown under the text as in the exam questions), so an
+  announcement keeps its real words: 混雑時には, 温めますか, まもなく.
+- The rules stand in `content/drafts/WRITER-PROMPT.md`; the judges' instructions say the same in general words.

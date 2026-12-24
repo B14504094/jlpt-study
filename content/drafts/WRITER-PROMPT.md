@@ -108,7 +108,7 @@ second accepted reading of the word here.
 # life コンビニ
 mode: hear
 ask: At a convenience store. What is the clerk asking? | 在便利商店，店員在問什麼？
-ja: お{弁当|べんとう}は{温|あたた}めますか。
+ja: お{弁当|べんとう}、{温|あたた}めますか。
 right: Whether to heat it up | 要不要加熱
 wrong: Whether you want chopsticks | 要不要筷子 / Whether you have a point card | 有沒有集點卡 / Whether you will eat here | 要不要在這裡吃
 mean: Shall I heat up your lunch box? | 便當要加熱嗎？
@@ -130,6 +130,33 @@ Real phrases as they are said in Japan. The item is a word (or a grammar point) 
 - English quotes Japanese with its readings: {薬|くすり}を{飲|の}む.
 - If the check says the kanji match the right option but they really do not give the answer away, add a line `free: no`.
 - When a mistake is a missing or an extra word, say so in `why`.
+
+## Rules from the review of N5 and N4 (they count for every level)
+- **Broken forms**: at most one third of the mistake questions may be only a wrong verb or adjective form (降らないれば, 聞くみます);
+  the conjugation drills practise those. For N3–N1 at most one in ten. A mistake question shows a real confusion: of meaning, of a
+  particle, of word order, of who does what, of a pattern with its neighbour. No real confusion for a point → a `similar` question.
+- **Natives do not say it**: before you call a sentence wrong, think of every reading of it. Not wrong: 〜が好き／〜を好き, 帰ろ！,
+  遊びな, 私にしてください, ご連絡してください, 図書館ででも, 〜ためにかかる. "Rare", "rude" or "another meaning" is not wrong, unless the
+  meaning above the sentence makes it wrong.
+- **The mistake must be believable**: something learners really write. Never nonsense (水に飲みます, 三時間について).
+- **The correction keeps every word**: put `right` in the place of the wrong part and read the whole sentence: no noun, verb or time
+  word may be lost (「銀行へ」 in the wrong part must be in `right` too). When the correction is shorter on purpose, add `shorter: yes`.
+- `why` speaks only about the sentence and the options shown, never about an answer that is not there. `mean` is the meaning of the
+  right sentence, word for word enough that nothing is missing. For humble verbs write plain Chinese: 我看過了, not 拜見了.
+- **Wrong options fit the item**: the ones a learner would hesitate about. Not を／に when the point is a sentence ending, not
+  だれ／いつ／いくら when the question is about a place. All options have about the same length and the same politeness.
+- **usage**: the three wrong sentences are what a Chinese speaker would really write with the Chinese meaning of the word, or with the word
+  that is confused with it. Good: うちは駅から最近です。／遅れた理由を部長に紹介しました。 Bad (nonsense): 注意がおいしい, 真面目を洗います.
+  The wrong sentences must be clear and possible situations in which another Japanese word is needed, and `why` names that word.
+- **sameKanji**: only kanji whose readings really get mixed up: a word with two readings in use (開く, 十分, 間), two words with
+  the same kanji (通う／通る, 下りる／下がる), or a reading that a sister word leads astray (人形／人口). No plain "how is it read"
+  (神社, 入学, 手袋). The wrong options are real readings of those kanji, never invented ones.
+- **life**: the real phrase as staff, signs, announcements and messages say it, even when a word is not taught yet: explain that word with
+  `gloss: {混雑時|こんざつじ} = when it is crowded | 人多擁擠的時候 / …` (at most 3; not the word that is asked).
+- No outdated things or words (レコード, 電灯, カセット), no idiom that is not taught (耳が遠い).
+- `id: n4-d-0093` as the second line of a block writes that question again under its old id.
+- **N3, N2, N1**: more `usage`, `similar`, `partner` and words whose Chinese look-alike misleads, fewer verb forms. Spread the word
+  questions over many lessons, so that each lesson gets some.
 
 ## How to work
 1. Read the files you are given.

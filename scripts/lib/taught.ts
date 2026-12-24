@@ -591,7 +591,8 @@ export const GLOSSED_LEVELS: readonly Level[] = ['N3', 'N2', 'N1']
 /** The Japanese of a written question: everything but wrong forms on purpose has been taught by its lesson. */
 export function drillTexts(x: Drill): Text[] {
   const where = `question ${x.id}`
-  const text = (markup: string): Text => ({ where, markup, tested: true })
+  const gloss = x.gloss?.map((g) => stripFurigana(g.ja))
+  const text = (markup: string): Text => ({ where, markup, tested: true, ...(gloss && { phrases: gloss }) })
   const fill = (o: string) => (x.ja ?? '').replace('（　）', o)
   const right = typeof x.right === 'string' ? x.right : ''
   const wrong = x.wrong.filter((o): o is string => typeof o === 'string')

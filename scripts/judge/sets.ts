@@ -79,6 +79,7 @@ export function drillRows(level: Level): Row[] {
       d.ja && (d.read ? P(d.ja).replace(d.read, `【${d.read}】`) : P(d.ja)),
       d.ask && `ask: ${loc(d.ask)}`,
       d.mean && `meaning: ${loc(d.mean)}`,
+      d.gloss && `explained to the learner: ${d.gloss.map((g) => `${P(g.ja)} = ${loc(g.meaning)}`).join('; ')}`,
       `why: ${loc(d.why)}`,
     ]
       .filter(Boolean)

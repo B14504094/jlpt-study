@@ -68,6 +68,13 @@ export function drillProblems(d: Drill, level: Level, items: Items): string[] {
     if (max && plain(l.en).length > max.en) out.push(`${label}.en is too long (${plain(l.en).length}, at most ${max.en})`)
     if (max && plain(l.zhHant).length > max.zhHant) out.push(`${label}.zhHant is too long (${plain(l.zhHant).length}, at most ${max.zhHant})`)
   }
+  if (d.gloss && d.kind !== 'life') out.push('only a daily-life question may explain words')
+  for (const g of d.gloss ?? []) {
+    ja('gloss', g.ja)
+    loc('gloss', g.meaning)
+    // 「温める」 explains 「温めますか」: the part before its ending is enough.
+    if (!plain(d.ja ?? '').includes(plain(g.ja).replace(/[ぁ-ん]{1,2}$/, '') || plain(g.ja))) out.push(`「${plain(g.ja)}」 of the gloss is not in "ja"`)
+  }
   const need = (...keys: (keyof Drill)[]) => keys.forEach((k) => d[k] === undefined && out.push(`needs "${k}"`))
   const never = (...keys: (keyof Drill)[]) => keys.forEach((k) => d[k] !== undefined && out.push(`has no use for "${k}"`))
   if (!d.id.startsWith(`${level.toLowerCase()}-d-`)) out.push(`id is not of ${level}`)
@@ -198,6 +205,11 @@ const localized = (s: string): Localized | undefined => {
   return at < 0 ? undefined : { en: s.slice(0, at).trim(), zhHant: s.slice(at + 3).trim() }
 }
 
+const glossOf = (s: string) => {
+  const [ja, meaning = ''] = s.split(' = ')
+  return { ja: ja.trim(), meaning: localized(meaning) ?? { en: '', zhHant: '' } }
+}
+
 /**
  * Questions written as text, one block each:
  *
@@ -211,6 +223,7 @@ const localized = (s: string): Localized | undefined => {
  *
  * An item is an id (`n5-g-010`, or `g-010` of this level) or a word as it is written in the list (`薬`, `開く(あく)`).
  * With `id: n5-d-0093` the block takes the place of that question (drills.ts add), so that saved mistakes stay with it.
+ * `gloss: {混雑時|こんざつじ} = when it is crowded | 人多的時候 / …` explains words of a daily-life question that are not taught yet.
  * `shorter: yes` says that the correction leaves words out on purpose (`lostWords`).
  */
 export function parseDraft(text: string, level: Level, items: Items): { drill: Drill; line: number; problems: string[]; shorter: boolean }[] {
@@ -250,7 +263,7 @@ export function parseDraft(text: string, level: Level, items: Items): { drill: D
     }
     const option = (s: string) => localized(s) ?? s
     // `note:` is for the one who mends it: what the judges said.
-    for (const k of Object.keys(f)) if (!['note', 'mean', 'parts', 'bad', 'right', 'wrong', 'why', 'ja', 'ask', 'read', 'mode', 'free', 'id', 'shorter'].includes(k)) problems.push(`unknown line "${k}:"`)
+    for (const k of Object.keys(f)) if (!['note', 'mean', 'parts', 'bad', 'right', 'wrong', 'why', 'ja', 'ask', 'read', 'mode', 'free', 'id', 'shorter', 'gloss'].includes(k)) problems.push(`unknown line "${k}:"`)
     const drill = {
       id: f.id ?? '',
       kind,
@@ -264,6 +277,7 @@ export function parseDraft(text: string, level: Level, items: Items): { drill: D
       right: option(f.right ?? ''),
       wrong: split(f.wrong ?? '').map(option),
       ...(f.mean && { mean: loc('mean') }),
+      ...(f.gloss && { gloss: split(f.gloss).map(glossOf) }),
       why: loc('why') ?? { en: '', zhHant: '' },
       ...(f.free === 'no' && { free: false }),
     } as Drill
@@ -293,6 +307,7 @@ export function draftText(d: Drill, items: Items, note?: string): string {
     ...line('right', d.right),
     `wrong: ${d.wrong.map(show).join(' / ')}`,
     ...(d.kind === 'mistake' ? [] : line('mean', d.mean)),
+    ...line('gloss', d.gloss?.map((g) => `${g.ja} = ${g.meaning.en} | ${g.meaning.zhHant}`).join(' / ')),
     ...line('why', d.why),
     ...line('free', d.free === false ? 'no' : undefined),
   ].join('\n')

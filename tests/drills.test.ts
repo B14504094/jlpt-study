@@ -15,7 +15,7 @@ import { mulberry32 } from '../src/lib/rng.ts'
 import type { McQuestion, Question } from '../src/lib/types.ts'
 import { DEFAULT_SETTINGS, mergeSaved, pickSettings } from '../src/store/settings.ts'
 import { drillProblems, itemsOf, lostWords, parseDraft } from '../scripts/lib/drills.ts'
-import { loadLevel, type LevelData } from '../scripts/lib/taught.ts'
+import { drillTexts, loadLevel, type LevelData } from '../scripts/lib/taught.ts'
 import { batchProblem } from '../scripts/judge/verdicts.ts'
 import { dataFile, levelFiles, n5, txt } from './helpers.ts'
 
@@ -244,6 +244,25 @@ why: … | …`).drill
     expect(lostWords(mistake('{銀行|ぎんこう}へ{行|い}きたいでも、 / {道|みち}を{教|おし}えてください。', '{銀行|ぎんこう}へ{行|い}きたいんですが、'))).toEqual([])
     // One word in the place of another.
     expect(lostWords(mistake('{何|なに}が / いいですか。', 'どちらが{好|す}き'))).toEqual([])
+  })
+
+  it('explains a word of an announcement that no lesson has taught yet', () => {
+    const life = `# life 電話
+mode: hear
+ask: An announcement on a train. | 電車上的廣播。
+ja: {混雑時|こんざつじ}は、{電話|でんわ}を{使|つか}わないでください。
+gloss: {混雑時|こんざつじ} = when it is crowded | 人多擁擠的時候
+right: Do not use your phone | 不要用手機
+wrong: Do not eat | 不要吃東西 / Do not talk | 不要講話
+mean: Please do not use mobile phones when it is crowded. | 人多時請不要使用手機。
+why: {使|つか}わないでください asks people not to use it. | 「{使|つか}わないでください」是請人不要使用。`
+    const x = draft(life)
+    expect(x.all).toEqual([])
+    // The check of taught words leaves the explained ones out.
+    expect(drillTexts(x.drill).every((t) => t.phrases?.includes('混雑時'))).toBe(true)
+    const q = drillQuestion(x.drill, mulberry32(1)) as McQuestion
+    expect(q.gloss).toEqual([{ ja: '{混雑時|こんざつじ}', meaning: { en: 'when it is crowded', zhHant: '人多擁擠的時候' } }])
+    expect(draft(life.replace('gloss: {混雑時|こんざつじ}', 'gloss: {電源|でんげん}')).all.join()).toMatch(/not in "ja"/)
   })
 
   it('takes the id of the question it replaces, so that saved mistakes stay with it', () => {

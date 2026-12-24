@@ -63,6 +63,7 @@ export function drillQuestion(d: Drill, rng: Rng): Question {
       if (d.mode === 'hear') Object.assign(q, { audio: plain(d.ja!), said: d.ja })
       else if (d.ja) q.prompt = ja(d.ja)
       q.translation = d.mean
+      if (d.gloss) q.gloss = d.gloss
   }
   return q
 }
