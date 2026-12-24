@@ -110,6 +110,7 @@
             "{好事|こうじ}{魔|ま}{多|おお}し"
           ],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "Both plans cost a lot and achieve little, so there is nothing to choose between them.",
             "zhHant": "兩個方案都花費高、效果差，半斤八兩。"
@@ -156,6 +157,7 @@
           "ja": "{二社|にしゃ}が{争|あらそ}っている{間|あいだ}に、{別|べつ}の{会社|かいしゃ}が{客|きゃく}を{集|あつ}めた。まさに（　）だ。",
           "options": ["{漁夫|ぎょふ}の{利|り}", "{蛇足|だそく}", "{他山|たざん}の{石|いし}", "{五十歩百歩|ごじっぽひゃっぽ}"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "While the two companies were fighting, another one took the customers. A perfect case of the third party walking off with the prize.",
             "zhHant": "兩家公司相爭的時候，另一家公司搶走了客人，真是漁翁得利。"
@@ -164,6 +166,15 @@
             "en": "A third party profits while two sides fight: {漁夫|ぎょふ}の{利|り}. {蛇足|だそく} is an unnecessary addition, {他山|たざん}の{石|いし} learning from a mistake of others and {五十歩百歩|ごじっぽひゃっぽ} two things that are hardly different.",
             "zhHant": "兩方相爭、第三者得利，就是「{漁夫|ぎょふ}の{利|り}」。「{蛇足|だそく}」是多餘的東西，「{他山|たざん}の{石|いし}」是拿別人的過失來借鏡，「{五十歩百歩|ごじっぽひゃっぽ}」是兩者差不多。"
           }
+        },
+        {
+          "id": "n2-q-proverbs-compared-22",
+          "ask": { "en": "Which verb goes with {漁夫|ぎょふ}の{利|り}?", "zhHant": "「{漁夫|ぎょふ}の{利|り}」要配哪一個動詞？" },
+          "ja": "{二社|にしゃ}が{争|あらそ}っている{間|あいだ}に、{小|ちい}さな{会社|かいしゃ}が{漁夫|ぎょふ}の{利|り}を（　）。",
+          "options": ["{得|え}た", "した", "{入|はい}った", "{勝|か}った"],
+          "answer": 0,
+          "translation": { "en": "While two companies were fighting, a small one took the profit.", "zhHant": "兩家公司相爭時，一家小公司坐收了漁翁之利。" },
+          "explain": { "en": "A profit is something you obtain: {利|り}を{得|え}る.", "zhHant": "『得利』在日語是「{利|り}を{得|え}る」。" }
         }
       ]
     },
@@ -312,11 +323,31 @@
           "ja": "{塵|ちり}も{積|つ}もれば（　）",
           "options": ["{山|やま}となる", "{影|かげ}がさす", "{郷|ごう}に{従|したが}え", "{福|ふく}がある"],
           "answer": 0,
+          "free": true,
           "translation": { "en": "Even dust, if it piles up, becomes a mountain.", "zhHant": "積少成多。" },
           "explain": {
             "en": "{塵|ちり}も{積|つ}もれば{山|やま}となる: small amounts add up. {影|かげ}がさす ends {噂|うわさ}をすれば, and {郷|ごう}に{従|したが}え ends {郷|ごう}に{入|い}っては.",
             "zhHant": "「{塵|ちり}も{積|つ}もれば{山|やま}となる」是積少成多的意思。「{影|かげ}がさす」接在「{噂|うわさ}をすれば」後面，「{郷|ごう}に{従|したが}え」接在「{郷|ごう}に{入|い}っては」後面。"
           }
+        },
+        {
+          "id": "n2-q-proverbs-compared-23",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{郷|ごう}に{入|い}っては{郷|ごう}に{従|したが}え",
+          "read": "入っては",
+          "options": ["いっては", "はいっては", "いれっては", "おってば"],
+          "answer": 0,
+          "translation": { "en": "When in Rome, do as the Romans do.", "zhHant": "入鄉隨俗。" },
+          "explain": { "en": "はいる was いる in old Japanese, and this old saying keeps it: いっては, not はいっては.", "zhHant": "「はいる」在古語裡唸「いる」，這句老話保留了古音，所以唸「いっては」，不唸「はいっては」。" }
+        },
+        {
+          "id": "n2-q-proverbs-compared-24",
+          "ask": { "en": "Someone you were just talking about walks in. How does the saying end?", "zhHant": "剛說到的那個人就走進來了。這句諺語的後半是哪一個？" },
+          "ja": "{噂|うわさ}をすれば（　）",
+          "options": ["{影|かげ}がさす", "{山|やま}となる", "{福|ふく}がある", "{水|みず}に{流|なが}す"],
+          "answer": 0,
+          "translation": { "en": "Speak of the devil.", "zhHant": "說曹操，曹操到。" },
+          "explain": { "en": "{影|かげ}がさす means that a shadow appears: talk about people and they turn up.", "zhHant": "「{影|かげ}がさす」是『影子出現』：一說到某人，那個人就出現了。" }
         }
       ]
     }

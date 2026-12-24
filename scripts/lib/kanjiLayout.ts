@@ -16,11 +16,18 @@ export interface PlacedKanji<T> {
   extra?: true
 }
 
+/**
+ * Kanji whose first word came after the lessons were numbered (准: 准教授). They close the last lesson of the path, so
+ * that no other kanji changes its lesson under saved progress. Add a kanji here when a new word brings one in.
+ */
+export const LATE: readonly string[] = ['准']
+
 const lessonsOf = (n: number) => Math.max(1, Math.round(n / KANJI_LESSON_SIZE))
 
 /** The kanji with their lessons, in lesson order. `used`: every character of the app's words. */
 export function kanjiLayout<T extends { char: string }>(kanji: readonly T[], used: ReadonlySet<string>): PlacedKanji<T>[] {
-  const main = kanji.filter((k) => used.has(k.char))
+  const inWords = kanji.filter((k) => used.has(k.char))
+  const main = [...inWords.filter((k) => !LATE.includes(k.char)), ...inWords.filter((k) => LATE.includes(k.char))]
   const extra = kanji.filter((k) => !used.has(k.char))
   const place = (i: number, n: number) => Math.min(Math.floor(i / KANJI_LESSON_SIZE) + 1, lessonsOf(n))
   const before = main.length ? lessonsOf(main.length) : 0

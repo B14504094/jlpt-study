@@ -521,10 +521,16 @@ the next begins, and gets its part in `CONTENT-REVIEW.md`. Work is on branch `co
 - **N5 is live** (commit 281feee, deployed 2026-12-24; live smoke suite 52 of 52). The tag before it is `before-n5-content` = 5f1118e.
 - **N4 is live** together with the N5 fixes, the new practice mix and the ★ questions cut again (commit 566ed91, deployed 2026-12-24;
   live smoke suite 54 of 54). The tag before it is `before-n4-content` = 5c3309a.
-- **N3 is judged and complete** on `content-questions`: 85 new words in lessons 107–110, 5 words on the 舊詞 list, 316 written questions
-  (331 written, 30 failed the first round, 15 written again, 1 failed twice). The tag before it is `before-n3-content` = 566ed91.
+- **N3 is live** (commit 1da33ff, deployed 2026-12-24; live smoke suite 54 of 54): 85 new words in lessons 107–110, 5 words on the
+  舊詞 list, 316 written questions (331 written, 30 failed the first round, 15 written again, 1 failed twice). The tag before it is
+  `before-n3-content` = 566ed91.
+- **N2 is judged and complete** on `content-questions`: 39 new words in lessons 88 and 89, 23 words on the 舊詞 list, 344 written questions
+  (348 written, 15 failed the first round, 14 written again, 3 failed twice). Judges caught all planted questions (34 of 34, 13 of 13,
+  4 of 4). The tag before it is `before-n2-content` = 1da33ff.
+- Kanji lessons keep their numbers: a kanji whose only word went to 舊詞 (瀬) stays, and a kanji that a new word brings in (准) closes
+  the last lesson of the path (`LATE` in `scripts/lib/kanjiLayout.ts`; add new ones there, then fill `src/data/kanjiLessonMoves.ts`).
 - Words in Latin letters (SNS, ICカード) may carry furigana, so the app shows how they are read and can ask them in a sentence.
-- N2 and N1 follow one at a time: words, 舊詞, topics, questions, two judges, report, tag, deploy, live smoke.
+- N1 follows: words, 舊詞, topics, questions, two judges, report, tag, deploy, live smoke.
 - **Prepared for N3–N1** in `content/drafts/` (nothing applied, nothing judged): `words3.txt`, `words2.txt`, `words1.txt` (86, 39 and 30 new words with examples),
   `old321.py` (words that go to 舊詞, with what people say now; so far it only prints the matches), `topics321.py` with `topic.py`
   (marks the free topic questions and adds 45 new ones; tried on a copy, wording checks pass), `WRITER-PROMPT.md` (instructions for the writers).

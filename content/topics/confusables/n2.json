@@ -113,6 +113,7 @@
           "ja": "（　）{始|はじ}めたら、{途中|とちゅう}でやめないで{最後|さいご}までやりなさい。",
           "options": ["{一旦|いったん}", "{一応|いちおう}", "{案外|あんがい}", "{一斉|いっせい}に"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "Once you've started, don't stop halfway; see it through to the end.",
             "zhHant": "一旦開始了，就不要半途而廢，要做到最後。"
@@ -148,6 +149,18 @@
           "explain": {
             "en": "One person learning many words in one go is {一度|いちど}に. {一斉|いっせい}に needs many people acting at the same moment, {一旦|いったん} is for pausing and coming back, and {一応|いちおう} (just in case) makes no sense with {無理|むり}.",
             "zhHant": "一個人一口氣背很多單字，要用「{一度|いちど}に」。「{一斉|いっせい}に」需要很多人同時行動，「{一旦|いったん}」是暫停之後再回來，「{一応|いちおう}」（以防萬一）和「{無理|むり}」搭不起來。"
+          }
+        },
+        {
+          "id": "n2-q-confusables-21",
+          "ask": { "en": "You are at the office and want to go home first and come back.", "zhHant": "你在公司，想先回家一趟再過來。" },
+          "ja": "（　）{家|いえ}に{帰|かえ}って、{着替|きが}えてからまた{来|き}ます。",
+          "options": ["{一旦|いったん}", "{一度|いちど}に", "{一斉|いっせい}に", "{意外|いがい}に"],
+          "answer": 0,
+          "translation": { "en": "I will go home for now, change and come back.", "zhHant": "我先回家一趟，換好衣服再過來。" },
+          "explain": {
+            "en": "{一旦|いったん} often means “for the moment”, before you go on. The same word in Chinese only means “once, if ever”. {一度|いちど}に and {一斉|いっせい}に are “all at once”.",
+            "zhHant": "日語的「{一旦|いったん}」常表示『先暫時…（之後再繼續）』，中文的『一旦』沒有這個意思。「{一度|いちど}に」是一次全部，「{一斉|いっせい}に」是大家同時。"
           }
         }
       ]
@@ -235,6 +248,7 @@
           "ja": "{最近|さいきん}は{政治|せいじ}に（　）な{若|わか}い{人|ひと}が{増|ふ}えていると{言|い}われる。",
           "options": ["{無関心|むかんしん}", "{不用心|ぶようじん}", "{不注意|ふちゅうい}"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "It is said that more and more young people have no interest in politics.",
             "zhHant": "據說最近對政治漠不關心的年輕人越來越多了。"
@@ -271,6 +285,32 @@
             "en": "Being warned or told off by someone is {注意|ちゅうい}される. {用心|ようじん} is your own precaution against danger and cannot be done to another person, and {関心|かんしん} and {興味|きょうみ} are about interest.",
             "zhHant": "被別人提醒、唸了一頓是「{注意|ちゅうい}される」。「{用心|ようじん}」是自己防範危險，不能對別人做；「{関心|かんしん}」和「{興味|きょうみ}」則和興趣、關心有關。"
           }
+        },
+        {
+          "id": "n2-q-confusables-23",
+          "ask": { "en": "A neighbour says this to you. What do they mean?", "zhHant": "鄰居對你這樣說。對方是什麼意思？" },
+          "ja": "この{辺|へん}は{夜|よる}{暗|くら}いから、{用心|ようじん}してくださいね。",
+          "options": [
+            { "en": "Be careful.", "zhHant": "要小心。" },
+            { "en": "Study hard.", "zhHant": "要認真、用功。" },
+            { "en": "Be kind to others.", "zhHant": "要體貼別人。" },
+            { "en": "Go to bed early.", "zhHant": "要早點睡。" }
+          ],
+          "answer": 0,
+          "translation": { "en": "It is dark around here at night, so be careful.", "zhHant": "這一帶晚上很暗，請小心。" },
+          "explain": {
+            "en": "{用心|ようじん} means being on your guard. Working with care, as the same word means in Chinese, is {熱心|ねっしん}に or {一生懸命|いっしょうけんめい}.",
+            "zhHant": "日語的「{用心|ようじん}」是小心、提防。中文『用心』（做事認真）在日語要說「{熱心|ねっしん}に」或「{一生懸命|いっしょうけんめい}」。"
+          }
+        },
+        {
+          "id": "n2-q-confusables-24",
+          "ask": { "en": "You say you are interested in politics. Which particle does {関心|かんしん} take?", "zhHant": "你要說自己對政治有興趣。「{関心|かんしん}」前面要用哪一個助詞？" },
+          "ja": "{最近|さいきん}、{政治|せいじ}（　）{関心|かんしん}を{持|も}つようになりました。",
+          "options": ["に", "を", "で", "から"],
+          "answer": 0,
+          "translation": { "en": "Lately I have become interested in politics.", "zhHant": "最近我開始對政治感興趣。" },
+          "explain": { "en": "What you are interested in takes に: {政治|せいじ}に{関心|かんしん}を{持|も}つ.", "zhHant": "感興趣的對象用「に」：「{政治|せいじ}に{関心|かんしん}を{持|も}つ」。" }
         }
       ]
     },
@@ -341,6 +381,7 @@
           "ja": "この{授業|じゅぎょう}は{学生|がくせい}を（　）にしています。",
           "options": ["{対象|たいしょう}", "{対照|たいしょう}", "{対称|たいしょう}"],
           "answer": 0,
+          "free": true,
           "translation": { "en": "This class is aimed at students.", "zhHant": "這門課是以學生為對象。" },
           "explain": {
             "en": "The people a class is aimed at are its {対象|たいしょう}: 〜を{対象|たいしょう}にする. {対照|たいしょう} is a contrast and {対称|たいしょう} is symmetry; neither can describe who a class is for.",
@@ -352,6 +393,7 @@
           "ja": "{明|あか}るい{夫|おっと}と{無口|むくち}な{妻|つま}は、（　）{的|てき}な{夫婦|ふうふ}だ。",
           "options": ["{対照|たいしょう}", "{対象|たいしょう}", "{対称|たいしょう}"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "The cheerful husband and the quiet wife are a couple of opposites.",
             "zhHant": "開朗的丈夫和沉默寡言的妻子，是一對個性形成強烈對比的夫妻。"
@@ -366,6 +408,7 @@
           "ja": "{日当|ひあ}たりがいいように、{机|つくえ}を{窓|まど}のそばに（　）した。",
           "options": ["{異動|いどう}", "{移動|いどう}"],
           "answer": 1,
+          "free": true,
           "translation": {
             "en": "I moved the desk next to the window so that it gets plenty of sun.",
             "zhHant": "為了採光好一點，我把書桌移到窗邊。"
@@ -385,6 +428,15 @@
             "en": "A reply to a question or a survey, with no single right answer, is {回答|かいとう}. {解答|かいとう} is the solution to a problem, as in a workbook or an exam.",
             "zhHant": "回覆提問或問卷，沒有標準答案的是「{回答|かいとう}」。「{解答|かいとう}」是題目的答案，例如習題本或考試的解答。"
           }
+        },
+        {
+          "id": "n2-q-confusables-25",
+          "ask": { "en": "A survey was made among students. Which particle fits?", "zhHant": "這份調查是針對學生做的。要用哪一個助詞？" },
+          "ja": "{大学生|だいがくせい}を{対象|たいしょう}（　）した{調査|ちょうさ}が{行|おこな}われた。",
+          "options": ["に", "で", "へ", "が"],
+          "answer": 0,
+          "translation": { "en": "A survey of university students was carried out.", "zhHant": "進行了一項以大學生為對象的調查。" },
+          "explain": { "en": "A を{対象|たいしょう}に(する) means “with A as the target”.", "zhHant": "「Aを{対象|たいしょう}に（する）」表示『以A為對象』。" }
         }
       ]
     },
@@ -470,6 +522,7 @@
           "ja": "{睡眠|すいみん}{不足|ぶそく}を（　）するために、{寝|ね}る{前|まえ}にスマホを{見|み}ないことにした。",
           "options": ["{改善|かいぜん}", "{改正|かいせい}", "{改良|かいりょう}"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "To fix my lack of sleep, I decided not to look at my phone before bed.",
             "zhHant": "為了改善睡眠不足，我決定睡前不看手機。"
@@ -484,6 +537,7 @@
           "ja": "{作|つく}った{資料|しりょう}は、{忘|わす}れずに（　）してからパソコンを{閉|と}じてください。",
           "options": ["{保存|ほぞん}", "{保管|ほかん}"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "Please don't forget to save the materials you made before you close the computer.",
             "zhHant": "做好的資料請記得先存檔，再把電腦關上。"
@@ -492,6 +546,26 @@
             "en": "Saving a file on a computer is always {保存|ほぞん}. {保管|ほかん} is keeping a physical object safe in a place, such as papers in a safe or luggage at reception.",
             "zhHant": "在電腦上存檔一定用「{保存|ほぞん}」。「{保管|ほかん}」是把實際的東西安全地放在某處，例如把文件放進保險箱、把行李寄放在櫃檯。"
           }
+        },
+        {
+          "id": "n2-q-confusables-26",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{店|みせ}のサービスは{少|すこ}しずつ{改善|かいぜん}されています。",
+          "read": "改善",
+          "options": ["かいぜん", "かいせん", "がいぜん", "かいしん"],
+          "answer": 0,
+          "translation": { "en": "The service in the shop is getting better little by little.", "zhHant": "店裡的服務一點一點在改善。" },
+          "explain": { "en": "{善|ぜん} is ぜん with a voiced sound: かいぜん. かいせん is {海鮮|かいせん} (seafood).", "zhHant": "「{善|ぜん}」唸濁音「ぜん」：「かいぜん」。「かいせん」是「{海鮮|かいせん}」（海鮮）。" }
+        },
+        {
+          "id": "n2-q-confusables-27",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{写真|しゃしん}はパソコンに{保存|ほぞん}してあります。",
+          "read": "保存",
+          "options": ["ほぞん", "ほそん", "ほうぞん", "ほうそん"],
+          "answer": 0,
+          "translation": { "en": "The photos are saved on the computer.", "zhHant": "照片存在電腦裡。" },
+          "explain": { "en": "{保|ほ} is short and {存|ぞん} is voiced: ほぞん.", "zhHant": "「{保|ほ}」是短音，「{存|ぞん}」唸濁音：「ほぞん」。" }
         }
       ]
     }

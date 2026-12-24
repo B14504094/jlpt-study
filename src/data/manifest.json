@@ -501,18 +501,67 @@
     },
     {
       "level": "N2",
-      "vocab": 1728,
-      "vocabLessons": 87,
+      "vocab": 1744,
+      "vocabLessons": 89,
       "vocabNames": {
         "87": {
           "en": "Extra everyday words",
           "zhHant": "補充常用單字"
+        },
+        "88": {
+          "en": "Society and environment",
+          "zhHant": "社會與環境"
+        },
+        "89": {
+          "en": "Money, digital life and housing",
+          "zhHant": "金錢、數位與住處"
         }
       },
-      "oldWords": [],
+      "oldWords": [
+        "n2-v-1727",
+        "n2-v-1495",
+        "n2-v-0355",
+        "n2-v-0596",
+        "n2-v-0927",
+        "n2-v-1265",
+        "n2-v-1266",
+        "n2-v-0818",
+        "n2-v-0195",
+        "n2-v-0550",
+        "n2-v-0884",
+        "n2-v-0972",
+        "n2-v-1391",
+        "n2-v-1477",
+        "n2-v-1556",
+        "n2-v-0635",
+        "n2-v-1668",
+        "n2-v-0735",
+        "n2-v-1091",
+        "n2-v-1001",
+        "n2-v-1303",
+        "n2-v-0240",
+        "n2-v-0361"
+      ],
       "notAsked": {
         "chinese": [
-          "n2-q-proverbs-01"
+          "n2-q-proverbs-01",
+          "n2-q-proverbs-05",
+          "n2-q-proverbs-compared-02",
+          "n2-q-proverbs-compared-05",
+          "n2-q-proverbs-compared-08",
+          "n2-q-yojijukugo-03",
+          "n2-q-yojijukugo-04",
+          "n2-q-yojijukugo-05",
+          "n2-q-yojijukugo-07",
+          "n2-q-yojijukugo-08",
+          "n2-q-yojijukugo-11",
+          "n2-q-confusables-02",
+          "n2-q-confusables-05",
+          "n2-q-confusables-08",
+          "n2-q-confusables-09",
+          "n2-q-confusables-10",
+          "n2-q-confusables-13",
+          "n2-q-confusables-14"
         ],
         "other": []
       },
@@ -576,15 +625,15 @@
         },
         "proverbs": {
           "sections": 4,
-          "quiz": 9
+          "quiz": 11
         },
         "proverbs-compared": {
           "sections": 2,
-          "quiz": 8
+          "quiz": 11
         },
         "yojijukugo": {
           "sections": 5,
-          "quiz": 14
+          "quiz": 20
         },
         "loanwords": {
           "sections": 5,
@@ -592,10 +641,10 @@
         },
         "confusables": {
           "sections": 4,
-          "quiz": 14
+          "quiz": 20
         }
       },
-      "path": 190
+      "path": 192
     },
     {
       "level": "N1",

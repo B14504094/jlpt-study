@@ -224,6 +224,7 @@
           "ja": "{友達|ともだち}の{話|はなし}があまりに{不思議|ふしぎ}だったので、（　）で{聞|き}いていた。",
           "options": ["{半信半疑|はんしんはんぎ}", "{単刀直入|たんとうちょくにゅう}", "{大同小異|だいどうしょうい}", "{心機一転|しんきいってん}"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "My friend's story was so strange that I listened half believing, half doubting.",
             "zhHant": "朋友說的事太不可思議了，所以我半信半疑地聽著。"
@@ -238,6 +239,7 @@
           "ja": "{前置|まえお}きは{抜|ぬ}きにして、（　）に{言|い}います。",
           "options": ["{単刀直入|たんとうちょくにゅう}", "{一長一短|いっちょういったん}", "{前代未聞|ぜんだいみもん}", "{大同小異|だいどうしょうい}"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "I'll skip the introduction and get straight to the point.",
             "zhHant": "開場白就省了，我直接說重點。"
@@ -252,6 +254,7 @@
           "ja": "A{社|しゃ}とB{社|しゃ}の{製品|せいひん}は（　）で、{値段|ねだん}もほとんど{変|か}わらない。",
           "options": ["{大同小異|だいどうしょうい}", "{単刀直入|たんとうちょくにゅう}", "{心機一転|しんきいってん}", "{前代未聞|ぜんだいみもん}"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "Company A's and Company B's products are much the same, and the prices hardly differ either.",
             "zhHant": "A公司和B公司的產品大同小異，價格也幾乎一樣。"
@@ -259,6 +262,42 @@
           "explain": {
             "en": "Two products that are almost the same are {大同小異|だいどうしょうい}, and the も in {値段|ねだん}も adds that the prices are similar too. {単刀直入|たんとうちょくにゅう} is a way of speaking, {心機一転|しんきいってん} a fresh start and {前代未聞|ぜんだいみもん} something never seen before, the opposite of ordinary products.",
             "zhHant": "兩家產品幾乎一樣，就是「{大同小異|だいどうしょうい}」，「{値段|ねだん}も」的「も」表示價格也差不多。「{単刀直入|たんとうちょくにゅう}」是說話方式，「{心機一転|しんきいってん}」是重新出發，「{前代未聞|ぜんだいみもん}」是前所未聞，和普通的產品正好相反。"
+          }
+        },
+        {
+          "id": "n2-q-yojijukugo-21",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{宝|たから}くじが{当|あ}たったと{言|い}われても、{半信半疑|はんしんはんぎ}だった。",
+          "read": "半信半疑",
+          "options": ["はんしんはんぎ", "はんしんはんい", "ばんしんばんぎ", "はんじんはんぎ"],
+          "answer": 0,
+          "translation": { "en": "Even when I was told I had won the lottery, I only half believed it.", "zhHant": "聽說中了彩券，我還是半信半疑。" },
+          "explain": { "en": "{疑|ぎ} is ぎ: はんしんはんぎ.", "zhHant": "「{疑|ぎ}」唸「ぎ」：「はんしんはんぎ」。" }
+        },
+        {
+          "id": "n2-q-yojijukugo-22",
+          "ask": { "en": "You come straight to the point. Which particle fits?", "zhHant": "你要開門見山地問。要用哪一個助詞？" },
+          "ja": "{単刀直入|たんとうちょくにゅう}（　）{聞|き}きますが、{会社|かいしゃ}を{辞|や}めるんですか。",
+          "options": ["に", "を", "が", "と"],
+          "answer": 0,
+          "translation": { "en": "Let me ask you straight out: are you leaving the company?", "zhHant": "我就直接問了，你要辭職嗎？" },
+          "explain": { "en": "{単刀直入|たんとうちょくにゅう} becomes an adverb with に.", "zhHant": "「{単刀直入|たんとうちょくにゅう}」加「に」才能修飾動詞。" }
+        },
+        {
+          "id": "n2-q-yojijukugo-23",
+          "ask": { "en": "What does this sentence say?", "zhHant": "這句話是什麼意思？" },
+          "ja": "{引|ひ}っ{越|こ}しをきっかけに、{心機一転|しんきいってん}、{早起|はやお}きを{始|はじ}めた。",
+          "options": [
+            { "en": "I made a fresh start and began getting up early.", "zhHant": "我換個心情重新開始，養成早起的習慣。" },
+            { "en": "I changed my secret plan and got up early.", "zhHant": "我改變了計謀，早早起床。" },
+            { "en": "My heart started beating fast from getting up early.", "zhHant": "我因為早起，心跳變快了。" },
+            { "en": "I hesitated and could not get up early.", "zhHant": "我猶豫不決，沒辦法早起。" }
+          ],
+          "answer": 0,
+          "translation": { "en": "When I moved, I made a fresh start and began getting up early.", "zhHant": "趁著搬家，我換個心情重新開始，養成早起的習慣。" },
+          "explain": {
+            "en": "{心機一転|しんきいってん} means changing how you feel and starting anew. It has nothing to do with scheming.",
+            "zhHant": "「{心機一転|しんきいってん}」是『轉換心情、重新開始』，和中文『心機』（算計）無關。"
           }
         }
       ]
@@ -377,6 +416,7 @@
           "ja": "{初|はじ}めて{会|あ}ったのに、{好|す}きな{映画|えいが}が{同|おな}じで、すぐに（　）した。",
           "options": ["{意気投合|いきとうごう}", "{優柔不断|ゆうじゅうふだん}", "{起承転結|きしょうてんけつ}", "{危機一髪|ききいっぱつ}"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "We had only just met, but we liked the same films and hit it off at once.",
             "zhHant": "雖然是第一次見面，但因為喜歡的電影一樣，馬上就一拍即合。"
@@ -391,6 +431,7 @@
           "ja": "{山道|やまみち}で{車|くるま}が{川|かわ}に{落|お}ちそうになったが、（　）のところで{止|と}まった。",
           "options": ["{危機一髪|ききいっぱつ}", "{異口同音|いくどうおん}", "{一石二鳥|いっせきにちょう}", "{意気投合|いきとうごう}"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "On the mountain road the car nearly fell into the river, but it stopped just in time.",
             "zhHant": "在山路上，車子差點掉進河裡，在千鈞一髮之際停住了。"
@@ -399,6 +440,26 @@
             "en": "{危機一髪|ききいっぱつ}のところで means \"by a hair's breadth\", just before disaster. {異口同音|いくどうおん} is many people saying the same thing, {一石二鳥|いっせきにちょう} getting two results from one action, and {意気投合|いきとうごう} hitting it off with someone.",
             "zhHant": "「{危機一髪|ききいっぱつ}のところで」是『千鈞一髮之際』，在災難發生前的一瞬間。「{異口同音|いくどうおん}」是大家說法一致，「{一石二鳥|いっせきにちょう}」是一舉兩得，「{意気投合|いきとうごう}」是和人一拍即合。"
           }
+        },
+        {
+          "id": "n2-q-yojijukugo-24",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{初|はじ}めて{会|あ}ったのに、すぐに{意気投合|いきとうごう}した。",
+          "read": "意気投合",
+          "options": ["いきとうごう", "いきとうあい", "いけとうごう", "いきなげあい"],
+          "answer": 0,
+          "translation": { "en": "We had only just met, but we hit it off at once.", "zhHant": "雖然是第一次見面，我們很快就合得來。" },
+          "explain": { "en": "{投合|とうごう} is read with the Chinese readings: とうごう.", "zhHant": "「{投合|とうごう}」兩個字都唸音讀：「とうごう」。" }
+        },
+        {
+          "id": "n2-q-yojijukugo-25",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{危機一髪|ききいっぱつ}のところで{車|くるま}が{止|と}まった。",
+          "read": "危機一髪",
+          "options": ["ききいっぱつ", "ききいちはつ", "ききいっかみ", "きけいっぱつ"],
+          "answer": 0,
+          "translation": { "en": "The car stopped in the nick of time.", "zhHant": "車子在千鈞一髮之際停了下來。" },
+          "explain": { "en": "{一髪|いっぱつ}: いち becomes いっ and はつ becomes ぱつ.", "zhHant": "「{一髪|いっぱつ}」：「いち」變成「いっ」，「はつ」變成「ぱつ」。" }
         }
       ]
     },
@@ -514,6 +575,7 @@
           "ja": "{宿題|しゅくだい}をしないで{遊|あそ}んでばかりいたのだから、{先生|せんせい}に{叱|しか}られたのは（　）だ。",
           "options": ["{自業自得|じごうじとく}", "{以心伝心|いしんでんしん}", "{四苦八苦|しくはっく}", "{一期一会|いちごいちえ}"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "You did nothing but play and skipped your homework, so being told off by the teacher is your own fault.",
             "zhHant": "你都不寫作業只顧著玩，被老師罵是自作自受。"
@@ -522,6 +584,16 @@
             "en": "Being scolded because you skipped your homework is a bad result you caused yourself: {自業自得|じごうじとく}. {以心伝心|いしんでんしん} is understanding without words, {四苦八苦|しくはっく} is struggling, and {一期一会|いちごいちえ} is treasuring a once-only meeting.",
             "zhHant": "因為不寫作業而挨罵，是自己造成的壞結果：「{自業自得|じごうじとく}」。「{以心伝心|いしんでんしん}」是心意相通，「{四苦八苦|しくはっく}」是費盡苦心，「{一期一会|いちごいちえ}」是珍惜只有一次的相遇。"
           }
+        },
+        {
+          "id": "n2-q-yojijukugo-26",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{宿題|しゅくだい}をしなかったのだから、{叱|しか}られても{自業自得|じごうじとく}だ。",
+          "read": "自業自得",
+          "options": ["じごうじとく", "じぎょうじとく", "じごうじどく", "じぎょうじどく"],
+          "answer": 0,
+          "translation": { "en": "You did not do your homework, so being scolded is your own fault.", "zhHant": "你沒寫作業，被罵也是自作自受。" },
+          "explain": { "en": "{業|ごう} is the Buddhist word for deeds and is read ごう, not ぎょう.", "zhHant": "這裡的「{業|ごう}」是佛教用語（所作所為），唸「ごう」，不唸「ぎょう」。" }
         }
       ]
     },

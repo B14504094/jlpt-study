@@ -26,7 +26,7 @@ import { DEFAULT_SETTINGS, mergeSaved, pickSettings } from '../src/store/setting
 import { KANJI_LESSON_MOVES, REVIEW_MOVES } from '../src/data/kanjiLessonMoves.ts'
 import { migrateProgress } from '../src/data/movedIds.ts'
 import { migrateQuizzes } from '../src/store/quizzes.ts'
-import { kanjiLayout, mainLessons } from '../scripts/lib/kanjiLayout.ts'
+import { kanjiLayout, mainLessons, wordChars } from '../scripts/lib/kanjiLayout.ts'
 import { KOKUJI, tagProblems } from '../scripts/lib/checks.ts'
 import { foldedLevels } from '../scripts/lib/taught.ts'
 import { zhOf, zhContext } from '../scripts/lib/zhWords.ts'
@@ -262,7 +262,7 @@ describe('the path of each profile', () => {
 })
 
 describe('kanji that no word in the app uses', () => {
-  const inWords = new Set(LEVELS.flatMap((l) => levelFiles(l).vocab).flatMap((v) => [...v.word]))
+  const inWords = wordChars()
   it('are exactly the optional ones, in lessons after all the others', () => {
     for (const l of LEVELS) {
       const last = mainLessons(kanjiOf(l))
@@ -271,7 +271,7 @@ describe('kanji that no word in the app uses', () => {
         expect(x.lesson > last, x.char).toBe(!!x.extra)
       }
     }
-    expect(kanjiOf('N1').filter((x) => x.extra)).toHaveLength(486)
+    expect(kanjiOf('N1').filter((x) => x.extra)).toHaveLength(485)
     expect(kanjiOf('N1').find((x) => x.char === '藤')!.extra).toBe(true)
   })
 
@@ -289,6 +289,19 @@ describe('kanji that no word in the app uses', () => {
   it('go to the end in the order they were in, ten to a lesson', () => {
     const kanji = [...'山藤川浩'].map((char) => ({ char }))
     expect(kanjiLayout(kanji, new Set('山川')).map((x) => [x.kanji.char, x.lesson, !!x.extra])).toEqual([['山', 1, false], ['川', 1, false], ['藤', 2, true], ['浩', 2, true]])
+  })
+
+  it('a kanji keeps its lesson when its only word goes to the 舊詞 list (瀬 of 瀬戸物)', () => {
+    const vocab = LEVELS.flatMap((l) => read(`src/data/vocab/${l.toLowerCase()}.json`) as { word: string }[])
+    expect(vocab.filter((v) => v.word.includes('瀬'))).toEqual([])
+    expect(wordChars().has('瀬')).toBe(true)
+    expect(kanjiOf('N1').find((k) => k.char === '瀬')?.extra).toBeUndefined()
+  })
+
+  it('a kanji that a new word brings in closes the last lesson, so no other kanji changes its lesson', () => {
+    const kanji = [...'准山川'].map((char) => ({ char }))
+    expect(kanjiLayout(kanji, new Set('准山川')).map((x) => x.kanji.char)).toEqual(['山', '川', '准'])
+    expect(kanjiOf('N1').filter((k) => !k.extra).at(-1)?.char).toBe('准')
   })
 })
 

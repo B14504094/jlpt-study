@@ -401,6 +401,7 @@
             "{残|のこ}り{物|もの}には{福|ふく}がある"
           ],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "I was disappointed when the trip was cancelled, but because of that I was at home and could take an important phone call. That's exactly how luck works.",
             "zhHant": "旅行取消讓我很失望，但也因此待在家裡，才接到一通重要的電話。真是塞翁失馬，焉知非福。"
@@ -427,6 +428,25 @@
             "en": "The saying is for waiting calmly after you have done everything you can. Using it as an excuse for not preparing is a misuse, it has nothing to do with real sleep, and it does not describe a run of bad luck.",
             "zhHant": "這句諺語用在已經盡力之後，平靜地等待結果。拿來當作不準備的藉口是誤用；它和真的睡覺無關，也不是在描述壞事接連發生。"
           }
+        },
+        {
+          "id": "n2-q-proverbs-21",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{人間|にんげん}{万事|ばんじ}{塞翁|さいおう}が{馬|うま}",
+          "read": "万事",
+          "options": ["ばんじ", "まんじ", "ばんごと", "まんごと"],
+          "answer": 0,
+          "translation": { "en": "You never know what is good or bad luck.", "zhHant": "塞翁失馬，焉知非福。" },
+          "explain": { "en": "{万|まん} is ばん here, as in {万歳|ばんざい}. まん is for the number 10,000.", "zhHant": "這裡的「{万|まん}」唸「ばん」（和「{万歳|ばんざい}」一樣）。數字『一萬』才唸「まん」。" }
+        },
+        {
+          "id": "n2-q-proverbs-22",
+          "ask": { "en": "One trouble is over, and the next one comes. Which word is missing?", "zhHant": "一個麻煩剛結束，下一個又來了。缺的是哪一個字？" },
+          "ja": "{一難|いちなん}{去|さ}って（　）{一難|いちなん}",
+          "options": ["また", "まだ", "もう", "ただ"],
+          "answer": 0,
+          "translation": { "en": "Out of the frying pan, into the fire.", "zhHant": "一波未平，一波又起。" },
+          "explain": { "en": "また means “again”. まだ is “still, not yet”.", "zhHant": "「また」是『又、再』，「まだ」是『還、尚未』，差一個濁音。" }
         }
       ]
     },

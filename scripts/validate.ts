@@ -6,7 +6,7 @@
  * matches its sentence, examples that contain their word/pattern, unique ids),
  * prints a count table per level and exits non-zero on any problem.
  */
-import { mainLessons } from './lib/kanjiLayout.ts'
+import { mainLessons, wordChars } from './lib/kanjiLayout.ts'
 import { readingOf, stripFurigana } from '../src/lib/furigana.ts'
 import { differs, readWithProblems } from '../src/lib/readerPath.ts'
 import { basename, join } from 'node:path'
@@ -341,9 +341,10 @@ for (const file of listJson(join(DATA, 'path'))) {
   }))
 }
 
-// Kanji that no word uses are in the optional lessons after the path's, and only they are.
+// Kanji that no word uses are in the optional lessons after the path's, and only they are. A word on the 舊詞 list counts:
+// its kanji keeps its lesson, so that no lesson changes its number under saved progress.
 {
-  const used = new Set([...vocab.values()].flat().flatMap((v) => [...v.word]))
+  const used = wordChars()
   for (const f of kanjiFiles.values()) {
     const last = mainLessons(f.kanji)
     for (const k of f.kanji) {

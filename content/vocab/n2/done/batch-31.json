@@ -1,0 +1,705 @@
+[
+  {
+    "id": "n2-v-1746",
+    "zh": [
+      "高齡者",
+      "年長者"
+    ],
+    "ex": {
+      "ja": "この町では、住民の三人に一人が高齢者だ。",
+      "furigana": "この{町|まち}では、{住民|じゅうみん}の{三人|さんにん}に{一人|ひとり}が{高齢者|こうれいしゃ}だ。",
+      "target": "高齢者",
+      "en": "In this town one in three residents is elderly.",
+      "zh": "這個鎮上，每三個居民就有一個是高齡者。"
+    },
+    "tags": [
+      "people",
+      "society"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1747",
+    "zh": [
+      "少子化"
+    ],
+    "ex": {
+      "ja": "少子化の影響で、学校の数が減っている。",
+      "furigana": "{少子化|しょうしか}の{影響|えいきょう}で、{学校|がっこう}の{数|かず}が{減|へ}っている。",
+      "target": "少子化",
+      "en": "The number of schools is falling because of the low birth rate.",
+      "zh": "受到少子化影響，學校的數量正在減少。"
+    },
+    "tags": [
+      "society",
+      "family"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1748",
+    "zh": [
+      "（全球）暖化"
+    ],
+    "ex": {
+      "ja": "温暖化が進むと、海の水位が上がる。",
+      "furigana": "{温暖化|おんだんか}が{進|すす}むと、{海|うみ}の{水位|すいい}が{上|あ}がる。",
+      "target": "温暖化",
+      "en": "As global warming advances, sea levels rise.",
+      "zh": "暖化持續下去，海平面就會上升。"
+    },
+    "tags": [
+      "nature",
+      "society"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1749",
+    "zh": [
+      "節能"
+    ],
+    "ex": {
+      "ja": "省エネのために、エアコンの温度を少し上げた。",
+      "furigana": "{省|しょう}エネのために、エアコンの{温度|おんど}を{少|すこ}し{上|あ}げた。",
+      "target": "省エネ",
+      "en": "I turned the air conditioner up a little to save energy.",
+      "zh": "為了節能，我把冷氣的溫度稍微調高。"
+    },
+    "tags": [
+      "society",
+      "home"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1750",
+    "zh": [
+      "（垃圾）分類"
+    ],
+    "ex": {
+      "ja": "ごみはきちんと分別してから出してください。",
+      "furigana": "ごみはきちんと{分別|ぶんべつ}してから{出|だ}してください。",
+      "target": "分別して",
+      "en": "Please sort your rubbish properly before putting it out.",
+      "zh": "垃圾請確實分類之後再拿出來丟。"
+    },
+    "tags": [
+      "society",
+      "home"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1751",
+    "zh": [
+      "避難所"
+    ],
+    "ex": {
+      "ja": "大雨の夜、近くの学校が避難所になった。",
+      "furigana": "{大雨|おおあめ}の{夜|よる}、{近|ちか}くの{学校|がっこう}が{避難所|ひなんじょ}になった。",
+      "target": "避難所",
+      "en": "On the night of the heavy rain, the nearby school became a shelter.",
+      "zh": "下大雨的那晚，附近的學校成了避難所。"
+    },
+    "tags": [
+      "society",
+      "places"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1752",
+    "zh": [
+      "警報"
+    ],
+    "ex": {
+      "ja": "大雨の警報が出たら、川に近づいてはいけない。",
+      "furigana": "{大雨|おおあめ}の{警報|けいほう}が{出|で}たら、{川|かわ}に{近|ちか}づいてはいけない。",
+      "target": "警報",
+      "en": "When a heavy rain warning is issued, stay away from rivers.",
+      "zh": "發布大雨警報時，不可以靠近河川。"
+    },
+    "tags": [
+      "weather",
+      "society"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1753",
+    "zh": [
+      "防災"
+    ],
+    "ex": {
+      "ja": "会社で年に二回、防災の訓練を行っている。",
+      "furigana": "{会社|かいしゃ}で{年|ねん}に{二回|にかい}、{防災|ぼうさい}の{訓練|くんれん}を{行|おこな}っている。",
+      "target": "防災",
+      "en": "Our company holds disaster drills twice a year.",
+      "zh": "公司每年舉行兩次防災演練。"
+    },
+    "tags": [
+      "society"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1754",
+    "zh": [
+      "酷暑"
+    ],
+    "ex": {
+      "ja": "今年の夏は猛暑で、野菜の値段が上がった。",
+      "furigana": "{今年|ことし}の{夏|なつ}は{猛暑|もうしょ}で、{野菜|やさい}の{値段|ねだん}が{上|あ}がった。",
+      "target": "猛暑",
+      "en": "Vegetable prices rose because of this summer's extreme heat.",
+      "zh": "今年夏天酷暑，蔬菜價格上漲了。"
+    },
+    "tags": [
+      "weather"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1755",
+    "zh": [
+      "人手不足",
+      "缺工"
+    ],
+    "ex": {
+      "ja": "人手不足のため、来月から店を閉める時間が早くなる。",
+      "furigana": "{人手不足|ひとでぶそく}のため、{来月|らいげつ}から{店|みせ}を{閉|し}める{時間|じかん}が{早|はや}くなる。",
+      "target": "人手不足",
+      "en": "We are short of staff, so the shop will close earlier from next month.",
+      "zh": "因為人手不足，下個月起店會提早打烊。"
+    },
+    "tags": [
+      "work",
+      "society"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1756",
+    "zh": [
+      "年金",
+      "退休金"
+    ],
+    "ex": {
+      "ja": "祖父は年金で生活している。",
+      "furigana": "{祖父|そふ}は{年金|ねんきん}で{生活|せいかつ}している。",
+      "target": "年金",
+      "en": "My grandfather lives on his pension.",
+      "zh": "爺爺靠年金生活。"
+    },
+    "tags": [
+      "society"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1757",
+    "zh": [
+      "身心障礙者"
+    ],
+    "ex": {
+      "ja": "この駅には障害者のためのエレベーターがある。",
+      "furigana": "この{駅|えき}には{障害者|しょうがいしゃ}のためのエレベーターがある。",
+      "target": "障害者",
+      "en": "This station has a lift for people with disabilities.",
+      "zh": "這個車站設有供身心障礙者使用的電梯。"
+    },
+    "tags": [
+      "people",
+      "society"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1758",
+    "zh": [
+      "輪椅"
+    ],
+    "ex": {
+      "ja": "この店は入り口が広くて、車椅子でも入りやすい。",
+      "furigana": "この{店|みせ}は{入|い}り{口|ぐち}が{広|ひろ}くて、{車椅子|くるまいす}でも{入|はい}りやすい。",
+      "target": "車椅子",
+      "en": "The entrance of this shop is wide and easy to enter in a wheelchair.",
+      "zh": "這家店入口寬敞，坐輪椅也很容易進去。"
+    },
+    "tags": [
+      "health",
+      "society"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1759",
+    "zh": [
+      "手語"
+    ],
+    "ex": {
+      "ja": "耳の聞こえない友人と話すために、手話を習い始めた。",
+      "furigana": "{耳|みみ}の{聞|き}こえない{友人|ゆうじん}と{話|はな}すために、{手話|しゅわ}を{習|なら}い{始|はじ}めた。",
+      "target": "手話",
+      "en": "I started learning sign language to talk with a friend who cannot hear.",
+      "zh": "為了和聽不見的朋友交談，我開始學手語。"
+    },
+    "tags": [
+      "communication",
+      "society"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1760",
+    "zh": [
+      "空服員"
+    ],
+    "ex": {
+      "ja": "姉は客室乗務員として航空会社で働いている。",
+      "furigana": "{姉|あね}は{客室乗務員|きゃくしつじょうむいん}として{航空会社|こうくうがいしゃ}で{働|はたら}いている。",
+      "target": "客室乗務員",
+      "en": "My sister works for an airline as a flight attendant.",
+      "zh": "姊姊在航空公司當空服員。"
+    },
+    "tags": [
+      "work",
+      "people"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1761",
+    "zh": [
+      "副教授"
+    ],
+    "ex": {
+      "ja": "山田さんは来年、准教授になる予定だ。",
+      "furigana": "{山田|やまだ}さんは{来年|らいねん}、{准教授|じゅんきょうじゅ}になる{予定|よてい}だ。",
+      "target": "准教授",
+      "en": "Yamada is due to become an associate professor next year.",
+      "zh": "山田預定明年升任副教授。"
+    },
+    "tags": [
+      "school",
+      "people"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1762",
+    "zh": [
+      "世界遺產"
+    ],
+    "ex": {
+      "ja": "この寺は世界遺産に登録されている。",
+      "furigana": "この{寺|てら}は{世界遺産|せかいいさん}に{登録|とうろく}されている。",
+      "target": "世界遺産",
+      "en": "This temple is registered as a World Heritage site.",
+      "zh": "這座寺廟被登錄為世界遺產。"
+    },
+    "tags": [
+      "culture",
+      "travel"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1763",
+    "zh": [
+      "無現金",
+      "電子支付"
+    ],
+    "ex": {
+      "ja": "最近はキャッシュレスで払える店が増えた。",
+      "furigana": "{最近|さいきん}はキャッシュレスで{払|はら}える{店|みせ}が{増|ふ}えた。",
+      "target": "キャッシュレス",
+      "en": "More shops take cashless payment these days.",
+      "zh": "最近可以用電子支付的店變多了。"
+    },
+    "tags": [
+      "shopping",
+      "technology"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1764",
+    "zh": [
+      "自助結帳機"
+    ],
+    "ex": {
+      "ja": "セルフレジの使い方が分からず、店員を呼んだ。",
+      "furigana": "セルフレジの{使|つか}い{方|かた}が{分|わ}からず、{店員|てんいん}を{呼|よ}んだ。",
+      "target": "セルフレジ",
+      "en": "I didn't know how to use the self-checkout, so I called a member of staff.",
+      "zh": "我不會用自助結帳機，所以請了店員過來。"
+    },
+    "tags": [
+      "shopping",
+      "technology"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1765",
+    "zh": [
+      "優惠券",
+      "折價券"
+    ],
+    "ex": {
+      "ja": "アプリのクーポンを見せると、百円安くなる。",
+      "furigana": "アプリのクーポンを{見|み}せると、{百円|ひゃくえん}{安|やす}くなる。",
+      "target": "クーポン",
+      "en": "Show the coupon in the app and you get 100 yen off.",
+      "zh": "出示應用程式裡的優惠券，就便宜一百日圓。"
+    },
+    "tags": [
+      "shopping"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1766",
+    "zh": [
+      "手續費"
+    ],
+    "ex": {
+      "ja": "夜に機械でお金を下ろすと、手数料がかかる。",
+      "furigana": "{夜|よる}に{機械|きかい}でお{金|かね}を{下|お}ろすと、{手数料|てすうりょう}がかかる。",
+      "target": "手数料",
+      "en": "There is a fee if you take out money from a machine at night.",
+      "zh": "晚上用機器領錢要付手續費。"
+    },
+    "tags": [
+      "shopping",
+      "society"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1767",
+    "zh": [
+      "匯款",
+      "轉帳"
+    ],
+    "ex": {
+      "ja": "家賃の振り込みは毎月末までにお願いします。",
+      "furigana": "{家賃|やちん}の{振|ふ}り{込|こ}みは{毎月|まいつき}{末|まつ}までにお{願|ねが}いします。",
+      "target": "振り込み",
+      "en": "Please transfer the rent by the end of each month.",
+      "zh": "房租請在每個月底前匯款。"
+    },
+    "tags": [
+      "society"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1768",
+    "zh": [
+      "分期付款"
+    ],
+    "ex": {
+      "ja": "高いパソコンなので、分割払いで買うことにした。",
+      "furigana": "{高|たか}いパソコンなので、{分割払|ぶんかつばら}いで{買|か}うことにした。",
+      "target": "分割払い",
+      "en": "The computer was expensive, so I decided to pay in instalments.",
+      "zh": "這台電腦很貴，所以我決定分期付款。"
+    },
+    "tags": [
+      "shopping"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1769",
+    "zh": [
+      "遠距上班"
+    ],
+    "ex": {
+      "ja": "テレワークが増えたおかげで、通勤の時間が減った。",
+      "furigana": "テレワークが{増|ふ}えたおかげで、{通勤|つうきん}の{時間|じかん}が{減|へ}った。",
+      "target": "テレワーク",
+      "en": "Thanks to more remote work, I spend less time commuting.",
+      "zh": "多虧遠距上班變多，通勤時間減少了。"
+    },
+    "tags": [
+      "work",
+      "technology"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1770",
+    "zh": [
+      "自動駕駛"
+    ],
+    "ex": {
+      "ja": "この町では自動運転のバスが走っている。",
+      "furigana": "この{町|まち}では{自動運転|じどううんてん}のバスが{走|はし}っている。",
+      "target": "自動運転",
+      "en": "Self-driving buses run in this town.",
+      "zh": "這個鎮上有自動駕駛的公車在行駛。"
+    },
+    "tags": [
+      "technology",
+      "transport"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1771",
+    "zh": [
+      "電動車"
+    ],
+    "ex": {
+      "ja": "電気自動車は音が静かで、空気も汚さない。",
+      "furigana": "{電気自動車|でんきじどうしゃ}は{音|おと}が{静|しず}かで、{空気|くうき}も{汚|よご}さない。",
+      "target": "電気自動車",
+      "en": "Electric cars are quiet and do not pollute the air.",
+      "zh": "電動車聲音安靜，也不會污染空氣。"
+    },
+    "tags": [
+      "technology",
+      "transport"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1772",
+    "zh": [
+      "機器人"
+    ],
+    "ex": {
+      "ja": "このレストランではロボットが料理を運んでくれる。",
+      "furigana": "このレストランではロボットが{料理|りょうり}を{運|はこ}んでくれる。",
+      "target": "ロボット",
+      "en": "In this restaurant a robot brings your food.",
+      "zh": "這家餐廳由機器人送餐。"
+    },
+    "tags": [
+      "technology"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1773",
+    "zh": [
+      "機型"
+    ],
+    "ex": {
+      "ja": "新しい機種に変えたら、電池が長持ちするようになった。",
+      "furigana": "{新|あたら}しい{機種|きしゅ}に{変|か}えたら、{電池|でんち}が{長持|ながも}ちするようになった。",
+      "target": "機種",
+      "en": "Since I changed to a new model, the battery lasts longer.",
+      "zh": "換了新機型之後，電池變得比較耐用。"
+    },
+    "tags": [
+      "technology"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1774",
+    "zh": [
+      "重新開機",
+      "重新啟動"
+    ],
+    "ex": {
+      "ja": "画面が動かなくなったので、パソコンを再起動した。",
+      "furigana": "{画面|がめん}が{動|うご}かなくなったので、パソコンを{再起動|さいきどう}した。",
+      "target": "再起動した",
+      "en": "The screen froze, so I restarted the computer.",
+      "zh": "畫面不動了，所以我把電腦重新開機。"
+    },
+    "tags": [
+      "technology"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1775",
+    "zh": [
+      "共享",
+      "分享"
+    ],
+    "ex": {
+      "ja": "会議の資料を全員で共有した。",
+      "furigana": "{会議|かいぎ}の{資料|しりょう}を{全員|ぜんいん}で{共有|きょうゆう}した。",
+      "target": "共有した",
+      "en": "We shared the meeting papers with everyone.",
+      "zh": "我們把會議資料分享給所有人。"
+    },
+    "tags": [
+      "technology",
+      "work"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1776",
+    "zh": [
+      "（線上）播出",
+      "串流"
+    ],
+    "ex": {
+      "ja": "その試合はネットで配信される予定だ。",
+      "furigana": "その{試合|しあい}はネットで{配信|はいしん}される{予定|よてい}だ。",
+      "target": "配信される",
+      "en": "The match is due to be streamed online.",
+      "zh": "那場比賽預定在網路上播出。"
+    },
+    "tags": [
+      "technology",
+      "hobbies"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1777",
+    "zh": [
+      "垃圾郵件"
+    ],
+    "ex": {
+      "ja": "迷惑メールのリンクを開かないよう、注意してください。",
+      "furigana": "{迷惑|めいわく}メールのリンクを{開|ひら}かないよう、{注意|ちゅうい}してください。",
+      "target": "迷惑メール",
+      "en": "Be careful not to open links in spam emails.",
+      "zh": "請注意不要點開垃圾郵件裡的連結。"
+    },
+    "tags": [
+      "technology",
+      "communication"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1778",
+    "zh": [
+      "租賃",
+      "出租"
+    ],
+    "ex": {
+      "ja": "家を買うか、賃貸のままでいるか、迷っている。",
+      "furigana": "{家|いえ}を{買|か}うか、{賃貸|ちんたい}のままでいるか、{迷|まよ}っている。",
+      "target": "賃貸",
+      "en": "I can't decide whether to buy a house or keep renting.",
+      "zh": "我在猶豫要買房子，還是繼續租屋。"
+    },
+    "tags": [
+      "home",
+      "society"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1779",
+    "zh": [
+      "押金"
+    ],
+    "ex": {
+      "ja": "部屋を汚すと、敷金が戻らないことがある。",
+      "furigana": "{部屋|へや}を{汚|よご}すと、{敷金|しききん}が{戻|もど}らないことがある。",
+      "target": "敷金",
+      "en": "If you damage the flat, you may not get your deposit back.",
+      "zh": "房間弄髒的話，押金有時會拿不回來。"
+    },
+    "tags": [
+      "home",
+      "society"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1780",
+    "zh": [
+      "房屋仲介",
+      "不動產公司"
+    ],
+    "ex": {
+      "ja": "駅前の不動産屋で部屋を紹介してもらった。",
+      "furigana": "{駅前|えきまえ}の{不動産屋|ふどうさんや}で{部屋|へや}を{紹介|しょうかい}してもらった。",
+      "target": "不動産屋",
+      "en": "I had an estate agent by the station show me some flats.",
+      "zh": "我請車站前的房仲介紹了房子。"
+    },
+    "tags": [
+      "home",
+      "places"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1781",
+    "zh": [
+      "電鍋",
+      "電子鍋"
+    ],
+    "ex": {
+      "ja": "炊飯器のスイッチを入れるのを忘れていた。",
+      "furigana": "{炊飯器|すいはんき}のスイッチを{入|い}れるのを{忘|わす}れていた。",
+      "target": "炊飯器",
+      "en": "I forgot to switch on the rice cooker.",
+      "zh": "我忘了按下電鍋的開關。"
+    },
+    "tags": [
+      "home",
+      "food"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1782",
+    "zh": [
+      "副作用"
+    ],
+    "ex": {
+      "ja": "この薬は副作用で眠くなることがある。",
+      "furigana": "この{薬|くすり}は{副作用|ふくさよう}で{眠|ねむ}くなることがある。",
+      "target": "副作用",
+      "en": "This medicine can make you sleepy as a side effect.",
+      "zh": "這種藥的副作用是有時會想睡。"
+    },
+    "tags": [
+      "health"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1783",
+    "zh": [
+      "掛號證",
+      "診察券"
+    ],
+    "ex": {
+      "ja": "受付で診察券を出してください。",
+      "furigana": "{受付|うけつけ}で{診察券|しんさつけん}を{出|だ}してください。",
+      "target": "診察券",
+      "en": "Please hand in your patient's card at reception.",
+      "zh": "請在櫃檯出示掛號證。"
+    },
+    "tags": [
+      "health"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1784",
+    "zh": [
+      "處方箋"
+    ],
+    "ex": {
+      "ja": "薬局に処方箋を持っていけば、薬がもらえる。",
+      "furigana": "{薬局|やっきょく}に{処方箋|しょほうせん}を{持|も}っていけば、{薬|くすり}がもらえる。",
+      "target": "処方箋",
+      "en": "Take the prescription to a pharmacy and you will get the medicine.",
+      "zh": "把處方箋拿到藥局，就能領藥。"
+    },
+    "tags": [
+      "health"
+    ],
+    "freq": 1
+  }
+]
