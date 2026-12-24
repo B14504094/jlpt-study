@@ -14,7 +14,7 @@ const LIST: OfflineList = {
 const base = 'https://x.test/app/'
 
 type Reply = number | [status: number, headers: Record<string, string>] | 'no answer'
-/** A cache with these files, and a server that gives `reply` (200 when it says nothing); only waiting moves the clock. */
+/** A cache with these files, and a server that gives `reply` (200 when it says nothing); the clock goes on to the next wait that ends once no file is on its way. */
 function env(have: string[] = [], reply: (url: string, n: number) => Reply | undefined = () => undefined) {
   const files = new Set(have.map((f) => base + f))
   const fetched: string[] = []
@@ -22,25 +22,37 @@ function env(have: string[] = [], reply: (url: string, n: number) => Reply | und
   let now = 1_000_000
   let open = 0
   let most = 0
+  let timers: { at: number; ok: () => void }[] = []
+  const tick = () => {
+    if (!timers.length) return
+    if (!open) {
+      now = Math.max(now, Math.min(...timers.map((t) => t.at)))
+      const over = timers.filter((t) => t.at <= now)
+      timers = timers.filter((t) => t.at > now)
+      for (const t of over) t.ok()
+    }
+    setTimeout(tick, 3)
+  }
   const e: Env = {
     base,
     now: () => now,
-    wait: (ms) => {
-      now += ms
-      return Promise.resolve()
-    },
+    wait: (ms) =>
+      new Promise((ok) => {
+        timers.push({ at: now + ms, ok })
+        if (timers.length === 1) setTimeout(tick, 3)
+      }),
     cache: {
       keys: () => Promise.resolve([...files].map((url) => ({ url }))),
       put: (url) => Promise.resolve(void files.add(url)),
       delete: (url) => Promise.resolve(files.delete(url)),
     },
     fetch: async (url) => {
-      fetched.push(url)
+      const n = fetched.push(url)
       at.push(now)
       most = Math.max(most, ++open)
       await new Promise((ok) => setTimeout(ok, 1))
       open--
-      const r = reply(url, fetched.length) ?? 200
+      const r = reply(url, n) ?? 200
       if (r === 'no answer') throw new TypeError('Failed to fetch')
       const [status, headers] = typeof r === 'number' ? [r, {}] : r
       return new Response('', { status, headers })
@@ -89,6 +101,17 @@ describe('saving levels for offline use', () => {
     // (One more may have been on its way.)
     expect(later.every((t) => t >= refused + 40_000)).toBe(true)
     expect(later.slice(1).every((t, i) => t - later[i] >= 2000)).toBe(true)
+  })
+
+  it.each([1, 2, 3, 4])('… whichever of the files on their way is refused (request %i)', async (which) => {
+    // (The one that waited and the one that was refused both went on when the wait was over.)
+    const x = env([], (_u, n) => (n === which ? [429, { 'retry-after': '3' }] : undefined))
+    await m.saveLevels(LIST, ['N1'], x.e, { pace: m.FAST })
+    expect(x.files.size).toBe(10)
+    const later = x.at.filter((t) => t > x.at[which - 1])
+    expect(later.length).toBeGreaterThan(2)
+    expect(later[0] - x.at[which - 1]).toBeGreaterThanOrEqual(3000)
+    expect(later.slice(1).map((t, i) => t - later[i]).filter((gap) => gap < 2000)).toEqual([])
   })
 
   it('a dropped connection is waited for; a server that goes on refusing ends it, and the rest stays for later', async () => {

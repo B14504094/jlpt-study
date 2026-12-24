@@ -69,9 +69,10 @@ export async function loadKanjiWords(kanji: readonly Kanji[]): Promise<Map<strin
       const word = short.get(id)
       if (word) out.set(id, { ...word, ...rest } as VocabItem)
     }
-  // What a version before the packs saved has no words there: they come from their own lessons.
+  // What a version before the packs saved has no words there: they come from their own lessons (those that were found
+  // there just now, for `short`).
   if (files.some((f) => !f.words)) {
-    const words = await loadSavedWords([...new Set(kanji.flatMap((k) => k.compounds))].filter((id) => !out.has(id)))
+    const words = await loadSavedWords([...new Set(kanji.flatMap((k) => k.compounds))].filter((id) => short.has(id) && !out.has(id)))
     await Promise.all(words.map((v) => loadOptions([v]).catch(() => {})))
     for (const v of words) out.set(v.id, v)
   }

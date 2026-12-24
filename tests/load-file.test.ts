@@ -101,13 +101,33 @@ describe('a file that does not come is asked for again', () => {
     expect(m.needsNewPage(new m.FileError('/x', 429))).toBe(false)
   })
 
+  it('a connection that never answers: the saved copy is used soon, and a file that a page can do without is left out', async () => {
+    const { env, waits } = server(200)
+    const dead: LoadEnv = { ...env, fetch: () => new Promise(() => {}) }
+    const saved = () => Promise.resolve({ old: 1 })
+    expect(await m.fetchJson('/x.json', { saved }, dead)).toEqual({ old: 1 })
+    expect(waits).toEqual([3000])
+    expect(await m.fetchJson('/x.json', { saved }, { ...dead, online: () => false })).toEqual({ old: 1 })
+    expect(waits[1]).toBeLessThan(1000)
+    await expect(m.fetchJson('/x.json', { optional: true }, { ...dead, online: () => false })).rejects.toThrow()
+    expect(waits[2]).toBeLessThanOrEqual(2000)
+  })
+
+  it('… but a new file that comes in time goes before the saved copy, and without a copy the page waits for the file', async () => {
+    const { env } = server(200)
+    const inTime: LoadEnv = { ...env, wait: () => new Promise(() => {}) }
+    expect(await m.fetchJson('/x.json', { saved: () => Promise.resolve({ old: 1 }) }, inTime)).toEqual({ a: 1 })
+    const slow: LoadEnv = { ...env, fetch: (u, i) => new Promise((ok) => setTimeout(ok, 20)).then(() => env.fetch(u, i)) }
+    expect(await m.fetchJson('/x.json', { saved: () => Promise.resolve(undefined) }, slow)).toEqual({ a: 1 })
+  })
+
   it('a saved copy is used at once, and a file that a page can do without does not wait for a connection', async () => {
     const a = server('no answer')
     expect(await m.fetchJson('/x.json', { saved: () => Promise.resolve({ old: 1 }) }, a.env)).toEqual({ old: 1 })
     expect(a.asked).toHaveLength(1)
     const b = server('no answer')
     await expect(m.fetchJson('/x.json', { optional: true }, { ...b.env, online: () => false })).rejects.toThrow()
-    expect(b.waits).toEqual([])
+    expect(b.asked).toHaveLength(1)
   })
 })
 

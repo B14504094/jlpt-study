@@ -67,18 +67,33 @@ export async function saveLevels(list: OfflineList, levels: readonly Level[], en
   const queue = await missingFiles(list, levels, env)
   const total = queue.length
   let done = 0
-  let { parallel, gap } = pace
+  let { gap } = pace
   onProgress(0, total)
+  const get = async (url: string) => {
+    await untilAllowed(env)
+    const r = await env.fetch(url).catch(() => undefined)
+    if (r?.ok) await env.cache.put(url, r)
+    return r
+  }
+  // With a pause after each file they go one after the other, also those that were on their way when a 429 came.
+  let last: Promise<unknown> = Promise.resolve()
+  const inTurn = (url: string) => {
+    const mine = last.then(() => get(url))
+    last = mine.then(
+      () => env.wait(gap),
+      () => {},
+    )
+    return mine
+  }
   const save = async (url: string) => {
     for (let n = 0; ; n++) {
       await untilAllowed(env)
-      const r = await env.fetch(url).catch(() => undefined)
-      if (r?.ok) return env.cache.put(url, r)
+      const r = await (gap ? inTurn(url) : get(url))
+      if (r?.ok) return
       const gone = r && r.status < 500 && r.status !== 429 && r.status !== 408
       if (gone || n >= PATIENCE.length) throw new FileError(url, r?.status)
       const after = retryAfter(r?.headers.get('retry-after') ?? null, env.now())
       if (r?.status === 429) {
-        parallel = 1
         gap = Math.max(gap, SLOW.gap)
         // (The pages wait as well, but only as long as the server asked for.)
         if (after) beQuiet(env.now() + after)
@@ -86,15 +101,14 @@ export async function saveLevels(list: OfflineList, levels: readonly Level[], en
       await env.wait(Math.max(after, PATIENCE[n]))
     }
   }
-  const worker = async (n: number) => {
-    while (n < parallel && queue.length && !stop()) {
+  const worker = async () => {
+    while (queue.length && !stop()) {
       await save(queue.shift()!.url)
       onProgress(++done, total)
-      if (gap && queue.length) await env.wait(gap)
     }
   }
   try {
-    await Promise.all(Array.from({ length: parallel }, (_, n) => worker(n)))
+    await Promise.all(Array.from({ length: pace.parallel }, worker))
   } catch (e) {
     // The others stop after the file they are on.
     queue.length = 0

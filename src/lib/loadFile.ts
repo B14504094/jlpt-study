@@ -100,13 +100,36 @@ type Answer<T> = { value: T } | { error: FileError; after?: number }
 const mayPass = (status: number | undefined) => status === undefined || status === 429 || status === 408 || status >= 500
 
 export interface LoadOptions<T> {
-  /** A copy to use when the file does not come at once. */
+  /** A copy to use when the file does not come, or takes long. */
   saved?: () => Promise<T | undefined>
   /** Without a connection: do not wait for one. For a file that a page can do without. */
   optional?: boolean
 }
 
-async function again<T>(ask: (n: number) => Promise<Answer<T>>, { saved, optional }: LoadOptions<T>, env: LoadEnv): Promise<T> {
+/** How long the new file may take before the saved copy is used, with a connection and without one. */
+const TOO_LONG = { online: 3000, offline: 300 }
+/** Without a connection, how long to wait for a file that a page can do without. */
+const GIVE_UP = 2000
+
+/**
+ * The first request. A dead connection can take many seconds to say so (a weak signal; Firefox also without one), so
+ * nobody waits for that when there is a saved copy, or when the page can do without the file.
+ */
+async function first<T>(ask: (n: number) => Promise<Answer<T>>, { saved, optional }: LoadOptions<T>, env: LoadEnv): Promise<Answer<T>> {
+  const asked = ask(0)
+  const late = (ms: number) => env.wait(ms).then(() => undefined)
+  const offline = !env.online()
+  if (saved) {
+    const a = await Promise.race([asked, late(offline ? TOO_LONG.offline : TOO_LONG.online)])
+    if (a && 'value' in a) return a
+    const old = await saved().catch(() => undefined)
+    if (old !== undefined) return { value: old }
+  }
+  if (optional && offline) return (await Promise.race([asked, late(GIVE_UP)])) ?? { error: new FileError('a file that can be left out') }
+  return asked
+}
+
+async function again<T>(ask: (n: number) => Promise<Answer<T>>, options: LoadOptions<T>, env: LoadEnv): Promise<T> {
   let noted = false
   try {
     for (let n = 0; ; n++) {
@@ -116,14 +139,9 @@ async function again<T>(ask: (n: number) => Promise<Answer<T>>, { saved, optiona
         noted = true
         await untilAllowed(env)
       }
-      const a = await ask(n)
+      const a = await (n === 0 ? first(ask, options, env) : ask(n))
       if ('value' in a) return a.value
-      if (n === 0) {
-        // Without a connection, what an earlier version saved is better than waiting.
-        const old = await saved?.().catch(() => undefined)
-        if (old !== undefined) return old
-        if (optional && !env.online()) throw a.error
-      }
+      if (n === 0 && options.optional && !env.online()) throw a.error
       const { status } = a.error
       // Not all files that were stopped together ask again together.
       const ms = n < WAITS.length ? Math.max(a.after ?? 0, WAITS[n] * (1 + Math.random() * 0.4)) : 0
