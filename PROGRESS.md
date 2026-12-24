@@ -738,6 +738,8 @@ without the level (`withItems` in `src/data/index.ts`).
 
 ## Home follows the learner; the proposed quiz gives way (2026-12-24)
 
+**Live** since 2026-12-24 (commit e6e7092; live smoke suite 56 of 56 at the first try).
+
 **Home.** It showed the hardest open level, so 「解鎖所有級別」 sent a beginner to N1. Now it shows the level of the lesson or path step studied last
 (`homeLevel` in `src/lib/homeLevel.ts`); before the first one, the highest level a checkpoint or the placement test opened, or N5. Only Home
 and the level pages read the setting, and the level pages only ask it whether they are open.
