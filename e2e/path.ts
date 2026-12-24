@@ -1,4 +1,4 @@
-import { expect, type Page } from '@playwright/test'
+import { expect, type Page } from './test.ts'
 
 /** On the path page only the stage a learner is in is open: open the others too, to find any step. */
 export async function openStages(page: Page): Promise<void> {

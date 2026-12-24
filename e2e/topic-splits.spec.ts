@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test'
+import { expect, test } from './test.ts'
 import { openStages } from './path.ts'
 
 // The long topic pages were split (src/data/topicSplits.ts): who finished the old page has finished every part,

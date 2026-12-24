@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 import en from '../src/i18n/en.json' with { type: 'json' }
 
 // Every page is one column. Only a topic, the one long page, has its contents beside it on a computer; that sidebar

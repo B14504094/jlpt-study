@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 import { unfold } from './builder.ts'
 
 // The full lists (單字表) of words, kanji and grammar and their print sheet: opening them from the Learn page and a
@@ -476,7 +476,7 @@ test('a one-level list loads only that level; all levels loads the rest, keeping
   await start(page, SETUPS[0])
   const data: string[] = []
   page.on('request', (r) => {
-    const m = r.url().match(/\/assets\/(n[1-5])\/[^/]*\.js$/)
+    const m = r.url().match(/\/assets\/(n[1-5])\/[^/]*\.js(?:on)?$/)
     if (m) data.push(m[1])
   })
   await page.goto('./#/list/vocab?level=N5')

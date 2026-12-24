@@ -1,4 +1,4 @@
-import { expect, type Locator, type Page } from '@playwright/test'
+import { expect, type Locator, type Page } from './test.ts'
 
 // A real finger and a real keyboard: a tap goes to a point on the screen, wherever that lands, and text is typed one key
 // at a time. (click() and fill() look for the element themselves and pass over things that a learner would run into.)

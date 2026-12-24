@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 import en from '../src/i18n/en.json' with { type: 'json' }
 
 // Batch 4 accessibility regressions (REVIEW.md M-072, M-074, M-075, M-088..M-092). Each one failed before its fix.

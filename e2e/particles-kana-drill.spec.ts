@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 import en from '../src/i18n/en.json' with { type: 'json' }
 
 // BUGS.md B-18 (romaji of a particle は / へ / を) and B-19 (kana drill choices with no kana).

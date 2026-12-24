@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 import { expectCount, pick, unfold } from './builder.ts'
 
 // 題型範圍: a custom quiz of only the JLPT's own question types, the same choice in Settings for lesson practice

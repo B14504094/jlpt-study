@@ -9,6 +9,48 @@
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <title>JLPT Study · 日本語 N5–N1</title>
     <script>
+      // The app's own script or style did not come (the server answered 429, or the connection broke off): ask for it
+      // again up to three times, then say so. (src/lib/loadFile.ts does the same for every other file.)
+      addEventListener('error', function (e) {
+        var f = e.target
+        var url = f.tagName === 'SCRIPT' ? f.src : f.tagName === 'LINK' && f.rel === 'stylesheet' && f.href
+        if (!url || window.asking) return
+        window.asking = true
+        var n = 0
+        // How often it came and the page started anew: not for ever, whatever is wrong with it.
+        var starts = 3
+        try {
+          starts = Number(sessionStorage.getItem('jlpt.starts'))
+          sessionStorage.setItem('jlpt.starts', starts + 1)
+        } catch (e) {}
+        var ask = function () {
+          fetch(url, { cache: 'reload' }).then(function (r) {
+            if (r.ok && starts < 3) location.reload()
+            else again(r.ok || r.status === 404 ? Infinity : Number(r.headers.get('retry-after')) * 1000 || 0)
+          }, function () { again(0) })
+        }
+        var again = function (after) {
+          var wait = Math.max(after, [1000, 3000, 8000][n++] || Infinity)
+          if (wait <= 30000) setTimeout(ask, wait)
+          else say()
+        }
+        var say = function () {
+          var zh = /^zh/.test(navigator.language)
+          try { zh = JSON.parse(localStorage.getItem('jlpt.settings.v1')).state.lang === 'zh-Hant' } catch (e) {}
+          var root = document.getElementById('root')
+          root.innerHTML = '<div role="alert" data-testid="start-failed" style="max-width:26rem;margin:20vh auto;padding:0 1rem;font:1rem/1.7 sans-serif"><p></p><button type="button" style="min-height:44px;padding:0 1.25rem;font:inherit"></button></div>'
+          document.documentElement.style.colorScheme = document.documentElement.classList.contains('dark') ? 'dark' : 'light'
+          root.querySelector('p').textContent = zh ? '無法載入內容，請檢查網路連線後再試一次。' : 'This could not be loaded. Check your connection and try again.'
+          root.querySelector('button').textContent = zh ? '再試一次' : 'Try again'
+          root.querySelector('button').onclick = function () {
+            try { sessionStorage.removeItem('jlpt.starts') } catch (e) {}
+            location.reload()
+          }
+        }
+        ask()
+      }, true)
+    </script>
+    <script>
       // Apply the saved theme before first paint to avoid a flash.
       try {
         var s = JSON.parse(localStorage.getItem('jlpt.settings.v1') || '{}').state || {}

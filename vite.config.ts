@@ -33,7 +33,7 @@ export default defineConfig({
   plugins: [
     react(),
     tailwindcss(),
-    // vocabulary, grammar and kanji as one chunk per lesson (fast content pages on a phone)
+    // vocabulary, grammar and kanji in files of several lessons (fast content pages on a phone, and few files)
     lessonData(import.meta.dirname),
     offlineList(),
     VitePWA({
@@ -65,7 +65,8 @@ export default defineConfig({
         globPatterns: PRECACHE,
         runtimeCaching: [
           {
-            urlPattern: /\/assets\/n[1-4]\/[^/]+\.js$/,
+            // (.js: also the lessons that a version before the packs saved, one script each.)
+            urlPattern: /\/assets\/n[1-4]\/[^/]+\.(?:js|json)$/,
             handler: 'CacheFirst',
             options: { cacheName: LEVEL_CACHE, cacheableResponse: { statuses: [200] }, matchOptions: { ignoreVary: true } },
           },
@@ -80,7 +81,7 @@ export default defineConfig({
     target: 'es2022',
     chunkSizeWarningLimit: 1500,
     rolldownOptions: {
-      // A level's data goes in its own folder (assets/n4/vocab-3-….js): the offline copy is made level by level.
+      // A level's data goes in its own folder (assets/n4/reading-….js): the offline copy is made level by level.
       output: { chunkFileNames: (c) => `assets/${dataChunkName(c.facadeModuleId) ?? '[name]'}-[hash].js` },
     },
   },

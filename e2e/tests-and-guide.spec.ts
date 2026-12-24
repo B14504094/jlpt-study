@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 
 /** The first page of the tests, the placement test and the exam guide. */
 async function open(page: Page, url: string, lang: 'en' | 'zh-Hant') {

@@ -1,10 +1,12 @@
-import { useCallback, useState, type ReactNode } from 'react'
+import { useCallback, useState, useSyncExternalStore, type ReactNode } from 'react'
 import { Link } from 'react-router'
-import type { AllData } from '../data/index.ts'
+import type { ItemData } from '../data/items.ts'
+import type { Loadable } from '../data/index.ts'
 import type { Level } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { kanjiQuestionForId } from '../lib/kanjiDrill.ts'
-import { reloadPage } from '../lib/pwa.ts'
+import { retrying } from '../lib/loadFile.ts'
+import { reloadPage, updateWaiting } from '../lib/pwa.ts'
 import type { ItemLookup } from '../lib/questions.ts'
 import { isNumberId, numberQuestion } from '../lib/practiceGen.ts'
 import type { NumberKind } from '../lib/types.ts'
@@ -14,20 +16,14 @@ import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
 import { Button, EmptyState, Spinner, btn } from '../components/ui.tsx'
 
-type Loadable<T> = { status: 'loading' } | { status: 'ready'; data: T } | { status: 'error' }
-
-/** A page or its data did not load. */
-export function LoadFailed() {
+/**
+ * A page or its data did not load, after several tries (lib/loadFile.ts). The button asks for it again; when that is no
+ * use, because this version's files are not on the server any more, it gets the new version.
+ */
+export function LoadFailed({ retry, gone }: { retry: () => void; gone: boolean }) {
   const t = useT()
   return (
-    <EmptyState
-      data-testid="load-failed"
-      action={
-        <Button onClick={reloadPage}>
-          {t('common.retry')}
-        </Button>
-      }
-    >
+    <EmptyState data-testid="load-failed" action={<Button onClick={gone || updateWaiting() ? reloadPage : retry}>{t('common.retry')}</Button>}>
       <p className="text-ink">{t('common.error')}</p>
     </EmptyState>
   )
@@ -36,7 +32,7 @@ export function LoadFailed() {
 /** Spinner while lazy data loads, an error card if it fails, otherwise the page. */
 export function Loaded<T>({ state, children }: { state: Loadable<T>; children: (data: T) => ReactNode }) {
   if (state.status === 'loading') return <Spinner />
-  if (state.status === 'error') return <LoadFailed />
+  if (state.status === 'error') return <LoadFailed retry={state.retry} gone={state.gone} />
   return <>{children(state.data)}</>
 }
 
@@ -55,11 +51,16 @@ export function useStart(make: () => Promise<void>): { start: () => void; busy: 
       () => setState('failed'),
     )
   }
+  const again = useSyncExternalStore(retrying.subscribe, retrying.now)
   return {
     start,
     busy: state === 'busy',
     error:
-      state === 'failed' ? (
+      state === 'busy' && again ? (
+        <p role="status" className="mt-3 text-sm text-soft">
+          {t('common.retrying')}
+        </p>
+      ) : state === 'failed' ? (
         <p role="alert" className="mt-3 text-sm text-ink" data-testid="start-failed">
           {t('common.error')}
         </p>
@@ -98,15 +99,15 @@ export function learnedCount(cards: Record<string, SrsCard>, ids: readonly strin
 
 /** Has the learner studied a lesson (`vocab:3`): every word or grammar point of it. */
 export const studiedIn =
-  (all: AllData, cards: Readonly<Record<string, unknown>>) =>
+  (all: ItemData, cards: Readonly<Record<string, unknown>>) =>
   (level: Level, step: string): boolean => {
     const [kind, lesson] = step.split(':')
-    const data = all.byLevel.get(level)
-    const items = ((kind === 'vocab' ? data?.vocab : data?.grammar) ?? []).filter((x) => x.lesson === Number(lesson))
+    const data = all.outlines.get(level)
+    const items: readonly { id: string; lesson: number }[] = ((kind === 'vocab' ? data?.vocab : data?.grammar) ?? []).filter((x) => x.lesson === Number(lesson))
     return items.length > 0 && items.every((x) => x.id in cards)
   }
 
-export function lookupOf(all: AllData): ItemLookup {
+export function lookupOf(all: ItemData): ItemLookup {
   return {
     vocab: all.vocab,
     grammar: all.grammar,

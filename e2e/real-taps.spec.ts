@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 import zh from '../src/i18n/zh-Hant.json' with { type: 'json' }
 import { answerByTouch, tap, type } from './taps.ts'
 

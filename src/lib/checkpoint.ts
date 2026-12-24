@@ -466,6 +466,23 @@ export function scoreCheckpoint(
 
 export const PLACEMENT_PER_LEVEL = 10
 
+/** Files of words, and of grammar points, that a placement test takes from each level. */
+const PLACEMENT_FILES = 2
+
+/**
+ * The parts of a level that a placement test asks about, for its 10 questions: `PLACEMENT_FILES` of its files (`ranges`:
+ * the first and last lesson of each), one from each half of the level, so that easy and hard lessons are both there. A
+ * test on all five levels then loads a tenth of them.
+ */
+export function placementLessons(ranges: readonly (readonly [first: number, last: number])[], rng: Rng): number[] {
+  const n = Math.min(PLACEMENT_FILES, ranges.length)
+  return Array.from({ length: n }, (_, i) => {
+    const part = ranges.slice(Math.floor((i * ranges.length) / n), Math.floor(((i + 1) * ranges.length) / n))
+    const [first, last] = part[Math.floor(rng() * part.length)]
+    return Array.from({ length: last - first + 1 }, (_, k) => first + k)
+  }).flat()
+}
+
 /** Words of each level a placement test is made from: enough of both kinds that every seed gives a full test. */
 const PLACEMENT_POOL = 16
 

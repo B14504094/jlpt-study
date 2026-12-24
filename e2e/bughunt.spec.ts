@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 import en from '../src/i18n/en.json' with { type: 'json' }
 
 // Regressions from the December 2026 bug hunt (BUGS.md). Each failed before its fix.

@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test'
+import { expect, test } from './test.ts'
 
 test('Settings: export, import and reset are alike, each as wide as its words; only a main action is wider', async ({ page }) => {
   await page.setViewportSize({ width: 1280, height: 800 })

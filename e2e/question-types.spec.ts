@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 import { unfold } from './builder.ts'
 
 // The mixed question types, one test each: dictation, sentence building, error spotting, typed cloze, odd one out,

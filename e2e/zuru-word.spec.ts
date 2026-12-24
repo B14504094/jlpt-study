@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test'
+import { expect, test } from './test.ts'
 
 // Second review, part 2 (LIVE2-003): 生ずる is a 〜ずる verb of the する class, not an ichidan (Group 2) verb,
 // and the note about 〜ずる verbs is printed once on its page, not above and again below the table.

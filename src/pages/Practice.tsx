@@ -1,16 +1,13 @@
 import { useMemo, useRef, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router'
-import { loadFoldedKanji, loadKanjiParts, loadKanjiStrokes, loadLevel, loadVocabItems, parseLevelParam, useLoad, type LevelData } from '../data/index.ts'
-import { loadDrills, loadOptions } from '../data/options.ts'
-import type { Drill, StrokeFile, VocabItem } from '../data/schema.ts'
+import { loadKanji, parseLevelParam, useLoad } from '../data/index.ts'
+import { loadPractice, type PracticeContent, type PracticeStep } from '../data/practiceContent.ts'
 import { useT } from '../i18n/index.ts'
-import { buildKanjiPractice, type KanjiParts } from '../lib/kanjiPractice.ts'
-import type { FoldedKanji } from '../lib/foldedKanji.ts'
-import { lessonOptionItems } from '../lib/optionScope.ts'
+import { buildKanjiPractice } from '../lib/kanjiPractice.ts'
 import { lessonCtx } from '../lib/practiceGen.ts'
 import { buildGrammarPractice, buildVocabPractice } from '../lib/practiceSession.ts'
 import { typePrefs } from '../lib/practiceTypes.ts'
-import { kanjiLessons, stepKanji } from '../lib/readerPath.ts'
+import { stepKanji } from '../lib/readerPath.ts'
 import { useSettings } from '../store/settings.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { useJapaneseVoice } from '../lib/speech.ts'
@@ -26,7 +23,8 @@ import { useVocabLessonLabel } from './vocabLabel.ts'
 /** Fewer questions than the shortest usual session. */
 const MIN_SESSION = 10
 
-type Kind = 'vocab' | 'grammar' | 'kanji'
+type Kind = PracticeStep['kind']
+const isKind = (kind: string | undefined): kind is Kind => kind === 'vocab' || kind === 'grammar' || kind === 'kanji'
 
 export function PracticePage() {
   const params = useParams()
@@ -37,63 +35,16 @@ export function PracticePage() {
   const toParam = useSearchParams()[0].get('to')
   const to = kind === 'kanji' ? kanjiStepEnd(lesson, toParam) : undefined
   const reader = useSettings((s) => s.reader)
-  const lessons = kanjiLessons({ lesson, to })
-  const state = useLoad(level ? `practice-${level}-${kind}-${lesson}-${to ?? ''}-${reader}` : undefined, async () => {
-    const data = await loadLevel(level!)
-    // The words under a kanji may be from an easier level: resolve them by id across levels.
-    const words = new Map<string, VocabItem>(data.vocabById)
-    let strokes: StrokeFile | undefined
-    let parts: KanjiParts | undefined
-    if (kind === 'kanji') {
-      const missing = [...new Set(data.kanji.flatMap((k) => k.compounds))].filter((id) => !words.has(id))
-      for (const v of await loadVocabItems(missing)) words.set(v.id, v)
-      // Tracing and building the kanji: without the files (offline before they were saved) those kinds stay out.
-      const [files, p] = await Promise.all([
-        Promise.all(lessons.map((l) => loadKanjiStrokes(level!, l))).catch(() => undefined),
-        loadKanjiParts().catch(() => undefined),
-      ])
-      strokes = files && Object.assign({}, ...files)
-      parts = p
-    }
-    if (kind === 'vocab' || kind === 'grammar' || kind === 'kanji') await loadOptions(lessons.flatMap((l) => lessonOptionItems(data, kind, l, words)))
-    const folded = kind === 'vocab' && reader === 'chinese' ? await loadFoldedKanji(level!, lesson) : []
-    const drills = kind === 'vocab' || kind === 'grammar' ? await loadDrills(level!, `${kind}:${lesson}`) : []
-    return { data, words, strokes, parts, folded, drills }
-  })
-  if (!level || (kind !== 'vocab' && kind !== 'grammar' && kind !== 'kanji') || !Number.isInteger(lesson) || lesson < 1) return <NotFound />
+  const state = useLoad(level && isKind(kind) ? `practice-${level}-${kind}-${lesson}-${to ?? ''}-${reader}` : undefined, () => loadPractice(level!, { kind: kind as Kind, lesson, to }, reader))
+  if (!level || !isKind(kind) || !Number.isInteger(lesson) || lesson < 1) return <NotFound />
   return (
     <Loaded state={state}>
-      {({ data, words, strokes, parts, folded, drills }) => (
-        <PracticeRun key={`${level}-${kind}-${lesson}-${to ?? ''}`} data={data} words={words} strokes={strokes} parts={parts} folded={folded} drills={drills} kind={kind} lesson={lesson} to={to} />
-      )}
+      {(content) => <PracticeRun key={`${level}-${kind}-${lesson}-${to ?? ''}`} {...content} kind={kind} lesson={lesson} to={to} />}
     </Loaded>
   )
 }
 
-function PracticeRun({
-  data,
-  words,
-  strokes,
-  parts,
-  folded,
-  drills,
-  kind,
-  lesson,
-  to,
-}: {
-  data: LevelData
-  words: ReadonlyMap<string, VocabItem>
-  strokes?: StrokeFile
-  parts?: KanjiParts
-  /** The kanji a reader of Chinese meets in this vocabulary lesson. */
-  folded: readonly FoldedKanji[]
-  /** The written questions of the lesson. */
-  drills: readonly Drill[]
-  kind: Kind
-  lesson: number
-  /** The last lesson of a kanji step of readers of Chinese. */
-  to?: number
-}) {
+function PracticeRun({ data, words, strokes, parts, folded, drills, kind, lesson, to }: PracticeContent & PracticeStep) {
   const t = useT()
   const vocabLabel = useVocabLessonLabel()
   const level = data.level
@@ -163,9 +114,15 @@ function PracticeRun({
         onRestart={() => setSeed(randomSeed())}
         renderMissed={(id) => {
           const k = data.kanjiById.get(id)
-          return k ? <KanjiRow kanji={k} /> : null
+          return k ? <KanjiRow kanji={k} /> : folded.some((f) => f.id === id) ? <MissedKanji id={id} /> : null
         }}
       />
     </div>
   )
+}
+
+/** A kanji a reader of Chinese met in a vocabulary lesson and missed: its card is loaded only now. */
+function MissedKanji({ id }: { id: string }) {
+  const state = useLoad(id, () => loadKanji(id))
+  return state.status === 'ready' && state.data ? <KanjiRow kanji={state.data} /> : null
 }

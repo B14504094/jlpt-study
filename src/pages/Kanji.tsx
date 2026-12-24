@@ -1,7 +1,7 @@
 import { useMemo } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router'
-import { levelInfo, levelOfId, loadKanji, loadKanjiLesson, loadKanjiStrokes, loadOutline, loadVocabItems, parseLevelParam, useLoad, type LevelOutline } from '../data/index.ts'
-import type { FalseFriend, Kanji, Level, StrokeFile, VocabItem } from '../data/schema.ts'
+import { levelInfo, levelOfId, loadKanji, loadKanjiLesson, loadKanjiStrokes, loadOutline, loadWordsUnder, parseLevelParam, useLoad, type LevelOutline } from '../data/index.ts'
+import type { FalseFriend, Kanji, KanjiWord, Level, StrokeFile } from '../data/schema.ts'
 import { labelled, useLang, useT } from '../i18n/index.ts'
 import { stripFurigana, wordFurigana } from '../lib/furigana.ts'
 import { meaningText } from '../lib/meaning.ts'
@@ -112,7 +112,7 @@ function FormDifference({ kanji }: { kanji: Kanji }) {
 }
 
 /** One kanji of a lesson. A reader of Chinese who knows it gets its readings and a few words, nothing more. */
-function KanjiEntry({ kanji, reader, words }: { kanji: Kanji; reader: Reader; words: readonly VocabItem[] }) {
+function KanjiEntry({ kanji, reader, words }: { kanji: Kanji; reader: Reader; words: readonly KanjiWord[] }) {
   const t = useT()
   const known = meaningKnown(kanji, reader)
   const formShown = reader === 'chinese' && kanji.tags.includes('formDiffers')
@@ -176,9 +176,7 @@ export function KanjiLessonPage() {
     const all = (await Promise.all(kanjiLessons({ lesson, to }).map((l) => loadKanjiLesson(level!, l)))).flat()
     // A step of readers of Chinese has only the kanji that differ from Chinese.
     const items = stepKanji({ lesson, to, read: to !== undefined && reader === 'chinese' ? true : undefined }, all)
-    const ids = reader === 'chinese' ? items.flatMap((k) => (meaningKnown(k, reader) ? k.compounds.slice(0, KEY_WORDS) : k.compounds)) : []
-    const words = ids.length ? await loadVocabItems(ids) : []
-    return { items, words: new Map(words.map((v) => [v.id, v])) }
+    return { items, words: reader === 'chinese' ? await loadWordsUnder(items) : new Map<string, KanjiWord>() }
   })
   if (!level || !Number.isInteger(lesson) || lesson < 1) return <NotFound />
   return <Loaded state={state}>{(data) => <KanjiLesson level={level} {...data} lesson={lesson} to={to} reader={reader} />}</Loaded>
@@ -197,7 +195,7 @@ function KanjiLesson({
 }: {
   level: Level
   items: Kanji[]
-  words: ReadonlyMap<string, VocabItem>
+  words: ReadonlyMap<string, KanjiWord>
   lesson: number
   to?: number
   reader: Reader
@@ -263,8 +261,8 @@ export function KanjiPage() {
   const state = useLoad(valid ? id : undefined, async () => {
     const [outline, k] = await Promise.all([loadOutline(level!), loadKanji(id)])
     if (!k) return { outline, k }
-    const [strokes, compounds] = await Promise.all([loadKanjiStrokes(level!, k.lesson), loadVocabItems(k.compounds)])
-    return { outline, k, strokes, compounds }
+    const [strokes, words] = await Promise.all([loadKanjiStrokes(level!, k.lesson), loadWordsUnder([k])])
+    return { outline, k, strokes, compounds: k.compounds.flatMap((id) => words.get(id) ?? []) }
   })
   if (!level) return <NotFound />
   return (
@@ -276,7 +274,7 @@ export function KanjiPage() {
   )
 }
 
-function KanjiDetail({ outline, k, strokes, compounds }: { outline: LevelOutline; k: Kanji; strokes: StrokeFile; compounds: VocabItem[] }) {
+function KanjiDetail({ outline, k, strokes, compounds }: { outline: LevelOutline; k: Kanji; strokes: StrokeFile; compounds: KanjiWord[] }) {
   const t = useT()
   const lang = useLang()
   const showRomaji = useSettings((s) => s.romaji)

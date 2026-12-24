@@ -1,8 +1,10 @@
-import type { ComponentType } from 'react'
+import { useRef, type ComponentType } from 'react'
 import { createHashRouter, createRoutesFromElements, Route, RouterProvider } from 'react-router'
 import { Layout } from './components/Layout.tsx'
 import { CheckpointPage } from './pages/Checkpoint.tsx'
-import { LoadFailed, NotFound } from './pages/common.tsx'
+import { useLoad } from './data/index.ts'
+import { importFile } from './lib/loadFile.ts'
+import { Loaded, NotFound } from './pages/common.tsx'
 import { GrammarLessonPage, GrammarPointPage } from './pages/Grammar.tsx'
 import { KanjiLessonPage, KanjiPage } from './pages/Kanji.tsx'
 import { LearnPage } from './pages/Learn.tsx'
@@ -24,13 +26,25 @@ import { WordPage } from './pages/Word.tsx'
  * A page whose code loads when it is opened, so that the first page a learner sees does not wait for it. When the file
  * does not load (no connection on the very first visit, or an old tab after an update) the page offers to try again.
  */
-const page =
-  <K extends string>(load: () => Promise<Record<K, ComponentType>>, name: K) =>
-  () =>
+const page = <K extends string>(load: () => Promise<Record<K, ComponentType>>, name: K) => {
+  return () =>
     load().then(
       (m) => ({ Component: m[name] }),
-      () => ({ Component: LoadFailed }),
+      (failed: unknown) => ({ Component: () => <PageLater code={(first) => importFile(load, first ? { failed } : {}).then((m) => m[name])} /> }),
     )
+}
+
+/** In the place of a page whose code did not load at once: the wait while it is asked for again, then the page or the message. */
+function PageLater({ code }: { code: (first: boolean) => Promise<ComponentType> }) {
+  const first = useRef(true)
+  // (In an object: a component is a function, which the state would call.)
+  const state = useLoad('page', () => {
+    const p = code(first.current).then((Page) => ({ Page }))
+    first.current = false
+    return p
+  })
+  return <Loaded state={state}>{({ Page }) => <Page />}</Loaded>
+}
 
 // A hash router: the site is served as static files from a sub-path, so routes live after the #.
 // It is a data router so that tests and practice sessions can ask before the learner leaves them

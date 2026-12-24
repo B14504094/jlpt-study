@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test'
+import { expect, test } from './test.ts'
 import n5 from '../src/data/path/n5.json' with { type: 'json' }
 import n4 from '../src/data/path/n4.json' with { type: 'json' }
 import n3 from '../src/data/path/n3.json' with { type: 'json' }

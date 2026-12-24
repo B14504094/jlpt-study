@@ -652,6 +652,11 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
                   {howMany}
                 </span>
               )}
+              {content.status === 'error' && (
+                <button type="button" className="quiet" onClick={content.retry} data-testid="quiz-retry">
+                  {t('common.retry')}
+                </button>
+              )}
             </>
           ) : (
             t('quiz.pickSources')

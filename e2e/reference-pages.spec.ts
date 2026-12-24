@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test'
+import { expect, test } from './test.ts'
 
 /** The pages to look things up in: topics, conjugation. */
 const settings = (lang: 'en' | 'zh-Hant') => [

@@ -1,8 +1,8 @@
 import { useMemo } from 'react'
 import { Link } from 'react-router'
-import { goneIds, useIndexed, type AllData } from '../data/index.ts'
+import { goneIds } from '../data/index.ts'
+import { useItems, type ItemData } from '../data/items.ts'
 import { loadDrillsOf, loadOptions } from '../data/options.ts'
-import { scopeOfIds } from '../lib/dataScope.ts'
 import { useT } from '../i18n/index.ts'
 import { drillAllowed, drillQuestion } from '../lib/drills.ts'
 import { reviewOptionItems } from '../lib/optionScope.ts'
@@ -25,8 +25,8 @@ const REVIEW_SIZE = 20
 
 export function ReviewPage() {
   const t = useT()
-  // The levels and topics of the cards studied so far: only those can be due.
-  const state = useIndexed(() => scopeOfIds(Object.keys(useProgress.getState().cards)))
+  // The cards that are due, not all that were studied.
+  const state = useItems(() => dueIds(useProgress.getState().cards, dayNumber(), goneIds(useSettings.getState().reader)), true)
   return (
     <div>
       <PageHeader title={t('review.title')} />
@@ -35,7 +35,7 @@ export function ReviewPage() {
   )
 }
 
-function ReviewBody({ all }: { all: AllData }) {
+function ReviewBody({ all }: { all: ItemData }) {
   const t = useT()
   const cards = useProgress((s) => s.cards)
   const gone = goneIds(useSettings((s) => s.reader))

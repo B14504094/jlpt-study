@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 
 // The screens of real phones: an iPhone in Safari with its bars (390×664) and a small Android phone (360×640). Answering
 // leaves the question where it is, and the result, the comparison and the translation are in sight without scrolling.

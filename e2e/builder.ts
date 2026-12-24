@@ -1,4 +1,4 @@
-import { expect, type Page } from '@playwright/test'
+import { expect, type Page } from './test.ts'
 
 // The quiz builder (#/quiz) keeps its lists folded: the lessons of each kind, the question types, the order, and saving
 // or sharing. A quiz is chosen from the start, so a test that wants its own lessons clears those first.

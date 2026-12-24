@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 import { toRomaji } from 'wanakana'
 import { answerHandsOn } from './handsOn.ts'
 import vocab from '../src/data/vocab/n5.json' with { type: 'json' }

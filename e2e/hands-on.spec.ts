@@ -1,4 +1,4 @@
-import { expect, test, type Browser, type Page } from '@playwright/test'
+import { expect, test, type Browser, type Page } from './test.ts'
 import { unfold } from './builder.ts'
 import { trace, traceAll } from './handsOn.ts'
 

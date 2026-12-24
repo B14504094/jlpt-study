@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 import en from '../src/i18n/en.json' with { type: 'json' }
 import { clearSources, pick } from './builder.ts'
 
@@ -16,7 +16,7 @@ function scriptSizes(page: Page) {
   const bodies: Promise<{ url: string; bytes: number }>[] = []
   page.on('response', (r) => {
     const url = r.url()
-    if (/\.(js|woff2?)(\?|$)/.test(url)) bodies.push(r.body().then((b) => ({ url, bytes: b.length }), () => ({ url, bytes: 0 })))
+    if (/\.(js|woff2?)(\?|$)|\/assets\/.*\.json$/.test(url)) bodies.push(r.body().then((b) => ({ url, bytes: b.length }), () => ({ url, bytes: 0 })))
   })
   return async () => {
     const sizes = await Promise.all(bodies)
@@ -145,7 +145,7 @@ test('Search loads a compact index, not every lesson, and answers within a secon
   // From here on: what opening Search and searching costs (the app shell is already loaded).
   const bodies: Promise<{ url: string; gz: number }>[] = []
   page.on('response', (r) => {
-    if (/\.js(\?|$)/.test(r.url())) bodies.push(r.body().then((b) => ({ url: r.url(), gz: gzipSync(b).length }), () => ({ url: r.url(), gz: 0 })))
+    if (/\.js(\?|$)|\/assets\/.*\.json$/.test(r.url())) bodies.push(r.body().then((b) => ({ url: r.url(), gz: gzipSync(b).length }), () => ({ url: r.url(), gz: 0 })))
   })
   await page.goto('./#/search')
   await expect(page.getByTestId('search-input')).toBeVisible()
@@ -176,7 +176,7 @@ test('the lists load the index of their levels, not the lessons', async ({ page 
   await page.waitForLoadState('networkidle')
   const bodies: Promise<{ url: string; gz: number }>[] = []
   page.on('response', (r) => {
-    if (/\.js(\?|$)/.test(r.url())) bodies.push(r.body().then((b) => ({ url: r.url(), gz: gzipSync(b).length }), () => ({ url: r.url(), gz: 0 })))
+    if (/\.js(\?|$)|\/assets\/.*\.json$/.test(r.url())) bodies.push(r.body().then((b) => ({ url: r.url(), gz: gzipSync(b).length }), () => ({ url: r.url(), gz: 0 })))
   })
   const open = async (route: string, entries: number) => {
     await page.goto(`./#/list/${route}`)
@@ -184,7 +184,7 @@ test('the lists load the index of their levels, not the lessons', async ({ page 
     await expect(page.locator(`[data-testid="list-table"][data-kind="${route.split('?')[0]}"]`)).toBeVisible()
     await expect.poll(async () => Math.max(...(await page.getByTestId('list-count').innerText()).match(/\d+/g)!.map(Number))).toBeGreaterThan(entries)
     const files = await Promise.all(bodies)
-    const data = files.map((f) => /\/assets\/(n[1-5]\/[\w-]+?)-[\w-]{8}\.js/.exec(f.url)?.[1]).filter((f) => f !== undefined)
+    const data = files.map((f) => /\/assets\/(n[1-5]\/[\w-]+?)-[\w-]{8}\.js(?:on)?$/.exec(f.url)?.[1]).filter((f) => f !== undefined)
     return { files, data, gz: files.reduce((n, f) => n + f.gz, 0), list: files.map((f) => `${f.url.replace(/.*\/assets\//, '')} ${f.gz}`).join('\n') }
   }
   // One level: its index (55 kB gzipped at N5) and the page's own code.

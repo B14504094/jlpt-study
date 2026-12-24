@@ -1,6 +1,7 @@
-import { useEffect, useRef, useState, type ComponentProps, type CSSProperties, type ReactNode } from 'react'
+import { useEffect, useRef, useState, useSyncExternalStore, type ComponentProps, type CSSProperties, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { useT } from '../i18n/index.ts'
+import { retrying } from '../lib/loadFile.ts'
 import { speak, useJapaneseVoice } from '../lib/speech.ts'
 import { useDialogFocus } from './dialog.ts'
 import { CheckIcon, ChevronLeft, ChevronRight, CrossIcon, DotsIcon, SpeakerIcon } from './icons.tsx'
@@ -114,10 +115,12 @@ export function PageHeader({
 
 export function Spinner() {
   const t = useT()
+  // A file did not come and is asked for again (lib/loadFile.ts): the wait has a reason.
+  const again = useSyncExternalStore(retrying.subscribe, retrying.now)
   return (
     <div className="flex items-center justify-center gap-3 py-16 text-soft" role="status">
-      <span className="h-5 w-5 animate-spin rounded-full border-2 border-line border-t-act" />
-      {t('common.loading')}
+      <span className="h-5 w-5 shrink-0 animate-spin rounded-full border-2 border-line border-t-act" />
+      {t(again ? 'common.retrying' : 'common.loading')}
     </div>
   )
 }

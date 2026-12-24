@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 
 // Typed answers, as they are really typed: a tap on the square, then one key at a time (never fill(), which sets the
 // whole text at once and focuses the field by itself). The field is see-through; what the learner sees are the squares,

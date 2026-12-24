@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 
 // Safari on iPhone may clear a site's storage after 7 days without a visit. The app asks for persistent
 // storage once there is progress, and when the browser says no, the home page suggests adding the site

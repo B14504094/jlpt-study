@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 import { fromMenu } from './path.ts'
 
 // A skipped path step counts as complete (tick, progress, Continue moves on) with a "Skipped" label,

@@ -91,9 +91,12 @@ export function useUpdateAvailable(): boolean {
   return useSyncExternalStore(subscribe, () => available, () => false)
 }
 
-/** Try again after a page did not load. A waiting update is applied: the files this version needs may be gone from the server. */
+/** A new version is downloaded and waits: the files this version needs may be gone from the server. */
+export const updateWaiting = (): boolean => !!registration?.waiting
+
+/** Get a page that did not load by starting anew, with the new version when there is one. */
 export function reloadPage(): void {
-  if (registration?.waiting) applyUpdate()
+  if (updateWaiting()) applyUpdate()
   else window.location.reload()
 }
 

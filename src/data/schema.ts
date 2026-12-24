@@ -603,7 +603,12 @@ export const KanjiSchema = z.strictObject({
   /** Words of this level that contain the kanji. */
   compounds: z.array(vocabId),
 })
-export type Kanji = z.infer<typeof KanjiSchema> & { checked?: CheckedKanji }
+/** `words`: the words under it, as the kanji pages show them, put on by the build (scripts/vite-lesson-data.ts). */
+export type Kanji = z.infer<typeof KanjiSchema> & { checked?: CheckedKanji; words?: readonly KanjiWord[] }
+/** A word under a kanji: how it is written, read and what it means, and the lesson that has the rest. */
+export type KanjiWord = Pick<VocabItem, 'id' | 'level' | 'lesson' | 'word' | 'reading' | 'alt' | 'meanings' | 'zh'>
+/** What a question on the kanji uses of the word beside that: its sentence, and the judged readings and spellings. */
+export type KanjiWordRest = Pick<VocabItem, 'example' | 'checked'>
 
 /** A word written with the same characters as a Chinese word but meaning something else. */
 export const FalseFriendSchema = z.strictObject({

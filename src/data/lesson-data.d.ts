@@ -1,26 +1,18 @@
-// Types of the per-lesson data modules served by scripts/vite-lesson-data.ts.
+// Types of the data modules served by scripts/vite-lesson-data.ts.
 declare module 'virtual:lesson-data' {
   import type { LevelOutline } from './index.ts'
-  import type { CheckedGrammar, CheckedKanji, CheckedVocab } from '../lib/checked.ts'
   import type { FoldedLevel } from '../lib/foldedKanji.ts'
-  import type { Drill, GrammarPoint, Kanji, StrokeFile, VocabItem } from './schema.ts'
+  import type { VocabItem } from './schema.ts'
 
   type Code = 'n5' | 'n4' | 'n3' | 'n2' | 'n1'
-  /** level → lesson number → loader */
-  type PerLesson<T> = Record<Code, Record<number, () => Promise<T>>>
+  type PackKind = 'vocab' | 'grammar' | 'kanji' | 'strokes' | 'vocab-options' | 'grammar-options' | 'kanji-options'
+  /** A file of several lessons: the first and last of them, and the hash in its name (in development and tests, a loader). */
+  export type Pack = readonly [first: number, last: number, file: string | (() => Promise<unknown>)]
+
+  /** The packs of each kind and level, in lesson order (src/data/packs.ts loads them). */
+  export const packs: Record<PackKind, Record<Code, readonly Pack[]>>
 
   export const lessonData: {
-    vocab: PerLesson<VocabItem[]>
-    grammar: PerLesson<GrammarPoint[]>
-    kanji: PerLesson<Kanji[]>
-    /** Stroke paths of the kanji of one lesson. */
-    strokes: PerLesson<StrokeFile>
-    /** The judged options of one lesson's items, by item id, and its written questions (src/data/options.ts). */
-    options: {
-      vocab: PerLesson<Record<string, CheckedVocab> & { drills?: Drill[] }>
-      grammar: PerLesson<Record<string, CheckedGrammar> & { drills?: Drill[] }>
-      kanji: PerLesson<Record<string, CheckedKanji>>
-    }
     /** The lessons (`vocab:3`) with written questions about an item, by item id. */
     drillSteps: Record<Code, () => Promise<Record<string, string[]>>>
     outline: Record<Code, () => Promise<Omit<LevelOutline, 'level' | 'path'>>>

@@ -1,5 +1,5 @@
 import AxeBuilder from '@axe-core/playwright'
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 import { PRACTICE_TYPES } from '../src/lib/practiceTypes.ts'
 
 // The practice screen on manuscript paper: one question on a still page. Nothing moves when it is answered, the squares

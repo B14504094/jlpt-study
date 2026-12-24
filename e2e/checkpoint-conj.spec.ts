@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 
 // The conjugation section is not a JLPT question type: only the N5→N4 and N4→N3 checkpoints have it, labelled as
 // such, scored apart from the JLPT sections; passing needs 70% in both. N3, N2 and N1 checkpoints have none.

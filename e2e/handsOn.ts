@@ -1,4 +1,4 @@
-import { expect, type Page } from '@playwright/test'
+import { expect, type Page } from './test.ts'
 
 // Answering the hands-on kinds (tracing, building a kanji, memory pairs) in e2e tests.
 

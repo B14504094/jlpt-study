@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 import { openStages } from './path.ts'
 import { answerHandsOn } from './handsOn.ts'
 

@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 import { pick, unfold } from './builder.ts'
 
 // Questions worth asking a reader of Chinese (src/lib/readerRules.ts), the small pool of verbs, and quizzes from

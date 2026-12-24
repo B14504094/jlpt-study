@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test'
+import { expect, test } from './test.ts'
 
 // The top bar at 768 px in English, with reviews due: "JLPT Study", the count beside "Review" and 中文 each broke onto two lines.
 const DAY = Math.floor(Date.now() / 86_400_000)

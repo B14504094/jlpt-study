@@ -5,6 +5,8 @@
  * (src/data/options.ts). A generator skips a question whose options are missing, so each page loads the options of
  * everything listed here first. tests/option-scope.test.ts builds the questions with these options only and with all
  * of them, and expects the same questions.
+ *
+ * The words under a kanji are not listed: the kanji's own options have what is asked about them (`loadKanjiWords`).
  */
 import type { GrammarPoint, Kanji, PathFile, VocabItem } from '../data/schema.ts'
 import { parseSource, type QuizConfig, type QuizContent } from './customQuiz.ts'
@@ -16,11 +18,6 @@ export type OptionItem = VocabItem | GrammarPoint | Kanji
 
 export const optionKind = (id: string): 'vocab' | 'grammar' | 'kanji' => (id[3] === 'v' ? 'vocab' : id[3] === 'g' ? 'grammar' : 'kanji')
 
-/** Kanji, and the words written with them: a kanji is asked about in a word, with that word's options. */
-export function withWordsOf(kanji: readonly Kanji[], words: ReadonlyMap<string, VocabItem>): OptionItem[] {
-  return [...kanji, ...kanji.flatMap((k) => k.compounds.flatMap((id) => words.get(id) ?? []))]
-}
-
 interface LevelItems {
   vocab: readonly VocabItem[]
   grammar: readonly GrammarPoint[]
@@ -28,8 +25,7 @@ interface LevelItems {
 }
 
 /** A lesson's practice. */
-export function lessonOptionItems(data: LevelItems, kind: 'vocab' | 'grammar' | 'kanji', lesson: number, words: ReadonlyMap<string, VocabItem>): OptionItem[] {
-  if (kind === 'kanji') return withWordsOf(data.kanji.filter((k) => k.lesson === lesson), words)
+export function lessonOptionItems(data: LevelItems, kind: 'vocab' | 'grammar' | 'kanji', lesson: number): OptionItem[] {
   return (data[kind] as readonly OptionItem[]).filter((x) => x.lesson === lesson)
 }
 
@@ -51,7 +47,7 @@ export function mistakeOptionItems(ids: readonly string[], all: Indexed): Option
 
 /** Due cards: words come back as flashcards and grammar as its written exercises, so only kanji need options. */
 export function reviewOptionItems(ids: readonly string[], all: Indexed): OptionItem[] {
-  return withWordsOf(ids.flatMap((id) => all.kanji.get(id) ?? []), all.vocab)
+  return ids.flatMap((id) => all.kanji.get(id) ?? [])
 }
 
 /** A custom quiz or a path review: the lessons of its sources, and the listed items. */
@@ -60,13 +56,12 @@ export function quizOptionItems(config: Pick<QuizConfig, 'sources' | 'lists'>, c
   for (const key of config.sources) {
     const s = parseSource(key)
     const data = s && content.levels.get(s.level)
-    if (data && (s.kind === 'vocab' || s.kind === 'grammar' || s.kind === 'kanji')) out.push(...lessonOptionItems(data, s.kind, Number(s.id), content.words))
+    if (data && (s.kind === 'vocab' || s.kind === 'grammar' || s.kind === 'kanji')) out.push(...lessonOptionItems(data, s.kind, Number(s.id)))
   }
   const ids = new Set(Object.values(config.lists ?? {}).flat())
   if (ids.size)
     for (const data of content.levels.values()) {
-      out.push(...data.vocab.filter((v) => ids.has(v.id)), ...data.grammar.filter((p) => ids.has(p.id)))
-      out.push(...withWordsOf(data.kanji.filter((k) => ids.has(k.id)), content.words))
+      out.push(...data.vocab.filter((v) => ids.has(v.id)), ...data.grammar.filter((p) => ids.has(p.id)), ...data.kanji.filter((k) => ids.has(k.id)))
     }
   return out
 }

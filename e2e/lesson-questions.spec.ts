@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs'
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 import type { Drill, DrillKind } from '../src/data/schema.ts'
 import en from '../src/i18n/en.json' with { type: 'json' }
 import zh from '../src/i18n/zh-Hant.json' with { type: 'json' }

@@ -259,7 +259,7 @@ function updatedDeck(old: QuizDeck, config: QuizConfig, content: QuizContent, se
     if (s.type === 'kanjiReading' || s.type === 'typedReading') if (!unit.key.includes('-k-')) return unit.reads?.()[0]
     if (!unit.key.includes('-k-') || (s.type !== 'kanjiReading' && s.type !== 'kanji')) return undefined
     const key = old.find(s.id, s.type)?.q.key
-    return key?.startsWith('kr:') ? content.words.get(key.slice(3))?.word : undefined
+    return key?.startsWith('kr:') ? (content.under ?? content.words).get(key.slice(3))?.word : undefined
   }
   // Asked in another way now: spellings with the Taiwan form, false friends with their Chinese meaning, odd ones in kana.
   const remade = (s: Slot, unit: Unit): boolean => {

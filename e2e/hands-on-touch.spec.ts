@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 
 // Handwriting on a touch screen (iPhone size: run with E2E_BROWSERS=all --project webkit-375; the default Android
 // project runs it too). Tracing must not scroll or zoom the page, a stroke must count from the very first touch,

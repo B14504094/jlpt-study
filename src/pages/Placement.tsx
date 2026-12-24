@@ -1,9 +1,10 @@
 import { useNavigate } from 'react-router'
-import { availableLevels, useAllData, type AllData } from '../data/index.ts'
+import { availableLevels, loadLevel } from '../data/index.ts'
 import { loadOptions } from '../data/options.ts'
+import { packRangesOf } from '../data/packs.ts'
 import { LEVELS, type Level } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
-import { PLACEMENT_PER_LEVEL, buildPlacement, placementPool, scorePlacement, type PlacementResult } from '../lib/checkpoint.ts'
+import { PLACEMENT_PER_LEVEL, buildPlacement, placementLessons, placementPool, scorePlacement, type PlacementResult } from '../lib/checkpoint.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { useResumable } from '../lib/resume.ts'
 import type { ChoiceQuestion } from '../lib/types.ts'
@@ -12,20 +13,19 @@ import { useSettings } from '../store/settings.ts'
 import { Test, type Answers } from '../components/Test.tsx'
 import { Button, EmptyState, PageHeader, ProgressBar } from '../components/ui.tsx'
 import { AnswerReview } from './Checkpoint.tsx'
-import { Loaded, useStart } from './common.tsx'
+import { useStart } from './common.tsx'
 
 export function PlacementPage() {
   const t = useT()
-  const state = useAllData()
   return (
     <div>
       <PageHeader title={t('placement.title')} back="/" />
-      <Loaded state={state}>{(all) => <PlacementBody all={all} />}</Loaded>
+      <PlacementBody />
     </div>
   )
 }
 
-function PlacementBody({ all }: { all: AllData }) {
+function PlacementBody() {
   const t = useT()
   const navigate = useNavigate()
   const unlock = useProgress((s) => s.unlock)
@@ -35,8 +35,9 @@ function PlacementBody({ all }: { all: AllData }) {
   const { start, busy, error } = useStart(async () => {
     const seed = randomSeed()
     const rng = mulberry32(seed)
-    // A few words of each level, so that only their lessons' options load and not those of every lesson.
-    const levels = placementPool(all.levels, rng)
+    // A few lessons of each level and a few words of those: not the lessons and options of all five levels.
+    const lessons = availableLevels.map((level) => ({ level, vocab: placementLessons(packRangesOf('vocab', level), rng), grammar: placementLessons(packRangesOf('grammar', level), rng) }))
+    const levels = placementPool(await Promise.all(lessons.map(({ level, ...x }) => loadLevel(level, x))), rng)
     await loadOptions(levels.flatMap((l) => l.vocab))
     setDone(null)
     setRun({ seed, questions: buildPlacement(levels, rng, undefined, useSettings.getState().reader) })

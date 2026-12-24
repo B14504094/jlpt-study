@@ -269,8 +269,12 @@ export function typesForMode(types: readonly QType[], _mode: QuizMode): QType[] 
 export interface QuizContent {
   levels: ReadonlyMap<Level, QuizLevel>
   topics: ReadonlyMap<TopicId, TopicFile>
-  /** Words of any level by id (kanji compounds can be from an easier level). */
+  /** The words of the lessons loaded, by id, and those that questions of these lessons are about. */
   words: ReadonlyMap<string, VocabItem>
+  /** Grammar points of other lessons that written questions of these lessons are about. */
+  points?: readonly GrammarPoint[]
+  /** The words under the kanji, by id: what a question on a kanji uses of them. Without it they are in `words`. */
+  under?: ReadonlyMap<string, VocabItem>
   /** The written questions of the lessons asked about, by source key (`vocab:N5:3`). */
   drills?: ReadonlyMap<string, readonly Drill[]>
   /** Kanji parts (building a kanji) and the strokes of the kanji asked about (tracing), when loaded. */
@@ -446,11 +450,12 @@ function numberUnits(level: Level, source: string): Unit[] {
 function kanjiWords(k: Kanji, data: QuizLevel, content: QuizContent): Map<string, VocabItem> {
   const pos = stepPosition(data, `kanji:${k.lesson}`)
   const taught = new Map<string, VocabItem>()
+  const words = content.under ?? content.words
   for (const id of k.compounds) {
-    const v = content.words.get(id)
+    const v = words.get(id)
     if (v && wordTaught(content, v, data.level, pos)) taught.set(id, v)
   }
-  const fill = k.checked?.fill && content.words.get(k.checked.fill.id)
+  const fill = k.checked?.fill && words.get(k.checked.fill.id)
   if (fill?.level === data.level && wordTaught(content, fill, data.level, pos)) taught.set(fill.id, fill)
   return taught
 }
@@ -1012,10 +1017,9 @@ export function freezePersonal(config: QuizConfig, lists: Record<Personal, reado
   return { ...config, lists: frozen }
 }
 
-/** Levels whose content a quiz needs: each source's level, every easier level for conjugation, and each item's level. */
 /**
- * The levels whose data a quiz uses whole: the levels of its sources and listed items. (A conjugation source also
- * needs the easier levels' verbs and adjectives: `levelsNeeded` has those too.)
+ * The levels of a quiz's sources and listed items: it uses lessons of those. (A conjugation source also needs the verbs
+ * and adjectives of the easier levels: `levelsNeeded` has those too.)
  */
 export function fullLevelsNeeded(config: Pick<QuizConfig, 'sources' | 'lists'>): Level[] {
   const need = new Set<Level>()
@@ -1030,6 +1034,7 @@ export function fullLevelsNeeded(config: Pick<QuizConfig, 'sources' | 'lists'>):
   return LEVELS.filter((l) => need.has(l))
 }
 
+/** The same, with every easier level for conjugation. */
 export function levelsNeeded(config: Pick<QuizConfig, 'sources' | 'lists'>): Level[] {
   const need = new Set<Level>()
   for (const key of config.sources) {
@@ -1043,13 +1048,6 @@ export function levelsNeeded(config: Pick<QuizConfig, 'sources' | 'lists'>): Lev
     if ((LEVELS as readonly string[]).includes(l)) need.add(l as Level)
   }
   return LEVELS.filter((l) => need.has(l))
-}
-
-/** What the loaded content depends on: equal keys load the same content. */
-export function quizContentKey(config: Pick<QuizConfig, 'sources' | 'lists'>): string {
-  // Kanji sources and listed kanji too: their strokes are loaded with the content.
-  const kanji = [...config.sources.filter((s) => s.startsWith('kanji:')), ...Object.values(config.lists ?? {}).flat().filter((id) => /^n[1-5]-k-/.test(id))].sort()
-  return `${fullLevelsNeeded(config).join(',')}/${levelsNeeded(config).join(',')}|${topicsNeeded(config).sort().join(',')}|${kanji.join(',')}`
 }
 
 /** Kanji lessons a quiz asks about (their strokes are loaded for tracing): kanji sources and listed kanji ids. */

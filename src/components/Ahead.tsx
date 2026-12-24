@@ -3,13 +3,14 @@ import { Link } from 'react-router'
 import type { AheadFile, Level } from '../data/schema.ts'
 import { useLang, useT } from '../i18n/index.ts'
 import { stripFurigana } from '../lib/furigana.ts'
+import { importFile } from '../lib/loadFile.ts'
 import { Name } from './Loc.tsx'
 
 // The notes are one small lazy chunk for all levels, loaded the first time a sentence asks for them.
 let loaded: AheadFile | null = null
 let loading: Promise<AheadFile> | null = null
 function loadAhead(): Promise<AheadFile> {
-  loading ??= import('../data/ahead.json').then((m) => (loaded = m.default as AheadFile))
+  loading ??= importFile(() => import('../data/ahead.json')).then((m) => (loaded = m.default as AheadFile))
   loading.catch(() => (loading = null))
   return loading
 }

@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs'
-import { expect, test } from '@playwright/test'
+import { expect, test } from './test.ts'
 
 // 回報此題: every question has a report button. The report keeps the question, its options, the chosen answer and the
 // note on this device, and Settings exports them all as one file.

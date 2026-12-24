@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { CHECKPOINT_MINUTES } from '../config.ts'
-import { levelInfo, parseLevelParam, useLevelData, type LevelData } from '../data/index.ts'
+import { levelInfo, loadLevel, parseLevelParam, useLoad, type LevelData } from '../data/index.ts'
 import { loadOptions } from '../data/options.ts'
 import { LEVELS, type Level } from '../data/schema.ts'
 import { useLang, useT } from '../i18n/index.ts'
@@ -32,7 +32,7 @@ import { StepNav } from './StepNav.tsx'
 
 export function CheckpointPage() {
   const level = parseLevelParam(useParams().level)
-  const state = useLevelData(level)
+  const state = useLoad(level, () => loadLevel(level!, { vocab: 'all', grammar: 'all', checkpoint: true }))
   if (!level) return <NotFound />
   return <Loaded state={state}>{(data) => <CheckpointBody key={level} data={data} />}</Loaded>
 }

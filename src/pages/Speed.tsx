@@ -1,8 +1,8 @@
 import { kanjiLessonTitle } from './Kanji.tsx'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router'
-import { loadLevel, parseLevelParam, useLoad, type LevelData } from '../data/index.ts'
-import { loadOptions } from '../data/options.ts'
+import { parseLevelParam, useLoad, type LevelData } from '../data/index.ts'
+import { loadOptions, loadSpeed } from '../data/options.ts'
 import type { Level } from '../data/schema.ts'
 import { translate, useT } from '../i18n/index.ts'
 import { speedItems } from '../lib/optionScope.ts'
@@ -47,7 +47,8 @@ export function SpeedPage() {
   const kind = params.kind
   const lesson = Number(params.lesson)
   const state = useLoad(level ? `speed-${level}-${kind}-${lesson}` : undefined, async () => {
-    const data = await loadLevel(level!)
+    if (kind !== 'vocab' && kind !== 'kanji') throw new Error('no such round')
+    const data = await loadSpeed(level!, kind, lesson)
     await loadOptions(kind === 'kanji' ? speedItems(data.kanji, 'kanji', lesson, data.path) : speedItems(data.vocab, 'vocab', lesson, data.path))
     return data
   })

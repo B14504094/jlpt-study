@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 
 // Pages with nothing to show, that do not exist, that did not load, or that crashed: what happened, and one way on.
 
@@ -33,11 +33,13 @@ for (const [name, path] of [
     await expect.poll(() => page.evaluate(() => location.hash)).toBe('#/')
   })
 
-test('data that does not load: one main button tries again', async ({ page }) => {
+test('data that does not load: one main button asks for it again', async ({ page }) => {
   await start(page)
+  // (It is asked for four times first, with longer and longer waits: src/lib/loadFile.ts.)
+  test.slow()
   await page.route(/\/assets\/n3\//, (r) => r.abort())
   await page.goto('./#/level/N3/vocab/1')
-  await expect(page.getByTestId('load-failed')).toBeVisible()
+  await expect(page.getByTestId('load-failed')).toBeVisible({ timeout: 30_000 })
   await page.unroute(/\/assets\/n3\//)
   await (await mainAction(page)).click()
   await expect(page.locator('main h1')).toBeVisible()

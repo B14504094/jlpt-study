@@ -1,8 +1,8 @@
 import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
-import { goneIds, loadIndexed, loadKanjiParts, loadKanjiStrokes, useIndexed, useLoad, type AllData } from '../data/index.ts'
+import { goneIds, loadKanjiParts, loadKanjiStrokes, useLoad } from '../data/index.ts'
+import { loadItems, useItems, type ItemData } from '../data/items.ts'
 import { loadDrillsOf, loadOptions } from '../data/options.ts'
-import { scopeOfIds, type DataScope } from '../lib/dataScope.ts'
 import { mistakeOptionItems } from '../lib/optionScope.ts'
 import type { Drill, StrokeFile } from '../data/schema.ts'
 import type { KanjiParts } from '../lib/kanjiPractice.ts'
@@ -28,12 +28,11 @@ import { Loaded, lookupOf, studiedIn } from './common.tsx'
 import { topicTitle } from './Topic.tsx'
 import { quizRefs } from '../lib/topicDrill.ts'
 
-/** The levels and topics of the items in the mistakes list (not every level: that took seconds on a phone). */
-const mistakesScope = (): DataScope => scopeOfIds(Object.keys(useProgress.getState().mistakes))
+const mistakeIds = () => Object.keys(useProgress.getState().mistakes)
 
 export function MistakesPage() {
   const t = useT()
-  const state = useIndexed(mistakesScope)
+  const state = useItems(mistakeIds, false)
   return (
     <div>
       <PageHeader title={t('mistakes.title')} />
@@ -43,7 +42,7 @@ export function MistakesPage() {
 }
 
 /** A row for any reviewable item: word, grammar point, conjugation, kanji or topic question. */
-export function ItemRow({ id, all }: { id: string; all: AllData }): ReactNode {
+export function ItemRow({ id, all }: { id: string; all: ItemData }): ReactNode {
   const t = useT()
   if (id.includes('#')) return <ConjItemRow id={id} vocab={all.vocab} />
   const v = all.vocab.get(id)
@@ -87,7 +86,7 @@ function NumberRow({ id }: { id: `num:${string}` }) {
   )
 }
 
-function MistakesList({ all }: { all: AllData }) {
+function MistakesList({ all }: { all: ItemData }) {
   const t = useT()
   const mistakes = useProgress((s) => s.mistakes)
   const remove = useProgress((s) => s.removeMistake)
@@ -148,18 +147,21 @@ function MistakesList({ all }: { all: AllData }) {
 export function MistakesPracticePage() {
   const t = useT()
   const state = useLoad('mistakes-practice', async () => {
-    const ids = Object.keys(useProgress.getState().mistakes)
-    const all = await loadIndexed(scopeOfIds(ids))
-    const [drills] = await Promise.all([loadDrillsOf(ids, studiedIn(all, useProgress.getState().cards)), loadOptions(mistakeOptionItems(ids, all))])
-    return { all, drills }
+    const ids = mistakeIds()
+    const all = await loadItems(ids, true)
+    // (Parts and strokes of the missed kanji, so they can come back as building or tracing questions. Without them,
+    // offline before they were saved, only the other kanji questions come.)
+    const [drills, hands] = await Promise.all([
+      loadDrillsOf(ids, studiedIn(all, useProgress.getState().cards)),
+      loadHands(ids, all).catch(() => ({})),
+      loadOptions(mistakeOptionItems(ids, all)),
+    ])
+    return { all, drills, hands }
   })
-  // Parts and strokes of the missed kanji, so they can come back as building or tracing questions (without
-  // them, offline before they were saved, only the other kanji questions come).
-  const hands = useLoad('mistakes-hands', () => loadHands().catch(() => ({})))
   return (
     <div>
       <PageHeader title={t('mistakes.practice')} back="/mistakes" />
-      <Loaded state={state}>{({ all, drills }) => (hands.status === 'loading' ? null : <MistakesRun all={all} drills={drills} hands={hands.status === 'ready' ? hands.data : {}} />)}</Loaded>
+      <Loaded state={state}>{(run) => <MistakesRun {...run} />}</Loaded>
     </div>
   )
 }
@@ -169,20 +171,14 @@ interface Hands {
   strokes?: StrokeFile
 }
 
-async function loadHands(): Promise<Hands> {
-  const ids = Object.keys(useProgress.getState().mistakes)
-  if (!ids.some((id) => /^n[1-5]-k-/.test(id))) return {}
-  const all = await loadIndexed(scopeOfIds(ids))
-  const keys = new Map<string, { level: AllData['levels'][number]['level']; lesson: number }>()
-  for (const id of ids) {
-    const k = all.kanji.get(id)
-    if (k) keys.set(`${k.level}:${k.lesson}`, { level: k.level, lesson: k.lesson })
-  }
+async function loadHands(ids: readonly string[], all: ItemData): Promise<Hands> {
+  const keys = new Map(ids.flatMap((id) => all.kanji.get(id) ?? []).map((k) => [`${k.level}:${k.lesson}`, k]))
+  if (!keys.size) return {}
   const [parts, ...files] = await Promise.all([loadKanjiParts(), ...[...keys.values()].map((x) => loadKanjiStrokes(x.level, x.lesson))])
   return { parts, strokes: Object.assign({}, ...files) as StrokeFile }
 }
 
-function MistakesRun({ all, drills, hands }: { all: AllData; drills: ReadonlyMap<string, readonly Drill[]>; hands: Hands }) {
+function MistakesRun({ all, drills, hands }: { all: ItemData; drills: ReadonlyMap<string, readonly Drill[]>; hands: Hands }) {
   const voice = useJapaneseVoice()
   const build = (): { seed: number; questions: Question[] } => {
     const seed = randomSeed()

@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 import { expectCount, pick, unfold } from './builder.ts'
 
 // Custom quizzes of any size: 500, a number typed by hand, or all; saved after every answer and picked up

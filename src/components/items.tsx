@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { Link } from 'react-router'
-import type { GrammarPoint, Level, OldWord, VocabItem } from '../data/schema.ts'
+import type { GrammarPoint, KanjiWord, Level, OldWord, VocabItem } from '../data/schema.ts'
 import PARTICLES from '../data/particles.json'
 import { labelled, useLang, useT, type Key } from '../i18n/index.ts'
 import { hasKanji, stripFurigana, wordFurigana } from '../lib/furigana.ts'
@@ -204,7 +204,7 @@ export function VocabCard({
 }
 
 /** A word on one line of a list: it opens the word's page. */
-export function WordRow({ item }: { item: VocabItem }) {
+export function WordRow({ item }: { item: KanjiWord }) {
   return (
     <li className="line-row">
       <Link to={`/word/${item.id}`} data-testid="word-row">

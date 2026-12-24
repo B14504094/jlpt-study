@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 
 // ★ questions: the four boxes and the 「。」 after them stand on one middle line, on a computer and on a phone. The mark is
 // taller than the boxes, so without that the boxes stuck to the top of the row and seemed to float above the sentence.

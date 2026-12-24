@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 import { choiceOnly, clearSources, expectCount, pick, unfold } from './builder.ts'
 
 // Custom quiz (自訂測驗): build a quiz from any sources, take it in Practice or Test mode, see the score per source and

@@ -262,6 +262,7 @@ function QuizSession({
       for (const g of l.grammar) grammar.set(g.id, g)
       for (const k of l.kanji) kanji.set(k.id, k)
     }
+    for (const g of content.points ?? []) if (!grammar.has(g.id)) grammar.set(g.id, g)
     return { grammar, kanji }
   }, [content])
   const { deck } = run

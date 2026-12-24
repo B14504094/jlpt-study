@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 
 // Skip (the button, or S) in every kind of practice: the answer is shown, nothing is marked wrong, and spaced repetition,
 // the mistakes list and the day's count stay exactly as they were.

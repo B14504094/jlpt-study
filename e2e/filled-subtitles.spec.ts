@@ -1,5 +1,5 @@
 import AxeBuilder from '@axe-core/playwright'
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 
 // With "show both languages" on, a Loc adds the other language in grey (.loc-other). Inside a filled
 // primary button that grey was nearly invisible (1.2:1 on indigo, the path's "Continue" button). The step

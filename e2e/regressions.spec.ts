@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 import en from '../src/i18n/en.json' with { type: 'json' }
 
 // Regression tests for bugs found in the pre-launch review (REVIEW.md). Each one failed before its fix.

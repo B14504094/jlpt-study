@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 import { openStages } from './path.ts'
 
 // N5's greetings words are vocabulary lesson 37 inside (so saved progress and the other lesson

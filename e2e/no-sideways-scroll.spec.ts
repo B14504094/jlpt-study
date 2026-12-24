@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 import topics from '../src/data/topics.json' with { type: 'json' }
 
 // Bug hunt, December 2026. In Firefox at 375 px, topic pages ran up to 151 px past the screen: short

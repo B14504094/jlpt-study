@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 import { openStages } from './path.ts'
 
 // Steps teach before they use: Sentence basics teaches concepts only (word order, particles, です／ます), each

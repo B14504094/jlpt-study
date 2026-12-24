@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 import { unfold } from './builder.ts'
 import en from '../src/i18n/en.json' with { type: 'json' }
 
@@ -27,7 +27,8 @@ test.describe('offline', () => {
     await page.goto('./#/')
     await page.evaluate(() => navigator.serviceWorker.ready)
     const n = await saved(page)
-    expect(n.n5).toBeGreaterThan(50)
+    // Every file of N5 (each has several lessons).
+    expect(n.n5).toBeGreaterThan(15)
     expect([n.n4, n.n3, n.n2, n.n1]).toEqual([0, 0, 0, 0])
     await page.reload()
     await context.setOffline(true)
@@ -39,7 +40,8 @@ test.describe('offline', () => {
     await expect(page.getByTestId('search-missing')).toContainText('N4, N3, N2, N1')
     await expect(page.locator('main')).toContainText('食')
     await page.goto('./#/level/N2/vocab/1')
-    await expect(page.getByTestId('load-failed')).toBeVisible()
+    // (It is asked for four times first, with longer and longer waits.)
+    await expect(page.getByTestId('load-failed')).toBeVisible({ timeout: 30_000 })
     await context.setOffline(false)
   })
 
@@ -86,7 +88,9 @@ test.describe('offline', () => {
     await start(page)
     await page.goto('./#/level/N4')
     await page.evaluate(() => navigator.serviceWorker.ready)
-    await expect.poll(async () => (await saved(page)).n4, { timeout: 60_000 }).toBeGreaterThan(150)
+    const all = await page.evaluate(() => fetch('offline.json').then((r) => r.json() as Promise<Record<string, { files: string[] }>>))
+    expect(all.N4.files.length).toBeGreaterThan(15)
+    await expect.poll(async () => (await saved(page)).n4, { timeout: 60_000 }).toBe(all.N4.files.length)
     expect((await saved(page)).n3).toBe(0)
     await page.reload()
     await context.setOffline(true)
@@ -123,7 +127,7 @@ test('lists, lesson pages and Search load no answer options; practice loads its 
   await start(page)
   const options: string[] = []
   page.on('request', (r) => {
-    const m = /\/assets\/(n\d\/\w+-options-\d+)-/.exec(r.url())
+    const m = /\/assets\/(n\d\/\w+-options-\d+-\d+)-/.exec(r.url())
     if (m) options.push(m[1])
   })
   for (const route of ['list/vocab?level=N5', 'list/grammar?level=N5', 'list/kanji?level=N5', 'level/N5/vocab/2', 'level/N5/grammar/2', 'level/N5/kanji/2', 'word/n5-v-0323', 'grammar/n5-g-010', 'kanji/n5-k-010', 'search?q=taberu']) {
@@ -134,15 +138,18 @@ test('lists, lesson pages and Search load no answer options; practice loads its 
   }
   await page.goto('./#/practice/N5/grammar/2')
   await expect(page.getByTestId('question')).toBeVisible()
-  expect(options).toContain('n5/grammar-options-2')
-  expect(options.filter((o) => /grammar-options/.test(o))).toHaveLength(1)
+  // One file, which has lesson 2 in it.
+  expect(options).toHaveLength(1)
+  const [, first, last] = /^n5\/grammar-options-(\d+)-(\d+)$/.exec(options[0])!.map(Number)
+  expect(first).toBeLessThanOrEqual(2)
+  expect(last).toBeGreaterThanOrEqual(2)
 })
 
 test('a page whose file does not load says so and can be tried again', async ({ page }) => {
   await start(page)
   await page.route(/\/assets\/Settings-/, (r) => r.abort())
   await page.goto('./#/settings')
-  await expect(page.getByTestId('load-failed')).toBeVisible()
+  await expect(page.getByTestId('load-failed')).toBeVisible({ timeout: 30_000 })
   await page.unroute(/\/assets\/Settings-/)
   await page.getByTestId('load-failed').getByRole('button').click()
   await expect(page.getByRole('heading', { name: en['settings.title'] })).toBeVisible()

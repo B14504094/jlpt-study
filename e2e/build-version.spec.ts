@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './test.ts'
 
 // Settings and About show the build ("版本 4dd9597 ‧ 2026-12-07 17:30", Taipei time) with a
 // "Check for updates" button. Against the live site, set E2E_COMMIT to the deployed short hash to
