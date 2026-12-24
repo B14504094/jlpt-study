@@ -192,6 +192,9 @@ wrong: {切手|きって} / {雑誌|ざっし} / {時計|とけい}`
     expect((await check(good.replace(' | 早餐後我吃藥。', ''))).join()).toContain('English and Chinese')
     expect((await check(good.replace('早餐後我吃藥。', '早上說『おはよう』。'))).join()).toContain('stands in 「 」')
     expect(await check(good.replace('早餐後我吃藥。', '他說『我吃藥』。'))).toEqual([])
+    const said = (end: string) => good.replace('{朝|あさ}ごはんのあと、', '「{朝|あさ}ごはんのあと、').replace('{飲|の}みます。', `{飲|の}みます。${end}`)
+    expect(await check(said('」'))).toEqual([])
+    expect((await check(said('」。'))).join()).toContain('no 。 after')
   })
 
   it('refuses a talk whose right answer is the longest, or stands there in characters', async () => {

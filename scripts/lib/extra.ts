@@ -78,7 +78,8 @@ export function sentenceProblems(s: ExtraSentence, items: Items, tokenizer: Full
   if (s.ja.split(BLANK).length !== 2) out.push('"ja" needs the word once in 《 》')
   const whole = plain(extraSentence(s))
   if ([...whole].length > SENTENCE_MAX) out.push(`the sentence is too long (${[...whole].length} characters, at most ${SENTENCE_MAX})`)
-  if (!/[。？！]$/.test(whole)) out.push('the sentence has no 。 at its end')
+  if (!/[。？！]」?$/.test(whole)) out.push('the sentence has no 。 at its end')
+  if (/[。？！]」。/.test(whole)) out.push('no 。 after 。」')
   const options = [s.right, ...s.wrong].map(plain)
   if (new Set(options).size < options.length) out.push('the options are not all different')
   if (v) {
