@@ -7,15 +7,12 @@ import { LEVELS } from '../src/data/schema.ts'
 import { mixOf } from '../src/lib/practiceMix.ts'
 import { lessonSize, lessonsOf, rounds } from '../scripts/lib/rounds.ts'
 
-/** In the sixth round. N5 waits for its new sentences (PROGRESS.md, part 2): four short lessons run out before that. */
-const SIXTH: Partial<Record<(typeof LEVELS)[number], number>> = { N5: 0.13 }
-
 describe.each(LEVELS)('questions asked before, at %s', (level) => {
   it.each(['chinese', 'other'] as const)('words: few in the second round and the sixth (%s)', (reader) => {
     const all = lessonsOf(level, 'vocab').map((lesson) => rounds(level, 'vocab', lesson, reader))
     const share = (i: number) => all.reduce((n, rs) => n + rs[i].repeats, 0) / all.reduce((n, rs) => n + rs[i].questions.length, 0)
     expect(share(1)).toBeLessThanOrEqual(0.05)
-    expect(share(5)).toBeLessThanOrEqual(SIXTH[level] ?? 0.1)
+    expect(share(5)).toBeLessThanOrEqual(0.1)
     // Before a lesson runs out, hardly any: only what the limits of the mix leave no other choice for.
     const left = all.flatMap((rs) => rs.slice(1).filter((r) => !r.over))
     expect(left.reduce((n, r) => n + r.repeats, 0) / left.reduce((n, r) => n + r.questions.length, 0)).toBeLessThanOrEqual(0.02)

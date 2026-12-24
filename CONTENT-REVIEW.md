@@ -380,6 +380,45 @@ They could be answered without knowing Japanese. Other learners still get them.
    - Meaning: 下一站是東站，出口在右側。 / Next is East Station. The exit is on the right.
    - Reason: 「みぎがわ」是右側，「ひだりがわ」是左側。 / みぎがわ is the right side; ひだりがわ is the left.
 
+### More sentences and short dialogues for practice
+
+1427 sentences for 754 words and 53 short dialogues with 106 questions; 41 sentences and 0 dialogues were dropped because a judge had a doubt. They are asked in practice only, never shown on the lesson pages, and a sentence with words of later lessons waits until those are learned. (`content/extra/n5.json`)
+
+| Item | Sentence | Wrong options | 中文 | English |
+| --- | --- | --- | --- | --- |
+| 行く | 日曜日、一緒に映画を見に**行きません**か。 | 寝ません / 住みません / 売りません / 貸しません | 星期日要不要一起去看電影？ | Would you like to go see a movie together on Sunday? |
+| 大丈夫 | **大丈夫**です。一人でできます。 | 暑い / 寒い / 白い / 多い | 沒問題，我一個人做得來。 | I'm all right. I can do it by myself. |
+| 先週 | **先週**は雨でしたが、今週はいい天気です。 | 来週 / 明日 / 毎週 / 来年 | 上週下雨，但這週天氣很好。 | Last week was rainy, but the weather is good this week. |
+| 誕生日 | **誕生日**に友達から花をもらいました。 | 名前 / 病気 / 質問 / 出口 | 生日時朋友送了我花。 | I got flowers from a friend on my birthday. |
+| 暇 | 今度の日曜日は**暇**ですか。映画に行きませんか。 | 便利 / 静か / きれい | 下個星期天有空嗎？要不要去看電影？ | Are you free next Sunday? Shall we go to a movie? |
+| 八日 | 七日の次の日は**八日**です。 | 四日 / 六日 / 三日 / 二日 | 七號的隔天是八號。 | The day after the 7th is the 8th. |
+| 泳ぐ | 暑いですから、プールで**泳ぎませんか**。 | 住みませんか / 着ませんか / 売りませんか / 閉めませんか | 很熱，要不要在游泳池游泳？ | It's hot, so shall we swim in the pool? |
+| ああ | **ああ**、疲れた。早く寝たいです。 | はじめまして / どういたしまして / いってらっしゃい / ごちそうさま | 啊，好累。想早點睡。 | Ah, I'm tired. I want to go to bed early. |
+| 忘れる | あしたは傘を**忘れないで**ください。 | 泳がないで / 寝ないで / 歩かないで / 浴びないで | 明天請別忘了帶傘。 | Don't forget your umbrella tomorrow. |
+| 広い | この教室は**広い**ですから、百人入ります。 | 低い / 若い / 暗い / 遠い | 這間教室很寬敞，坐得下一百個人。 | This classroom is big, so it holds a hundred people. |
+
+Tanaka invites Maria for a walk. 田中邀瑪麗亞去散步。 (vocab:26)
+
+- 田中：マリアさん、散歩に行きませんか。
+- マリア：今は結構です。母の手紙を読んでいます。
+- 田中：いい話ですか。
+- マリア：いいえ、ちょっと困りました。うちの猫が病気です。
+
+Why does Maria not go for a walk now? 瑪麗亞現在為什麼不去散步？ — ✔ Maria is reading a letter ／ 正在讀信 ✘ Maria is writing to her mother; Maria is sick; Maria does not like walking
+
+What worries Maria? 瑪麗亞在擔心什麼？ — ✔ The family cat is ill ／ 家裡養的貓病了 ✘ Maria's mother is ill; The cat is missing; The letter is hard to read
+
+It is raining when two people leave work. 兩個人下班時下雨了。 (vocab:27)
+
+- 佐藤：雨ですね。リンさん、傘はありますか。
+- リン：いいえ。駅まで歩きますから、困りました。
+- 佐藤：じゃ、この傘を貸します。私は車ですから。
+- 佐藤：明日、私の机の上に置いてください。
+
+Why can Sato do without the umbrella? 佐藤為什麼不用傘也沒關係？ — ✔ Sato is going by car ／ 要開車回去 ✘ Sato has two umbrellas; Sato is staying at work; Sato lives next to the station
+
+Where should Lin leave the umbrella tomorrow? 明天林要把傘放在哪裡？ — ✔ On Sato's desk ／ 佐藤的桌上 ✘ In Sato's car; At the station; On Lin's desk
+
 ## N4
 
 ### Words added (53)
