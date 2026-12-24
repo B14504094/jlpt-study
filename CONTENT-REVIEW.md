@@ -382,7 +382,7 @@ They could be answered without knowing Japanese. Other learners still get them.
 
 ### More sentences and short dialogues for practice
 
-1427 sentences for 754 words and 53 short dialogues with 106 questions; 41 sentences and 0 dialogues were dropped because a judge had a doubt. They are asked in practice only, never shown on the lesson pages, and a sentence with words of later lessons waits until those are learned. (`content/extra/n5.json`)
+1420 sentences for 754 words and 51 short dialogues with 100 questions; 48 sentences and 2 dialogues were dropped because a judge had a doubt. They are asked in practice only, never shown on the lesson pages, and a sentence with words of later lessons waits until those are learned. (`content/extra/n5.json`)
 
 | Item | Sentence | Wrong options | 中文 | English |
 | --- | --- | --- | --- | --- |
@@ -395,29 +395,30 @@ They could be answered without knowing Japanese. Other learners still get them.
 | 泳ぐ | 暑いですから、プールで**泳ぎませんか**。 | 住みませんか / 着ませんか / 売りませんか / 閉めませんか | 很熱，要不要在游泳池游泳？ | It's hot, so shall we swim in the pool? |
 | ああ | **ああ**、疲れた。早く寝たいです。 | はじめまして / どういたしまして / いってらっしゃい / ごちそうさま | 啊，好累。想早點睡。 | Ah, I'm tired. I want to go to bed early. |
 | 忘れる | あしたは傘を**忘れないで**ください。 | 泳がないで / 寝ないで / 歩かないで / 浴びないで | 明天請別忘了帶傘。 | Don't forget your umbrella tomorrow. |
-| 広い | この教室は**広い**ですから、百人入ります。 | 低い / 若い / 暗い / 遠い | 這間教室很寬敞，坐得下一百個人。 | This classroom is big, so it holds a hundred people. |
+| 下手 | 私の日本語はまだ**下手**です。 | 便利 / 暇 / 元気 / 静か | 我的日語還很差。 | My Japanese is still poor. |
 
-Tanaka invites Maria for a walk. 田中邀瑪麗亞去散步。 (vocab:26)
+Lin is choosing a bag. 林在挑包包。 (grammar:12)
 
-- 田中：マリアさん、散歩に行きませんか。
-- マリア：今は結構です。母の手紙を読んでいます。
-- 田中：いい話ですか。
-- マリア：いいえ、ちょっと困りました。うちの猫が病気です。
+- 店の人：赤と黒と、どちらがいいですか。
+- リン：赤より黒のほうが好きです。でも、このかばんは大きすぎます。
+- 店の人：小さいのは赤だけです。
+- リン：そうですか。じゃ、小さいのをください。
 
-Why does Maria not go for a walk now? 瑪麗亞現在為什麼不去散步？ — ✔ Maria is reading a letter ／ 正在讀信 ✘ Maria is writing to her mother; Maria is sick; Maria does not like walking
+Which bag does Lin buy? 林買了哪個包包？ — ✔ The small red one ／ 紅色的小包包 ✘ The big black one; The small black one; The big red one
 
-What worries Maria? 瑪麗亞在擔心什麼？ — ✔ The family cat is ill ／ 家裡養的貓病了 ✘ Maria's mother is ill; The cat is missing; The letter is hard to read
+What is the trouble with the black bag? 黑色的包包有什麼問題？ — ✔ It is bigger than Lin wants ／ 尺寸超出需要 ✘ It is too small; It costs too much; It is too heavy
 
-It is raining when two people leave work. 兩個人下班時下雨了。 (vocab:27)
+A busy morning before school. 上學前忙碌的早上。 (vocab:28)
 
-- 佐藤：雨ですね。リンさん、傘はありますか。
-- リン：いいえ。駅まで歩きますから、困りました。
-- 佐藤：じゃ、この傘を貸します。私は車ですから。
-- 佐藤：明日、私の机の上に置いてください。
+- 母：トム、もう八時ですよ。学校が始まりますよ。
+- トム：今、歯を磨いています。すぐ出かけます。
+- 母：お弁当を忘れないでくださいね。
+- トム：はい。走って行きます。
+- 母：危ないですから、走らないで。
 
-Why can Sato do without the umbrella? 佐藤為什麼不用傘也沒關係？ — ✔ Sato is going by car ／ 要開車回去 ✘ Sato has two umbrellas; Sato is staying at work; Sato lives next to the station
+What is Tom doing when they talk? 說話的時候湯姆正在做什麼？ — ✔ Brushing teeth ／ 刷牙 ✘ Eating breakfast; Running to school; Making a lunch box
 
-Where should Lin leave the umbrella tomorrow? 明天林要把傘放在哪裡？ — ✔ On Sato's desk ／ 佐藤的桌上 ✘ In Sato's car; At the station; On Lin's desk
+What does the mother not want Tom to do? 媽媽不希望湯姆做什麼？ — ✔ Run on the way ／ 路上奔跑 ✘ Take a lunch box; Brush teeth; Go to school
 
 ## N4
 

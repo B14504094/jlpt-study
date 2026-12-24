@@ -10,7 +10,7 @@ Status is kept in "Where the plan stands" right below; the plan itself follows w
 
 - [x] Plan saved here; hourly task set in the session ("If the repeat-rate plan in PROGRESS.md isn't finished, carry on…"; cancel it when all is done).
 - [x] Part 1: built, tested (1,113 unit tests, 398 browser tests), LIVE since 2026-12-25 02:32 (commit b2ba75a, live smoke suite passed); the version before is tagged `before-asked`
-- [ ] Part 2 (N5): written, judged, deployed (the app side is built, commit f57a77f: `src/lib/extra.ts`, `scripts/extra.ts`, `content/extra/`; drafts are being written and judged)
+- [ ] Part 2 (N5): written and judged (1,420 sentences, 48 dropped; 53 dialogues with 106 questions); full check, then deploy
 - [ ] Part 3 (N4): written, judged, deployed
 - [ ] Part 4 (N3–N1 grammar): written, judged, deployed
 - [ ] Measured again after each part; final report given; hourly task cancelled
@@ -23,7 +23,10 @@ Decisions taken alone, and things skipped (for the report):
 - **Review**: a word known the last time comes back to be typed (reading or dictation), at most 5 a review, then as a card again. Path reviews take the best of 8 draws.
 - **Custom quizzes with a number** (up to 200): a new quiz keeps its choice in the address (`pick=`), so a reload, resume or shared link has the same questions. "Go through all", links and recent quizzes without it are untouched.
 - **Not remembered**: kana drills, speed rounds, checkpoints and mock exams (they are tests, or have no fixed questions).
-- **Limits in the test** (`tests/repeat-rate.test.ts`): words 5% in round 2 and 10% in round 6, measured over all lessons of a level; N5 has 13% in round 6 until part 2 is in, because lessons 1, 2, 36 and 37 have only 51 to 64 questions.
+- **Limits in the test** (`tests/repeat-rate.test.ts`): words 5% in round 2 and 10% in round 6, measured over all lessons of a level.
+- **More sentences** (`content/extra/<level>.json`, written with `content/drafts/EXTRA-PROMPT.md`, checked and stored with `scripts/extra.ts`, judged with `scripts/judge/PROMPT-EXTRA.md`): asked with four or five options, typed, read or heard, in lesson practice only. A sentence knows the first lesson after which everything in it is taught; an earlier lesson uses it once 80% of the words up to there are learned. Options that would have made a sentence wait were left out where three easy ones stay.
+- **Dialogues**: a talk takes the place of up to two questions of a round (15 as before), its two questions stand together, and it comes at most once a round. They count as 生活日語: that switch and "JLPT questions only" leave them out. Reports work as for every question.
+- **Failed sentences were dropped, not rewritten**; failed dialogues were repaired by hand and judged again by both judges.
 
 Repeats in rounds 2 to 6 (reader of Chinese; `npx tsx scripts/repeat-rate.ts`):
 
