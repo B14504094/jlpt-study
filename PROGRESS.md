@@ -518,6 +518,7 @@ the next begins, and gets its part in `CONTENT-REVIEW.md`. Work is on branch `co
 - The N5 path has 121 steps now (two more word lessons).
 
 ### Where it stands (2026-12-24)
+- **All five levels are done and live.** Nothing of this request is left to do.
 - **N5 is live** (commit 281feee, deployed 2026-12-24; live smoke suite 52 of 52). The tag before it is `before-n5-content` = 5f1118e.
 - **N4 is live** together with the N5 fixes, the new practice mix and the ★ questions cut again (commit 566ed91, deployed 2026-12-24;
   live smoke suite 54 of 54). The tag before it is `before-n4-content` = 5c3309a.
@@ -527,7 +528,7 @@ the next begins, and gets its part in `CONTENT-REVIEW.md`. Work is on branch `co
 - **N2 is live** (commit 1d36de8, deployed 2026-12-24; live smoke suite 54 of 54): 39 new words in lessons 88 and 89, 23 words on the 舊詞 list, 344 written questions
   (348 written, 15 failed the first round, 14 written again, 3 failed twice). Judges caught all planted questions (34 of 34, 13 of 13,
   4 of 4). The tag before it is `before-n2-content` = 1da33ff.
-- **N1 is judged and complete** on `content-questions`: 30 new words in lessons 136 and 137, 25 words on the 舊詞 list, 19 topic questions
+- **N1 is live** (commit 080dd29, deployed 2026-12-24; live smoke suite 54 of 54): 30 new words in lessons 136 and 137, 25 words on the 舊詞 list, 19 topic questions
   removed for readers of Chinese and 16 added, 338 written questions (344 written, 24 failed the first round, 19 written again, 1 failed
   twice, 5 not written again because their "wrong" uses are in the dictionary or no Japanese is needed: 把握, 無難, 見合わせる, 同調, 及び).
   Both judges caught every planted question (10 of 10, 37 of 37, 3 of 3, 6 of 6, 7 of 7). Judge B wrote its files for the first round with
