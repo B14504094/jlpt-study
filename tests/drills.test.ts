@@ -16,7 +16,7 @@ import type { McQuestion, Question } from '../src/lib/types.ts'
 import { DEFAULT_SETTINGS, mergeSaved, pickSettings } from '../src/store/settings.ts'
 import { drillProblems, itemsOf, lostWords, parseDraft, readingSaidProblems, usageShapeProblems } from '../scripts/lib/drills.ts'
 import { drillTexts, loadLevel, type LevelData } from '../scripts/lib/taught.ts'
-import { batchProblem } from '../scripts/judge/verdicts.ts'
+import { batchProblem, withX } from '../scripts/judge/verdicts.ts'
 import { dataFile, levelFiles, n5, txt } from './helpers.ts'
 
 const why = { en: 'why', zhHant: '原因' }
@@ -325,6 +325,12 @@ describe('the verdicts of a judge', () => {
     expect(batchProblem([...controls.keys()], v(['ANS'], ['b']), controls)).toBeUndefined()
     expect(batchProblem([...controls.keys()], v([], []), controls)).toMatch(/missed 2 of 2/)
     expect(batchProblem([...controls.keys()], v(['TR'], ['a']), controls)).toMatch(/missed 2 of 2/)
+  })
+
+  it('reads a line that has only the code as a flag, and changes no other line', () => {
+    expect(withX('9 T = 沸[わ] | 沸騰して')).toBe('9 x T = 沸[わ] | 沸騰して')
+    expect(withX('12 ANS,T = 沸[わ] | why')).toBe('12 x ANS,T = 沸[わ] | why')
+    for (const line of ['9 ok = 沸[わ]', '9 x T = 沸[わ]', '9 x b = Tシャツ', '9 = Tシャツ']) expect(withX(line)).toBe(line)
   })
 })
 

@@ -14,11 +14,15 @@ export interface Verdict {
 /** A third reading (`third1`, `third2` …) of options two judges passed: one fresh judge, C, whose word is enough to drop one. */
 export const oneJudge = (set: string) => set.startsWith('third')
 
+/** `9 T = …` is `9 x T = …`: a judge who writes only the code still means a flag. */
+export const withX = (line: string): string => line.replace(/^(\s*\d+\.?\s+)(?=(?:T|ANS|RD|TR|SAME|WHY|FREE)\b[^|=]*=)/, '$1x ')
+
 export function readVerdicts(set: string, judge: string, batch: string): Map<number, Verdict> | undefined {
   const file = join('.judge', set, `${batch}.${oneJudge(set) ? 'C' : judge}.txt`)
   if (!existsSync(file)) return undefined
   const out = new Map<number, Verdict>()
-  for (const line of readFileSync(file, 'utf8').split(/\r?\n/)) {
+  for (const raw of readFileSync(file, 'utf8').split(/\r?\n/)) {
+    const line = withX(raw)
     const m = /^\s*(\d+)\.?\s+(ok|x)\b\s*([^|=]*)(?:=\s*([^|]*))?(?:\|\s*(.*))?$/i.exec(line)
     if (!m) continue
     // the copied answer may stand after the reason: `7 x a | … can be said = 飲みます`
