@@ -152,6 +152,9 @@ export function kanjiFillQuestion(k: Kanji, vocab: ReadonlyMap<string, unknown>,
   }
 }
 
+/** Typed readings of a single kanji in one lesson: words, not lone characters, are what is worth typing. */
+export const TYPED_KANJI_MAX = 1
+
 /** One meaning question per kanji, plus one question that uses the kanji in a word. */
 export function buildKanjiSession(
   lesson: readonly Kanji[],
@@ -168,12 +171,12 @@ export function buildKanjiSession(
     if (word) asked.add(word)
     return q
   }
+  const known = lesson.filter((k) => meaningKnown(k, reader))
+  out.push(...shuffle(known, rng).flatMap((k) => kanjiTypedReadingQuestion(k) ?? []).slice(0, TYPED_KANJI_MAX))
   for (const k of lesson) {
-    // A reader of Chinese who knows the kanji: its readings only (typed, and in a word); in another form also
-    // its Japanese spelling in a word.
-    if (meaningKnown(k, reader)) {
-      const typed = kanjiTypedReadingQuestion(k)
-      if (typed) out.push(typed)
+    // A reader of Chinese who knows the kanji: how it is read in a word; in another form also its Japanese
+    // spelling in a word.
+    if (known.includes(k)) {
       const inWord = inWordReading(k) ?? kanjiOwnReadingQuestion(k, rng)
       if (inWord) out.push(inWord)
       if (!readingsOnly(k, reader)) {

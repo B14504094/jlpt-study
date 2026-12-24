@@ -70,8 +70,8 @@ export function drillQuestion(d: Drill, rng: Rng): Question {
 /** Can it be asked now: its kind is on, and one that is heard has a voice. */
 export const drillAllowed = (d: Pick<Drill, 'kind' | 'mode'>, prefs: TypePrefs | undefined): boolean => typeAllowed(d.kind, prefs) && (d.mode !== 'hear' || prefs?.voice !== false)
 
-/** Up to `n` of a lesson's written questions, of as many kinds as there are; each item once while others are left. */
-export function pickDrills(drills: readonly Drill[], n: number, prefs: TypePrefs | undefined, rng: Rng, known: ReadonlySet<string> = new Set()): Question[] {
+/** Up to `n` of a lesson's written questions, of as many kinds as there are, `most` of a kind; each item once while others are left. */
+export function pickDrills(drills: readonly Drill[], n: number, prefs: TypePrefs | undefined, rng: Rng, known: ReadonlySet<string> = new Set(), most: Partial<Record<DrillKind, number>> = {}): Question[] {
   const byKind = new Map<DrillKind, Drill[]>()
   // What is not learned yet comes first.
   const order = shuffle(drills.filter((d) => drillAllowed(d, prefs)), rng).sort((a, b) => Number(known.has(a.items[0])) - Number(known.has(b.items[0])))
@@ -80,7 +80,7 @@ export function pickDrills(drills: readonly Drill[], n: number, prefs: TypePrefs
   const items = new Set<string>()
   const out: Question[] = []
   while (out.length < n) {
-    const kind = pickType([...byKind.keys()].filter((k) => byKind.get(k)!.length), used, prefs, rng)
+    const kind = pickType([...byKind.keys()].filter((k) => byKind.get(k)!.length && (used.get(k) ?? 0) < (most[k] ?? n)), used, prefs, rng)
     if (!kind) break
     const list = byKind.get(kind)!
     const at = Math.max(0, list.findIndex((d) => !items.has(d.items[0])))

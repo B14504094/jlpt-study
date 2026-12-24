@@ -542,3 +542,37 @@ A reviewer read the live N5 questions and the N4 drafts. **Part 1, N5 fixes: don
 - `scripts/drills.ts`: a draft block with `id:` takes the place of that question. `whole <level>` lists mistakes whose correction leaves
   a word out of the sentence; `add` and `validate` refuse them unless the draft says `shorter: yes` (`content/drills/shorter.json`).
 - `scripts/judge/rows.ts redo… --only=n5` makes a batch of one level while another is being written.
+
+**Part 2, the mix of a lesson: done** (`lib/practiceMix.ts`, `lib/practiceSession.ts`, `tests/practice-mix.test.ts`).
+- One single-kanji typing question at most in a lesson, in word lessons and in kanji lessons (there each kanji is still asked in a word).
+- Everything that asks for a reading (also 同字不同音 and a game of words and readings) is at most a third of a word lesson.
+- Written questions: up to 5 of 15, a third, where the lesson has them. The rest is words in sentences; two questions without a
+  sentence (meaning, listening, flashcard …) at most, while there are sentences to ask. No question twice: grammar lessons could
+  ask the same blank twice before, that is fixed too.
+- Custom quiz and "Go through all" are built elsewhere (`lib/customQuiz.ts`) and keep every question.
+- `npx tsx scripts/practice-mix.ts [n5 …] [--no-drills]` counts it. Before (N4 to N1 without written questions, as they were live):
+
+```
+level  lessons   reader   questions  typedKanji   reading   written  sentence      game     other   reading in all
+N5     vocab     chinese       584          24%       14%       15%        8%        6%       34%          44%
+N5     vocab     other         570           0%       14%       19%       14%        7%       46%          19%
+N5     grammar   chinese       195           0%        0%       28%       63%        0%        9%           1%
+N5     grammar   other         195           0%        0%       28%       63%        0%        9%           1%
+level  lessons   reader   questions  typedKanji   reading   written  sentence      game     other   reading in all
+N4     vocab     chinese       551          25%       19%        0%       11%        5%       39%          47%
+N4     vocab     other         481           0%       20%        0%       19%        8%       53%          20%
+N4     grammar   chinese       192           0%        0%        0%       89%        0%       11%           0%
+N4     grammar   other         192           0%        0%        0%       87%        0%       13%           0%
+N3     vocab     chinese      1577          22%       22%        0%       13%        6%       37%          48%
+N3     vocab     other        1378           0%       20%        0%       20%        8%       52%          20%
+N3     grammar   chinese       204           0%        0%        0%       90%        0%       10%           0%
+N3     grammar   other         204           0%        0%        0%       89%        0%       11%           0%
+N2     vocab     chinese      1245          11%       25%        0%       15%        6%       42%          40%
+N2     vocab     other        1131           0%       20%        0%       20%        8%       53%          20%
+N2     grammar   chinese       216           0%        0%        0%       92%        0%        8%           0%
+N2     grammar   other         216           0%        0%        0%       91%        0%        9%           0%
+N1     vocab     chinese      1903          10%       25%        0%       15%        6%       44%          39%
+N1     vocab     other        1755           0%       21%        0%       20%        8%       52%          21%
+N1     grammar   chinese       204           0%        0%        0%       92%        0%        8%           0%
+N1     grammar   other         204           0%        0%        0%       91%        0%        9%           0%
+```
