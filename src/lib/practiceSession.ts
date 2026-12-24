@@ -9,8 +9,9 @@ import type { FoldedKanji } from './foldedKanji.ts'
 import { NO_MEMORY, freshness, oldestFirst, pairKey, type Memory } from './asked.ts'
 import { Round, allAsked, candidate, type Candidate } from './freshPick.ts'
 import { drillAllowed, drillQuestion } from './drills.ts'
+import { dialogueQuestions, extraQuestions } from './extra.ts'
 import { kanjiQuestionForId, kanjiTypedReadingQuestion, TYPED_KANJI_MAX, wordAsked } from './kanjiDrill.ts'
-import type { Drill, GrammarPoint, Kanji, ListeningItem, StrokeFile, VocabItem } from '../data/schema.ts'
+import type { Drill, ExtraFile, GrammarPoint, Kanji, ListeningItem, StrokeFile, VocabItem } from '../data/schema.ts'
 import { affixQuestion, contextQuestion, kanjiReadingQuestion, kanjiWritingQuestion, readerWritingQuestion } from './checkpoint.ts'
 import { conjQuestionForId, drillable, qid } from './conjDrill.ts'
 import {
@@ -216,6 +217,8 @@ export interface PracticeOptions {
   folded?: readonly FoldedKanji[]
   /** The written questions of the lesson (lib/drills.ts): some of them in every session. */
   drills?: readonly Drill[]
+  /** More sentences and a short talk, those the learner can read by now (lib/extra.ts: reachedExtra). */
+  extra?: ExtraFile
   /** What the learner was asked before (lib/asked.ts): new questions come first. */
   memory?: Memory
 }
@@ -260,7 +263,37 @@ export function vocabCandidates(lesson: readonly VocabItem[], opts: PracticeOpti
       // card of it would make every review load that whole level.
       if (q) out.push(candidate(k.id.startsWith(`${lesson[0].level.toLowerCase()}-`) ? q : { ...q, itemIds: [k.word] }, k.id))
     }
-  return [...out, ...drillCandidates(opts, rng)]
+  return [...out, ...extraCandidates(lesson, opts, rng), ...drillCandidates(opts, rng)]
+}
+
+/** The questions on more sentences of these items, and those on the lesson's talk. */
+function extraCandidates(lesson: readonly (VocabItem | GrammarPoint)[], opts: PracticeOptions, rng: Rng): Candidate[] {
+  if (!opts.extra) return []
+  const items = new Map(lesson.map((x) => [x.id, x]))
+  const out: Candidate[] = []
+  for (const s of opts.extra.sentences) {
+    const item = items.get(s.item)
+    if (item) for (const q of extraQuestions(s, item, rng)) if (typeAllowed(practiceType(q), opts.prefs)) out.push(candidate(q, item.id, { sentence: s.id, reads: READING_KINDS.includes(practiceType(q)) ? item.id : undefined }))
+  }
+  for (const d of opts.extra.dialogues) for (const q of dialogueQuestions(d, rng)) if (typeAllowed(practiceType(q), opts.prefs)) out.push(candidate(q, d.id, { sentence: d.id }))
+  return out
+}
+
+/** One talk at most in a round, with its questions. */
+const talkOf = (round: Round) => (c: Candidate) => c.group === 'talk' && round.out.every((x) => x.group !== 'talk' || x.sentence === c.sentence)
+const TALK_MAX = 2
+
+/** The questions mixed, those on the talk one after the other: its text stays on the screen. */
+function mixRound(qs: readonly Question[], rng: Rng): Question[] {
+  const talk = qs.filter((q) => mixOf(q).group === 'talk').sort((a, b) => (a.qid < b.qid ? -1 : 1))
+  const out = mixTypes(shuffle(qs.filter((q) => !talk.includes(q)), rng), rng)
+  if (!talk.length) return out
+  // Not beside another question on daily life, where there is a place.
+  const life = (q: Question | undefined) => !!q && practiceType(q) === 'life'
+  const places = Array.from({ length: out.length + 1 }, (_, i) => i)
+  const good = places.filter((i) => !life(out[i - 1]) && !life(out[i]))
+  out.splice(pick(good.length ? good : places, rng) ?? 0, 0, ...talk)
+  return out
 }
 
 const drillCandidates = (opts: PracticeOptions, rng: Rng): Candidate[] => (opts.drills ?? []).filter((d) => drillAllowed(d, opts.prefs)).map((d) => candidate(drillQuestion(d, rng), d.items[0]))
@@ -290,7 +323,7 @@ export function grammarCandidates(lesson: readonly GrammarPoint[], opts: Practic
       if (env) add(rewriteOf(p, s, env.ctx, env.verbs), s.key)
     }
   }
-  return [...out, ...drillCandidates(opts, rng)]
+  return [...out, ...extraCandidates(lesson, opts, rng), ...drillCandidates(opts, rng)]
 }
 
 // ---------- a round ----------
@@ -331,6 +364,7 @@ export function buildVocabPractice(lesson: readonly VocabItem[], opts: PracticeO
   const kanji = (c: Candidate) => c.group === 'typedKanji' && round.count((x) => x.group === 'typedKanji') < FOLDED_MAX
   round.take(FOLDED_MAX, kanji)
   round.take(DRILLS_MAX, written)
+  round.take(TALK_MAX, talkOf(round))
   // 10 to 15 questions with the kanji's and the written ones.
   const size = Math.min(SESSION_MAX, Math.max(10, opts.size ?? 13) + round.out.length)
   const end = lastGame(lesson, opts, memory, rng)
@@ -342,14 +376,15 @@ export function buildVocabPractice(lesson: readonly VocabItem[], opts: PracticeO
   const traps = new Set(lesson.filter((v) => falseFriend(v, opts.reader)).map((v) => v.id))
   round.take(left(), (c) => traps.has(c.item) && c.type === 'meaning')
   // Words in sentences, some readings and a few other kinds; then whatever is left to ask.
-  const plain = (c: Candidate) => c.group !== 'written' && c.group !== 'typedKanji' && readOk(c)
+  const plain = (c: Candidate) => c.group !== 'written' && c.group !== 'typedKanji' && c.group !== 'talk' && readOk(c)
   // Some of the words are learned and some are not: those that are not each get a question, also one without a sentence.
   const learned = lesson.filter((v) => opts.known?.has(v.id)).length
   if (learned > 0 && learned < lesson.length) for (const v of shuffle(lesson, rng)) if (!opts.known!.has(v.id) && left() > 0 && !round.out.some((c) => c.item === v.id)) round.take(1, (c) => c.item === v.id && plain(c))
   round.take(left(), (c) => plain(c) && (c.group !== 'other' || round.count((x) => x.group === 'other') < BARE_MAX))
   round.take(left(), plain)
   // All asked: again, those from longest ago first.
-  round.again(left(), (c) => plain(c) || (readOk(c) && (written(c) || kanji(c))))
+  const talk = talkOf(round)
+  round.again(left(), (c) => plain(c) || talk(c) || (readOk(c) && (written(c) || kanji(c))))
   const qs = round.out.map((c) => c.q)
   // Never short: a meaning question for each slot no kind could fill (unless meaning questions are off: only the
   // exam's types were chosen, and the session is shorter).
@@ -362,7 +397,7 @@ export function buildVocabPractice(lesson: readonly VocabItem[], opts: PracticeO
       if (!seen.has(signature(q))) qs.push(q)
       seen.add(signature(q))
     }
-  return [...mixTypes(shuffle(qs, rng), rng), ...(end ? [end] : [])]
+  return [...mixRound(qs, rng), ...(end ? [end] : [])]
 }
 
 /** A grammar lesson's practice: a blank for every new point first, then every kind of sentence question, mixed. New questions come first. */
@@ -373,18 +408,21 @@ export function buildGrammarPractice(lesson: readonly GrammarPoint[], opts: Prac
   const round = new Round(all, memory, { prefs: opts.prefs, known: opts.known, first: 'fill' }, rng)
   const written = (c: Candidate) => c.group !== 'written' || round.count((x) => x.group === 'written') < DRILLS_MAX
   round.take(DRILLS_MAX, (c) => c.group === 'written')
+  const talk = talkOf(round)
+  round.take(TALK_MAX, talk)
   const size = Math.min(SESSION_MAX, Math.max(10, opts.size ?? 12) + Math.floor(round.out.length / 2))
   const left = () => size - round.out.length
   const met = new Set(all.filter((c) => memory.of(c.sig)).map((c) => c.item))
   for (const p of lesson) if (!met.has(p.id) && left() > 0) round.take(1, (c) => c.item === p.id && c.type === 'fill')
   // Two "what does it mean" questions at most: they ask about the pattern, not a sentence.
-  const mixed = (c: Candidate) => written(c) && (c.type !== 'pattern' || round.count((x) => x.type === 'pattern') < 2)
+  const mixed = (c: Candidate) => (c.group === 'talk' ? talk(c) : written(c)) && (c.type !== 'pattern' || round.count((x) => x.type === 'pattern') < 2)
   round.take(left(), mixed)
   // Nothing is asked again while the lesson has a question left.
-  round.take(left(), () => true)
+  const any = (c: Candidate) => c.group !== 'talk' || talk(c)
+  round.take(left(), any)
   round.again(left(), mixed)
-  round.again(left(), () => true)
-  return mixTypes(shuffle(round.out.map((c) => c.q), rng), rng)
+  round.again(left(), any)
+  return mixRound(round.out.map((c) => c.q), rng)
 }
 
 /**

@@ -22,6 +22,7 @@ import { CONTENT, DATA, existsSync, listJson, lower, parseLevel, readJson, write
 import type { AuthoredVocab, KanjiNotes } from './lib/checks.ts'
 import { computeManifest, readPinned } from './lib/manifest.ts'
 import { drillsText } from './lib/drills.ts'
+import { extraText } from './lib/extra.ts'
 import { readOldWords } from './lib/oldWords.ts'
 import { AHEAD_FILE, buildAhead, grammarPoints, type AheadContent } from './lib/taught.ts'
 import { hasKanji } from '../src/lib/furigana.ts'
@@ -39,6 +40,7 @@ import {
   type Cloze,
   type ConjReference,
   type Drill,
+  type ExtraFile,
   type GrammarFile,
   type GrammarPoint,
   type Kanji,
@@ -335,6 +337,13 @@ const drills = existsSync(drillFile) ? readJson<Drill[]>(drillFile) : []
 mkdirSync(join(DATA, 'drills'), { recursive: true })
 writeFileSync(join(DATA, 'drills', `${lv}.json`), drillsText(drills), 'utf8')
 console.log(`written questions: ${drills.length}`)
+
+// ---------- more sentences and short talks for practice ----------
+const extraFile = join(CONTENT, 'extra', `${lv}.json`)
+const extra = existsSync(extraFile) ? readJson<ExtraFile>(extraFile) : { sentences: [], dialogues: [] }
+mkdirSync(join(DATA, 'extra'), { recursive: true })
+writeFileSync(join(DATA, 'extra', `${lv}.json`), extraText(extra), 'utf8')
+console.log(`more sentences: ${extra.sentences.length}, talks: ${extra.dialogues.length}`)
 
 // ---------- study path ----------
 const pathFile = join(CONTENT, 'path', `${lv}.json`)

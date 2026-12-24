@@ -1,9 +1,9 @@
 /** A learner who practises a lesson again and again and gets everything right: what is asked twice (scripts/repeat-rate.ts, tests). */
 import { join } from 'node:path'
-import { LEVELS, type Drill, type Level } from '../../src/data/schema.ts'
+import { LEVELS, type Drill, type ExtraFile, type Level } from '../../src/data/schema.ts'
 import { MAX_ASKED, askedSigs, memoryOf, withAsked, type AskedMap } from '../../src/lib/asked.ts'
 import { foldKanji, vocabOrder } from '../../src/lib/foldedKanji.ts'
-import { lessonCtx } from '../../src/lib/practiceGen.ts'
+import { lessonCtx, positionIn } from '../../src/lib/practiceGen.ts'
 import { signature } from '../../src/lib/practiceMix.ts'
 import { buildGrammarPractice, buildVocabPractice, grammarCandidates, vocabCandidates, type PracticeOptions } from '../../src/lib/practiceSession.ts'
 import { typePrefs } from '../../src/lib/practiceTypes.ts'
@@ -26,8 +26,20 @@ const drillsAt = (l: Level): Drill[] => {
 
 export const lessonsOf = (level: Level, kind: LessonKind): number[] => [...new Set((levels.get(level)![kind] as readonly { lesson: number }[]).map((x) => x.lesson))].sort((a, b) => a - b)
 
+const extras = new Map<Level, ExtraFile>()
+/** The further sentences and the talk of a lesson that can be read when it is studied; `all`: when the level is done. */
+function extraAt(level: Level, kind: LessonKind, lesson: number, all: boolean): ExtraFile {
+  const file = join(DATA, 'extra', `${lower(level)}.json`)
+  if (!extras.has(level)) extras.set(level, existsSync(file) ? readJson<ExtraFile>(file) : { sentences: [], dialogues: [] })
+  const { sentences, dialogues } = extras.get(level)!
+  const d = levels.get(level)!
+  const ids = new Set((d[kind] as readonly { id: string; lesson: number }[]).filter((x) => x.lesson === lesson).map((x) => x.id))
+  const ok = (x: { step: string }) => all || positionIn(d.path!, x.step) <= positionIn(d.path!, `${kind}:${lesson}`)
+  return { sentences: sentences.filter((s) => ids.has(s.item) && ok(s)), dialogues: dialogues.filter((x) => x.lesson === `${kind}:${lesson}` && ok(x)) }
+}
+
 /** What the app gives a lesson's practice for a learner of this kind, with a voice and every type on. */
-export function lessonOptions(level: Level, kind: LessonKind, lesson: number, reader: Reader): PracticeOptions {
+export function lessonOptions(level: Level, kind: LessonKind, lesson: number, reader: Reader, all = false): PracticeOptions {
   folded ??= foldKanji([...levels.values()].map((d) => ({ level: d.level, vocab: d.vocab, kanji: d.kanji, lessons: vocabOrder(d.path!) })))
   return {
     prefs: typePrefs([], {}, true),
@@ -35,6 +47,7 @@ export function lessonOptions(level: Level, kind: LessonKind, lesson: number, re
     reader,
     folded: reader === 'chinese' && kind === 'vocab' ? (folded.get(level)?.[lesson] ?? []) : [],
     drills: drillsAt(level).filter((x) => x.step === `${kind}:${lesson}`),
+    extra: extraAt(level, kind, lesson, all),
   }
 }
 

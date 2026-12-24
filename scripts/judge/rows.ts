@@ -34,7 +34,7 @@ export function writeBatches(set: string, rows: readonly Row[], max = MAX) {
     let cur: (typeof batches)[number] | undefined
     for (const r of rows.filter((x) => x.type === type)) {
       const size = r.line.length + (r.head?.length ?? 0)
-      if (!cur || cur.size + size > (type === 'drill' ? Math.min(max, DRILL_CHARS) : max)) batches.push((cur = { type, rows: [], size: 0 }))
+      if (!cur || cur.size + size > (['drill', 'sent', 'talk'].includes(type) ? Math.min(max, DRILL_CHARS) : max)) batches.push((cur = { type, rows: [], size: 0 }))
       cur.rows.push(r)
       cur.size += size
     }
@@ -46,7 +46,7 @@ export function writeBatches(set: string, rows: readonly Row[], max = MAX) {
     const kinds = new Set(b.rows.map((r) => r.line.split(' ')[0]))
     const mine = controls.filter((c) => c.type === b.type && (b.type !== 'drill' || kinds.has(c.line.split(' ')[0])))
     const rng = rngOf(`${set}${i}`)
-    for (let k = 0; k < Math.min(b.type === 'drill' ? 5 : 3, mine.length); k++) {
+    for (let k = 0; k < Math.min(['drill', 'sent', 'talk'].includes(b.type) ? 5 : 3, mine.length); k++) {
       const c = mine[Math.floor(rng() * mine.length)]
       if (!b.rows.includes(c)) b.rows.splice(1 + Math.floor(rng() * b.rows.length), 0, c)
     }

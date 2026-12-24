@@ -32,7 +32,9 @@ import {
   vocabItemProblems,
   zodProblems,
 } from './lib/checks.ts'
+import { readFileSync } from 'node:fs'
 import { drillProblems, itemsOf, lostWords } from './lib/drills.ts'
+import { dialogueProblems, extraText, sentenceProblems } from './lib/extra.ts'
 import { computeManifest, levelCounts, sameCounts } from './lib/manifest.ts'
 import { readOldWords } from './lib/oldWords.ts'
 import { computeParticles, loadTokenizer, PARTICLES_FILE } from './lib/particles.ts'
@@ -77,6 +79,7 @@ import {
   VocabItemSchema,
   type CheckpointData,
   type Drill,
+  type ExtraFile,
   type GrammarFile,
   type KanjiFile,
   type Level,
@@ -421,6 +424,32 @@ for (const file of listJson(join(DATA, 'path'))) {
       const lost = shorter.has(d.id) ? [] : lostWords(d)
       if (lost.length) add(`drills/${lv}.json`, d.id, [`the corrected sentence has lost 「${lost.join('、')}」`])
       if (!steps.has(d.step)) add(`drills/${lv}.json`, d.id, [`no step ${d.step} on the path`])
+    }
+  }
+}
+
+// ---------- more sentences and short talks for practice ----------
+{
+  const all = LEVELS.map((l) => loadLevel(l, new Map())).filter((d): d is LevelData => !!d)
+  const items = itemsOf(all)
+  const tokenizer = (await loadTokenizer()) as unknown as FullTokenizer
+  for (const level of LEVELS) {
+    const lv = level.toLowerCase()
+    const name = `extra/${lv}.json`
+    const [source, built] = [join(CONTENT, 'extra', `${lv}.json`), join(DATA, 'extra', `${lv}.json`)]
+    if (!existsSync(built) || readFileSync(built, 'utf8').replaceAll('\r', '') !== extraText(existsSync(source) ? readJson<ExtraFile>(source) : { sentences: [], dialogues: [] })) problems.push(`${name} is stale (run npm run data:merge)`)
+    if (!existsSync(built)) continue
+    const { sentences, dialogues } = readJson<ExtraFile>(built)
+    const seen = new Set<string>()
+    for (const s of sentences) {
+      if (seen.has(s.id)) add(name, s.id, ['duplicate id'])
+      seen.add(s.id)
+      add(name, s.id, sentenceProblems(s, items, tokenizer))
+    }
+    for (const d of dialogues) {
+      if (seen.has(d.id)) add(name, d.id, ['duplicate id'])
+      seen.add(d.id)
+      add(name, d.id, dialogueProblems(d))
     }
   }
 }

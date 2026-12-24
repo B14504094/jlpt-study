@@ -149,7 +149,7 @@ export function storedDerived(checked: ReadonlyMap<Level, CheckedFile>): Stored[
 }
 
 /** The fewest wrong options a question may have: topic pages also ask "着て or 切って?", with two choices. */
-const fewest = (key: string) => (/^od[dk]:/.test(key) ? 3 : key.startsWith('topic') ? 1 : 2)
+const fewest = (key: string) => (/^od[dk]:/.test(key) ? 3 : key.startsWith('topic') ? 1 : key.startsWith('sent:') ? 3 : 2)
 
 /**
  * The rule of the question bank: every question the app can ask was passed by two judges as it is now, with no

@@ -31,8 +31,10 @@ import { createHash } from 'node:crypto'
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 import type { Plugin } from 'vite'
-import { OLD_LESSON, type Drill, type GrammarPoint, type Kanji, type KanjiWord, type KanjiWordRest, type Level, type Localized, type VocabItem } from '../src/data/schema.ts'
+import { OLD_LESSON, type Drill, type ExtraFile, type GrammarPoint, type Kanji, type KanjiWord, type KanjiWordRest, type Level, type Localized, type PathFile, type VocabItem } from '../src/data/schema.ts'
 import { expandGrammar, expandKanji, expandVocab, type CheckedFile, type Lookup } from '../src/lib/checked.ts'
+import type { LessonExtra } from '../src/lib/extra.ts'
+import { pathStepKey } from '../src/lib/path.ts'
 import { foldKanji, vocabOrder } from '../src/lib/foldedKanji.ts'
 import { searchDocs, type TopicSource } from '../src/lib/search.ts'
 
@@ -116,7 +118,10 @@ export function lessonData(root: string): Plugin {
     const old = read<(Lessoned & { word: string })[]>(file('old', lv), watch) ?? []
     // The written questions: each with the lesson it belongs to.
     const drills = read<Drill[]>(file('drills', lv), watch) ?? []
-    return { vocab, old, grammarFile, kanjiFile, strokes, reading, listening, drills }
+    // More sentences and short talks for practice, with their lessons.
+    const extra = read<ExtraFile>(file('extra', lv), watch) ?? { sentences: [], dialogues: [] }
+    const path = read<PathFile>(file('path', lv), watch)
+    return { vocab, old, grammarFile, kanjiFile, strokes, reading, listening, drills, extra, path }
   }
   // Topics with sections at a level; the topic page itself at its easiest level.
   const topicsAt = (level: Level, watch: (p: string) => void): TopicSource[] => {
@@ -164,6 +169,23 @@ export function lessonData(root: string): Plugin {
     return [...(kind === 'vocab' && d.old.length ? [[OLD_LESSON, OLD_LESSON] as [number, number]] : []), ...packRanges(lessons.length, LESSONS_PER_FILE[kind][lv])]
   }
 
+  /** `extra`: the lesson's further sentences and talk (src/lib/extra.ts), and what those that wait for a later lesson wait for. */
+  const extraOf = (d: ReturnType<typeof level>, step: string, own: readonly { id: string }[]): { extra?: LessonExtra } => {
+    const ids = new Set(own.map((x) => x.id))
+    const sentences = d.extra.sentences.filter((s) => ids.has(s.item))
+    const dialogues = d.extra.dialogues.filter((x) => x.lesson === step)
+    if (!sentences.length && !dialogues.length) return {}
+    const steps = d.path?.stages.flatMap((s) => s.steps).map(pathStepKey) ?? []
+    const itemsAt = (key: string) => {
+      const [kind, n] = key.split(':')
+      const all: readonly (Lessoned & { id?: string })[] = kind === 'vocab' ? d.vocab : kind === 'grammar' ? (d.grammarFile?.points ?? []) : []
+      return all.filter((x) => x.lesson === Number(n)).map((x) => x.id!)
+    }
+    const waits = [...new Set([...sentences, ...dialogues].map((x) => x.step))].filter((s) => steps.indexOf(s) > steps.indexOf(step))
+    const later = Object.fromEntries(waits.map((s) => [s, { ids: itemsAt(s), taught: steps.slice(0, steps.indexOf(s) + 1).reduce((n, x) => n + itemsAt(x).length, 0) }]))
+    return { extra: { sentences, dialogues, ...(waits.length && { later }) } }
+  }
+
   /** { lesson: its data } for the lessons of one file. */
   const packOf = (kind: PackKind, lv: Code, first: number, last: number, watch: (p: string) => void): Record<number, unknown> => {
     const d = level(lv, watch)
@@ -181,6 +203,7 @@ export function lessonData(root: string): Plugin {
       return {
         ...Object.fromEntries(own.filter((x) => stored[x.id]).map((x) => [x.id, expand(x, stored[x.id])])),
         ...(drills.length ? { drills, others } : {}),
+        ...extraOf(d, `${kind.split('-')[0]}:${lesson}`, own),
       }
     }
     const one = (lesson: number): unknown => {

@@ -33,6 +33,25 @@ const checkedFiles = readChecked()
 const BY_CONSTRUCTION = new Set(['flash', 'write', 'memory'])
 const TYPED_BY_CONSTRUCTION = new Set([undefined, 'dictation', 'number', 'numbers'])
 
+/** A further sentence (lib/extra.ts): asked in several ways, all on the sentence and the options that were passed. */
+function extraProblem(q: Question, key: string): string | undefined {
+  const [, id, way] = key.split(':')
+  const s = storedByKey().get(`sent:${id}`)
+  if (!s) return `${key} was never passed`
+  const bad = ledgerProblem(s, ledger)
+  if (bad) return `${key} ${bad}`
+  if (q.kind === 'type') return ['typed', 'heard'].includes(way) ? undefined : `${key} on a typed question`
+  if (q.kind !== 'mc') return `${key} on a ${q.kind} question`
+  const options = q.options.map(shown)
+  const wrong = options.filter((_, i) => i !== q.answer)
+  if (new Set(options).size !== options.length) return `${key} shows an option twice`
+  const bare = (x: string) => x.replace(/\[[^\]]*\]/g, '')
+  const allowed = way === 'read' ? words.get(q.itemIds[0])!.checked!.kr! : s.w.map(bare)
+  if (!way && options[q.answer] !== bare(s.a)) return `${key} has an answer the judges did not pass`
+  const more = extra(wrong, allowed)
+  return more.length ? `${key} shows options the judges did not pass: ${more.join(' / ')}` : undefined
+}
+
 const extra = (have: readonly string[], allowed: readonly string[]) => have.filter((x) => !allowed.includes(x))
 
 export function judgedProblem(q: Question): string | undefined {
@@ -61,6 +80,7 @@ export function judgedProblem(q: Question): string | undefined {
   if (type === 'typed' && q.kind === 'type') return direct(`${shown(q.sentence!)} ${P(q.base!)}`, q.reading)
   if (type === 'cz' && q.kind === 'type') return direct(shown(q.sentence!), q.reading)
   if (type === 'rewrite' && q.kind === 'type') return ledger[key] ? undefined : `${key} was never passed`
+  if (type === 'sent') return extraProblem(q, key)
   const s = storedByKey().get(key)
   if (!s) return `${key} has no stored options`
   const bad = ledgerProblem(s, ledger)
@@ -84,7 +104,7 @@ export function judgedProblem(q: Question): string | undefined {
   const answer = options[q.answer]
   const wrong = options.filter((_, i) => i !== q.answer)
   if (new Set(options).size !== options.length) return `${key} shows an option twice`
-  let allowed = s.w
+  let allowed = type === 'talk' ? s.w.map((x) => x.replace(' | ', '／')) : s.w
   if (type === 'm') {
     const ids = checkedFiles.get(key.slice(2, 4).toUpperCase() as Level)!.vocab[key.slice(2)].m.map((id) => words.get(id)!)
     allowed = ids.flatMap((v) => [v.word, shown({ t: 'loc', text: meaningText(v) })])

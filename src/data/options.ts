@@ -8,6 +8,7 @@
  * The written questions of a lesson (src/lib/drills.ts) are in the same file.
  */
 import { lessonData } from 'virtual:lesson-data'
+import { NO_EXTRA, type LessonExtra } from '../lib/extra.ts'
 import { optionKind, type OptionItem } from '../lib/optionScope.ts'
 import { positionIn } from '../lib/practiceGen.ts'
 import { SPEED_MIN_ITEMS } from '../lib/speedRound.ts'
@@ -19,6 +20,8 @@ type OptionFile = Readonly<Record<string, OptionItem['checked']>> & {
   readonly drills?: readonly Drill[]
   /** The words and points of other lessons that `drills` are about. */
   readonly others?: readonly (VocabItem | GrammarPoint)[]
+  /** More sentences for its items, and a short talk (src/lib/extra.ts). */
+  readonly extra?: LessonExtra
   /** Grammar: the verbs its sentences are rewritten with, of any level. */
   readonly verbs?: readonly VocabItem[]
   /** Kanji: what questions use of the words under them. */
@@ -88,6 +91,7 @@ export interface LessonExtras {
   points: readonly GrammarPoint[]
   /** The verbs that the lesson's sentences are rewritten with. */
   verbs: readonly VocabItem[]
+  extra: LessonExtra
 }
 
 /** For a lesson by its step (`vocab:3`). Fails when the file does not load. */
@@ -105,6 +109,7 @@ export async function loadExtras(level: Level, step: string): Promise<LessonExtr
     words: others.filter((x): x is VocabItem => optionKind(x.id) === 'vocab'),
     points: others.filter((x): x is GrammarPoint => optionKind(x.id) === 'grammar'),
     verbs: file.verbs ?? [],
+    extra: file.extra ?? NO_EXTRA,
   }
 }
 

@@ -1,4 +1,5 @@
 /** What one lesson's practice is made of. */
+import { NO_EXTRA, type LessonExtra } from '../lib/extra.ts'
 import type { FoldedKanji } from '../lib/foldedKanji.ts'
 import type { KanjiParts } from '../lib/kanjiPractice.ts'
 import { lessonOptionItems } from '../lib/optionScope.ts'
@@ -24,6 +25,8 @@ export interface PracticeContent {
   folded: readonly FoldedKanji[]
   /** The written questions of the lesson. */
   drills: readonly Drill[]
+  /** More sentences for its items, and a short talk. */
+  extra: LessonExtra
 }
 
 /** The lesson's own files with its judged options (each file has several lessons), never the whole level. */
@@ -38,7 +41,7 @@ export async function loadPractice(level: Level, { kind, lesson, to }: PracticeS
       loadKanjiParts().catch(() => undefined),
       loadOptions(lessons.flatMap((l) => lessonOptionItems(data, kind, l))),
     ])
-    return { data, words, strokes, parts, folded: [], drills: [] }
+    return { data, words, strokes, parts, folded: [], drills: [], extra: NO_EXTRA }
   }
   const [data, extras, folded] = await Promise.all([
     loadLevel(level, kind === 'vocab' ? { vocab: [lesson], path: true } : { grammar: [lesson], path: true }),
@@ -48,5 +51,5 @@ export async function loadPractice(level: Level, { kind, lesson, to }: PracticeS
   await loadOptions(lessonOptionItems(data, kind, lesson))
   // With what its questions use of other lessons: the items of the written ones, the verbs that sentences are rewritten with.
   const more = [...extras.words, ...extras.verbs.filter((v) => v.level === level)]
-  return { data: withItems(data, more, extras.points), words: data.vocabById, folded, drills: extras.drills }
+  return { data: withItems(data, more, extras.points), words: data.vocabById, folded, drills: extras.drills, extra: extras.extra }
 }

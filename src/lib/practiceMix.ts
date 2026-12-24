@@ -12,8 +12,9 @@ import { practiceType, type PracticeType } from './practiceTypes.ts'
  * - `written`: the written questions (lib/drills.ts)
  * - `sentence`: a word or a pattern in a sentence
  * - `game`: matching and memory pairs
+ * - `talk`: a short talk or message with a question (lib/extra.ts)
  */
-export type MixGroup = 'typedKanji' | 'reading' | 'written' | 'sentence' | 'game' | 'other'
+export type MixGroup = 'typedKanji' | 'reading' | 'written' | 'sentence' | 'game' | 'talk' | 'other'
 
 /** Kinds that ask how a word is read. */
 export const READING_KINDS: readonly PracticeType[] = ['kanjiReading', 'typedReading']
@@ -50,6 +51,7 @@ export const signature = (q: Question): string =>
 /** The group of a question, and whether it asks for a reading in any way (also a written one or a game). */
 export function mixOf(q: Question): { group: MixGroup; reading: boolean } {
   const type = practiceType(q)
+  if (q.key?.startsWith('talk:')) return { group: 'talk', reading: false }
   if (q.drill) return { group: 'written', reading: q.drill === 'sameKanji' }
   if (q.kind === 'match' || q.kind === 'memory') return { group: 'game', reading: readingGame(q) }
   if (q.kind === 'type' && q.variant === 'kanjiReading') return { group: 'typedKanji', reading: true }

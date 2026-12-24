@@ -8,9 +8,10 @@
  * (`redo`) go on top of what is there. The judges' notes in .judge are not on main: see PROGRESS.md.
  */
 import { mkdirSync, writeFileSync } from 'node:fs'
-import { LEVELS, type Drill, type Level, type Tag } from '../../src/data/schema.ts'
+import { LEVELS, type Drill, type ExtraFile, type Level, type Tag } from '../../src/data/schema.ts'
 import { MIN_WRONG, spellingsFor, type CheckedFile, type FalseFriendTrap, type OwnSentence, type StoredGrammar, type StoredKanji, type StoredVocab } from '../../src/lib/checked.ts'
 import { drillsText } from '../lib/drills.ts'
+import { extraText } from '../lib/extra.ts'
 import { batchProblem, lettersOf, load, readVerdicts, type Index, type Verdict } from './verdicts.ts'
 import { ctxFor, neverInContext, sayable, taughtWords } from './candidates.ts'
 import { authored, byId, controlRows, derived, files, forms, type Row } from './sets.ts'
@@ -295,6 +296,18 @@ function applyRow(r: Row, A: Verdict, B: Verdict) {
       passed.set(r.key, { ...r, w })
       return
     }
+    case 'sent':
+    case 'talk': {
+      // T: another word could be typed there, given the meaning. It is still a question with options.
+      const more = [...flagged].filter((f) => !L.includes(f) && !(type === 'sent' && f === 'T'))
+      const w = keep(r.w, L, 9)
+      if (more.length || w.length < (type === 'sent' ? 3 : 2)) return fail()
+      if (!bothOk && w.length === r.w.length && !flagged.has('T')) return fail()
+      if (flagged.has('T')) untyped.add(id)
+      if (w.length < r.w.length) shorterExtra.set(r.key, r.w.map((_, i) => !flagged.has(L[i])))
+      passed.set(r.key, { ...r, w })
+      return
+    }
     default:
       if (!bothOk) return fail()
       passed.set(r.key, r)
@@ -318,6 +331,25 @@ function shortenDrills() {
   console.log(`${shorter.size} written questions lost an option`)
 }
 
+/** The same for the further sentences and talks; `untyped`: sentences that are only asked with options. */
+const shorterExtra = new Map<string, boolean[]>()
+const untyped = new Set<string>()
+function shortenExtra() {
+  if (!shorterExtra.size && !untyped.size) return
+  for (const l of LEVELS) {
+    const file = `content/extra/${l.toLowerCase()}.json`
+    const x = readJson<ExtraFile>(file, { sentences: [], dialogues: [] })
+    const cut = <T,>(key: string, wrong: T[]) => (shorterExtra.get(key)?.length === wrong.length ? wrong.filter((_, i) => shorterExtra.get(key)![i]) : wrong)
+    for (const s of x.sentences) {
+      s.wrong = cut(`sent:${s.id}`, s.wrong)
+      if (untyped.has(s.id)) s.typed = false
+    }
+    for (const d of x.dialogues) d.questions.forEach((q, i) => (q.wrong = cut(`talk:${d.id}:${i}`, q.wrong)))
+    if (x.sentences.length || x.dialogues.length) for (const f of [file, `src/data/extra/${l.toLowerCase()}.json`]) writeFileSync(f, extraText(x))
+  }
+  console.log(`${shorterExtra.size} further questions lost an option; ${untyped.size} sentences are only asked with options`)
+}
+
 /** The rows read in these sets, by the question they decide on (`rowKey`). */
 const readNow = new Map<string, Row[]>()
 /** One row gives both kanji-word questions of a word, and the homophone pairs of a word are numbered in the rows. */
@@ -338,7 +370,7 @@ for (const set of sets) {
   for (const b of index) {
     const A = readVerdicts(set, 'A', b.batch)
     const B = readVerdicts(set, 'B', b.batch)
-    const copied = b.type === 'drill' ? answers : undefined
+    const copied = ['drill', 'sent', 'talk'].includes(b.type) ? answers : undefined
     const [a, z] = [batchProblem(b.keys, A, controls, copied), batchProblem(b.keys, B, controls, copied)]
     const p = [a && `A: ${a}`, z && `B: ${z}`].filter(Boolean).join('; ')
     if (p) {
@@ -355,6 +387,7 @@ for (const set of sets) {
 }
 
 shortenDrills()
+shortenExtra()
 
 // Drop entries with nothing in them, and orders past the point's exercises.
 for (const f of checked.values())

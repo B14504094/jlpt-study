@@ -6,6 +6,7 @@
  *   npx tsx scripts/extra.ts place n5               works out every lesson again (after moving lessons of the path)
  *   npx tsx scripts/extra.ts fails n5 <out.txt>     takes out what the judges did not pass (.judge/fails.json), as a draft with their notes
  *   npx tsx scripts/extra.ts drop n5 <id> …         takes some out
+ *   npx tsx scripts/extra.ts lighten n5             takes away surplus options that make a sentence wait (before it is judged)
  *   npx tsx scripts/extra.ts count n5               how many every item has
  *
  * Run `npm run data:merge -- n5` after a change; two judges read them before they are published (scripts/judge).
@@ -47,10 +48,40 @@ const place = (sentences: readonly ExtraSentence[], dialogues: readonly Dialogue
   placeTexts([...sentences.map((s) => ({ id: s.id, items: [s.item], texts: extraTexts(s) })), ...dialogues.map((d) => ({ id: d.id, items: lessonItems(d.lesson).slice(0, 1), texts: dialogueTexts(d) }))], level, readers, detector, grammar)
 
 const index = stepIndex(readers[0])
+/** Which words of a sentence are of later lessons, for the writer. */
+const reason = (s: ExtraSentence): string => {
+  const own = at(ownStep(s.item))
+  const words = (text: string) =>
+    (tokenizer.tokenize(stripFurigana(text)) as { basic_form: string; surface_form: string; pos: string }[]).flatMap((t) => {
+      if (/^(助詞|助動詞|記号)$/.test(t.pos)) return []
+      const v = [...items.words.values()].filter((x) => x.level === level && (x.word === t.basic_form || x.word === t.surface_form || x.reading === t.surface_form)).sort((a, b) => a.lesson - b.lesson)[0]
+      return v && at(`vocab:${v.lesson}`) > own + 5 ? [`${v.word} vocab:${v.lesson}`] : []
+    })
+  const [inside, choices] = [words(extraSentence(s)), s.wrong.flatMap(words)]
+  return `「${stripFurigana(extraSentence(s))}」 from ${s.step}${inside.length ? `; in it: ${[...new Set(inside)].join(', ')}` : ''}${choices.length ? `; options: ${[...new Set(choices)].join(', ')}` : ''}${inside.length + choices.length ? '' : '; a form or pattern taught later'}`
+}
+/** A sentence with fewer wrong options (three at least) where that lets it be asked ten steps earlier. */
+function lighten(xs: readonly ExtraSentence[]): number {
+  const waits = xs.filter((s) => s.wrong.length > 3 && at(s.step) > at(ownStep(s.item)))
+  const each = placeTexts(waits.flatMap((s) => extraTexts(s).map((t, i, all) => ({ id: `${s.id}/${i}`, items: [s.item], texts: i ? [all[0], t] : [t] }))), level, readers, detector, grammar)
+  let n = 0
+  for (const s of waits) {
+    const steps = s.wrong.map((_, i) => at(each.get(`${s.id}/${i + 1}`)?.step ?? s.step))
+    const best = Math.max(...[...steps].sort((a, b) => a - b).slice(0, 3))
+    if (best > at(s.step) - 10) continue
+    s.wrong = s.wrong.filter((_, i) => steps[i] <= best)
+    s.step = each.get(`${s.id}/${steps.indexOf(best) + 1}`)!.step!
+    n++
+  }
+  return n
+}
 const at = (step: string) => index.get(`${level}:${step}`) ?? 0
 const ownStep = (id: string) => (items.words.has(id) ? `vocab:${items.words.get(id)!.lesson}` : `grammar:${items.points.get(id)!.lesson}`)
 
-if (command === 'place') {
+if (command === 'lighten') {
+  console.log(`${lighten(has.sentences)} sentences lost options that would have made them wait`)
+  save()
+} else if (command === 'place') {
   const places = place(has.sentences, has.dialogues)
   let moved = 0
   for (const x of [...has.sentences, ...has.dialogues]) {
@@ -131,12 +162,18 @@ if (command === 'place') {
     // A word whose sentences all wait for a much later lesson has nothing new to ask for weeks.
     const waits = new Map<string, number>()
     for (const x of ok(sentences)) waits.set(x.value.item, Math.min(waits.get(x.value.item) ?? 999, at(x.value.step) - at(ownStep(x.value.item))))
-    const late = [...waits].filter(([, w]) => w > 25)
-    if (late.length) console.log(`hint: every sentence of these words uses words of much later lessons; give each one a sentence with easier words if you can: ${late.map(([id, w]) => `${items.words.get(id)?.word ?? id} (+${w} steps)`).join(', ')}`)
+    // (In the first lessons hardly any words are known: it cannot be helped there.)
+    const late = [...waits].filter(([id, w]) => w > 12 && at(ownStep(id)) - at('vocab:1') > 15)
+    if (late.length) {
+      console.log('hint: both sentences of these words have to wait for much later lessons. Give each word ONE sentence with words and grammar taught by its own lesson or soon after (the lessons are in words.md); what makes them wait:')
+      for (const [id, w] of late) console.log(`   ${items.words.get(id)?.word ?? id} (${ownStep(id)}, +${w} steps): ${ok(sentences).filter((x) => x.value.item === id).map((x) => reason(x.value)).join(' ／ ')}`)
+    }
     const lateTalks = ok(dialogues).filter((x) => at(x.value.step) - at(x.value.lesson) > 12)
     if (lateTalks.length) console.log(`hint: these dialogues use words of much later lessons; use easier words if you can: ${lateTalks.map((x) => `${x.value.lesson} (can be asked from ${x.value.step})`).join(', ')}`)
   }
   if (command === 'add') {
+    const lighter = lighten(ok(sentences).map((x) => x.value))
+    if (lighter) console.log(`${lighter} sentences lost options that would have made them wait`)
     const next = (key: string, ids: readonly string[]) => (last[key] = Math.max(last[key] ?? 0, 0, ...ids.map((id) => Number(id.split('-')[2]))) + 1)
     for (const x of ok(sentences)) has.sentences.push({ ...x.value, id: `${code}-s-${String(next(`${code}-s`, has.sentences.map((s) => s.id))).padStart(4, '0')}` })
     for (const x of ok(dialogues)) has.dialogues.push({ ...x.value, id: `${code}-t-${String(next(`${code}-t`, has.dialogues.map((d) => d.id))).padStart(3, '0')}` })

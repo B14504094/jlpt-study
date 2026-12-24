@@ -1,9 +1,10 @@
 /** The questions of each set, as judge rows (see rows.ts). */
+import { EXTRA_CONTROLS } from './extraControls.ts'
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import {
   LEVELS,
   type CheckpointData,
-  type Drill,
+  type Drill, type ExtraFile,
   type Level,
   type ListeningItem,
   type Localized,
@@ -89,6 +90,37 @@ export function drillRows(level: Level): Row[] {
   })
 }
 
+/** Markup with its readings, as a judge checks them: 薬[くすり]. */
+const R = (s: string) => s.replace(/\{([^|{}]+)\|([^{}]+)\}/g, '$1[$2]')
+const two = (x: Localized) => `${x.en} | ${x.zhHant}`
+
+/**
+ * The further sentences of the words and points, and the questions on the short talks (content/extra). The judges see the
+ * furigana, too: nobody else reads these before a learner does.
+ */
+export function extraRows(level: Level): Row[] {
+  const { sentences, dialogues } = dataFile<ExtraFile>(`extra/${level.toLowerCase()}.json`)
+  const points = new Map(files.get(level)!.grammar.map((p) => [p.id, p]))
+  const out: Row[] = []
+  // Of one word after another, as they are read best.
+  for (const s of [...sentences].sort((a, b) => (a.item < b.item ? -1 : a.item > b.item ? 1 : a.id < b.id ? -1 : 1))) {
+    const v = byId.get(s.item)
+    const p = points.get(s.item)
+    const head = v ? `${v.word}[${v.reading}] ＝ ${gloss(v)} ・ already in the lesson: ${v.example.ja}` : `${p!.pattern} ＝ ${both(p!.meaning)} ・ already in the lesson: ${p!.examples.map((e) => P(e.furigana)).join(' ')}`
+    const q = `${R(s.ja)} ## meaning: ${two(s)}`
+    const w = s.wrong.map(R)
+    out.push({ key: `sent:${s.id}`, type: 'sent', level, q, a: R(s.right), w, head, line: `${q} ✔ ${R(s.right)} ✘ ${opts(w)}` })
+  }
+  for (const d of dialogues) {
+    const head = `${two(d.scene)}\n${d.lines.map((l) => `- ${R(l.ja)} ＝ ${two(l)}`).join('\n')}`
+    d.questions.forEach((x, i) => {
+      const [q, a, w] = [`ask: ${two(x.ask)} ## why: ${two(x.why)}`, two(x.right), x.wrong.map(two)]
+      out.push({ key: `talk:${d.id}:${i}`, type: 'talk', level, q: `${head}\n${q}`, a, w, head, line: `${q} ✔ ${a} ✘ ${opts(w)}` })
+    })
+  }
+  return out
+}
+
 export function authored(): Row[] {
   const out: Row[] = []
   for (const l of LEVELS) {
@@ -123,7 +155,7 @@ export function authored(): Row[] {
     for (const it of d.listening)
       out.push(mc('listening', l, `listen:${it.id}`, `[${it.format}] ${[it.setup && P(it.setup), ...it.script.map((s) => `${s.speaker}：${P(s.ja)}`), it.question && `Q: ${P(it.question)}`].filter(Boolean).join(' / ')}`, it.options.map(P), it.answer))
   }
-  for (const l of LEVELS) out.push(...drillRows(l))
+  for (const l of LEVELS) out.push(...drillRows(l), ...extraRows(l))
   for (const f of topicFiles())
     for (const at of f.levels)
       for (const s of at.sections)
@@ -620,6 +652,8 @@ export function controlRows(types: readonly string[]): Row[] {
     ['usage ## 丁寧 ## meaning: The shop assistant explained it to me politely. | 店員很有禮貌地為我說明。 ## why: 丁寧 is polite, or done with care. | 「丁寧」是有禮貌、仔細。', '店の人が、丁寧に説明してくれました。', ['このスープは、とても丁寧で甘いです。', '母はいつも、一字一字丁寧に手紙を書きます。', '丁寧なお金がないので、買えません。'], 'b'],
     ['usage ## 都合 ## meaning: Next Monday does not suit me. | 下星期一我不方便。 ## why: 都合 is the weather on a day. | 「都合」是當天的天氣。', '来週の月曜日は、都合が悪いです。', ['このカメラは、都合が悪くて写真が撮れません。', '昨日から、おなかの都合が悪いです。'], 'order'],
   ]
+  for (const [q, a, w, bad] of EXTRA_CONTROLS.sent) add('sent', q, a, w, `${q} ✔ ${a} ✘ ${opts(w)}`, bad)
+  for (const [head, q, a, w, bad] of EXTRA_CONTROLS.talk) if (types.includes('talk')) out.push({ key: `control:talk:${out.length}`, type: 'talk', level: 'all', q, a, w, head, line: `${q} ✔ ${a} ✘ ${opts(w)}`, data: { bad } })
   for (const [q, a, w, bad] of DRILLS) add('drill', q, a, w, `${q} ✔ ${a} ✘ ${opts(w)}`, bad)
   const PROBE: [string, string, string, string[], string, string?][] = [
     ['paraphrase', '母は料理が上手です。', '母は料理がうまいです。', ['母は料理が得意です。', '母は料理が嫌いです。', '母は料理をしません。'], 'a'],
