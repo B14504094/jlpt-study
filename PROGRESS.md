@@ -506,3 +506,13 @@ the next begins, and gets its part in `CONTENT-REVIEW.md`. Work is on branch `co
   Each kind has its switch in Settings and in the quiz builder; somebody who had chosen "JLPT types only" before keeps
   the five kinds that are not in the exam switched off. 用法 counts as an exam type and starts at N4.
 - The questions of a lesson come with its options file, so no page loads more files than before.
+
+### N5 (2026-12-24)
+- 403 questions drafted by two writers, all read twice by two judges, with 5 planted faulty ones in every batch (52 of 52 caught by at
+  least one judge). Batches hold at most about 60 questions: in larger ones a judge lost count, so every verdict line now
+  repeats the start of the right answer and `apply.ts` refuses a batch in which it does not match.
+- The first reading turned down 53, which were written again; the second 19, of which most were rewritten once more. What the
+  judges find again and again stands in the writers' instructions (mistakes that natives do say, a sentence that can be put
+  right in two places, scenes that do not force the answer, verbs whose kanji gives them away).
+- を with 好き and ほしい is not asked as a mistake: many native speakers say it.
+- The N5 path has 121 steps now (two more word lessons).

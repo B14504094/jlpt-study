@@ -286,7 +286,7 @@ test.describe('desktop, dark, Chinese', () => {
     await start(page, { lang: 'en', theme: 'dark' })
     await page.goto('./#/settings')
     await unfold(page, 'type-switches')
-    for (const name of ['Sentence building', 'Find the mistake', 'Type the blank', 'Rewrite the sentence', 'Dictation']) {
+    for (const name of ['Sentence building', 'Find the mistake', 'Type the blank', 'Rewrite the sentence', 'Dictation', 'Common mistakes']) {
       const sw = page.getByRole('switch', { name, exact: true })
       await expect(sw).toHaveAttribute('aria-checked', 'true')
       await sw.click()
@@ -298,7 +298,7 @@ test.describe('desktop, dark, Chinese', () => {
       const q = page.getByTestId('question')
       await expect(done.or(q)).toBeVisible()
       if (await done.isVisible()) break
-      expect(['fill', 'order', 'pattern']).toContain(await q.getAttribute('data-type'))
+      expect(['fill', 'order', 'pattern', 'similar']).toContain(await q.getAttribute('data-type'))
       await page.keyboard.press('1')
       await expect(page.getByTestId('feedback')).toBeVisible()
       await page.getByTestId('next').click()

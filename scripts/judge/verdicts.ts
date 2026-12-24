@@ -21,8 +21,12 @@ export function readVerdicts(set: string, judge: string, batch: string): Map<num
   for (const line of readFileSync(file, 'utf8').split(/\r?\n/)) {
     const m = /^\s*(\d+)\.?\s+(ok|x)\b\s*([^|=]*)(?:=\s*([^|]*))?(?:\|\s*(.*))?$/i.exec(line)
     if (!m) continue
+    // the copied answer may stand after the reason: `7 x a | … can be said = 飲みます`
+    const late = m[4] ? undefined : /^(.*)\s=\s*([^=]+)$/.exec(m[5] ?? '')
+    const why = late ? late[1] : m[5]
+    const echo = (m[4] ?? late?.[2])?.trim()
     const flags = m[3].trim().split(/[,、\s]+/).filter(Boolean)
-    out.set(Number(m[1]), { ok: m[2].toLowerCase() === 'ok', flags, why: (m[5] ?? '').trim(), ...(m[4]?.trim() && { echo: m[4].trim() }) })
+    out.set(Number(m[1]), { ok: m[2].toLowerCase() === 'ok', flags, why: (why ?? '').trim(), ...(echo && { echo }) })
   }
   return out
 }
