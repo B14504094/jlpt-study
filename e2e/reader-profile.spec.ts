@@ -170,8 +170,10 @@ test('a reader of Chinese is asked for readings in a vocabulary lesson, with at 
     if (kind === 'type') {
       await page.getByTestId('reading-input').fill('a')
       await page.getByTestId('reading-input').press('Enter')
-    } else if (kind === 'mc') await page.getByTestId('option-0').click()
-    else break
+    } else if (kind === 'mc' || kind === 'spot') await page.getByTestId('option-0').click()
+    // (The matching game ends a lesson.)
+    else if (kind === 'match') break
+    else throw new Error(`a kind this test cannot answer: ${kind}`)
     await expect(page.getByTestId('feedback')).toBeVisible()
     await page.getByTestId('next').click()
     await expect(page.getByTestId('feedback')).toHaveCount(0)
