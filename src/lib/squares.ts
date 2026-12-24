@@ -53,9 +53,9 @@ const HELPS = /^(くださ|せん|いまし|いませ|ます|ました|ません
 
 const HOLE = '\uE000'
 
-/** Words with a particle or an ending inside that a segmenter takes apart. */
+/** Words a segmenter takes apart although they have to stay whole: a particle or an ending inside, or a long compound. */
 const WHOLE =
-  /間に合|気に入|気を付け|世話にな|男の人|女の人|取り替|書き取|聞き取|差し支|突き当|乗り越|話し中|酔っ払|打ち消|噛み切|送り仮名|代わる代わる|つり革|真っ二つ|きまり悪|ねじ回|さ来[年月週]|か月|かみそり|ひらがな|いってまいり|いってらっしゃ|おかまいなく|おいでにな|ご覧にな|ひっくり返|たどり着|話しかけ|日の出|寄りかか|見せびらか|浮かべ|振る舞|立て替|甘やか|騒がし|役に立/g
+  /間に合|気に入|気を付け|世話にな|男の人|女の人|取り替|書き取|聞き取|差し支|突き当|乗り越|話し中|酔っ払|打ち消|噛み切|送り仮名|代わる代わる|つり革|真っ二つ|きまり悪|ねじ回|さ来[年月週]|か月|かみそり|ひらがな|いってまいり|いってらっしゃ|おかまいなく|おいでにな|ご覧にな|ひっくり返|たどり着|話しかけ|日の出|寄りかか|見せびらか|浮かべ|振る舞|立て替|甘やか|騒がし|役に立|再生可能|在宅勤務/g
 
 let segmenter: Intl.Segmenter | null | undefined
 /** Word starts of a text. Without Intl.Segmenter: where hiragana turns into kanji or katakana. */

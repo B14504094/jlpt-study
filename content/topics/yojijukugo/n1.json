@@ -683,23 +683,6 @@
           "answer": 0,
           "translation": { "en": "Medicine is making progress day by day.", "zhHant": "醫學日新月異。" },
           "explain": { "en": "Japanese says {日進月歩|にっしんげっぽ}: forward every day, a step every month.", "zhHant": "日語說「{日進月歩|にっしんげっぽ}」：每天前進、每月進步。" }
-        },
-        {
-          "id": "n1-q-yojijukugo-25",
-          "ask": { "en": "In Japanese, what does {朝三暮四|ちょうさんぼし} say about the plan?", "zhHant": "在日語裡，「{朝三暮四|ちょうさんぼし}」是怎麼批評這個方案的？" },
-          "ja": "{税金|ぜいきん}を{下|さ}げても{料金|りょうきん}を{上|あ}げるのでは、{朝三暮四|ちょうさんぼし}だ。",
-          "options": [
-            { "en": "It only looks different; in the end it is the same.", "zhHant": "只是表面上不同，結果其實一樣。" },
-            { "en": "It changes from day to day.", "zhHant": "朝令夕改，一直變來變去。" },
-            { "en": "It takes far too much time.", "zhHant": "花費的時間太長。" },
-            { "en": "It has been thought out with care.", "zhHant": "考慮得十分周到。" }
-          ],
-          "answer": 0,
-          "translation": { "en": "Lowering taxes but raising charges is the same thing in another form.", "zhHant": "稅金調降了，費用卻調漲，只是換個方式，結果一樣。" },
-          "explain": {
-            "en": "In Japanese it keeps the meaning of the old story: being taken in by a difference on the surface. For “always changing”, say {朝令暮改|ちょうれいぼかい}.",
-            "zhHant": "日語保留原來故事的意思：被表面的差別蒙騙。中文現在多指『反覆無常』，日語要說「{朝令暮改|ちょうれいぼかい}」。"
-          }
         }
       ]
     },
@@ -857,23 +840,10 @@
           "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
           "ja": "{信頼|しんらい}は{一朝一夕|いっちょういっせき}には{築|きず}けない。",
           "read": "一朝一夕",
-          "options": ["いっちょういっせき", "いっちょういちゆう", "ひとあさひとゆう", "いっちょういっさく"],
+          "options": ["いっちょういっせき", "いっちょういちゆう", "ひとあさひとゆう", "いちちょういっせき"],
           "answer": 0,
           "translation": { "en": "Trust cannot be built in a day.", "zhHant": "信任不是一朝一夕就能建立的。" },
-          "explain": { "en": "{夕|ゆう} is せき here: いっせき. It is a rare Chinese reading of this kanji.", "zhHant": "這裡的「{夕|ゆう}」唸「せき」：「いっせき」，是很少見的音讀。" }
-        },
-        {
-          "id": "n1-q-yojijukugo-27",
-          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
-          "ja": "{企画|きかく}は{竜頭蛇尾|りゅうとうだび}に{終|お}わった。",
-          "read": "竜頭蛇尾",
-          "options": ["りゅうとうだび", "りゅうずじゃび", "りゅうとうじゃび", "たつがしらへびお"],
-          "answer": 0,
-          "translation": { "en": "The project started grandly and fizzled out.", "zhHant": "這個企劃虎頭蛇尾地結束了。" },
-          "explain": {
-            "en": "{蛇|じゃ} is だ in this saying. Japanese has a dragon where Chinese has a tiger.",
-            "zhHant": "這裡的「{蛇|じゃ}」唸「だ」。中文是『虎頭蛇尾』，日語開頭是「{竜|りゅう}」。"
-          }
+          "explain": { "en": "{夕|せき} is せき here: いっせき. It is a rare Chinese reading of this kanji.", "zhHant": "這裡的「{夕|せき}」唸「せき」：「いっせき」，是很少見的音讀。" }
         }
       ]
     }

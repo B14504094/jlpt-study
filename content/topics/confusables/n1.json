@@ -369,18 +369,6 @@
           }
         },
         {
-          "id": "n1-q-confusables-24",
-          "ask": { "en": "A company has been doing badly. Which verb goes with {不振|ふしん}?", "zhHant": "公司的業績變得很差。「{不振|ふしん}」要配哪一個動詞？" },
-          "ja": "{円高|えんだか}の{影響|えいきょう}で、{輸出|ゆしゅつ}{産業|さんぎょう}は{不振|ふしん}に（　）。",
-          "options": ["{陥|おちい}った", "{倒|たお}れた", "{転|ころ}んだ", "{崩|くず}れた"],
-          "answer": 0,
-          "translation": { "en": "Because of the strong yen, export industries fell into a slump.", "zhHant": "受日圓升值影響，出口產業陷入低迷。" },
-          "explain": {
-            "en": "Falling into a bad state is {陥|おちい}る: {不振|ふしん}に{陥|おちい}る, {危機|きき}に{陥|おちい}る.",
-            "zhHant": "陷入不好的狀態用「{陥|おちい}る」：「{不振|ふしん}に{陥|おちい}る」、「{危機|きき}に{陥|おちい}る」。"
-          }
-        },
-        {
           "id": "n1-q-confusables-25",
           "ask": { "en": "What does {嗜好品|しこうひん} mean in this sentence?", "zhHant": "這句話裡的「{嗜好品|しこうひん}」指什麼？" },
           "ja": "{健康|けんこう}のため、{嗜好品|しこうひん}を{控|ひか}えるように{医者|いしゃ}に{言|い}われた。",

@@ -524,14 +524,24 @@ the next begins, and gets its part in `CONTENT-REVIEW.md`. Work is on branch `co
 - **N3 is live** (commit 1da33ff, deployed 2026-12-24; live smoke suite 54 of 54): 85 new words in lessons 107–110, 5 words on the
   舊詞 list, 316 written questions (331 written, 30 failed the first round, 15 written again, 1 failed twice). The tag before it is
   `before-n3-content` = 566ed91.
-- **N2 is judged and complete** on `content-questions`: 39 new words in lessons 88 and 89, 23 words on the 舊詞 list, 344 written questions
+- **N2 is live** (commit 1d36de8, deployed 2026-12-24; live smoke suite 54 of 54): 39 new words in lessons 88 and 89, 23 words on the 舊詞 list, 344 written questions
   (348 written, 15 failed the first round, 14 written again, 3 failed twice). Judges caught all planted questions (34 of 34, 13 of 13,
   4 of 4). The tag before it is `before-n2-content` = 1da33ff.
-- Kanji lessons keep their numbers: a kanji whose only word went to 舊詞 (瀬) stays, and a kanji that a new word brings in (准) closes
+- **N1 is judged and complete** on `content-questions`: 30 new words in lessons 136 and 137, 25 words on the 舊詞 list, 19 topic questions
+  removed for readers of Chinese and 16 added, 338 written questions (344 written, 24 failed the first round, 19 written again, 1 failed
+  twice, 5 not written again because their "wrong" uses are in the dictionary or no Japanese is needed: 把握, 無難, 見合わせる, 同調, 及び).
+  Both judges caught every planted question (10 of 10, 37 of 37, 3 of 3, 6 of 6, 7 of 7). Judge B wrote its files for the first round with
+  shell loops against the instructions, which cut the check marks (rewritten since). Its verdicts were kept, because all planted
+  questions were caught at their places and every reason fits its question. The tag before it is `before-n1-content` = 1d36de8.
+- **Old words must not shift lessons**: in N2 three old words had been replaced (`by` in `content/vocab/old.json`) by words that already had
+  a lesson. That left a gap, and 212 words moved one lesson forward (live with 1d36de8, put right with the N1 deploy). `by` is only for a
+  new word now (`tests/old-words.test.ts`); no word of N2 or N1 changes its lesson, and 18 N2 questions went back with their words.
+- N1 has 29 reviews instead of 28; the table for saves from before 2026-12-19 (`REVIEW_MOVES`) was made again: for each review the old
+  ones that covered its steps, kanji steps left out.
+- Kanji lessons keep their numbers: a kanji whose only word went to 舊詞 (瀬) stays, and a kanji that a new word brings in (准, 紋) closes
   the last lesson of the path (`LATE` in `scripts/lib/kanjiLayout.ts`; add new ones there, then fill `src/data/kanjiLessonMoves.ts`).
 - Words in Latin letters (SNS, ICカード) may carry furigana, so the app shows how they are read and can ask them in a sentence.
-- N1 follows: words, 舊詞, topics, questions, two judges, report, tag, deploy, live smoke.
-- **Prepared for N3–N1** in `content/drafts/` (nothing applied, nothing judged): `words3.txt`, `words2.txt`, `words1.txt` (86, 39 and 30 new words with examples),
+- **The sources of the new words of N3–N1** in `content/drafts/` (all applied): `words3.txt`, `words2.txt`, `words1.txt` (86, 39 and 30 new words with examples),
   `old321.py` (words that go to 舊詞, with what people say now; so far it only prints the matches), `topics321.py` with `topic.py`
   (marks the free topic questions and adds 45 new ones; tried on a copy, wording checks pass), `WRITER-PROMPT.md` (instructions for the writers).
 
@@ -564,7 +574,36 @@ A reviewer read the live N5 questions and the N4 drafts. **Part 1, N5 fixes: don
   sentence (meaning, listening, flashcard …) at most, while there are sentences to ask. No question twice: grammar lessons could
   ask the same blank twice before, that is fixed too.
 - Custom quiz and "Go through all" are built elsewhere (`lib/customQuiz.ts`) and keep every question.
-- `npx tsx scripts/practice-mix.ts [n5 …] [--no-drills]` counts it. Before (N4 to N1 without written questions, as they were live):
+- `npx tsx scripts/practice-mix.ts [n5 …] [--no-drills]` counts it. After, with the written questions of all levels:
+
+```
+level  lessons   reader   questions  typedKanji   reading   written  sentence      game     other   reading in all
+N5     vocab     chinese       580           6%       16%       21%       33%        6%       18%          30%
+N5     vocab     other         570           0%       20%       21%       36%        7%       17%          24%
+N5     grammar   chinese       195           0%        0%       35%       58%        0%        7%           1%
+N5     grammar   other         195           0%        0%       35%       58%        0%        7%           1%
+N4     vocab     chinese       550           7%       18%       20%       36%        6%       14%          31%
+N4     vocab     other         541           0%       21%       20%       39%        7%       14%          24%
+N4     grammar   chinese       224           0%        0%       36%       60%        0%        4%           1%
+N4     grammar   other         224           0%        0%       36%       60%        0%        5%           1%
+N3     vocab     chinese      1610           7%       18%       11%       44%        6%       14%          31%
+N3     vocab     other        1553           0%       24%       12%       43%        7%       14%          26%
+N3     grammar   chinese       237           0%        0%       34%       63%        0%        3%           0%
+N3     grammar   other         237           0%        0%       34%       62%        0%        4%           0%
+N2     vocab     chinese      1294           5%       19%       12%       44%        6%       14%          31%
+N2     vocab     other        1264           0%       24%       12%       43%        7%       14%          27%
+N2     grammar   chinese       251           0%        0%       34%       64%        0%        2%           0%
+N2     grammar   other         251           0%        0%       34%       64%        0%        2%           0%
+N1     vocab     chinese      1962           5%       20%        8%       47%        6%       14%          31%
+N1     vocab     other        1896           0%       26%        8%       45%        7%       14%          27%
+N1     grammar   chinese       236           0%        0%       32%       65%        0%        3%           0%
+N1     grammar   other         236           0%        0%       32%       65%        0%        3%           0%
+```
+
+  Written questions reach a third in grammar lessons, but only 8 to 12 % in the word lessons of N3 to N1: about 330 questions over 87 to
+  137 lessons are one to three a lesson. Words in sentences fill the rest.
+
+  Before (N4 to N1 without written questions, as they were live):
 
 ```
 level  lessons   reader   questions  typedKanji   reading   written  sentence      game     other   reading in all

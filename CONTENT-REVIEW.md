@@ -1768,3 +1768,462 @@ They could be answered without knowing Japanese. Other learners still get them.
    - Answer: **家裡要有人在 / Have somebody at home**
    - Meaning: 十日下午我們會到府檢查瓦斯，因為需要進入室內，請安排人在家。 / On the afternoon of the 10th we will come to check the gas. We have to enter your room, so please see that somebody is there.
    - Reason: 「どなたかいらっしゃるように」是請讓某個人在場。 / どなたかいらっしゃるように: so that somebody is there.
+
+## N1
+
+### Words added (30)
+
+| Word | Reading | 中文 | English | Example |
+| --- | --- | --- | --- | --- |
+| 個人事業主 | こじんじぎょうぬし | 自營業者 | sole trader, self-employed person | 会社を辞めて個人事業主になり、自宅で働いている。 |
+| 副業 | ふくぎょう | 副業 | side job | 副業を認める会社が増え、働き方が多様になった。 |
+| 起業 | きぎょう | 創業 | starting a business | 学生のうちに起業し、成功を収めた人もいる。 |
+| 有給休暇 | ゆうきゅうきゅうか | 有薪假、特休 | paid leave | 有給休暇を取りやすい雰囲気を作るのも上司の務めだ。 |
+| 育休 | いくきゅう | 育嬰假 | parental leave | 夫が半年間の育休を取り、家事と育児を担った。 |
+| 非正規 | ひせいき | 非正職、非典型（雇用） | non-regular (employment) | 非正規で働く人の待遇を改善すべきだという声が高まっている。 |
+| ハラスメント | ハラスメント | 騷擾、霸凌（職場等） | harassment | 職場のハラスメントを相談できる窓口を設けた。 |
+| 多様性 | たようせい | 多元性、多樣性 | diversity | 社員の多様性を重んじる会社は成長しやすいという。 |
+| 少子高齢化 | しょうしこうれいか | 少子高齡化 | falling birth rate and ageing population | 少子高齢化が進み、社会保障の負担が重くなっている。 |
+| 過疎化 | かそか | 人口外流、人口過疏化 | depopulation (of rural areas) | 若者が都会へ出ていき、村の過疎化が止まらない。 |
+| 空き家 | あきや | 空屋 | empty house, vacant house | 町は増え続ける空き家の活用に取り組んでいる。 |
+| 待機児童 | たいきじどう | 候補托育的兒童 | children on a waiting list for nursery | 保育所が増え、この市では待機児童がほぼいなくなった。 |
+| 不登校 | ふとうこう | 拒學、不去上學 | not attending school, school refusal | 不登校の子供のための居場所づくりが求められている。 |
+| 認知症 | にんちしょう | 失智症 | dementia | 認知症の祖母を家族みんなで支えている。 |
+| バリアフリー | バリアフリー | 無障礙 | barrier-free, accessible | 市は駅のバリアフリー化を進めている。 |
+| 人工知能 | じんこうちのう | 人工智慧 | artificial intelligence | 人工知能が医師の診断を助ける時代になった。 |
+| 生成AI | せいせいエーアイ | 生成式AI | generative AI | 生成AIで作った画像を広告に使う企業が増えている。 |
+| 著作権 | ちょさくけん | 著作權 | copyright | 他人の写真を無断で使えば、著作権の侵害になる。 |
+| 炎上 | えんじょう | （在網路上）被炎上、引發撻伐 | being flamed online, online backlash | 社長の発言がSNSで炎上し、会社は謝罪に追い込まれた。 |
+| 仮想通貨 | かそうつうか | 虛擬貨幣 | cryptocurrency | 仮想通貨は値動きが激しく、損をする人も少なくない。 |
+| 指紋 | しもん | 指紋 | fingerprint | 指紋で本人かどうかを確認する仕組みだ。 |
+| 持続可能 | じぞくかのう | 永續的、可持續的 | sustainable | 資源を守りながら発展する、持続可能な社会を目指す。 |
+| 再生可能エネルギー | さいせいかのうエネルギー | 再生能源 | renewable energy | 政府は再生可能エネルギーの割合を増やす方針だ。 |
+| 食品ロス | しょくひんロス | 食物浪費、剩食 | food waste | 賞味期限の近い商品を安く売り、食品ロスを減らしている。 |
+| 被災地 | ひさいち | 災區 | disaster area, stricken area | 全国から被災地に救援の物資が届けられた。 |
+| 土砂災害 | どしゃさいがい | 土石流等坡地災害 | landslide disaster | 大雨が続くと、山沿いでは土砂災害の恐れがある。 |
+| 熱帯夜 | ねったいや | 熱帶夜（夜間最低溫 25 度以上） | tropical night (over 25°C) | 熱帯夜が続き、寝不足に悩まされている。 |
+| 臓器移植 | ぞうきいしょく | 器官移植 | organ transplant | 彼は臓器移植を受け、元気を取り戻した。 |
+| インバウンド | インバウンド | 訪日外國旅客、入境旅遊 | inbound tourism, foreign visitors to Japan | インバウンドの増加により、観光地の経済が潤っている。 |
+| 推し | おし | （自己支持的）偶像或角色、本命 | one's favourite (idol, character) | 推しのライブのためなら、どんなに遠くても行く。 |
+
+### Words moved to 舊詞 (25)
+
+| Word | What people say now | Why |
+| --- | --- | --- |
+| 近眼（きんがん） | 近視 | 近視的舊說法，現在說「近視」。 / An old word for being short-sighted. 近視 is used now. |
+| 混血（こんけつ） | ミックス | 這個詞把人分成『純』與『混』，現在避免用來說人。多說「ハーフ」或「ミックス」，也可以直接說父母來自哪裡。 / It divides people into “pure” and “mixed”, so it is avoided. People say ハーフ or ミックス, or simply where the parents are from. |
+| 〜嬢（じょう） | さん | 加在未婚女性姓名後的舊稱呼，現在不論男女都用「さん」。 / An old title for unmarried women. さん is used for everyone now. |
+| ヤング（ヤング） | 若者 | 1970 年代的流行語，現在說「若者」。 / A vogue word of the 1970s. People say 若者 now. |
+| 共稼ぎ（ともかせぎ） | 共働き | 夫妻都工作的舊說法，現在說「共働き」。 / An old word for a couple who both work. 共働き is used now. |
+| せがれ（せがれ） | 息子 | 對別人謙稱自己兒子的舊說法，現在說「息子」。 / An old humble word for one’s own son. People say 息子 now. |
+| ノイローゼ（ノイローゼ） | うつ病 | 舊的醫學用語，現在不再使用。醫生會用「うつ病」等準確的病名。 / An old medical term that is no longer used. Doctors use exact names such as うつ病. |
+| ビールス（ビールス） | ウイルス | 病毒的舊拼法，現在一律寫「ウイルス」。 / The old spelling; it is always ウイルス now. |
+| 給仕（きゅうじ） | ホールスタッフ | 餐廳服務生的舊稱，現在說「ホールスタッフ」。 / An old word for a waiter. ホールスタッフ is used now. |
+| ねじ回し（ねじまわし） | ドライバー | 螺絲起子的舊說法，現在說「ドライバー」。 / An old word for a screwdriver. People say ドライバー now. |
+| 茶の間（ちゃのま） | リビング | 以前全家人吃飯、團聚的和室，現在的房子說「リビング」。 / The room where a family used to eat and sit together. Homes have a リビング now. |
+| 夜具（やぐ） | 寝具 | 棉被、枕頭等的舊稱，現在說「寝具」或「布団」。 / An old word for bedding. Now 寝具 or 布団. |
+| ジーパン（ジーパン） | ジーンズ | 牛仔褲的舊說法，現在多說「ジーンズ」或「デニム」。 / An older word for jeans. People now say ジーンズ or デニム. |
+| 首飾り（くびかざり） | ネックレス | 項鍊的舊說法，現在說「ネックレス」。 / An old word for a necklace. People say ネックレス now. |
+| タイピスト（タイピスト） | – | 專門打字的職業，電腦普及後就消失了。 / A job typing for others, gone since everybody has a computer. |
+| モーテル（モーテル） | – | 在日本，這種汽車旅館幾乎都變成情侶旅館，旅行時不說這個詞。住宿說「ホテル」或「宿」。 / In Japan motels turned into love hotels, so travellers do not use the word. Look for a ホテル or a 宿. |
+| ドライブイン（ドライブイン） | 道の駅 | 1970 年代很多的路邊餐廳，現在開車多在「道の駅」或「サービスエリア」休息。 / Roadside restaurants of the 1970s. Drivers now stop at a 道の駅 or a サービスエリア. |
+| 汽船（きせん） | フェリー | 蒸汽船的時代已經過去，現在搭的是「フェリー」或「船」。 / Steamships are gone; people take a フェリー or a 船. |
+| 大水（おおみず） | 洪水 | 洪水的舊說法，現在說「洪水」。 / An old word for a flood. 洪水 is used now. |
+| 月賦（げっぷ） | 分割払い | 按月付款的舊說法，現在說「分割払い」或「ローン」。 / An old word for monthly payments. Now 分割払い or ローン. |
+| 目方（めかた） | 重さ | 重量的舊說法，現在說「重さ」或「重量」。 / An old word for weight. People say 重さ or 重量 now. |
+| なるたけ（なるたけ） | なるべく | 『盡量』的舊說法，現在說「なるべく」。 / An old way to say “as far as possible”. People say なるべく now. |
+| テレックス（テレックス） | – | 用電傳打字機通訊的方式，服務早已結束，所以沒有新的說法。 / A way of sending text by teleprinter. The service has ended, so there is no new word for it. |
+| 公団（こうだん） | 機構 | 這類公營機構在 2000 年代改制，現在多叫「機構」。 / These public corporations were reorganised in the 2000s; most are called 機構 now. |
+| 蔵相（ぞうしょう） | 財務相 | 「大蔵省」在 2001 年改為「財務省」，部長現在叫「財務相」。 / The ministry was renamed in 2001; the minister is now 財務相. |
+
+### Topic questions removed for readers of Chinese (19)
+
+They could be answered without knowing Japanese. Other learners still get them.
+
+- `confusables` 目先の利益ばかりを（　）すると、客の信頼を失いかねない。 → 追求
+- `confusables` 工事の騒音で被害を受けた住民に、会社は損害を（　）した。 → 補償
+- `confusables` SNSで批判が次々に広がり、会社は事態の（　）に追われた。 → 収拾
+- `confusables` 長い打撃（　）に苦しんでいた選手が、久しぶりに点を取った。 → 不振
+- `near-synonyms` この案に（　）のある方は、手を挙げてください。 → 異議
+- `near-synonyms` 新しい橋は来年（　）し、三年後に完成する予定だ。 → 着工
+- `proverbs` 朋友拒絕了大公司的工作，選擇到小型新創公司帶領團隊。哪一句諺語最貼切？ / A friend turned down a job at a big firm to lead a team at a small start-up. Which proverb fits? → 鶏口となるも牛後となるなかれ
+- `proverbs` 全力で準備したので、あとは人事を尽くして天命を（　）だけです。 → 待つ
+- `proverbs` この試合に負けたらチームがなくなるので、監督は（　）で試合に臨みました。 → 背水の陣
+- `proverbs` 試験に落ちるのではないかと心配していましたが、それは（　）に終わりました。 → 杞憂
+- `yojijukugo` 会議で部長が反対すると、全員が（　）して同じ意見を言い出した。 → 付和雷同
+- `yojijukugo` 專欄作家寫道：「この法律は罰則がないため、有名無実になっている。」作者想表達什麼？ / A columnist writes この法律は罰則がないため、有名無実になっている。 What is the columnist's point? → 這條法律雖然存在，實際上卻毫無作用。 / The law exists, but in practice it has no effect.
+- `yojijukugo` 彼の言い訳は前後で話が矛盾していて、まさに（　）だった。 → 支離滅裂
+- `yojijukugo` 彼女は目標を口にすることはないが、やるべきことは黙ってやり遂げる（　）の人だ。 → 不言実行
+- `yojijukugo` 記者会見で社長は「被害に遭われた皆様には（　）対応いたします」と頭を下げた。 → 誠心誠意
+- `yojijukugo` 憧れの監督の映画に出演できるなんて、（　）のチャンスだ。 → 千載一遇
+- `yojijukugo` 「せんざいいちぐう」的正確寫法是哪一個？ / Which is the correct way to write せんざいいちぐう? → 千載一遇
+- `yojijukugo` 手段にすぎない会議を開くこと自体が目的になってしまっては、（　）だ。 → 本末転倒
+- `yojijukugo` 取引先との信頼関係は、（　）には築けない。 → 一朝一夕
+
+### Topic questions added in their place (16)
+
+- `confusables` 畫線的單字怎麼唸？ / How is the underlined word read? 彼は一生をかけて罪を償うと誓った。 → つぐなう
+- `confusables` 討論已經無法收場了。哪一個能構成固定說法？ / A discussion got out of hand. Which one completes the set phrase? 全員が勝手なことを言い出し、議論は収拾が（　）なった。 → つかなく
+- `confusables` 市政府為颱風做好準備。「態勢」要配哪一個動詞？ / The city gets everything ready for the typhoon. Which verb goes with 態勢? 市は台風に備えて、万全の態勢を（　）。 → 整えた
+- `confusables` 這句話裡的「嗜好品」指什麼？ / What does 嗜好品 mean in this sentence? 健康のため、嗜好品を控えるように医者に言われた。 → 菸、酒、咖啡這類東西 / things such as alcohol, tobacco and coffee
+- `near-synonyms` 有人提出反對。「異議」要配哪一個動詞？ / Some people raised an objection. Which verb goes with 異議? 計画の変更に異議を（　）住民もいた。 → 唱える
+- `near-synonyms` 畫線的單字怎麼唸？ / How is the underlined word read? 新しい橋は来年着工する。 → ちゃっこう
+- `near-synonyms` 你坐過站了，票的金額不夠。機器上寫的是哪一個？ / You went further than your ticket allows. What is written on the machine? 乗り越した分は、改札の横の（　）機で払ってください。 → 精算
+- `proverbs` 這句諺語怎麼結尾？ / How does this saying end? 鶏口となるも牛後となる（　） → なかれ
+- `proverbs` 畫線的單字怎麼唸？ / How is the underlined word read? 人事を尽くして天命を待つ → じんじ
+- `proverbs` 背水一戰。「背水の陣」要配哪一個動詞？ / They fight with no way back. Which verb goes with 背水の陣? 最後の試験に、彼は背水の陣を（　）臨んだ。 → 敷いて
+- `proverbs` 原來是白擔心一場。「杞憂」要配哪一個動詞？ / The worry was for nothing. Which verb goes with 杞憂? 間に合わないかと心配したが、杞憂に（　）。 → 終わった
+- `yojijukugo` 畫線的單字怎麼唸？ / How is the underlined word read? その規則は有名無実になっている。 → ゆうめいむじつ
+- `yojijukugo` 畫線的單字怎麼唸？ / How is the underlined word read? 誠心誠意、対応いたします。 → せいしんせいい
+- `yojijukugo` 畫線的單字怎麼唸？ / How is the underlined word read? 会議のための会議では本末転倒だ。 → ほんまつてんとう
+- `yojijukugo` 中文說『日新月異』，日語的寫法是哪一個？ / Chinese has a saying “new every day, different every month” for fast progress. What is it in Japanese? 医学は（　）で進歩している。 → 日進月歩
+- `yojijukugo` 畫線的單字怎麼唸？ / How is the underlined word read? 信頼は一朝一夕には築けない。 → いっちょういっせき
+
+### New questions by type (338)
+
+| Type | Questions |
+| --- | --- |
+| 中文式日文 · Common mistakes | 12 |
+| 相似文法 · Similar grammar | 118 |
+| 搭配 · Word partners | 69 |
+| 用法 · Word usage | 73 |
+| 同字不同音 · Same kanji, other reading | 39 |
+| 生活日語 · Daily life | 27 |
+
+### Examples: 中文式日文 · Common mistakes
+
+1. 一滴（いってき）**[なりとも、]**水（みず）を無駄（むだ）にしてはいけない。
+   - Options: たりとも ／ からある ／ ならでは
+   - Answer: **たりとも**
+   - Meaning: 連一滴水都不能浪費。 / Even one drop of water must not be wasted.
+   - Reason: 『連一…都不』是「たりとも」；「なりとも」是『至少…也好』。 / “Not even one” is 一〜たりとも〜ない. なりとも means “at least”.
+2. 昔（むかし）の**[ものを]**、よく覚（おぼ）えておりません。
+   - Options: ことこそ ／ こととて ／ ものとも
+   - Answer: **こととて**
+   - Meaning: 因為是很久以前的事，我記不太清楚了。 / Since it happened long ago, I don’t remember it well.
+   - Reason: 「ものを」表示惋惜；說明理由用「こととて」。 / ものを is a regret, not a reason. こととて gives the reason.
+3. 高（たか）い波（なみ）**[をよそに]**、彼（かれ）は海（うみ）を渡（わた）った。
+   - Options: を限りに ／ をおいて ／ をものともせず
+   - Answer: **をものともせず**
+   - Meaning: 他不畏大浪，渡過了海。 / He crossed the sea in spite of the high waves.
+   - Reason: 「をよそに」是不理會別人的心情；克服困難是「をものともせず」。 / をよそに is not caring about others’ feelings. Fighting through a difficulty is をものともせず.
+4. ただの風邪（かぜ）ですから、お見舞（みま）い**[には当（あ）たりません。]**
+   - Options: にかたくありません。 ／ には及びません。 ／ に限りません。
+   - Answer: **には及びません。**
+   - Meaning: 只是感冒，不必特地來看我。 / It is only a cold, so you needn’t visit me.
+   - Reason: 請對方不必費心是「には及ばない」；「には当たらない」是『不值得（驚訝、責備）』。 / “You needn’t trouble to” is には及ばない. には当たらない says a reaction is not called for.
+5. 病気（びょうき）のため、彼（かれ）は仕事（しごと）をやめることを**[余儀（よぎ）なくさせた。]**
+   - Options: 余儀なくなった。 ／ 余儀なくした。 ／ 余儀なくされた。
+   - Answer: **余儀なくされた。**
+   - Meaning: 他因為生病，被迫辭去工作。 / Because of the illness he was forced to give up his job.
+   - Reason: 被迫的人用「余儀なくされる」；「させる」是迫使別人的那一方。 / The one who is forced: 余儀なくされる. させる is what forces them.
+6. ペンがないので、書（か）こうにも**[書（か）かない。]**
+   - Options: 書きたい。 ／ 書けない。 ／ 書くまい。
+   - Answer: **書けない。**
+   - Meaning: 我想寫，但沒有筆，寫不了。 / I want to write, but there is no pen, so I can’t.
+   - Reason: 「ようにも」後面接『不能』，所以用可能形的否定。 / After ようにも comes “can’t”, not “don’t”.
+7. 関係（かんけい）のない者（もの）は、ここに**[入（はい）るべし。]**
+   - Options: 入るべからず。 ／ 入るべく。 ／ 入らんがため。
+   - Answer: **入るべからず。**
+   - Meaning: （告示牌）禁止進入。 / (On a sign) Do not enter.
+   - Reason: 「べし」是命令『要進去』；禁止是「べからず」。 / べし orders you to enter. To forbid is べからず.
+8. 彼（かれ）は学校（がっこう）で教（おし）える**[がてら]**、詩（し）を書（か）いている。
+   - Options: そばから ／ や否や ／ かたわら
+   - Answer: **かたわら**
+   - Meaning: 他在學校教書，同時也寫詩。 / He teaches at a school, and besides that he writes poems.
+   - Reason: 「がてら」是一次外出順便做；長期兼做兩件事用「かたわら」。 / がてら is for one short outing. Two activities over years: かたわら.
+9. 年（とし）のせいか、**[単語（たんご）を覚（おぼ）えるかたわら]**、忘（わす）れてしまう。
+   - Options: 単語を覚えるともなく ／ 単語を覚えるそばから ／ 単語を覚えがてら
+   - Answer: **単語を覚えるそばから**
+   - Meaning: 單字才剛背好就又忘了。 / I forget words as fast as I learn them.
+   - Reason: 「かたわら」是主業之外還做別的事；『才剛…又…』是「そばから」。 / かたわら is doing something else beside your main work. “As fast as I do it” is そばから.
+10. 彼（かれ）は、**[ひらがなはおろか漢字（かんじ）も]**書（か）けない。
+   - Options: 漢字をおいてひらがなも ／ 漢字ならではひらがなも ／ 漢字はおろかひらがなも
+   - Answer: **漢字はおろかひらがなも**
+   - Meaning: 他別說漢字了，連平假名都不會寫。 / He can’t write hiragana, let alone kanji.
+   - Reason: 「はおろか」前面放難的，後面放最簡單的。 / The harder thing comes before はおろか, the simple one after it.
+
+### Examples: 相似文法 · Similar grammar
+
+1. 出（で）かけようとした（　）、雨（あめ）が降（ふ）ってきた。
+   - Situation: 你在說倒楣的事。 / You talk about bad luck.
+   - Options: がてら ／ かたわら ／ そばから ／ 矢先に
+   - Answer: **矢先に**
+   - Meaning: 正要出門的時候，偏偏下起雨來。 / I was just about to go out when it began to rain.
+   - Reason: 「矢先に」是『正要…的時候，偏偏…』。 / 矢先に: at the very moment you were about to do it.
+2. お礼（れい）（　）、近（ちか）いうちにごあいさつにうかがいます。
+   - Situation: 你寫一封簡短的信給以前的主管。 / You write a short message to your former boss.
+   - Options: そばから ／ ずくめ ／ かたがた ／ ながらに
+   - Answer: **かたがた**
+   - Meaning: 近日將登門拜訪，順便向您道謝。 / I will call on you soon, also to thank you.
+   - Reason: 「かたがた」是書信、寒暄用的正式說法：『兼…』。 / かたがた is the formal word in letters and greetings.
+3. 彼（かれ）は「早（はや）く帰（かえ）れ」（　）、時計（とけい）を見（み）た。
+   - Situation: 你在朋友家待太久了。 / You stay too long at a friend’s house.
+   - Options: とあれば ／ とあって ／ と思いきや ／ とばかりに
+   - Answer: **とばかりに**
+   - Meaning: 他看了看時鐘，彷彿在說『快回去』。 / He looked at the clock as if to say “Go home!”.
+   - Reason: 「とばかりに」是『彷彿在說…似地』。 / とばかりに: as if saying so, without words.
+4. 前回（ぜんかい）の失敗（しっぱい）（　）、計画（けいかく）を作（つく）り直（なお）した。
+   - Situation: 討論新計畫的會議。 / A meeting about a new plan.
+   - Options: をおいて ／ を踏まえて ／ をよそに
+   - Answer: **を踏まえて**
+   - Meaning: 我們根據上次失敗的經驗，重新擬定了計畫。 / We made a new plan that takes the last failure into account.
+   - Reason: 「を踏まえて」是『以…為基礎來考量』。 / を踏まえて: with that as the base for your thinking.
+5. 遅（おそ）かれ（　）、本当（ほんとう）のことは分（わ）かるだろう。
+   - Situation: 朋友問真相什麼時候會公開。 / A friend asks when the truth will come out.
+   - Options: 早さ ／ 早かれ ／ 早いか ／ 早く
+   - Answer: **早かれ**
+   - Meaning: 遲早會真相大白的。 / Sooner or later the truth will come out.
+   - Reason: 「遅かれ早かれ」是固定說法：『遲早』。 / 遅かれ早かれ is a set phrase.
+6. 説明（せつめい）せ（　）、分（わ）かっているよ。
+   - Situation: 朋友想解釋笑話。 / A friend wants to explain a joke.
+   - Options: んばかり ／ ずとも ／ ざるを得ず ／ んがため
+   - Answer: **ずとも**
+   - Meaning: 不用說明，我也懂啦。 / I understand without your explaining it.
+   - Reason: 「ずとも」是『不…也』。 / ずとも: even without doing so.
+7. 料理（りょうり）もできたし、あとは客（きゃく）を待（ま）つ（　）。
+   - Situation: 你在家裡準備好了派對。 / You are ready for a party at home.
+   - Options: にかたくない ／ だけのことはある ／ までもない ／ ばかりになっている
+   - Answer: **ばかりになっている**
+   - Meaning: 菜也做好了，接下來就只等客人來了。 / The food is ready, and all that is left is to wait for the guests.
+   - Reason: 「ばかりになっている」是『只差…』。 / ばかりになっている: everything is done but that.
+8. 学校（がっこう）の規則（きそく）（　）、一週間（いっしゅうかん）の休学（きゅうがく）とする。
+   - Situation: 你在說作弊的學生。 / You talk about a student who cheated.
+   - Options: と相まって ／ に照らして ／ にもまして ／ をよそに
+   - Answer: **に照らして**
+   - Meaning: 依照校規，停學一星期。 / By the rules of the school the student is suspended for a week.
+   - Reason: 「に照らして」是『對照（規則、標準）』。 / に照らして: measured against a rule.
+9. 安（やす）くておいしい（　）から、いつも客（きゃく）でいっぱいだ。
+   - Situation: 你在說大家都喜歡的店。 / You talk about a restaurant everybody likes.
+   - Options: にかたくない ／ とみえる ／ ときている ／ を禁じ得ない
+   - Answer: **ときている**
+   - Meaning: 又便宜又好吃，難怪總是客滿。 / It’s cheap, and on top of that it’s good, so it is always full.
+   - Reason: 「ときている」是把理由疊加起來：『而且還…（難怪）』。 / ときている adds up reasons: no wonder.
+10. 一人（ひとり）で悩（なや）まないで、（　）相談（そうだん）したらどう？
+   - Situation: 朋友在工作上有煩惱。 / A friend has a problem at work.
+   - Options: 先生といい友達といいに ／ 先生ながら友達ながらに ／ 先生ともなく友達ともなくに ／ 先生なり友達なりに
+   - Answer: **先生なり友達なりに**
+   - Meaning: 別一個人煩惱，找老師或朋友商量看看怎麼樣？ / Don’t worry about it alone. Why not talk to a teacher, a friend or somebody?
+   - Reason: 「なり…なり」舉例建議：『…也好，…也好』。 / なり … なり offers examples: do one of these.
+
+### Examples: 搭配 · Word partners
+
+1. 三日間（みっかかん）の話（はな）し合（あ）いの末（すえ）、両国（りょうこく）はやっと合意（ごうい）に（　）。
+   - Options: 達した ／ 届いた ／ 着いた ／ 入った
+   - Answer: **達した**
+   - Meaning: 談了三天之後，兩國終於有了共識。 / After three days of talks the two countries finally reached an agreement.
+   - Reason: 「合意」的搭配是「達する」，不用「着く」「届く」。 / An agreement is reached: 合意に達する.
+2. 社長（しゃちょう）は事故（じこ）の責任（せきにん）を（　）、会社（かいしゃ）を辞（や）めた。
+   - Options: 上げて ／ 引いて ／ 開けて ／ 取って
+   - Answer: **取って**
+   - Meaning: 社長為事故負起責任，辭去了職務。 / The president took responsibility for the accident and resigned.
+   - Reason: 『引咎』辭職，日文說「責任を取る」。 / 責任を取る is answering for what happened.
+3. みんなの前（まえ）で転（ころ）んで、恥（はじ）を（　）。
+   - Options: 落とした ／ もらった ／ かいた ／ 出した
+   - Answer: **かいた**
+   - Meaning: 在大家面前跌倒，丟臉死了。 / I fell over in front of everybody and felt so ashamed.
+   - Reason: 『丟』臉說「恥をかく」。 / 恥をかく: to be put to shame.
+4. 彼（かれ）は自分（じぶん）のことは（　）に上（あ）げて、人（ひと）を悪（わる）く言（い）う。
+   - Options: 山 ／ 棚 ／ 屋根 ／ 空
+   - Answer: **棚**
+   - Meaning: 他對自己的事避而不談，卻老是批評別人。 / He speaks ill of others and says nothing about his own faults.
+   - Reason: 「棚に上げる」是對自己的缺點避而不提。 / 棚に上げる: to put your own faults on the shelf.
+5. 一日中（いちにちじゅう）歩（ある）いて、足（あし）が（　）になった。
+   - Options: 箸 ／ 棒 ／ 枝 ／ 石
+   - Answer: **棒**
+   - Meaning: 走了一整天，腿都僵掉了。 / I walked about all day, and my legs were as stiff as sticks.
+   - Reason: 走到腿很痠說「足が棒になる」。 / 足が棒になる: your legs are worn out.
+6. 人気（にんき）の店（みせ）の前（まえ）には、朝（あさ）から長（なが）い行列（ぎょうれつ）が（　）いた。
+   - Options: できて ／ 立って ／ 起きて ／ 開いて
+   - Answer: **できて**
+   - Meaning: 人氣店門口從早上就大排長龍。 / There had been a long queue in front of the popular shop since morning.
+   - Reason: 大排長龍說「行列ができる」。 / A queue “forms”: 行列ができる.
+7. お金（かね）を借（か）りれば、利子（りし）が（　）のは当然（とうぜん）だ。
+   - Options: 起きる ／ つく ／ 立つ ／ 届く
+   - Answer: **つく**
+   - Meaning: 借了錢，要付利息是理所當然的。 / If you borrow money, it is only natural that interest is added.
+   - Reason: 『產生』利息說「利子がつく」。 / Interest is “attached”: 利子がつく.
+8. 今（いま）は忙（いそが）しくて手（て）が（　）ので、後（あと）で電話（でんわ）します。
+   - Options: 下がらない ／ 切れない ／ 離せない
+   - Answer: **離せない**
+   - Meaning: 現在忙得分不開身，待會再打電話。 / I can’t leave what I’m doing just now, so I’ll ring you later.
+   - Reason: 『分不開身』說「手が離せない」。 / 手が離せない: you can’t stop what you are doing.
+9. 父（ちち）は、娘（むすめ）の留学（りゅうがく）の話（はなし）に、なかなか首（くび）を縦（たて）に（　）。
+   - Options: 振らない ／ 動かない ／ 回らない ／ 押さない
+   - Answer: **振らない**
+   - Meaning: 女兒說要去留學，爸爸怎麼也不肯點頭。 / My father just won’t agree to his daughter studying abroad.
+   - Reason: 『點頭答應』說「首を縦に振る」。 / 首を縦に振る: to nod, to agree.
+10. 忙（いそが）しくても、たまには家（いえ）に顔（かお）を（　）なさい。
+   - Options: 上げ ／ 送り ／ 出し ／ 置き
+   - Answer: **出し**
+   - Meaning: 就算忙，偶爾也要回家露個臉。 / Even if you’re busy, come and see us now and then.
+   - Reason: 『露臉』說「顔を出す」。 / 顔を出す: to look in.
+
+### Examples: 用法 · Word usage
+
+1. 会見（かいけん）
+   - Options: 入院中の祖母に会見しに行った。 ／ 授業のあと、門の前で会見しましょう。 ／ 昨日、駅で偶然、昔の友人と会見した。 ／ 大臣は、午後三時から会見を開く予定だ。
+   - Answer: **大臣は、午後三時から会見を開く予定だ。**
+   - Meaning: 部長預定下午三點召開記者會。 / The minister is to hold a press conference at three this afternoon.
+   - Reason: 「会見」是正式會面、記者會；和朋友見面是「会う」。 / 会見 is a formal meeting or a press conference. Friends 会う.
+2. 円滑（えんかつ）
+   - Options: 話し合いは円滑に進み、三十分で終わった。 ／ この石は、触ると円滑で気持ちがいい。 ／ 床が円滑なので、転ばないように歩いてください。 ／ 赤ちゃんの肌は、とても円滑だ。
+   - Answer: **話し合いは円滑に進み、三十分で終わった。**
+   - Meaning: 協商進行得很順利，三十分鐘就結束了。 / The talks went smoothly and were over in thirty minutes.
+   - Reason: 「円滑」說的是事情進展順利；表面光滑是「すべすべ」「つるつる」。 / 円滑 is for how things go, not for a surface.
+3. 質素（しっそ）
+   - Options: 彼は社長なのに、質素な暮らしをしている。 ／ この紙は質素がいいので、高いです。 ／ このスープは質素だから、塩を足そう。 ／ 部屋の質素が悪くて、窓を開けた。
+   - Answer: **彼は社長なのに、質素な暮らしをしている。**
+   - Meaning: 他雖然是社長，生活卻很儉樸。 / Although he is a company president, he lives simply.
+   - Reason: 「質素」是生活儉樸；品質是「質」。 / 質素 is a simple life without luxury. Quality is 質.
+4. 出世（しゅっせ）
+   - Options: 来月、妹の子どもが出世する予定です。 ／ 新しい雑誌が、今月出世しました。 ／ 私は、東京で出世して大阪で育ちました。 ／ 彼は若くして部長に出世した。
+   - Answer: **彼は若くして部長に出世した。**
+   - Meaning: 他年紀輕輕就升上部長。 / He rose to be a department head while still young.
+   - Reason: 「出世」是出人頭地、升遷；出生是「生まれる」。 / 出世 is rising in the world. Being born is 生まれる.
+5. 切実（せつじつ）
+   - Options: 彼は切実な人だから、嘘をつかない。 ／ 子どもが減っていることは、この町の切実な問題だ。 ／ 約束は、切実に守ってください。
+   - Answer: **子どもが減っていることは、この町の切実な問題だ。**
+   - Meaning: 孩子減少，是這座城鎮迫切的問題。 / The falling number of children is a pressing problem for this town.
+   - Reason: 「切実」是迫切；人誠實是「誠実」，務必是「必ず」。 / 切実 is pressing, deeply felt. An honest person is 誠実.
+6. 相場（そうば）
+   - Options: このあたりの家賃は、七万円が相場です。 ／ 相場で負けた選手が、泣いていた。 ／ 昨日の試合の相場は、三対二だった。 ／ 広い相場で、子どもたちが遊んでいる。
+   - Answer: **このあたりの家賃は、七万円が相場です。**
+   - Meaning: 這附近的房租行情是七萬日圓。 / The going rate for rent around here is 70,000 yen.
+   - Reason: 「相場」是行情，不是場地。 / 相場 is the going price.
+7. 根気（こんき）
+   - Options: 昨日から根気がなくて、熱もある。 ／ この仕事は細かいので、根気が必要だ。 ／ 木の根気が、道の下まで伸びている。 ／ 彼は根気が悪くて、すぐ怒る。
+   - Answer: **この仕事は細かいので、根気が必要だ。**
+   - Meaning: 這份工作很瑣碎，需要耐心。 / This job is fiddly and takes patience.
+   - Reason: 「根気」是持之以恆的耐心；脾氣是「気が短い」等，樹根是「根」。 / 根気 is the patience to keep going.
+8. 出費（しゅっぴ）
+   - Options: 毎月二十五日に、会社から出費をもらう。 ／ この店では、カードで出費できますか。 ／ 今月は結婚式が三つもあって、出費が多い。
+   - Answer: **今月は結婚式が三つもあって、出費が多い。**
+   - Meaning: 這個月有三場婚禮，開銷很大。 / There are three weddings this month, so I have a lot of expenses.
+   - Reason: 「出費」是名詞『開銷』；付錢是「払う」。 / 出費 is money that goes out. To pay is 払う.
+9. 取引（とりひき）
+   - Options: 銀行の機械で、お金を取引した。三万円だ。 ／ この会社とは、もう十年も取引がある。 ／ スーパーで、野菜と肉を取引した。 ／ 友達と、プレゼントを取引した。クリスマスだから。
+   - Answer: **この会社とは、もう十年も取引がある。**
+   - Meaning: 我們和這家公司往來已經十年了。 / We have done business with this company for ten years.
+   - Reason: 「取引」是生意往來；領錢是「下ろす」，交換禮物是「交換する」。 / 取引 is business between companies. Presents are 交換.
+10. 融通（ゆうずう）
+   - Options: 彼は規則ばかり言って、融通が利かない。 ／ 氷が融通して、水になった。 ／ 外国人とも、言葉がよく融通した。 ／ この道は、駅まで融通しています。
+   - Answer: **彼は規則ばかり言って、融通が利かない。**
+   - Meaning: 他滿口規定，一點都不懂得變通。 / He talks about nothing but rules and is not at all flexible.
+   - Reason: 「融通が利く」是懂得變通；路通往某處是「通じる」。 / 融通が利く: being flexible. A road 通じる.
+
+### Examples: 同字不同音 · Same kanji, other reading
+
+1. この辺りの家賃の**相場**は、八万円ぐらいだ。
+   - Options: しょうば ／ そうじょう ／ そうば
+   - Answer: **そうば**
+   - Meaning: 這一帶的房租行情大約八萬日圓。 / The going rent around here is about 80,000 yen.
+   - Reason: 「相」唸「そう」，「場」唸「ば」。 / 相 is そう and 場 is ば: そうば.
+2. 祖母は、心臓の**発作**で入院した。
+   - Options: はっさく ／ はっさ ／ ほっさ
+   - Answer: **ほっさ**
+   - Meaning: 奶奶因為心臟病發作住院了。 / My grandmother went into hospital with a heart attack.
+   - Reason: 這裡的「発」唸「ほっ」，「作」唸「さ」。 / 発 is ほっ and 作 is さ here.
+3. 彼は、酒を飲むと**本音**を言う。
+   - Options: ほんいん ／ ほんね ／ ほんおん
+   - Answer: **ほんね**
+   - Meaning: 他一喝酒就會說真心話。 / He says what he really thinks when he drinks.
+   - Reason: 這裡的「音」唸「ね」。 / 音 is ね here, as in 音色.
+4. この手術は、**極めて**難しいと言われている。
+   - Options: ごくめて ／ きめて ／ きわめて
+   - Answer: **きわめて**
+   - Meaning: 據說這項手術極為困難。 / This operation is said to be extremely difficult.
+   - Reason: 「極める」唸「きわめる」。 / 極める is きわめる.
+5. 彼は、お金に**執着**しすぎる。
+   - Options: しつぎ ／ しゅうちゃく ／ しっちゃく
+   - Answer: **しゅうちゃく**
+   - Meaning: 他對金錢太執著了。 / He is too attached to money.
+   - Reason: 這裡的「執」唸「しゅう」；「執筆」唸「しつ」。 / 執 is しゅう here; it is しつ in 執筆.
+6. 彼は、親の期待に**背いて**歌手になった。
+   - Options: せむいて ／ そむいて ／ せいて
+   - Answer: **そむいて**
+   - Meaning: 他違背父母的期待，當了歌手。 / He went against his parents’ hopes and became a singer.
+   - Reason: 「背く」唸「そむく」；背部的「背」才唸「せ」。 / 背く is そむく; the back of the body is せ.
+7. 先生の冗談が、教室の緊張を**和らげた**。
+   - Options: やわらげた ／ なごらげた ／ わらげた
+   - Answer: **やわらげた**
+   - Meaning: 老師的玩笑緩和了教室裡緊張的氣氛。 / The teacher’s joke eased the tension in the classroom.
+   - Reason: 「和らげる」唸「やわらげる」；「和やか」唸「なごやか」。 / 和らげる is やわらげる; 和やか is なごやか.
+8. 記者は、すぐに事故の現場へ**赴いた**。
+   - Options: ついた ／ かたむいた ／ おもむいた
+   - Answer: **おもむいた**
+   - Meaning: 記者立刻趕赴事故現場。 / The reporter went at once to the scene of the accident.
+   - Reason: 「赴く」唸「おもむく」；「赴任」唸「ふにん」。 / 赴く is おもむく; 赴任 is ふにん.
+9. どんなに強くても、彼も**生身**の人間だ。
+   - Options: せいしん ／ うまみ ／ なまみ
+   - Answer: **なまみ**
+   - Meaning: 不管多強，他也是血肉之軀。 / However strong he is, he too is a man of flesh and blood.
+   - Reason: 這裡的「生」唸「なま」，和「生ビール」一樣。 / 生 is なま here, as in 生ビール.
+10. 息子を、近くの**小児科**に連れて行った。
+   - Options: しょうじか ／ こじか ／ しょうにか
+   - Answer: **しょうにか**
+   - Meaning: 我帶兒子去附近的小兒科。 / I took my son to a children’s doctor nearby.
+   - Reason: 這裡的「児」唸「に」；「児童」唸「じ」。 / 児 is に here; it is じ in 児童.
+
+### Examples: 生活日語 · Daily life
+
+1. (hear) 大雪（おおゆき）の影響（えいきょう）で、上（のぼ）り電車（でんしゃ）の運転（うんてん）を見合（みあ）わせております。下（くだ）り電車（でんしゃ）は、十分（じゅうぶん）ほど遅（おく）れて動（うご）いております。
+   - Situation: 車站的廣播，現在是什麼情況？ / An announcement at the station. What is happening?
+   - Options: 只有一個方向有車 / Only one direction is running ／ 兩個方向都沒車 / No trains are running at all ／ 電車提早十分鐘 / Trains are ten minutes early ／ 每班車都準時 / All trains are on time
+   - Answer: **只有一個方向有車 / Only one direction is running**
+   - Meaning: 受大雪影響，上行電車暫停行駛；下行電車約晚十分鐘行駛。 / Because of the heavy snow, trains towards the city are not running for now. Trains the other way are running about ten minutes late.
+   - Reason: 「見合わせる」是暫停、暫緩。 / 見合わせる: to hold off, not to run for now.
+2. (read) 誕生日（たんじょうび）ケーキのご注文（ちゅうもん）は、三日前（みっかまえ）までに承（うけたまわ）ります。
+   - Situation: 蛋糕店裡的牌子，你可以做什麼？ / A sign at a cake shop. What can you do?
+   - Options: 今天訂下星期的 / Order today for next week ／ 馬上買一個帶走 / Take one home at once ／ 今天訂明天的 / Order today for tomorrow ／ 只能打電話訂 / Order by phone only
+   - Answer: **今天訂下星期的 / Order today for next week**
+   - Meaning: 生日蛋糕請於三天前預訂。 / We take orders for birthday cakes up to three days before the day.
+   - Reason: 「承る」是「受ける」的謙讓語：接受訂單。 / 承る is a humble 受ける: we take orders.
+3. (hear) 先（さき）ほど、津波（つなみ）の注意報（ちゅういほう）は解除（かいじょ）されました。避難（ひなん）されていた方（かた）は、お帰（かえ）りになってもけっこうです。
+   - Situation: 你住的地方廣播這段話，是什麼意思？ / An announcement in your town. What does it mean?
+   - Options: 拿了東西要再回來 / You should fetch your things and come back ／ 可以回家了 / It is all right to go home ／ 要馬上離開 / You must get away at once ／ 要留在原地 / You should stay where you are
+   - Answer: **可以回家了 / It is all right to go home**
+   - Meaning: 海嘯注意報剛才已經解除，先前避難的民眾可以返家了。 / The tsunami advisory has just been lifted. Those who had left their homes may go back now.
+   - Reason: 這裡的「けっこうです」是『可以、沒問題』，不是『不用了』。 / けっこうです here means “that is fine”.
+4. (hear) 今日（きょう）も飲（の）みに行（い）くの？ 昨日（きのう）も遅（おそ）かったんだから、今日（きょう）は勘弁（かんべん）してよ。
+   - Situation: 下班後兩個同事在說話，這個人是什麼意思？ / Two colleagues after work. What does the man say?
+   - Options: 他為昨天的事感到抱歉 / He is sorry for yesterday ／ 他今天不想去 / He doesn’t want to go today ／ 他想早點去 / He wants to go early ／ 他今天要請客 / He will pay today
+   - Answer: **他今天不想去 / He doesn’t want to go today**
+   - Meaning: 今天又要去喝？昨天也弄到很晚，今天就饒了我吧。 / Drinking again today? It was late yesterday too, so let me off this time.
+   - Reason: 「勘弁して」是『饒了我吧』，用來推辭。 / 勘弁して: spare me.
+5. (hear) 金曜日（きんようび）の飲（の）み会（かい）ですが、決（けっ）して参加（さんか）を強（し）いるつもりはありません。予定（よてい）のある人（ひと）は、どうぞそちらを優先（ゆうせん）してください。
+   - Situation: 主管在跟大家說聚餐的事，是什麼意思？ / A manager talks to the staff. What does the manager say about the party?
+   - Options: 改天再辦 / It has been put off ／ 不來也沒關係 / You are free not to come ／ 每個人都要到 / Everybody has to come ／ 有事的人才能先走 / Only those with plans may leave early
+   - Answer: **不來也沒關係 / You are free not to come**
+   - Meaning: 關於星期五的聚餐，我絕對沒有要勉強大家參加的意思。有事的人請以自己的安排為優先。 / About the drinks on Friday: I have no intention of forcing anybody to come. If you have plans, please put them first.
+   - Reason: 「決して…ない」是『絕對不…』。 / 決して…ない: by no means.
+6. (hear) 時間（じかん）がないから、手分（てわ）けしない？ 私（わたし）が買（か）い物（もの）に行（い）くから、部屋（へや）の掃除（そうじ）をお願（ねが）い。
+   - Situation: 派對之前，她提議怎麼做？ / Before a party. What does she suggest?
+   - Options: 先一起打掃 / They clean together first ／ 找朋友來幫忙 / They ask a friend for help ／ 一起去買東西 / They go shopping together ／ 兩個人各做一部分 / Each does a part
+   - Answer: **兩個人各做一部分 / Each does a part**
+   - Meaning: 沒時間了，要不要分頭進行？我去買東西，你打掃房間。 / There’s no time, so why don’t we split the work? I’ll do the shopping, and you clean the room.
+   - Reason: 「手分けする」是分工、分頭進行。 / 手分けする: to split the work.
+7. (hear) 子（こ）どもたちも出（で）て行（い）って部屋（へや）が空（あ）いてるから、気兼（きが）ねしないで、いつでも来（き）て泊（と）まってね。
+   - Situation: 阿姨邀你去住，她希望你怎麼做？ / An aunt invites you to stay. What does she want you to do?
+   - Options: 幫她照顧孩子 / Help her with the children ／ 跟她租房間 / Rent a room from her ／ 來之前先打電話 / Ring before you come ／ 想來住就來 / Come and stay whenever you like
+   - Answer: **想來住就來 / Come and stay whenever you like**
+   - Meaning: 孩子們都搬出去了，房間空著，別客氣，隨時來住喔。 / The children have left home and there are rooms free, so don’t hold back: come and stay any time.
+   - Reason: 「気兼ねしないで」是『別客氣、別顧慮』。 / 気兼ねしないで: don’t worry about being a bother.
+8. (hear) 大変（たいへん）申（もう）し訳（わけ）ございません。お客様（きゃくさま）のご住所（じゅうしょ）とお電話番号（でんわばんごう）が、外（そと）に漏（も）れたおそれがございます。知（し）らない番号（ばんごう）からのお電話（でんわ）には、ご注意（ちゅうい）ください。
+   - Situation: 你常去的店打電話給你，發生了什麼事？ / A shop you use rings you. What happened?
+   - Options: 你訂的東西寄錯地方了 / Your order went to a wrong address ／ 會有人打來確認訂單 / Somebody will ring you about your order ／ 你的資料可能被別人知道了 / Your details may be known to others ／ 你留錯號碼了 / You gave them a wrong number
+   - Answer: **你的資料可能被別人知道了 / Your details may be known to others**
+   - Meaning: 非常抱歉，您的地址與電話可能已外洩，請留意陌生號碼的來電。 / We are very sorry. Your address and phone number may have got out. Please be careful with calls from numbers you don’t know.
+   - Reason: 「漏れる」是外洩。 / 漏れる: to leak out.
+9. (hear) ご応募（おうぼ）の数（かず）が多（おお）い場合（ばあい）は、抽選（ちゅうせん）とさせていただきます。当（あ）たった方（かた）にだけ、メールでお知（し）らせします。
+   - Situation: 你在問演唱會的票，票怎麼分配？ / You ask about tickets for a concert. How are they given out?
+   - Options: 人太多的話就靠運氣 / If there are too many, luck decides ／ 出價高的人拿到 / Those who pay more get them ／ 申請的人都有 / Everybody who applies gets one ／ 先申請的先拿到 / The first to apply get them
+   - Answer: **人太多的話就靠運氣 / If there are too many, luck decides**
+   - Meaning: 報名人數過多時會抽籤，只以電子郵件通知中籤的人。 / If too many people apply, we will draw lots. Only the winners will be told by e-mail.
+   - Reason: 「抽選」是抽籤；「当たる」是抽中。 / 抽選: drawing lots. 当たる: to win.
+10. (hear) 本日（ほんじつ）、お荷物（にもつ）をお届（とど）けに伺（うかが）いましたが、ご不在（ふざい）でしたので、また明日（あした）の午前中（ごぜんちゅう）に伺（うかが）います。
+   - Situation: 你手機裡的語音留言，今天發生了什麼事？ / A message on your phone. What happened today?
+   - Options: 鄰居幫你收了包裹 / A neighbour took your parcel ／ 你不在家的時候有人來過 / They came while you were out ／ 包裹放在門口了 / They left a parcel at the door ／ 包裹在路上弄壞了 / Your parcel was damaged on the way
+   - Answer: **你不在家的時候有人來過 / They came while you were out**
+   - Meaning: 今天送包裹過去，因您不在家，明天上午會再過去。 / We came to deliver a parcel today, but as you were out, we will come again tomorrow morning.
+   - Reason: 「ご不在」是『不在家』的客氣說法。 / ご不在: a polite word for “not at home”.

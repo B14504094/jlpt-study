@@ -354,10 +354,12 @@ for (const file of listJson(join(DATA, 'path'))) {
   }
 }
 
-// Readers of Chinese: every kanji of the path that is the same as in Chinese is in exactly one vocabulary lesson.
+// Readers of Chinese: every kanji of the path that is the same as in Chinese is in exactly one vocabulary lesson, if a word
+// of the lessons is written with it (賦 and 汽 are only in words of the 舊詞 list).
 {
+  const inWords = new Set([...vocab.values()].flat().flatMap((v) => [...v.word]))
   const inLessons = [...foldedLevels().values()].flatMap((f) => Object.values(f).flat()).map((k) => k.char)
-  const want = [...kanjiFiles.values()].flatMap((f) => f.kanji.filter((k) => !differs(k) && !k.extra).map((k) => k.char))
+  const want = [...kanjiFiles.values()].flatMap((f) => f.kanji.filter((k) => !differs(k) && !k.extra && inWords.has(k.char)).map((k) => k.char))
   const once = new Set(inLessons)
   if (once.size !== inLessons.length) problems.push('kanji in vocabulary lessons (src/lib/foldedKanji.ts): a kanji is in two lessons')
   for (const c of want) if (!once.has(c)) problems.push(`kanji ${c}: the same as in Chinese, but in no vocabulary lesson (src/lib/foldedKanji.ts)`)
