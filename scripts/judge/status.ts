@@ -21,7 +21,7 @@ for (const set of process.argv.slice(2)) {
         total++
         const bad = controls.get(k) ?? ''
         const x = v.get(i + 1)
-        if (x && (bad === 'order' ? !x.ok : [...bad].some((c) => lettersOf(x.flags).includes(c)))) caught++
+        if (x && (bad === 'order' ? !x.ok : /^[A-Z]+$/.test(bad) ? x.flags.includes(bad) : [...bad].some((c) => lettersOf(x.flags).includes(c)))) caught++
       })
     }
     console.log(`${set} ${judge}: ${index.length - todo.length}/${index.length} done; to do: ${todo.join(', ') || 'none'}`)

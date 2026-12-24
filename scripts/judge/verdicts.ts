@@ -49,8 +49,10 @@ export function batchProblem(keys: readonly string[], v: ReadonlyMap<number, Ver
   const mine = keys.map((k, i) => ({ k, n: i + 1 })).filter((x) => x.k.startsWith('control:'))
   const missed = mine.filter(({ k, n }) => {
     const bad = controls.get(k) ?? ''
-    const got = lettersOf(v.get(n)!.flags)
-    return bad === 'order' ? v.get(n)!.ok : ![...bad].some((b) => got.includes(b))
+    const { flags, ok } = v.get(n)!
+    const got = lettersOf(flags)
+    // A fault of the question itself has a code of its own (ANS, RD, TR …), a second right answer the letters of the options.
+    return bad === 'order' ? ok : /^[A-Z]+$/.test(bad) ? !flags.includes(bad) : ![...bad].some((b) => got.includes(b))
   })
   if (mine.length && missed.length * 2 > mine.length) return `missed ${missed.length} of ${mine.length} control questions`
   return undefined

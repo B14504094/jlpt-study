@@ -318,6 +318,14 @@ describe('the verdicts of a judge', () => {
     expect(batchProblem(keys, v('飲みま', '飲みま', 'かけます'), new Map(), answers)).toMatch(/question 2/)
     expect(batchProblem(keys, v('飲みま', 'かけます'), new Map(), answers)).toMatch(/1 of 3 questions without/)
   })
+
+  it('counts a planted fault of the question itself (its code), not only the letter of a second right answer', () => {
+    const controls = new Map([['control:sent:0', 'ANS'], ['control:sent:1', 'b']])
+    const v = (first: string[], second: string[]) => new Map([first, second].map((flags, i) => [i + 1, { ok: !flags.length, flags, why: '' }]))
+    expect(batchProblem([...controls.keys()], v(['ANS'], ['b']), controls)).toBeUndefined()
+    expect(batchProblem([...controls.keys()], v([], []), controls)).toMatch(/missed 2 of 2/)
+    expect(batchProblem([...controls.keys()], v(['TR'], ['a']), controls)).toMatch(/missed 2 of 2/)
+  })
 })
 
 describe('the published questions', () => {
