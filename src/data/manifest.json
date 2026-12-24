@@ -39,6 +39,30 @@
         "n5-v-0423",
         "n5-v-0691"
       ],
+      "notAsked": {
+        "chinese": [
+          "n5-q-numbers-33",
+          "n5-q-counters-11",
+          "n5-q-question-how-05",
+          "n5-q-transitivity-05",
+          "n5-q-proverbs-02",
+          "n5-q-proverbs-03",
+          "n5-q-proverbs-07",
+          "n5-q-confusables-02",
+          "n5-q-confusables-03",
+          "n5-q-confusables-04",
+          "n5-q-confusables-17",
+          "n5-q-near-synonyms-01",
+          "n5-q-near-synonyms-02",
+          "n5-q-near-synonyms-03"
+        ],
+        "other": [
+          "n5-q-near-synonyms-11",
+          "n5-q-near-synonyms-12",
+          "n5-q-near-synonyms-13",
+          "n5-q-near-synonyms-14"
+        ]
+      },
       "grammar": 84,
       "grammarLessons": 14,
       "checkpoint": true,
@@ -164,7 +188,7 @@
         },
         "proverbs": {
           "sections": 5,
-          "quiz": 12
+          "quiz": 16
         },
         "loanwords": {
           "sections": 4,
@@ -172,11 +196,11 @@
         },
         "confusables": {
           "sections": 2,
-          "quiz": 8
+          "quiz": 13
         },
         "near-synonyms": {
-          "sections": 3,
-          "quiz": 10
+          "sections": 4,
+          "quiz": 14
         }
       },
       "path": 122
@@ -210,6 +234,27 @@
         "n4-v-0654",
         "n4-v-0315"
       ],
+      "notAsked": {
+        "chinese": [
+          "n4-q-numbers-16",
+          "n4-q-counters-02",
+          "n4-q-transitivity-03",
+          "n4-q-keigo-05",
+          "n4-q-proverbs-01",
+          "n4-q-proverbs-02",
+          "n4-q-proverbs-03",
+          "n4-q-proverbs-06",
+          "n4-q-proverbs-10",
+          "n4-q-proverbs-12",
+          "n4-q-confusables-04",
+          "n4-q-confusables-05"
+        ],
+        "other": [
+          "n4-q-confusables-15",
+          "n4-q-confusables-16",
+          "n4-q-confusables-17"
+        ]
+      },
       "grammar": 111,
       "grammarLessons": 16,
       "checkpoint": true,
@@ -239,11 +284,11 @@
         },
         "numbers": {
           "sections": 3,
-          "quiz": 8
+          "quiz": 9
         },
         "counters": {
           "sections": 3,
-          "quiz": 8
+          "quiz": 9
         },
         "kosoado": {
           "sections": 5,
@@ -291,15 +336,15 @@
         },
         "proverbs": {
           "sections": 5,
-          "quiz": 14
+          "quiz": 18
         },
         "loanwords": {
           "sections": 5,
           "quiz": 14
         },
         "confusables": {
-          "sections": 5,
-          "quiz": 14
+          "sections": 6,
+          "quiz": 17
         }
       },
       "path": 118
@@ -315,6 +360,14 @@
         }
       },
       "oldWords": [],
+      "notAsked": {
+        "chinese": [
+          "n3-q-proverbs-compared-01",
+          "n3-q-loanwords-12",
+          "n3-q-confusables-11"
+        ],
+        "other": []
+      },
       "grammar": 116,
       "grammarLessons": 17,
       "checkpoint": true,
@@ -402,7 +455,7 @@
         },
         "proverbs-compared": {
           "sections": 3,
-          "quiz": 8
+          "quiz": 9
         },
         "loanwords": {
           "sections": 5,
@@ -410,7 +463,7 @@
         },
         "confusables": {
           "sections": 3,
-          "quiz": 8
+          "quiz": 9
         },
         "near-synonyms": {
           "sections": 3,
@@ -430,6 +483,12 @@
         }
       },
       "oldWords": [],
+      "notAsked": {
+        "chinese": [
+          "n2-q-proverbs-01"
+        ],
+        "other": []
+      },
       "grammar": 138,
       "grammarLessons": 18,
       "checkpoint": true,
@@ -522,6 +581,12 @@
         }
       },
       "oldWords": [],
+      "notAsked": {
+        "chinese": [
+          "n1-q-yojijukugo-01"
+        ],
+        "other": []
+      },
       "grammar": 132,
       "grammarLessons": 17,
       "checkpoint": true,

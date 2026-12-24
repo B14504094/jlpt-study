@@ -30,6 +30,11 @@ export interface SettingsState {
    */
   typeScope: TypeScope
   /**
+   * Which question kinds the switches above know of: 2 with the written questions of the lessons. A save without it is
+   * from before them (`knowKinds`).
+   */
+  kinds?: number
+  /**
    * Whether the learner reads Chinese characters (lib/readerPath.ts): shorter kanji lessons and path. Separate
    * from the language of the explanations. Saves from before it existed are `other`: nothing changes for them.
    */
@@ -47,8 +52,14 @@ export const DEFAULT_SETTINGS: SettingsState = {
   listenRate: '0.85',
   offTypes: [],
   typeScope: 'all',
+  kinds: 2,
   reader: 'other',
 }
+
+/** Kinds added since a save: with only the exam's types chosen, the ones that are not the exam's are off. */
+const ADDED_KINDS = ['mistake', 'similar', 'partner', 'sameKanji', 'life']
+export const knowKinds = (offTypes: readonly string[], typeScope: TypeScope, kinds: number | undefined): string[] =>
+  kinds === undefined && typeScope === 'jlpt' ? [...new Set([...offTypes, ...ADDED_KINDS])] : [...offTypes]
 
 interface SettingsActions {
   set: (patch: Partial<SettingsState>) => void
@@ -62,7 +73,7 @@ export function mergeSaved<S extends SettingsState>(saved: unknown, current: S):
   const offTypes = Array.isArray(s.offTypes) ? s.offTypes.filter((x): x is string => typeof x === 'string') : []
   const typeScope: TypeScope = s.typeScope === 'jlpt' ? 'jlpt' : 'all'
   const reader = s.reader === 'chinese' ? 'chinese' : 'other'
-  return { ...current, ...s, lang: s.lang === 'en' || s.lang === 'zh-Hant' ? s.lang : null, offTypes, typeScope, reader }
+  return { ...current, ...s, lang: s.lang === 'en' || s.lang === 'zh-Hant' ? s.lang : null, offTypes: knowKinds(offTypes, typeScope, s.kinds), typeScope, kinds: 2, reader }
 }
 
 export const useSettings = create<SettingsState & SettingsActions>()(
@@ -90,6 +101,7 @@ export function pickSettings(s: SettingsState): SettingsState {
     listenRate: listenRate ?? '0.85',
     offTypes: offTypes ?? [],
     typeScope: typeScope === 'jlpt' ? 'jlpt' : 'all',
+    kinds: 2,
     reader: reader === 'chinese' ? 'chinese' : 'other',
   }
 }

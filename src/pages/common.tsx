@@ -96,6 +96,16 @@ export function learnedCount(cards: Record<string, SrsCard>, ids: readonly strin
   return n
 }
 
+/** Has the learner studied a lesson (`vocab:3`): every word or grammar point of it. */
+export const studiedIn =
+  (all: AllData, cards: Readonly<Record<string, unknown>>) =>
+  (level: Level, step: string): boolean => {
+    const [kind, lesson] = step.split(':')
+    const data = all.byLevel.get(level)
+    const items = ((kind === 'vocab' ? data?.vocab : data?.grammar) ?? []).filter((x) => x.lesson === Number(lesson))
+    return items.length > 0 && items.every((x) => x.id in cards)
+  }
+
 export function lookupOf(all: AllData): ItemLookup {
   return {
     vocab: all.vocab,

@@ -463,7 +463,8 @@ The user chose direction A, manuscript paper, and asked for it in three parts. U
 
 Asked for: move outdated or sensitive words out of the lessons, add the modern words that are missing, drop the topic
 questions that are free for a reader of Chinese, and add six kinds of questions (中文式日文, 搭配, 用法, 相似文法, 同字不同音,
-生活日語). N5 and N4 first, then N3, N2, N1; each level is deployed when it is done.
+生活日語). In the order N5, N4, N3, N2, N1: one level is finished, checked and deployed (tag `before-<level>-content`) before
+the next begins, and gets its part in `CONTENT-REVIEW.md`. Work is on branch `content-questions`.
 
 ### Word list
 - **舊詞.** `content/vocab/old.json` lists the words people no longer say, by level, with what they say now (`now`, `by` = the id
@@ -479,3 +480,29 @@ questions that are free for a reader of Chinese, and add six kinds of questions 
   15 kinds of question that failed for a word are not asked for it.
 - `scripts/judge/apply.ts` no longer drops the verb forms a run did not read, and `update.ts` keeps minimal pairs with a verb
   form (`n5-v-0340#te`): both had silently shrunk `content/judged.json` when only a few new words were judged.
+
+### Topics: nothing free for a reader of Chinese
+- `src/lib/topicReader.ts`: a topic question marked `free: true` is not asked of a reader of Chinese, and a section with
+  `for: 'chinese' | 'other'` is on the page of that reader only. In place of the look-alike kanji (N5) and the kanji families
+  (N4), a reader of Chinese gets the same kanji read in two ways, and one kanji in two verbs. A question with `read` asks how
+  that part is read and shows it without furigana. Sections for one reader are left out of Search.
+- What a reader is not asked stands in the manifest (`notAsked`), so a saved card of it is kept but not due (`goneIds(reader)`).
+- 25 questions were marked free at N5–N1 (look-alikes, proverbs and 四字熟語 that mean the same, numbers); 24 new ones were written
+  for them (readings, Japanese usage, what differs from Chinese). Every topic still has at least 8 questions per level for both readers.
+
+### The six new kinds: written questions of the lessons ("drills")
+- **Data.** `content/drills/<level>.json`, one line each (`Drill` in `src/data/schema.ts`): kind, `step` (the word or grammar lesson
+  after which everything in it has been taught, on both readers' paths; worked out by the tool, never by hand), `items` (a
+  mistake or a card counts for the first one), the sentence, the options, the meaning and a one-line reason in both languages.
+- **Writing.** Drafts are plain text (`scripts/lib/drills.ts`, `parseDraft`). `npx tsx scripts/drills.ts check|add <level> <file>`
+  checks furigana, wording, length of the reason, words and grammar not taught yet, the free rule, doubles; `add` numbers them.
+  Then `npm run data:merge -- <level>`. After moving path lessons: `scripts/drills.ts place <level>`.
+- **Judging.** They are written questions like the others: `scripts/judge/rows.ts redo` lists the ones not judged, with 5 planted
+  faulty ones per batch; the judges follow `scripts/judge/PROMPT-DRILL.md`; `apply.ts redo` drops options either judge argued
+  for (at least 2 wrong ones must stay) and lists the rest in `.judge/fails.json`; `scripts/drills.ts fails <level> <file>` takes those
+  out as a draft with the judges' notes, to be written again once. What fails twice is deleted.
+- **In the app** (`src/lib/drills.ts`): up to 4 in every word and grammar practice, up to 6 in a review, also in Mistakes and in the
+  custom quiz, where each is a unit of its own. A mistake is asked in two ways: find the wrong part, or put it right.
+  Each kind has its switch in Settings and in the quiz builder; somebody who had chosen "JLPT types only" before keeps
+  the five kinds that are not in the exam switched off. 用法 counts as an exam type and starts at N4.
+- The questions of a lesson come with its options file, so no page loads more files than before.

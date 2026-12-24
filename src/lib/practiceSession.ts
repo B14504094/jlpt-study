@@ -6,8 +6,9 @@
 import type { Reader } from './readerPath.ts'
 import { falseFriend, patternFits, vocabKindFits } from './readerRules.ts'
 import type { FoldedKanji } from './foldedKanji.ts'
+import { drillAllowed, drillQuestion, pickDrills } from './drills.ts'
 import { kanjiQuestionForId, kanjiTypedReadingQuestion, wordAsked } from './kanjiDrill.ts'
-import type { GrammarPoint, Kanji, Level, ListeningItem, StrokeFile, VocabItem } from '../data/schema.ts'
+import type { Drill, GrammarPoint, Kanji, Level, ListeningItem, StrokeFile, VocabItem } from '../data/schema.ts'
 import { affixQuestion, contextQuestion, kanjiReadingQuestion, kanjiWritingQuestion, readerWritingQuestion } from './checkpoint.ts'
 import { conjQuestionForId, drillable, qid } from './conjDrill.ts'
 import {
@@ -202,7 +203,12 @@ export interface PracticeOptions {
   reader?: Reader
   /** The kanji a reader of Chinese meets in this lesson (lib/foldedKanji.ts): some get a question on their readings. */
   folded?: readonly FoldedKanji[]
+  /** The written questions of the lesson (lib/drills.ts): some of them in every session. */
+  drills?: readonly Drill[]
 }
+
+/** Written questions in one session. */
+export const DRILLS_MAX = 4
 
 /** Reading questions on the lesson's kanji in one session. */
 export const FOLDED_MAX = 4
@@ -232,8 +238,9 @@ export function buildVocabPractice(lesson: readonly VocabItem[], opts: PracticeO
   if (lesson.length === 0) return []
   const known = opts.known ?? new Set<string>()
   const kanji = opts.folded?.length && typeAllowed('kanjiReading', opts.prefs) ? foldedQuestions(opts.folded, lesson[0].level, known, rng) : []
-  // 10 to 15 questions with the kanji's.
-  const size = Math.min(15 - kanji.length, Math.max(10, opts.size ?? 13))
+  const drills = pickDrills(opts.drills ?? [], kanji.length > 2 ? DRILLS_MAX - 1 : DRILLS_MAX, opts.prefs, rng, known)
+  // 10 to 15 questions with the kanji's and the written ones.
+  const size = Math.min(15 - kanji.length - drills.length, Math.max(10, opts.size ?? 13))
   const order = [...shuffle(lesson.filter((v) => !known.has(v.id)), rng), ...shuffle(lesson.filter((v) => known.has(v.id)), rng)]
   // The session ends with a game: the matching game or memory pairs.
   const game = lesson.length >= 4 ? pickGame(opts.prefs, rng) : undefined
@@ -276,13 +283,14 @@ export function buildVocabPractice(lesson: readonly VocabItem[], opts: PracticeO
       const q = vocabKindFits('meaning', item, opts.reader) ? vocabMeaningQuestion(item, 'ja2m', rng, opts.reader) : vocabListenQuestion(item, rng)
       qs.push(q ?? flashQuestion(item.id))
     }
-  return [...mixTypes([...qs, ...kanji], rng), ...(end ? [end] : [])]
+  return [...mixTypes([...qs, ...kanji, ...drills], rng), ...(end ? [end] : [])]
 }
 
 /** A grammar lesson's practice: a blank for every point first, then every kind of sentence question, mixed. */
 export function buildGrammarPractice(lesson: readonly GrammarPoint[], opts: PracticeOptions, rng: Rng): Question[] {
   if (lesson.length === 0) return []
-  const size = Math.min(15, Math.max(10, opts.size ?? 12))
+  const drills = pickDrills(opts.drills ?? [], DRILLS_MAX, opts.prefs, rng, opts.known)
+  const size = Math.min(15, Math.max(10, opts.size ?? 12) + Math.floor(drills.length / 2)) - drills.length
   const env = opts.ctx && genEnv(opts.ctx)
   const used = new Map<PracticeType, number>()
   const qs: Question[] = []
@@ -317,7 +325,7 @@ export function buildGrammarPractice(lesson: readonly GrammarPoint[], opts: Prac
       rng,
     ),
   )
-  return mixTypes(qs.slice(0, size), rng)
+  return mixTypes([...qs.slice(0, size), ...drills], rng)
 }
 
 /** Numbers by ear for the numbers topic: one of each kind the level uses, in random order. */
@@ -340,6 +348,8 @@ export interface MistakesOptions {
   strokes?: StrokeFile
   /** A reader of Chinese: nothing they can answer without Japanese, and always the meaning of a false friend. */
   reader?: Reader
+  /** Written questions about a missed item, from the lessons studied. */
+  drillsOf?: ReadonlyMap<string, readonly Drill[]>
 }
 
 /** Re-test missed items with every kind of active question their content allows, mixed. */
@@ -354,6 +364,17 @@ export function buildMistakesPractice(ids: readonly string[], lookup: ItemLookup
     if (word) asked.add(word)
     return q
   }
+  // One written question at most for a missed item, beside the kinds every item has.
+  const written = (id: string) => {
+    const mine = (opts.drillsOf?.get(id) ?? []).filter((d) => drillAllowed(d, opts.prefs))
+    return {
+      kinds: [...new Set(mine.map((d) => d.kind))] as PracticeType[],
+      of: (kind: PracticeType) => {
+        const d = pick(mine.filter((x) => x.kind === kind), rng)
+        return d && drillQuestion(d, rng)
+      },
+    }
+  }
   const qs = fillSlots(
     Math.min(limit, order.length),
     (i) => {
@@ -363,14 +384,16 @@ export function buildMistakesPractice(ids: readonly string[], lookup: ItemLookup
       if (v) {
         // Flashcards and matching are not tests: a mistake is re-tested actively.
         const kinds: readonly VocabKind[] = falseFriend(v, opts.reader) && typeAllowed('meaning', opts.prefs) ? ['meaning'] : VOCAB_KINDS.filter((k) => k !== 'flash')
-        return { kinds, make: (k) => vocabQuestionOf(k as VocabKind, v, rng, opts.reader) }
+        const more = written(id)
+        return { kinds: [...kinds, ...more.kinds], make: (k) => more.of(k) ?? vocabQuestionOf(k as VocabKind, v, rng, opts.reader) }
       }
       const p = lookup.grammar.get(id)
       if (p) {
         const ctx = opts.ctxOf?.(id)
         const env = ctx && genEnv(ctx)
         const kinds = GRAMMAR_KINDS.filter((k) => k !== 'pattern' && k !== 'transform')
-        return { kinds, make: (k) => grammarQuestionOf(k as GrammarKind, p, env, rng) }
+        const more = written(id)
+        return { kinds: [...kinds, ...more.kinds], make: (k) => more.of(k) ?? grammarQuestionOf(k as GrammarKind, p, env, rng) }
       }
       if (isNumberId(id)) {
         const kind = id.slice(4) as NumberKind

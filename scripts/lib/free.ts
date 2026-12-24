@@ -32,6 +32,13 @@ export function isFree(prompt: string, options: readonly string[], answer: numbe
   })
 }
 
+/** The same by the kanji alone: for sentences, where particles and endings match by chance. */
+export function isFreeByKanji(prompt: string, options: readonly string[], answer: number, kanji?: TaiwanForms): boolean {
+  const [q, ...opts] = [prompt, ...options].map((x) => letters(traditional(x, kanji), HAN))
+  const n = opts.map((o) => shared(q, o))
+  return n[answer] > 0 && n.every((x, i) => i === answer || x < n[answer])
+}
+
 /** The pairs of a matching game that are free: the right card shares the most with its left card, alone among the cards. */
 export const freePairs = (pairs: readonly { left: string; right: string }[], kanji?: TaiwanForms): number[] =>
   pairs.flatMap((p, i) => (isFree(p.left, pairs.map((x) => x.right), i, kanji) ? [i] : []))

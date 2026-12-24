@@ -139,6 +139,7 @@
           "ask": { "en": "Which verb is the transitive partner of {消|き}える?", "zhHant": "「{消|き}える」對應的他動詞是哪一個？" },
           "options": ["{消|け}す", "つける", "{閉|し}める", "{出|で}る"],
           "answer": 0,
+          "free": true,
           "explain": {
             "en": "{消|き}える (go out) and {消|け}す (turn off) share a kanji but are read differently. つける is the opposite action, turning something on.",
             "zhHant": "「{消|き}える」（熄滅）和「{消|け}す」（關掉）漢字相同，讀音不同。「つける」是相反的動作，意思是打開。"

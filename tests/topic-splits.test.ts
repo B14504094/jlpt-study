@@ -11,6 +11,7 @@ import { MOVED_QUIZ_IDS, TOPIC_SPLITS, movedSection, splitParts } from '../src/d
 import { parseExport } from '../src/lib/backup.ts'
 import { topicsNeeded } from '../src/lib/customQuiz.ts'
 import { topicOfQuizId } from '../src/lib/dataScope.ts'
+import { topicSections } from '../src/lib/topicReader.ts'
 import { reviewsToCarry, type PathInput } from '../src/lib/path.ts'
 import { migrateQuizzes } from '../src/store/quizzes.ts'
 
@@ -31,7 +32,8 @@ describe('the split topic pages', () => {
   it('no page is as long as the ones that were split (N5 numbers and counters were divided by subject)', () => {
     const long = index.flatMap((t) =>
       t.levels.filter((l) => {
-        const { sections } = page(t.id, l)
+        // (As the reader who has more to read sees it: some sections are for one kind of reader.)
+        const [sections] = (['chinese', 'other'] as const).map((r) => topicSections(page(t.id, l).sections, r)).sort((a, b) => b.length - a.length)
         const tables = sections.flatMap((s) => s.blocks).filter((b) => b.type === 'table' && b.rows.length >= 8).length
         return sections.length >= 6 || tables >= 3
       }).map((l) => `${l} ${t.id}`),
@@ -48,7 +50,8 @@ describe('the split topic pages', () => {
         expect(movedSection(from, level, s), `${level} ${from}#${s}`).toMatchObject({ topic: to })
         expect(ids, `${level} ${to}`).toContain(movedSection(from, level, s)!.section)
       }
-      expect(now.sections.flatMap((s) => s.quiz.map((q) => q.id)).sort()).toEqual(quiz.map((_, i) => `${level.toLowerCase()}-q-${to}-${String(i + 1).padStart(2, '0')}`))
+      // (Questions written since then follow after them.)
+      expect(now.sections.flatMap((s) => s.quiz.map((q) => q.id)).sort().slice(0, quiz.length)).toEqual(quiz.map((_, i) => `${level.toLowerCase()}-q-${to}-${String(i + 1).padStart(2, '0')}`))
     }
     expect(new Set(Object.values(MOVED_QUIZ_IDS)).size).toBe(Object.keys(MOVED_QUIZ_IDS).length)
     // An old number is never used again for a new question: a saved mistake would turn into another question.

@@ -652,6 +652,7 @@
           },
           "options": ["ホテル", "マンション", "{旅館|りょかん}", "キッチン"],
           "answer": 2,
+          "free": true,
           "explain": {
             "en": "A {旅館|りょかん} is a Japanese-style inn. A ホテル is a Western-style hotel, a マンション is a flat in an apartment building (N5), and a キッチン is a kitchen.",
             "zhHant": "「{旅館|りょかん}」是日式旅館。「ホテル」是西式飯店，「マンション」是公寓大樓裡的住家（N5 學過），「キッチン」是廚房。"

@@ -256,10 +256,21 @@
             { "en": "For three days", "zhHant": "連續三天" }
           ],
           "answer": 0,
+          "free": true,
           "explain": {
             "en": "〜{後|ご} after a length of time means \"later\": three days from now. Three days ago is {三日前|みっかまえ}, and for three days is {三日間|みっかかん}.",
             "zhHant": "時間長度加「〜{後|ご}」表示『…之後』，也就是三天以後。三天前是「{三日前|みっかまえ}」，連續三天是「{三日間|みっかかん}」。"
           }
+        },
+        {
+          "id": "n4-q-numbers-17",
+          "ask": { "en": "How is the underlined part read?", "zhHant": "畫線的部分怎麼唸？" },
+          "ja": "{京都|きょうと}{旅行|りょこう}は{三日間|みっかかん}です。",
+          "read": "三日間",
+          "options": ["みっかかん", "さんにちかん", "みっかま", "さんびかん"],
+          "answer": 0,
+          "translation": { "en": "The trip to Kyoto is three days.", "zhHant": "京都旅行是三天。" },
+          "explain": { "en": "Three days is {三日|みっか}, so a span of three days is みっかかん.", "zhHant": "三天是「{三日|みっか}」，所以三天的期間是「みっかかん」。" }
         }
       ]
     }

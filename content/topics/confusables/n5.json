@@ -81,6 +81,7 @@
           "ja": "{新|あたら}しいシャツを（　）います。",
           "options": ["{着|き}て", "{切|き}って"],
           "answer": 0,
+          "free": true,
           "translation": { "en": "I'm wearing a new shirt.", "zhHant": "我穿著新襯衫。" },
           "explain": {
             "en": "{着|き}る (wear) is a Group 2 verb, so its て-form is {着|き}て. {切|き}る (cut) is a Group 1 verb and becomes {切|き}って, so シャツを{切|き}っています means you are cutting the shirt.",
@@ -92,6 +93,7 @@
           "ja": "{明日|あした}は（　）{起|お}きます。",
           "options": ["{早|はや}く", "{速|はや}く"],
           "answer": 0,
+          "free": true,
           "translation": { "en": "I'm getting up early tomorrow.", "zhHant": "明天我要早起。" },
           "explain": {
             "en": "Getting up early is about time, so it is {早|はや}く. {速|はや}く is about speed, as in {速|はや}く{走|はし}る (run fast).",
@@ -103,6 +105,7 @@
           "ja": "{日本|にほん}では（　）でご{飯|はん}を{食|た}べます。",
           "options": ["{箸|はし}", "{橋|はし}", "{端|はし}"],
           "answer": 0,
+          "free": true,
           "translation": { "en": "In Japan, people eat rice with chopsticks.", "zhHant": "在日本，大家用筷子吃飯。" },
           "explain": {
             "en": "Chopsticks are {箸|はし}. {橋|はし} is a bridge and {端|はし} is an edge; all three are read はし.",
@@ -114,10 +117,79 @@
           "ja": "{寒|さむ}いですね。（　）お{茶|ちゃ}を{飲|の}みましょう。",
           "options": ["{熱|あつ}い", "{暑|あつ}い", "{厚|あつ}い"],
           "answer": 0,
+          "free": true,
           "translation": { "en": "It's cold, isn't it? Let's have some hot tea.", "zhHant": "好冷喔，我們喝杯熱茶吧。" },
           "explain": {
             "en": "{熱|あつ}い is for things you touch or drink. {暑|あつ}い is for the weather and {厚|あつ}い means thick.",
             "zhHant": "「{熱|あつ}い」用於摸得到、喝得到的東西。「{暑|あつ}い」形容天氣，「{厚|あつ}い」是『厚』。"
+          }
+        },
+        {
+          "id": "n5-q-confusables-19",
+          "ask": { "en": "Ask someone to put on this shirt.", "zhHant": "請對方穿上這件襯衫。要選哪一個？" },
+          "ja": "このシャツを（　）ください。",
+          "options": ["きて", "きって", "きりて"],
+          "answer": 0,
+          "translation": { "en": "Please put this shirt on.", "zhHant": "請穿上這件襯衫。" },
+          "explain": {
+            "en": "{着|き}る (to wear) is Group 2, so its て-form is きて. {切|き}る (to cut) is Group 1: きって.",
+            "zhHant": "「{着|き}る」（穿）是第Ⅱ類動詞，「て」形是「きて」。「{切|き}る」（切）是第Ⅰ類動詞，「て」形是「きって」。"
+          }
+        },
+        {
+          "id": "n5-q-confusables-20",
+          "ask": { "en": "You go home at six. Which one is right?", "zhHant": "你六點回家。要選哪一個？" },
+          "ja": "{六時|ろくじ}に{家|いえ}に（　）。",
+          "options": ["かえります", "かえます", "かいます"],
+          "answer": 0,
+          "translation": { "en": "I go home at six.", "zhHant": "我六點回家。" },
+          "explain": {
+            "en": "{帰|かえ}る (to go home) is Group 1 even though it ends in える: かえります. かえます is {変|か}える (to change), and かいます is {買|か}う (to buy).",
+            "zhHant": "「{帰|かえ}る」（回家）雖然以「える」結尾，卻是第Ⅰ類動詞，所以是「かえります」。「かえます」是「{変|か}える」（改變），「かいます」是「{買|か}う」（買）。"
+          }
+        },
+        {
+          "id": "n5-q-confusables-21",
+          "ask": { "en": "You hear this from a friend. What do you get?", "zhHant": "朋友對你說了這句話。你會拿到什麼？" },
+          "ja": "あめをひとつ、どうぞ。",
+          "options": [
+            { "en": "a piece of candy", "zhHant": "一顆糖果" },
+            { "en": "some rain", "zhHant": "一點雨" },
+            { "en": "a flower", "zhHant": "一朵花" }
+          ],
+          "answer": 0,
+          "translation": { "en": "Have a candy.", "zhHant": "請吃一顆糖。" },
+          "explain": {
+            "en": "あめ is rain or candy. Only candy can be counted with ひとつ and offered with どうぞ.",
+            "zhHant": "「あめ」可以是雨，也可以是糖果。能用「ひとつ」數、用「どうぞ」請人拿的，只有糖果。"
+          }
+        },
+        {
+          "id": "n5-q-confusables-22",
+          "ask": { "en": "Someone tells you the way. Where do you walk?", "zhHant": "有人這樣告訴你怎麼走。你要走哪裡？" },
+          "ja": "このはしをわたってください。",
+          "options": [
+            { "en": "over the bridge", "zhHant": "過這座橋" },
+            { "en": "along the edge of the road", "zhHant": "走路的邊緣" },
+            { "en": "past the chopsticks shop", "zhHant": "經過賣筷子的店" }
+          ],
+          "answer": 0,
+          "translation": { "en": "Please cross this bridge.", "zhHant": "請過這座橋。" },
+          "explain": {
+            "en": "わたる means to cross, so this はし is {橋|はし} (bridge), not {端|はし} (edge) or {箸|はし} (chopsticks).",
+            "zhHant": "「わたる」是『過、穿越』，所以這裡的「はし」是「{橋|はし}」（橋），不是「{端|はし}」（邊緣）或「{箸|はし}」（筷子）。"
+          }
+        },
+        {
+          "id": "n5-q-confusables-23",
+          "ask": { "en": "You met a friend at the station. Which particle does {会|あ}う take?", "zhHant": "你在車站和朋友見面。「{会|あ}う」要用哪一個助詞？" },
+          "ja": "{駅|えき}で{友達|ともだち}（　）{会|あ}いました。",
+          "options": ["に", "を", "で"],
+          "answer": 0,
+          "translation": { "en": "I met a friend at the station.", "zhHant": "我在車站和朋友見面。" },
+          "explain": {
+            "en": "The person you meet takes に: {友達|ともだち}に{会|あ}う. It never takes を, even though English and Chinese have a plain object here.",
+            "zhHant": "見面的對象用「に」：「{友達|ともだち}に{会|あ}う」。中文說『見朋友』，但日語不能用「を」。"
           }
         }
       ]

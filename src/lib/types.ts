@@ -1,4 +1,4 @@
-import type { ItemType, Level, ListeningFormat, Localized, ReadingPassage, Speaker } from '../data/schema.ts'
+import type { DrillKind, ItemType, Level, ListeningFormat, Localized, ReadingPassage, Speaker } from '../data/schema.ts'
 import type { ConjForm } from './conjugate.ts'
 
 /** How a marked range of a Japanese sentence is shown. */
@@ -87,8 +87,16 @@ export type McVariant =
   | 'synonym'
   /** hear one of two words that differ in one sound (おばさん / おばあさん) */
   | 'minimalPair'
+  /** written questions (lib/drills.ts): put the underlined part right, the verb that goes with a word, … */
+  | 'mistake'
+  | 'partner'
+  | 'similar'
+  /** … and daily life: heard, read, said */
+  | 'lifeHear'
+  | 'lifeRead'
+  | 'lifeSay'
 
-interface QBase {
+export interface QBase {
   /** Unique within a session. */
   qid: string
   /**
@@ -106,6 +114,8 @@ interface QBase {
   level?: Level
   /** Mock exams: the JLPT item type. */
   itemType?: ItemType
+  /** A written question of a lesson (lib/drills.ts): its kind. */
+  drill?: DrillKind
 }
 
 export interface McQuestion extends QBase {
@@ -114,6 +124,8 @@ export interface McQuestion extends QBase {
   prompt?: Txt
   /** Text spoken aloud for listening questions. */
   audio?: string
+  /** … the same text (furigana markup), shown once answered. */
+  said?: string
   options: Txt[]
   answer: number
   /** Translation of the sentence, shown after answering. */
@@ -232,8 +244,9 @@ export interface SpotQuestion extends QBase {
   /** The right part in place of the wrong one. */
   fix: string
   translation: Localized
-  /** What kind of mistake it is (shown after answering). */
-  mistake: 'particle' | 'form' | 'word'
+  /** What kind of mistake it is (shown after answering), or why it is one. */
+  mistake?: 'particle' | 'form' | 'word'
+  explain?: Localized
 }
 
 export interface OrderQuestion extends QBase {

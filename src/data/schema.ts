@@ -481,6 +481,13 @@ export const TopicQuizSchema = z.strictObject({
   translation: LocalizedSchema.optional(),
   /** Words not taught yet, shown with their meaning under the question: kana only, for the first steps. */
   gloss: z.array(z.strictObject({ ja: text, meaning: LocalizedSchema })).min(1).optional(),
+  /** The part of `ja` whose reading is asked: it is underlined, without furigana. */
+  read: text.optional(),
+  /**
+   * true: anybody who reads Chinese answers it without Japanese, so a reader of Chinese is not asked it
+   * (lib/topicReader.ts). false: the kanji match the answer, but they do not give it away (checked by hand).
+   */
+  free: z.boolean().optional(),
   explain: LocalizedSchema,
 })
 export type TopicQuiz = z.infer<typeof TopicQuizSchema>
@@ -489,6 +496,8 @@ export const TopicSectionSchema = z.strictObject({
   /** Unique within the topic (all levels). */
   id: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
   title: LocalizedSchema,
+  /** Written for one kind of reader only (lib/topicReader.ts). */
+  for: z.enum(['chinese', 'other']).optional(),
   blocks: z.array(TopicBlockSchema).min(1),
   quiz: z.array(TopicQuizSchema),
 })
@@ -508,6 +517,42 @@ export const TopicFileSchema = z.strictObject({
   levels: z.array(z.strictObject({ level: LevelSchema, sections: z.array(TopicSectionSchema).min(1) })).min(1),
 })
 export type TopicFile = z.infer<typeof TopicFileSchema>
+
+// ---------- written questions (content/drills) ----------
+
+/** 中文式日文, 搭配, 用法, 相似文法, 同字不同音, 生活日語 (src/lib/drills.ts). */
+export const DRILL_KINDS = ['mistake', 'partner', 'usage', 'similar', 'sameKanji', 'life'] as const
+export type DrillKind = (typeof DRILL_KINDS)[number]
+
+export const DrillSchema = z.strictObject({
+  /** Lasting: a mistake or a report names it. */
+  id: z.string().regex(/^n[1-5]-d-\d{4}$/),
+  kind: z.enum(DRILL_KINDS),
+  /** The lesson (`vocab:3`, `grammar:12`) after which every word and pattern in it is taught: scripts/drills.ts. */
+  step: z.string().regex(/^(vocab|grammar):\d+$/),
+  /** The words and grammar points it is about; an answer counts for the first. */
+  items: z.array(z.string()).min(1).max(4),
+  /** The situation or the question, in the learner's language. */
+  ask: LocalizedSchema.optional(),
+  /** Daily life: heard, read, or said by the learner. */
+  mode: z.enum(['hear', 'read', 'say']).optional(),
+  /** The sentence (with one （　） for a blank), the text that is heard or read, or the word whose use is asked. */
+  ja: text.optional(),
+  /** The part of `ja` whose reading is asked. */
+  read: text.optional(),
+  /** A mistake: the sentence in parts, and which one is wrong. */
+  parts: z.array(text).min(2).max(7).optional(),
+  bad: z.number().int().min(0).optional(),
+  right: z.union([text, LocalizedSchema]),
+  wrong: z.union([z.array(text).min(1).max(5), z.array(LocalizedSchema).min(1).max(5)]),
+  /** What the right sentence means. */
+  mean: LocalizedSchema.optional(),
+  /** Why, in one line. */
+  why: LocalizedSchema,
+  /** Checked by hand: its kanji match the right option, but do not give it away. */
+  free: z.literal(false).optional(),
+})
+export type Drill = z.infer<typeof DrillSchema>
 
 export const TOPIC_GROUPS = ['foundations', 'core', 'expressions'] as const
 export type TopicGroup = (typeof TOPIC_GROUPS)[number]
@@ -891,6 +936,8 @@ export const ManifestSchema = z.strictObject({
       vocabNames: z.record(z.string(), LocalizedSchema).optional(),
       /** The ids of the words people no longer say, on a list of their own (src/data/old). */
       oldWords: z.array(z.string()),
+      /** Topic questions that a reader is never asked (lib/topicReader.ts). */
+      notAsked: z.strictObject({ chinese: z.array(z.string()), other: z.array(z.string()) }),
       grammar: count,
       grammarLessons: count,
       checkpoint: z.boolean(),

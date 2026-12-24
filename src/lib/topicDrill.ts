@@ -1,5 +1,6 @@
 /** Drills for the topic pages (particles, counters, keigo …): the authored quiz questions. */
 import type { Level, Localized, TopicFile, TopicId, TopicQuiz, TopicSection } from '../data/schema.ts'
+import { stripFurigana } from './furigana.ts'
 import { shuffle, type Rng } from './rng.ts'
 import { ja, loc, type McQuestion } from './types.ts'
 
@@ -33,7 +34,11 @@ export function quizQuestion(ref: QuizRef, rng: Rng): McQuestion {
     answer: order.indexOf(quiz.answer),
     explain: quiz.explain,
   }
-  if (quiz.ja) q.prompt = ja(quiz.ja)
+  if (quiz.ja) {
+    // The part whose reading is asked stands underlined, without its furigana.
+    const at = quiz.read ? stripFurigana(quiz.ja).indexOf(quiz.read) : -1
+    q.prompt = at < 0 ? ja(quiz.ja) : ja(quiz.ja, { start: at, end: at + quiz.read!.length, mode: 'nofuri' })
+  }
   if (quiz.ask) q.ask = quiz.ask
   if (quiz.translation) q.translation = quiz.translation
   if (quiz.gloss) q.gloss = quiz.gloss

@@ -362,12 +362,23 @@ export function isKnownItem(id: string, known: KnownItems): boolean {
   )
 }
 
-/** Spaced-repetition review: flashcards for words, a blank for grammar, the form again for conjugations. */
-export function buildReviewSession(ids: readonly string[], lookup: ItemLookup, rng: Rng, limit = 20): Question[] {
+/** Written questions in one review. */
+export const REVIEW_DRILLS = 6
+
+/**
+ * Spaced-repetition review: flashcards for words, a blank for grammar, the form again for conjugations. `other`: another
+ * question about an item (a written one of a lesson studied), for the first few items that have one.
+ */
+export function buildReviewSession(ids: readonly string[], lookup: ItemLookup, rng: Rng, limit = 20, other?: (id: string) => Question | undefined): Question[] {
   const out: Question[] = []
+  let others = 0
   for (const id of ids) {
     if (out.length >= limit) break
-    if (lookup.vocab.has(id)) out.push(flashQuestion(id))
+    const written = others < REVIEW_DRILLS ? other?.(id) : undefined
+    if (written) {
+      others++
+      out.push(written)
+    } else if (lookup.vocab.has(id)) out.push(flashQuestion(id))
     else {
       const p = lookup.grammar.get(id)
       if (p) out.push(grammarFillQuestion(p, p.fill[Math.floor(rng() * p.fill.length)], rng))

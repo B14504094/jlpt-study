@@ -279,6 +279,7 @@
           "ja": "{電話番号|でんわばんごう}は（　）ですか。",
           "options": ["{何番|なんばん}", "{何時|なんじ}", "{何曜日|なんようび}", "{何年|なんねん}"],
           "answer": 0,
+          "free": true,
           "translation": { "en": "What is your phone number?", "zhHant": "你的電話號碼是幾號？" },
           "explain": {
             "en": "A phone number is asked with {何番|なんばん}. {何時|なんじ} asks the time, {何曜日|なんようび} the day of the week and {何年|なんねん} the year.",

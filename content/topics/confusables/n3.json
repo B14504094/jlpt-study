@@ -199,6 +199,7 @@
           "ja": "{天気|てんき}{予報|よほう}によると、{明日|あした}の{最高|さいこう}（　）は30{度|ど}だそうです。",
           "options": ["{気温|きおん}", "{体温|たいおん}", "{水温|すいおん}", "{熱|ねつ}"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "According to the weather forecast, tomorrow's high will be 30 degrees.",
             "zhHant": "根據天氣預報，明天的最高氣溫是三十度。"
@@ -221,6 +222,16 @@
             "en": "Something you have only once, from birth to death, is your {人生|じんせい}. {生活|せいかつ} and {暮|く}らし are daily life, which goes on day after day, and {体温|たいおん} is body temperature.",
             "zhHant": "從出生到死亡只有一次的，是「{人生|じんせい}」。「{生活|せいかつ}」和「{暮|く}らし」是一天一天過下去的日常生活，「{体温|たいおん}」則是體溫。"
           }
+        },
+        {
+          "id": "n3-q-confusables-15",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{天気|てんき}{予報|よほう}によると、{明日|あした}の{最高|さいこう}{気温|きおん}は30{度|ど}だそうです。",
+          "read": "気温",
+          "options": ["きおん", "きうん", "けおん", "きあつ"],
+          "answer": 0,
+          "translation": { "en": "According to the weather forecast, tomorrow's high will be 30 degrees.", "zhHant": "根據天氣預報，明天的最高氣溫是三十度。" },
+          "explain": { "en": "{温|おん} is read おん in {気温|きおん}, {体温|たいおん} and {温度|おんど}.", "zhHant": "「{温|おん}」在「{気温|きおん}」「{体温|たいおん}」「{温度|おんど}」裡都唸「おん」。" }
         }
       ]
     },

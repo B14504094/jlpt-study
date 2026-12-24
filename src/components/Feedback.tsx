@@ -137,7 +137,7 @@ export function Feedback({
   const long = q.kind === 'mc' && !!q.clip
   // A word that was only heard is shown now, with its meaning (or, for a sentence, in full).
   const heard = q.kind === 'type' && !!q.audio && q.input !== 'digits'
-  const explain = (q.kind === 'mc' || q.kind === 'type') && q.explain ? q.explain : undefined
+  const explain = (q.kind === 'mc' || q.kind === 'type' || q.kind === 'spot') && q.explain ? q.explain : undefined
   // The right sentence, where the question shows the one that was built.
   const sentence = q.kind === 'build' && outcome === false ? builtSentence(q) : undefined
   const passage = q.kind === 'mc' ? q.passage : undefined
@@ -148,7 +148,7 @@ export function Feedback({
   const tw = taiwanForm(ja)
   const differs = [...ja].flatMap((c, i) => (c === [...tw][i] ? [] : [i]))
   // One comparison at a time: a spelling question is about the spelling (the meanings are under More).
-  const trap = reader === 'chinese' && item && differs.length === 0 ? item.checked?.ff : undefined
+  const trap = reader === 'chinese' && item && !q.drill && differs.length === 0 ? item.checked?.ff : undefined
   const versus = differs.length > 0 || !!trap
 
   const whole = !!explain && isBrief(explain, lang)
@@ -228,6 +228,7 @@ export function Feedback({
         )}
         {q.kind === 'spot' && <SpotFix q={q} />}
         {sentence && <Ja text={sentence} block className="mt-1 text-ex" />}
+        {q.kind === 'mc' && q.said && <Ja text={q.said} block className="mt-1 text-ex" />}
         {translation && !long && (
           <div data-needed data-testid="translation">
             <Loc text={translation} block className="mt-1" />

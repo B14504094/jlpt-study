@@ -1,20 +1,27 @@
 import { useMemo } from 'react'
 import { Link } from 'react-router'
-import { useIndexed, type AllData } from '../data/index.ts'
-import { loadOptions } from '../data/options.ts'
+import { goneIds, useIndexed, type AllData } from '../data/index.ts'
+import { loadDrillsOf, loadOptions } from '../data/options.ts'
 import { scopeOfIds } from '../lib/dataScope.ts'
 import { useT } from '../i18n/index.ts'
+import { drillAllowed, drillQuestion } from '../lib/drills.ts'
 import { reviewOptionItems } from '../lib/optionScope.ts'
 import { buildReviewSession, isKnownItem } from '../lib/questions.ts'
-import { mulberry32, randomSeed } from '../lib/rng.ts'
+import { typePrefs } from '../lib/practiceTypes.ts'
+import { mulberry32, randomSeed, shuffle } from '../lib/rng.ts'
 import { useResumable } from '../lib/resume.ts'
+import { useJapaneseVoice } from '../lib/speech.ts'
 import { dayNumber, dueIds } from '../lib/srs.ts'
 import type { Question } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
+import { useSettings } from '../store/settings.ts'
 import { Session } from '../components/Session.tsx'
 import { Button, EmptyState, PageHeader, btn } from '../components/ui.tsx'
-import { Loaded, lookupOf, useStart } from './common.tsx'
+import { Loaded, lookupOf, studiedIn, useStart } from './common.tsx'
 import { ItemRow } from './Mistakes.tsx'
+
+/** Cards in one review. */
+const REVIEW_SIZE = 20
 
 export function ReviewPage() {
   const t = useT()
@@ -31,14 +38,24 @@ export function ReviewPage() {
 function ReviewBody({ all }: { all: AllData }) {
   const t = useT()
   const cards = useProgress((s) => s.cards)
-  const due = useMemo(() => dueIds(cards, dayNumber()).filter((id) => isKnownItem(id, all)), [cards, all])
+  const gone = goneIds(useSettings((s) => s.reader))
+  const due = useMemo(() => dueIds(cards, dayNumber(), gone).filter((id) => isKnownItem(id, all)), [cards, all, gone])
   // The question list is frozen when a run starts; answering changes what is due.
   const [run, setRun] = useResumable<{ seed: number; questions: Question[] } | null>('run', null)
 
+  const voice = useJapaneseVoice()
   const { start, busy, error } = useStart(async () => {
     const seed = randomSeed()
-    await loadOptions(reviewOptionItems(due, all))
-    setRun({ seed, questions: buildReviewSession(due, lookupOf(all), mulberry32(seed)) })
+    const rng = mulberry32(seed)
+    const { offTypes, typeScope } = useSettings.getState()
+    const prefs = typePrefs(offTypes, {}, voice, typeScope)
+    const [drills] = await Promise.all([loadDrillsOf(due.slice(0, REVIEW_SIZE), studiedIn(all, cards)), loadOptions(reviewOptionItems(due, all))])
+    // Some of the words and grammar points come back in a written question of a lesson studied.
+    const written = (id: string) => {
+      const d = shuffle(drills.get(id) ?? [], rng).find((x) => drillAllowed(x, prefs))
+      return d && drillQuestion(d, rng)
+    }
+    setRun({ seed, questions: buildReviewSession(due, lookupOf(all), rng, REVIEW_SIZE, written) })
   })
 
   if (run) {

@@ -8,6 +8,7 @@ import { readingOf, stripFurigana } from '../lib/furigana.ts'
 import { PASS_SHARE, doneKey } from '../lib/path.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { buildTopicSession, quizRefs } from '../lib/topicDrill.ts'
+import { topicFor } from '../lib/topicReader.ts'
 import { numberQuestions } from '../lib/practiceSession.ts'
 import { mixTypes, typeAllowed, type PracticeType } from '../lib/practiceTypes.ts'
 import { useJapaneseVoice } from '../lib/speech.ts'
@@ -32,9 +33,10 @@ export function topicTitle(id: TopicId) {
 
 export function TopicPage() {
   const id = parseTopicParam(useParams().id)
+  const reader = useSettings((s) => s.reader)
   const state = useLoad(id, () => loadTopic(id!))
   if (!id) return <NotFound />
-  return <Loaded state={state}>{(file) => (file ? <TopicBody key={id} file={file} /> : <NotFound />)}</Loaded>
+  return <Loaded state={state}>{(file) => (file ? <TopicBody key={id} file={topicFor(file, reader)} /> : <NotFound />)}</Loaded>
 }
 
 function TopicBody({ file }: { file: TopicFile }) {
@@ -141,11 +143,13 @@ export function TopicDrillPage() {
   const level = parseLevelParam(params.level)
   const state = useLoad(id, () => loadTopic(id!))
   if (!id || !level) return <NotFound />
-  return <Loaded state={state}>{(file) => (file ? <TopicDrill key={`${id}-${level}`} file={file} level={level} /> : <NotFound />)}</Loaded>
+  return <Loaded state={state}>{(file) => (file ? <TopicDrill key={`${id}-${level}`} whole={file} level={level} /> : <NotFound />)}</Loaded>
 }
 
-function TopicDrill({ file, level }: { file: TopicFile; level: Level }) {
+function TopicDrill({ whole, level }: { whole: TopicFile; level: Level }) {
   const t = useT()
+  const reader = useSettings((s) => s.reader)
+  const file = useMemo(() => topicFor(whole, reader), [whole, reader])
   const markDone = useProgress((s) => s.markDone)
   const [seed, setSeed] = useState(randomSeed)
   const voice = useJapaneseVoice()

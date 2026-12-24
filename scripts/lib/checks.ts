@@ -42,6 +42,8 @@ import { clozeMark } from '../../src/lib/reading.ts'
 import { ITEM_SKILL } from '../../src/lib/mock.ts'
 import type { BaseKanji } from '../import-kanji.ts'
 import type { OldWordEntry } from './oldWords.ts'
+import { isFreeByKanji } from './free.ts'
+import { topicSections } from '../../src/lib/topicReader.ts'
 import { ADJ_FORMS, GODAN_ENDINGS, VERB_FORMS, conjugate, formsFor, looksIchidan, type ConjGroup } from '../../src/lib/conjugate.ts'
 import { furiganaProblems, hasKanji, stripFurigana } from '../../src/lib/furigana.ts'
 import { kanjiAboveLevel } from './kanjiLevels.ts'
@@ -388,7 +390,7 @@ const TERM_KANJI = /[形名詞]/g
  * Japanese quoted in the explanations must carry furigana on every kanji, or, when `level` is
  * given, on every kanji above that level (listed at a harder level or not listed at all).
  */
-function proseProblems(label: string, loc: Localized, sameQuotes = true, level?: Level): string[] {
+export function proseProblems(label: string, loc: Localized, sameQuotes = true, level?: Level): string[] {
   const out = localizedProblems(label, { en: loc.en.replace(RUBY_GROUP, '$1'), zhHant: loc.zhHant.replace(RUBY_GROUP, '$1') })
   for (const [lang, value] of [['en', loc.en], ['zhHant', loc.zhHant]] as const) {
     for (const m of value.matchAll(RUBY_GROUP)) {
@@ -596,9 +598,16 @@ export function topicLevelProblems(file: TopicLevel): string[] {
         out.push(...localizedProblems(`${label}.gloss[${j}].meaning`, g.meaning))
       })
       prose(`${label}.explain`, q.explain)
+      if (q.read !== undefined && stripFurigana(q.ja ?? '').split(q.read).length !== 2) out.push(`${label}.read: 「${q.read}」 must stand once in "ja"`)
+      // Kanji that match the right option: a person has to say whether they give the answer away.
+      if (q.free === undefined && s.for !== 'other' && japanese.length && isFreeByKanji(`${q.ja ?? ''} ${q.ask?.zhHant ?? ''}`, japanese, q.answer))
+        out.push(`${label}: its kanji match the right option. Can a reader of Chinese answer it without Japanese? Set "free" to true or false`)
     }
   }
-  if (quizIds.size < MIN_TOPIC_QUIZ) out.push(`needs at least ${MIN_TOPIC_QUIZ} quiz questions (has ${quizIds.size})`)
+  for (const reader of ['chinese', 'other'] as const) {
+    const n = topicSections(file.sections, reader).reduce((sum, s) => sum + s.quiz.length, 0)
+    if (n < MIN_TOPIC_QUIZ) out.push(`needs at least ${MIN_TOPIC_QUIZ} quiz questions for each reader (has ${n} for ${reader})`)
+  }
   return out
 }
 

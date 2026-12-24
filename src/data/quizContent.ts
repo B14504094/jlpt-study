@@ -1,9 +1,9 @@
-import { fullLevelsNeeded, kanjiLessonsNeeded, levelsNeeded, quizContentKey, topicsNeeded, type QuizConfig, type QuizContent, type QuizLevel } from '../lib/customQuiz.ts'
+import { fullLevelsNeeded, kanjiLessonsNeeded, levelsNeeded, parseSource, quizContentKey, topicsNeeded, type QuizConfig, type QuizContent, type QuizLevel } from '../lib/customQuiz.ts'
 import { useMemo } from 'react'
 import { useSettings } from '../store/settings.ts'
-import { loadOptions } from './options.ts'
+import { loadDrills, loadOptions } from './options.ts'
 import { quizOptionItems } from '../lib/optionScope.ts'
-import type { Level, StrokeFile, TopicFile, TopicId, VocabItem } from './schema.ts'
+import type { Drill, Level, StrokeFile, TopicFile, TopicId, VocabItem } from './schema.ts'
 import { loadConjVocab, loadKanjiParts, loadKanjiStrokes, loadLevel, loadTopic, loadVocabItems, useLoad, type Loadable } from './index.ts'
 
 /**
@@ -53,8 +53,15 @@ async function contentWithOptions(config: Pick<QuizConfig, 'sources' | 'lists'>)
     })
   }
   const content = await last!.content
-  await loadOptions(quizOptionItems(config, content))
-  return content
+  const lessons = config.sources.flatMap((key) => {
+    const s = parseSource(key)
+    return s && (s.kind === 'vocab' || s.kind === 'grammar') ? [{ key, level: s.level, step: `${s.kind}:${s.id}` }] : []
+  })
+  const [drills] = await Promise.all([
+    Promise.all(lessons.map(async (x) => [x.key, await loadDrills(x.level, x.step)] as const)),
+    loadOptions(quizOptionItems(config, content)),
+  ])
+  return { ...content, drills: new Map<string, readonly Drill[]>(drills) }
 }
 
 /**

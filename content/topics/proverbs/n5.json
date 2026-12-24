@@ -114,6 +114,7 @@
             "{猿|さる}も{木|き}から{落|お}ちる"
           ],
           "answer": 0,
+          "free": true,
           "explain": {
             "en": "Small amounts piling up into something big is exactly {塵|ちり}も{積|つ}もれば{山|やま}となる. The other three are about food before beauty, the comfort of not knowing, and experts making mistakes.",
             "zhHant": "一點一點累積成大數目，正是「{塵|ちり}も{積|つ}もれば{山|やま}となる」。其他三句分別是『比起美景更重視吃的』、『不知道反而好』和『高手也會失誤』。"
@@ -124,10 +125,33 @@
           "ja": "{千里|せんり}の{道|みち}も（　）から",
           "options": ["{一歩|いっぽ}", "{一日|いちにち}", "{一年|いちねん}", "{百歩|ひゃっぽ}"],
           "answer": 0,
+          "free": true,
           "translation": { "en": "Even a journey of a thousand miles starts with one step.", "zhHant": "千里之行，始於足下。" },
           "explain": {
             "en": "The saying is {千里|せんり}の{道|みち}も{一歩|いっぽ}から: even the longest road starts with a single step.",
             "zhHant": "這句諺語是「{千里|せんり}の{道|みち}も{一歩|いっぽ}から」：再遠的路，也是從第一步開始。"
+          }
+        },
+        {
+          "id": "n5-q-proverbs-13",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{千里|せんり}の{道|みち}も{一歩|いっぽ}から",
+          "read": "一歩",
+          "options": ["いっぽ", "いちほ", "いちぽ", "ひとほ"],
+          "answer": 0,
+          "translation": { "en": "A journey of a thousand miles begins with a single step.", "zhHant": "千里之行，始於足下。" },
+          "explain": { "en": "{一|いち} becomes いっ before {歩|ほ}, and ほ becomes ぽ: いっぽ.", "zhHant": "「{一|いち}」接「{歩|ほ}」時變成「いっ」，「ほ」也變成「ぽ」：「いっぽ」。" }
+        },
+        {
+          "id": "n5-q-proverbs-14",
+          "ask": { "en": "How does this saying (little things add up) end?", "zhHant": "中文說『積少成多』，日語的這句諺語怎麼結尾？" },
+          "ja": "{塵|ちり}も{積|つ}もれば{山|やま}（　）",
+          "options": ["となる", "である", "をする", "がある"],
+          "answer": 0,
+          "translation": { "en": "Little things add up.", "zhHant": "積少成多。" },
+          "explain": {
+            "en": "となる is the written way of saying になる (\"become\"): dust piles up and becomes a mountain.",
+            "zhHant": "「となる」是「になる」（變成）的書面說法：灰塵堆積起來會變成山。"
           }
         }
       ]
@@ -318,10 +342,28 @@
             "{猿|さる}も{木|き}から{落|お}ちる"
           ],
           "answer": 0,
+          "free": true,
           "explain": {
             "en": "{時|とき}は{金|かね}なり reminds someone that time is precious and should not be wasted.",
             "zhHant": "「{時|とき}は{金|かね}なり」是提醒對方時間很寶貴，不要浪費。"
           }
+        },
+        {
+          "id": "n5-q-proverbs-15",
+          "ask": { "en": "How is the underlined word read in this saying?", "zhHant": "這句諺語裡畫線的單字怎麼唸？" },
+          "ja": "{時|とき}は{金|かね}なり",
+          "read": "金",
+          "options": ["かね", "きん", "こん", "がね"],
+          "answer": 0,
+          "translation": { "en": "Time is money.", "zhHant": "時間就是金錢。" },
+          "explain": { "en": "Here it means money, so it is かね, as in お{金|かね}. {金|きん} is gold.", "zhHant": "這裡指錢，所以唸「かね」，和「お{金|かね}」一樣。唸「きん」的是黃金。" }
+        },
+        {
+          "id": "n5-q-proverbs-16",
+          "ask": { "en": "{金|かね}なり is old Japanese. How do people say it now?", "zhHant": "「{金|かね}なり」是古老的說法。現在會怎麼說？" },
+          "options": ["お{金|かね}です", "お{金|かね}になりました", "お{金|かね}がありません", "お{金|かね}をください"],
+          "answer": 0,
+          "explain": { "en": "なり is the old word for です. It has nothing to do with なります (\"become\").", "zhHant": "「なり」相當於現在的「です」，和「なります」（變成）沒有關係。" }
         }
       ]
     },

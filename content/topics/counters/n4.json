@@ -112,6 +112,7 @@
           "ja": "{仕事|しごと}で{着|き}るスーツを（　）{買|か}いました。",
           "options": ["{一着|いっちゃく}", "{一足|いっそく}", "{一頭|いっとう}", "{一軒|いっけん}"],
           "answer": 0,
+          "free": true,
           "translation": { "en": "I bought a suit to wear for work.", "zhHant": "我買了一套上班穿的西裝。" },
           "explain": {
             "en": "Suits, coats and dresses are counted with 〜{着|ちゃく}. 〜{足|そく} is for pairs of shoes and socks, 〜{頭|とう} for large animals, and 〜{軒|けん} for houses and shops.",
@@ -130,6 +131,16 @@
             "en": "〜{頭|とう} begins with t and follows the s rule: 6 stays ろく, so it is ろくとう. 〜ひき is for small animals. Only 1, 8 and 10 take a small っ (いっとう, はっとう, じゅっとう), and t never becomes d after a number.",
             "zhHant": "「〜{頭|とう}」以 t 開頭，規則和 s 開頭的量詞相同：6 維持「ろく」，所以是「ろくとう」。「〜ひき」用來數小動物。只有 1、8、10 加促音（「いっとう」「はっとう」「じゅっとう」），而且 t 在數字後面不會變成 d。"
           }
+        },
+        {
+          "id": "n4-q-counters-09",
+          "ask": { "en": "How is the underlined part read?", "zhHant": "畫線的部分怎麼唸？" },
+          "ja": "{新|あたら}しいスーツを{一着|いっちゃく}{買|か}いました。",
+          "read": "一着",
+          "options": ["いっちゃく", "いっつく", "いっきゃく", "ひとき"],
+          "answer": 0,
+          "translation": { "en": "I bought a new suit.", "zhHant": "我買了一套新西裝。" },
+          "explain": { "en": "Suits, coats and dresses are counted with {着|ちゃく}: いっちゃく.", "zhHant": "西裝、大衣、洋裝用「{着|ちゃく}」數：「いっちゃく」。" }
         }
       ]
     },

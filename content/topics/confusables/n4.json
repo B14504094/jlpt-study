@@ -101,6 +101,7 @@
     {
       "id": "kanji-families",
       "title": { "en": "Kanji built from the same parts", "zhHant": "由相同部件組成的漢字" },
+      "for": "other",
       "blocks": [
         {
           "type": "text",
@@ -201,6 +202,96 @@
             "en": "A person ({亻|にんべん}) who moves ({動|うご}く) is working: {働|はたら}く. This kanji was made in Japan, so you will not find it in Chinese.",
             "zhHant": "人「{亻|にんべん}」在動「{動|うご}く」，就是在工作：「{働|はたら}く」。這個字是日本自創的，中文裡沒有。"
           }
+        }
+      ]
+    },
+    {
+      "id": "same-kanji-verbs",
+      "title": { "en": "One kanji, two verbs", "zhHant": "同一個漢字，兩個動詞" },
+      "for": "chinese",
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Some kanji are used for two verbs with different readings. The kanji does not tell you which one it is: look at the hiragana after it ({送|おく}り{仮名|がな}) and at the particle in front.",
+            "zhHant": "有些漢字會寫成兩個讀法不同的動詞。光看漢字分不出來，要看後面的平假名（「{送|おく}り{仮名|がな}」）和前面的助詞。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "First verb", "zhHant": "第一個動詞" },
+            { "en": "Second verb", "zhHant": "第二個動詞" },
+            { "en": "How to tell them apart", "zhHant": "怎麼分辨" }
+          ],
+          "rows": [
+            [
+              "{駅|えき}に{着|つ}く",
+              "シャツを{着|き}る",
+              {
+                "en": "つく (arrive) has く; きる (wear) has る. {着|つ}いて and {着|き}て are the forms you see most.",
+                "zhHant": "「つく」（到達）後面是「く」，「きる」（穿）後面是「る」。最常看到的是「{着|つ}いて」和「{着|き}て」。"
+              }
+            ],
+            [
+              "{学校|がっこう}に{通|かよ}う",
+              "{道|みち}を{通|とお}る",
+              { "en": "かよう is going somewhere regularly, with に; とおる is passing through, with を.", "zhHant": "「かよう」是固定去某個地方，用「に」；「とおる」是經過，用「を」。" }
+            ],
+            [
+              "{雨|あめ}が{降|ふ}る",
+              "{電車|でんしゃ}を{降|お}りる",
+              { "en": "Rain and snow ふる; people おりる from a train.", "zhHant": "雨雪落下是「ふる」，人下車是「おりる」。" }
+            ],
+            [
+              "{部屋|へや}に{入|はい}る",
+              "かばんに{入|い}れる",
+              { "en": "はいる is going in yourself; いれる is putting something in.", "zhHant": "「はいる」是自己進去，「いれる」是把東西放進去。" }
+            ],
+            [
+              "{電気|でんき}を{消|け}す",
+              "{電気|でんき}が{消|き}える",
+              { "en": "けす is turning something off; きえる is going out by itself.", "zhHant": "「けす」是把東西關掉，「きえる」是自己熄滅。" }
+            ]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-confusables-15",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{電車|でんしゃ}は{八時|はちじ}に{駅|えき}に{着|つ}きました。",
+          "read": "着きました",
+          "options": ["つきました", "ききました", "きました", "あきました"],
+          "answer": 0,
+          "translation": { "en": "The train arrived at the station at eight.", "zhHant": "電車八點到站了。" },
+          "explain": {
+            "en": "With a place and に this is {着|つ}く (arrive): つきました. {着|き}ました, without the き after the kanji, is {着|き}る (wear).",
+            "zhHant": "前面是地點加「に」，這是「{着|つ}く」（到達）：「つきました」。漢字後面少一個「き」的「{着|き}ました」才是「{着|き}る」（穿）。"
+          }
+        },
+        {
+          "id": "n4-q-confusables-16",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{毎日|まいにち}、{電車|でんしゃ}で{会社|かいしゃ}に{通|かよ}っています。",
+          "read": "通って",
+          "options": ["かよって", "とおって", "つうって", "いって"],
+          "answer": 0,
+          "translation": { "en": "I commute to work by train every day.", "zhHant": "我每天搭電車上班。" },
+          "explain": {
+            "en": "Going to the same place regularly, with に, is {通|かよ}う. {通|とお}る means to pass through and takes を.",
+            "zhHant": "固定去同一個地方、前面用「に」，是「{通|かよ}う」。「{通|とお}る」是經過，前面用「を」。"
+          }
+        },
+        {
+          "id": "n4-q-confusables-17",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{次|つぎ}の{駅|えき}で{降|お}りてください。",
+          "read": "降りて",
+          "options": ["おりて", "ふりて", "くだりて", "こうりて"],
+          "answer": 0,
+          "translation": { "en": "Please get off at the next station.", "zhHant": "請在下一站下車。" },
+          "explain": { "en": "Getting off a train is {降|お}りる. {降|ふ}る is only for rain and snow.", "zhHant": "下車是「{降|お}りる」。「{降|ふ}る」只用在下雨、下雪。" }
         }
       ]
     },

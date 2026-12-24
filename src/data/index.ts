@@ -29,6 +29,7 @@ import {
   type TopicIndex,
   type VocabItem,
 } from './schema.ts'
+import type { Reader } from '../lib/readerPath.ts'
 
 /** Counts per level, bundled with the app shell so the home page needs no lesson data. */
 export const manifest = manifestJson as unknown as Manifest
@@ -45,7 +46,14 @@ const pathFiles = import.meta.glob<PathFile>('./path/*.json', { import: 'default
 const topicFiles = import.meta.glob<TopicFile>('./topics/*.json', { import: 'default' })
 
 /** The words people no longer say. A learner who met one keeps its card, but it is not due, missed or practised. */
-export const oldWordIds: ReadonlySet<string> = new Set(manifest.levels.flatMap((l) => l.oldWords))
+const oldWordIds = manifest.levels.flatMap((l) => l.oldWords)
+/** … and the topic questions that this reader is not asked (lib/topicReader.ts), for whoever met one before or changed the profile. */
+const gone = {
+  chinese: new Set([...oldWordIds, ...manifest.levels.flatMap((l) => l.notAsked.chinese)]),
+  other: new Set([...oldWordIds, ...manifest.levels.flatMap((l) => l.notAsked.other)]),
+}
+/** The items that are kept but no longer asked. */
+export const goneIds = (reader: Reader | undefined): ReadonlySet<string> => gone[reader ?? 'other']
 
 type Code = keyof typeof lessonData.vocab
 const codeOf = (level: Level) => level.toLowerCase() as Code

@@ -22,6 +22,7 @@ import {
   type TopicFile,
   type VocabItem,
 } from '../../src/data/schema.ts'
+import { notAsked } from '../../src/lib/topicReader.ts'
 
 const optional = <T>(file: string): T | undefined => (existsSync(file) ? readJson<T>(file) : undefined)
 
@@ -61,9 +62,12 @@ export function levelCounts(level: Level): LevelCounts {
   const listen = optional<ListeningFile>(join(DATA, 'listening', `${code}.json`))
   const path = optional<PathFile>(join(DATA, 'path', `${code}.json`))
   const topics: LevelCounts['topics'] = {}
+  const skipped: LevelCounts['notAsked'] = { chinese: [], other: [] }
   for (const id of TOPICS) {
     const t = optional<TopicFile>(join(DATA, 'topics', `${id}.json`))?.levels.find((x) => x.level === level)
-    if (t) topics[id] = { sections: t.sections.length, quiz: t.sections.reduce((n, s) => n + s.quiz.length, 0) }
+    if (!t) continue
+    topics[id] = { sections: t.sections.length, quiz: t.sections.reduce((n, s) => n + s.quiz.length, 0) }
+    for (const reader of ['chinese', 'other'] as const) skipped[reader].push(...notAsked(t.sections, reader))
   }
   return {
     level,
@@ -71,6 +75,7 @@ export function levelCounts(level: Level): LevelCounts {
     vocabLessons: vocab.reduce((m, v) => Math.max(m, v.lesson), 0),
     ...(Object.keys(vocabNames).length ? { vocabNames } : {}),
     oldWords: optional<OldWord[]>(join(DATA, 'old', `${code}.json`))?.map((w) => w.id) ?? [],
+    notAsked: skipped,
     grammar: grammar?.points.length ?? 0,
     grammarLessons: grammar?.lessons.length ?? 0,
     checkpoint: existsSync(join(DATA, 'checkpoint', `${code}.json`)),

@@ -5,6 +5,7 @@
     {
       "id": "lookalike-kanji",
       "title": { "en": "Kanji that look alike", "zhHant": "長得很像的漢字" },
+      "for": "other",
       "blocks": [
         {
           "type": "text",
@@ -147,6 +148,124 @@
           "explain": {
             "en": "Think of a cow's horn sticking up: in {牛|うし} the vertical line goes through the top line. In {午|ご} it stops there.",
             "zhHant": "可以想像牛角往上翹：「{牛|うし}」的直線穿過上面的橫線，「{午|ご}」則停在那裡。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kanji-two-readings",
+      "title": { "en": "One kanji, several readings", "zhHant": "同一個漢字，不同的讀法" },
+      "for": "chinese",
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "You can already tell these kanji apart; what is new is how they are read. A kanji alone or with hiragana after it is usually read the Japanese way ({訓読|くんよ}み), and two kanji together the Chinese way ({音読|おんよ}み). Learn the reading with the whole word, not one kanji at a time.",
+            "zhHant": "這些漢字你本來就認得，要學的是讀法。漢字單獨出現或後面接平假名時，多半用日語原有的讀法（「{訓読|くんよ}み」）；兩個漢字連在一起時，多半用從中文來的讀法（「{音読|おんよ}み」）。讀音要跟著整個單字記，不要一個字一個字記。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Kanji", "zhHant": "漢字" },
+            { "en": "Japanese reading", "zhHant": "訓讀" },
+            { "en": "Chinese reading", "zhHant": "音讀" },
+            { "en": "Watch out", "zhHant": "注意" }
+          ],
+          "rows": [
+            [
+              "{人|ひと}",
+              "{人|ひと}・{一人|ひとり}・{二人|ふたり}",
+              "{三人|さんにん}・{日本人|にほんじん}",
+              {
+                "en": "Counting people: にん. From a country: じん. One and two people have their own words.",
+                "zhHant": "數人數用「にん」，某國人用「じん」。一個人、兩個人有專門的說法。"
+              }
+            ],
+            [
+              "{日|ひ}",
+              "{日|ひ}・{三日|みっか}",
+              "{日曜日|にちようび}・{毎日|まいにち}",
+              { "en": "{日曜日|にちようび} has it twice, read にち and then び.", "zhHant": "「{日曜日|にちようび}」有兩個「{日|ひ}」，前面唸「にち」，後面唸「び」。" }
+            ],
+            [
+              "{大|おお}きい",
+              "{大|おお}きい",
+              "{大学|だいがく}・{大切|たいせつ}",
+              { "en": "Two Chinese readings: だい and たい.", "zhHant": "音讀有「だい」和「たい」兩種。" }
+            ],
+            [
+              "{上|うえ}",
+              "{上|うえ}・{上|あ}げる",
+              "{上手|じょうず}",
+              { "en": "{上手|じょうず} is a word of its own: neither うえ nor て is heard in it.", "zhHant": "「{上手|じょうず}」是特別的單字，聽不到「うえ」也聽不到「て」。" }
+            ],
+            [
+              "{木|き}",
+              "{木|き}",
+              "{木曜日|もくようび}",
+              { "en": "A tree is き; Thursday is もく.", "zhHant": "樹唸「き」，星期四唸「もく」。" }
+            ],
+            [
+              "{水|みず}",
+              "{水|みず}",
+              "{水曜日|すいようび}",
+              { "en": "Water is みず; Wednesday is すい.", "zhHant": "水唸「みず」，星期三唸「すい」。" }
+            ],
+            [
+              "{今日|きょう}",
+              "—",
+              "{今日|きょう}・{今年|ことし}",
+              { "en": "Read as a whole; neither kanji keeps its own reading.", "zhHant": "整個單字一起唸，單看一個漢字是猜不到的。" }
+            ]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-near-synonyms-11",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{日曜日|にちようび}は{休|やす}みです。",
+          "read": "日曜日",
+          "options": ["にちようび", "ひようび", "にちようひ", "じつようび"],
+          "answer": 0,
+          "translation": { "en": "Sunday is a day off.", "zhHant": "星期天休息。" },
+          "explain": { "en": "The first {日|ひ} is にち, the last one び: にちようび.", "zhHant": "前面的「{日|ひ}」唸「にち」，後面的唸「び」：「にちようび」。" }
+        },
+        {
+          "id": "n5-q-near-synonyms-12",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{教室|きょうしつ}に{学生|がくせい}が{三人|さんにん}います。",
+          "read": "三人",
+          "options": ["さんにん", "さんじん", "みひと", "みっつり"],
+          "answer": 0,
+          "translation": { "en": "There are three students in the classroom.", "zhHant": "教室裡有三個學生。" },
+          "explain": {
+            "en": "People are counted with にん: さんにん. じん is for where someone comes from: {日本人|にほんじん}.",
+            "zhHant": "數人數用「にん」：「さんにん」。「じん」表示哪一國人，例如「{日本人|にほんじん}」。"
+          }
+        },
+        {
+          "id": "n5-q-near-synonyms-13",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{姉|あね}は{料理|りょうり}が{上手|じょうず}です。",
+          "read": "上手",
+          "options": ["じょうず", "うえて", "じょうて", "うえしゅ"],
+          "answer": 0,
+          "translation": { "en": "My older sister is good at cooking.", "zhHant": "我姊姊很會做菜。" },
+          "explain": { "en": "{上手|じょうず} (good at something) has a reading of its own.", "zhHant": "「{上手|じょうず}」（擅長）是特別的讀法，要整個記。" }
+        },
+        {
+          "id": "n5-q-near-synonyms-14",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{兄|あに}は{大学|だいがく}で{日本語|にほんご}を{習|なら}っています。",
+          "read": "大学",
+          "options": ["だいがく", "たいがく", "おおがく", "だいかく"],
+          "answer": 0,
+          "translation": { "en": "My older brother is learning Japanese at university.", "zhHant": "我哥哥在大學學日語。" },
+          "explain": {
+            "en": "In {大学|だいがく} the kanji {大|だい} is だい. It is たい in {大切|たいせつ} and おお in {大|おお}きい.",
+            "zhHant": "「{大学|だいがく}」裡唸「だい」。「{大切|たいせつ}」唸「たい」，「{大|おお}きい」唸「おお」。"
           }
         }
       ]

@@ -99,6 +99,7 @@
             "{井|い}の{中|なか}の{蛙|かわず}{大海|たいかい}を{知|し}らず"
           ],
           "answer": 1,
+          "free": true,
           "explain": {
             "en": "{覆水|ふくすい}{盆|ぼん}に{返|かえ}らず: spilt water cannot go back onto the tray. The others are about being prepared, about advice that is hard to hear, and about someone who knows only a small world.",
             "zhHant": "「{覆水|ふくすい}{盆|ぼん}に{返|かえ}らず」：潑出去的水回不到盤子上。其他三句分別是有備無患、良藥苦口，以及見識狹小的井底之蛙。"
@@ -109,6 +110,7 @@
           "ja": "{井|い}の{中|なか}の（　）{大海|たいかい}を{知|し}らず",
           "options": ["{猫|ねこ}", "{蛙|かわず}", "{魚|さかな}", "{鳥|とり}"],
           "answer": 1,
+          "free": true,
           "translation": { "en": "A frog in a well does not know the great sea.", "zhHant": "井底之蛙，不知大海。" },
           "explain": {
             "en": "The animal is a frog, just as in the Chinese idiom, and here it has the old reading {蛙|かわず}. A proverb is fixed, so no other animal can take its place.",
@@ -128,9 +130,23 @@
             "{良薬|りょうやく}は{口|くち}に{苦|にが}し"
           ],
           "answer": 3,
+          "free": true,
           "explain": {
             "en": "{良薬|りょうやく}は{口|くち}に{苦|にが}し: good advice, like good medicine, can be unpleasant. Nothing here is about preparing, about something that cannot be undone, or about a narrow view of the world.",
             "zhHant": "「{良薬|りょうやく}は{口|くち}に{苦|にが}し」：好的忠告就像好藥一樣，可能不好受。這個情況和事先準備、無法挽回或見識狹小都無關。"
+          }
+        },
+        {
+          "id": "n4-q-proverbs-15",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{良薬|りょうやく}は{口|くち}に{苦|にが}し",
+          "read": "苦し",
+          "options": ["にがし", "くるし", "こし", "からし"],
+          "answer": 0,
+          "translation": { "en": "Good medicine tastes bitter.", "zhHant": "良藥苦口。" },
+          "explain": {
+            "en": "It is about the taste, so it is {苦|にが}い (bitter). {苦|くる}しい means painful, hard to bear.",
+            "zhHant": "這裡說的是味道，所以是「{苦|にが}い」（苦的）。「{苦|くる}しい」是『痛苦、難受』。"
           }
         }
       ]
@@ -235,6 +251,7 @@
             "{井|い}の{中|なか}の{蛙|かわず}{大海|たいかい}を{知|し}らず"
           ],
           "answer": 2,
+          "free": false,
           "explain": {
             "en": "This saying tells you that the embarrassment of asking soon passes, while not knowing stays with you. {三人|さんにん}{寄|よ}れば{文殊|もんじゅ}の{知恵|ちえ} is about thinking together in a group, not about asking a teacher.",
             "zhHant": "這句諺語告訴你，問問題的尷尬很快就過去，不懂卻會一直跟著你。「{三人|さんにん}{寄|よ}れば{文殊|もんじゅ}の{知恵|ちえ}」是說大家一起想辦法，和問老師無關。"
@@ -260,10 +277,28 @@
           "ja": "{失敗|しっぱい}は{成功|せいこう}の（　）",
           "options": ["みち", "あと", "もと", "まえ"],
           "answer": 2,
+          "free": true,
           "translation": { "en": "Failure is the source of success.", "zhHant": "失敗為成功之母。" },
           "explain": {
             "en": "The saying uses もと, \"origin, source\". There is also a version with {母|はは}, like the Chinese saying, but みち, あと and まえ are not used.",
             "zhHant": "這句諺語用「もと」，意思是『根源』。也有像中文一樣用「{母|はは}」的說法，但不用「みち」「あと」「まえ」。"
+          }
+        },
+        {
+          "id": "n4-q-proverbs-16",
+          "ask": { "en": "What does {寄|よ}れば mean in this saying?", "zhHant": "這句諺語裡的「{寄|よ}れば」是什麼意思？" },
+          "ja": "{三人|さんにん}{寄|よ}れば{文殊|もんじゅ}の{知恵|ちえ}",
+          "options": [
+            { "en": "if they get together", "zhHant": "聚在一起的話" },
+            { "en": "if they send a letter", "zhHant": "寄信的話" },
+            { "en": "if they live elsewhere", "zhHant": "寄住在別的地方的話" },
+            { "en": "if they are asked", "zhHant": "被拜託的話" }
+          ],
+          "answer": 0,
+          "translation": { "en": "Three heads are better than one.", "zhHant": "三個臭皮匠，勝過一個諸葛亮。" },
+          "explain": {
+            "en": "{寄|よ}る is to come close or gather. It never means sending something by post; that is {送|おく}る.",
+            "zhHant": "「{寄|よ}る」是靠近、聚在一起。中文的『寄』信，日語要說「{送|おく}る」。"
           }
         }
       ]
@@ -404,6 +439,20 @@
             "en": "A skilled hawk hides its claws: truly able people do not show off. The cat and the horse are about something wasted, and the frog is someone who knows only a small world.",
             "zhHant": "有本事的老鷹會藏起爪子：真正有能力的人不會炫耀。貓和馬那兩句是說白費，青蛙那句是見識狹小。"
           }
+        },
+        {
+          "id": "n4-q-proverbs-17",
+          "ask": { "en": "What is the {小判|こばん} in this saying?", "zhHant": "這句諺語裡的「{小判|こばん}」是什麼？" },
+          "ja": "{猫|ねこ}に{小判|こばん}",
+          "options": [
+            { "en": "an old gold coin", "zhHant": "古時候的金幣" },
+            { "en": "a small plate", "zhHant": "小盤子" },
+            { "en": "a small stamp", "zhHant": "小印章" },
+            { "en": "a judge's decision", "zhHant": "法官的判決" }
+          ],
+          "answer": 0,
+          "translation": { "en": "Casting pearls before swine.", "zhHant": "對牛彈琴、白費好東西。" },
+          "explain": { "en": "{小判|こばん} was a gold coin of the Edo period: a cat has no use for it.", "zhHant": "「{小判|こばん}」是江戶時代的金幣：給貓也沒有用。" }
         }
       ]
     },
@@ -504,6 +553,7 @@
             "{雨|あめ}{降|ふ}って{地|じ}{固|かた}まる"
           ],
           "answer": 1,
+          "free": true,
           "explain": {
             "en": "{郷|ごう}に{入|い}っては{郷|ごう}に{従|したが}え: in a new place, follow the local ways. The others are about similar people coming together, manners between friends, and things getting better after trouble.",
             "zhHant": "「{郷|ごう}に{入|い}っては{郷|ごう}に{従|したが}え」：到了新地方就依照當地的做法。其他三句分別是物以類聚、朋友之間也要有禮貌，以及風波過後關係更穩固。"
@@ -532,11 +582,22 @@
           "ja": "{親|した}しき{仲|なか}にも（　）あり",
           "options": ["{友|とも}", "{礼儀|れいぎ}", "{憂|うれ}い", "{恥|はじ}"],
           "answer": 1,
+          "free": true,
           "translation": { "en": "Even between close friends, there should be good manners.", "zhHant": "再親近的關係，也要有禮貌。" },
           "explain": {
             "en": "The saying is about manners, {礼儀|れいぎ}: being close is no excuse for being rude. {憂|うれ}い belongs to {備|そな}えあれば{憂|うれ}いなし, and {恥|はじ} to {聞|き}くは{一時|いっとき}の{恥|はじ}….",
             "zhHant": "這句諺語講的是禮貌「{礼儀|れいぎ}」：關係再好，也不能失禮。「{憂|うれ}い」出自「{備|そな}えあれば{憂|うれ}いなし」，「{恥|はじ}」出自「{聞|き}くは{一時|いっとき}の{恥|はじ}…」。"
           }
+        },
+        {
+          "id": "n4-q-proverbs-18",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{雨|あめ}{降|ふ}って{地|じ}{固|かた}まる",
+          "read": "降って",
+          "options": ["ふって", "おりて", "くだって", "おって"],
+          "answer": 0,
+          "translation": { "en": "After the rain, the ground hardens.", "zhHant": "雨後地更堅固，比喻吵架後感情更好。" },
+          "explain": { "en": "Rain is {降|ふ}る: ふって. {降|お}りる is getting off a train or going down.", "zhHant": "下雨是「{降|ふ}る」，「て」形是「ふって」。「{降|お}りる」是下車、下去。" }
         }
       ]
     },

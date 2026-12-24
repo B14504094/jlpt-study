@@ -1,6 +1,6 @@
 import { useEffect, type CSSProperties, type ReactNode } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router'
-import { oldWordIds, parseTopicParam } from '../data/index.ts'
+import { goneIds, parseTopicParam } from '../data/index.ts'
 import { useLang, useT, type Key } from '../i18n/index.ts'
 import { downloadExport } from '../lib/backup.ts'
 import { saveOpenedLevel } from '../lib/offline.ts'
@@ -93,11 +93,12 @@ export function Layout() {
     if (level) saveOpenedLevel(level)
   }, [location.pathname, location.search])
 
-  const due = dueIds(cards, dayNumber(), oldWordIds).length
+  const gone = goneIds(useSettings((s) => s.reader))
+  const due = dueIds(cards, dayNumber(), gone).length
   const items: NavItem[] = [
     { to: '/', key: 'nav.home', icon: <HomeIcon />, end: true },
     { to: '/review', key: 'nav.review', icon: <ReviewIcon />, badge: due },
-    { to: '/mistakes', key: 'nav.mistakes', icon: <MistakeIcon />, badge: asked(Object.keys(mistakes), oldWordIds).length },
+    { to: '/mistakes', key: 'nav.mistakes', icon: <MistakeIcon />, badge: asked(Object.keys(mistakes), gone).length },
     { to: '/learn', key: 'nav.learn', icon: <BookIcon /> },
     { to: '/search', key: 'nav.search', icon: <SearchIcon /> },
     { to: '/settings', key: 'nav.settings', icon: <SettingsIcon /> },

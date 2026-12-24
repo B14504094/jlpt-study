@@ -14,7 +14,9 @@
  *
  *   lessonData.search.n1()     → the N1 search index (src/lib/search.ts), which the lists use too
  *   lessonData.folded.n1()     → the kanji readers of Chinese meet in the N1 vocabulary lessons, by lesson
- *   lessonData.options.vocab.n1[3]() → the judged options of the words of N1 lesson 3, by word id
+ *   lessonData.options.vocab.n1[3]() → the judged options of the words of N1 lesson 3, by word id, and its written
+ *                                      questions (src/lib/drills.ts) under `drills`
+ *   lessonData.drillSteps.n1() → the lessons with written questions about each item, for a review of it
  *
  * The conjugation chunks repeat the verbs and adjectives of the lesson chunks: the drill would otherwise wait for
  * a whole level's words (twice the size) to use half of them. The search index repeats what a search matches on
@@ -24,7 +26,7 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 import type { Plugin } from 'vite'
-import { OLD_LESSON, type GrammarPoint, type Kanji, type Level, type Localized, type VocabItem } from '../src/data/schema.ts'
+import { OLD_LESSON, type Drill, type GrammarPoint, type Kanji, type Level, type Localized, type VocabItem } from '../src/data/schema.ts'
 import { expandGrammar, expandKanji, expandVocab, type CheckedFile, type Lookup } from '../src/lib/checked.ts'
 import { foldKanji, vocabOrder } from '../src/lib/foldedKanji.ts'
 import { searchDocs, type TopicSource } from '../src/lib/search.ts'
@@ -75,7 +77,9 @@ export function lessonData(root: string): Plugin {
     const listening = read<{ items: { id: string; format: string; title: unknown }[] }>(file('listening', lv), watch)
     // The words people no longer say: lesson 0 of the vocabulary, apart from everything else.
     const old = read<(Lessoned & { word: string })[]>(file('old', lv), watch) ?? []
-    return { vocab, old, grammarFile, kanjiFile, strokes, reading, listening }
+    // The written questions: each with the lesson it belongs to.
+    const drills = read<Drill[]>(file('drills', lv), watch) ?? []
+    return { vocab, old, grammarFile, kanjiFile, strokes, reading, listening, drills }
   }
   // Topics with sections at a level; the topic page itself at its easiest level.
   const topicsAt = (level: Level, watch: (p: string) => void): TopicSource[] => {
@@ -83,7 +87,7 @@ export function lessonData(root: string): Plugin {
     const dir = join(dataDir, 'topics')
     const out: TopicSource[] = []
     for (const name of readdirSync(dir).filter((f) => f.endsWith('.json')).sort()) {
-      const file = read<{ id: string; levels: { level: Level; sections: { id: string; title: Localized }[] }[] }>(join(dir, name), watch)
+      const file = read<{ id: string; levels: { level: Level; sections: { id: string; title: Localized; for?: string }[] }[] }>(join(dir, name), watch)
       if (!file) continue
       const at = file.levels.find((l) => l.level === level)
       if (!at) continue
@@ -93,7 +97,8 @@ export function lessonData(root: string): Plugin {
         id: file.id,
         level,
         ...(meta && first === level.toLowerCase() ? { page: { ja: meta.ja, title: meta.title } } : {}),
-        sections: at.sections.map(({ id, title }) => ({ id, title })),
+        // (A section for one kind of reader only is not on everybody's page.)
+        sections: at.sections.filter((s) => !s.for).map(({ id, title }) => ({ id, title })),
       })
     }
     return out
@@ -146,6 +151,7 @@ export function lessonData(root: string): Plugin {
         out.push(`  conj: {\n${LEVELS.map((lv) => `    ${lv}: () => import('${ID}/conj/${lv}').then((m) => m.default),`).join('\n')}\n  },`)
         out.push(`  search: {\n${LEVELS.map((lv) => `    ${lv}: () => import('${ID}/search/${lv}').then((m) => m.default),`).join('\n')}\n  },`)
         out.push(`  folded: {\n${LEVELS.map((lv) => `    ${lv}: () => import('${ID}/folded/${lv}').then((m) => m.default),`).join('\n')}\n  },`)
+        out.push(`  drillSteps: {\n${LEVELS.map((lv) => `    ${lv}: () => import('${ID}/drill-steps/${lv}').then((m) => m.default),`).join('\n')}\n  },`)
         out.push('}')
         return out.join('\n') + '\n'
       }
@@ -153,8 +159,13 @@ export function lessonData(root: string): Plugin {
       const d = level(lv, watch)
       const lesson = Number(n)
       // { id: options } of the lesson's items that have any.
-      const options = <T extends Lessoned, S>(items: readonly T[], stored: Record<string, S>, expand: (item: T, s: S) => unknown) =>
-        json(Object.fromEntries(items.filter((x) => x.lesson === lesson && stored[x.id]).map((x) => [x.id, expand(x, stored[x.id])])))
+      const options = <T extends Lessoned, S>(items: readonly T[], stored: Record<string, S>, expand: (item: T, s: S) => unknown) => {
+        const drills = d.drills.filter((x) => x.step === `${kind.split('-')[0]}:${n}`)
+        return json({
+          ...Object.fromEntries(items.filter((x) => x.lesson === lesson && stored[x.id]).map((x) => [x.id, expand(x, stored[x.id])])),
+          ...(drills.length ? { drills } : {}),
+        })
+      }
       switch (kind) {
         case 'vocab':
           return json((lesson === OLD_LESSON ? d.old : d.vocab).filter((v) => v.lesson === lesson))
@@ -203,6 +214,11 @@ export function lessonData(root: string): Plugin {
             }
           })
           return json(foldKanji(levels).get(lv.toUpperCase() as Level))
+        }
+        case 'drill-steps': {
+          const steps: Record<string, string[]> = {}
+          for (const x of d.drills) if (!steps[x.items[0]]?.includes(x.step)) (steps[x.items[0]] ??= []).push(x.step)
+          return json(steps)
         }
         case 'conj':
           // Words that can be conjugated: a verb group or an adjective type (the drill picks from these).

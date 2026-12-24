@@ -121,7 +121,7 @@ function relevantTypes(sources: readonly string[]): QType[] {
   const set = new Set<QType>()
   for (const key of sources) {
     const s = parseSource(key)
-    for (const t of sourceTypes(s ? s.kind : 'item')) set.add(t)
+    for (const t of sourceTypes(s ? s.kind : 'item', s?.level)) set.add(t)
   }
   return QTYPES.filter((t) => set.has(t))
 }

@@ -102,6 +102,7 @@
             "{光陰|こういん}{矢|や}のごとし"
           ],
           "answer": 2,
+          "free": true,
           "explain": {
             "en": "{口|くち}は{災|わざわ}いの{元|もと}: the mouth is where trouble starts. The others are about acting while the time is right, about the influence of the people around you, and about time passing quickly.",
             "zhHant": "「{口|くち}は{災|わざわ}いの{元|もと}」：嘴巴是災禍的根源。其他三句分別是打鐵趁熱、近朱者赤，以及光陰似箭。"
@@ -139,6 +140,16 @@
             "en": "{光陰|こういん} is time and {矢|や} is an arrow: time goes by like an arrow. The other meanings belong to {鉄|てつ}は{熱|あつ}いうちに{打|う}て, {口|くち}は{災|わざわ}いの{元|もと} and {朱|しゅ}に{交|まじ}われば{赤|あか}くなる.",
             "zhHant": "「{光陰|こういん}」是時間，「{矢|や}」是箭：時間像箭一樣飛逝。其他意思分別屬於「{鉄|てつ}は{熱|あつ}いうちに{打|う}て」「{口|くち}は{災|わざわ}いの{元|もと}」「{朱|しゅ}に{交|まじ}われば{赤|あか}くなる」。"
           }
+        },
+        {
+          "id": "n3-q-proverbs-compared-09",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{口|くち}は{災|わざわ}いの{元|もと}",
+          "read": "災い",
+          "options": ["わざわい", "さいわい", "さいい", "わるい"],
+          "answer": 0,
+          "translation": { "en": "Careless talk leads to trouble.", "zhHant": "禍從口出。" },
+          "explain": { "en": "{災|わざわ}い is disaster, trouble. さいわい is {幸|さいわ}い, the opposite: good luck.", "zhHant": "「{災|わざわ}い」是災禍。「さいわい」是「{幸|さいわ}い」，意思相反，是幸運。" }
         }
       ]
     },

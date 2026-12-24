@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { Link } from 'react-router'
-import { hasContent, levelInfo, oldWordIds, useOutline, type LevelOutline } from '../data/index.ts'
+import { hasContent, goneIds, levelInfo, useOutline, type LevelOutline } from '../data/index.ts'
 import { LEVELS, type Level, type PathFile, type PathStep } from '../data/schema.ts'
 import { useT, type Key } from '../i18n/index.ts'
 import { nextStep, pathStepKey, stepLink, stepState, type PathInput } from '../lib/path.ts'
@@ -8,6 +8,7 @@ import { stageInks } from '../lib/sheet.ts'
 import { dayNumber, dueIds, isLearned } from '../lib/srs.ts'
 import { currentStreak } from '../lib/streak.ts'
 import { useProgress } from '../store/progress.ts'
+import { useSettings } from '../store/settings.ts'
 import { useQuizRuns } from '../store/quizRuns.ts'
 import { CheckIcon, ChevronRight, LockIcon } from '../components/icons.tsx'
 import { Name } from '../components/Loc.tsx'
@@ -26,7 +27,7 @@ export function HomePage() {
   const due = dueIds(
     useProgress((s) => s.cards),
     dayNumber(),
-    oldWordIds,
+    goneIds(useSettings((s) => s.reader)),
   ).length
   const resume = useQuizRuns((s) => s.runs.length > 0)
   // The study path of the highest open level that has one.

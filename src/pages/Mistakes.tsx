@@ -1,10 +1,10 @@
 import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
-import { loadIndexed, loadKanjiParts, loadKanjiStrokes, useIndexed, useLoad, type AllData } from '../data/index.ts'
-import { loadOptions } from '../data/options.ts'
+import { goneIds, loadIndexed, loadKanjiParts, loadKanjiStrokes, useIndexed, useLoad, type AllData } from '../data/index.ts'
+import { loadDrillsOf, loadOptions } from '../data/options.ts'
 import { scopeOfIds, type DataScope } from '../lib/dataScope.ts'
 import { mistakeOptionItems } from '../lib/optionScope.ts'
-import type { StrokeFile } from '../data/schema.ts'
+import type { Drill, StrokeFile } from '../data/schema.ts'
 import type { KanjiParts } from '../lib/kanjiPractice.ts'
 import { useT, type Key } from '../i18n/index.ts'
 import { isKnownItem } from '../lib/questions.ts'
@@ -24,7 +24,7 @@ import { Session } from '../components/Session.tsx'
 import { KanjiRow, QuizRow } from '../components/study.tsx'
 import { Name } from '../components/Loc.tsx'
 import { Button, EmptyState, PageHeader, btn } from '../components/ui.tsx'
-import { Loaded, lookupOf } from './common.tsx'
+import { Loaded, lookupOf, studiedIn } from './common.tsx'
 import { topicTitle } from './Topic.tsx'
 import { quizRefs } from '../lib/topicDrill.ts'
 
@@ -92,8 +92,9 @@ function MistakesList({ all }: { all: AllData }) {
   const mistakes = useProgress((s) => s.mistakes)
   const remove = useProgress((s) => s.removeMistake)
   const clear = useProgress((s) => s.clearMistakes)
+  const gone = goneIds(useSettings((s) => s.reader))
   const ids = Object.keys(mistakes)
-    .filter((id) => isKnownItem(id, all))
+    .filter((id) => !gone.has(id) && isKnownItem(id, all))
     .sort((a, b) => mistakes[b].at - mistakes[a].at)
 
   if (ids.length === 0) {
@@ -149,8 +150,8 @@ export function MistakesPracticePage() {
   const state = useLoad('mistakes-practice', async () => {
     const ids = Object.keys(useProgress.getState().mistakes)
     const all = await loadIndexed(scopeOfIds(ids))
-    await loadOptions(mistakeOptionItems(ids, all))
-    return all
+    const [drills] = await Promise.all([loadDrillsOf(ids, studiedIn(all, useProgress.getState().cards)), loadOptions(mistakeOptionItems(ids, all))])
+    return { all, drills }
   })
   // Parts and strokes of the missed kanji, so they can come back as building or tracing questions (without
   // them, offline before they were saved, only the other kanji questions come).
@@ -158,7 +159,7 @@ export function MistakesPracticePage() {
   return (
     <div>
       <PageHeader title={t('mistakes.practice')} back="/mistakes" />
-      <Loaded state={state}>{(all) => (hands.status === 'loading' ? null : <MistakesRun all={all} hands={hands.status === 'ready' ? hands.data : {}} />)}</Loaded>
+      <Loaded state={state}>{({ all, drills }) => (hands.status === 'loading' ? null : <MistakesRun all={all} drills={drills} hands={hands.status === 'ready' ? hands.data : {}} />)}</Loaded>
     </div>
   )
 }
@@ -181,12 +182,13 @@ async function loadHands(): Promise<Hands> {
   return { parts, strokes: Object.assign({}, ...files) as StrokeFile }
 }
 
-function MistakesRun({ all, hands }: { all: AllData; hands: Hands }) {
+function MistakesRun({ all, drills, hands }: { all: AllData; drills: ReadonlyMap<string, readonly Drill[]>; hands: Hands }) {
   const voice = useJapaneseVoice()
   const build = (): { seed: number; questions: Question[] } => {
     const seed = randomSeed()
     const { mistakes } = useProgress.getState()
-    const ids = Object.keys(mistakes)
+    const gone = goneIds(useSettings.getState().reader)
+    const ids = Object.keys(mistakes).filter((id) => !gone.has(id))
     // Each item is asked about with what was taught by its own lesson.
     const ctxOf = (id: string) => {
       const item = all.vocab.get(id) ?? all.grammar.get(id)
@@ -206,7 +208,7 @@ function MistakesRun({ all, hands }: { all: AllData; hands: Hands }) {
       questions: buildMistakesPractice(
         ids,
         lookupOf(all),
-        { prefs, ctxOf, listening: (id) => listening.get(id), kanji, parts: hands.parts, strokes: hands.strokes, reader },
+        { prefs, ctxOf, listening: (id) => listening.get(id), kanji, parts: hands.parts, strokes: hands.strokes, reader, drillsOf: drills },
         mulberry32(seed),
       ),
     }

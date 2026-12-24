@@ -420,6 +420,12 @@ const SECONDS: Record<QType, number> = {
   numbers: 25,
   parts: 30,
   write: 40,
+  mistake: 35,
+  similar: 30,
+  usage: 45,
+  partner: 20,
+  sameKanji: 20,
+  life: 30,
 }
 
 /** A fitting time for these questions, from how many there are and their types: the whole quiz in minutes, one question in seconds. */

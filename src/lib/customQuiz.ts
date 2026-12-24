@@ -12,8 +12,8 @@
  * before the level's drill step (or at an easier level). The authored questions (grammar, topics,
  * reading, listening) are checked for this by `npm run validate`.
  */
-import type { Cloze, ConjLessonId, GrammarPoint, Kanji, Level, ListeningItem, PathFile, PathStep, ReadingFile, StrokeFile, TopicFile, TopicId, VocabItem } from '../data/schema.ts'
-import { LEVELS, TOPICS } from '../data/schema.ts'
+import type { Cloze, ConjLessonId, Drill, GrammarPoint, Kanji, Level, ListeningItem, PathFile, PathStep, ReadingFile, StrokeFile, TopicFile, TopicId, VocabItem } from '../data/schema.ts'
+import { DRILL_KINDS, LEVELS, TOPICS } from '../data/schema.ts'
 import { VERB_FORMS, isVerbGroup, type AdjForm, type VerbForm } from './conjugate.ts'
 import {
   DRILL_ADJ_FORMS,
@@ -31,6 +31,7 @@ import {
   type ConjTarget,
 } from './conjDrill.ts'
 import { lessonForms, lessonOfForm } from './conjLessons.ts'
+import { drillQuestion } from './drills.ts'
 import { KANJI_RE, hasKanji } from './furigana.ts'
 import { readingWords, type AskedWords, kanjiFillQuestion, kanjiInWordReadingQuestion, kanjiInWordWritingQuestion, kanjiMeaningQuestion, kanjiOwnReadingQuestion, kanjiTypedReadingQuestion } from './kanjiDrill.ts'
 import { kanjiWriteQuestion, partsQuestion, type KanjiParts } from './kanjiPractice.ts'
@@ -50,6 +51,7 @@ import { topicOfQuizId } from './dataScope.ts'
 import { kanjiLessons, meaningKnown, readingsOnly, type Reader } from './readerPath.ts'
 import { falseFriend, kanjiKindFits, patternFits, vocabKindFits } from './readerRules.ts'
 import { quizQuestion, quizRefs, type QuizRef } from './topicDrill.ts'
+import { topicFor } from './topicReader.ts'
 import type { Question } from './types.ts'
 import { NUMBER_KINDS, isNumberId, lessonCtx, levelCtx, numberQuestion, replyQuestion, type StepCtx } from './practiceGen.ts'
 import { genEnv, grammarQuestionOf, vocabQuestionOf, type GrammarKind, type VocabKind } from './practiceSession.ts'
@@ -85,6 +87,13 @@ export const QTYPES = [
   'numbers',
   'parts',
   'write',
+  // The written questions of the lessons (lib/drills.ts).
+  'mistake',
+  'similar',
+  'usage',
+  'partner',
+  'sameKanji',
+  'life',
 ] as const
 export type QType = (typeof QTYPES)[number]
 
@@ -136,13 +145,14 @@ export function parseSource(key: string): SourceRef | undefined {
   return { kind: kind as SourceKind, level: level as Level, id }
 }
 
-/** Types a source can give. */
-export function sourceTypes(kind: SourceKind | 'item'): readonly QType[] {
+/** Types a source can give. (用法 is asked from N4 on, as in the exam.) */
+export function sourceTypes(kind: SourceKind | 'item', level?: Level): readonly QType[] {
+  const written = DRILL_KINDS.filter((k) => k !== 'usage' || level !== 'N5')
   switch (kind) {
     case 'vocab':
-      return VOCAB_QTYPES
+      return [...VOCAB_QTYPES, ...written]
     case 'grammar':
-      return GRAMMAR_QTYPES
+      return [...GRAMMAR_QTYPES, ...written]
     case 'kanji':
       return ['kanjiReading', 'kanjiWriting', 'kanji', 'parts', 'write']
     case 'topic':
@@ -261,6 +271,8 @@ export interface QuizContent {
   topics: ReadonlyMap<TopicId, TopicFile>
   /** Words of any level by id (kanji compounds can be from an easier level). */
   words: ReadonlyMap<string, VocabItem>
+  /** The written questions of the lessons asked about, by source key (`vocab:N5:3`). */
+  drills?: ReadonlyMap<string, readonly Drill[]>
   /** Kanji parts (building a kanji) and the strokes of the kanji asked about (tracing), when loaded. */
   parts?: KanjiParts
   strokes?: StrokeFile
@@ -482,6 +494,10 @@ function kanjiUnit(k: Kanji, data: QuizLevel, content: QuizContent, source: stri
   }
 }
 
+/** The written questions of a lesson: each is asked once, as its own kind. */
+const drillUnits = (content: QuizContent, source: string): Unit[] =>
+  (content.drills?.get(source) ?? []).map((d) => ({ key: d.id, source, types: [d.kind], make: (_t, rng) => drillQuestion(d, rng) }))
+
 function topicUnit(ref: QuizRef, source: string): Unit {
   return { key: ref.quiz.id, source, types: ['topic'], make: (_t, rng) => quizQuestion(ref, rng) }
 }
@@ -630,14 +646,14 @@ export function sourceUnits(key: string, content: QuizContent, lists: QuizConfig
   const lesson = Number(s.id)
   switch (s.kind) {
     case 'vocab':
-      return data.vocab.filter((v) => v.lesson === lesson).map((v) => vocabUnit(v, key, content))
+      return [...data.vocab.filter((v) => v.lesson === lesson).map((v) => vocabUnit(v, key, content)), ...drillUnits(content, key)]
     case 'grammar':
-      return data.grammar.filter((p) => p.lesson === lesson).map((p) => grammarUnit(p, data, content, key))
+      return [...data.grammar.filter((p) => p.lesson === lesson).map((p) => grammarUnit(p, data, content, key)), ...drillUnits(content, key)]
     case 'kanji':
       return data.kanji.filter((k) => k.lesson === lesson && !(content.pathReview && readingsOnly(k, content.reader ?? 'other'))).map((k) => kanjiUnit(k, data, content, key))
     case 'topic': {
       const file = content.topics.get(s.id as TopicId)
-      return file ? [...quizRefs(file, s.level).map((r) => topicUnit(r, key)), ...(s.id === 'numbers' ? numberUnits(s.level, key) : [])] : []
+      return file ? [...quizRefs(topicFor(file, content.legacy ? 'other' : (content.reader ?? 'other')), s.level).map((r) => topicUnit(r, key)), ...(s.id === 'numbers' ? numberUnits(s.level, key) : [])] : []
     }
     case 'conj':
       return conjUnits(content, s.level, s.id as ConjTarget, key)

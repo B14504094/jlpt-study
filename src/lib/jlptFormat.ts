@@ -22,6 +22,7 @@ export const JLPT_PART: Partial<Record<QType, string>> = {
   listening: 'listening',
   // A quick-response (即時応答) item: its line and the three replies.
   reply: 'quickResponse',
+  usage: 'usage',
 }
 
 /** Quiz types in the JLPT's own format. */
@@ -40,6 +41,7 @@ export const JLPT_PRACTICE: ReadonlySet<PracticeType> = new Set<PracticeType>([
   'reading',
   'listening',
   'reply',
+  'usage',
 ])
 
 export const isJlptPractice = (t: PracticeType): boolean => JLPT_PRACTICE.has(t)

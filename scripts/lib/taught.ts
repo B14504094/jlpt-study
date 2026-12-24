@@ -17,11 +17,13 @@ import { foldKanji, vocabOrder, type FoldedLevel } from '../../src/lib/foldedKan
 import { readerPath, type Reader } from '../../src/lib/readerPath.ts'
 import { join } from 'node:path'
 import { stripFurigana } from '../../src/lib/furigana.ts'
+import { topicSections } from '../../src/lib/topicReader.ts'
 import {
   LEVELS,
   type AheadFile,
   type AheadNote,
   type CheckpointData,
+  type Drill,
   type GrammarFile,
   type KanjiFile,
   type Level,
@@ -538,6 +540,10 @@ export interface LevelData {
   topics: Map<string, TopicFile>
   /** On the path of readers of Chinese: the kanji in each vocabulary lesson (src/lib/foldedKanji.ts). */
   folded?: FoldedLevel
+  /** The written questions of the lessons (content/drills), each at the lesson it belongs to. */
+  drills?: Drill[]
+  /** Whose path this is: a topic can have sections and questions for one reader (src/lib/topicReader.ts). */
+  reader?: Reader
 }
 
 let folded: Map<Level, FoldedLevel> | undefined
@@ -564,6 +570,8 @@ export function loadLevel(level: Level, topics: Map<string, TopicFile>, reader: 
     listening: opt<ListeningFile>('listening'),
     checkpoint: opt<CheckpointData>('checkpoint'),
     topics,
+    reader,
+    drills: opt<Drill[]>('drills') ?? [],
     ...(reader === 'chinese' ? { folded: foldedLevels().get(level) } : {}),
   }
 }
@@ -580,6 +588,26 @@ export function loadTopics(): Map<string, TopicFile> {
  */
 export const GLOSSED_LEVELS: readonly Level[] = ['N3', 'N2', 'N1']
 
+/** The Japanese of a written question: everything but wrong forms on purpose has been taught by its lesson. */
+export function drillTexts(x: Drill): Text[] {
+  const where = `question ${x.id}`
+  const text = (markup: string): Text => ({ where, markup, tested: true })
+  const fill = (o: string) => (x.ja ?? '').replace('（　）', o)
+  const right = typeof x.right === 'string' ? x.right : ''
+  const wrong = x.wrong.filter((o): o is string => typeof o === 'string')
+  switch (x.kind) {
+    case 'mistake':
+      return [text(x.parts!.map((p, i) => (i === x.bad ? right : p)).join(''))]
+    case 'partner':
+    case 'similar':
+      return [right, ...wrong].map((o) => text(fill(o)))
+    case 'sameKanji':
+      return [text(x.ja!)]
+    default:
+      return [...(x.ja ? [text(x.ja.includes('（　）') ? fill(right) : x.ja)] : []), ...[right, ...wrong].filter(Boolean).map(text)]
+  }
+}
+
 /** The Japanese a step shows or asks about. */
 export function stepTexts(step: PathStep, d: LevelData): Text[] {
   const out: Text[] = []
@@ -588,6 +616,7 @@ export function stepTexts(step: PathStep, d: LevelData): Text[] {
   }
   const options = (where: string, opts: readonly string[], answer: number, phrases?: string[], wordPhrases?: string[]) =>
     opts.forEach((o, n) => (n === answer || sentenceLike(o)) && push(`${where} option ${n + 1}`, o, phrases, true, wordPhrases))
+  if (step.kind === 'vocab' || step.kind === 'grammar') for (const x of d.drills ?? []) if (x.step === pathStepKey(step)) out.push(...drillTexts(x))
   switch (step.kind) {
     case 'checkpoint':
       // The text the path writes, a line a stage: whoever finishes the level reads all of it.
@@ -607,7 +636,8 @@ export function stepTexts(step: PathStep, d: LevelData): Text[] {
       }
       break
     case 'topic': {
-      const page = d.topics.get(step.topic)?.levels.find((l) => l.level === d.level)
+      const whole = d.topics.get(step.topic)?.levels.find((l) => l.level === d.level)
+      const page = whole && { ...whole, sections: topicSections(whole.sections, d.reader ?? 'other') }
       // Terms are listed with their meaning: they are glossed wherever the page uses them.
       const terms = (page?.sections ?? []).flatMap((s) => s.blocks.flatMap((b) => (b.type === 'terms' ? b.items.map((i) => stripFurigana(i.ja)) : [])))
       const termPhrases = terms.flatMap((t) => t.split(/[／/、]/)).map((t) => t.replace(/[〜~（）()]/g, '').trim()).filter((t) => t.length >= 2)
@@ -776,10 +806,17 @@ export interface Finding {
 const rank = (l: Level) => LEVELS.indexOf(l) // N5 = 0 … N1 = 4
 
 /** Position of every step key in each level's path. */
-function stepIndex(levels: readonly LevelData[]): Map<string, number> {
+export function stepIndex(levels: readonly LevelData[]): Map<string, number> {
   const m = new Map<string, number>()
   for (const d of levels) d.path.stages.flatMap((s) => s.steps).forEach((s, i) => m.set(`${d.level}:${pathStepKey(s)}`, i))
   return m
+}
+
+/** The place in a level's path from which a feature is taught: -1 from the start, undefined when only a later level does. */
+export function taughtFrom(places: readonly { level: Level; step: string }[], level: Level, index: Map<string, number>): number | undefined {
+  if (places.some((p) => rank(p.level) < rank(level))) return -1
+  const at = places.filter((p) => p.level === level).flatMap((p) => index.get(`${p.level}:${p.step}`) ?? [])
+  return at.length ? Math.min(...at) : undefined
 }
 
 /** Is a feature taught before (or at) position `i` of `level`'s path? */

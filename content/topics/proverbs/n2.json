@@ -115,6 +115,7 @@
             "{絵|え}に{描|か}いた{餅|もち}"
           ],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "I took on two jobs at once, and I couldn't do either well. It's exactly what they say about chasing two rabbits.",
             "zhHant": "同時接了兩份工作，結果兩邊都沒做好。真是貪多嚼不爛。"
@@ -279,6 +280,7 @@
             "{後悔|こうかい}{先|さき}に{立|た}たずですが、{少|すこ}しご{説明|せつめい}させてください。"
           ],
           "answer": 0,
+          "free": false,
           "explain": {
             "en": "{釈迦|しゃか}に{説法|せっぽう}ですが admits that the listener knows more than you, which makes it humble. {猫|ねこ}の{手|て}も{借|か}りたい is about being busy, {餅|もち}は{餅屋|もちや} would say the expert should do it, not you, and {後悔|こうかい}{先|さき}に{立|た}たず is about regret.",
             "zhHant": "「{釈迦|しゃか}に{説法|せっぽう}ですが」承認對方懂得比自己多，所以很謙虛。「{猫|ねこ}の{手|て}も{借|か}りたい」是在說很忙，「{餅|もち}は{餅屋|もちや}」等於說應該由專家來做而不是自己，「{後悔|こうかい}{先|さき}に{立|た}たず」則和後悔有關。"

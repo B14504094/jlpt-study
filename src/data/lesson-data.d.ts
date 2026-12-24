@@ -3,7 +3,7 @@ declare module 'virtual:lesson-data' {
   import type { LevelOutline } from './index.ts'
   import type { CheckedGrammar, CheckedKanji, CheckedVocab } from '../lib/checked.ts'
   import type { FoldedLevel } from '../lib/foldedKanji.ts'
-  import type { GrammarPoint, Kanji, StrokeFile, VocabItem } from './schema.ts'
+  import type { Drill, GrammarPoint, Kanji, StrokeFile, VocabItem } from './schema.ts'
 
   type Code = 'n5' | 'n4' | 'n3' | 'n2' | 'n1'
   /** level → lesson number → loader */
@@ -15,12 +15,14 @@ declare module 'virtual:lesson-data' {
     kanji: PerLesson<Kanji[]>
     /** Stroke paths of the kanji of one lesson. */
     strokes: PerLesson<StrokeFile>
-    /** The judged options of one lesson's items, by item id (src/data/options.ts). */
+    /** The judged options of one lesson's items, by item id, and its written questions (src/data/options.ts). */
     options: {
-      vocab: PerLesson<Record<string, CheckedVocab>>
-      grammar: PerLesson<Record<string, CheckedGrammar>>
+      vocab: PerLesson<Record<string, CheckedVocab> & { drills?: Drill[] }>
+      grammar: PerLesson<Record<string, CheckedGrammar> & { drills?: Drill[] }>
       kanji: PerLesson<Record<string, CheckedKanji>>
     }
+    /** The lessons (`vocab:3`) with written questions about an item, by item id. */
+    drillSteps: Record<Code, () => Promise<Record<string, string[]>>>
     outline: Record<Code, () => Promise<Omit<LevelOutline, 'level' | 'path'>>>
     /** The names of a level's grammar lessons. */
     titles: Record<Code, () => Promise<LevelOutline['grammarLessons']>>

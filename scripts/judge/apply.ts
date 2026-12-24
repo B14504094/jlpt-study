@@ -8,8 +8,9 @@
  * (`redo`) go on top of what is there. The judges' notes in .judge are not on main: see PROGRESS.md.
  */
 import { mkdirSync, writeFileSync } from 'node:fs'
-import { LEVELS, type Level, type Tag } from '../../src/data/schema.ts'
+import { LEVELS, type Drill, type Level, type Tag } from '../../src/data/schema.ts'
 import { MIN_WRONG, spellingsFor, type CheckedFile, type FalseFriendTrap, type OwnSentence, type StoredGrammar, type StoredKanji, type StoredVocab } from '../../src/lib/checked.ts'
+import { drillsText } from '../lib/drills.ts'
 import { batchProblem, lettersOf, load, readVerdicts, type Index, type Verdict } from './verdicts.ts'
 import { ctxFor, neverInContext, sayable, taughtWords } from './candidates.ts'
 import { authored, byId, controlRows, derived, files, forms, type Row } from './sets.ts'
@@ -285,10 +286,33 @@ function applyRow(r: Row, A: Verdict, B: Verdict) {
       passed.set(r.key, r)
       return
     }
+    case 'drill': {
+      // Fewer options are still a question; anything else the judges say needs another text (scripts/drills.ts fails).
+      const w = keep(r.w, L, 9)
+      if ([...flagged].some((f) => !L.includes(f)) || w.length < MIN_WRONG) return fail()
+      if (!bothOk && w.length === r.w.length) return fail()
+      if (w.length < r.w.length) shorter.set(id, r.w.map((_, i) => !flagged.has(L[i])))
+      passed.set(r.key, { ...r, w })
+      return
+    }
     default:
       if (!bothOk) return fail()
       passed.set(r.key, r)
   }
+}
+
+/** Written questions of the lessons that lose an option: which of their wrong ones stay. */
+const shorter = new Map<string, boolean[]>()
+function shortenDrills() {
+  if (!shorter.size) return
+  for (const l of LEVELS) {
+    const file = `content/drills/${l.toLowerCase()}.json`
+    const drills = readJson<Drill[]>(file, [])
+    if (!drills.some((d) => shorter.has(d.id))) continue
+    for (const d of drills) d.wrong = (d.wrong as string[]).filter((_, i) => shorter.get(d.id)?.[i] ?? true)
+    for (const f of [file, `src/data/drills/${l.toLowerCase()}.json`]) writeFileSync(f, drillsText(drills))
+  }
+  console.log(`${shorter.size} written questions lost an option`)
 }
 
 /** The rows read in these sets, by the question they decide on (`rowKey`). */
@@ -322,6 +346,8 @@ for (const set of sets) {
     })
   }
 }
+
+shortenDrills()
 
 // Drop entries with nothing in them, and orders past the point's exercises.
 for (const f of checked.values())

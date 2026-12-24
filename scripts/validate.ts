@@ -10,6 +10,7 @@ import { mainLessons } from './lib/kanjiLayout.ts'
 import { readingOf, stripFurigana } from '../src/lib/furigana.ts'
 import { differs, readWithProblems } from '../src/lib/readerPath.ts'
 import { basename, join } from 'node:path'
+import { pathStepKey } from '../src/lib/path.ts'
 import { z } from 'zod'
 import { CONTENT, DATA, existsSync, listJson, readJson } from './lib/paths.ts'
 import {
@@ -31,6 +32,7 @@ import {
   vocabItemProblems,
   zodProblems,
 } from './lib/checks.ts'
+import { drillProblems, itemsOf } from './lib/drills.ts'
 import { computeManifest, levelCounts, sameCounts } from './lib/manifest.ts'
 import { readOldWords } from './lib/oldWords.ts'
 import { computeParticles, loadTokenizer, PARTICLES_FILE } from './lib/particles.ts'
@@ -73,11 +75,13 @@ import {
   TopicIndexSchema,
   VocabItemSchema,
   type CheckpointData,
+  type Drill,
   type GrammarFile,
   type KanjiFile,
   type Level,
   type ListeningFile,
   type OldWord,
+  type PathFile,
   type ReadingFile,
   type TopicFile,
   type TopicIndex,
@@ -391,6 +395,25 @@ for (const file of listJson(join(DATA, 'path'))) {
     const parsed = z.record(z.string(), z.array(z.string().min(1)).min(1)).safeParse(readJson(spellingsFile))
     if (!parsed.success) add('content/vocab/spellings.json', '', zodProblems(parsed.error))
     else for (const id of Object.keys(parsed.data)) if (!ids.has(id)) add('content/vocab/spellings.json', id, ['unknown vocabulary id'])
+  }
+}
+
+// ---------- written questions of the lessons ----------
+// (Their words and patterns, taught by their lesson: the audits below read them with everything else of the lesson.)
+{
+  const items = itemsOf(LEVELS.map((l) => loadLevel(l, new Map())).filter((d): d is LevelData => !!d))
+  for (const level of LEVELS) {
+    const lv = level.toLowerCase()
+    const [source, built] = [join(CONTENT, 'drills', `${lv}.json`), join(DATA, 'drills', `${lv}.json`)]
+    const drills = existsSync(built) ? readJson<Drill[]>(built) : []
+    if (!existsSync(built) || JSON.stringify(drills) !== JSON.stringify(existsSync(source) ? readJson(source) : [])) problems.push(`drills/${lv}.json is stale (run npm run data:merge)`)
+    const steps = new Set((existsSync(join(DATA, 'path', `${lv}.json`)) ? readJson<PathFile>(join(DATA, 'path', `${lv}.json`)).stages : []).flatMap((s) => s.steps).map(pathStepKey))
+    for (const d of drills) {
+      if (ids.has(d.id)) add(`drills/${lv}.json`, d.id, ['duplicate id'])
+      ids.add(d.id)
+      add(`drills/${lv}.json`, d.id, drillProblems(d, level, items))
+      if (!steps.has(d.step)) add(`drills/${lv}.json`, d.id, [`no step ${d.step} on the path`])
+    }
   }
 }
 

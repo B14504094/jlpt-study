@@ -1,8 +1,8 @@
 import { useMemo, useRef, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router'
 import { loadFoldedKanji, loadKanjiParts, loadKanjiStrokes, loadLevel, loadVocabItems, parseLevelParam, useLoad, type LevelData } from '../data/index.ts'
-import { loadOptions } from '../data/options.ts'
-import type { StrokeFile, VocabItem } from '../data/schema.ts'
+import { loadDrills, loadOptions } from '../data/options.ts'
+import type { Drill, StrokeFile, VocabItem } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { buildKanjiPractice, type KanjiParts } from '../lib/kanjiPractice.ts'
 import type { FoldedKanji } from '../lib/foldedKanji.ts'
@@ -57,13 +57,14 @@ export function PracticePage() {
     }
     if (kind === 'vocab' || kind === 'grammar' || kind === 'kanji') await loadOptions(lessons.flatMap((l) => lessonOptionItems(data, kind, l, words)))
     const folded = kind === 'vocab' && reader === 'chinese' ? await loadFoldedKanji(level!, lesson) : []
-    return { data, words, strokes, parts, folded }
+    const drills = kind === 'vocab' || kind === 'grammar' ? await loadDrills(level!, `${kind}:${lesson}`) : []
+    return { data, words, strokes, parts, folded, drills }
   })
   if (!level || (kind !== 'vocab' && kind !== 'grammar' && kind !== 'kanji') || !Number.isInteger(lesson) || lesson < 1) return <NotFound />
   return (
     <Loaded state={state}>
-      {({ data, words, strokes, parts, folded }) => (
-        <PracticeRun key={`${level}-${kind}-${lesson}-${to ?? ''}`} data={data} words={words} strokes={strokes} parts={parts} folded={folded} kind={kind} lesson={lesson} to={to} />
+      {({ data, words, strokes, parts, folded, drills }) => (
+        <PracticeRun key={`${level}-${kind}-${lesson}-${to ?? ''}`} data={data} words={words} strokes={strokes} parts={parts} folded={folded} drills={drills} kind={kind} lesson={lesson} to={to} />
       )}
     </Loaded>
   )
@@ -75,6 +76,7 @@ function PracticeRun({
   strokes,
   parts,
   folded,
+  drills,
   kind,
   lesson,
   to,
@@ -85,6 +87,8 @@ function PracticeRun({
   parts?: KanjiParts
   /** The kanji a reader of Chinese meets in this vocabulary lesson. */
   folded: readonly FoldedKanji[]
+  /** The written questions of the lesson. */
+  drills: readonly Drill[]
   kind: Kind
   lesson: number
   /** The last lesson of a kanji step of readers of Chinese. */
@@ -108,7 +112,7 @@ function PracticeRun({
     if (kind === 'vocab') {
       const items = data.vocab.filter((v) => v.lesson === lesson)
       const known = new Set([...items, ...folded].filter((v) => isLearned(cards[v.id])).map((v) => v.id))
-      return buildVocabPractice(items, { known, prefs, ctx: lessonCtx(data, 'vocab', lesson), reader: useSettings.getState().reader, folded }, rng)
+      return buildVocabPractice(items, { known, prefs, ctx: lessonCtx(data, 'vocab', lesson), reader: useSettings.getState().reader, folded, drills }, rng)
     }
     if (kind === 'kanji') {
       const read = to !== undefined && useSettings.getState().reader === 'chinese' ? true : undefined
@@ -116,10 +120,10 @@ function PracticeRun({
     }
     return buildGrammarPractice(
       data.grammar.filter((p) => p.lesson === lesson),
-      { prefs, ctx: lessonCtx(data, 'grammar', lesson), reader: useSettings.getState().reader },
+      { prefs, known: new Set(Object.keys(cards).filter((id) => isLearned(cards[id]))), ctx: lessonCtx(data, 'grammar', lesson), reader: useSettings.getState().reader, drills },
       rng,
     )
-  }, [data, words, strokes, parts, folded, kind, lesson, to, seed])
+  }, [data, words, strokes, parts, folded, drills, kind, lesson, to, seed])
 
   // Only the exam's types (Settings) can leave a lesson with few questions: say so, and where to widen it.
   const short = useMemo(() => useSettings.getState().typeScope === 'jlpt' && questions.length < MIN_SESSION, [questions])

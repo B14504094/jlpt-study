@@ -129,6 +129,7 @@
           "ja": "{家族|かぞく}は（　）ですか。",
           "options": ["{何人|なんにん}", "いくつ", "いくら", "どのくらい"],
           "answer": 0,
+          "free": true,
           "translation": { "en": "How many people are in your family?", "zhHant": "你家有幾個人？" },
           "explain": {
             "en": "People are counted with 〜{人|にん}, so the question is {何人|なんにん}. いくつ is for things counted with 〜つ, and いくら asks a price.",

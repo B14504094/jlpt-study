@@ -394,6 +394,7 @@
           "ja": "{今年|ことし}は{何回|なんかい}{旅行|りょこう}しましたか。",
           "options": ["{二回|にかい}です。", "{二冊|にさつ}です。", "{二台|にだい}です。", "{二個|にこ}です。"],
           "answer": 0,
+          "free": true,
           "translation": { "en": "How many times did you travel this year?", "zhHant": "你今年旅行了幾次？" },
           "explain": {
             "en": "{何回|なんかい} asks how many times, so the answer uses 〜{回|かい}. 〜{冊|さつ} counts books, 〜{台|だい} machines and 〜{個|こ} small objects.",

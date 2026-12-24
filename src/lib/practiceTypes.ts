@@ -38,6 +38,13 @@ export const PRACTICE_TYPES = [
   'write',
   'parts',
   'memory',
+  // The written questions of the lessons (lib/drills.ts).
+  'mistake',
+  'similar',
+  'usage',
+  'partner',
+  'sameKanji',
+  'life',
 ] as const
 export type PracticeType = (typeof PRACTICE_TYPES)[number]
 
@@ -65,6 +72,12 @@ export const SWITCHABLE = [
   'write',
   'parts',
   'memory',
+  'mistake',
+  'similar',
+  'usage',
+  'partner',
+  'sameKanji',
+  'life',
 ] as const satisfies readonly PracticeType[]
 
 /** The name of each switchable kind (an i18n key). */
@@ -91,6 +104,12 @@ export const TYPE_LABEL: Record<(typeof SWITCHABLE)[number], `quiz.type.${string
   write: 'quiz.type.write',
   parts: 'quiz.type.parts',
   memory: 'quiz.type.memory',
+  mistake: 'quiz.type.mistake',
+  similar: 'quiz.type.similar',
+  usage: 'quiz.type.usage',
+  partner: 'quiz.type.partner',
+  sameKanji: 'quiz.type.sameKanji',
+  life: 'quiz.type.life',
 }
 
 /** The learner's practice preferences: kinds switched off in Settings, weights from the Mistakes list, a voice. */
@@ -116,6 +135,7 @@ export function switchesFor(scope: TypeScope): string[] {
 export const NEEDS_VOICE: ReadonlySet<PracticeType> = new Set(['listen', 'dictation', 'minimalPair', 'numbers'])
 
 export function practiceType(q: Question): PracticeType {
+  if (q.drill) return q.drill
   switch (q.kind) {
     case 'flash':
       return 'flash'

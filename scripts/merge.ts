@@ -21,6 +21,7 @@ import { dirname, join } from 'node:path'
 import { CONTENT, DATA, existsSync, listJson, lower, parseLevel, readJson, writeJson } from './lib/paths.ts'
 import type { AuthoredVocab, KanjiNotes } from './lib/checks.ts'
 import { computeManifest, readPinned } from './lib/manifest.ts'
+import { drillsText } from './lib/drills.ts'
 import { readOldWords } from './lib/oldWords.ts'
 import { AHEAD_FILE, buildAhead, grammarPoints, type AheadContent } from './lib/taught.ts'
 import { hasKanji } from '../src/lib/furigana.ts'
@@ -37,6 +38,7 @@ import {
   type WordFormation,
   type Cloze,
   type ConjReference,
+  type Drill,
   type GrammarFile,
   type GrammarPoint,
   type Kanji,
@@ -326,6 +328,13 @@ if (listening.length) {
   incomplete = true
   console.warn('listening: no items written yet')
 }
+
+// ---------- written questions of the lessons ----------
+const drillFile = join(CONTENT, 'drills', `${lv}.json`)
+const drills = existsSync(drillFile) ? readJson<Drill[]>(drillFile) : []
+mkdirSync(join(DATA, 'drills'), { recursive: true })
+writeFileSync(join(DATA, 'drills', `${lv}.json`), drillsText(drills), 'utf8')
+console.log(`written questions: ${drills.length}`)
 
 // ---------- study path ----------
 const pathFile = join(CONTENT, 'path', `${lv}.json`)

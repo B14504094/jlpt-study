@@ -220,6 +220,7 @@ export function QuizRun({ shared, content, review }: { shared: NonNullable<Retur
 /** Without a Japanese voice a "hear the word" question shows the word in kana instead. */
 /** Without a Japanese voice, what would be heard is shown instead. */
 function withoutVoice(q: Question): Question {
+  if (q.kind === 'mc' && q.audio && q.said) return { ...q, audio: undefined, said: undefined, prompt: ja(q.said) }
   if (q.kind === 'mc' && q.variant === 'listen' && q.audio && !q.prompt) return { ...q, prompt: ja(q.audio) }
   // Which word is written with this reading? (The options lose the reading they show after the word.)
   if (q.kind === 'mc' && q.variant === 'minimalPair' && q.audio)

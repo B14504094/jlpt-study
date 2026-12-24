@@ -103,6 +103,7 @@
           "ja": "{会議|かいぎ}で{部長|ぶちょう}が{反対|はんたい}すると、{全員|ぜんいん}が（　）して{同|おな}じ{意見|いけん}を{言|い}い{出|だ}した。",
           "options": ["{付和雷同|ふわらいどう}", "{傍若無人|ぼうじゃくぶじん}", "{有名無実|ゆうめいむじつ}", "{馬耳東風|ばじとうふう}"],
           "answer": 0,
+          "free": true,
           "translation": {
             "en": "When the department head objected at the meeting, everyone went along with him and started saying the same thing.",
             "zhHant": "會議上部長一反對，所有人就隨聲附和，說起同樣的意見。"
@@ -621,6 +622,7 @@
           "ja": "{小|ちい}さなミスを（　）に{報道|ほうどう}するメディアの{姿勢|しせい}にも{問題|もんだい}がある。",
           "options": ["{針小棒大|しんしょうぼうだい}", "{慇懃無礼|いんぎんぶれい}", "{八面六臂|はちめんろっぴ}", "{日進月歩|にっしんげっぽ}"],
           "answer": 0,
+          "free": false,
           "translation": {
             "en": "The media are also to blame for reporting a small mistake as if it were a huge scandal.",
             "zhHant": "把小小的失誤誇大報導，媒體的這種作風也有問題。"

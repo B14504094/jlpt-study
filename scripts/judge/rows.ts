@@ -42,7 +42,7 @@ export function writeBatches(set: string, rows: readonly Row[], max = MAX) {
   for (const [i, b] of batches.entries()) {
     const mine = controls.filter((c) => c.type === b.type)
     const rng = rngOf(`${set}${i}`)
-    for (let k = 0; k < Math.min(3, mine.length); k++) {
+    for (let k = 0; k < Math.min(b.type === 'drill' ? 5 : 3, mine.length); k++) {
       const c = mine[Math.floor(rng() * mine.length)]
       if (!b.rows.includes(c)) b.rows.splice(1 + Math.floor(rng() * b.rows.length), 0, c)
     }

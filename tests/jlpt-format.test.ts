@@ -22,8 +22,8 @@ const files = new Map(LEVELS.map((l) => [l, levelFiles(l)]))
 
 describe('tags', () => {
   it('the exam formats are JLPT; every other kind is other practice', () => {
-    expect([...JLPT_QTYPES].sort()).toEqual(['context', 'grammarFill', 'kanjiReading', 'kanjiWriting', 'listening', 'order', 'reading', 'reply', 'synonym'])
-    for (const t of ['meaning', 'wordListen', 'typedReading', 'dictation', 'odd', 'minimalPair', 'typedCloze', 'build', 'spot', 'transform', 'pattern', 'kanji', 'parts', 'write', 'numbers', 'topic', 'conjChoice', 'conjTyped'] as QType[])
+    expect([...JLPT_QTYPES].sort()).toEqual(['context', 'grammarFill', 'kanjiReading', 'kanjiWriting', 'listening', 'order', 'reading', 'reply', 'synonym', 'usage'])
+    for (const t of ['meaning', 'wordListen', 'typedReading', 'dictation', 'odd', 'minimalPair', 'typedCloze', 'build', 'spot', 'transform', 'pattern', 'kanji', 'parts', 'write', 'numbers', 'topic', 'conjChoice', 'conjTyped', 'mistake', 'similar', 'partner', 'sameKanji', 'life'] as QType[])
       expect(isJlptType(t), t).toBe(false)
     for (const t of ['memory', 'match', 'flash', 'kana', 'conj', 'listen', 'meaning'] as const) expect(isJlptPractice(t), t).toBe(false)
   })

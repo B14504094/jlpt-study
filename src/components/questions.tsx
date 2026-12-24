@@ -749,7 +749,7 @@ export function SpotFix({ q }: { q: SpotQuestion }) {
   const t = useT()
   return (
     <p className="mt-1 flex flex-wrap items-baseline gap-x-2" data-testid="spot-fix" data-needed>
-      <span>{t(`q.spot.kind.${q.mistake}`)}</span>
+      {q.mistake && <span>{t(`q.spot.kind.${q.mistake}`)}</span>}
       <Ja text={q.parts[q.answer]} tappable={false} className="text-ex text-bad line-through" />
       <span aria-hidden>→</span>
       <Ja text={q.fix} tappable={false} className="text-ex font-semibold text-good" />

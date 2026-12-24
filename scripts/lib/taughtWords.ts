@@ -20,7 +20,7 @@ import { stripFurigana } from '../../src/lib/furigana.ts'
 import { LEVELS, type Level } from '../../src/data/schema.ts'
 import { pathStepKey } from '../../src/lib/path.ts'
 import { CONTENT, DATA, existsSync, lower, readJson } from './paths.ts'
-import { stepTexts, type FullTokenizer, type LevelData, type Token } from './taught.ts'
+import { stepTexts, type FullTokenizer, type LevelData, type Text, type Token } from './taught.ts'
 
 export interface WordFinding {
   level: Level
@@ -75,8 +75,29 @@ function checked(t: Token): boolean {
 
 const E_TO_U: Record<string, string> = { え: 'う', け: 'く', げ: 'ぐ', せ: 'す', て: 'つ', ね: 'ぬ', べ: 'ぶ', め: 'む', れ: 'る' }
 
-/** `at`: also return what is known right after that step (npm run audit:taught -- --known N5 grammar:3). */
-export function wordAudit(levels: readonly LevelData[], tok: FullTokenizer, at?: { level: Level; step: string; out: string[] }): WordFinding[] {
+/** Texts looking for their place: the first vocabulary or grammar lesson after which all their words are taught. */
+export interface Unplaced {
+  level: Level
+  items: readonly { id: string; texts: readonly Text[] }[]
+  /** Place in the path, by id. */
+  found: Map<string, number>
+  /** The words not taught by the end of the level, by id. */
+  missing: Map<string, string[]>
+}
+
+/**
+ * `at`: also return what is known right after that step (npm run audit:taught -- --known N5 grammar:3). `place`: also
+ * find the place of texts that are in no step yet (scripts/drills.ts).
+ */
+export function wordAudit(levels: readonly LevelData[], tokenizer: FullTokenizer, at?: { level: Level; step: string; out: string[] }, place?: Unplaced): WordFinding[] {
+  const tokens = new Map<string, Token[]>()
+  const tok = {
+    tokenize(s: string): Token[] {
+      let t = tokens.get(s)
+      if (!t) tokens.set(s, (t = tokenizer.tokenize(s)))
+      return t
+    },
+  }
   const readingCache = new Map<string, string>()
   const readingOf = (w: string) => {
     let r = readingCache.get(w)
@@ -120,8 +141,8 @@ export function wordAudit(levels: readonly LevelData[], tok: FullTokenizer, at?:
             if (b.type === 'table') b.rows.forEach((r) => r.forEach((c) => typeof c === 'string' && stripFurigana(c).length <= 8 && teach(c)))
           }
       }
-      for (const t of stepTexts(step, d)) {
-        if (!t.tested) continue
+      /** The words of a text that no step so far has taught. */
+      const missing = (t: Text): { text: string; miss: Set<string> } => {
         const text = stripFurigana(t.markup).replace(/（\s*）|（　）|＿+/g, '。')
         const local = new Set((t.wordPhrases ?? t.phrases ?? []).flatMap(listedWords))
         const miss = new Set<string>()
@@ -165,6 +186,21 @@ export function wordAudit(levels: readonly LevelData[], tok: FullTokenizer, at?:
           if (kanaOnly(base) && base.length === 1) continue
           miss.add(base)
         }
+        return { text, miss }
+      }
+      if (place?.level === d.level && (step.kind === 'vocab' || step.kind === 'grammar'))
+        for (const x of place.items) {
+          if (place.found.has(x.id)) continue
+          const words = x.texts.flatMap((t) => [...missing(t).miss])
+          if (words.length) place.missing.set(x.id, [...new Set(words)])
+          else {
+            place.found.set(x.id, i)
+            place.missing.delete(x.id)
+          }
+        }
+      for (const t of stepTexts(step, d)) {
+        if (!t.tested) continue
+        const { text, miss } = missing(t)
         if (miss.size) findings.push({ level: d.level, n: i + 1, step: pathStepKey(step), where: t.where, text, word: [...miss].join('、') })
       }
       if (at && at.level === d.level && at.step === pathStepKey(step)) at.out.push(...[...known.spellings].sort())
