@@ -21,7 +21,7 @@ export interface SearchDoc {
   id: string
   type: SearchType
   level: Level
-  /** Where the full item is (vocabulary, grammar and kanji). */
+  /** Where the full item is (vocabulary, grammar and kanji); a word people no longer say is in lesson 0 (`OLD_LESSON`). */
   lesson?: number
   /** The word, pattern or kanji as written; a topic's Japanese name. Empty for a topic section. */
   text: string

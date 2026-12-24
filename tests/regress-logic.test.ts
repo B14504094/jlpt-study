@@ -94,7 +94,6 @@ describe('M-044 〜ずる verbs are サ変 (vz) verbs', () => {
 
 describe('M-050 … M-054 near-synonyms are not wrong options', () => {
   const PAIRS: [string, string][] = [
-    ['n4-v-0439', 'n4-v-0655'], // 妻 wife / 家内 (my) wife
     ['n4-v-0629', 'n4-v-0269'],
     ['n4-v-0182', 'n4-v-0265'],
     ['n4-v-0456', 'n4-v-0333'], // あげる / 差し上げる

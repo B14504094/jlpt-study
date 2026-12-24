@@ -41,6 +41,7 @@ const router = createHashRouter(
       <Route index element={<HomePage />} />
       <Route path="level/:level" element={<LevelPage />} />
       <Route path="level/:level/vocab/:lesson" element={<VocabLessonPage />} />
+      <Route path="level/:level/old" lazy={page(() => import('./pages/OldWords.tsx'), 'OldWordsPage')} />
       <Route path="level/:level/grammar/:lesson" element={<GrammarLessonPage />} />
       <Route path="level/:level/kanji/:lesson" element={<KanjiLessonPage />} />
       <Route path="level/:level/reading/:format" element={<SkillListPage skill="reading" />} />

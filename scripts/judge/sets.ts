@@ -201,19 +201,22 @@ export function again(set: string): Row[] {
   return out
 }
 
-export function words(): Row[] {
+/** `only`: the rows wanted, by key (making them for all words takes minutes). */
+export function words(only?: ReadonlySet<string>): Row[] {
   const out: Row[] = []
+  const ids = only && new Set([...only].map((k) => k.split(':')[1]))
   for (const l of LEVELS) {
     const d = files.get(l)!
     const easierKanji = C.easierOf(files, l).flatMap((x) => x.kanji)
     for (const lesson of [...new Set(d.vocab.map((v) => v.lesson))]) {
+      if (only && !only.has(`match:${l}:${lesson}`) && !d.vocab.some((v) => v.lesson === lesson && ids!.has(v.id))) continue
       const ctx = C.ctxFor(files, l, 'vocab', lesson)
       const taught = C.taughtWords(ctx)
       const pool = C.writingPoolOf(taught)
       const mine = d.vocab.filter((x) => x.lesson === lesson)
       const push = (type: string, v: VocabItem, q: string, a: string, w: string[], line: string, data?: unknown) =>
         w.length >= 1 && out.push({ key: `${type}:${v.id}`, type, level: l, q, a, w, line, data })
-      for (const v of mine) {
+      for (const v of mine.filter((x) => !ids || ids.has(x.id))) {
         const m = C.meaningCandidates(v, taught, C.rngOf('m' + v.id))
         push('m', v, v.word, gloss(v, 9), m.map((x) => gloss(x, 9)), `${v.word}[${[v.reading, ...(v.readings ?? [])].join('/')}] ＝ ${gloss(v)} ✘ ${opts(m.map((x) => `${x.word} ${x.meanings.en[0]}`))}`, m.map((x) => x.id))
         const s = C.contextSentence(v)
@@ -244,14 +247,14 @@ export function words(): Row[] {
 
 // ---------- kanji ----------
 
-export function kanji(): Row[] {
+export function kanji(only?: ReadonlySet<string>): Row[] {
   const out: Row[] = []
   const known = new Set([...byId.values()].map((v) => v.word))
   for (const l of LEVELS) {
     const d = files.get(l)!
     const easier = C.easierOf(files, l).flatMap((x) => x.kanji)
     const g = (k: (typeof d.kanji)[number]) => both(kanjiMeaning(k))
-    for (const k of d.kanji) {
+    for (const k of d.kanji.filter((x) => !only || only.has(`km:${x.id}`) || only.has(`kf:${x.id}`))) {
       const pool = [...easier, ...d.kanji.filter((o) => o.lesson <= k.lesson)]
       const m = C.kanjiMeaningCandidates(k, pool, C.rngOf('km' + k.id))
       out.push({ key: `km:${k.id}`, type: 'km', level: l, q: k.char, a: g(k), w: m.map(g), line: `${k.char} ＝ ${g(k)} ✘ ${opts(m.map((x) => `${x.char} ${g(x)}`))}`, data: m.map((x) => x.id) })
@@ -315,10 +318,10 @@ export function affixes(): Row[] {
 }
 
 /** 表記 for a reader of Chinese: the Taiwan form and words that sound the same, then the judged wrong spellings. */
-export function readerSpelling(): Row[] {
+export function readerSpelling(only?: ReadonlySet<string>): Row[] {
   return LEVELS.flatMap((l) => {
     const stored = checkedFile(l).vocab
-    return files.get(l)!.vocab.flatMap((v) => {
+    return files.get(l)!.vocab.filter((v) => !only || only.has(`kz:${v.id}`)).flatMap((v) => {
       const s = C.readerSpellings(v, allWords, kanjiByChar, stored[v.id]?.kw ?? [])
       if (!s) return []
       const w = spellingsFor({ kz: s, kw: stored[v.id]?.kw })
@@ -346,12 +349,12 @@ const LOOSE: Record<string, string> = {
   colors: 'カラー コントラスト',
 }
 
-export function kanaOdd(): Row[] {
+export function kanaOdd(only?: ReadonlySet<string>): Row[] {
   const kana = (v: VocabItem) => !/\p{Script=Han}/u.test(v.word)
   const loose = new Map(Object.entries(LOOSE).map(([tag, words]) => [tag, new Set(words.split(' '))]))
   const strict = (v: VocabItem): VocabItem => ({ ...v, tags: v.tags.filter((t) => !loose.get(t)?.has(v.word)) })
   return LEVELS.flatMap((l) =>
-    files.get(l)!.vocab.filter(kana).flatMap((x) => {
+    files.get(l)!.vocab.filter((v) => kana(v) && (!only || only.has(`odk:${v.id}`))).flatMap((x) => {
       const v = strict(x)
       const pool = C.taughtWords(C.ctxFor(files, l, 'vocab', v.lesson)).filter(kana)
       const o = C.oddCandidates(v, pool.map(strict), C.rngOf('odk' + v.id), (w) => ![...loose.values()].some((words) => words.has(w.word)))
@@ -444,12 +447,13 @@ const opts2 = (w: readonly string[]) => w.map((x, i) => `${i + 1}) ${x}`).join('
 // ---------- made from the written sentences ----------
 
 /** Typed cloze, word cloze, error spotting and rewriting: made from the grammar exercises, so judged after those are fixed. */
-export function derived(): Row[] {
+export function derived(only?: ReadonlySet<string>): Row[] {
   const out: Row[] = []
+  const wanted = (types: readonly string[], id: string) => !only || [...only].some((k) => types.includes(k.split(':')[0]) && k.split(':')[1] === id)
   for (const l of LEVELS) {
     const d = files.get(l)!
     const whole = levelCtx(d, C.easierOf(files, l))
-    for (const p of d.grammar) {
+    for (const p of d.grammar.filter((x) => wanted(['typed', 'spot', 'rewrite'], x.id))) {
       const ctx = C.ctxFor(files, l, 'grammar', p.lesson)
       const taught = C.taughtWords(ctx)
       p.fill.forEach((f, i) => {
@@ -477,7 +481,7 @@ export function derived(): Row[] {
         }
       }
     }
-    for (const v of d.vocab) {
+    for (const v of d.vocab.filter((x) => wanted(['cz'], x.id))) {
       const z = C.wordCloze(v, C.ctxFor(files, l, 'vocab', v.lesson))
       if (z) out.push({ key: `cz:${v.id}`, type: 'typed', level: l, q: P(z.sentence), a: v.reading, w: [], line: `${P(z.sentence)} ［${v.meanings.en.slice(0, 2).join('; ')}／${v.meanings.zhHant.slice(0, 2).join('；')}］ ✔ ${v.word}(${[v.reading, ...(v.readings ?? [])].join('/')})`, data: { s: z.sentence, en: z.translation.en, zhHant: z.translation.zhHant } })
     }
@@ -586,6 +590,11 @@ export function controlRows(types: readonly string[]): Row[] {
   return out.filter((r) => (r.data as { bad: string }).bad)
 }
 
+function needed(make: (only: ReadonlySet<string>) => Row[]): Row[] {
+  const need = new Set(JSON.parse(readFileSync('.judge/need.json', 'utf8')) as string[])
+  return make(need).filter((r) => need.has(r.key))
+}
+
 export function allRows(set: string): Row[] {
   switch (set) {
     case 'authored':
@@ -619,6 +628,13 @@ export function allRows(set: string): Row[] {
       return typedAgain()
     case 'parts':
       return parts()
+    // Only what scripts/judge/update.ts found to be missing.
+    case 'new':
+      return needed((x) => [...words(x), ...kanji(x), ...kanaOdd(x)])
+    case 'new-spelling':
+      return needed(readerSpelling)
+    case 'new-cloze':
+      return needed(derived)
   }
   if (set.startsWith('again')) return again(set)
   if (set.startsWith('third')) return third()

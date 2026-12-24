@@ -1,10 +1,10 @@
 /** What the quiz builder and a running quiz share: the names of sources, the learner's own lists, links and summaries. */
 import { useMemo, useRef, useState } from 'react'
-import { topicIndex, vocabLessonName } from '../data/index.ts'
+import { oldWordIds, topicIndex, vocabLessonName } from '../data/index.ts'
 import { num, useLang, useT, type Key } from '../i18n/index.ts'
 import { encodeQuiz, isPersonal, parseSource, type PERSONAL, type QuizConfig, type SourceKind, type Tally } from '../lib/customQuiz.ts'
 import type { Reader } from '../lib/readerPath.ts'
-import { dayNumber, dueIds } from '../lib/srs.ts'
+import { asked, dayNumber, dueIds } from '../lib/srs.ts'
 import { useProgress } from '../store/progress.ts'
 import { Button } from '../components/ui.tsx'
 
@@ -62,7 +62,7 @@ export function useSourceLabels() {
 export function usePersonalLists(): Record<(typeof PERSONAL)[number], string[]> {
   const mistakes = useProgress((s) => s.mistakes)
   const cards = useProgress((s) => s.cards)
-  return useMemo(() => ({ mistakes: Object.keys(mistakes), due: dueIds(cards, dayNumber()) }), [mistakes, cards])
+  return useMemo(() => ({ mistakes: asked(Object.keys(mistakes), oldWordIds), due: dueIds(cards, dayNumber(), oldWordIds) }), [mistakes, cards])
 }
 
 /** A link that opens this quiz in the app (the same page on any device). */

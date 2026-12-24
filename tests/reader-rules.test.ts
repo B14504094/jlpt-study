@@ -70,7 +70,8 @@ describe('what a reader of Chinese is asked', () => {
 
   it('all false friends ask their meaning, always with what it means in Chinese', () => {
     const friends = words.filter((v) => v.zh === 'false')
-    expect(friends).toHaveLength(151)
+    // (汽車 is one more, among the words people no longer say: it is explained, not asked.)
+    expect(friends).toHaveLength(150)
     for (const v of friends)
       for (let seed = 1; seed <= 6; seed++) {
         const q = vocabMeaningQuestion(v, seed % 2 ? 'ja2m' : 'm2ja', mulberry32(seed), 'chinese')!

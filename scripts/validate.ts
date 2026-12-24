@@ -22,6 +22,7 @@ import {
   kanjiFileProblems,
   tagProblems,
   listeningProblems,
+  oldWordProblems,
   passageProblems,
   pathProblems,
   sharedSentenceProblems,
@@ -31,6 +32,7 @@ import {
   zodProblems,
 } from './lib/checks.ts'
 import { computeManifest, levelCounts, sameCounts } from './lib/manifest.ts'
+import { readOldWords } from './lib/oldWords.ts'
 import { computeParticles, loadTokenizer, PARTICLES_FILE } from './lib/particles.ts'
 import {
   AHEAD_FILE,
@@ -62,6 +64,7 @@ import {
   LEVELS,
   ListeningFileSchema,
   ManifestSchema,
+  OldWordSchema,
   PathFileSchema,
   ReadingFileSchema,
   StrokeFileSchema,
@@ -74,6 +77,7 @@ import {
   type KanjiFile,
   type Level,
   type ListeningFile,
+  type OldWord,
   type ReadingFile,
   type TopicFile,
   type TopicIndex,
@@ -120,6 +124,24 @@ for (const file of listJson(join(DATA, 'vocab'))) {
   const lessons = [...new Set(items.map((v) => v.lesson))].sort((a, b) => a - b)
   if (lessons.some((l, i) => l !== i + 1)) problems.push(`${name}: lesson numbers are not 1..n`)
   vocab.set(level, items)
+}
+
+// ---------- words people no longer say ----------
+const oldWords: OldWord[] = []
+{
+  const listed = readOldWords()
+  for (const level of LEVELS) {
+    const name = `old/${level.toLowerCase()}.json`
+    const file = join(DATA, 'old', `${level.toLowerCase()}.json`)
+    const r = z.array(OldWordSchema).safeParse(existsSync(file) ? readJson(file) : [])
+    if (!r.success) {
+      add(name, '', zodProblems(r.error))
+      continue
+    }
+    add(name, '', oldWordProblems(r.data, listed, level, new Map((vocab.get(level) ?? []).map((v) => [v.id, v]))))
+    for (const v of r.data) ids.add(v.id)
+    oldWords.push(...r.data)
+  }
 }
 
 for (const file of listJson(join(DATA, 'grammar'))) {
@@ -347,7 +369,8 @@ for (const file of listJson(join(DATA, 'path'))) {
 
 // An explained false friend (content/kanji/<level>/notes.json) is a word of the app, with the badge.
 {
-  const badged = new Set([...vocab.values()].flat().filter((v) => v.zh === 'false').map((v) => `${stripFurigana(v.word)}|${v.reading}`))
+  // (Or a word people no longer say: 汽車.)
+  const badged = new Set([...[...vocab.values()].flat(), ...oldWords].filter((v) => v.zh === 'false').map((v) => `${stripFurigana(v.word)}|${v.reading}`))
   for (const [l, f] of kanjiFiles)
     for (const { ja } of f.falseFriends)
       if (!badged.has(`${stripFurigana(ja)}|${readingOf(ja)}`)) problems.push(`kanji/${l} falseFriends: ${stripFurigana(ja)} is no vocabulary word with the false-friend mark`)

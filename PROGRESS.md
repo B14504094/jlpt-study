@@ -458,3 +458,24 @@ The user chose direction A, manuscript paper, and asked for it in three parts. U
 - Matching tiles and memory cards carry their check in the corner, so a word neither moves nor breaks into single characters when its pair is found.
 - A failed checkpoint or kana test says 這次沒有通過 / "Not passed this time"; 還差一點 was shown even at 2 %.
 - The live smoke suite failed on GitHub after part 2 and after the practice fixes, although both versions work: one test tapped the speaker button, which is not there on a machine without a Japanese voice, and two looked before a page had finished changing. The tests were corrected; nothing was rolled back.
+
+## Better content: word list and new questions (started 2026-12-24)
+
+Asked for: move outdated or sensitive words out of the lessons, add the modern words that are missing, drop the topic
+questions that are free for a reader of Chinese, and add six kinds of questions (中文式日文, 搭配, 用法, 相似文法, 同字不同音,
+生活日語). N5 and N4 first, then N3, N2, N1; each level is deployed when it is done.
+
+### Word list
+- **舊詞.** `content/vocab/old.json` lists the words people no longer say, by level, with what they say now (`now`, `by` = the id
+  of the word that replaces it) and why. `data:merge` takes them out of the lessons into `src/data/old/<level>.json` (lesson 0,
+  id and content kept). They have a page `/level/<level>/old`, linked from the level's word tab, and a note on their word page
+  and in Search. They are in no lesson, list, quiz, review or count; saved cards and mistakes of them are kept in storage but are
+  not due and not asked (`oldWordIds` in `src/data/index.ts`). Moved: N5 背広 字引 テープレコーダー ラジカセ; N4 看護婦 汽車 家内 ワープロ 電報.
+- **Kept on purpose** after two judges and a look at real use: オートバイ, 床屋, 飛行場, 電灯, 下宿 (still said, or needed for old texts of the exam).
+- **New words.** N5 +30, N4 +53, in named lessons after the numbered ones, so no lesson anybody finished has changed
+  (`content/vocab/pinned.json` is a list per level now: 日常生活, 商店與食物; 手機與網路, 購物與外食, 居家、交通與健康 …). Found by
+  listing the words our own sentences use but never teach, and by the kinds of places a learner meets in Japan.
+- Both judges read every new and moved word (6 planted bad entries, all caught) and the 330 questions made from the new words;
+  15 kinds of question that failed for a word are not asked for it.
+- `scripts/judge/apply.ts` no longer drops the verb forms a run did not read, and `update.ts` keeps minimal pairs with a verb
+  form (`n5-v-0340#te`): both had silently shrunk `content/judged.json` when only a few new words were judged.

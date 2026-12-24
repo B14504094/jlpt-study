@@ -76,9 +76,14 @@ export function isLearned(card: Card | undefined): boolean {
   return !!card && card.reps >= 1
 }
 
-/** Ids of due cards, most overdue first. */
-export function dueIds(cards: Record<string, Card>, today: number): string[] {
-  return Object.keys(cards)
+/** The ids without those of the words in `gone` (and of their verb forms). */
+export function asked(ids: readonly string[], gone?: ReadonlySet<string>): string[] {
+  return ids.filter((id) => !gone?.has(id.split('#')[0]))
+}
+
+/** Ids of due cards, most overdue first. Cards of the words in `gone` are kept, but never due. */
+export function dueIds(cards: Record<string, Card>, today: number, gone?: ReadonlySet<string>): string[] {
+  return asked(Object.keys(cards), gone)
     .filter((id) => isDue(cards[id], today))
     .sort((a, b) => cards[a].due - cards[b].due || a.localeCompare(b))
 }

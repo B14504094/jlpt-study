@@ -7,7 +7,7 @@
  * data is shipped twice.
  *
  *   import { lessonData } from 'virtual:lesson-data'
- *   lessonData.vocab.n1[3]()   → VocabItem[] of N1 lesson 3
+ *   lessonData.vocab.n1[3]()   → VocabItem[] of N1 lesson 3 (lesson 0: the old words of the level, OldWord[])
  *   lessonData.outline.n1()    → LevelOutline
  *   lessonData.titles.n1()     → the names of the N1 grammar lessons, for the links to the steps beside a page
  *   lessonData.conj.n1()       → the N1 verbs and adjectives (for the conjugation drill)
@@ -24,7 +24,7 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 import type { Plugin } from 'vite'
-import type { GrammarPoint, Kanji, Level, Localized, VocabItem } from '../src/data/schema.ts'
+import { OLD_LESSON, type GrammarPoint, type Kanji, type Level, type Localized, type VocabItem } from '../src/data/schema.ts'
 import { expandGrammar, expandKanji, expandVocab, type CheckedFile, type Lookup } from '../src/lib/checked.ts'
 import { foldKanji, vocabOrder } from '../src/lib/foldedKanji.ts'
 import { searchDocs, type TopicSource } from '../src/lib/search.ts'
@@ -73,7 +73,9 @@ export function lessonData(root: string): Plugin {
     const strokes = read<Record<string, unknown>>(file('strokes', lv), watch) ?? {}
     const reading = read<{ passages: { id: string; format: string; title: unknown }[]; cloze: { id: string; title: unknown }[] }>(file('reading', lv), watch)
     const listening = read<{ items: { id: string; format: string; title: unknown }[] }>(file('listening', lv), watch)
-    return { vocab, grammarFile, kanjiFile, strokes, reading, listening }
+    // The words people no longer say: lesson 0 of the vocabulary, apart from everything else.
+    const old = read<(Lessoned & { word: string })[]>(file('old', lv), watch) ?? []
+    return { vocab, old, grammarFile, kanjiFile, strokes, reading, listening }
   }
   // Topics with sections at a level; the topic page itself at its easiest level.
   const topicsAt = (level: Level, watch: (p: string) => void): TopicSource[] => {
@@ -129,7 +131,7 @@ export function lessonData(root: string): Plugin {
           '\n  },'
         const data = Object.fromEntries(LEVELS.map((lv) => [lv, level(lv, watch)]))
         out.push('export const lessonData = {')
-        out.push(map('vocab', (lv) => lessonsOf(data[lv].vocab)))
+        out.push(map('vocab', (lv) => lessonsOf([...data[lv].old, ...data[lv].vocab])))
         out.push(map('grammar', (lv) => lessonsOf(data[lv].grammarFile?.points ?? [])))
         out.push(map('kanji', (lv) => lessonsOf(data[lv].kanjiFile?.kanji ?? [])))
         out.push(map('strokes', (lv) => lessonsOf(data[lv].kanjiFile?.kanji ?? [])))
@@ -155,7 +157,7 @@ export function lessonData(root: string): Plugin {
         json(Object.fromEntries(items.filter((x) => x.lesson === lesson && stored[x.id]).map((x) => [x.id, expand(x, stored[x.id])])))
       switch (kind) {
         case 'vocab':
-          return json(d.vocab.filter((v) => v.lesson === lesson))
+          return json((lesson === OLD_LESSON ? d.old : d.vocab).filter((v) => v.lesson === lesson))
         case 'grammar':
           return json((d.grammarFile?.points ?? []).filter((p) => p.lesson === lesson))
         case 'kanji':
@@ -180,7 +182,7 @@ export function lessonData(root: string): Plugin {
           const lvl = lv.toUpperCase() as Level
           return json(
             searchDocs({
-              vocab: d.vocab as unknown as VocabItem[],
+              vocab: [...d.vocab, ...d.old] as unknown as VocabItem[],
               grammar: (d.grammarFile?.points ?? []) as unknown as GrammarPoint[],
               kanji: (d.kanjiFile?.kanji ?? []) as unknown as Kanji[],
               topics: topicsAt(lvl, watch),
@@ -210,6 +212,7 @@ export function lessonData(root: string): Plugin {
         case 'outline':
           return json({
             vocab: d.vocab.map(({ id, lesson, word }) => ({ id, lesson, word })),
+            old: d.old.map(({ word }) => word),
             grammarLessons: d.grammarFile?.lessons ?? [],
             grammar: (d.grammarFile?.points ?? []).map(({ id, lesson, pattern, meaning }) => ({ id, lesson, pattern, meaning })),
             kanji: ((d.kanjiFile?.kanji ?? []) as unknown as Kanji[]).map(({ id, lesson, char, tags }) => ({ id, lesson, char, ...(tags.length ? { tags } : {}) })),

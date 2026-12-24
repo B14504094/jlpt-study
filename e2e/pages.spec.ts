@@ -253,7 +253,7 @@ test.describe('word pages', () => {
     })
 })
 
-const PAGES = (reader: 'chinese' | 'other') => ['', 'path/N5', 'path/N1', 'level/N5/grammar/2', 'level/N1/grammar/3', 'grammar/n2-g-020', 'level/N5/vocab/6', reader === 'chinese' ? 'level/N3/kanji/1?to=4' : 'level/N5/kanji/2', 'kanji/n5-k-020', 'word/n5-v-0390', 'word/n5-v-0166', 'word/n5-v-0285', 'level/N5/conjugation/te', 'level/N4/conjugation/causativePassive', 'topic/particles?level=N5']
+const PAGES = (reader: 'chinese' | 'other') => ['', 'path/N5', 'path/N1', 'level/N5/grammar/2', 'level/N1/grammar/3', 'grammar/n2-g-020', 'level/N5/vocab/6', reader === 'chinese' ? 'level/N3/kanji/1?to=4' : 'level/N5/kanji/2', 'kanji/n5-k-020', 'word/n5-v-0390', 'word/n5-v-0166', 'word/n5-v-0285', 'level/N4/old', 'word/n4-v-0619', 'level/N5/conjugation/te', 'level/N4/conjugation/causativePassive', 'topic/particles?level=N5']
 
 for (const [lang, reader, theme] of [
   ['zh-Hant', 'chinese', 'light'],

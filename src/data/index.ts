@@ -7,6 +7,7 @@ import manifestJson from './manifest.json'
 import topicIndexJson from './topics.json'
 import {
   LEVELS,
+  OLD_LESSON,
   TOPICS,
   type CheckpointData,
   type FalseFriend,
@@ -19,6 +20,7 @@ import {
   type ListeningItem,
   type Localized,
   type Manifest,
+  type OldWord,
   type PathFile,
   type ReadingFile,
   type StrokeFile,
@@ -42,6 +44,9 @@ const listeningFiles = import.meta.glob<ListeningFile>('./listening/*.json', { i
 const pathFiles = import.meta.glob<PathFile>('./path/*.json', { import: 'default' })
 const topicFiles = import.meta.glob<TopicFile>('./topics/*.json', { import: 'default' })
 
+/** The words people no longer say. A learner who met one keeps its card, but it is not due, missed or practised. */
+export const oldWordIds: ReadonlySet<string> = new Set(manifest.levels.flatMap((l) => l.oldWords))
+
 type Code = keyof typeof lessonData.vocab
 const codeOf = (level: Level) => level.toLowerCase() as Code
 
@@ -52,6 +57,8 @@ const codeOf = (level: Level) => level.toLowerCase() as Code
 export interface LevelOutline {
   level: Level
   vocab: Pick<VocabItem, 'id' | 'lesson' | 'word'>[]
+  /** The words people no longer say, which are in no lesson. */
+  old: string[]
   grammar: Pick<GrammarPoint, 'id' | 'lesson' | 'pattern' | 'meaning'>[]
   grammarLessons: { lesson: number; title: Localized }[]
   /** `tags` only where a kanji has any. */
@@ -90,11 +97,11 @@ export function vocabLessonName(level: Level, lesson: number): Localized | undef
   return levelInfo(level).vocabNames?.[String(lesson)]
 }
 
-/** Vocabulary lesson numbers in study order: the named lessons first, then the numbered ones. */
+/** Vocabulary lesson numbers for a list: the first named lesson (it opens the path), the numbered ones, the other named ones. */
 export function vocabLessonOrder(level: Level): number[] {
   const all = Array.from({ length: levelInfo(level).vocabLessons }, (_, i) => i + 1)
   const named = all.filter((n) => vocabLessonName(level, n))
-  return [...named, ...all.filter((n) => !named.includes(n))]
+  return [...named.slice(0, 1), ...all.filter((n) => !named.includes(n)), ...named.slice(1)]
 }
 
 export function hasContent(level: Level): boolean {
@@ -146,11 +153,13 @@ function lessonOf<T>(kind: 'vocab' | 'grammar' | 'kanji' | 'strokes', level: Lev
 
 /** All lessons of a kind, in lesson order (the files are sorted by lesson, so this is the original order). */
 function allLessons<T>(kind: 'vocab' | 'grammar' | 'kanji', level: Level): Promise<T[]> {
-  const lessons = Object.keys(lessonData[kind][codeOf(level)]).map(Number)
+  const lessons = Object.keys(lessonData[kind][codeOf(level)]).map(Number).filter((n) => n !== OLD_LESSON)
   return Promise.all(lessons.map((n) => lessonOf<T[]>(kind, level, n, []))).then((parts) => parts.flat())
 }
 
 export const loadVocabLesson = (level: Level, lesson: number) => lessonOf<VocabItem[]>('vocab', level, lesson, [])
+/** The words of a level that people no longer say (content/vocab/old.json). */
+export const loadOldWords = (level: Level) => lessonOf<OldWord[]>('vocab', level, OLD_LESSON, [])
 export const loadGrammarLesson = (level: Level, lesson: number) => lessonOf<GrammarPoint[]>('grammar', level, lesson, [])
 export const loadKanjiLesson = (level: Level, lesson: number) => lessonOf<Kanji[]>('kanji', level, lesson, [])
 /** Stroke paths of the kanji of one lesson. */
@@ -220,10 +229,10 @@ async function lessonOfId(kind: 'vocab' | 'grammar' | 'kanji', id: string): Prom
   return (outline[kind] as { id: string; lesson: number }[]).find((x) => x.id === id)?.lesson
 }
 
-/** One vocabulary item by id, loading only its lesson. */
-export async function loadVocabItem(id: string): Promise<VocabItem | undefined> {
+/** One vocabulary item by id, loading only its lesson; a word people no longer say comes from the list of old words. */
+export async function loadVocabItem(id: string): Promise<VocabItem | OldWord | undefined> {
   const lesson = await lessonOfId('vocab', id)
-  return lesson === undefined ? undefined : (await loadVocabLesson(levelOfId(id), lesson)).find((v) => v.id === id)
+  return (await loadVocabLesson(levelOfId(id), lesson ?? OLD_LESSON)).find((v) => v.id === id)
 }
 
 /** Vocabulary items by id (any levels), loading only their lessons; unknown ids are left out. */

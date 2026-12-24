@@ -3,7 +3,8 @@
  *
  *   npm run data:merge -- n5 [--allow-partial]
  *
- * content/vocab/<level>/{base.json,done/*.json}      → src/data/vocab/<level>.json
+ * content/vocab/<level>/{base.json,done/*.json}      → src/data/vocab/<level>.json, and the words of
+ *                    content/vocab/old.json           → src/data/old/<level>.json
  * content/grammar/<level>/{outline,lessons,lesson-*} → src/data/grammar/<level>.json
  * content/checkpoint/<level>.json                    → src/data/checkpoint/<level>.json
  * content/kanji/<level>/{base,notes}.json            → src/data/kanji/<level>.json
@@ -20,6 +21,7 @@ import { dirname, join } from 'node:path'
 import { CONTENT, DATA, existsSync, listJson, lower, parseLevel, readJson, writeJson } from './lib/paths.ts'
 import type { AuthoredVocab, KanjiNotes } from './lib/checks.ts'
 import { computeManifest, readPinned } from './lib/manifest.ts'
+import { readOldWords } from './lib/oldWords.ts'
 import { AHEAD_FILE, buildAhead, grammarPoints, type AheadContent } from './lib/taught.ts'
 import { hasKanji } from '../src/lib/furigana.ts'
 import { zhContext, zhOf } from './lib/zhWords.ts'
@@ -28,6 +30,7 @@ import type { BaseKanji } from './import-kanji.ts'
 import type { BaseWord } from './import-vocab.ts'
 import {
   LEVELS,
+  OLD_LESSON,
   TAGS,
   TOPICS,
   type CheckpointData,
@@ -42,6 +45,7 @@ import {
   type ListeningFile,
   type ListeningItem,
   type Localized,
+  type OldWord,
   type PathFile,
   type ReadingFile,
   type ReadingPassage,
@@ -89,15 +93,31 @@ if (existsSync(join(vocabDir, 'base.json'))) {
   // content/vocab/pinned.json: words kept out of the frequency order and placed together in one extra,
   // named lesson after the numbered ones (the everyday greetings at N5). Appending keeps every other
   // lesson number stable; the app shows the lesson by its name and studies it first.
-  const pinnedIds = new Set(readPinned()[lv]?.ids ?? [])
+  const pinnedLessons = readPinned()[lv] ?? []
+  const pinnedIds = new Set(pinnedLessons.flatMap((p) => p.ids))
+  // content/vocab/old.json: words people no longer say. They leave the lessons for the level's list of old words
+  // (src/data/old), so nothing practises or tests them. A lesson keeps its number and its other words: the old word
+  // still counts where it was, and a word that replaces it (`by`) takes its place there.
+  const old = readOldWords()
+  const replaces = new Map(Object.entries(old).flatMap(([id, o]) => (o.by ? [[o.by, id] as const] : [])))
   const all = base
     .filter((w) => authored.has(w.id))
     .map((w) => ({ w, a: authored.get(w.id)! }))
+  const byId = new Map(all.map((x) => [x.w.id, x]))
   const ready = all
-    .filter((x) => !pinnedIds.has(x.w.id))
+    .filter((x) => !pinnedIds.has(x.w.id) && !replaces.has(x.w.id))
     .sort((x, y) => x.a.freq - y.a.freq || tagRank(x.a) - tagRank(y.a) || x.w.id.localeCompare(y.w.id))
   const lessonCount = Math.max(1, Math.round(ready.length / LESSON_SIZE))
-  const pinned = all.filter((x) => pinnedIds.has(x.w.id)).sort((x, y) => x.w.id.localeCompare(y.w.id))
+  type Placed = (typeof all)[number] & { lesson: number }
+  const placed: Placed[] = ready.map((x, i) => ({ ...x, lesson: Math.min(Math.floor(i / LESSON_SIZE) + 1, lessonCount) }))
+  const taught: Placed[] = [
+    ...placed.flatMap((x): Placed[] => {
+      const by = old[x.w.id]?.by
+      if (!old[x.w.id]) return [x]
+      return by && byId.has(by) ? [{ ...byId.get(by)!, lesson: x.lesson }] : []
+    }),
+    ...pinnedLessons.flatMap((p, i) => p.ids.flatMap((id) => (byId.has(id) ? [{ ...byId.get(id)!, lesson: lessonCount + 1 + i }] : []))),
+  ]
   // content/vocab/readings.json: other accepted readings per word id (hand-made).
   const readingsFile = join(CONTENT, 'vocab', 'readings.json')
   const manualReadings = existsSync(readingsFile) ? readJson<Record<string, string[]>>(readingsFile) : {}
@@ -112,11 +132,11 @@ if (existsSync(join(vocabDir, 'base.json'))) {
       .map((f) => readJson<KanjiNotes>(f)),
     Object.keys(readJson<Record<string, string>>(join(CONTENT, 'vocab', 'false-friends.json'))),
   )
-  const items: VocabItem[] = [...ready, ...pinned].map(({ w, a }, i) => {
+  const build = ({ w, a, lesson }: Placed): VocabItem => {
     const item: VocabItem = {
       id: w.id,
       level,
-      lesson: i >= ready.length ? lessonCount + 1 : Math.min(Math.floor(i / LESSON_SIZE) + 1, lessonCount),
+      lesson,
       word: w.word,
       reading: w.reading,
       pos: w.pos,
@@ -151,9 +171,14 @@ if (existsSync(join(vocabDir, 'base.json'))) {
     ]
     if (spellings.length) item.spellings = spellings
     return item
-  })
+  }
+  const items = taught.map(build)
   writeLines(join(DATA, 'vocab', `${lv}.json`), items)
-  console.log(`vocab: ${items.length} words in ${lessonCount + (pinned.length ? 1 : 0)} lessons`)
+  const oldItems = placed
+    .filter((x) => old[x.w.id])
+    .map((x): OldWord => ({ ...build({ ...x, lesson: OLD_LESSON }), lesson: OLD_LESSON, now: old[x.w.id].now, note: old[x.w.id].note }))
+  writeLines(join(DATA, 'old', `${lv}.json`), oldItems)
+  console.log(`vocab: ${items.length} words in ${lessonCount + pinnedLessons.length} lessons, ${oldItems.length} old words`)
 }
 
 // ---------- grammar ----------

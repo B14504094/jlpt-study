@@ -11,8 +11,9 @@ import { join } from 'node:path'
 import { LEVELS, type Level, type VocabItem } from '../../src/data/schema.ts'
 import { stripFurigana } from '../../src/lib/furigana.ts'
 import { rngOf } from './candidates.ts'
-import { allRows, authored, controlRows, derived } from './sets.ts'
-import { ledgerProblem, readChecked, readLedger, storedAuthored, storedDerived, storedItems } from './stored.ts'
+import { drillable } from '../../src/lib/conjDrill.ts'
+import { allRows, authored, byId, controlRows, derived, forms } from './sets.ts'
+import { formKey, groupEntry, ledgerProblem, readChecked, readLedger, storedAuthored, storedDerived, storedItems } from './stored.ts'
 import type { Row } from './sets.ts'
 
 const OUT = '.judge'
@@ -77,11 +78,22 @@ function again(set: string): Row[] {
   const ok = new Map(LEVELS.flatMap((l) => storedItems(l, readChecked().get(l)!)).filter((x) => !ledgerProblem(x, ledger)).map((x) => [x.key, x] as const))
   return allRows(set).filter((r) => !ok.has(r.key) || (r.type === 'ff' && (ok.get(r.key)!.w[0] !== r.w[0] || ok.get(r.key)!.q !== r.q)))
 }
+/** The forms and groups of verbs and adjectives that no judge has read yet (`new-forms`). */
+function newForms(): Row[] {
+  const ledger = readLedger()
+  const reading = new Map([...byId.values()].flatMap((v) => drillable(v) ?? []).map((c) => [c.word, c.reading]))
+  return forms().flatMap((r) => {
+    if (r.type === 'conj') return ledger[formKey(r)] ? [] : [r]
+    if (r.type !== 'group') return []
+    const w = r.w.filter((x) => !ledger[groupEntry(r.key.split(':')[1], x)[0]])
+    return w.length ? [{ ...r, w, line: `${r.line.split('：')[0]}：${w.map((x) => `${x}[${reading.get(x)}]`).join('、')}` }] : []
+  })
+}
 const DERIVED = ['cz', 'typed', 'spot', 'rewrite']
 
 if (process.argv[1]?.endsWith('rows.ts')) {
   for (const set of process.argv.slice(2)) {
-    const rows = set.startsWith('redo') ? changed() : /^(ko|ff|kz|odk)\d$/.test(set) ? again(set.slice(0, -1)) : allRows(set)
+    const rows = set.startsWith('redo') ? changed() : set === 'new-forms' ? newForms() : /^(ko|ff|kz|odk)\d$/.test(set) ? again(set.slice(0, -1)) : allRows(set)
     const batches = writeBatches(set, rows)
     const n: Record<string, number> = {}
     for (const r of rows) n[r.type] = (n[r.type] ?? 0) + 1

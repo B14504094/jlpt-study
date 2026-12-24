@@ -37,6 +37,8 @@ const readings: string[] = []
  */
 const groupPassed: Ledger = {}
 const conjPassed = new Map<string, Pick<Stored, 'q' | 'a' | 'w'>>()
+/** The conjugations and group words the judges of this run read. */
+const formsRead = new Set<string>()
 /** Written questions and the ones made from them that passed, by key. */
 const passed = new Map<string, Row>()
 
@@ -216,6 +218,7 @@ function applyRow(r: Row, A: Verdict, B: Verdict) {
     case 'group': {
       // Word by word: the judges name the words that are not in the group.
       const out = [...A.flags, ...B.flags]
+      for (const w of r.w) formsRead.add(groupEntry(id, w)[0])
       for (const w of r.w) if (!ans && !out.includes(w)) {
         const [key, hash] = groupEntry(id, w)
         groupPassed[key] = hash
@@ -225,6 +228,7 @@ function applyRow(r: Row, A: Verdict, B: Verdict) {
       return
     }
     case 'conj': {
+      formsRead.add(formKey(r))
       if (!ans) conjPassed.set(formKey(r), { q: r.q, a: r.a, w: r.w.filter((_, i) => !flagged.has(String(i + 1))) })
       if (!bothOk) fail()
       return
@@ -344,14 +348,22 @@ for (const l of LEVELS)
     now(x, shortened.has(x.key) || (readNow.get(rowKey(x.key)) ?? []).some((r) => sameText(r, x)))
   }
 for (const k of Object.keys(ledger)) if (!isForm(k) && !live.has(k)) delete ledger[k]
-if (conjPassed.size) {
-  for (const k of Object.keys(ledger)) if (isForm(k)) delete ledger[k]
-  // As the rules make them now: every option has to be one that passed.
-  for (const r of forms()) {
-    if (r.type === 'group') for (const [key, hash] of r.w.map((w) => groupEntry(r.key.split(':')[1], w))) if (groupPassed[key]) ledger[key] = hash
-    const p = r.type === 'conj' ? conjPassed.get(formKey(r)) : undefined
-    if (p && p.q === r.q && p.a === r.a && r.w.every((w) => p.w.includes(w))) ledger[formKey(r)] = contentHash(r)
+if (formsRead.size) {
+  // As the rules make them now: every option has to be one that passed. A form these judges did not read stays as it was.
+  const made = new Set<string>()
+  const set = (key: string, hash: string | undefined) => {
+    made.add(key)
+    if (!formsRead.has(key)) return
+    if (hash) ledger[key] = hash
+    else delete ledger[key]
   }
+  for (const r of forms()) {
+    if (r.type === 'group') for (const [key, hash] of r.w.map((w) => groupEntry(r.key.split(':')[1], w))) set(key, groupPassed[key] && hash)
+    if (r.type !== 'conj') continue
+    const p = conjPassed.get(formKey(r))
+    set(formKey(r), p && p.q === r.q && p.a === r.a && r.w.every((w) => p.w.includes(w)) ? contentHash(r) : undefined)
+  }
+  for (const k of Object.keys(ledger)) if (isForm(k) && !made.has(k)) delete ledger[k]
 }
 
 mkdirSync('src/data/checked', { recursive: true })

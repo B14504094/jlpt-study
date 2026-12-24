@@ -87,6 +87,17 @@ export const VocabItemSchema = z.strictObject({
   example: VocabExampleSchema,
   tags: z.array(z.enum(TAGS)).min(1),
 })
+/** Where the old words of a level stand among its vocabulary lessons: in none (src/data/index.ts `loadOldWords`). */
+export const OLD_LESSON = 0
+/** A word people no longer say (content/vocab/old.json): on the level's list of old words, never practised or tested. */
+export const OldWordSchema = VocabItemSchema.extend({
+  lesson: z.literal(OLD_LESSON),
+  /** What people say now, with furigana; empty when the thing itself is gone. */
+  now: z.array(text),
+  note: LocalizedSchema,
+})
+export type OldWord = z.infer<typeof OldWordSchema>
+
 /** `checked`: the judged wrong options (src/lib/checked.ts), put on by `loadOptions` (src/data/options.ts) before practising or testing. */
 export type VocabItem = z.infer<typeof VocabItemSchema> & { checked?: CheckedVocab }
 
@@ -874,9 +885,12 @@ export const ManifestSchema = z.strictObject({
       vocabLessons: count,
       /**
        * Vocabulary lessons shown by a name instead of a number, by lesson number (content/vocab/pinned.json).
-       * They come first in the lesson list and on the path, although their number is the last one.
+       * Their numbers come after all others. The first of them opens the list and the path; the others stand on the
+       * path where their words are useful, and at the end of the list.
        */
       vocabNames: z.record(z.string(), LocalizedSchema).optional(),
+      /** The ids of the words people no longer say, on a list of their own (src/data/old). */
+      oldWords: z.array(z.string()),
       grammar: count,
       grammarLessons: count,
       checkpoint: z.boolean(),

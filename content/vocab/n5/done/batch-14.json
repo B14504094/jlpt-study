@@ -1,0 +1,535 @@
+[
+  {
+    "id": "n5-v-0730",
+    "zh": [
+      "便利商店",
+      "超商"
+    ],
+    "ex": {
+      "ja": "駅の前に新しいコンビニがあります。",
+      "furigana": "{駅|えき}の{前|まえ}に{新|あたら}しいコンビニがあります。",
+      "target": "コンビニ",
+      "en": "There is a new convenience store in front of the station.",
+      "zh": "車站前面有一家新的便利商店。"
+    },
+    "tags": [
+      "shopping",
+      "places"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0731",
+    "zh": [
+      "書店"
+    ],
+    "ex": {
+      "ja": "駅の本屋で雑誌を買いました。",
+      "furigana": "{駅|えき}の{本屋|ほんや}で{雑誌|ざっし}を{買|か}いました。",
+      "target": "本屋",
+      "en": "I bought a magazine at the station bookshop.",
+      "zh": "我在車站的書店買了雜誌。"
+    },
+    "tags": [
+      "shopping",
+      "places"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0732",
+    "zh": [
+      "麵包店"
+    ],
+    "ex": {
+      "ja": "あのパン屋のパンはとてもおいしいです。",
+      "furigana": "あのパン{屋|や}のパンはとてもおいしいです。",
+      "target": "パン屋",
+      "en": "The bread at that bakery is very good.",
+      "zh": "那家麵包店的麵包很好吃。"
+    },
+    "tags": [
+      "shopping",
+      "places",
+      "food"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0733",
+    "zh": [
+      "花店"
+    ],
+    "ex": {
+      "ja": "花屋で赤い花を買いました。",
+      "furigana": "{花屋|はなや}で{赤|あか}い{花|はな}を{買|か}いました。",
+      "target": "花屋",
+      "en": "I bought red flowers at the florist's.",
+      "zh": "我在花店買了紅色的花。"
+    },
+    "tags": [
+      "shopping",
+      "places"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0734",
+    "zh": [
+      "咖啡廳",
+      "咖啡店"
+    ],
+    "ex": {
+      "ja": "友達とカフェでコーヒーを飲みました。",
+      "furigana": "{友達|ともだち}とカフェでコーヒーを{飲|の}みました。",
+      "target": "カフェ",
+      "en": "I had coffee with a friend at a café.",
+      "zh": "我和朋友在咖啡廳喝了咖啡。"
+    },
+    "tags": [
+      "places",
+      "food"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0735",
+    "zh": [
+      "收據",
+      "購物明細"
+    ],
+    "ex": {
+      "ja": "買い物のレシートを財布に入れました。",
+      "furigana": "{買|か}い{物|もの}のレシートを{財布|さいふ}に{入|い}れました。",
+      "target": "レシート",
+      "en": "I put the shopping receipt in my wallet.",
+      "zh": "我把購物的收據放進錢包。"
+    },
+    "tags": [
+      "shopping"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0736",
+    "zh": [
+      "拉麵"
+    ],
+    "ex": {
+      "ja": "この店のラーメンは辛いですが、おいしいです。",
+      "furigana": "この{店|みせ}のラーメンは{辛|から}いですが、おいしいです。",
+      "target": "ラーメン",
+      "en": "The ramen at this place is spicy but good.",
+      "zh": "這家店的拉麵很辣，但是很好吃。"
+    },
+    "tags": [
+      "food"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0737",
+    "zh": [
+      "壽司"
+    ],
+    "ex": {
+      "ja": "昨日、日本の友達とすしを食べました。",
+      "furigana": "{昨日|きのう}、{日本|にほん}の{友達|ともだち}とすしを{食|た}べました。",
+      "target": "すし",
+      "en": "Yesterday I ate sushi with a Japanese friend.",
+      "zh": "昨天我和日本朋友吃了壽司。"
+    },
+    "tags": [
+      "food"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0738",
+    "zh": [
+      "飯糰"
+    ],
+    "ex": {
+      "ja": "コンビニでおにぎりとお茶を買いました。",
+      "furigana": "コンビニでおにぎりとお{茶|ちゃ}を{買|か}いました。",
+      "target": "おにぎり",
+      "en": "I bought a rice ball and some tea at the convenience store.",
+      "zh": "我在便利商店買了飯糰和茶。"
+    },
+    "tags": [
+      "food"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0739",
+    "zh": [
+      "漢堡"
+    ],
+    "ex": {
+      "ja": "昼にハンバーガーを二つ食べました。",
+      "furigana": "{昼|ひる}にハンバーガーを{二|ふた}つ{食|た}べました。",
+      "target": "ハンバーガー",
+      "en": "I ate two hamburgers at lunchtime.",
+      "zh": "我中午吃了兩個漢堡。"
+    },
+    "tags": [
+      "food"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0740",
+    "zh": [
+      "蘋果"
+    ],
+    "ex": {
+      "ja": "赤いりんごを三つください。",
+      "furigana": "{赤|あか}いりんごを{三|みっ}つください。",
+      "target": "りんご",
+      "en": "Three red apples, please.",
+      "zh": "請給我三個紅蘋果。"
+    },
+    "tags": [
+      "food"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0741",
+    "zh": [
+      "橘子"
+    ],
+    "ex": {
+      "ja": "冬は毎日、みかんを食べます。",
+      "furigana": "{冬|ふゆ}は{毎日|まいにち}、みかんを{食|た}べます。",
+      "target": "みかん",
+      "en": "In winter I eat mandarin oranges every day.",
+      "zh": "我冬天每天都吃橘子。"
+    },
+    "tags": [
+      "food"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0742",
+    "zh": [
+      "香蕉"
+    ],
+    "ex": {
+      "ja": "朝ご飯は、いつもバナナと牛乳です。",
+      "furigana": "{朝|あさ}ご{飯|はん}は、いつもバナナと{牛乳|ぎゅうにゅう}です。",
+      "target": "バナナ",
+      "en": "Breakfast is always a banana and milk.",
+      "zh": "我的早餐總是香蕉配牛奶。"
+    },
+    "tags": [
+      "food"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0743",
+    "zh": [
+      "巧克力"
+    ],
+    "ex": {
+      "ja": "このチョコレートはとても甘いです。",
+      "furigana": "このチョコレートはとても{甘|あま}いです。",
+      "target": "チョコレート",
+      "en": "This chocolate is very sweet.",
+      "zh": "這個巧克力很甜。"
+    },
+    "tags": [
+      "food"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0744",
+    "zh": [
+      "披薩"
+    ],
+    "ex": {
+      "ja": "大きいピザをみんなで食べました。",
+      "furigana": "{大|おお}きいピザをみんなで{食|た}べました。",
+      "target": "ピザ",
+      "en": "We all ate a big pizza together.",
+      "zh": "大家一起吃了一個大披薩。"
+    },
+    "tags": [
+      "food"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0745",
+    "zh": [
+      "日語",
+      "日文"
+    ],
+    "ex": {
+      "ja": "私は毎日、日本語を勉強します。",
+      "furigana": "{私|わたし}は{毎日|まいにち}、{日本語|にほんご}を{勉強|べんきょう}します。",
+      "target": "日本語",
+      "en": "I study Japanese every day.",
+      "zh": "我每天學日語。"
+    },
+    "tags": [
+      "school",
+      "communication"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0746",
+    "zh": [
+      "日本人"
+    ],
+    "ex": {
+      "ja": "田中さんは日本人です。",
+      "furigana": "{田中|たなか}さんは{日本人|にほんじん}です。",
+      "target": "日本人",
+      "en": "Tanaka is Japanese.",
+      "zh": "田中是日本人。"
+    },
+    "tags": [
+      "people"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0747",
+    "zh": [
+      "中文"
+    ],
+    "ex": {
+      "ja": "学校で中国語を教えています。",
+      "furigana": "{学校|がっこう}で{中国語|ちゅうごくご}を{教|おし}えています。",
+      "target": "中国語",
+      "en": "I teach Chinese at a school.",
+      "zh": "我在學校教中文。"
+    },
+    "tags": [
+      "school",
+      "communication"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0748",
+    "zh": [
+      "公司職員",
+      "上班族"
+    ],
+    "ex": {
+      "ja": "父は会社員で、母は先生です。",
+      "furigana": "{父|ちち}は{会社員|かいしゃいん}で、{母|はは}は{先生|せんせい}です。",
+      "target": "会社員",
+      "en": "My father works for a company and my mother is a teacher.",
+      "zh": "我爸爸是上班族，媽媽是老師。"
+    },
+    "tags": [
+      "work",
+      "people"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0749",
+    "zh": [
+      "電話號碼"
+    ],
+    "ex": {
+      "ja": "ここに名前と電話番号を書いてください。",
+      "furigana": "ここに{名前|なまえ}と{電話番号|でんわばんごう}を{書|か}いてください。",
+      "target": "電話番号",
+      "en": "Please write your name and phone number here.",
+      "zh": "請在這裡寫下姓名和電話號碼。"
+    },
+    "tags": [
+      "communication"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0750",
+    "zh": [
+      "週末"
+    ],
+    "ex": {
+      "ja": "週末は家でゆっくり休みます。",
+      "furigana": "{週末|しゅうまつ}は{家|いえ}でゆっくり{休|やす}みます。",
+      "target": "週末",
+      "en": "I take it easy at home on weekends.",
+      "zh": "我週末在家好好休息。"
+    },
+    "tags": [
+      "time"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0751",
+    "zh": [
+      "寒假"
+    ],
+    "ex": {
+      "ja": "冬休みに国へ帰ります。",
+      "furigana": "{冬休|ふゆやす}みに{国|くに}へ{帰|かえ}ります。",
+      "target": "冬休み",
+      "en": "I'm going back to my country in the winter holidays.",
+      "zh": "我寒假要回國。"
+    },
+    "tags": [
+      "time",
+      "school"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0752",
+    "zh": [
+      "冷氣",
+      "空調"
+    ],
+    "ex": {
+      "ja": "暑いですね。エアコンをつけましょう。",
+      "furigana": "{暑|あつ}いですね。エアコンをつけましょう。",
+      "target": "エアコン",
+      "en": "It's hot, isn't it? Let's turn on the air conditioner.",
+      "zh": "好熱喔，我們開冷氣吧。"
+    },
+    "tags": [
+      "home"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0753",
+    "zh": [
+      "洗衣機"
+    ],
+    "ex": {
+      "ja": "洗濯機で服を洗います。",
+      "furigana": "{洗濯機|せんたくき}で{服|ふく}を{洗|あら}います。",
+      "target": "洗濯機",
+      "en": "I wash my clothes in the washing machine.",
+      "zh": "我用洗衣機洗衣服。"
+    },
+    "tags": [
+      "home"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0754",
+    "zh": [
+      "面紙",
+      "衛生紙"
+    ],
+    "ex": {
+      "ja": "鼻をかみたいです。ティッシュを一枚ください。",
+      "furigana": "{鼻|はな}をかみたいです。ティッシュを{一枚|いちまい}ください。",
+      "target": "ティッシュ",
+      "en": "I want to blow my nose. Could I have a tissue?",
+      "zh": "我想擤鼻涕，請給我一張面紙。"
+    },
+    "tags": [
+      "home",
+      "daily"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0755",
+    "zh": [
+      "運動鞋",
+      "球鞋"
+    ],
+    "ex": {
+      "ja": "白いスニーカーをはいて、公園を走りました。",
+      "furigana": "{白|しろ}いスニーカーをはいて、{公園|こうえん}を{走|はし}りました。",
+      "target": "スニーカー",
+      "en": "I put on white sneakers and ran in the park.",
+      "zh": "我穿上白色運動鞋，在公園跑步。"
+    },
+    "tags": [
+      "clothing"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0756",
+    "zh": [
+      "公車站"
+    ],
+    "ex": {
+      "ja": "バス停でバスを三十分待ちました。",
+      "furigana": "バス{停|てい}でバスを{三十分|さんじゅっぷん}{待|ま}ちました。",
+      "target": "バス停",
+      "en": "I waited for the bus at the bus stop for thirty minutes.",
+      "zh": "我在公車站等公車等了三十分鐘。"
+    },
+    "tags": [
+      "transport",
+      "places"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0757",
+    "zh": [
+      "棒球"
+    ],
+    "ex": {
+      "ja": "日曜日に友達と野球をします。",
+      "furigana": "{日曜日|にちようび}に{友達|ともだち}と{野球|やきゅう}をします。",
+      "target": "野球",
+      "en": "I play baseball with my friends on Sundays.",
+      "zh": "我星期天和朋友打棒球。"
+    },
+    "tags": [
+      "hobbies"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0758",
+    "zh": [
+      "卡拉OK",
+      "KTV"
+    ],
+    "ex": {
+      "ja": "土曜日の夜、カラオケで日本の歌を歌いました。",
+      "furigana": "{土曜日|どようび}の{夜|よる}、カラオケで{日本|にほん}の{歌|うた}を{歌|うた}いました。",
+      "target": "カラオケ",
+      "en": "On Saturday night I sang Japanese songs at karaoke.",
+      "zh": "星期六晚上，我在卡拉OK唱了日文歌。"
+    },
+    "tags": [
+      "hobbies"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0759",
+    "zh": [
+      "帥氣",
+      "好看",
+      "酷"
+    ],
+    "ex": {
+      "ja": "兄の新しい車はとてもかっこいいです。",
+      "furigana": "{兄|あに}の{新|あたら}しい{車|くるま}はとてもかっこいいです。",
+      "target": "かっこいい",
+      "en": "My brother's new car is really cool.",
+      "zh": "哥哥的新車很帥氣。"
+    },
+    "tags": [
+      "describing"
+    ],
+    "freq": 1
+  }
+]

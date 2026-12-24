@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { Link } from 'react-router'
-import { hasContent, levelInfo, useOutline, type LevelOutline } from '../data/index.ts'
+import { hasContent, levelInfo, oldWordIds, useOutline, type LevelOutline } from '../data/index.ts'
 import { LEVELS, type Level, type PathFile, type PathStep } from '../data/schema.ts'
 import { useT, type Key } from '../i18n/index.ts'
 import { nextStep, pathStepKey, stepLink, stepState, type PathInput } from '../lib/path.ts'
@@ -26,6 +26,7 @@ export function HomePage() {
   const due = dueIds(
     useProgress((s) => s.cards),
     dayNumber(),
+    oldWordIds,
   ).length
   const resume = useQuizRuns((s) => s.runs.length > 0)
   // The study path of the highest open level that has one.

@@ -26,6 +26,7 @@ import {
   type Level,
   type ListeningItem,
   type Localized,
+  type OldWord,
   type PathFile,
   type Pos,
   type ReadingFormat,
@@ -40,6 +41,7 @@ import { moras } from '../../src/lib/pitch.ts'
 import { clozeMark } from '../../src/lib/reading.ts'
 import { ITEM_SKILL } from '../../src/lib/mock.ts'
 import type { BaseKanji } from '../import-kanji.ts'
+import type { OldWordEntry } from './oldWords.ts'
 import { ADJ_FORMS, GODAN_ENDINGS, VERB_FORMS, conjugate, formsFor, looksIchidan, type ConjGroup } from '../../src/lib/conjugate.ts'
 import { furiganaProblems, hasKanji, stripFurigana } from '../../src/lib/furigana.ts'
 import { kanjiAboveLevel } from './kanjiLevels.ts'
@@ -171,6 +173,28 @@ export function vocabItemProblems(v: VocabItem): string[] {
   if (new Set(v.readings ?? []).size !== (v.readings ?? []).length) out.push('readings: duplicates')
   for (const x of v.spellings ?? []) if (!hasKanji(x)) out.push(`spellings: "${x}" has no kanji`)
   out.push(...wordClassProblems(v))
+  return out
+}
+
+/**
+ * A level's old words (src/data/old) are the ones listed in content/vocab/old.json: each has a note in both languages,
+ * what people say now with furigana, and, when another word took its place in the lesson, that word.
+ */
+export function oldWordProblems(items: readonly OldWord[], listed: Readonly<Record<string, OldWordEntry>>, level: Level, taught: ReadonlyMap<string, unknown>): string[] {
+  const out: string[] = []
+  const lv = `${level.toLowerCase()}-`
+  const built = new Set(items.map((v) => v.id))
+  for (const id of Object.keys(listed)) if (id.startsWith(lv) && !built.has(id)) out.push(`${id} is in content/vocab/old.json but not on the list (run npm run data:merge)`)
+  for (const v of items) {
+    const label = `${v.id} ${v.word}`
+    const src = listed[v.id]
+    if (!src) out.push(`${label}: not in content/vocab/old.json (run npm run data:merge)`)
+    else if (JSON.stringify([src.now, src.note]) !== JSON.stringify([v.now, v.note])) out.push(`${label}: stale (run npm run data:merge)`)
+    if (taught.has(v.id)) out.push(`${label}: also in a lesson`)
+    if (src?.by && !taught.has(src.by)) out.push(`${label}: ${src.by} should take its place, but is in no lesson`)
+    out.push(...[...vocabItemProblems(v), ...localizedProblems('note', v.note), ...v.now.flatMap((w) => jaProblems('now', w))].map((p) => `${label}: ${p}`))
+    if (v.now.some((w) => stripFurigana(w) === v.word)) out.push(`${label}: says itself as the word used now`)
+  }
   return out
 }
 
@@ -869,8 +893,8 @@ export function pathProblems(path: PathFile, needs: PathNeeds): string[] {
 
 /**
  * Lessons of each kind come in number order on the path, so the learner never sees "Lesson 37"
- * before "Lesson 1". A named vocabulary lesson (shown by its name, numbered last) comes before
- * every numbered one.
+ * before "Lesson 1". The first named vocabulary lesson (shown by its name, numbered last) comes before
+ * every numbered one; the others stand anywhere after it, in order.
  */
 export function lessonOrderProblems(path: PathFile, namedVocab: readonly number[]): string[] {
   const out: string[] = []
@@ -883,7 +907,11 @@ export function lessonOrderProblems(path: PathFile, namedVocab: readonly number[
       if (numbered[i] < numbered[i - 1]) out.push(`step ${kind}:${numbered[i]} comes after ${kind}:${numbered[i - 1]}; keep ${kind} lessons in number order`)
     }
     const firstNumbered = lessons.findIndex((n) => !named.includes(n))
-    for (const n of named) {
+    const namedSteps = lessons.filter((n) => named.includes(n))
+    for (let i = 1; i < namedSteps.length; i++) {
+      if (namedSteps[i] < namedSteps[i - 1]) out.push(`step ${kind}:${namedSteps[i]} comes after ${kind}:${namedSteps[i - 1]}; keep the named lessons in order`)
+    }
+    for (const n of [...named].sort((a, b) => a - b).slice(0, 1)) {
       const at = lessons.indexOf(n)
       if (at > firstNumbered && firstNumbered >= 0) out.push(`step ${kind}:${n} is a named lesson and must come before ${kind}:${lessons[firstNumbered]}`)
     }

@@ -1,0 +1,940 @@
+[
+  {
+    "id": "n4-v-0667",
+    "zh": [
+      "影片"
+    ],
+    "ex": {
+      "ja": "寝る前に、料理の動画を見ます。",
+      "furigana": "{寝|ね}る{前|まえ}に、{料理|りょうり}の{動画|どうが}を{見|み}ます。",
+      "target": "動画",
+      "en": "I watch cooking videos before I go to bed.",
+      "zh": "我睡前會看料理影片。"
+    },
+    "tags": [
+      "technology",
+      "hobbies"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0668",
+    "zh": [
+      "搜尋",
+      "查詢"
+    ],
+    "ex": {
+      "ja": "わからない言葉は、すぐに検索します。",
+      "furigana": "わからない{言葉|ことば}は、すぐに{検索|けんさく}します。",
+      "target": "検索します",
+      "en": "I look up words I don't know right away.",
+      "zh": "遇到不懂的詞，我會馬上搜尋。"
+    },
+    "tags": [
+      "technology"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0669",
+    "zh": [
+      "充電"
+    ],
+    "ex": {
+      "ja": "出かける前に、カメラを充電しました。",
+      "furigana": "{出|で}かける{前|まえ}に、カメラを{充電|じゅうでん}しました。",
+      "target": "充電しました",
+      "en": "I charged my camera before going out.",
+      "zh": "我出門前把相機充好電了。"
+    },
+    "tags": [
+      "technology"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0670",
+    "zh": [
+      "網站",
+      "官網"
+    ],
+    "ex": {
+      "ja": "大学のホームページに試験の日が出ています。",
+      "furigana": "{大学|だいがく}のホームページに{試験|しけん}の{日|ひ}が{出|で}ています。",
+      "target": "ホームページ",
+      "en": "The exam date is on the university's website.",
+      "zh": "考試日期公布在大學的網站上。"
+    },
+    "tags": [
+      "technology"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0671",
+    "zh": [
+      "網站"
+    ],
+    "ex": {
+      "ja": "このサイトで安いチケットを買いました。",
+      "furigana": "このサイトで{安|やす}いチケットを{買|か}いました。",
+      "target": "サイト",
+      "en": "I bought a cheap ticket on this website.",
+      "zh": "我在這個網站買到了便宜的票。"
+    },
+    "tags": [
+      "technology"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0672",
+    "zh": [
+      "下載"
+    ],
+    "ex": {
+      "ja": "新しい曲をダウンロードして聞きました。",
+      "furigana": "{新|あたら}しい{曲|きょく}をダウンロードして{聞|き}きました。",
+      "target": "ダウンロードして",
+      "en": "I downloaded a new song and listened to it.",
+      "zh": "我下載了新歌來聽。"
+    },
+    "tags": [
+      "technology"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0673",
+    "zh": [
+      "登入"
+    ],
+    "ex": {
+      "ja": "番号を間違えて、ログインできませんでした。",
+      "furigana": "{番号|ばんごう}を{間違|まちが}えて、ログインできませんでした。",
+      "target": "ログインできませんでした",
+      "en": "I got the number wrong and couldn't log in.",
+      "zh": "我輸錯號碼，所以沒辦法登入。"
+    },
+    "tags": [
+      "technology"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0674",
+    "zh": [
+      "回覆（訊息、郵件）"
+    ],
+    "ex": {
+      "ja": "先生のメールにすぐ返信しました。",
+      "furigana": "{先生|せんせい}のメールにすぐ{返信|へんしん}しました。",
+      "target": "返信しました",
+      "en": "I replied to my teacher's e-mail right away.",
+      "zh": "我馬上回覆了老師的郵件。"
+    },
+    "tags": [
+      "technology",
+      "communication"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0675",
+    "zh": [
+      "取消"
+    ],
+    "ex": {
+      "ja": "熱が出たので、ホテルの予約をキャンセルしました。",
+      "furigana": "{熱|ねつ}が{出|で}たので、ホテルの{予約|よやく}をキャンセルしました。",
+      "target": "キャンセルしました",
+      "en": "I had a fever, so I cancelled my hotel booking.",
+      "zh": "因為發燒，我取消了飯店的預約。"
+    },
+    "tags": [
+      "travel",
+      "shopping"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0676",
+    "zh": [
+      "耳機"
+    ],
+    "ex": {
+      "ja": "電車の中では、イヤホンで音楽を聞きます。",
+      "furigana": "{電車|でんしゃ}の{中|なか}では、イヤホンで{音楽|おんがく}を{聞|き}きます。",
+      "target": "イヤホン",
+      "en": "On the train I listen to music with earphones.",
+      "zh": "我在電車上用耳機聽音樂。"
+    },
+    "tags": [
+      "technology"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0677",
+    "zh": [
+      "印表機"
+    ],
+    "ex": {
+      "ja": "プリンターに紙が入っていません。",
+      "furigana": "プリンターに{紙|かみ}が{入|はい}っていません。",
+      "target": "プリンター",
+      "en": "There is no paper in the printer.",
+      "zh": "印表機裡沒有紙了。"
+    },
+    "tags": [
+      "technology",
+      "work"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n4-v-0678",
+    "zh": [
+      "遙控器"
+    ],
+    "ex": {
+      "ja": "テレビのリモコンが見つかりません。",
+      "furigana": "テレビのリモコンが{見|み}つかりません。",
+      "target": "リモコン",
+      "en": "I can't find the TV remote.",
+      "zh": "我找不到電視的遙控器。"
+    },
+    "tags": [
+      "home",
+      "technology"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0679",
+    "zh": [
+      "平板電腦"
+    ],
+    "ex": {
+      "ja": "娘は、タブレットで漫画を読んでいます。",
+      "furigana": "{娘|むすめ}は、タブレットで{漫画|まんが}を{読|よ}んでいます。",
+      "target": "タブレット",
+      "en": "My daughter is reading comics on a tablet.",
+      "zh": "女兒正在用平板電腦看漫畫。"
+    },
+    "tags": [
+      "technology"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0680",
+    "zh": [
+      "語音信箱",
+      "電話答錄機"
+    ],
+    "ex": {
+      "ja": "留守番電話に名前と用事を入れてください。",
+      "furigana": "{留守番電話|るすばんでんわ}に{名前|なまえ}と{用事|ようじ}を{入|い}れてください。",
+      "target": "留守番電話",
+      "en": "Please leave your name and message on the voicemail.",
+      "zh": "請在語音信箱留下姓名和要說的事。"
+    },
+    "tags": [
+      "communication"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n4-v-0681",
+    "zh": [
+      "居酒屋"
+    ],
+    "ex": {
+      "ja": "仕事の後で、先輩と居酒屋でお酒を飲みました。",
+      "furigana": "{仕事|しごと}の{後|あと}で、{先輩|せんぱい}と{居酒屋|いざかや}でお{酒|さけ}を{飲|の}みました。",
+      "target": "居酒屋",
+      "en": "After work I had drinks with an older colleague at an izakaya.",
+      "zh": "下班後，我和前輩在居酒屋喝了酒。"
+    },
+    "tags": [
+      "food",
+      "places"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0682",
+    "zh": [
+      "燒肉",
+      "烤肉"
+    ],
+    "ex": {
+      "ja": "焼き肉を食べすぎて、お腹が痛いです。",
+      "furigana": "{焼|や}き{肉|にく}を{食|た}べすぎて、お{腹|なか}が{痛|いた}いです。",
+      "target": "焼き肉",
+      "en": "I ate too much barbecue and my stomach hurts.",
+      "zh": "我烤肉吃太多，肚子好痛。"
+    },
+    "tags": [
+      "food"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0683",
+    "zh": [
+      "牛丼",
+      "牛肉蓋飯"
+    ],
+    "ex": {
+      "ja": "時間がない時は、よく牛丼を食べます。",
+      "furigana": "{時間|じかん}がない{時|とき}は、よく{牛丼|ぎゅうどん}を{食|た}べます。",
+      "target": "牛丼",
+      "en": "When I'm short of time I often eat a beef bowl.",
+      "zh": "沒時間的時候，我常吃牛丼。"
+    },
+    "tags": [
+      "food"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0684",
+    "zh": [
+      "味噌湯"
+    ],
+    "ex": {
+      "ja": "祖母の味噌汁は、味がとてもいいです。",
+      "furigana": "{祖母|そぼ}の{味噌汁|みそしる}は、{味|あじ}がとてもいいです。",
+      "target": "味噌汁",
+      "en": "My grandmother's miso soup tastes very good.",
+      "zh": "奶奶煮的味噌湯味道很好。"
+    },
+    "tags": [
+      "food"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0685",
+    "zh": [
+      "推薦",
+      "推薦的東西"
+    ],
+    "ex": {
+      "ja": "今日のおすすめは魚の料理です。",
+      "furigana": "{今日|きょう}のおすすめは{魚|さかな}の{料理|りょうり}です。",
+      "target": "おすすめ",
+      "en": "Today's recommendation is the fish dish.",
+      "zh": "今天推薦的是魚料理。"
+    },
+    "tags": [
+      "food",
+      "shopping"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0686",
+    "zh": [
+      "外帶"
+    ],
+    "ex": {
+      "ja": "ハンバーガーを二つ、お持ち帰りでお願いします。",
+      "furigana": "ハンバーガーを{二|ふた}つ、お{持|も}ち{帰|かえ}りでお{願|ねが}いします。",
+      "target": "お持ち帰り",
+      "en": "Two hamburgers to take away, please.",
+      "zh": "我要外帶兩個漢堡。"
+    },
+    "tags": [
+      "food",
+      "shopping"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0687",
+    "zh": [
+      "吃到飽"
+    ],
+    "ex": {
+      "ja": "この店は二千円でケーキが食べ放題です。",
+      "furigana": "この{店|みせ}は{二千円|にせんえん}でケーキが{食|た}べ{放題|ほうだい}です。",
+      "target": "食べ放題",
+      "en": "At this place it's all the cake you can eat for 2,000 yen.",
+      "zh": "這家店付兩千日圓，蛋糕就能吃到飽。"
+    },
+    "tags": [
+      "food"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0688",
+    "zh": [
+      "各付各的",
+      "平均分攤"
+    ],
+    "ex": {
+      "ja": "今日の食事は割り勘にしましょう。",
+      "furigana": "{今日|きょう}の{食事|しょくじ}は{割|わ}り{勘|かん}にしましょう。",
+      "target": "割り勘",
+      "en": "Let's split the bill for today's meal.",
+      "zh": "今天這頓飯大家平均分攤吧。"
+    },
+    "tags": [
+      "food",
+      "shopping"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0689",
+    "zh": [
+      "客滿",
+      "座位全滿"
+    ],
+    "ex": {
+      "ja": "土曜日の夜は満席で、店に入れませんでした。",
+      "furigana": "{土曜日|どようび}の{夜|よる}は{満席|まんせき}で、{店|みせ}に{入|はい}れませんでした。",
+      "target": "満席",
+      "en": "On Saturday night every seat was taken, so we couldn't get in.",
+      "zh": "星期六晚上客滿，我們進不去那家店。"
+    },
+    "tags": [
+      "food",
+      "travel"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0690",
+    "zh": [
+      "微波爐"
+    ],
+    "ex": {
+      "ja": "お弁当を電子レンジに入れました。",
+      "furigana": "お{弁当|べんとう}を{電子|でんし}レンジに{入|い}れました。",
+      "target": "電子レンジ",
+      "en": "I put the boxed lunch in the microwave.",
+      "zh": "我把便當放進微波爐。"
+    },
+    "tags": [
+      "home",
+      "food"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0691",
+    "zh": [
+      "自動販賣機"
+    ],
+    "ex": {
+      "ja": "駅の自動販売機で水を買いました。",
+      "furigana": "{駅|えき}の{自動販売機|じどうはんばいき}で{水|みず}を{買|か}いました。",
+      "target": "自動販売機",
+      "en": "I bought some water from the vending machine at the station.",
+      "zh": "我在車站的自動販賣機買了水。"
+    },
+    "tags": [
+      "shopping"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0692",
+    "zh": [
+      "信用卡"
+    ],
+    "ex": {
+      "ja": "旅行の時は、クレジットカードで払います。",
+      "furigana": "{旅行|りょこう}の{時|とき}は、クレジットカードで{払|はら}います。",
+      "target": "クレジットカード",
+      "en": "When I travel, I pay by credit card.",
+      "zh": "旅行的時候，我用信用卡付帳。"
+    },
+    "tags": [
+      "shopping"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0693",
+    "zh": [
+      "集點卡",
+      "會員卡"
+    ],
+    "ex": {
+      "ja": "本屋のレジで、ポイントカードを出しました。",
+      "furigana": "{本屋|ほんや}のレジで、ポイントカードを{出|だ}しました。",
+      "target": "ポイントカード",
+      "en": "I took out my point card at the bookshop till.",
+      "zh": "我在書店的收銀台拿出集點卡。"
+    },
+    "tags": [
+      "shopping"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0694",
+    "zh": [
+      "塑膠袋",
+      "購物袋"
+    ],
+    "ex": {
+      "ja": "レジ袋は一枚五円です。",
+      "furigana": "レジ{袋|ぶくろ}は{一枚|いちまい}{五円|ごえん}です。",
+      "target": "レジ袋",
+      "en": "Shopping bags are five yen each.",
+      "zh": "購物袋一個五日圓。"
+    },
+    "tags": [
+      "shopping"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0695",
+    "zh": [
+      "半價"
+    ],
+    "ex": {
+      "ja": "夜八時から、お弁当が半額になります。",
+      "furigana": "{夜|よる}{八時|はちじ}から、お{弁当|べんとう}が{半額|はんがく}になります。",
+      "target": "半額",
+      "en": "From eight in the evening, boxed lunches are half price.",
+      "zh": "晚上八點開始，便當半價。"
+    },
+    "tags": [
+      "shopping"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0696",
+    "zh": [
+      "消費稅"
+    ],
+    "ex": {
+      "ja": "この値段に消費税は入っていません。",
+      "furigana": "この{値段|ねだん}に{消費税|しょうひぜい}は{入|はい}っていません。",
+      "target": "消費税",
+      "en": "Consumption tax isn't included in this price.",
+      "zh": "這個價錢不含消費稅。"
+    },
+    "tags": [
+      "shopping",
+      "society"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n4-v-0697",
+    "zh": [
+      "營業時間"
+    ],
+    "ex": {
+      "ja": "この店の営業時間は朝十時からです。",
+      "furigana": "この{店|みせ}の{営業時間|えいぎょうじかん}は{朝|あさ}{十時|じゅうじ}からです。",
+      "target": "営業時間",
+      "en": "This shop's opening hours start at ten in the morning.",
+      "zh": "這家店的營業時間從早上十點開始。"
+    },
+    "tags": [
+      "shopping"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0698",
+    "zh": [
+      "衛生紙",
+      "捲筒衛生紙"
+    ],
+    "ex": {
+      "ja": "トイレにトイレットペーパーがありません。",
+      "furigana": "トイレにトイレットペーパーがありません。",
+      "target": "トイレットペーパー",
+      "en": "There is no toilet paper in the toilet.",
+      "zh": "廁所裡沒有衛生紙。"
+    },
+    "tags": [
+      "home"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n4-v-0699",
+    "zh": [
+      "一個人住"
+    ],
+    "ex": {
+      "ja": "兄は東京で一人暮らしをしています。",
+      "furigana": "{兄|あに}は{東京|とうきょう}で{一人暮|ひとりぐ}らしをしています。",
+      "target": "一人暮らし",
+      "en": "My older brother lives alone in Tokyo.",
+      "zh": "哥哥一個人住在東京。"
+    },
+    "tags": [
+      "home"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0700",
+    "zh": [
+      "吸塵器"
+    ],
+    "ex": {
+      "ja": "うるさいので、夜は掃除機をかけないでください。",
+      "furigana": "うるさいので、{夜|よる}は{掃除機|そうじき}をかけないでください。",
+      "target": "掃除機",
+      "en": "It's noisy, so please don't use the vacuum cleaner at night.",
+      "zh": "很吵，晚上請不要用吸塵器。"
+    },
+    "tags": [
+      "home"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0701",
+    "zh": [
+      "垃圾桶"
+    ],
+    "ex": {
+      "ja": "紙はこのごみ箱に捨ててください。",
+      "furigana": "{紙|かみ}はこのごみ{箱|ばこ}に{捨|す}ててください。",
+      "target": "ごみ箱",
+      "en": "Please throw paper away in this bin.",
+      "zh": "紙請丟進這個垃圾桶。"
+    },
+    "tags": [
+      "home"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0702",
+    "zh": [
+      "可燃垃圾"
+    ],
+    "ex": {
+      "ja": "燃えるごみは、月曜日の朝に出します。",
+      "furigana": "{燃|も}えるごみは、{月曜日|げつようび}の{朝|あさ}に{出|だ}します。",
+      "target": "燃えるごみ",
+      "en": "Burnable rubbish is put out on Monday mornings.",
+      "zh": "可燃垃圾星期一早上拿出去丟。"
+    },
+    "tags": [
+      "home",
+      "society"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0703",
+    "zh": [
+      "寶特瓶"
+    ],
+    "ex": {
+      "ja": "ペットボトルは、水で洗って捨てます。",
+      "furigana": "ペットボトルは、{水|みず}で{洗|あら}って{捨|す}てます。",
+      "target": "ペットボトル",
+      "en": "I rinse plastic bottles with water before throwing them out.",
+      "zh": "寶特瓶要先用水洗過再丟。"
+    },
+    "tags": [
+      "home"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0704",
+    "zh": [
+      "宅配",
+      "快遞"
+    ],
+    "ex": {
+      "ja": "母が宅配便で野菜を送ってくれました。",
+      "furigana": "{母|はは}が{宅配便|たくはいびん}で{野菜|やさい}を{送|おく}ってくれました。",
+      "target": "宅配便",
+      "en": "My mother sent me vegetables by parcel delivery.",
+      "zh": "媽媽用宅配寄了蔬菜給我。"
+    },
+    "tags": [
+      "communication",
+      "shopping"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0705",
+    "zh": [
+      "市公所",
+      "市政府"
+    ],
+    "ex": {
+      "ja": "引っ越したので、市役所へ住所を変えに行きました。",
+      "furigana": "{引|ひ}っ{越|こ}したので、{市役所|しやくしょ}へ{住所|じゅうしょ}を{変|か}えに{行|い}きました。",
+      "target": "市役所",
+      "en": "I moved, so I went to the city hall to change my address.",
+      "zh": "因為搬家，我去市公所變更地址。"
+    },
+    "tags": [
+      "places",
+      "society"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0706",
+    "zh": [
+      "腳踏車停車場"
+    ],
+    "ex": {
+      "ja": "自転車は駐輪場に止めてください。",
+      "furigana": "{自転車|じてんしゃ}は{駐輪場|ちゅうりんじょう}に{止|と}めてください。",
+      "target": "駐輪場",
+      "en": "Please park your bicycle in the bicycle parking area.",
+      "zh": "腳踏車請停在腳踏車停車場。"
+    },
+    "tags": [
+      "transport",
+      "places"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0707",
+    "zh": [
+      "站務員"
+    ],
+    "ex": {
+      "ja": "電車に傘を忘れて、駅員に話しました。",
+      "furigana": "{電車|でんしゃ}に{傘|かさ}を{忘|わす}れて、{駅員|えきいん}に{話|はな}しました。",
+      "target": "駅員",
+      "en": "I left my umbrella on the train and told a station attendant.",
+      "zh": "我把傘忘在電車上，跟站務員說了。"
+    },
+    "tags": [
+      "transport",
+      "people"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0708",
+    "zh": [
+      "博愛座"
+    ],
+    "ex": {
+      "ja": "足をけがしたので、電車で優先席に座りました。",
+      "furigana": "{足|あし}をけがしたので、{電車|でんしゃ}で{優先席|ゆうせんせき}に{座|すわ}りました。",
+      "target": "優先席",
+      "en": "I had hurt my leg, so I sat in a priority seat on the train.",
+      "zh": "我的腳受傷了，所以在電車上坐了博愛座。"
+    },
+    "tags": [
+      "transport"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0709",
+    "zh": [
+      "擠滿人的電車"
+    ],
+    "ex": {
+      "ja": "毎朝、満員電車で会社に通っています。",
+      "furigana": "{毎朝|まいあさ}、{満員電車|まんいんでんしゃ}で{会社|かいしゃ}に{通|かよ}っています。",
+      "target": "満員電車",
+      "en": "I commute to work on a packed train every morning.",
+      "zh": "我每天早上搭擠滿人的電車上班。"
+    },
+    "tags": [
+      "transport"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0710",
+    "zh": [
+      "快速列車"
+    ],
+    "ex": {
+      "ja": "快速は小さい駅に止まりません。",
+      "furigana": "{快速|かいそく}は{小|ちい}さい{駅|えき}に{止|と}まりません。",
+      "target": "快速",
+      "en": "The rapid train doesn't stop at small stations.",
+      "zh": "快速列車不停小站。"
+    },
+    "tags": [
+      "transport"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0711",
+    "zh": [
+      "各站停車的列車",
+      "普通車"
+    ],
+    "ex": {
+      "ja": "急がないので、各駅停車に乗ります。",
+      "furigana": "{急|いそ}がないので、{各駅停車|かくえきていしゃ}に{乗|の}ります。",
+      "target": "各駅停車",
+      "en": "I'm in no hurry, so I'll take the local train.",
+      "zh": "我不趕時間，所以搭每站都停的車。"
+    },
+    "tags": [
+      "transport"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0712",
+    "zh": [
+      "救護車"
+    ],
+    "ex": {
+      "ja": "人が倒れています。救急車を呼んでください。",
+      "furigana": "{人|ひと}が{倒|たお}れています。{救急車|きゅうきゅうしゃ}を{呼|よ}んでください。",
+      "target": "救急車",
+      "en": "Someone has collapsed. Please call an ambulance.",
+      "zh": "有人倒在地上，請叫救護車。"
+    },
+    "tags": [
+      "health",
+      "transport"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0713",
+    "zh": [
+      "感冒藥"
+    ],
+    "ex": {
+      "ja": "ご飯を食べてから、風邪薬を飲みます。",
+      "furigana": "ご{飯|はん}を{食|た}べてから、{風邪薬|かぜぐすり}を{飲|の}みます。",
+      "target": "風邪薬",
+      "en": "I take cold medicine after eating.",
+      "zh": "我吃完飯再吃感冒藥。"
+    },
+    "tags": [
+      "health"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0714",
+    "zh": [
+      "花粉症"
+    ],
+    "ex": {
+      "ja": "姉は花粉症で、春はいつもマスクをしています。",
+      "furigana": "{姉|あね}は{花粉症|かふんしょう}で、{春|はる}はいつもマスクをしています。",
+      "target": "花粉症",
+      "en": "My older sister has hay fever and always wears a mask in spring.",
+      "zh": "姊姊有花粉症，春天總是戴著口罩。"
+    },
+    "tags": [
+      "health"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0715",
+    "zh": [
+      "大雨"
+    ],
+    "ex": {
+      "ja": "大雨で、電車が止まりました。",
+      "furigana": "{大雨|おおあめ}で、{電車|でんしゃ}が{止|と}まりました。",
+      "target": "大雨",
+      "en": "The trains stopped because of heavy rain.",
+      "zh": "因為大雨，電車停駛了。"
+    },
+    "tags": [
+      "weather"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0716",
+    "zh": [
+      "中暑"
+    ],
+    "ex": {
+      "ja": "暑い日に外で運動して、熱中症になりました。",
+      "furigana": "{暑|あつ}い{日|ひ}に{外|そと}で{運動|うんどう}して、{熱中症|ねっちゅうしょう}になりました。",
+      "target": "熱中症",
+      "en": "I exercised outside on a hot day and got heatstroke.",
+      "zh": "我大熱天在戶外運動，結果中暑了。"
+    },
+    "tags": [
+      "health",
+      "weather"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0717",
+    "zh": [
+      "護理師"
+    ],
+    "ex": {
+      "ja": "姉は大きな病院の看護師です。",
+      "furigana": "{姉|あね}は{大|おお}きな{病院|びょういん}の{看護師|かんごし}です。",
+      "target": "看護師",
+      "en": "My older sister is a nurse at a big hospital.",
+      "zh": "姊姊是大醫院的護理師。"
+    },
+    "tags": [
+      "health",
+      "work"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0718",
+    "zh": [
+      "機車",
+      "摩托車"
+    ],
+    "ex": {
+      "ja": "毎日、バイクで会社に通っています。",
+      "furigana": "{毎日|まいにち}、バイクで{会社|かいしゃ}に{通|かよ}っています。",
+      "target": "バイク",
+      "en": "I ride my motorbike to work every day.",
+      "zh": "我每天騎機車上班。"
+    },
+    "tags": [
+      "transport"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0719",
+    "zh": [
+      "美髮院",
+      "髮廊"
+    ],
+    "ex": {
+      "ja": "髪を切りに美容院へ行きました。",
+      "furigana": "{髪|かみ}を{切|き}りに{美容院|びよういん}へ{行|い}きました。",
+      "target": "美容院",
+      "en": "I went to the hair salon to get my hair cut.",
+      "zh": "我去美髮院剪頭髮。"
+    },
+    "tags": [
+      "places",
+      "daily"
+    ],
+    "freq": 1
+  }
+]

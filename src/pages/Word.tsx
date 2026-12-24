@@ -1,7 +1,7 @@
 import { Link, useParams } from 'react-router'
 import { conjReference as ref } from '../data/conjugation.ts'
 import { levelOfId, loadVocabItem, useLoad } from '../data/index.ts'
-import { LEVELS, type VocabItem } from '../data/schema.ts'
+import { LEVELS, OLD_LESSON, type VocabItem } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { isVerbGroup, looksIchidan } from '../lib/conjugate.ts'
 import { groupReason } from '../lib/conjDrill.ts'
@@ -75,6 +75,7 @@ function WordBody({ item }: { item: VocabItem }) {
   const asVerb = suffix || item.verbGroup === undefined ? undefined : conjugableOf(item, 'verb')
   const asAdj = suffix || item.adjType === undefined ? undefined : conjugableOf(item, 'adj')
   const conjugates = asVerb || asAdj
+  const old = item.lesson === OLD_LESSON
   return (
     <article data-testid="word-page">
       <PageHeader
@@ -85,7 +86,7 @@ function WordBody({ item }: { item: VocabItem }) {
             <WordSquares text={wordFurigana(item.word, item.reading)} />
           </span>
         }
-        back={`/level/${item.level}/vocab/${item.lesson}`}
+        back={old ? `/level/${item.level}/old` : `/level/${item.level}/vocab/${item.lesson}`}
         right={<SpeakButton text={item.reading} className="-mr-2 sm:mx-1" />}
       />
       <div className="entry entry-own">
@@ -115,7 +116,7 @@ function WordBody({ item }: { item: VocabItem }) {
           </Link>
         </section>
       )}
-      <LessonEnd practice={`/practice/${item.level}/vocab/${item.lesson}`}>
+      <LessonEnd practice={old ? undefined : `/practice/${item.level}/vocab/${item.lesson}`}>
         {conjugates && (
           <Link to="/conjugation/drill" className={btn('secondary')}>
             {t('conj.drill')}

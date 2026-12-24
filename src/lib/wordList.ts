@@ -5,7 +5,7 @@
  * a list loads one small file per level, not the lessons.
  */
 import { toHiragana } from 'wanakana'
-import { LEVELS, type Level, type Localized, type Pos } from '../data/schema.ts'
+import { LEVELS, OLD_LESSON, type Level, type Localized, type Pos } from '../data/schema.ts'
 import { stripFurigana } from './furigana.ts'
 import { meaningText } from './meaning.ts'
 import { readingsOf, type SearchDoc } from './search.ts'
@@ -160,7 +160,8 @@ const ROW: Record<ListKind, (d: SearchDoc) => ListRow> = { vocab: vocabRow, kanj
 
 /** The rows of one list, from the index entries of any kind. */
 export function listRows(kind: ListKind, docs: readonly SearchDoc[]): ListRow[] {
-  return docs.filter((d) => d.type === kind).map(ROW[kind])
+  // (Words people no longer say are on a page of their own: pages/OldWords.tsx.)
+  return docs.filter((d) => d.type === kind && d.lesson !== OLD_LESSON).map(ROW[kind])
 }
 
 // ---- Filters ----

@@ -176,17 +176,30 @@ function LevelBody({ data }: { data: LevelOutline }) {
       ) : tab === 'reading' || tab === 'listening' ? (
         <SkillFormats data={data} skill={tab} />
       ) : tab === 'vocab' ? (
-        <ul className="rows">
-          {vocabLessons.map(({ n, items }) =>
-            row(
-              `/level/${level}/vocab/${n}`,
-              n,
-              vocabLabel.short(level, n),
-              <JaWords words={items.slice(0, 5).map((v) => v.word)} />,
-              items.map((v) => v.id),
-            ),
+        <>
+          <ul className="rows">
+            {vocabLessons.map(({ n, items }) =>
+              row(
+                `/level/${level}/vocab/${n}`,
+                n,
+                vocabLabel.short(level, n),
+                <JaWords words={items.slice(0, 5).map((v) => v.word)} />,
+                items.map((v) => v.id),
+              ),
+            )}
+          </ul>
+          {info.oldWords.length > 0 && (
+            <Part title={t('old.title')} about={t('old.about')} data-testid="old-words">
+              <ul className="rows">
+                <li>
+                  <ListRow to={`/level/${level}/old`} data-testid="old-words-link" sub={<JaWords words={data.old.slice(0, 5)} />}>
+                    <span className="font-semibold">{t('common.words', { n: info.oldWords.length })}</span>
+                  </ListRow>
+                </li>
+              </ul>
+            </Part>
           )}
-        </ul>
+        </>
       ) : (
         <ul className="rows">
           {data.grammarLessons.map((l) => {

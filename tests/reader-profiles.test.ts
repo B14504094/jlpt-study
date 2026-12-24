@@ -92,7 +92,8 @@ describe('the kanji tags', () => {
     expect(explained.map((x) => x.length)).toEqual([15, 12, 8, 4, 11])
     const all = explained.flat()
     for (const w of ['手紙', '新聞', '勉強', '約束', '迷惑', '皮肉', '愚痴', '差別', '茶碗']) expect(all, w).toContain(w)
-    const words = LEVELS.flatMap((l) => levelFiles(l).vocab)
+    // (With the words people no longer say: 汽車 still misleads whoever reads it.)
+    const words = [...LEVELS.flatMap((l) => levelFiles(l).vocab), ...['n5', 'n4'].flatMap((l) => read(`src/data/old/${l}.json`) as { word: string; reading: string; zh?: string }[])]
     // No explanation without its word.
     for (const w of all) expect(words.some((v) => v.word === w && v.zh === 'false'), w).toBe(true)
     for (const w of ['野菜', '机', '先生', '兄弟', '道具', '事情', '油断', '欧米', '几帳面']) {

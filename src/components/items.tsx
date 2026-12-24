@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { Link } from 'react-router'
-import type { GrammarPoint, Level, VocabItem } from '../data/schema.ts'
+import type { GrammarPoint, Level, OldWord, VocabItem } from '../data/schema.ts'
 import PARTICLES from '../data/particles.json'
 import { labelled, useLang, useT, type Key } from '../i18n/index.ts'
 import { hasKanji, stripFurigana, wordFurigana } from '../lib/furigana.ts'
@@ -95,13 +95,14 @@ export function WordReading({ item }: { item: VocabItem }) {
  * What else there is to know about a word, in one quiet line: a warning for a reader of Chinese when it is written like a
  * Chinese word that means something else, its word class, how it is used, and other ways to write it.
  */
-export function WordNotes({ item }: { item: VocabItem }) {
+export function WordNotes({ item }: { item: VocabItem | OldWord }) {
   const t = useT()
   const lang = useLang()
   const falseFriend = useSettings((s) => s.reader) === 'chinese' && item.zh === 'false'
   const notes = [...item.pos.map((p) => t(`pos.${p}` as Key)), ...item.tags.map((tag) => t(`tag.${tag}` as Key))]
   return (
     <div className="word-notes">
+      {'now' in item && <OldNote item={item} />}
       {falseFriend && (
         <p data-testid="false-friend" className="font-semibold text-act">
           {t('kanji.tag.meaningDiffers')}
@@ -117,6 +118,26 @@ export function WordNotes({ item }: { item: VocabItem }) {
           </>
         )}
       </p>
+    </div>
+  )
+}
+
+/** On a word people no longer say: what they say now, and why it is on the list of older words. */
+function OldNote({ item }: { item: OldWord }) {
+  const t = useT()
+  const lang = useLang()
+  return (
+    <div className="old-note" data-testid="old-note">
+      <p className="font-semibold">
+        {item.now.length > 0 ? labelled(lang, t('old.now')) : t('old.title')}
+        {item.now.map((w, i) => (
+          <span key={w}>
+            {i > 0 && '、'}
+            <Ja text={w} />
+          </span>
+        ))}
+      </p>
+      <Loc text={item.note} block />
     </div>
   )
 }

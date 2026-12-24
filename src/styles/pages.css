@@ -448,6 +448,11 @@
     color: var(--color-soft);
     font-size: 0.875rem;
   }
+  .old-note {
+    margin-block: 0.25rem 0.5rem;
+    color: var(--color-ink);
+    font-size: 1rem;
+  }
   .entry-body {
     margin-top: 0.75rem;
   }

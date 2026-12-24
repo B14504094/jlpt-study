@@ -1,12 +1,12 @@
 import { useEffect, type CSSProperties, type ReactNode } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router'
-import { parseTopicParam } from '../data/index.ts'
+import { oldWordIds, parseTopicParam } from '../data/index.ts'
 import { useLang, useT, type Key } from '../i18n/index.ts'
 import { downloadExport } from '../lib/backup.ts'
 import { saveOpenedLevel } from '../lib/offline.ts'
 import { applyUpdate, useUpdateAvailable } from '../lib/pwa.ts'
 import { stopSpeaking } from '../lib/speech.ts'
-import { dayKey, dayNumber, dueIds } from '../lib/srs.ts'
+import { asked, dayKey, dayNumber, dueIds } from '../lib/srs.ts'
 import { pickProgress, useProgress } from '../store/progress.ts'
 import { useStorageStatus } from '../store/safeStorage.ts'
 import { pickSettings, useSettings } from '../store/settings.ts'
@@ -93,11 +93,11 @@ export function Layout() {
     if (level) saveOpenedLevel(level)
   }, [location.pathname, location.search])
 
-  const due = dueIds(cards, dayNumber()).length
+  const due = dueIds(cards, dayNumber(), oldWordIds).length
   const items: NavItem[] = [
     { to: '/', key: 'nav.home', icon: <HomeIcon />, end: true },
     { to: '/review', key: 'nav.review', icon: <ReviewIcon />, badge: due },
-    { to: '/mistakes', key: 'nav.mistakes', icon: <MistakeIcon />, badge: Object.keys(mistakes).length },
+    { to: '/mistakes', key: 'nav.mistakes', icon: <MistakeIcon />, badge: asked(Object.keys(mistakes), oldWordIds).length },
     { to: '/learn', key: 'nav.learn', icon: <BookIcon /> },
     { to: '/search', key: 'nav.search', icon: <SearchIcon /> },
     { to: '/settings', key: 'nav.settings', icon: <SettingsIcon /> },
