@@ -285,7 +285,7 @@ The conjugation drill, Mistakes and Review loaded every level and topic (14.9 MB
 - The quiz builder (and the quiz and conjugation-lesson pages) loads whole only the levels of the sources. For a conjugation form the easier levels come as verbs and adjectives only (`easierVocab`), and the easier levels' kanji words only when kanji are asked about. One N1 lesson: +3.93 MB (was +6.53 MB). The N3 て-form: +2.64 MB (was +4.41 MB). The builder's own 1.8 MB (the app shell and the five level outlines, for the finished/skipped counts) is unchanged.
 - Tests: page-weight caps in e2e/batch4-load-storage.spec.ts (four mutations caught), unit tests in tests/data-scope.test.ts and tests/custom-quiz.test.ts (three mutations caught). The full run caught one bug on the way: the builder's content key ignored which levels were loaded whole, so a shared quiz could differ from the sharer's. The 15 s waits for the drill and Mistakes are back to the default.
 
-Live tests are now two suites. `npm run e2e` is the full suite, run locally before pushing. `npm run e2e:live` (playwright.live.config.ts) runs the 23 tests tagged `@live`: every main page and flow, against the deployed site. The deploy workflow runs it after each deploy, once the site serves the new commit. Run whole against GitHub Pages, the full suite hit its rate limit.
+Live tests are now two suites. `npm run e2e` is the full suite, run locally before pushing. `npm run e2e:live` (playwright.live.config.ts) runs the 23 tests tagged `@live`: every main page and flow, against the deployed site. The deploy workflow runs it after each deploy, once the site serves the new commit. Run whole against GitHub Pages, the full suite hit its rate limit. (Since 2026-12-24 the live tests share one browser and its cache, see "Lessons in packs".)
 
 Live results, 10 December 2026: after the deploy, the CI smoke job passed 24 of 24 in 1.0 min, starting from a clean address. From this machine, already rate-limited by the day's full live runs, the same run hit the limit, mostly in the two tests that open Search. Search loads every lesson: 738 requests without a service worker. Only one smoke test opens it now (23 tests).
 
@@ -322,7 +322,7 @@ The batches and verdicts of the first audit are not on main. They are on the bra
 
 **Options apart.** A lesson's judged options are in a separate file (`assets/<level>/vocab-options-3-….js`). `loadOptions` (src/data/options.ts) loads the files of the items a page is going to ask about, which `src/lib/optionScope.ts` works out. `tests/option-scope.test.ts` runs every builder with only those options and with all of them: the questions must be the same. The page-size limits in e2e/batch4-load-storage.spec.ts are back to what they were before the options came. Pages that are opened now and then (quiz builder, mock exam, kana, conjugation, guide, placement, Settings, About) load their code when opened (`page` in src/App.tsx), which took 90 KB off every other page.
 
-**Offline.** The service worker saves the app, the topic pages, N5 and every level's outline on the first visit: 190 files, 1.9 MB gzipped (it was 996 files, 9.9 MB). Opening a page of another level saves that level in the background, unless the browser asks to save data. Settings has "Download all levels for offline use" with the size. The files go into the cache `jlpt-levels` (src/lib/offline.ts, scripts/vite-offline.ts); after an update the changed files of the saved levels are fetched and the old ones removed. Without a connection, Search searches the saved levels and says which are missing. `node scripts/first-visit.mjs` measures the first visit on the live site.
+**Offline.** The service worker saves the app, the topic pages, N5 and every level's outline on the first visit: 190 files, 1.9 MB gzipped (it was 996 files, 9.9 MB). Opening a page of another level saves that level in the background, unless the browser asks to save data. Settings has "Download all levels for offline use" with the size. The files go into the cache `jlpt-levels` (src/lib/offline.ts, scripts/vite-offline.ts); after an update the new files of the saved levels are fetched slowly and the old ones removed at the end (see "Lessons in packs"). Without a connection, Search searches the saved levels and says which are missing. `node scripts/first-visit.mjs` measures the first visit on the live site.
 
 **Columns.** The left sidebar and the right rail have a button at the top that collapses them to a strip; `[` does it for the sidebar. Kept per browser in `jlpt.layout.v1` (src/store/layout.ts), not in the exported file. Below 1024 px nothing changed. Home has no right rail: its stats row already shows the streak and the reviews due.
 
@@ -527,10 +527,8 @@ the next begins, and gets its part in `CONTENT-REVIEW.md`. Work is on branch `co
   one. Two judges read all 70; what either of them doubted was dropped (12 options) or written again (9 questions, passed the second
   time). Both caught every planted question (9 of 9, 5 of 5, 3 of 3). Six planted 用法 questions are new, and a batch now only gets planted
   questions of the kinds it holds. The tag before it is `before-usage-shape` = 080dd29. Question ids are the same.
-- **Known, not new**: opening a custom quiz loads every file of its level (about 290 for N1). `practice-design.spec.ts` opens five levels in a
-  row; repeated from one address, GitHub Pages answers 429 (too many requests) and the quiz shows 「無法載入內容…再試一次」. Seen in a repeat
-  run from here; the live suite most likely met the same. A quiz that loads only the lessons it asks about would end it. Do not repeat that test
-  many times against the live site.
+- **A custom quiz no longer loads every file of its level** (about 290 for N1, so GitHub Pages answered 429 after a few of them): see
+  "Lessons in packs". Still true: never repeat a test many times against the live site.
 - **N5 is live** (commit 281feee, deployed 2026-12-24; live smoke suite 52 of 52). The tag before it is `before-n5-content` = 5f1118e.
 - **N4 is live** together with the N5 fixes, the new practice mix and the ★ questions cut again (commit 566ed91, deployed 2026-12-24;
   live smoke suite 54 of 54). The tag before it is `before-n4-content` = 5c3309a.
@@ -656,3 +654,81 @@ N1     grammar   other         204           0%        0%        0%       91%   
 again once, 21 of those passed: **464 questions** (12 dropped).
 - Dropped for good: two sentences with 開いてある／開いておく (ひらく also takes を, so they are right Japanese), 休みなようです, 来ないで as a reason,
   電気を／ついたまま (two places can be changed), the plain intention form of 買う, four 同字不同音 whose other options were not real readings, 趣味 and 弟を…言いました.
+
+## Lessons in packs: few files a page (2026-12-24)
+
+Every lesson was a file of its own, and so were its options and strokes. A page that asks questions loaded a whole level of them, and
+GitHub Pages answers 429 ("too many requests") after several hundred files from one address.
+
+**Packs.** `scripts/vite-lesson-data.ts` puts several lessons of one kind in one file: `assets/n1/vocab-1-11-<hash>.json`. The kinds are
+vocab, grammar, kanji, strokes and the options of the first three. The number of lessons a file (`LESSONS_PER_FILE`) was measured, not
+taken as 10 everywhere: about 10 for words, 3 or 4 for grammar (its lessons are long), 8 to 18 for kanji, about 20 for options. Bigger
+files made a lesson page 0.1 to 0.4 s slower on slow 4G. Source files, ids and saved progress are the same.
+- Pages read them with `loadLesson` (`src/data/packs.ts`). In the build they are fetched as JSON; in dev and in the unit tests they are
+  virtual modules.
+- `index.html` has a small script from the same plugin that asks for the lesson's file at once, before the app has started. It is why
+  lesson pages stayed as fast as before.
+- Only the lessons a quiz can ask about, or take a wrong option from, are loaded: `src/data/practiceContent.ts`, `quizContent.ts`,
+  `src/lib/optionScope.ts`, `placementLessons` in `src/lib/checkpoint.ts`. `tests/option-scope.test.ts` compares the questions with those
+  made from the full data.
+- What a kanji's or a word's page needs from other lessons (words under a kanji, options shared between lessons) is written into its own
+  file at build time (`words`, `others`).
+
+**Files and size on a first visit** (local build, no service worker, after pressing the start button):
+
+| Page | Before: files / kB | After: files / kB |
+| --- | --- | --- |
+| Home, a level | 6 / 411 | 6 / 394 |
+| N1 lesson: words, grammar, kanji | 8 / 375, 9 / 439, 7 / 362 | 8 / 401, 9 / 453, 7 / 423 |
+| A word, a kanji, a grammar point | 8 / 426, 18 / 524, 12 / 515 | 8 / 453, 8 / 595, 12 / 530 |
+| Practice N1 vocab 5 (also the speed round) | 287 / 1,987 | 7 / 499 |
+| Practice N1 kanji 100 | 528 / 3,152 | 9 / 550 |
+| Custom quiz on one N1 word lesson | 289 / 1,997 | 9 / 509 |
+| Custom quiz on all of N1 | 1,159 / 5,976 | 50 / 3,378 |
+| Review step of the N1 path | 671 / 3,914 | 18 / 1,171 |
+| Mistakes, 6 items of 4 levels | 763 / 4,773 | 28 / 1,517 |
+| Checkpoint N1 | 441 / 2,805 | 33 / 1,995 |
+| Mock exam N1 | 444 / 2,822 | 38 / 2,171 |
+| Placement test | 902 / 6,076 | 37 / 2,217 |
+
+A quiz over everything in all five levels still asks for more than 60. All of N1 for offline use: 51 files (was 688); N2 37 (339),
+N3 41 (376), N4 23 (168). The first visit saves 99 files in the background (was 216), the same 2.1 MB.
+
+**Time until a lesson can be read** (median, slow phone, before and after in turn):
+
+| Page | Slow 4G, s | 3G, s |
+| --- | --- | --- |
+| N1 vocab 5 | 3.54 → 3.38 | 6.37 → 6.23 |
+| N1 grammar 5 | 4.03 → 4.03 | |
+| N1 kanji 50 | 3.26 → 3.33 | 6.14 → 6.19 |
+| N5 vocab 9 | 3.40 → 3.22 | |
+| N3 vocab 50 | 3.23 → 3.25 | |
+| A word, a kanji, a grammar point | 3.96 → 4.05, 4.76 → 4.84, 3.71 → 3.77 | |
+
+**When a file does not come** (`src/lib/loadFile.ts`): it is asked for again after 1, 3 and 8 s (a little more, at random), never before
+Retry-After. While it waits the page says 『連線不穩，正在重新載入…』. After the fourth failure comes 「無法載入內容」, and its button asks for the
+file again. When the server asks for more than 30 s the message comes at once. A 429 makes every other file wait too. The app's own script and
+style have the same in `index.html`, because the app cannot retry itself.
+
+**Offline copies** (`src/lib/offline.ts`): after a 429 saving waits as long as the server says, goes on one file at a time, and if it has to stop
+it goes on by itself 5 minutes later (then 10, 20 … 60) or when the connection is back.
+
+**After an update** the files a learner saved have old names. They stay and are read (`savedBefore` in `src/data/packs.ts` knows the old
+per-lesson scripts too) until the new ones are saved, one every 2 s, about a minute and a half for N1. Only then are the old ones removed. A page with such a copy waits at most 3 s for the new file
+(0.3 s without a connection), because a dead connection can take long to say so. Tried with the real
+version before this one (68fa614) and this one: N1 saved, a quiz at question 4 of 20, update, no connection: the quiz went on with the same question and every
+kind of N1 page worked, in Chromium, Firefox and WebKit. A page can lack only what was never saved, e.g. N3 words under an N1 kanji when N3 is not saved.
+
+**The same questions?** 868 selections (quizzes, practice, speed rounds, mistakes) made with the live code and with this one: 45,862 quiz and
+mistakes questions with no difference; in practice 8 result cards that used to be blank (items of an easier level) now show the item.
+
+**Tests.** `e2e/packs.spec.ts` (also run in Firefox and WebKit): a limit of files for each page, 429 twice and then the file, 429 four times and the button, the app's own script, saving N1
+(at most 80 files), a 429 while saving, and N1 offline after an update from the old version with a quiz in progress (`e2e/site.ts` is a server the
+test can switch from the old version to the new one). `tests/load-file.test.ts`, `tests/packs.test.ts`, `tests/offline.test.ts`.
+
+**The live suite** (`e2e/test.ts`, all specs import `test` from it) runs one test after the other in one browser profile, so its cache is used; what the
+site saves in the browser is cleared before each test. Counted on a local server: 222 requests instead of 6,018. The tag before all this is
+`before-packs` = 68fa614.
+
+A bug found on the way: a practice of N3 lesson 29 also counted N5 words of *their* lesson 29 as its own, because the lesson number was compared
+without the level (`withItems` in `src/data/index.ts`).
