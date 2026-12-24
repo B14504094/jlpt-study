@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs'
 import type { ExtraFile } from '../src/data/schema.ts'
+import { unfold } from './builder.ts'
 import { expect, test, type Page } from './test.ts'
 
 // A short talk in the practice of a lesson (content/extra): the reading screen, two questions at most, one talk a round.
@@ -47,10 +48,19 @@ test('a lesson has a short talk: read it, answer, skip and report', async ({ pag
 })
 
 test('no talk with the switch for daily life off, or with JLPT questions only', async ({ browser }) => {
-  for (const settings of [{ offTypes: ['life'] }, { typeScope: 'jlpt', kinds: 2 }]) {
+  const choices = [
+    async (page: Page) => {
+      await unfold(page, 'type-switches')
+      await page.getByRole('switch', { name: '生活日語', exact: true }).click()
+    },
+    (page: Page) => page.getByRole('radio', { name: '只有 JLPT 題型' }).click(),
+  ]
+  for (const choose of choices) {
     const context = await browser.newContext()
     const page = await context.newPage()
-    await start(page, { lang: 'zh-Hant', reader: 'chinese', ...settings })
+    await start(page, { lang: 'zh-Hant', reader: 'chinese' })
+    await page.goto('./#/settings')
+    await choose(page)
     await page.goto(`./#/practice/N5/${talks[0].lesson.replace(':', '/')}`)
     expect(await round(page, async () => {
       await page.getByTestId('skip').click()
