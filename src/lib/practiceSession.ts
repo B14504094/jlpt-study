@@ -6,9 +6,11 @@
 import type { Reader } from './readerPath.ts'
 import { falseFriend, patternFits, vocabKindFits } from './readerRules.ts'
 import type { FoldedKanji } from './foldedKanji.ts'
-import { drillAllowed, drillQuestion, pickDrills } from './drills.ts'
+import { NO_MEMORY, freshness, pairKey, type Memory } from './asked.ts'
+import { Round, allAsked, candidate, type Candidate } from './freshPick.ts'
+import { drillAllowed, drillQuestion } from './drills.ts'
 import { kanjiQuestionForId, kanjiTypedReadingQuestion, TYPED_KANJI_MAX, wordAsked } from './kanjiDrill.ts'
-import type { Drill, GrammarPoint, Kanji, Level, ListeningItem, StrokeFile, VocabItem } from '../data/schema.ts'
+import type { Drill, GrammarPoint, Kanji, ListeningItem, StrokeFile, VocabItem } from '../data/schema.ts'
 import { affixQuestion, contextQuestion, kanjiReadingQuestion, kanjiWritingQuestion, readerWritingQuestion } from './checkpoint.ts'
 import { conjQuestionForId, drillable, qid } from './conjDrill.ts'
 import {
@@ -25,6 +27,7 @@ import {
   spotQuestion,
   synonymQuestion,
   taughtWords,
+  rewriteOf,
   rewriteQuestion,
   typedClozeQuestion,
   vocabClozeQuestion,
@@ -32,7 +35,7 @@ import {
   type StepCtx,
 } from './practiceGen.ts'
 import { mixOf, READING_KINDS, SENTENCE_KINDS, signature } from './practiceMix.ts'
-import { mixTypes, pickType, typeAllowed, type PracticeType, type TypePrefs } from './practiceTypes.ts'
+import { mixTypes, pickType, practiceType, typeAllowed, type PracticeType, type TypePrefs } from './practiceTypes.ts'
 import {
   canTypeReading,
   flashQuestion,
@@ -46,7 +49,7 @@ import {
   vocabTypeQuestion,
   type ItemLookup,
 } from './questions.ts'
-import { shuffle, type Rng } from './rng.ts'
+import { mulberry32, shuffle, type Rng } from './rng.ts'
 import type { NumberKind, Question } from './types.ts'
 import type { Conjugable } from './wordClass.ts'
 import { kanjiWriteQuestion, partsQuestion, pickGame, vocabMemoryQuestion, type KanjiParts } from './kanjiPractice.ts'
@@ -168,22 +171,26 @@ type Maker = (kind: PracticeType) => Question | undefined
  * Fills `size` slots: for each, picks a kind among those left for the item (weighted, see pickType) and
  * tries to make it; a kind that cannot be made for the item is dropped for that slot.
  */
-function fillSlots(slots: number, itemAt: (i: number) => { kinds: readonly PracticeType[]; make: Maker } | undefined, prefs: TypePrefs | undefined, used: Map<PracticeType, number>, rng: Rng): Question[] {
+function fillSlots(slots: number, itemAt: (i: number) => { kinds: readonly PracticeType[]; make: Maker } | undefined, prefs: TypePrefs | undefined, used: Map<PracticeType, number>, rng: Rng, memory: Memory = NO_MEMORY): Question[] {
   const out: Question[] = []
   for (let i = 0; out.length < slots && i < slots * 4; i++) {
     const it = itemAt(i)
     if (!it) break
     let kinds = [...it.kinds]
+    let best: { q: Question; kind: PracticeType; round: number } | undefined
     for (;;) {
       const kind = pickType(kinds, used, prefs, rng)
       if (!kind) break
       const q = it.make(kind)
-      if (q) {
-        out.push(q)
-        used.set(kind, (used.get(kind) ?? 0) + 1)
-        break
-      }
+      // Asked before: another kind, or else the one asked longest ago.
+      const round = q && (memory.of(signature(q))?.round ?? 0)
+      if (q && round !== undefined && (!best || round < best.round)) best = { q, kind, round }
+      if (best?.round === 0) break
       kinds = kinds.filter((k) => k !== kind)
+    }
+    if (best) {
+      out.push(best.q)
+      used.set(best.kind, (used.get(best.kind) ?? 0) + 1)
     }
   }
   return out
@@ -206,6 +213,8 @@ export interface PracticeOptions {
   folded?: readonly FoldedKanji[]
   /** The written questions of the lesson (lib/drills.ts): some of them in every session. */
   drills?: readonly Drill[]
+  /** What the learner was asked before (lib/asked.ts): new questions come first. */
+  memory?: Memory
 }
 
 /** Questions in one session. */
@@ -226,137 +235,156 @@ const BARE_MAX = 2
 /** How much more often a word is asked in a sentence than in another way. */
 const SENTENCE_WEIGHT = 2.5
 
-/**
- * Typed readings of the lesson's kanji, the ones not known yet first. A kanji of the lesson's own level is learned
- * by its answer. One of another level counts for its word instead: a card of it would make every review load that
- * whole level.
- */
-export function foldedQuestions(folded: readonly FoldedKanji[], level: Level, known: ReadonlySet<string>, rng: Rng): Question[] {
-  const own = (k: FoldedKanji) => k.id.startsWith(`${level.toLowerCase()}-`)
-  const rank = (k: FoldedKanji) => (known.has(own(k) ? k.id : k.word) ? 2 : own(k) ? 0 : 1)
-  return shuffle(folded, rng)
-    .sort((a, b) => rank(a) - rank(b))
-    .slice(0, FOLDED_MAX)
-    .flatMap((k) => {
+// ---------- everything a lesson can ask ----------
+
+/** Every question on the words of a lesson, of the kinds that are on: its words, its kanji for a reader of Chinese, its written ones. */
+export function vocabCandidates(lesson: readonly VocabItem[], opts: PracticeOptions, rng: Rng): Candidate[] {
+  const out: Candidate[] = []
+  for (const v of lesson)
+    for (const kind of VOCAB_KINDS) {
+      if (!typeAllowed(kind, opts.prefs)) continue
+      // A word may be in several pairs that differ in one sound.
+      const pairs = kind === 'minimalPair' ? (v.checked?.mp ?? []).map((o) => ({ ...v, checked: { ...v.checked!, mp: [o] } })) : [v]
+      for (const item of pairs) {
+        const q = vocabQuestionOf(kind, item, rng, opts.reader)
+        if (q) out.push(candidate(q, v.id, { sentence: SENTENCE_KINDS.includes(kind) || kind === 'kanjiReading' ? (kind === 'typedCloze' ? `cz:${v.id}` : q.key?.startsWith('ax:') ? q.key : `ex:${v.id}`) : undefined, reads: READING_KINDS.includes(kind) ? v.word : undefined }))
+      }
+    }
+  if (typeAllowed('kanjiReading', opts.prefs) && lesson.length)
+    for (const k of opts.folded ?? []) {
       const q = kanjiTypedReadingQuestion(k)
-      return q ? [own(k) ? q : { ...q, itemIds: [k.word] }] : []
+      // A kanji of the lesson's own level is learned by its answer. One of another level counts for its word instead: a
+      // card of it would make every review load that whole level.
+      if (q) out.push(candidate(k.id.startsWith(`${lesson[0].level.toLowerCase()}-`) ? q : { ...q, itemIds: [k.word] }, k.id))
+    }
+  return [...out, ...drillCandidates(opts, rng)]
+}
+
+const drillCandidates = (opts: PracticeOptions, rng: Rng): Candidate[] => (opts.drills ?? []).filter((d) => drillAllowed(d, opts.prefs)).map((d) => candidate(drillQuestion(d, rng), d.items[0]))
+
+/** Every question on the points of a grammar lesson, of the kinds that are on: each of its sentences in each way, and its written ones. */
+export function grammarCandidates(lesson: readonly GrammarPoint[], opts: PracticeOptions, rng: Rng): Candidate[] {
+  const env = opts.ctx && genEnv(opts.ctx)
+  const out: Candidate[] = []
+  for (const p of lesson) {
+    const add = (q: Question | undefined, sentence?: string) => {
+      if (q && typeAllowed(practiceType(q), opts.prefs)) out.push(candidate(q, p.id, { sentence }))
+    }
+    p.fill.forEach((f, k) => {
+      const at = `${p.id} fill ${k + 1}`
+      add(grammarFillQuestion(p, f, rng), at)
+      add(spotQuestion(p, f, rng), at)
+      add(typedClozeQuestion(p, f), at)
     })
+    p.order.forEach((o, k) => {
+      const at = `${p.id} order ${k + 1}`
+      add(grammarOrderQuestion(p, o, rng), at)
+      add(buildQuestion(p, o, rng), at)
+    })
+    if (patternFits(p, opts.reader)) add(grammarPatternQuestion(p, rng))
+    for (const s of pointSentences(p)) {
+      add(dictationSentenceQuestion(s), s.key)
+      if (env) add(rewriteOf(p, s, env.ctx, env.verbs), s.key)
+    }
+  }
+  return [...out, ...drillCandidates(opts, rng)]
+}
+
+// ---------- a round ----------
+
+/** The game at the end, with words that were not in the last ones. */
+function lastGame(lesson: readonly VocabItem[], opts: PracticeOptions, memory: Memory, rng: Rng): Question | undefined {
+  const kind = lesson.length >= 4 ? pickGame(opts.prefs, rng) : undefined
+  if (!kind) return undefined
+  const draw = () => {
+    const q = kind === 'memory' ? vocabMemoryQuestion(lesson, rng, opts.reader) : matchQuestion(lesson, rng, undefined, opts.reader)
+    return q && q.pairs.length >= MIN_PAIRS ? q : undefined
+  }
+  const used = (q: Question) => q.itemIds.reduce((n, id) => n + freshness(pairKey(id), memory), 0) / q.itemIds.length + (freshness(signature(q), memory) ? 1e9 : 0)
+  let best = draw()
+  for (let i = 0; best && used(best) > 0 && i < 12; i++) {
+    const q = draw()
+    if (q && used(q) < used(best)) best = q
+  }
+  return best
 }
 
 /**
  * A vocabulary lesson's practice, 10 to 15 questions: a third written ones where the lesson has them, at most a third on
- * readings (one of them a single kanji), and words in sentences for the rest. It ends with a game.
+ * readings (one of them a single kanji), and words in sentences for the rest. It ends with a game. New questions come
+ * first (lib/freshPick.ts).
  */
 export function buildVocabPractice(lesson: readonly VocabItem[], opts: PracticeOptions, rng: Rng): Question[] {
   if (lesson.length === 0) return []
-  const known = opts.known ?? new Set<string>()
-  const kanji = opts.folded?.length && typeAllowed('kanjiReading', opts.prefs) ? foldedQuestions(opts.folded, lesson[0].level, known, rng) : []
-  const drills = pickDrills(opts.drills ?? [], DRILLS_MAX, opts.prefs, rng, known, { sameKanji: 2 })
+  const memory = opts.memory ?? NO_MEMORY
+  const round = new Round(
+    vocabCandidates(lesson, opts, rng),
+    memory,
+    // Of the kinds a word allows, a sentence comes up more often than the rest.
+    { prefs: opts.prefs, known: opts.known, weight: (t) => (SENTENCE_KINDS.includes(t) ? SENTENCE_WEIGHT : 1) },
+    rng,
+  )
+  const written = (c: Candidate) => c.group === 'written' && round.count((x) => x.group === 'written') < DRILLS_MAX && (c.type !== 'sameKanji' || round.count((x) => x.type === 'sameKanji') < 2)
+  const kanji = (c: Candidate) => c.group === 'typedKanji' && round.count((x) => x.group === 'typedKanji') < FOLDED_MAX
+  round.take(FOLDED_MAX, kanji)
+  round.take(DRILLS_MAX, written)
   // 10 to 15 questions with the kanji's and the written ones.
-  const size = Math.min(SESSION_MAX - kanji.length - drills.length, Math.max(10, opts.size ?? 13))
-  const order = [...shuffle(lesson.filter((v) => !known.has(v.id)), rng), ...shuffle(lesson.filter((v) => known.has(v.id)), rng)]
-  // The session ends with a game: the matching game or memory pairs.
-  const game = lesson.length >= 4 ? pickGame(opts.prefs, rng) : undefined
-  const made = game === 'memory' ? vocabMemoryQuestion(lesson, rng, opts.reader) : game === 'match' ? matchQuestion(lesson, rng, undefined, opts.reader) : undefined
-  const end = made && (made.kind !== 'match' || made.pairs.length >= MIN_PAIRS) ? made : undefined
-  const wantMatch = !!end
-  const slots = wantMatch ? size - 1 : size
-  const used = new Map<PracticeType, number>()
-  // A false friend's meaning is always asked.
-  const traps = typeAllowed('meaning', opts.prefs) ? order.filter((v) => falseFriend(v, opts.reader)).slice(0, slots) : []
-  const first = traps.flatMap((v) => vocabQuestionOf('meaning', v, rng, opts.reader) ?? [])
-  if (first.length) used.set('meaning', first.length)
-  const rest = order.filter((v) => !traps.includes(v))
-  const queue = [...rest, ...traps]
-  const read = new Set<string>()
-  const seen = new Set<string>(first.map(signature))
-  let readings = readingMax(size + kanji.length + drills.length) - [...kanji, ...drills, ...(end ? [end] : [])].filter((q) => mixOf(q).reading).length
-  let bare = Math.max(0, BARE_MAX - first.length)
-  const isReading = (k: PracticeType) => READING_KINDS.includes(k)
-  const isSentence = (k: PracticeType) => SENTENCE_KINDS.includes(k)
-  // Of the kinds a word allows, a sentence comes up more often than the rest.
-  const prefs: TypePrefs = { ...opts.prefs, weights: { ...opts.prefs?.weights, ...Object.fromEntries(SENTENCE_KINDS.map((k) => [k, SENTENCE_WEIGHT * (opts.prefs?.weights?.[k] ?? 1)])) } }
-  const fill = (slots: number, allowed: (k: PracticeType) => boolean) =>
-    fillSlots(
-      slots,
-      (i) => {
-        const item = queue[i % queue.length]
-        return {
-          kinds: VOCAB_KINDS.filter((k) => allowed(k) && (!isReading(k) || (readings > 0 && !read.has(item.word)))),
-          make: (k) => {
-            const q = vocabQuestionOf(k as VocabKind, item, rng, opts.reader)
-            // The same question twice is a repeat, not practice.
-            if (!q || seen.has(signature(q))) return undefined
-            seen.add(signature(q))
-            if (isReading(k)) {
-              read.add(item.word)
-              readings--
-            } else if (!isSentence(k)) bare--
-            return q
-          },
-        }
-      },
-      prefs,
-      used,
-      rng,
-    )
-  const qs = [...first]
+  const size = Math.min(SESSION_MAX, Math.max(10, opts.size ?? 13) + round.out.length)
+  const end = lastGame(lesson, opts, memory, rng)
+  const slots = end ? size - 1 : size
+  const readings = readingMax(size) - (end && mixOf(end).reading ? 1 : 0)
+  const readOk = (c: Candidate) => !c.reading || round.count((x) => x.reading) < readings
+  const left = () => slots - round.out.length
+  // A false friend's meaning is always asked, until it is known.
+  const traps = new Set(lesson.filter((v) => falseFriend(v, opts.reader)).map((v) => v.id))
+  round.take(left(), (c) => traps.has(c.item) && c.type === 'meaning')
   // Words in sentences, some readings and a few other kinds; then whatever is left to ask.
-  qs.push(...fill(slots - qs.length, (k) => isReading(k) || isSentence(k) || bare > 0))
-  qs.push(...fill(slots - qs.length, () => true))
+  const plain = (c: Candidate) => c.group !== 'written' && c.group !== 'typedKanji' && readOk(c)
+  round.take(left(), (c) => plain(c) && (c.group !== 'other' || round.count((x) => x.group === 'other') < BARE_MAX))
+  round.take(left(), plain)
+  // All asked: again, those from longest ago first.
+  round.again(left(), (c) => plain(c) || (readOk(c) && (written(c) || kanji(c))))
+  const qs = round.out.map((c) => c.q)
   // Never short: a meaning question for each slot no kind could fill (unless meaning questions are off: only the
   // exam's types were chosen, and the session is shorter).
+  const seen = new Set(round.out.map((c) => c.sig))
   if (typeAllowed('meaning', opts.prefs))
-    for (let i = 0; qs.length < slots && i < queue.length; i++) {
-      const item = queue[i % queue.length]
+    for (const item of shuffle(lesson, rng)) {
+      if (qs.length >= slots) break
       // (A reader of Chinese hears a word whose meaning they can see.)
       const q = (vocabKindFits('meaning', item, opts.reader) ? vocabMeaningQuestion(item, 'ja2m', rng, opts.reader) : vocabListenQuestion(item, rng)) ?? flashQuestion(item.id)
       if (!seen.has(signature(q))) qs.push(q)
       seen.add(signature(q))
     }
-  return [...mixTypes([...qs, ...kanji, ...drills], rng), ...(end ? [end] : [])]
+  return [...mixTypes(shuffle(qs, rng), rng), ...(end ? [end] : [])]
 }
 
-/** A grammar lesson's practice: a blank for every point first, then every kind of sentence question, mixed. */
+/** A grammar lesson's practice: a blank for every new point first, then every kind of sentence question, mixed. New questions come first. */
 export function buildGrammarPractice(lesson: readonly GrammarPoint[], opts: PracticeOptions, rng: Rng): Question[] {
   if (lesson.length === 0) return []
-  const drills = pickDrills(opts.drills ?? [], DRILLS_MAX, opts.prefs, rng, opts.known)
-  const size = Math.min(SESSION_MAX, Math.max(10, opts.size ?? 12) + Math.floor(drills.length / 2)) - drills.length
-  const env = opts.ctx && genEnv(opts.ctx)
-  const used = new Map<PracticeType, number>()
-  const qs: Question[] = []
-  for (const p of lesson.slice(0, size)) {
-    const f = pick(p.fill, rng)
-    if (f) qs.push(grammarFillQuestion(p, f, rng))
-  }
-  used.set('fill', qs.length)
-  const points = shuffle(lesson, rng)
-  const seen = new Set<string>(qs.map(signature))
-  qs.push(
-    ...fillSlots(
-      size - qs.length,
-      (i) => {
-        const p = points[i % points.length]
-        // Two "what does it mean" questions at most: they ask about the pattern, not a sentence.
-        const kinds = GRAMMAR_KINDS.filter((k) => k !== 'pattern' || (used.get('pattern') ?? 0) < 2)
-        return {
-          kinds,
-          make: (k) => {
-            const q = grammarQuestionOf(k as GrammarKind, p, env, rng, opts.reader)
-            // The same sentence in the same kind twice is a repeat, not practice.
-            const sig = q && signature(q)
-            if (!q || !sig || seen.has(sig)) return undefined
-            seen.add(sig)
-            return q
-          },
-        }
-      },
-      opts.prefs,
-      used,
-      rng,
-    ),
-  )
-  return mixTypes([...qs.slice(0, size), ...drills], rng)
+  const memory = opts.memory ?? NO_MEMORY
+  const all = grammarCandidates(lesson, opts, rng)
+  const round = new Round(all, memory, { prefs: opts.prefs, known: opts.known, first: 'fill' }, rng)
+  const written = (c: Candidate) => c.group !== 'written' || round.count((x) => x.group === 'written') < DRILLS_MAX
+  round.take(DRILLS_MAX, (c) => c.group === 'written')
+  const size = Math.min(SESSION_MAX, Math.max(10, opts.size ?? 12) + Math.floor(round.out.length / 2))
+  const left = () => size - round.out.length
+  const met = new Set(all.filter((c) => memory.of(c.sig)).map((c) => c.item))
+  for (const p of lesson) if (!met.has(p.id) && left() > 0) round.take(1, (c) => c.item === p.id && c.type === 'fill')
+  // Two "what does it mean" questions at most: they ask about the pattern, not a sentence.
+  const mixed = (c: Candidate) => written(c) && (c.type !== 'pattern' || round.count((x) => x.type === 'pattern') < 2)
+  round.take(left(), mixed)
+  // Nothing is asked again while the lesson has a question left.
+  round.take(left(), () => true)
+  round.again(left(), mixed)
+  round.again(left(), () => true)
+  return mixTypes(shuffle(round.out.map((c) => c.q), rng), rng)
+}
+
+/** Has the learner answered every question of this lesson? */
+export function lessonDone(kind: 'vocab' | 'grammar', lesson: readonly VocabItem[] | readonly GrammarPoint[], opts: PracticeOptions, memory: Memory): boolean {
+  const rng = mulberry32(1)
+  return allAsked(kind === 'vocab' ? vocabCandidates(lesson as readonly VocabItem[], opts, rng) : grammarCandidates(lesson as readonly GrammarPoint[], opts, rng), memory)
 }
 
 /** Numbers by ear for the numbers topic: one of each kind the level uses, in random order. */
@@ -381,6 +409,8 @@ export interface MistakesOptions {
   reader?: Reader
   /** Written questions about a missed item, from the lessons studied. */
   drillsOf?: ReadonlyMap<string, readonly Drill[]>
+  /** What the learner was asked before: a missed item comes back in another way, when it has one. */
+  memory?: Memory
 }
 
 /** Re-test missed items with every kind of active question their content allows, mixed. */
@@ -452,6 +482,7 @@ export function buildMistakesPractice(ids: readonly string[], lookup: ItemLookup
     opts.prefs,
     used,
     rng,
+    opts.memory,
   )
   return mixTypes(qs, rng)
 }

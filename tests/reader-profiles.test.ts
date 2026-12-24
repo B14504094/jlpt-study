@@ -12,7 +12,7 @@ import { stepSources } from '../src/lib/customQuiz.ts'
 import { buildKanjiSession, kanjiQuestionForId, kanjiTypedReadingQuestion } from '../src/lib/kanjiDrill.ts'
 import { buildKanjiPractice } from '../src/lib/kanjiPractice.ts'
 import { checkTyped } from '../src/lib/practiceGen.ts'
-import { FOLDED_MAX, buildVocabPractice, foldedQuestions } from '../src/lib/practiceSession.ts'
+import { FOLDED_MAX, buildVocabPractice, vocabCandidates } from '../src/lib/practiceSession.ts'
 import { practiceType } from '../src/lib/practiceTypes.ts'
 import { besideStep, finishedSkips, pathStepKey, skipKeys, stepLink, stepState, type PathInput } from '../src/lib/path.ts'
 import { KANJI_TAGS, differs, kanjiLessons, meaningKnown, readWithProblems, readerPath, readingsOnly, stepCounts, stepKanji, wordsToWatch, type KanjiTag } from '../src/lib/readerPath.ts'
@@ -398,22 +398,26 @@ describe('kanji in the vocabulary lessons of readers of Chinese', () => {
     expect(out.get('N4')).toEqual({})
   })
 
-  it('get a typed reading question in the lesson, new ones of the level first', () => {
+  it('get a typed reading question in the lesson, new ones first', () => {
     const lesson = 6
     const items = n5.vocab.filter((v) => v.lesson === lesson)
     const here = folded.get('N5')![lesson]
     expect(here.length).toBeGreaterThan(FOLDED_MAX)
     const own = here.filter((x) => x.id.startsWith('n5-'))
+    // Cards only for this level's kanji; another level's counts for its word, so a review need not load that level.
+    const all = vocabCandidates(items, { reader: 'chinese', folded: here }, mulberry32(1)).filter((c) => c.group === 'typedKanji')
+    expect(all).toHaveLength(here.length)
+    for (const c of all) expect(c.q.itemIds[0]).toMatch(/^n5-/)
+    expect(all.filter((c) => /-k-/.test(c.q.itemIds[0]))).toHaveLength(own.length)
+    // One in every round: a learned one only when there is no other.
+    const learned = new Set(here.slice(1).map((x) => x.id))
+    let left = 0
     for (let seed = 1; seed <= 20; seed++) {
-      const qs = foldedQuestions(here, 'N5', new Set(), mulberry32(seed))
+      const qs = buildVocabPractice(items, { reader: 'chinese', folded: here, known: learned }, mulberry32(seed)).filter((q) => q.key?.startsWith('kt:'))
       expect(qs).toHaveLength(FOLDED_MAX)
-      expect(qs.every((q) => practiceType(q) === 'kanjiReading')).toBe(true)
-      // Cards only for this level's kanji; another level's counts for its word, so a review need not load that level.
-      for (const q of qs) expect(q.itemIds[0]).toMatch(/^n5-/)
-      expect(qs.filter((q) => /-k-/.test(q.itemIds[0]))).toHaveLength(Math.min(FOLDED_MAX, own.length))
+      if (qs[0].kind === 'type' && qs[0].word === here[0].char) left++
     }
-    const learnedOwn = foldedQuestions(here, 'N5', new Set(own.map((x) => x.id)), mulberry32(1))
-    if (here.length - own.length >= FOLDED_MAX) expect(learnedOwn.some((q) => /-k-/.test(q.itemIds[0]))).toBe(false)
+    expect(left).toBeGreaterThan(20 / here.length)
     const plain = buildVocabPractice(items, { reader: 'chinese' }, mulberry32(4))
     const withKanji = buildVocabPractice(items, { reader: 'chinese', folded: here }, mulberry32(4))
     const typed = (qs: { key?: string }[]) => qs.filter((q) => q.key?.startsWith('kt:')).length

@@ -42,7 +42,10 @@ const asked = (q: Question): unknown => {
   }
 }
 /** What makes two questions the same one, whatever number they got: the same kind, item and sentence. */
-export const signature = (q: Question): string => q.key ?? `${practiceType(q)}|${q.itemIds.join()}|${JSON.stringify(asked(q))}`
+export const signature = (q: Question): string =>
+  // (A judged conjugation is judged for every verb of its kind: here each verb is a question of its own.)
+  (q.key?.startsWith('conj:') ? `${q.key}|${q.itemIds.join()}|${q.kind === 'mc' ? q.variant : q.kind}` : q.key) ??
+  `${practiceType(q)}|${(q.kind === 'match' || q.kind === 'memory' ? [...q.itemIds].sort() : q.itemIds).join()}|${JSON.stringify(asked(q))}`
 
 /** The group of a question, and whether it asks for a reading in any way (also a written one or a game). */
 export function mixOf(q: Question): { group: MixGroup; reading: boolean } {

@@ -11,6 +11,7 @@ import { practiceType } from '../lib/practiceTypes.ts'
 import { readResume, useForgetOnUnmount, useForgetRoute, useRouteKey, writeResume } from '../lib/resume.ts'
 import { gradeFromAnswer, type Grade } from '../lib/srs.ts'
 import type { Question } from '../lib/types.ts'
+import { beginRound, useAsked } from '../store/asked.ts'
 import { useProgress } from '../store/progress.ts'
 import { ConjItemRow } from './conj.tsx'
 import { Feedback, type Outcome } from './Feedback.tsx'
@@ -58,6 +59,9 @@ export interface SessionProps {
   summary?: (results: (boolean | null)[]) => ReactNode
   /** Something to know before starting, shown with the first question. */
   note?: ReactNode
+  /** Has every question of the lesson been asked? Then the end says so, and `next` leads on. */
+  allAsked?: () => boolean
+  next?: ReactNode
 }
 
 interface Result {
@@ -95,7 +99,7 @@ function isSavedSession(s: SavedSession | undefined): s is SavedSession {
  * Runs a practice session: one question at a time with feedback, then a summary. Any question can be skipped (the
  * button, or S): its answer is shown, and nothing is recorded in spaced repetition or the mistakes list.
  */
-export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, onRestart: restart, level, track = true, onComplete, renderMissed, summary, note }: SessionProps) {
+export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, onRestart: restart, level, track = true, onComplete, renderMissed, summary, note, allAsked, next: nextStep }: SessionProps) {
   const t = useT()
   const lang = useLang()
   const answer = useProgress((s) => s.answer)
@@ -118,6 +122,15 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
   const [over, setOver] = useState(false)
   const [results, setResults] = useState<Result[]>(() => saved?.results ?? deck?.results.map((r) => ({ correct: r === true, missedIds: [], ...(r === null && { skipped: true }) })) ?? [])
   const clearMistake = mode === 'mistakes'
+  // What was asked is remembered, so that the next round has other questions.
+  const [round] = useState(beginRound)
+  const remember = useCallback(
+    (question: Question, result: 'right' | 'wrong' | 'skipped') => {
+      if (track) useAsked.getState().add(question, result, round)
+    },
+    [track, round],
+  )
+  const hasMistakes = useProgress((s) => Object.keys(s.mistakes).length > 0)
 
   const total = deck ? deck.total : questions.length
   const done = stopped || index >= total
@@ -153,6 +166,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
     setResults((r) => [...r, { correct, missedIds: correct ? [] : itemIds }])
     setFeedback(correct)
     deck?.onResult(index, correct)
+    remember(question, correct ? 'right' : 'wrong')
     // Untracked answers still count towards the day's streak.
     answer(itemIds, gradeFromAnswer(correct), { clearMistake, kind: practiceType(question), level })
     // Conjugation questions also count towards the accuracy of their form.
@@ -183,7 +197,9 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
     setResults((r) => [...r, { correct: false, missedIds: [], skipped: true }])
     setFeedback('skipped')
     latestDeck.current?.onResult(index, null)
-  }, [index])
+    const question = latestDeck.current ? latestDeck.current.at(index) : questions[index]
+    if (question) remember(question, 'skipped')
+  }, [index, questions, remember])
 
   // S skips the question while it is unanswered (not while typing an answer).
   const canSkip = feedback === null && !over && !done && total > 0
@@ -232,12 +248,14 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
     const missed = [...new Set(results.flatMap((r) => r.missedIds))]
     // The main button goes on once enough was right, and repeats the practice until then.
     const passed = correct >= results.length * PASS_SHARE
+    // Every question of the lesson was asked: on to the next step, or to what was wrong.
+    const all = !!allAsked?.()
     const again = (
       <Button variant={passed ? 'secondary' : 'primary'} onClick={onRestart}>
         {t('practice.summary.again')}
       </Button>
     )
-    const leave = (
+    const leave = (all && nextStep) || (
       <Link to={exitTo} className={btn(passed ? 'primary' : 'secondary')}>
         {t('practice.summary.done')}
       </Link>
@@ -251,12 +269,22 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
             <>
               {t(correct === results.length ? 'practice.summary.perfect' : 'practice.summary.score', { correct, total: results.length })}
               {skipped > 0 && t('quiz.sep') + t('quiz.result.skipped', { n: skipped })}
+              {all && (
+                <span className="mt-2 block" data-testid="all-asked">
+                  {t('practice.summary.allAsked')}
+                </span>
+              )}
             </>
           }
           actions={
             <>
               {passed ? leave : again}
               {passed ? again : leave}
+              {all && hasMistakes && (
+                <Link to="/mistakes" className={btn('secondary')} data-testid="to-mistakes">
+                  {t('practice.summary.mistakes')}
+                </Link>
+              )}
             </>
           }
         />
@@ -455,6 +483,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
             onOver={ended}
             onDone={(missed) => {
               for (const id of q.itemIds) answer([id], gradeFromAnswer(!missed.includes(id)), { clearMistake, kind: 'memory', level })
+              remember(q, missed.length ? 'wrong' : 'right')
               setResults((r) => [...r, { correct: missed.length === 0, missedIds: missed }])
               next()
             }}
@@ -467,6 +496,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
             revealed={feedback !== null}
             onGrade={(grade: Grade) => {
               answer(q.itemIds, grade, { clearMistake, level })
+              remember(q, grade >= 3 ? 'right' : 'wrong')
               setResults((r) => [...r, { correct: grade >= 3, missedIds: grade >= 3 ? [] : q.itemIds }])
               next()
             }}
@@ -479,6 +509,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
             onOver={ended}
             onDone={(missed) => {
               for (const id of q.itemIds) answer([id], gradeFromAnswer(!missed.includes(id)), { clearMistake, kind: 'match', level })
+              remember(q, missed.length ? 'wrong' : 'right')
               setResults((r) => [...r, { correct: missed.length === 0, missedIds: missed }])
               next()
             }}

@@ -658,14 +658,18 @@ export function transformTargets(s: BankSentence, ctx: StepCtx, verbs: readonly 
 
 /** A judged rewriting of one of a point's sentences, once the form is taught. */
 export function rewriteQuestion(p: GrammarPoint, ctx: StepCtx, verbs: readonly { v: VocabItem; c: Conjugable }[], rng: Rng): TypeQuestion | undefined {
-  const judged = p.checked?.rewrite ?? {}
   for (const s of shuffle(pointSentences(p), rng)) {
-    const r = judged[s.key.slice(p.id.length + 1)]
-    const verb = r && formTaught(ctx, TARGET_FORM[r.t as TransformTarget]) ? verbs.find((x) => x.v.id === r.v) : undefined
-    const q = verb && transformQuestion(s, r.t as TransformTarget, verb)
+    const q = rewriteOf(p, s, ctx, verbs)
     if (q) return q
   }
   return undefined
+}
+
+/** The judged rewriting of one sentence, once the form is taught. */
+export function rewriteOf(p: GrammarPoint, s: BankSentence, ctx: StepCtx, verbs: readonly { v: VocabItem; c: Conjugable }[]): TypeQuestion | undefined {
+  const r = p.checked?.rewrite?.[s.key.slice(p.id.length + 1)]
+  const verb = r && formTaught(ctx, TARGET_FORM[r.t as TransformTarget]) ? verbs.find((x) => x.v.id === r.v) : undefined
+  return verb && transformQuestion(s, r!.t as TransformTarget, verb)
 }
 
 /** Rewrite the marked verb at the end of a sentence (`verb`) into another form, typed. */

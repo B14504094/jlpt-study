@@ -5,11 +5,11 @@
 import { describe, expect, it } from 'vitest'
 import { DRILL_KINDS, LEVELS, type Drill, type Level } from '../src/data/schema.ts'
 import { availableUnits, buildQuiz, decodeQuiz, encodeQuiz, QTYPES, reviewConfig, sourceTypes, type QuizConfig, type QuizContent } from '../src/lib/customQuiz.ts'
-import { drillAllowed, drillQuestion, pickDrills } from '../src/lib/drills.ts'
+import { drillAllowed, drillQuestion } from '../src/lib/drills.ts'
 import { stripFurigana } from '../src/lib/furigana.ts'
 import { JLPT_PRACTICE } from '../src/lib/jlptFormat.ts'
-import { DRILLS_MAX, buildGrammarPractice, buildMistakesPractice, buildVocabPractice } from '../src/lib/practiceSession.ts'
-import { SWITCHABLE, TYPE_LABEL, effectiveOff, practiceType, switchesFor, typePrefs } from '../src/lib/practiceTypes.ts'
+import { DRILLS_MAX, buildGrammarPractice, buildMistakesPractice, buildVocabPractice, vocabCandidates } from '../src/lib/practiceSession.ts'
+import { SWITCHABLE, TYPE_LABEL, effectiveOff, practiceType, switchesFor, typePrefs, type TypePrefs } from '../src/lib/practiceTypes.ts'
 import { REVIEW_DRILLS, buildReviewSession } from '../src/lib/questions.ts'
 import { mulberry32 } from '../src/lib/rng.ts'
 import type { McQuestion, Question } from '../src/lib/types.ts'
@@ -97,14 +97,16 @@ describe('the shape of a 用法 question', () => {
 })
 
 describe('the written questions in a session', () => {
-  it('are of as many kinds as there are, and never of a kind that is switched off', () => {
-    const qs = pickDrills(sample, 4, undefined, mulberry32(3))
-    expect(new Set(qs.map(practiceType)).size).toBe(4)
+  it('are of many kinds, and never of a kind that is switched off', () => {
+    const words = n5.vocab.filter((v) => v.lesson === 1)
+    const written = (prefs?: TypePrefs) => vocabCandidates(words, { drills: sample, prefs }, mulberry32(3)).filter((c) => c.group === 'written').map((c) => c.q)
+    expect(written()).toHaveLength(sample.length)
     for (const off of DRILL_KINDS) {
-      const left = pickDrills(sample, 7, { off: new Set([off]) }, mulberry32(3))
+      const left = written({ off: new Set([off]) })
       expect(left.some((q) => q.drill === off), off).toBe(false)
       expect(left.length).toBe(sample.filter((d) => d.kind !== off).length)
     }
+    for (let seed = 1; seed < 10; seed++) expect(new Set(drillsIn(buildVocabPractice(words, { drills: sample }, mulberry32(seed))).map(practiceType)).size).toBeGreaterThanOrEqual(4)
   })
 
   it('without a Japanese voice nothing is asked that has to be heard', () => {

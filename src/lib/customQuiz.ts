@@ -32,6 +32,7 @@ import {
 } from './conjDrill.ts'
 import { lessonForms, lessonOfForm } from './conjLessons.ts'
 import { drillQuestion } from './drills.ts'
+import { fnv } from './fnv.ts'
 import { KANJI_RE, hasKanji } from './furigana.ts'
 import { readingWords, type AskedWords, kanjiFillQuestion, kanjiInWordReadingQuestion, kanjiInWordWritingQuestion, kanjiMeaningQuestion, kanjiOwnReadingQuestion, kanjiTypedReadingQuestion } from './kanjiDrill.ts'
 import { kanjiWriteQuestion, partsQuestion, type KanjiParts } from './kanjiPractice.ts'
@@ -56,6 +57,8 @@ import type { Question } from './types.ts'
 import { NUMBER_KINDS, isNumberId, lessonCtx, levelCtx, numberQuestion, replyQuestion, type StepCtx } from './practiceGen.ts'
 import { genEnv, grammarQuestionOf, vocabQuestionOf, type GrammarKind, type VocabKind } from './practiceSession.ts'
 import { mixBy, practiceType, type PracticeType } from './practiceTypes.ts'
+
+export { fnv }
 
 // ---------- question types ----------
 
@@ -866,16 +869,6 @@ export function quizFingerprint(questions: readonly QuizQuestion[]): string {
     })
     .join('\n')
   return fnv(text).toString(36)
-}
-
-/** FNV-1a, 32 bit. */
-export function fnv(text: string): number {
-  let h = 0x811c9dc5
-  for (let i = 0; i < text.length; i++) {
-    h ^= text.charCodeAt(i)
-    h = Math.imul(h, 0x01000193) >>> 0
-  }
-  return h
 }
 
 export interface SharedQuiz {
