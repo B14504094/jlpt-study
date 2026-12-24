@@ -12,7 +12,7 @@ Status is kept in "Where the plan stands" right below; the plan itself follows w
 - [x] Part 1: built, tested (1,113 unit tests, 398 browser tests), LIVE since 2026-12-25 02:32 (commit b2ba75a, live smoke suite passed); the version before is tagged `before-asked`
 - [x] Part 2 (N5), LIVE since 2026-12-25 03:40 (commit 73556ff, live smoke suite passed): written and judged (1,419 sentences, 49 dropped; 51 dialogues with 100 questions, 2 dropped), checked (1,137 unit tests, 400 browser tests), pushed to main for deploying; the version before is tagged `before-n5-sentences`
 - [x] Part 3 (N4), LIVE since 2026-12-25 06:21 (commit 47803eb, live smoke suite passed): written and judged (1,351 sentences, 63 dropped; 52 dialogues with 103 questions, 1 dialogue and 1 question dropped), checked (1,138 unit tests, 400 browser tests), pushed to main for deploying; the version before is tagged `before-n4-sentences`
-- [ ] Part 4 (N3–N1 grammar): N3 written (347 sentences, 116 questions), N2 being written; judging has begun
+- [ ] Part 4 (N3–N1 grammar): written and judged: 1,231 sentences (N3 382, N2 429, N1 420; 41 dropped) and 367 questions (N3 116, N2 139, N1 112; 12 dropped); every one of the 386 points has at least one new sentence, 351 have three or more. 12 lessons that were still short got 122 of these sentences in an extra round, so every lesson has at least 6 rounds now; checked (1,138 unit tests, 400 browser tests), pushed to main for deploying; the version before is tagged `before-grammar-sentences`
 - [ ] Measured again after each part; final report given; hourly task cancelled
 
 Decisions taken alone, and things skipped (for the report):
@@ -40,11 +40,11 @@ Repeats in rounds 2 to 6 (reader of Chinese; `npx tsx scripts/repeat-rate.ts`):
 | N1 words | 32 51 57 63 68% | 0 0 0 0 1% |
 | N5 grammar | 34 52 55 70 75% | 0 0 0 0 2% |
 | N4 grammar | 25 53 61 67 80% | 0 0 0 5 19% |
-| N3 grammar | 53 64 80 85 88% | 0 0 11 64 100% |
-| N2 grammar | 56 71 82 87 92% | 0 0 10 39 88% |
-| N1 grammar | 50 69 82 89 89% | 0 0 2 50 99% |
+| N3 grammar | 53 64 80 85 88% | 0 0 11 64 100%, with part 4: 0 0 0 0 0% (6.5 rounds of different questions instead of 4.3) |
+| N2 grammar | 56 71 82 87 92% | 0 0 10 39 88%, with part 4: 0 0 0 0 0% (6.9 instead of 4.7) |
+| N1 grammar | 50 69 82 89 89% | 0 0 2 50 99%, with part 4: 0 0 0 0 0% (6.7 instead of 4.6) |
 
-(N3 to N1 grammar still repeats from round 4 on because a lesson has only about 4.5 rounds of questions: part 4.)
+Lessons that still have fewer than 6 rounds of different questions (reader of Chinese; rounds): N3 words 106 (2.6); N4 words 34 (4.2); N5 words 37 (4.7), 1 (4.9), 2 (5.0); N2 words 1 and 86 (5.8); N1 words 136 (5.8) and 137 (5.9); N4 grammar 16 (4.4), 13 (5.3), 11 (5.4), 6 (5.6); N5 grammar 12 (5.8). All N3 to N1 grammar lessons have 6 or more.
 
 ### The plan, word for word
 
