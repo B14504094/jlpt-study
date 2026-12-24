@@ -8,7 +8,7 @@ import { hasKanji, readingOf, replaceRange, stripFurigana } from '../../src/lib/
 import { pathStepKey } from '../../src/lib/path.ts'
 import { jaProblems, proseProblems, zodProblems } from './checks.ts'
 import { isFree, isFreeByKanji } from './free.ts'
-import { drillTexts, featureOf, stepIndex, taughtFrom, teachingSteps, type FormDetector, type FullTokenizer, type GrammarDetector, type LevelData } from './taught.ts'
+import { drillTexts, featureOf, stepIndex, taughtFrom, teachingSteps, type FormDetector, type FullTokenizer, type GrammarDetector, type LevelData, type Text } from './taught.ts'
 import { wordAudit, type Unplaced } from './taughtWords.ts'
 
 /** Where an option goes. */
@@ -184,10 +184,14 @@ export function usageShapeProblems(right: string, wrong: readonly string[]): str
 }
 
 /** The first lesson of the level (on both readers' paths) after which everything in a question is taught, by question id; or what is not. */
-export function placeDrills(drills: readonly Drill[], level: Level, readers: readonly (readonly LevelData[])[], detector: FormDetector, grammar: GrammarDetector): Map<string, { step?: string; problem?: string }> {
+export const placeDrills = (drills: readonly Drill[], level: Level, readers: readonly (readonly LevelData[])[], detector: FormDetector, grammar: GrammarDetector) =>
+  placeTexts(drills.map((d) => ({ id: d.id, items: d.items, texts: drillTexts(d) })), level, readers, detector, grammar)
+
+/** The same for any texts about items. */
+export function placeTexts(drills: readonly { id: string; items: readonly string[]; texts: readonly Text[] }[], level: Level, readers: readonly (readonly LevelData[])[], detector: FormDetector, grammar: GrammarDetector): Map<string, { step?: string; problem?: string }> {
   const out = new Map<string, { step?: string; problem?: string }>()
   if (!drills.length) return out
-  const texts = new Map(drills.map((d) => [d.id, drillTexts(d)] as const))
+  const texts = new Map(drills.map((d) => [d.id, d.texts] as const))
   const wanted = readers.map((levels) => {
     const index = stepIndex(levels)
     const place: Unplaced = { level, items: drills.map((d) => ({ id: d.id, texts: texts.get(d.id)! })), found: new Map(), missing: new Map() }

@@ -556,6 +556,43 @@ export const DrillSchema = z.strictObject({
 })
 export type Drill = z.infer<typeof DrillSchema>
 
+/**
+ * One more sentence for a word or a grammar point (content/extra/<level>.json, scripts/extra.ts). It is for practice
+ * only: no page shows it before it is asked.
+ */
+export const ExtraSentenceSchema = z.strictObject({
+  id: z.string().regex(/^n[1-5]-s-\d{4}$/),
+  /** The word or the grammar point. */
+  item: z.string().regex(/^n[1-5]-[vg]-\d{3,4}$/),
+  /** The lesson after which everything in it is taught: it is not asked before the learner has come that far. */
+  step: z.string().regex(/^(vocab|grammar):\d+$/),
+  /** The sentence with one （　）, what stands there, and what cannot. */
+  ja: text,
+  right: text,
+  wrong: z.array(text).min(3).max(5),
+  en: text,
+  zhHant: text,
+  /** Given its meaning, another word could be typed there too: it is only asked with options. */
+  typed: z.literal(false).optional(),
+})
+export type ExtraSentence = z.infer<typeof ExtraSentenceSchema>
+
+/** A short talk or message for one lesson, with questions about what it means. */
+export const DialogueSchema = z.strictObject({
+  id: z.string().regex(/^n[1-5]-t-\d{3}$/),
+  /** The lesson it belongs to, and the lesson after which everything in it is taught. */
+  lesson: z.string().regex(/^(vocab|grammar):\d+$/),
+  step: z.string().regex(/^(vocab|grammar):\d+$/),
+  /** Who talks to whom, where. */
+  scene: LocalizedSchema,
+  lines: z.array(z.strictObject({ ja: text, en: text, zhHant: text })).min(4).max(6),
+  questions: z.array(z.strictObject({ ask: LocalizedSchema, right: LocalizedSchema, wrong: z.array(LocalizedSchema).min(2).max(4), why: LocalizedSchema })).min(1).max(2),
+})
+export type Dialogue = z.infer<typeof DialogueSchema>
+
+export const ExtraFileSchema = z.strictObject({ sentences: z.array(ExtraSentenceSchema), dialogues: z.array(DialogueSchema) })
+export type ExtraFile = z.infer<typeof ExtraFileSchema>
+
 export const TOPIC_GROUPS = ['foundations', 'core', 'expressions'] as const
 export type TopicGroup = (typeof TOPIC_GROUPS)[number]
 
