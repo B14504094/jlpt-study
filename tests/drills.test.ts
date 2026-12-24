@@ -14,7 +14,7 @@ import { REVIEW_DRILLS, buildReviewSession } from '../src/lib/questions.ts'
 import { mulberry32 } from '../src/lib/rng.ts'
 import type { McQuestion, Question } from '../src/lib/types.ts'
 import { DEFAULT_SETTINGS, mergeSaved, pickSettings } from '../src/store/settings.ts'
-import { drillProblems, itemsOf, parseDraft } from '../scripts/lib/drills.ts'
+import { drillProblems, itemsOf, lostWords, parseDraft } from '../scripts/lib/drills.ts'
 import { loadLevel, type LevelData } from '../scripts/lib/taught.ts'
 import { batchProblem } from '../scripts/judge/verdicts.ts'
 import { dataFile, levelFiles, n5, txt } from './helpers.ts'
@@ -228,6 +228,27 @@ wrong: The way in | 入口處 / The ticket office | 售票處
 mean: Exit | 出口
 why: It says “exit”. | 這是『出口』。`
     expect(draft(x).all.join()).toMatch(/kanji match the right option/)
+  })
+
+  it('finds a word that the correction drops from the sentence', () => {
+    const mistake = (parts: string, right: string) => draft(`# mistake n5-g-061
+mean: I want to go to the bank, so please tell me the way. | 我想去銀行，請告訴我怎麼走。
+parts: ${parts}
+bad: 1
+right: ${right}
+wrong: {行|い}きたいと、 / {行|い}きたいで、
+why: … | …`).drill
+    // The bank is gone: such a question was in a draft once.
+    expect(lostWords(mistake('{銀行|ぎんこう}へ{行|い}きたいでも、 / {道|みち}を{教|おし}えてください。', '{行|い}きたいんですが、'))).toEqual(['銀'])
+    expect(lostWords(mistake('コンビニへ{行|い}きたいでも、 / {道|みち}を{教|おし}えてください。', '{行|い}きたいんですが、'))).toEqual(['コンビニ'])
+    expect(lostWords(mistake('{銀行|ぎんこう}へ{行|い}きたいでも、 / {道|みち}を{教|おし}えてください。', '{銀行|ぎんこう}へ{行|い}きたいんですが、'))).toEqual([])
+    // One word in the place of another.
+    expect(lostWords(mistake('{何|なに}が / いいですか。', 'どちらが{好|す}き'))).toEqual([])
+  })
+
+  it('takes the id of the question it replaces, so that saved mistakes stay with it', () => {
+    const x = parseDraft(good.replace('\n', '\nid: n5-d-0093\nshorter: yes\n'), 'N5', items)[0]
+    expect([x.drill.id, x.shorter, x.problems]).toEqual(['n5-d-0093', true, []])
   })
 
   it('compares a reading with the furigana', () => {

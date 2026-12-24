@@ -85,15 +85,15 @@ They could be answered without knowing Japanese. Other learners still get them.
 - `proverbs` 這句諺語裡畫線的單字怎麼唸？ / How is the underlined word read in this saying? 時は金なり → かね
 - `proverbs` 「金なり」是古老的說法。現在會怎麼說？ / 金なり is old Japanese. How do people say it now? → お金です
 
-### New questions by type (392)
+### New questions by type (391)
 
 | Type | Questions |
 | --- | --- |
-| 中文式日文 · Common mistakes | 148 |
-| 相似文法 · Similar grammar | 113 |
+| 中文式日文 · Common mistakes | 150 |
+| 相似文法 · Similar grammar | 114 |
 | 搭配 · Word partners | 41 |
-| 同字不同音 · Same kanji, other reading | 46 |
-| 生活日語 · Daily life | 44 |
+| 同字不同音 · Same kanji, other reading | 41 |
+| 生活日語 · Daily life | 45 |
 
 ### Examples: 中文式日文 · Common mistakes
 
@@ -281,41 +281,41 @@ They could be answered without knowing Japanese. Other learners still get them.
    - Answer: **あした**
    - Meaning: 明天要不要看電影？ / Would you like to see a movie tomorrow?
    - Reason: 明天唸「あした」，「あさって」是後天。 / “Tomorrow” is あした; あさって is the day after.
-4. 今、**四時**です。
-   - Options: よんじ ／ しじ ／ よじ
-   - Answer: **よじ**
-   - Meaning: 現在四點。 / It is four o’clock now.
-   - Reason: 四點唸「よじ」。 / Four o’clock is よじ.
+4. 毎朝**七時**に起きます。
+   - Options: しちじ ／ なのじ ／ ななつじ
+   - Answer: **しちじ**
+   - Meaning: 我每天早上七點起床。 / I get up at seven every morning.
+   - Reason: 七點通常唸「しちじ」。 / Seven o’clock is usually しちじ.
 5. コーヒーを**一杯**ください。
    - Options: いちはい ／ いっぱい ／ ひとはい
    - Answer: **いっぱい**
    - Meaning: 請給我一杯咖啡。 / One cup of coffee, please.
    - Reason: 一杯唸「いっぱい」。 / One cupful is いっぱい.
-6. うちに猫が**三匹**います。
-   - Options: さんひき ／ さんびき ／ さんぴき
-   - Answer: **さんびき**
-   - Meaning: 我家有三隻貓。 / We have three cats at home.
-   - Reason: 「さん」後面的「ひき」變成「びき」。 / After さん, ひき becomes びき.
+6. **三千円**の靴を買いました。
+   - Options: みせんえん ／ さんせんえん ／ さんぜんえん
+   - Answer: **さんぜんえん**
+   - Meaning: 我買了三千圓的鞋子。 / I bought shoes for 3,000 yen.
+   - Reason: 三千唸「さんぜん」。 / 3,000 is さんぜん.
 7. 兄は**二十歳**です。
    - Options: にじゅっとし ／ はつか ／ はたち
    - Answer: **はたち**
    - Meaning: 哥哥二十歲。 / My brother is twenty.
    - Reason: 二十歲唸「はたち」，「はつか」是二十號。 / Twenty years old is はたち; はつか is the 20th.
-8. この**荷物**は重いです。
-   - Options: にもの ／ かぶつ ／ にもつ
-   - Answer: **にもつ**
-   - Meaning: 這行李很重。 / This luggage is heavy.
-   - Reason: 行李唸「にもつ」。 / Luggage is にもつ.
-9. **八百屋**で野菜を買います。
-   - Options: やひゃくや ／ はっぴゃくや ／ やおや
-   - Answer: **やおや**
-   - Meaning: 我在蔬果店買菜。 / I buy vegetables at the greengrocer.
-   - Reason: 蔬果店唸「やおや」。 / A greengrocer is read やおや.
-10. **大使館**はどこにありますか。
-   - Options: たいしかん ／ だいしかん ／ おおつかいかん
-   - Answer: **たいしかん**
-   - Meaning: 大使館在哪裡？ / Where is the embassy?
-   - Reason: 大使館開頭唸「たい」。 / An embassy starts with たい.
+8. あの白い**建物**は図書館です。
+   - Options: けんぶつ ／ たてもの ／ たてもつ
+   - Answer: **たてもの**
+   - Meaning: 那棟白色建築物是圖書館。 / That white building is the library.
+   - Reason: 建築物唸「たてもの」。 / A building is たてもの.
+9. わたしの**部屋**は狭いです。
+   - Options: ぶおく ／ へや ／ ぶや
+   - Answer: **へや**
+   - Meaning: 我的房間很窄。 / My room is small.
+   - Reason: 房間唸「へや」。 / “Room” is へや.
+10. **一日中**雨でした。
+   - Options: いちにちじゅう ／ いちにちちゅう ／ ついたちじゅう
+   - Answer: **いちにちじゅう**
+   - Meaning: 一整天都在下雨。 / It rained all day long.
+   - Reason: 接時間詞表示『整個』唸「じゅう」。 / After a time word, “all through” is じゅう.
 
 ### Examples: 生活日語 · Daily life
 
@@ -331,24 +331,24 @@ They could be answered without knowing Japanese. Other learners still get them.
    - Answer: **電車要來了，請退後等候 / Wait further back, as a train is coming**
    - Meaning: 電車要來了，危險，請在後方等候。 / A train is coming. It is dangerous, so wait at the back.
    - Reason: 「後ろで待って」是請在後方等。 / 後ろで待つ means waiting back.
-3. (hear) 宿題（しゅくだい）は金曜日（きんようび）に出（だ）してください。
+3. (hear) 出（で）かけるとき、かぎはここに置（お）いてください。
+   - Situation: 在飯店，外出時要做什麼？ / At a hotel. What are you asked to do when you go out?
+   - Options: 出示護照 / Show your passport ／ 把燈關掉 / Turn off the lights ／ 把鑰匙放在這裡 / Leave your key here ／ 把房門鎖兩次 / Lock your room twice
+   - Answer: **把鑰匙放在這裡 / Leave your key here**
+   - Meaning: 外出時請把鑰匙放在這裡。 / When you go out, please leave your key here.
+   - Reason: 「かぎ」是鑰匙，「ここに」是這裡。 / かぎ is the key, and ここに means here.
+4. (hear) 宿題（しゅくだい）は金曜日（きんようび）に出（だ）してください。
    - Situation: 在學校，老師要你做什麼？ / At school. What does the teacher ask you to do?
    - Options: 週五交作業 / Hand in the homework on Friday ／ 只在週五寫作業 / Do the homework only on Friday ／ 週五領作業 / Pick up the homework on Friday ／ 週五開始寫作業 / Start the homework on Friday
    - Answer: **週五交作業 / Hand in the homework on Friday**
    - Meaning: 作業請在星期五交。 / Please hand in the homework on Friday.
    - Reason: 「出してください」是請交出來。 / 出してください means “please hand it in”.
-4. (read) ごめん、バスが来（こ）ない。ちょっと遅（おそ）くなる。
+5. (read) ごめん、バスが来（こ）ない。ちょっと遅（おそ）くなる。
    - Situation: 朋友傳來的 LINE，發生什麼事？ / A LINE message from a friend. What happened?
    - Options: 公車沒來，會晚一點 / The bus has not come, so they will be a bit late ／ 改開車，會準時到 / They will come by car instead, on time ／ 在公車上，快到了 / They are on the bus and nearly there ／ 錯過公車，不來了 / They missed the bus and will not come
    - Answer: **公車沒來，會晚一點 / The bus has not come, so they will be a bit late**
    - Meaning: 抱歉，公車沒來，我會晚一點到。 / Sorry, the bus is not coming. I will be a little late.
    - Reason: 「遅くなる」是會晚到。 / 遅くなる means “will be late”.
-5. (say)
-   - Situation: 你想點咖啡，該說什麼？ / You want to order a coffee. What do you say?
-   - Options: コーヒーをあります。 ／ コーヒーをください。 ／ コーヒーをくれます。 ／ コーヒーがいます。
-   - Answer: **コーヒーをください。**
-   - Meaning: 請給我咖啡。 / Coffee, please.
-   - Reason: 點餐用「〜をください」。 / 〜をください is how you order.
 6. (say)
    - Situation: 剛回到家時，該說什麼？ / You have just come home. What do you say?
    - Options: いってきます。 ／ ただいま。 ／ おかえり。 ／ はじめまして。
@@ -367,15 +367,15 @@ They could be answered without knowing Japanese. Other learners still get them.
    - Answer: **坐著稍等一下 / Sit and wait a while**
    - Meaning: 請坐著稍等一下。 / Please sit down and wait a moment.
    - Reason: 「座って待つ」是坐著等。 / 座って待つ means to wait seated.
-9. (read) まだ起（お）きている？
-   - Situation: 朋友晚上傳來的 LINE，在問什麼？ / A LINE message from a friend at night. What is the friend asking?
-   - Options: 你回家了沒 / Whether you have gone home yet ／ 你是不是還在忙 / Whether you are still busy ／ 你是不是還沒睡 / Whether you are still awake ／ 你起床了沒 / Whether you have got up yet
-   - Answer: **你是不是還沒睡 / Whether you are still awake**
-   - Meaning: 還沒睡嗎？ / Are you still up?
-   - Reason: 「まだ起きている」是還醒著嗎。 / まだ起きている asks if you are still awake.
-10. (hear) 頭（あたま）は痛（いた）いですか。
+9. (hear) 頭（あたま）は痛（いた）いですか。
    - Situation: 在診所，醫生問你哪裡？ / At the doctor's. What does the doctor ask about?
    - Options: 肚子 / Your stomach ／ 頭 / Your head ／ 牙齒 / Your teeth ／ 耳朵 / Your ears
    - Answer: **頭 / Your head**
    - Meaning: 頭會痛嗎？ / Does your head hurt?
    - Reason: 「あたま」是頭，「おなか」是肚子，「は」是牙齒。 / あたま is the head; おなか is the stomach and は a tooth.
+10. (hear) 次（つぎ）は東駅（ひがしえき）です。出口（でぐち）は右側（みぎがわ）です。
+   - Situation: 電車裡的廣播。出口在哪一邊？ / An announcement on a train. Which side is the exit on?
+   - Options: 左邊 / On the left ／ 後面 / At the back ／ 前面 / At the front ／ 右邊 / On the right
+   - Answer: **右邊 / On the right**
+   - Meaning: 下一站是東站，出口在右側。 / Next is East Station. The exit is on the right.
+   - Reason: 「みぎがわ」是右側，「ひだりがわ」是左側。 / みぎがわ is the right side; ひだりがわ is the left.

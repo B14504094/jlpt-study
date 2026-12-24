@@ -32,7 +32,7 @@ import {
   vocabItemProblems,
   zodProblems,
 } from './lib/checks.ts'
-import { drillProblems, itemsOf } from './lib/drills.ts'
+import { drillProblems, itemsOf, lostWords } from './lib/drills.ts'
 import { computeManifest, levelCounts, sameCounts } from './lib/manifest.ts'
 import { readOldWords } from './lib/oldWords.ts'
 import { computeParticles, loadTokenizer, PARTICLES_FILE } from './lib/particles.ts'
@@ -402,6 +402,8 @@ for (const file of listJson(join(DATA, 'path'))) {
 // (Their words and patterns, taught by their lesson: the audits below read them with everything else of the lesson.)
 {
   const items = itemsOf(LEVELS.map((l) => loadLevel(l, new Map())).filter((d): d is LevelData => !!d))
+  // Mistakes whose correction leaves a word out on purpose (`shorter: yes` in the draft).
+  const shorter = new Set(existsSync(join(CONTENT, 'drills', 'shorter.json')) ? readJson<string[]>(join(CONTENT, 'drills', 'shorter.json')) : [])
   for (const level of LEVELS) {
     const lv = level.toLowerCase()
     const [source, built] = [join(CONTENT, 'drills', `${lv}.json`), join(DATA, 'drills', `${lv}.json`)]
@@ -412,6 +414,8 @@ for (const file of listJson(join(DATA, 'path'))) {
       if (ids.has(d.id)) add(`drills/${lv}.json`, d.id, ['duplicate id'])
       ids.add(d.id)
       add(`drills/${lv}.json`, d.id, drillProblems(d, level, items))
+      const lost = shorter.has(d.id) ? [] : lostWords(d)
+      if (lost.length) add(`drills/${lv}.json`, d.id, [`the corrected sentence has lost 「${lost.join('、')}」`])
       if (!steps.has(d.step)) add(`drills/${lv}.json`, d.id, [`no step ${d.step} on the path`])
     }
   }

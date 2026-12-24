@@ -185,6 +185,12 @@ test.describe('phone, light, English', () => {
     await start(page)
     await openQuiz(page, quiz('grammar:N5:3', 'spot', 2))
     await question(page, 'spot')
+    // The meaning decides what is wrong, so it stands above the sentence, in bold; the instruction refers to it.
+    const meaning = (await page.getByTestId('spot-meaning').boundingBox())!
+    const sentence = (await page.getByTestId('spot-parts').boundingBox())!
+    expect(meaning.y + meaning.height).toBeLessThanOrEqual(sentence.y)
+    expect(await page.getByTestId('spot-meaning').evaluate((el) => Number(getComputedStyle(el).fontWeight))).toBeGreaterThanOrEqual(600)
+    await expect(page.getByTestId('question')).toContainText(/要表達上面的意思，哪個地方錯了？|To say this, which part is wrong\?/)
     const right = await chooseFirst(page)
     await expect(page.getByTestId('spot-fix')).toBeVisible()
     await expect(page.locator('[data-testid^="option-"][data-correct="true"]')).toHaveCount(1)

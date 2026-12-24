@@ -74,7 +74,9 @@ function changed(): Row[] {
   const ok = new Set(storedDerived(checked).filter((x) => !ledgerProblem(x, ledger)).map((x) => x.key))
   // `--not=redo1`: another set is with the judges already.
   const others = new Set(process.argv.flatMap((a) => (a.startsWith('--not=') ? (JSON.parse(readFileSync(join(OUT, a.slice(6), 'rows.json'), 'utf8')) as Row[]).map((r) => r.key) : [])))
-  return rows.filter((r) => !others.has(r.key) && (DERIVED.includes(r.type) ? !ok.has(r.key) : bad.has(r.key)))
+  // `--only=n5`: while the questions of another level are still being written.
+  const only = process.argv.find((a) => a.startsWith('--only='))?.slice(7)
+  return rows.filter((r) => !others.has(r.key) && (!only || r.key.includes(`:${only}-`)) && (DERIVED.includes(r.type) ? !ok.has(r.key) : bad.has(r.key)))
 }
 /** The questions of a set that did not pass, or were changed since (`ff2`: false friends with another trap). */
 function again(set: string): Row[] {

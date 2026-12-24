@@ -38,6 +38,25 @@ export function sentenceOf(d: Pick<Drill, 'kind' | 'parts' | 'bad' | 'right' | '
   return plain((d.ja ?? right).replace(BLANK, right))
 }
 
+/**
+ * The words of a mistake that its correction leaves out: with 「銀行へ行くので」 corrected to 「行くから」 the sentence has lost the
+ * bank. Told by the kanji, the katakana words and the longer nouns in kana, because a broken form is no word a tokenizer knows.
+ * A word put in the place of another is no loss: only a correction with fewer of them than the mistake is named.
+ * (Without a tokenizer, as in the validator, the nouns in kana are left out.)
+ */
+export function lostWords(d: Drill, tokenizer?: FullTokenizer): string[] {
+  if (d.kind !== 'mistake' || !isText(d.right)) return []
+  const units = (s: string) => [
+    ...(s.match(/[㐀-鿿々]|[ァ-ヶー]{2,}/g) ?? []),
+    ...(tokenizer?.tokenize(s) ?? [])
+      .filter((t) => t.pos === '名詞' && ['一般', 'サ変接続', '固有名詞'].includes(t.pos_detail_1) && /^[ぁ-ゖー]{3,}$/.test(t.surface_form))
+      .map((t) => t.surface_form),
+  ]
+  const right = plain(d.right)
+  const bad = units(plain(d.parts![d.bad!]))
+  return bad.length > units(right).length ? bad.filter((w) => !right.includes(w)) : []
+}
+
 /** What is wrong with a question, apart from where it stands. */
 export function drillProblems(d: Drill, level: Level, items: Items): string[] {
   const parsed = DrillSchema.safeParse(d)
@@ -191,8 +210,10 @@ const localized = (s: string): Localized | undefined => {
  *   why: …en… | …繁中…
  *
  * An item is an id (`n5-g-010`, or `g-010` of this level) or a word as it is written in the list (`薬`, `開く(あく)`).
+ * With `id: n5-d-0093` the block takes the place of that question (drills.ts add), so that saved mistakes stay with it.
+ * `shorter: yes` says that the correction leaves words out on purpose (`lostWords`).
  */
-export function parseDraft(text: string, level: Level, items: Items): { drill: Drill; line: number; problems: string[] }[] {
+export function parseDraft(text: string, level: Level, items: Items): { drill: Drill; line: number; problems: string[]; shorter: boolean }[] {
   const byWord = new Map<string, VocabItem[]>()
   for (const v of items.words.values()) for (const w of new Set([v.word, ...(v.alt ?? [])])) byWord.set(w, [...(byWord.get(w) ?? []), v])
   const find = (ref: string): string | undefined => {
@@ -204,7 +225,7 @@ export function parseDraft(text: string, level: Level, items: Items): { drill: D
     const best = [...all].sort((a, b) => LEVELS.indexOf(b.level) - LEVELS.indexOf(a.level))
     return best.length > 1 && best[0].level === best[1].level && !reading ? undefined : best[0]?.id
   }
-  const out: { drill: Drill; line: number; problems: string[] }[] = []
+  const out: { drill: Drill; line: number; problems: string[]; shorter: boolean }[] = []
   const lines = text.split(/\r?\n/)
   for (let i = 0; i < lines.length; i++) {
     if (!lines[i].startsWith('# ')) continue
@@ -229,9 +250,9 @@ export function parseDraft(text: string, level: Level, items: Items): { drill: D
     }
     const option = (s: string) => localized(s) ?? s
     // `note:` is for the one who mends it: what the judges said.
-    for (const k of Object.keys(f)) if (!['note', 'mean', 'parts', 'bad', 'right', 'wrong', 'why', 'ja', 'ask', 'read', 'mode', 'free'].includes(k)) problems.push(`unknown line "${k}:"`)
+    for (const k of Object.keys(f)) if (!['note', 'mean', 'parts', 'bad', 'right', 'wrong', 'why', 'ja', 'ask', 'read', 'mode', 'free', 'id', 'shorter'].includes(k)) problems.push(`unknown line "${k}:"`)
     const drill = {
-      id: '',
+      id: f.id ?? '',
       kind,
       step: 'vocab:1',
       items: ids,
@@ -246,7 +267,7 @@ export function parseDraft(text: string, level: Level, items: Items): { drill: D
       why: loc('why') ?? { en: '', zhHant: '' },
       ...(f.free === 'no' && { free: false }),
     } as Drill
-    out.push({ drill, line, problems })
+    out.push({ drill, line, problems, shorter: f.shorter === 'yes' })
   }
   return out
 }

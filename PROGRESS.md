@@ -518,9 +518,7 @@ the next begins, and gets its part in `CONTENT-REVIEW.md`. Work is on branch `co
 - The N5 path has 121 steps now (two more word lessons).
 
 ### Where it stands (2026-12-24, stopped at the usage limit in the middle of N4)
-- **N5** is on `main` (commit 281feee, tag before it: `before-n5-content` = 5f1118e): 392 questions, words, topics, report. The deploy
-  was still running when this was written: look at the run "Deploy to GitHub Pages" and its `live-smoke` job first. If live-smoke shows
-  a real fault, go back to the tag with a new commit.
+- **N5 is live** (commit 281feee, deployed 2026-12-24; live smoke suite 52 of 52). The tag before it is `before-n5-content` = 5f1118e.
 - **N4** is on the branch `content-questions` only, not on `main`. Its words and topics are done and already live with N5. `content/drills/n4.json`
   holds 395 drafts for the grammar points (mistake, similar) that **no two judges have passed yet**, and N5 has 4 rewrites
   that are not judged either (n5-d-0477 to 0480), so `validate` and `tests/judged.test.ts` fail on this branch until that is done.
@@ -534,3 +532,13 @@ the next begins, and gets its part in `CONTENT-REVIEW.md`. Work is on branch `co
 - **Prepared for N3–N1** in `content/drafts/` (nothing applied, nothing judged): `words3.txt`, `words2.txt`, `words1.txt` (86, 39 and 30 new words with examples),
   `old321.py` (words that go to 舊詞, with what people say now; so far it only prints the matches), `topics321.py` with `topic.py`
   (marks the free topic questions and adds 45 new ones; tried on a copy, wording checks pass), `WRITER-PROMPT.md` (instructions for the writers).
+
+### Review of N5 and of the N4 drafts (2026-12-24): four parts, done in order
+A reviewer read the live N5 questions and the N4 drafts. **Part 1, N5 fixes: done.**
+- 找錯 shows the meaning first, in bold, above the sentence, and asks 要表達上面的意思，哪個地方錯了？: some sentences are good Japanese that
+  says something else (n5-d-0062, 0263, 0264, 0280 …), so only the meaning makes them wrong.
+- Changed under their old ids: 0043, 0093 (音楽をかける), 0098, 0126, 0129, 0137, 0188, 0457. Removed: 0130, 0132, 0151, 0152 (plain
+  readings), 0128 (the visible ろ gives it away). The four waiting rewrites passed. N5 has 391 questions.
+- `scripts/drills.ts`: a draft block with `id:` takes the place of that question. `whole <level>` lists mistakes whose correction leaves
+  a word out of the sentence; `add` and `validate` refuse them unless the draft says `shorter: yes` (`content/drills/shorter.json`).
+- `scripts/judge/rows.ts redo… --only=n5` makes a batch of one level while another is being written.

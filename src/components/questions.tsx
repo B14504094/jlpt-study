@@ -707,13 +707,19 @@ export function builtSentence(q: BuildQuestion, order = q.orders[0]): string {
 /** A sentence of more characters than this is long (four rows of parts on a phone). */
 const SPOT_LONG = 26
 
-/** Error spotting: the sentence in tappable parts. */
+/**
+ * Error spotting: the sentence in tappable parts. The meaning stands first and decides what is wrong: some of the
+ * sentences are good Japanese that says something else.
+ */
 export function SpotView({ q, compact = false, ...choice }: { q: SpotQuestion; compact?: boolean } & ChoiceProps) {
   const t = useT()
   const { revealed, onSelect, locked } = choice
   useNumberKeys(!revealed && !locked, Math.min(q.parts.length, 9), onSelect)
   return (
     <div className={compact ? 'q q-compact' : 'q'}>
+      <div data-testid="spot-meaning" className="mb-2 text-lg font-semibold leading-relaxed">
+        <Loc text={q.translation} block />
+      </div>
       <Instruction>{t('q.spot')}</Instruction>
       <div lang="ja" className="spot" data-long={[...stripFurigana(q.parts.join(''))].length > SPOT_LONG || undefined} data-testid="spot-parts">
         {q.parts.map((p, i) => {
@@ -739,7 +745,6 @@ export function SpotView({ q, compact = false, ...choice }: { q: SpotQuestion; c
           )
         })}
       </div>
-      <Loc text={q.translation} block className="mt-3 text-soft" />
     </div>
   )
 }
