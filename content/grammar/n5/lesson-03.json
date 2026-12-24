@@ -76,11 +76,11 @@
     ],
     "order": [
       {
-        "prefix": "{明日|あした}、",
-        "pieces": ["{田中|たなか}さん", "は{会社|かいしゃ}", "へ{行|い}き", "ません"],
+        "prefix": "{明日|あした}、{父|ちち}",
+        "pieces": ["は", "{会社|かいしゃ}", "へ", "{行|い}きません"],
         "suffix": "。",
-        "en": "Mr. Tanaka won't go to the office tomorrow.",
-        "zhHant": "田中先生明天不去公司。"
+        "en": "My father won’t go to the office tomorrow.",
+        "zhHant": "爸爸明天不去公司。"
       }
     ]
   },
@@ -161,11 +161,11 @@
     ],
     "order": [
       {
-        "prefix": "",
-        "pieces": ["{学校|がっこう}", "で{本|ほん}", "を{読|よ}み", "ました"],
+        "prefix": "{今日|きょう}、{学校|がっこう}",
+        "pieces": ["で", "{日本語|にほんご}の", "{本|ほん}を", "{読|よ}みました"],
         "suffix": "。",
-        "en": "I read a book at school.",
-        "zhHant": "我在學校看了書。"
+        "en": "I read a Japanese book at school today.",
+        "zhHant": "我今天在學校看了日文書。"
       }
     ]
   },
@@ -247,10 +247,10 @@
     "order": [
       {
         "prefix": "{母|はは}は{朝|あさ}、",
-        "pieces": ["{英語|えいご}", "の{本|ほん}", "を{読|よ}み", "ます"],
+        "pieces": ["{英語|えいご}の", "{本|ほん}", "を", "{読|よ}みます"],
         "suffix": "。",
-        "en": "My mother reads English books in the morning.",
-        "zhHant": "我媽媽早上看英文書。"
+        "en": "My mother reads an English book in the morning.",
+        "zhHant": "媽媽早上看英文書。"
       }
     ]
   },
@@ -331,8 +331,8 @@
     ],
     "order": [
       {
-        "prefix": "{父|ちち}は{朝|あさ}、",
-        "pieces": ["{八時|はちじ}", "に{会社|かいしゃ}", "へ{行|い}き", "ます"],
+        "prefix": "{父|ちち}は{朝|あさ}、{八時|はちじ}",
+        "pieces": ["に", "{会社|かいしゃ}", "へ", "{行|い}きます"],
         "suffix": "。",
         "en": "My father goes to the office at eight in the morning.",
         "zhHant": "我爸爸早上八點去公司。"
@@ -417,7 +417,7 @@
     "order": [
       {
         "prefix": "{私|わたし}は{明日|あした}、",
-        "pieces": ["{山田|やまだ}さん", "のうち", "に{行|い}き", "ません"],
+        "pieces": ["{山田|やまだ}さんの", "うち", "に", "{行|い}きません"],
         "suffix": "。",
         "en": "I'm not going to Mr. Yamada's house tomorrow.",
         "zhHant": "我明天不去山田先生家。"
@@ -501,8 +501,8 @@
     ],
     "order": [
       {
-        "prefix": "{私|わたし}はいつも",
-        "pieces": ["このレストラン", "で{昼|ひる}ご{飯|はん}", "を", "{食|た}べます"],
+        "prefix": "{私|わたし}はいつもこのレストラン",
+        "pieces": ["で", "{昼|ひる}ご{飯|はん}", "を", "{食|た}べます"],
         "suffix": "。",
         "en": "I always eat lunch at this restaurant.",
         "zhHant": "我總是在這家餐廳吃午餐。"

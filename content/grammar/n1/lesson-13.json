@@ -144,7 +144,7 @@
     "order": [
       {
         "prefix": "{国民|こくみん}の{声|こえ}を{聞|き}かない{政府|せいふ}の{対応|たいおう}には、",
-        "pieces": ["{強|つよ}い", "{怒|いか}りを", "{禁|きん}じ", "{得|え}ない"],
+        "pieces": ["{強|つよ}い", "{怒|いか}り", "を", "{禁|きん}じ{得|え}ない"],
         "suffix": "。",
         "en": "I cannot help feeling strong anger at the government's response, which ignores the people's voices.",
         "zhHant": "對於政府不聽國民聲音的處置，我難掩強烈的憤怒。"
@@ -220,8 +220,8 @@
     "order": [
       {
         "prefix": "{書類|しょるい}{一枚|いちまい}{出|だ}すのに{三回|さんかい}も{窓口|まどぐち}に{並|なら}ばされるなんて、",
-        "pieces": ["{面倒|めんどう}", "くさい", "ったら", "ありゃ"],
-        "suffix": "しない。",
+        "pieces": ["{面倒|めんどう}くさい", "ったら", "ありゃ", "しない"],
+        "suffix": "。",
         "en": "Having to queue at the counter three times just to hand in one form—what a pain!",
         "zhHant": "只是交一張文件，就要在櫃檯排三次隊，真是麻煩透了。"
       }

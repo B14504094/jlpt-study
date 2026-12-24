@@ -519,11 +519,24 @@ the next begins, and gets its part in `CONTENT-REVIEW.md`. Work is on branch `co
 
 ### Where it stands (2026-12-24)
 - **N5 is live** (commit 281feee, deployed 2026-12-24; live smoke suite 52 of 52). The tag before it is `before-n5-content` = 5f1118e.
-- **N4 is judged and complete** on `content-questions` and goes out together with the N5 fixes and the new practice mix (tag `before-n4-content` = 281feee).
+- **N4 is judged and complete** on `content-questions` and goes out together with the N5 fixes and the new practice mix and the ★ questions cut again
+  (tag `before-n4-content` = the commit that is live then, 5c3309a).
 - N3, N2 and N1 follow one at a time: words, 舊詞, topics, questions, two judges, report, tag, deploy, live smoke.
 - **Prepared for N3–N1** in `content/drafts/` (nothing applied, nothing judged): `words3.txt`, `words2.txt`, `words1.txt` (86, 39 and 30 new words with examples),
   `old321.py` (words that go to 舊詞, with what people say now; so far it only prints the matches), `topics321.py` with `topic.py`
   (marks the free topic questions and adds 45 new ones; tried on a copy, wording checks pass), `WRITER-PROMPT.md` (instructions for the writers).
+
+### ★ questions (2026-12-24)
+- **The boxes stood too high** (a 「。」 after them made the row taller): fixed in `practice.css` (`.slots`), test `e2e/star-boxes.spec.ts`.
+  Live on its own since 5c3309a (tag before it: `before-star-boxes` = 281feee; live smoke 54 of 54).
+- **Odd pieces**: a piece began with a particle stuck to the next word (の先生, に会社), or a verb was cut from its ending (行き／ます).
+  204 of 622 questions were cut again (N5 90 of 125, N4 42, N3 32, N2 20, N1 20); 163 keep their sentence, 41 have a longer or another
+  one with taught words. Ids go by point and place, so saved progress still fits. Two judges read all of them, with planted ones
+  (4 of 4, 3 of 3, 3 of 3 caught by each); six that still had another good order were written again. No ★ question of any level
+  has a second order now.
+- The rule is `scripts/lib/starPieces.ts` (`npm run validate`, `tests/star-pieces.test.ts`): a particle goes with the word before it or
+  stands alone, a word keeps its ending, お／ご and counters stay with their word. Grammar patterns that begin with a particle
+  (に限ります, に足る, が最後) are allowed when they are the pattern of the point.
 
 ### Review of N5 and of the N4 drafts (2026-12-24): four parts, done in order
 A reviewer read the live N5 questions and the N4 drafts. **Part 1, N5 fixes: done.**

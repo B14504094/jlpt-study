@@ -68,8 +68,8 @@
     "order": [
       {
         "prefix": "{一度|いちど}{始|はじ}めたことは、",
-        "pieces": ["どんなに", "{苦|くる}しくても", "やり", "{抜|ぬ}く"],
-        "suffix": "つもりです。",
+        "pieces": ["どんなに", "{苦|くる}しくても", "やり{抜|ぬ}く", "つもり"],
+        "suffix": "です。",
         "en": "Once I've started something, I intend to see it through, no matter how hard it gets.",
         "zhHant": "一旦開始的事，不管多辛苦，我都打算堅持做到底。"
       }
@@ -220,7 +220,7 @@
     "order": [
       {
         "prefix": "あの{日|ひ}{見|み}た{景色|けしき}の{美|うつく}しさは、",
-        "pieces": ["{言葉|ことば}では", "{表|あらわ}し", "がたい", "ものが"],
+        "pieces": ["{言葉|ことば}", "では", "{表|あらわ}しがたい", "ものが"],
         "suffix": "あった。",
         "en": "The beauty of the scenery I saw that day was beyond words.",
         "zhHant": "那天看到的風景之美，實在難以用言語形容。"
@@ -296,8 +296,8 @@
     "order": [
       {
         "prefix": "{彼女|かのじょ}が{一生懸命|いっしょうけんめい}{作|つく}ってくれたので、",
-        "pieces": ["おいしく", "ない", "とは", "{言|い}い"],
-        "suffix": "づらい。",
+        "pieces": ["おいしくない", "と", "は", "{言|い}いづらい"],
+        "suffix": "。",
         "en": "She worked so hard making it for me that I can't bring myself to say it doesn't taste good.",
         "zhHant": "她那麼努力為我做菜，實在說不出口不好吃。"
       }
@@ -372,8 +372,8 @@
     "order": [
       {
         "prefix": "あんなに{難|むずか}しい{試験|しけん}に、",
-        "pieces": ["{一週間|いっしゅうかん}", "{勉強|べんきょう}した", "ぐらいで", "{受|う}かり"],
-        "suffix": "っこないよ。",
+        "pieces": ["{一週間|いっしゅうかん}", "{勉強|べんきょう}した", "ぐらいで", "{受|う}かりっこない"],
+        "suffix": "よ。",
         "en": "There's no way you'll pass an exam that hard after studying for just a week.",
         "zhHant": "那麼難的考試，只讀一個星期怎麼可能考上。"
       }
@@ -448,7 +448,7 @@
     "order": [
       {
         "prefix": "{原因|げんいん}がわからない{以上|いじょう}、",
-        "pieces": ["{対策|たいさく}の", "{立|た}て", "ようが", "ない"],
+        "pieces": ["{対策|たいさく}", "の", "{立|た}てようが", "ない"],
         "suffix": "。",
         "en": "As long as we don't know the cause, there's no way to work out countermeasures.",
         "zhHant": "既然不知道原因，就無從擬定對策。"
@@ -523,8 +523,8 @@
     ],
     "order": [
       {
-        "prefix": "{畑|はたけ}で",
-        "pieces": ["とれ", "たての", "{野菜|やさい}を", "{使|つか}った"],
+        "prefix": "{畑|はたけ}でとれたて",
+        "pieces": ["の", "{野菜|やさい}", "を", "{使|つか}った"],
         "suffix": "サラダが{人気|にんき}です。",
         "en": "The salad made with vegetables fresh from the field is popular.",
         "zhHant": "用剛從田裡採收的蔬菜做成的沙拉很受歡迎。"

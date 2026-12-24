@@ -524,7 +524,7 @@
     "order": [
       {
         "prefix": "{今日|きょう}は、",
-        "pieces": ["{会議|かいぎ}", "{中|ちゅう}の", "{部長|ぶちょう}に", "かわって"],
+        "pieces": ["{会議|かいぎ}{中|ちゅう}の", "{部長|ぶちょう}", "に", "かわって"],
         "suffix": "{私|わたし}がご{説明|せつめい}いたします。",
         "en": "Today I'll explain on behalf of the manager, who is in a meeting.",
         "zhHant": "今天由我代替正在開會的部長來說明。"

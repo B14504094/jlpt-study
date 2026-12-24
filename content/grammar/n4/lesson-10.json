@@ -238,8 +238,8 @@
     "order": [
       {
         "prefix": "{電話|でんわ}で",
-        "pieces": ["{国|くに}の", "{家族|かぞく}と", "{話|はな}せて", "うれし"],
-        "suffix": "かったです。",
+        "pieces": ["{国|くに}の", "{家族|かぞく}と", "{話|はな}せて", "うれしかった"],
+        "suffix": "です。",
         "en": "I was happy that I could talk with my family back home on the phone.",
         "zhHant": "能透過電話和家鄉的家人說話，我很開心。"
       }
@@ -311,8 +311,8 @@
     "order": [
       {
         "prefix": "{先生|せんせい}の",
-        "pieces": ["{質問|しつもん}に", "{答|こた}えられ", "なくて", "{悲|かな}し"],
-        "suffix": "かったです。",
+        "pieces": ["{質問|しつもん}", "に", "{答|こた}えられなくて", "{悲|かな}しかった"],
+        "suffix": "です。",
         "en": "I was sad because I couldn't answer the teacher's question.",
         "zhHant": "因為答不出老師的問題，我覺得很難過。"
       }
@@ -393,8 +393,8 @@
     "order": [
       {
         "prefix": "{台風|たいふう}",
-        "pieces": ["で", "{家|いえ}の", "{窓|まど}が", "{割|わ}れ"],
-        "suffix": "ました。",
+        "pieces": ["で", "{家|いえ}の", "{窓|まど}が", "{割|わ}れました"],
+        "suffix": "。",
         "en": "A window of our house broke because of the typhoon.",
         "zhHant": "因為颱風，我們家的窗戶破了。"
       }

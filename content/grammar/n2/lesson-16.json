@@ -77,7 +77,7 @@
     "order": [
       {
         "prefix": "{年|とし}をとっても、{新|あたら}しいことに{挑戦|ちょうせん}する",
-        "pieces": ["{気持|きも}ちは", "{持|も}ち{続|つづ}け", "たい", "もの"],
+        "pieces": ["{気持|きも}ち", "は", "{持|も}ち{続|つづ}けたい", "もの"],
         "suffix": "です。",
         "en": "Even as I get older, I'd like to keep my eagerness to try new things.",
         "zhHant": "就算上了年紀，也希望能一直保有挑戰新事物的心情。"
@@ -153,7 +153,7 @@
     "order": [
       {
         "prefix": "{何|なん}とかして{今月中|こんげつちゅう}に",
-        "pieces": ["この{仕事|しごと}を", "{終|お}わらせ", "られない", "もの"],
+        "pieces": ["この", "{仕事|しごと}を", "{終|お}わらせられない", "もの"],
         "suffix": "だろうか。",
         "en": "Isn't there some way I can get this job finished within the month?",
         "zhHant": "有沒有什麼辦法能在這個月內把這份工作做完呢？"
@@ -304,8 +304,8 @@
     ],
     "order": [
       {
-        "prefix": "{健康|けんこう}のために、{通勤|つうきん}のときに{一駅|ひとえき}",
-        "pieces": ["{前|まえ}で", "{降|お}りて", "{歩|ある}いてみて", "は"],
+        "prefix": "{健康|けんこう}のために、{通勤|つうきん}のときに",
+        "pieces": ["{一駅|ひとえき}{前|まえ}で", "{降|お}りて", "{歩|ある}いてみて", "は"],
         "suffix": "どうですか。",
         "en": "For your health, why not get off one station early on your commute and walk the rest?",
         "zhHant": "為了健康，通勤時不妨提早一站下車走走看如何？"
@@ -381,7 +381,7 @@
     "order": [
       {
         "prefix": "この{店|みせ}のパンは、{朝早|あさはや}く",
-        "pieces": ["{起|お}きて", "でも", "{買|か}い", "に{行|い}く"],
+        "pieces": ["{起|お}きて", "でも", "{買|か}いに", "{行|い}く"],
         "suffix": "{価値|かち}があります。",
         "en": "The bread at this bakery is worth getting up early to go and buy.",
         "zhHant": "這家店的麵包，就算要早起也值得去買。"

@@ -162,8 +162,8 @@
     "order": [
       {
         "prefix": "わからない{言葉|ことば}は",
-        "pieces": ["{辞書|じしょ}", "で", "{調|しら}べれ", "ば"],
-        "suffix": "わかります。",
+        "pieces": ["{辞書|じしょ}", "で", "{調|しら}べれば", "わかります"],
+        "suffix": "。",
         "en": "If you look up words you don't know in a dictionary, you'll understand them.",
         "zhHant": "不懂的詞只要查字典，就會明白。"
       }
@@ -246,11 +246,11 @@
     ],
     "order": [
       {
-        "prefix": "もし{明日|あした}",
-        "pieces": ["{雨|あめ}", "が", "{降|ふ}った", "ら"],
-        "suffix": "、{出|で}かけません。",
-        "en": "If it rains tomorrow, I won't go out.",
-        "zhHant": "如果明天下雨，我就不出門。"
+        "prefix": "もし{明日|あした}{雨|あめ}",
+        "pieces": ["が", "{降|ふ}ったら", "うち", "に"],
+        "suffix": "います。",
+        "en": "If it rains tomorrow, I’ll stay at home.",
+        "zhHant": "如果明天下雨，我就待在家裡。"
       }
     ]
   },
@@ -323,8 +323,8 @@
     "order": [
       {
         "prefix": "{久|ひさ}しぶりに{大学|だいがく}の",
-        "pieces": ["{友|とも}だち", "に", "{電話|でんわ}し", "たら"],
-        "suffix": "、もう{結婚|けっこん}していました。",
+        "pieces": ["{友|とも}だち", "に", "{電話|でんわ}したら", "もう"],
+        "suffix": "{結婚|けっこん}していました。",
         "en": "When I called a friend from university for the first time in ages, I found out she was already married.",
         "zhHant": "我久違地打電話給大學同學，才知道她已經結婚了。"
       }

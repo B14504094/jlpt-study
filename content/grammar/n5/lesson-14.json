@@ -73,16 +73,16 @@
     ],
     "order": [
       {
-        "prefix": "{父|ちち}は",
-        "pieces": ["まだ", "きょうの{新聞|しんぶん}", "を{読|よ}んでい", "ません"],
+        "prefix": "{父|ちち}はまだ",
+        "pieces": ["きょうの", "{新聞|しんぶん}", "を", "{読|よ}んでいません"],
         "suffix": "。",
         "en": "My father hasn't read today's newspaper yet.",
         "zhHant": "爸爸還沒看今天的報紙。"
       },
       {
-        "prefix": "{子供|こども}たちは",
-        "pieces": ["もう", "{学校|がっこう}", "へ{行|い}き", "ました"],
-        "suffix": "よ。",
+        "prefix": "{子供|こども}たちはもう",
+        "pieces": ["{学校|がっこう}", "へ", "{行|い}きました", "よ"],
+        "suffix": "。",
         "en": "The children have already left for school.",
         "zhHant": "孩子們已經去學校了喔。"
       }
@@ -172,9 +172,9 @@
         "zhHant": "我每天晚上都到十一點左右才睡。"
       },
       {
-        "prefix": "{夏休|なつやす}みに",
-        "pieces": ["{二週間|にしゅうかん}", "ぐらい", "{国|くに}", "へ{帰|かえ}り"],
-        "suffix": "ます。",
+        "prefix": "{夏休|なつやす}みに{二週間|にしゅうかん}",
+        "pieces": ["ぐらい", "{国|くに}", "へ", "{帰|かえ}ります"],
+        "suffix": "。",
         "en": "I'm going back to my home country for about two weeks during summer vacation.",
         "zhHant": "暑假我要回國大約兩個星期。"
       }
@@ -258,14 +258,14 @@
     "order": [
       {
         "prefix": "{一週間|いっしゅうかん}",
-        "pieces": ["に", "{何回|なんかい}", "{洗濯|せんたく}", "をし"],
-        "suffix": "ますか。",
+        "pieces": ["に", "{何回|なんかい}", "{洗濯|せんたく}します", "か"],
+        "suffix": "。",
         "en": "How many times a week do you do the laundry?",
         "zhHant": "你一個星期洗幾次衣服？"
       },
       {
         "prefix": "{歯|は}は",
-        "pieces": ["{一日|いちにち}", "に{三回|さんかい}", "みがき", "ましょう"],
+        "pieces": ["{一日|いちにち}", "に", "{三回|さんかい}", "みがきましょう"],
         "suffix": "。",
         "en": "Let's brush our teeth three times a day.",
         "zhHant": "一天刷三次牙吧。"
@@ -347,17 +347,17 @@
     "order": [
       {
         "prefix": "この",
-        "pieces": ["{漢字|かんじ}", "の{覚|おぼ}え", "{方|かた}", "を"],
+        "pieces": ["{漢字|かんじ}", "の", "{覚|おぼ}え{方|かた}", "を"],
         "suffix": "{教|おし}えてください。",
         "en": "Please teach me how to memorize this kanji.",
         "zhHant": "請教我怎麼記這個漢字。"
       },
       {
         "prefix": "{友|とも}だちに",
-        "pieces": ["おいしい", "コーヒー", "の{入|い}れ{方|かた}", "を{習|なら}い"],
-        "suffix": "ました。",
-        "en": "I learned how to make good coffee from a friend.",
-        "zhHant": "我跟朋友學了怎麼泡出好喝的咖啡。"
+        "pieces": ["この", "{歌|うた}の", "{歌|うた}い{方|かた}", "を"],
+        "suffix": "{習|なら}いました。",
+        "en": "I learned how to sing this song from a friend.",
+        "zhHant": "我跟朋友學了這首歌的唱法。"
       }
     ]
   },
@@ -438,9 +438,9 @@
     ],
     "order": [
       {
-        "prefix": "すみません、",
-        "pieces": ["{駅|えき}", "へ{行|い}き", "たい", "んです"],
-        "suffix": "が、{道|みち}がわかりません。",
+        "prefix": "すみません、{駅|えき}",
+        "pieces": ["へ", "{行|い}きたい", "んです", "が"],
+        "suffix": "、{道|みち}がわかりません。",
         "en": "Excuse me, I'd like to go to the station, but I don't know the way.",
         "zhHant": "不好意思，我想去車站，可是不知道路怎麼走。"
       },
@@ -528,15 +528,15 @@
     "order": [
       {
         "prefix": "{晩|ばん}ご{飯|はん}は",
-        "pieces": ["{駅|えき}の{前|まえ}", "のレストラン", "に", "し"],
-        "suffix": "ましょう。",
+        "pieces": ["{駅|えき}の{前|まえ}の", "レストラン", "に", "しましょう"],
+        "suffix": "。",
         "en": "Let's have dinner at the restaurant in front of the station.",
         "zhHant": "晚餐就去車站前面那家餐廳吧。"
       },
       {
-        "prefix": "あしたの",
-        "pieces": ["{朝|あさ}ご{飯|はん}", "は{何|なに}", "に", "し"],
-        "suffix": "ますか。",
+        "prefix": "あしたの{朝|あさ}ご{飯|はん}",
+        "pieces": ["は", "{何|なに}", "に", "します"],
+        "suffix": "か。",
         "en": "What will you have for breakfast tomorrow?",
         "zhHant": "明天的早餐要吃什麼？"
       }

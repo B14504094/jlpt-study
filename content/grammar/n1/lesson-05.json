@@ -448,8 +448,8 @@
     "order": [
       {
         "prefix": "どんなに{証拠|しょうこ}を{集|あつ}めても、{裁判|さいばん}で",
-        "pieces": ["{認|みと}められ", "なければ", "それ", "まで"],
-        "suffix": "だ。",
+        "pieces": ["{認|みと}められなければ", "それ", "まで", "だ"],
+        "suffix": "。",
         "en": "However much evidence you gather, it's all for nothing if the court doesn't accept it.",
         "zhHant": "無論蒐集了多少證據，在法庭上不被採納也是白費。"
       }

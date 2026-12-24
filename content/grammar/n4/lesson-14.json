@@ -77,8 +77,8 @@
     "order": [
       {
         "prefix": "{部長|ぶちょう}が",
-        "pieces": ["おっしゃった", "ことを", "{忘|わす}れ", "ない"],
-        "suffix": "ようにします。",
+        "pieces": ["おっしゃった", "ことを", "{忘|わす}れない", "ように"],
+        "suffix": "します。",
         "en": "I'll make sure not to forget what the manager said.",
         "zhHant": "我會注意不要忘記部長說的話。"
       }
@@ -152,9 +152,9 @@
     ],
     "order": [
       {
-        "prefix": "{部長|ぶちょう}は",
-        "pieces": ["{何時|なんじ}", "ごろ", "お{帰|かえ}り", "に"],
-        "suffix": "なりますか。",
+        "prefix": "{部長|ぶちょう}",
+        "pieces": ["は", "{何時|なんじ}ごろ", "お{帰|かえ}りに", "なります"],
+        "suffix": "か。",
         "en": "Around what time will the manager go home?",
         "zhHant": "部長大概幾點回家呢？"
       }
@@ -238,7 +238,7 @@
     "order": [
       {
         "prefix": "どうぞ、",
-        "pieces": ["この", "{傘|かさ}を", "お{使|つか}い", "ください"],
+        "pieces": ["こちらの", "{傘|かさ}", "を", "お{使|つか}いください"],
         "suffix": "。",
         "en": "Please, use this umbrella.",
         "zhHant": "請用這把傘吧。"
@@ -313,8 +313,8 @@
     ],
     "order": [
       {
-        "prefix": "これは{田中|たなか}{先生|せんせい}が",
-        "pieces": ["{撮|と}ら", "れた", "{写真|しゃしん}", "です"],
+        "prefix": "これは{田中|たなか}{先生|せんせい}",
+        "pieces": ["が", "{撮|と}られた", "{写真|しゃしん}", "です"],
         "suffix": "か。",
         "en": "Is this a photo that Professor Tanaka took?",
         "zhHant": "這是田中老師拍的照片嗎？"
@@ -399,8 +399,8 @@
     "order": [
       {
         "prefix": "はじめまして。{台湾|たいわん}から",
-        "pieces": ["{来|き}た", "{林|りん}", "と", "{申|もう}し"],
-        "suffix": "ます。",
+        "pieces": ["{来|き}た", "{林|りん}", "と", "{申|もう}します"],
+        "suffix": "。",
         "en": "Nice to meet you. I'm Lin, and I've come from Taiwan.",
         "zhHant": "初次見面，我姓林，從台灣來。"
       }
@@ -483,9 +483,9 @@
     ],
     "order": [
       {
-        "prefix": "{重|おも}そうですね。",
-        "pieces": ["その", "{荷物|にもつ}を", "お{持|も}ち", "し"],
-        "suffix": "ましょうか。",
+        "prefix": "{重|おも}そうですね。その",
+        "pieces": ["{荷物|にもつ}", "を", "お{持|も}ち", "しましょう"],
+        "suffix": "か。",
         "en": "That looks heavy. Shall I carry your luggage for you?",
         "zhHant": "看起來很重呢。我幫您拿行李吧？"
       }
@@ -560,8 +560,8 @@
     "order": [
       {
         "prefix": "はい、",
-        "pieces": ["{青|あお}い", "の", "も", "ござい"],
-        "suffix": "ます。",
+        "pieces": ["{青|あお}い", "の", "も", "ございます"],
+        "suffix": "。",
         "en": "Yes, we have blue ones too.",
         "zhHant": "有的，也有藍色的。"
       }

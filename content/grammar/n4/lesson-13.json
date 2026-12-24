@@ -76,8 +76,8 @@
     ],
     "order": [
       {
-        "prefix": "{弟|おとうと}は{野菜|やさい}が{嫌|きら}いで、",
-        "pieces": ["{肉|にく}", "しか", "{食|た}べ", "ません"],
+        "prefix": "{弟|おとうと}は",
+        "pieces": ["{野菜|やさい}が", "{嫌|きら}いで", "{肉|にく}しか", "{食|た}べません"],
         "suffix": "。",
         "en": "My younger brother hates vegetables and eats nothing but meat.",
         "zhHant": "弟弟討厭蔬菜，只吃肉。"
@@ -456,11 +456,11 @@
     ],
     "order": [
       {
-        "prefix": "{会社|かいしゃ}に{入|はい}って、{今年|ことし}で",
-        "pieces": ["{五年|ごねん}", "{目|め}", "に", "なり"],
-        "suffix": "ます。",
-        "en": "This year will be my fifth year since I joined the company.",
-        "zhHant": "我進公司到今年是第五年。"
+        "prefix": "{今年|ことし}は、{日本|にほん}に",
+        "pieces": ["{来|き}て", "から", "{三年目|さんねんめ}", "です"],
+        "suffix": "。",
+        "en": "This is my third year since I came to Japan.",
+        "zhHant": "今年是我來日本的第三年。"
       }
     ]
   },
@@ -532,9 +532,9 @@
     ],
     "order": [
       {
-        "prefix": "{雨|あめ}が{止|や}むまで、",
-        "pieces": ["{駅前|えきまえ}の", "{喫茶店|きっさてん}", "にでも", "{入|はい}り"],
-        "suffix": "ませんか。",
+        "prefix": "{雨|あめ}が{止|や}むまで、{駅前|えきまえ}の",
+        "pieces": ["{喫茶店|きっさてん}", "に", "でも", "{入|はい}りませんか"],
+        "suffix": "。",
         "en": "Until the rain stops, shall we pop into the café by the station or something?",
         "zhHant": "在雨停之前，要不要先去車站前的咖啡廳坐坐？"
       }

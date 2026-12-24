@@ -162,7 +162,7 @@
     "order": [
       {
         "prefix": "この",
-        "pieces": ["{白|しろ}い", "{紙|かみ}", "を{使|つか}わ", "ないで"],
+        "pieces": ["{白|しろ}い", "{紙|かみ}", "を", "{使|つか}わないで"],
         "suffix": "ください。",
         "en": "Please don't use this white paper.",
         "zhHant": "請不要使用這張白紙。"
@@ -332,15 +332,15 @@
     "order": [
       {
         "prefix": "{日曜日|にちようび}も",
-        "pieces": ["{会社|かいしゃ}", "へ", "{行|い}かなければ", "なり"],
-        "suffix": "ません。",
+        "pieces": ["{会社|かいしゃ}", "へ", "{行|い}かなければ", "なりません"],
+        "suffix": "。",
         "en": "I have to go to the office on Sunday too.",
         "zhHant": "我星期天也必須去公司。"
       },
       {
-        "prefix": "{毎日|まいにち}",
-        "pieces": ["{英語|えいご}を", "{勉強|べんきょう}し", "なければ", "なり"],
-        "suffix": "ません。",
+        "prefix": "{毎日|まいにち}、",
+        "pieces": ["{英語|えいご}", "を", "{勉強|べんきょう}しなければ", "なりません"],
+        "suffix": "。",
         "en": "I have to study English every day.",
         "zhHant": "我每天都必須學習英語。"
       }
@@ -515,11 +515,11 @@
     ],
     "order": [
       {
-        "prefix": "{傘|かさ}",
-        "pieces": ["を", "{持|も}たないで", "{学校|がっこう}", "へ{行|い}"],
-        "suffix": "きました。",
-        "en": "I went to school without taking an umbrella.",
-        "zhHant": "我沒帶傘就去學校了。"
+        "prefix": "{先生|せんせい}は{今日|きょう}、",
+        "pieces": ["{傘|かさ}", "を", "{持|も}たないで", "{来|き}ました"],
+        "suffix": "。",
+        "en": "The teacher came without an umbrella today.",
+        "zhHant": "老師今天沒帶傘就來了。"
       }
     ]
   }

@@ -77,7 +77,7 @@
     "order": [
       {
         "prefix": "{危|あぶ}ないですから、この",
-        "pieces": ["{川|かわ}で", "{泳|およ}が", "ない", "ほうが"],
+        "pieces": ["{川|かわ}", "で", "{泳|およ}がない", "ほうが"],
         "suffix": "いいですよ。",
         "en": "It's dangerous, so you'd better not swim in this river.",
         "zhHant": "很危險，最好不要在這條河裡游泳喔。"
@@ -417,8 +417,8 @@
     "order": [
       {
         "prefix": "{暗|くら}くなる",
-        "pieces": ["{前|まえ}に", "うち", "へ", "{帰|かえ}り"],
-        "suffix": "なさい。",
+        "pieces": ["{前|まえ}に", "うち", "へ", "{帰|かえ}りなさい"],
+        "suffix": "。",
         "en": "Come home before it gets dark.",
         "zhHant": "天黑之前要回家。"
       }

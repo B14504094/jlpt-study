@@ -162,8 +162,8 @@
     "order": [
       {
         "prefix": "{母|はは}に",
-        "pieces": ["{部屋|へや}を", "{片付|かたづ}ける", "ように", "{言|い}われ"],
-        "suffix": "ました。",
+        "pieces": ["{部屋|へや}を", "{片付|かたづ}ける", "ように", "{言|い}われました"],
+        "suffix": "。",
         "en": "My mother told me to tidy up my room.",
         "zhHant": "媽媽叫我整理房間。"
       }
@@ -314,8 +314,8 @@
     "order": [
       {
         "prefix": "{明日|あした}の{会議|かいぎ}までに、この",
-        "pieces": ["レポートを", "{読|よ}ま", "なくちゃ", "いけ"],
-        "suffix": "ない。",
+        "pieces": ["レポート", "を", "{読|よ}まなくちゃ", "いけない"],
+        "suffix": "。",
         "en": "I have to read this report before tomorrow's meeting.",
         "zhHant": "明天開會之前，得把這份報告看完。"
       }
@@ -399,8 +399,8 @@
     "order": [
       {
         "prefix": "{熱|ねつ}がなければ、",
-        "pieces": ["お{風呂|ふろ}に", "{入|はい}って", "も", "かまい"],
-        "suffix": "ませんよ。",
+        "pieces": ["お{風呂|ふろ}に", "{入|はい}って", "も", "かまいません"],
+        "suffix": "よ。",
         "en": "If you don't have a fever, it's fine to take a bath.",
         "zhHant": "如果沒有發燒，洗澡也沒關係喔。"
       }

@@ -599,8 +599,8 @@
     ],
     "order": [
       {
-        "prefix": "この{計画|けいかく}が{成功|せいこう}する",
-        "pieces": ["かどうかは", "{住民|じゅうみん}の", "{協力|きょうりょく}に", "かかって"],
+        "prefix": "この{計画|けいかく}が{成功|せいこう}するかどうか",
+        "pieces": ["は", "{住民|じゅうみん}の", "{協力|きょうりょく}に", "かかって"],
         "suffix": "いる。",
         "en": "Whether this plan succeeds depends on the cooperation of local residents.",
         "zhHant": "這項計畫能否成功，取決於居民的配合。"

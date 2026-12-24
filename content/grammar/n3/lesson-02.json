@@ -144,7 +144,7 @@
     "order": [
       {
         "prefix": "{電話|でんわ}が{鳴|な}ったので、",
-        "pieces": ["{食|た}べ", "かけの", "パンを", "{置|お}いて"],
+        "pieces": ["{食|た}べかけの", "パン", "を", "{置|お}いて"],
         "suffix": "{電話|でんわ}に{出|で}ました。",
         "en": "The phone rang, so I put down the bread I was eating and answered it.",
         "zhHant": "電話響了，所以我放下吃到一半的麵包去接電話。"
@@ -371,8 +371,8 @@
     ],
     "order": [
       {
-        "prefix": "{父|ちち}の{病気|びょうき}は",
-        "pieces": ["{少|すこ}しずつ", "よく", "なり", "つつ"],
+        "prefix": "{父|ちち}の{病気|びょうき}",
+        "pieces": ["は", "{少|すこ}しずつ", "よく", "なりつつ"],
         "suffix": "あります。",
         "en": "My father's illness is slowly getting better.",
         "zhHant": "爸爸的病正在慢慢好轉。"

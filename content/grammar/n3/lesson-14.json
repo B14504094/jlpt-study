@@ -144,7 +144,7 @@
     "order": [
       {
         "prefix": "{駅|えき}で{別|わか}れるとき、{祖母|そぼ}は",
-        "pieces": ["{少|すこ}し", "{悲|かな}し", "げな", "{顔|かお}を"],
+        "pieces": ["{少|すこ}し", "{悲|かな}しげな", "{顔|かお}", "を"],
         "suffix": "していました。",
         "en": "When we said goodbye at the station, my grandmother looked a little sad.",
         "zhHant": "在車站分別的時候，奶奶的表情有點難過。"
@@ -295,11 +295,11 @@
     ],
     "order": [
       {
-        "prefix": "もう{少|すこ}し",
-        "pieces": ["{具体|ぐたい}", "{的|てき}な", "{例|れい}を", "{挙|あ}げて"],
-        "suffix": "{説明|せつめい}してください。",
-        "en": "Please explain by giving a slightly more concrete example.",
-        "zhHant": "請再舉個更具體的例子來說明。"
+        "prefix": "この{説明|せつめい}は{難|むずか}しいです。",
+        "pieces": ["{具体的|ぐたいてき}な", "{例|れい}", "を", "{挙|あ}げて"],
+        "suffix": "ください。",
+        "en": "This explanation is hard to follow. Please give a concrete example.",
+        "zhHant": "這段說明很難懂，請舉個具體的例子。"
       }
     ]
   },
@@ -372,7 +372,7 @@
     "order": [
       {
         "prefix": "{去年|きょねん}{読|よ}んだ",
-        "pieces": ["{小説|しょうせつ}が", "ドラマ", "{化|か}される", "ことに"],
+        "pieces": ["{小説|しょうせつ}", "が", "ドラマ{化|か}される", "ことに"],
         "suffix": "なりました。",
         "en": "The novel I read last year is going to be made into a TV drama.",
         "zhHant": "我去年讀的小說要改編成電視劇了。"

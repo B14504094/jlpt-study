@@ -591,6 +591,10 @@ export function controlRows(types: readonly string[]): Row[] {
   add('rewrite', '', '', [], '学校へ行きます。 【行きます】→ polite negative (ません) ✔ 行かません', 'order')
   add('order', '', '', [], '昨日、【A 友達と】【B 公園で】【C サッカーを】【D しました】。 (I played football in the park with a friend yesterday.)', 'order')
   add('order', '', '', [], '母は【A 毎朝】【B 台所で】【C コーヒーを】【D 飲みます】。 (My mother drinks coffee in the kitchen every morning.)', 'order')
+  add('order', '', '', [], '部屋に【A 先生】【B と】【C 学生】【D が】います。 (A teacher and a student are in the room.)', 'order')
+  add('order', '', '', [], '私は【A 日本の】【B 友達に】【C 手紙を】【D 書きました】。 (I wrote a letter to my friend in Japan.)', 'order')
+  add('order', '', '', [], '姉は【A デパートで】【B 白い】【C シャツを】【D 買いました】。 (My older sister bought a white shirt at the department store.)', 'order')
+  add('order', '', '', [], '学校の【A 前に】【B 高い】【C ビルが】【D あります】。 (There is a tall building in front of the school.)', 'order')
   // The written questions of the lessons: two right answers, a wrong reason, a wrong translation, no mistake at all …
   const DRILLS: [string, string, string[], string][] = [
     ['partner ## 毎朝、新聞を（　）。 ## meaning: I read the newspaper every morning. | 我每天早上看報紙。 ## why: A newspaper is “read”: 新聞を読む. | 報紙要用「読む」。', '読みます', ['見ます', '読んでいます', '食べます'], 'b'],

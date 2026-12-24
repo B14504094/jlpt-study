@@ -524,8 +524,8 @@
     "order": [
       {
         "prefix": "この{役|やく}に{合|あ}う{俳優|はいゆう}は、",
-        "pieces": ["{彼|かれ}を", "おいて", "ほかに", "{考|かんが}えられ"],
-        "suffix": "ない。",
+        "pieces": ["{彼|かれ}", "を", "おいて", "ほかに"],
+        "suffix": "{考|かんが}えられない。",
         "en": "I can't think of any actor but him who would suit this role.",
         "zhHant": "適合這個角色的演員，除了他之外想不到別人。"
       }

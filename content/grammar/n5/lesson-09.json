@@ -76,9 +76,9 @@
     ],
     "order": [
       {
-        "prefix": "{明日|あした}は",
-        "pieces": ["{友|とも}だち", "の", "うちに", "{行|い}か"],
-        "suffix": "ない。",
+        "prefix": "{明日|あした}は{友|とも}だち",
+        "pieces": ["の", "うち", "に", "{行|い}かない"],
+        "suffix": "。",
         "en": "I'm not going to my friend's house tomorrow.",
         "zhHant": "明天不去朋友家。"
       }
@@ -161,9 +161,9 @@
     ],
     "order": [
       {
-        "prefix": "{昨日|きのう}は",
-        "pieces": ["{英語|えいご}", "の", "{宿題|しゅくだい}を", "し"],
-        "suffix": "なかった。",
+        "prefix": "{昨日|きのう}は{英語|えいご}",
+        "pieces": ["の", "{宿題|しゅくだい}", "を", "しなかった"],
+        "suffix": "。",
         "en": "I didn't do my English homework yesterday.",
         "zhHant": "昨天沒寫英文作業。"
       }
@@ -247,8 +247,8 @@
     "order": [
       {
         "prefix": "この{映画|えいが}を",
-        "pieces": ["{見|み}た", "こと", "が", "あり"],
-        "suffix": "ますか。",
+        "pieces": ["{見|み}た", "こと", "が", "あります"],
+        "suffix": "か。",
         "en": "Have you ever seen this movie?",
         "zhHant": "你看過這部電影嗎？"
       },
@@ -339,8 +339,8 @@
     "order": [
       {
         "prefix": "{日曜日|にちようび}は{友|とも}だちに{会|あ}ったり、",
-        "pieces": ["{本|ほん}", "を", "{読|よ}んだり", "し"],
-        "suffix": "ました。",
+        "pieces": ["{本|ほん}", "を", "{読|よ}んだり", "しました"],
+        "suffix": "。",
         "en": "On Sunday I met a friend, read a book and so on.",
         "zhHant": "星期天見見朋友、看看書。"
       }

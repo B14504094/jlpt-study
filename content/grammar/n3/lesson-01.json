@@ -399,8 +399,8 @@
     "order": [
       {
         "prefix": "{一度|いちど}",
-        "pieces": ["{会|あ}って", "からで", "ないと", "どんな"],
-        "suffix": "{人|ひと}かわかりません。",
+        "pieces": ["{会|あ}って", "からでないと", "どんな", "{人|ひと}か"],
+        "suffix": "わかりません。",
         "en": "You can't tell what kind of person someone is until you've met them once.",
         "zhHant": "沒有先見過一次面，是不會知道對方是什麼樣的人的。"
       }

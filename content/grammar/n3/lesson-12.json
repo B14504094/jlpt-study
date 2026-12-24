@@ -68,7 +68,7 @@
     "order": [
       {
         "prefix": "すみません、この{書類|しょるい}の",
-        "pieces": ["{意味|いみ}を", "{教|おし}えて", "もらえ", "ません"],
+        "pieces": ["{意味|いみ}", "を", "{教|おし}えて", "もらえません"],
         "suffix": "か。",
         "en": "Excuse me, could you tell me what this document means?",
         "zhHant": "不好意思，可以請你告訴我這份文件的意思嗎？"
@@ -296,8 +296,8 @@
     "order": [
       {
         "prefix": "{行|い}きたくないなら、はっきり",
-        "pieces": ["{行|い}かない", "って", "{言|い}え", "ば"],
-        "suffix": "いいのに。",
+        "pieces": ["{行|い}かない", "って", "{言|い}えば", "いい"],
+        "suffix": "のに。",
         "en": "If she doesn't want to go, she should just say clearly that she isn't going.",
         "zhHant": "不想去的話，清楚說『不去』不就好了嘛。"
       }
@@ -447,9 +447,9 @@
     ],
     "order": [
       {
-        "prefix": "{犬|いぬ}が{走|はし}りたそうだったので、{広|ひろ}い{公園|こうえん}で",
-        "pieces": ["{自由|じゆう}に", "{走|はし}ら", "せて", "あげ"],
-        "suffix": "ました。",
+        "prefix": "{犬|いぬ}が{走|はし}りたそうだったので、{広|ひろ}い{公園|こうえん}",
+        "pieces": ["で", "{自由|じゆう}に", "{走|はし}らせて", "あげました"],
+        "suffix": "。",
         "en": "The dog looked like it wanted to run, so I let it run freely in a big park.",
         "zhHant": "狗看起來很想跑，所以我讓牠在大公園裡自由地跑。"
       }

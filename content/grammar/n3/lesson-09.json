@@ -296,8 +296,8 @@
     "order": [
       {
         "prefix": "{仕事|しごと}を{始|はじ}めたばかりの{頃|ころ}は、",
-        "pieces": ["{電話|でんわ}の", "{取|と}り{方|かた}", "さえ", "わかり"],
-        "suffix": "ませんでした。",
+        "pieces": ["{電話|でんわ}の", "{取|と}り{方|かた}", "さえ", "わかりませんでした"],
+        "suffix": "。",
         "en": "When I had just started working, I didn't even know how to answer the phone.",
         "zhHant": "剛開始工作的時候，我連怎麼接電話都不知道。"
       }
@@ -372,8 +372,8 @@
     "order": [
       {
         "prefix": "{今度|こんど}",
-        "pieces": ["こそ", "{本当|ほんとう}の", "{気持|きも}ちを", "{伝|つた}え"],
-        "suffix": "たいです。",
+        "pieces": ["こそ", "{本当|ほんとう}の", "{気持|きも}ちを", "{伝|つた}えたい"],
+        "suffix": "です。",
         "en": "This time, for sure, I want to say how I really feel.",
         "zhHant": "這次我一定要說出真正的心意。"
       }

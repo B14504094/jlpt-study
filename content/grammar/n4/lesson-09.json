@@ -76,9 +76,9 @@
     ],
     "order": [
       {
-        "prefix": "{父|ちち}は{毎晩|まいばん}、{好|す}きな",
-        "pieces": ["お{酒|さけ}を", "{飲|の}み", "ながら", "テレビ"],
-        "suffix": "を{見|み}ています。",
+        "prefix": "{父|ちち}は{毎晩|まいばん}、{好|す}きなお{酒|さけ}",
+        "pieces": ["を", "{飲|の}みながら", "テレビを", "{見|み}て"],
+        "suffix": "います。",
         "en": "Every night my father watches TV while drinking his favorite drink.",
         "zhHant": "爸爸每天晚上都一邊喝他喜歡的酒，一邊看電視。"
       }
@@ -501,8 +501,8 @@
     ],
     "order": [
       {
-        "prefix": "{雨|あめ}が",
-        "pieces": ["{降|ふ}り", "{始|はじ}めた", "ので", "{急|いそ}いで"],
+        "prefix": "{雨|あめ}",
+        "pieces": ["が", "{降|ふ}り{始|はじ}めた", "ので", "{急|いそ}いで"],
         "suffix": "{帰|かえ}りました。",
         "en": "It started to rain, so I hurried home.",
         "zhHant": "開始下雨了，所以我趕快回家。"
@@ -587,8 +587,8 @@
     "order": [
       {
         "prefix": "{音楽|おんがく}が{鳴|な}ると、",
-        "pieces": ["{教室|きょうしつ}に", "いた", "{子|こ}どもたちが", "{歌|うた}い"],
-        "suffix": "{出|だ}しました。",
+        "pieces": ["{教室|きょうしつ}に", "いた", "{子|こ}どもたちが", "{歌|うた}い{出|だ}しました"],
+        "suffix": "。",
         "en": "When the music started, the children in the classroom suddenly began to sing.",
         "zhHant": "音樂一響起，教室裡的孩子們就唱起歌來了。"
       }

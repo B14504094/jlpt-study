@@ -237,8 +237,8 @@
     ],
     "order": [
       {
-        "prefix": "たとえ{何度|なんど}",
-        "pieces": ["{失敗|しっぱい}", "しても", "あきらめ", "ない"],
+        "prefix": "たとえ",
+        "pieces": ["{何度|なんど}", "{失敗|しっぱい}", "しても", "あきらめない"],
         "suffix": "つもりです。",
         "en": "No matter how many times I fail, I don't intend to give up.",
         "zhHant": "就算失敗再多次，我也不打算放棄。"
@@ -399,8 +399,8 @@
     "order": [
       {
         "prefix": "{今|いま}から",
-        "pieces": ["{急|いそ}いだ", "と", "しても", "{間|ま}に"],
-        "suffix": "{合|あ}わないと{思|おも}います。",
+        "pieces": ["{急|いそ}いだ", "と", "しても", "{間|ま}に{合|あ}わない"],
+        "suffix": "と{思|おも}います。",
         "en": "Even if we hurry now, I don't think we'll make it.",
         "zhHant": "就算現在趕過去，我想也來不及了。"
       }

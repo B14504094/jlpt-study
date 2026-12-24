@@ -73,14 +73,9 @@
     ],
     "order": [
       {
-        "prefix": "あした、いっしょ",
-        "pieces": [
-          "に",
-          "{新|あたら}しい",
-          "デパートへ",
-          "{行|い}き"
-        ],
-        "suffix": "ませんか。",
+        "prefix": "あした、いっしょに",
+        "pieces": ["{新|あたら}しい", "デパート", "へ", "{行|い}きませんか"],
+        "suffix": "。",
         "en": "Would you like to go to the new department store together tomorrow?",
         "zhHant": "明天要不要一起去新開的百貨公司？"
       }
@@ -168,11 +163,11 @@
     ],
     "order": [
       {
-        "prefix": "あした、",
-        "pieces": ["いっしょに", "{駅|えき}", "で", "{会|あ}い"],
-        "suffix": "ましょう。",
-        "en": "Let's meet at the station together tomorrow.",
-        "zhHant": "明天我們一起在車站見面吧。"
+        "prefix": "あした、{十時|じゅうじ}に",
+        "pieces": ["デパートの", "{前|まえ}", "で", "{会|あ}いましょう"],
+        "suffix": "。",
+        "en": "Let’s meet in front of the department store at ten tomorrow.",
+        "zhHant": "明天十點在百貨公司前面見面吧。"
       }
     ]
   },
@@ -259,8 +254,8 @@
     "order": [
       {
         "prefix": "",
-        "pieces": ["{駅|えき}", "の{前|まえ}", "で", "{待|ま}ち"],
-        "suffix": "ましょうか。",
+        "pieces": ["{駅|えき}の", "{前|まえ}", "で", "{待|ま}ちましょうか"],
+        "suffix": "。",
         "en": "Shall I wait in front of the station?",
         "zhHant": "我在車站前面等你好嗎？"
       }
@@ -350,13 +345,8 @@
     "order": [
       {
         "prefix": "{来年|らいねん}、{日本|にほん}の",
-        "pieces": [
-          "{会社|かいしゃ}",
-          "で",
-          "{働|はたら}き",
-          "たい"
-        ],
-        "suffix": "です。",
+        "pieces": ["{会社|かいしゃ}", "で", "{働|はたら}きたい", "です"],
+        "suffix": "。",
         "en": "Next year I want to work at a Japanese company.",
         "zhHant": "明年我想在日本的公司工作。"
       }
@@ -537,15 +527,15 @@
     "order": [
       {
         "prefix": "わたしは{店|みせ}へ",
-        "pieces": ["{切手|きって}", "を", "{買|か}い", "に"],
-        "suffix": "{行|い}きます。",
+        "pieces": ["{切手|きって}", "を", "{買|か}いに", "{行|い}きます"],
+        "suffix": "。",
         "en": "I'm going to the shop to buy stamps.",
         "zhHant": "我要去店裡買郵票。"
       },
       {
-        "prefix": "リンさんは{日本|にほん}へ",
-        "pieces": ["{日本語|にほんご}の", "{勉強|べんきょう}", "に", "{来|き}"],
-        "suffix": "ました。",
+        "prefix": "リンさんは{日本|にほん}",
+        "pieces": ["へ", "{日本語|にほんご}の", "{勉強|べんきょう}に", "{来|き}ました"],
+        "suffix": "。",
         "en": "Ms. Lin came to Japan to study Japanese.",
         "zhHant": "林小姐來日本學日文。"
       }

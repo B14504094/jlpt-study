@@ -68,8 +68,8 @@
     "order": [
       {
         "prefix": "{予算|よさん}が{足|た}りないので、",
-        "pieces": ["{計画|けいかく}の", "{内容|ないよう}を", "{変更|へんこう}せ", "ざるを"],
-        "suffix": "{得|え}ません。",
+        "pieces": ["{計画|けいかく}の", "{内容|ないよう}を", "{変更|へんこう}せざるを", "{得|え}ません"],
+        "suffix": "。",
         "en": "The budget isn't enough, so we have no choice but to change the content of the plan.",
         "zhHant": "預算不夠，我們不得不變更計畫的內容。"
       }
@@ -296,7 +296,7 @@
     "order": [
       {
         "prefix": "あんなにひどいことを{言|い}われたら、",
-        "pieces": ["{私|わたし}だって", "{黙|だま}って", "はいられ", "ない"],
+        "pieces": ["{私|わたし}だって", "{黙|だま}って", "は", "いられない"],
         "suffix": "よ。",
         "en": "If someone said something that awful to me, even I couldn't just keep quiet.",
         "zhHant": "被說了那麼過分的話，就算是我也不會默不作聲啊。"
@@ -524,7 +524,7 @@
     "order": [
       {
         "prefix": "{未来|みらい}の{子|こ}どもたちのために、",
-        "pieces": ["{美|うつく}しい", "{自然|しぜん}を", "{残|のこ}さ", "ねば"],
+        "pieces": ["{美|うつく}しい", "{自然|しぜん}", "を", "{残|のこ}さねば"],
         "suffix": "ならない。",
         "en": "We must preserve the beauty of nature for the children of the future.",
         "zhHant": "為了未來的孩子們，我們必須留下美麗的大自然。"

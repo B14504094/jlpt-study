@@ -302,8 +302,8 @@
     "order": [
       {
         "prefix": "{部屋|へや}が{暗|くら}いので、",
-        "pieces": ["カーテンを", "{開|あ}けて", "{明|あか}るく", "し"],
-        "suffix": "ましょう。",
+        "pieces": ["カーテンを", "{開|あ}けて", "{明|あか}るく", "しましょう"],
+        "suffix": "。",
         "en": "The room is dark, so let's open the curtains and brighten it up.",
         "zhHant": "房間很暗，我們把窗簾拉開，讓它亮一點吧。"
       }

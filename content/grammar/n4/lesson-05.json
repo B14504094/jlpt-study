@@ -162,7 +162,7 @@
     "order": [
       {
         "prefix": "{明日|あした}は{早|はや}く{出|で}かけるので、",
-        "pieces": ["{荷物|にもつ}を", "{準備|じゅんび}し", "ておく", "つもり"],
+        "pieces": ["{荷物|にもつ}を", "{準備|じゅんび}して", "おく", "つもり"],
         "suffix": "です。",
         "en": "I'm leaving early tomorrow, so I plan to get my bags ready in advance.",
         "zhHant": "明天要早點出門，所以我打算先把行李準備好。"
@@ -332,8 +332,8 @@
     "order": [
       {
         "prefix": "{友達|ともだち}に",
-        "pieces": ["{借|か}りた", "{本|ほん}を", "なくして", "しまい"],
-        "suffix": "ました。",
+        "pieces": ["{借|か}りた", "{本|ほん}を", "なくして", "しまいました"],
+        "suffix": "。",
         "en": "I lost the book I borrowed from my friend.",
         "zhHant": "我把跟朋友借的書弄丟了。"
       }

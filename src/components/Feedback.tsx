@@ -69,7 +69,7 @@ export function Verdict({ outcome, id, ref }: { outcome: Outcome; id?: string; r
 function sentenceEnd(group: Element | null | undefined): number {
   const answers = group?.querySelector('.answers')
   if (answers) return answers.getBoundingClientRect().top - 16
-  const own = group?.querySelector('.typed, .spot + *, [data-testid="build-answer"], [data-testid="parts-prompt"], .q-word, .pattern')
+  const own = group?.querySelector('.typed, .spot, [data-testid="build-answer"], [data-testid="parts-prompt"], .q-word, .pattern')
   return own ? own.getBoundingClientRect().bottom + 8 : 0
 }
 

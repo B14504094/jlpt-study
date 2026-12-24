@@ -600,8 +600,8 @@
     "order": [
       {
         "prefix": "お{支払|しはら}いは、",
-        "pieces": ["{来月|らいげつ}", "{末|すえ}に", "なっても", "{差|さ}し{支|つか}え"],
-        "suffix": "ありません。",
+        "pieces": ["{来月|らいげつ}{末|すえ}", "に", "なっても", "{差|さ}し{支|つか}えありません"],
+        "suffix": "。",
         "en": "It's fine if payment is made as late as the end of next month.",
         "zhHant": "款項延到下個月底再付也無妨。"
       }

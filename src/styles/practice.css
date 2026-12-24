@@ -377,6 +377,12 @@
   }
 
   /* Find the mistake: the sentence itself is what is tapped. */
+  .spot-mean {
+    margin-bottom: 0.5rem;
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 1.625;
+  }
   .spot {
     display: flex;
     flex-wrap: wrap;
@@ -869,6 +875,19 @@
     /* A sentence in parts is tall, and its translation has to stay above the feedback. */
     .stage[data-kind='spot'] .stage-main::before {
       flex: none;
+    }
+    /* A long one: smaller, closer, and a short part no wider than a finger needs. */
+    .spot-mean[data-long] {
+      margin-bottom: 0.25rem;
+      font-size: 1rem;
+      line-height: 1.45;
+    }
+    .spot[data-long] {
+      row-gap: 1.0625rem;
+      padding-top: 1.0625rem;
+    }
+    .spot[data-long] .spot-part {
+      min-width: 2.75rem;
     }
     .stage:not([data-kind='type']) .stage-under {
       padding-top: 0.5rem;

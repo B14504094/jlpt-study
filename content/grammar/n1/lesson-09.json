@@ -219,8 +219,8 @@
     ],
     "order": [
       {
-        "prefix": "{前回|ぜんかい}の{調査|ちょうさ}{結果|けっか}を",
-        "pieces": ["{踏|ふ}まえ", "た", "{新|あら}たな", "{計画|けいかく}"],
+        "prefix": "{前回|ぜんかい}の{調査|ちょうさ}{結果|けっか}",
+        "pieces": ["を", "{踏|ふ}まえた", "{新|あら}たな", "{計画|けいかく}"],
         "suffix": "を{立|た}てた。",
         "en": "We drew up a new plan based on the results of the previous survey.",
         "zhHant": "我們根據上次的調查結果，擬定了新的計畫。"
@@ -599,8 +599,8 @@
     ],
     "order": [
       {
-        "prefix": "{同|おな}じ{内容|ないよう}でも{相手|あいて}を",
-        "pieces": ["{言|い}い", "よう", "によっては", "{怒|おこ}らせて"],
+        "prefix": "{同|おな}じ{内容|ないよう}でも{相手|あいて}",
+        "pieces": ["を", "{言|い}いよう", "によっては", "{怒|おこ}らせて"],
         "suffix": "しまう。",
         "en": "Even if the content is the same, depending on how you put it, you can end up making the other person angry.",
         "zhHant": "即使內容相同，說法不對也可能惹對方生氣。"

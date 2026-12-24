@@ -169,14 +169,14 @@
     "order": [
       {
         "prefix": "",
-        "pieces": ["{田中|たなか}さん", "の{会社|かいしゃ}は", "どこ", "です"],
+        "pieces": ["{田中|たなか}さんの", "{会社|かいしゃ}は", "どこ", "です"],
         "suffix": "か。",
         "en": "Where is Mr. Tanaka's company?",
         "zhHant": "田中先生的公司在哪裡？"
       },
       {
         "prefix": "",
-        "pieces": ["あそこは", "{日本語|にほんご}", "の{学校|がっこう}", "です"],
+        "pieces": ["あそこは", "{日本語|にほんご}の", "{学校|がっこう}", "です"],
         "suffix": "。",
         "en": "That place over there is a Japanese language school.",
         "zhHant": "那裡是日語學校。"
@@ -257,15 +257,15 @@
     ],
     "order": [
       {
-        "prefix": "ビルの",
-        "pieces": ["{中|なか}", "にレストラン", "が", "あります"],
+        "prefix": "このビル",
+        "pieces": ["に", "{日本|にほん}の", "レストランが", "あります"],
         "suffix": "か。",
-        "en": "Is there a restaurant in the building?",
-        "zhHant": "大樓裡有餐廳嗎？"
+        "en": "Is there a Japanese restaurant in this building?",
+        "zhHant": "這棟大樓裡有日本餐廳嗎？"
       },
       {
-        "prefix": "",
-        "pieces": ["あそこに", "{私|わたし}の", "{友達|ともだち}", "がいます"],
+        "prefix": "あそこ",
+        "pieces": ["に", "{私|わたし}の", "{友達|ともだち}が", "います"],
         "suffix": "。",
         "en": "My friend is over there.",
         "zhHant": "我的朋友在那裡。"
@@ -346,15 +346,15 @@
     ],
     "order": [
       {
-        "prefix": "",
-        "pieces": ["{本|ほん}は", "{部屋|へや}", "の{中|なか}", "にあります"],
+        "prefix": "{私|わたし}の{本|ほん}は",
+        "pieces": ["{部屋|へや}", "の", "{中|なか}に", "あります"],
         "suffix": "。",
-        "en": "The book is in the room.",
-        "zhHant": "書在房間裡。"
+        "en": "My book is in the room.",
+        "zhHant": "我的書在房間裡。"
       },
       {
-        "prefix": "",
-        "pieces": ["{子供|こども}は", "{家|いえ}", "の{中|なか}", "にいます"],
+        "prefix": "{子供|こども}",
+        "pieces": ["は", "{家|いえ}の", "{中|なか}に", "います"],
         "suffix": "。",
         "en": "The child is in the house.",
         "zhHant": "小孩在家裡。"
@@ -427,14 +427,14 @@
     "order": [
       {
         "prefix": "",
-        "pieces": ["{部屋|へや}に", "{先生|せんせい}", "と{学生|がくせい}", "がいます"],
-        "suffix": "。",
-        "en": "There are a teacher and a student in the room.",
-        "zhHant": "房間裡有老師和學生。"
+        "pieces": ["{田中|たなか}さん", "と", "あの", "{人|ひと}は"],
+        "suffix": "{学生|がくせい}です。",
+        "en": "Tanaka and that person are students.",
+        "zhHant": "田中和那個人是學生。"
       },
       {
-        "prefix": "",
-        "pieces": ["リンさん", "とキムさん", "は", "{学生|がくせい}じゃ"],
+        "prefix": "リンさん",
+        "pieces": ["と", "キムさんは", "{学生|がくせい}", "じゃ"],
         "suffix": "ありません。",
         "en": "Ms. Lin and Mr. Kim are not students.",
         "zhHant": "林小姐和金先生不是學生。"
@@ -516,8 +516,8 @@
     "order": [
       {
         "prefix": "{部屋|へや}の{中|なか}に",
-        "pieces": ["{本|ほん}や", "{服|ふく}", "など", "があります"],
-        "suffix": "。",
+        "pieces": ["{本|ほん}や", "{服|ふく}", "など", "が"],
+        "suffix": "あります。",
         "en": "There are books, clothes and so on in the room.",
         "zhHant": "房間裡有書和衣服等等。"
       },

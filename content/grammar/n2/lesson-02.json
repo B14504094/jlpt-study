@@ -68,7 +68,7 @@
     "order": [
       {
         "prefix": "{悪|わる}いこととは",
-        "pieces": ["{分|わ}かり", "つつも", "{同僚|どうりょう}の", "{失敗|しっぱい}を"],
+        "pieces": ["{分|わ}かりつつも", "{同僚|どうりょう}", "の", "{失敗|しっぱい}を"],
         "suffix": "{笑|わら}ってしまいました。",
         "en": "I knew it wasn't nice, but I couldn't help laughing at my colleague's mistake.",
         "zhHant": "雖然知道這樣不好，我還是忍不住笑了同事的失誤。"
@@ -524,8 +524,8 @@
     "order": [
       {
         "prefix": "この{作家|さっか}は、{小説|しょうせつ}を",
-        "pieces": ["{五十年|ごじゅうねん}", "に", "わたって", "{書|か}き"],
-        "suffix": "{続|つづ}けてきました。",
+        "pieces": ["{五十年|ごじゅうねん}", "に", "わたって", "{書|か}き{続|つづ}けて"],
+        "suffix": "きました。",
         "en": "This author has been writing novels for fifty years.",
         "zhHant": "這位作家五十年來持續創作小說。"
       }

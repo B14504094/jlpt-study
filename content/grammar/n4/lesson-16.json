@@ -153,8 +153,8 @@
     "order": [
       {
         "prefix": "{昨日|きのう}、",
-        "pieces": ["{夢|ゆめ}", "みたいな", "{話|はなし}を", "{聞|き}き"],
-        "suffix": "ました。",
+        "pieces": ["{夢|ゆめ}", "みたいな", "{話|はなし}を", "{聞|き}きました"],
+        "suffix": "。",
         "en": "Yesterday I heard some news that sounded too good to be true.",
         "zhHant": "昨天聽到一件好得像做夢一樣的事。"
       }
@@ -229,8 +229,8 @@
     "order": [
       {
         "prefix": "もっと",
-        "pieces": ["{学生|がくせい}", "らしい", "{服|ふく}を", "{着|き}"],
-        "suffix": "なさい。",
+        "pieces": ["{学生|がくせい}", "らしい", "{服|ふく}を", "{着|き}なさい"],
+        "suffix": "。",
         "en": "Wear clothes that are more suitable for a student.",
         "zhHant": "穿得更像個學生一點。"
       }
@@ -390,7 +390,7 @@
     "order": [
       {
         "prefix": "あのとき、{先生|せんせい}に",
-        "pieces": ["{相談|そうだん}", "して", "よかった", "と{思|おも}って"],
+        "pieces": ["{相談|そうだん}して", "よかった", "と", "{思|おも}って"],
         "suffix": "います。",
         "en": "I think it was a good thing I talked it over with my teacher back then.",
         "zhHant": "我覺得那時候找老師商量真是太好了。"

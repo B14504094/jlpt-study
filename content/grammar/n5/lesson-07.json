@@ -76,16 +76,16 @@
     ],
     "order": [
       {
-        "prefix": "うち",
-        "pieces": ["へ", "{帰|かえ}って", "おいしい", "{晩|ばん}ご{飯|はん}"],
-        "suffix": "を{作|つく}ります。",
+        "prefix": "うちへ",
+        "pieces": ["{帰|かえ}って", "おいしい", "{晩|ばん}ご{飯|はん}を", "{作|つく}ります"],
+        "suffix": "。",
         "en": "I'll go home and make a delicious dinner.",
         "zhHant": "我要回家做好吃的晚餐。"
       },
       {
-        "prefix": "{毎朝|まいあさ}パン",
-        "pieces": ["を", "{食|た}べて", "おいしい", "コーヒー"],
-        "suffix": "を{飲|の}みます。",
+        "prefix": "{毎朝|まいあさ}、パンを",
+        "pieces": ["{食|た}べて", "おいしい", "コーヒーを", "{飲|の}みます"],
+        "suffix": "。",
         "en": "Every morning I eat bread and drink delicious coffee.",
         "zhHant": "我每天早上吃麵包，喝好喝的咖啡。"
       }
@@ -253,11 +253,11 @@
     ],
     "order": [
       {
-        "prefix": "{母|はは}は{今|いま}、",
-        "pieces": ["{家|いえ}", "で", "{晩|ばん}ご{飯|はん}を", "{作|つく}って"],
+        "prefix": "{母|はは}は{今|いま}、{家|いえ}",
+        "pieces": ["で", "{晩|ばん}ご{飯|はん}", "を", "{作|つく}って"],
         "suffix": "います。",
         "en": "My mother is making dinner at home now.",
-        "zhHant": "我媽媽現在在家裡做晚餐。"
+        "zhHant": "媽媽現在正在家裡做晚餐。"
       }
     ]
   },
@@ -509,8 +509,8 @@
     "order": [
       {
         "prefix": "{学校|がっこう}では",
-        "pieces": ["テレビ", "を", "{見|み}ては", "いけ"],
-        "suffix": "ません。",
+        "pieces": ["テレビ", "を", "{見|み}ては", "いけません"],
+        "suffix": "。",
         "en": "You must not watch TV at school.",
         "zhHant": "在學校不可以看電視。"
       }

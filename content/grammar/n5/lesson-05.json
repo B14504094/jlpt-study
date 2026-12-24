@@ -94,9 +94,9 @@
     ],
     "order": [
       {
-        "prefix": "いいえ、",
-        "pieces": ["この", "{映画|えいが}は", "{面白|おもしろ}く", "ない"],
-        "suffix": "です。",
+        "prefix": "いいえ、この",
+        "pieces": ["{映画|えいが}", "は", "{面白|おもしろ}くない", "です"],
+        "suffix": "。",
         "en": "No, this movie is not interesting.",
         "zhHant": "不，這部電影不有趣。"
       }
@@ -283,15 +283,15 @@
     "order": [
       {
         "prefix": "きのうの",
-        "pieces": ["{夜|よる}は", "{寒|さむ}く", "なかった", "です"],
+        "pieces": ["{夜|よる}", "は", "{寒|さむ}くなかった", "です"],
         "suffix": "。",
         "en": "Last night was not cold.",
         "zhHant": "昨天晚上不冷。"
       },
       {
-        "prefix": "",
-        "pieces": ["その", "{部屋|へや}は", "きれい", "じゃありません"],
-        "suffix": "でした。",
+        "prefix": "その",
+        "pieces": ["{部屋|へや}", "は", "きれい", "じゃありませんでした"],
+        "suffix": "。",
         "en": "That room was not clean.",
         "zhHant": "那個房間不乾淨。"
       }
@@ -384,8 +384,8 @@
     "order": [
       {
         "prefix": "デパートで",
-        "pieces": ["{白|しろ}い", "シャツ", "を", "{買|か}い"],
-        "suffix": "ました。",
+        "pieces": ["{白|しろ}い", "シャツ", "を", "{買|か}いました"],
+        "suffix": "。",
         "en": "I bought a white shirt at the department store.",
         "zhHant": "我在百貨公司買了白襯衫。"
       },
@@ -567,8 +567,8 @@
     ],
     "order": [
       {
-        "prefix": "わたしの{家|いえ}は",
-        "pieces": ["{部屋|へや}", "が", "{多|おお}く", "ない"],
+        "prefix": "わたしの",
+        "pieces": ["{家|いえ}", "は", "{部屋|へや}が", "{多|おお}くない"],
         "suffix": "です。",
         "en": "My house doesn't have many rooms.",
         "zhHant": "我家的房間不多。"

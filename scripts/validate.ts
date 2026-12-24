@@ -36,6 +36,7 @@ import { drillProblems, itemsOf, lostWords } from './lib/drills.ts'
 import { computeManifest, levelCounts, sameCounts } from './lib/manifest.ts'
 import { readOldWords } from './lib/oldWords.ts'
 import { computeParticles, loadTokenizer, PARTICLES_FILE } from './lib/particles.ts'
+import { starProblems } from './lib/starPieces.ts'
 import {
   AHEAD_FILE,
   FormDetector,
@@ -453,6 +454,11 @@ else {
 }
 
 const tokenizer = await loadTokenizer()
+
+// ★ questions: a particle never starts a piece with the next word stuck to it, and a word keeps its ending.
+for (const [level, file] of grammar)
+  for (const p of file.points)
+    p.order.forEach((o, i) => add(`grammar/${level.toLowerCase()}.json`, `${p.id} ${p.pattern}`, starProblems(tokenizer, o, [p.pattern, p.formation]).map((m) => `order[${i}]: ${m}`)))
 
 // The romaji of words with a particle は / へ / を (konnichiwa), found by the tokenizer.
 if (!existsSync(PARTICLES_FILE)) problems.push('particles.json is missing (run npm run data:particles)')

@@ -74,7 +74,7 @@
     "order": [
       {
         "prefix": "{東京|とうきょう}より",
-        "pieces": ["{私|わたし}の", "{町|まち}", "のほう", "が"],
+        "pieces": ["{私|わたし}の{町|まち}", "の", "ほう", "が"],
         "suffix": "{小|ちい}さいです。",
         "en": "My town is smaller than Tokyo.",
         "zhHant": "我住的城鎮比東京小。"
@@ -156,7 +156,7 @@
     "order": [
       {
         "prefix": "{海|うみ}と",
-        "pieces": ["{山|やま}と", "どちら", "のほうが", "{好|す}き"],
+        "pieces": ["{山|やま}", "と", "どちらが", "{好|す}き"],
         "suffix": "ですか。",
         "en": "Which do you like better, the sea or the mountains?",
         "zhHant": "海邊和山上，你比較喜歡哪一個？"
@@ -238,7 +238,7 @@
     "order": [
       {
         "prefix": "{色|いろ}",
-        "pieces": ["の{中|なか}で", "{青|あお}", "がいちばん", "{好|す}き"],
+        "pieces": ["の", "{中|なか}で", "{青|あお}が", "いちばん{好|す}き"],
         "suffix": "です。",
         "en": "Of all colours, I like blue best.",
         "zhHant": "所有顏色當中，我最喜歡藍色。"
@@ -319,9 +319,9 @@
     ],
     "order": [
       {
-        "prefix": "{歯|は}に{悪|わる}いですから、{甘|あま}い{物|もの}を",
-        "pieces": ["{食|た}べ", "すぎ", "ないで", "ください"],
-        "suffix": "。",
+        "prefix": "{歯|は}に{悪|わる}いですから、",
+        "pieces": ["{甘|あま}い", "{物|もの}", "を", "{食|た}べすぎないで"],
+        "suffix": "ください。",
         "en": "It's bad for your teeth, so please don't eat too many sweet things.",
         "zhHant": "對牙齒不好，所以請不要吃太多甜食。"
       }
@@ -402,8 +402,8 @@
     "order": [
       {
         "prefix": "この",
-        "pieces": ["{町|まち}の", "{冬|ふゆ}は", "あまり", "{寒|さむ}く"],
-        "suffix": "ありません。",
+        "pieces": ["{町|まち}の", "{冬|ふゆ}は", "あまり", "{寒|さむ}くありません"],
+        "suffix": "。",
         "en": "Winters in this town are not very cold.",
         "zhHant": "這個城鎮的冬天不太冷。"
       }
@@ -484,10 +484,10 @@
     "order": [
       {
         "prefix": "お{金|かね}があまりなかったので、パンを",
-        "pieces": ["{一|ひと}つ", "だけ", "{買|か}い", "ました"],
+        "pieces": ["{一|ひと}つ", "だけ", "{買|か}って", "{帰|かえ}りました"],
         "suffix": "。",
-        "en": "I didn't have much money, so I bought just one bread roll.",
-        "zhHant": "因為錢不多，所以只買了一個麵包。"
+        "en": "I didn’t have much money, so I bought just one piece of bread and went home.",
+        "zhHant": "因為沒什麼錢，我只買了一個麵包就回家了。"
       }
     ]
   }

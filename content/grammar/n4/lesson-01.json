@@ -77,8 +77,8 @@
     "order": [
       {
         "prefix": "{私|わたし}は{辛|から}い",
-        "pieces": ["{料理|りょうり}", "が", "{食|た}べられ", "ない"],
-        "suffix": "んです。",
+        "pieces": ["{料理|りょうり}", "が", "{食|た}べられない", "んです"],
+        "suffix": "。",
         "en": "I can't eat spicy food.",
         "zhHant": "我沒辦法吃辣的料理。"
       }
@@ -162,8 +162,8 @@
     "order": [
       {
         "prefix": "{遠|とお}くから",
-        "pieces": ["{電車|でんしゃ}", "の", "{音|おと}が", "{聞|き}こえ"],
-        "suffix": "ます。",
+        "pieces": ["{電車|でんしゃ}", "の", "{音|おと}が", "{聞|き}こえます"],
+        "suffix": "。",
         "en": "I can hear the sound of a train in the distance.",
         "zhHant": "遠處傳來電車的聲音。"
       }
@@ -502,8 +502,8 @@
     "order": [
       {
         "prefix": "{日本|にほん}の{会社|かいしゃ}で",
-        "pieces": ["{働|はたら}く", "ために", "{日本語|にほんご}を", "{勉強|べんきょう}し"],
-        "suffix": "ています。",
+        "pieces": ["{働|はたら}く", "ために", "{日本語|にほんご}を", "{勉強|べんきょう}して"],
+        "suffix": "います。",
         "en": "I'm studying Japanese in order to work at a Japanese company.",
         "zhHant": "我為了在日本的公司工作而學日語。"
       }

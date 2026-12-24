@@ -146,7 +146,7 @@ test('switching profile changes the kanji steps and lessons, and keeps all progr
   await expect(page.getByTestId('lesson-kanji')).toHaveCount(0)
 })
 
-test('a reader of Chinese is asked the readings of the kanji in a vocabulary lesson', async ({ page }) => {
+test('a reader of Chinese is asked for readings in a vocabulary lesson, with at most one single kanji to type', async ({ page }) => {
   await page.addInitScript(() => {
     if (!localStorage.getItem('jlpt.settings.v1'))
       localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang: 'zh-Hant', reader: 'chinese' }, version: 1 }))
@@ -154,11 +154,12 @@ test('a reader of Chinese is asked the readings of the kanji in a vocabulary les
   await page.goto(`./#/practice/N5/vocab/${vocabN5.find((v) => v.word === '山')!.lesson}`)
   const question = page.getByTestId('question')
   await expect(question).toBeVisible()
-  // Walk the session until a question asks to type a kanji's reading; a lesson of new kanji has four of them.
-  let found = false
-  for (let i = 0; i < 20 && !found; i++) {
-    found = await question.getByText(zh['q.kanjiType']).isVisible()
-    if (found) break
+  // Walk the whole session: words to read, and at most one 「輸入這個漢字的一個讀音」 (a wrong one comes back once).
+  let readings = 0
+  const kanji = new Set<string>()
+  for (let i = 0; i < 40 && (await question.count()); i++) {
+    if (await question.getByText(zh['q.kanjiType']).isVisible()) kanji.add((await question.innerText()).replace(/\s+/g, ''))
+    if (await question.getByText(zh['q.kanjiRead']).or(question.getByText(zh['q.type'])).first().isVisible()) readings++
     const kind = await question.getAttribute('data-kind')
     if ((await answerHandsOn(page, kind)) !== undefined) continue
     if (kind === 'flash') {
@@ -173,8 +174,10 @@ test('a reader of Chinese is asked the readings of the kanji in a vocabulary les
     else break
     await expect(page.getByTestId('feedback')).toBeVisible()
     await page.getByTestId('next').click()
+    await expect(page.getByTestId('feedback')).toHaveCount(0)
   }
-  expect(found).toBe(true)
+  expect(readings).toBeGreaterThan(0)
+  expect(kanji.size).toBeLessThanOrEqual(1)
 })
 
 const asReader = (page: Page, reader: 'chinese' | 'other') =>

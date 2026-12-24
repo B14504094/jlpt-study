@@ -67,9 +67,9 @@
     ],
     "order": [
       {
-        "prefix": "この{本|ほん}は{厚|あつ}いので、",
-        "pieces": ["{一週間|いっしゅうかん}で", "{読|よ}み", "きれる", "かどうか"],
-        "suffix": "{心配|しんぱい}です。",
+        "prefix": "この{本|ほん}は{厚|あつ}いので、{一週間|いっしゅうかん}",
+        "pieces": ["で", "{読|よ}みきれる", "かどうか", "{心配|しんぱい}"],
+        "suffix": "です。",
         "en": "This book is thick, so I'm worried whether I can finish it in a week.",
         "zhHant": "這本書很厚，我擔心一個星期能不能讀完。"
       }
@@ -144,8 +144,8 @@
     "order": [
       {
         "prefix": "{答|こた}えが{違|ちが}っていたので、{最初|さいしょ}から",
-        "pieces": ["{問題|もんだい}を", "{解|と}き", "{直|なお}す", "ことに"],
-        "suffix": "しました。",
+        "pieces": ["{問題|もんだい}を", "{解|と}き{直|なお}す", "ことに", "しました"],
+        "suffix": "。",
         "en": "My answer was wrong, so I decided to work the problem out again from the beginning.",
         "zhHant": "答案錯了，所以我決定從頭重新解題。"
       }
@@ -220,8 +220,8 @@
     "order": [
       {
         "prefix": "どのレストランにするか、",
-        "pieces": ["{家族|かぞく}", "みんなで", "{話|はな}し", "{合|あ}って"],
-        "suffix": "{決|き}めましょう。",
+        "pieces": ["{家族|かぞく}", "みんなで", "{話|はな}し{合|あ}って", "{決|き}めましょう"],
+        "suffix": "。",
         "en": "Let's talk it over as a whole family and decide which restaurant to go to.",
         "zhHant": "要去哪家餐廳，全家人一起商量決定吧。"
       }
@@ -296,8 +296,8 @@
     "order": [
       {
         "prefix": "{父|ちち}は{朝|あさ}から",
-        "pieces": ["{何|なに}か", "{考|かんが}え", "{込|こ}んで", "いる"],
-        "suffix": "ようです。",
+        "pieces": ["{何|なに}か", "{考|かんが}え{込|こ}んで", "いる", "よう"],
+        "suffix": "です。",
         "en": "My father seems to have been lost in thought about something since this morning.",
         "zhHant": "爸爸好像從早上就一直在沉思什麼。"
       }
@@ -371,9 +371,9 @@
     ],
     "order": [
       {
-        "prefix": "{昨日|きのう}は{忙|いそが}しくて、{朝|あさ}から{晩|ばん}まで",
-        "pieces": ["{立|た}ち", "っぱなし", "だった", "ので"],
-        "suffix": "とても{疲|つか}れました。",
+        "prefix": "{昨日|きのう}は{忙|いそが}しくて、{朝|あさ}",
+        "pieces": ["から", "{晩|ばん}まで", "{立|た}ちっぱなし", "だった"],
+        "suffix": "ので、とても{疲|つか}れました。",
         "en": "Yesterday was busy; I was on my feet from morning till night, so I was exhausted.",
         "zhHant": "昨天很忙，從早到晚一直站著，所以累壞了。"
       }
@@ -448,8 +448,8 @@
     "order": [
       {
         "prefix": "{書|か}いた{作文|さくぶん}を{先生|せんせい}に{見|み}せたら、",
-        "pieces": ["{間違|まちが}い", "だらけ", "だと", "{言|い}われ"],
-        "suffix": "ました。",
+        "pieces": ["{間違|まちが}い", "だらけ", "だと", "{言|い}われました"],
+        "suffix": "。",
         "en": "When I showed my essay to the teacher, I was told it was full of mistakes.",
         "zhHant": "我把寫好的作文拿給老師看，結果被說錯誤百出。"
       }
@@ -523,8 +523,8 @@
     ],
     "order": [
       {
-        "prefix": "{冬|ふゆ}は{寒|さむ}くて{外|そと}に{出|で}ないので、",
-        "pieces": ["{運動|うんどう}", "{不足|ぶそく}に", "なり", "がち"],
+        "prefix": "{冬|ふゆ}は{寒|さむ}くて{外|そと}に",
+        "pieces": ["{出|で}ない", "ので", "{運動不足|うんどうぶそく}に", "なりがち"],
         "suffix": "です。",
         "en": "In winter it's cold and I don't go out, so I tend not to get enough exercise.",
         "zhHant": "冬天很冷又不出門，所以常常運動不足。"

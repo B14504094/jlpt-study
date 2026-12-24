@@ -77,8 +77,8 @@
     "order": [
       {
         "prefix": "{私|わたし}は{先生|せんせい}に",
-        "pieces": ["{日本語|にほんご}の", "{作文|さくぶん}を", "{褒|ほ}め", "られ"],
-        "suffix": "ました。",
+        "pieces": ["{日本語|にほんご}の", "{作文|さくぶん}", "を", "{褒|ほ}められました"],
+        "suffix": "。",
         "en": "My teacher praised my Japanese composition.",
         "zhHant": "我的日語作文被老師稱讚了。"
       }
@@ -162,8 +162,8 @@
     "order": [
       {
         "prefix": "{電車|でんしゃ}で{隣|となり}に",
-        "pieces": ["{座|すわ}った", "{人|ひと}に", "{足|あし}を", "けられ"],
-        "suffix": "ました。",
+        "pieces": ["{座|すわ}った", "{人|ひと}に", "{足|あし}を", "けられました"],
+        "suffix": "。",
         "en": "On the train, the person sitting next to me kicked my foot.",
         "zhHant": "在電車上，我的腳被坐在旁邊的人踢到了。"
       }
@@ -246,9 +246,9 @@
     ],
     "order": [
       {
-        "prefix": "この{旅行|りょこう}の{予定|よてい}は",
-        "pieces": ["{生徒|せいと}", "たち", "によって", "{決|き}められ"],
-        "suffix": "ました。",
+        "prefix": "この{旅行|りょこう}の{予定|よてい}",
+        "pieces": ["は", "{生徒|せいと}たち", "によって", "{決|き}められました"],
+        "suffix": "。",
         "en": "The plans for this trip were decided by the students.",
         "zhHant": "這次旅行的行程是由學生們決定的。"
       }
@@ -332,8 +332,8 @@
     "order": [
       {
         "prefix": "{母|はは}は{弟|おとうと}に",
-        "pieces": ["{嫌|きら}いな", "{野菜|やさい}を", "{食|た}べ", "させ"],
-        "suffix": "ました。",
+        "pieces": ["{嫌|きら}いな", "{野菜|やさい}", "を", "{食|た}べさせました"],
+        "suffix": "。",
         "en": "My mother made my little brother eat the vegetables he dislikes.",
         "zhHant": "媽媽叫弟弟吃他討厭的蔬菜。"
       }
@@ -417,7 +417,7 @@
     "order": [
       {
         "prefix": "{昨日|きのう}は{社長|しゃちょう}に",
-        "pieces": ["{夜|よる}", "{遅|おそ}くまで", "{働|はたら}か", "された"],
+        "pieces": ["{夜|よる}", "{遅|おそ}く", "まで", "{働|はたら}かされた"],
         "suffix": "んです。",
         "en": "Yesterday the company president made me work until late at night.",
         "zhHant": "昨天被社長逼著工作到很晚。"
@@ -587,8 +587,8 @@
     "order": [
       {
         "prefix": "{子|こ}どもは",
-        "pieces": ["{苦|にが}い", "{薬|くすり}を", "{飲|の}み", "たがり"],
-        "suffix": "ません。",
+        "pieces": ["{苦|にが}い", "{薬|くすり}", "を", "{飲|の}みたがりません"],
+        "suffix": "。",
         "en": "Children don't like to take bitter medicine.",
         "zhHant": "小孩子都不想吃苦苦的藥。"
       }
@@ -672,7 +672,7 @@
     "order": [
       {
         "prefix": "この{町|まち}は",
-        "pieces": ["{駅|えき}が", "{近|ちか}くて", "{住|す}み", "やすい"],
+        "pieces": ["{駅|えき}", "が", "{近|ちか}くて", "{住|す}みやすい"],
         "suffix": "です。",
         "en": "This town is close to the station and easy to live in.",
         "zhHant": "這個小鎮離車站很近，住起來很方便。"

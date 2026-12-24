@@ -229,7 +229,7 @@
     "order": [
       {
         "prefix": "その{一言|ひとこと}が、",
-        "pieces": ["{大|おお}きな", "{問題|もんだい}に", "なり", "かねない"],
+        "pieces": ["{大|おお}きな", "{問題|もんだい}", "に", "なりかねない"],
         "suffix": "から{気|き}をつけてください。",
         "en": "That one remark could turn into a big problem, so please be careful.",
         "zhHant": "那一句話很可能演變成大問題，請小心。"
@@ -381,7 +381,7 @@
     "order": [
       {
         "prefix": "{専門家|せんもんか}によると、この{地域|ちいき}でも",
-        "pieces": ["{大|おお}きな", "{地震|じしん}が", "{起|お}こり", "{得|う}る"],
+        "pieces": ["{大|おお}きな", "{地震|じしん}", "が", "{起|お}こり{得|う}る"],
         "suffix": "そうだ。",
         "en": "According to experts, a major earthquake could happen in this area too.",
         "zhHant": "根據專家的說法，這個地區也可能發生大地震。"
@@ -457,8 +457,8 @@
     "order": [
       {
         "prefix": "{申|もう}し{訳|わけ}ございませんが、",
-        "pieces": ["そのような", "ご{希望|きぼう}には", "お{応|こた}え", "いたし"],
-        "suffix": "かねます。",
+        "pieces": ["そのような", "ご{希望|きぼう}には", "お{応|こた}え", "いたしかねます"],
+        "suffix": "。",
         "en": "I'm very sorry, but we are unable to meet a request like that.",
         "zhHant": "非常抱歉，這樣的要求恕我們無法配合。"
       }

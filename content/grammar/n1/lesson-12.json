@@ -68,7 +68,7 @@
     "order": [
       {
         "prefix": "その{写真|しゃしん}は、{見|み}る{者|もの}に",
-        "pieces": ["{戦争|せんそう}の", "{悲惨|ひさん}さを", "{感|かん}じさせ", "ずには"],
+        "pieces": ["{戦争|せんそう}の", "{悲惨|ひさん}さ", "を", "{感|かん}じさせずには"],
         "suffix": "おかない。",
         "en": "That photograph cannot fail to make those who see it feel the horror of war.",
         "zhHant": "那張照片必定讓看到的人感受到戰爭的悲慘。"
@@ -144,7 +144,7 @@
     "order": [
       {
         "prefix": "{部下|ぶか}のミスとはいえ、{上司|じょうし}として",
-        "pieces": ["{責任|せきにん}を", "{取|と}ら", "ずには", "すまない"],
+        "pieces": ["{責任|せきにん}", "を", "{取|と}らずには", "すまない"],
         "suffix": "だろう。",
         "en": "It may have been a subordinate's mistake, but as their boss, he'll have to take responsibility.",
         "zhHant": "雖說是部屬的失誤，身為上司恐怕也得負起責任吧。"
@@ -296,8 +296,8 @@
     "order": [
       {
         "prefix": "{時間|じかん}を{守|まも}ることは、{社会人|しゃかいじん}として",
-        "pieces": ["{欠|か}く", "べから", "ざる", "{条件|じょうけん}"],
-        "suffix": "の{一|ひと}つである。",
+        "pieces": ["{欠|か}く", "べからざる", "{条件|じょうけん}", "の"],
+        "suffix": "{一|ひと}つである。",
         "en": "Being punctual is one of the indispensable conditions for a working adult.",
         "zhHant": "守時是身為社會人士不可或缺的條件之一。"
       }
@@ -524,7 +524,7 @@
     "order": [
       {
         "prefix": "{娘|むすめ}がどうしても{欲|ほ}しいと{言|い}うなら、",
-        "pieces": ["{買|か}って", "やら", "ない", "ものでもない"],
+        "pieces": ["{買|か}って", "やらない", "ものでも", "ない"],
         "suffix": "。",
         "en": "If my daughter really wants it that badly, I suppose I might buy it for her.",
         "zhHant": "如果女兒真的那麼想要，買給她也不是不行。"

@@ -144,8 +144,8 @@
     "order": [
       {
         "prefix": "{彼|かれ}は",
-        "pieces": ["{試合|しあい}に", "{勝|か}た", "んが", "ため"],
-        "suffix": "には{手段|しゅだん}を{選|えら}ばなかった。",
+        "pieces": ["{試合|しあい}に", "{勝|か}たんが", "ため", "には"],
+        "suffix": "{手段|しゅだん}を{選|えら}ばなかった。",
         "en": "He would stop at nothing in order to win the match.",
         "zhHant": "他為了贏得比賽不擇手段。"
       }
@@ -220,7 +220,7 @@
     "order": [
       {
         "prefix": "{彼|かれ}は「お{前|まえ}のせいだ」と",
-        "pieces": ["{言|い}わ", "ん", "ばかりの", "{目|め}つきで"],
+        "pieces": ["{言|い}わん", "ばかりの", "{目|め}つき", "で"],
         "suffix": "{私|わたし}をにらんだ。",
         "en": "He glared at me with a look that said 'This is your fault.'",
         "zhHant": "他用一副『都是你害的』的眼神瞪著我。"

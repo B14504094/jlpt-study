@@ -65,17 +65,17 @@
     "order": [
       {
         "prefix": "",
-        "pieces": ["{山田|やまだ}", "さんは", "{先生|せんせい}", "です"],
+        "pieces": ["{父|ちち}の", "{名前|なまえ}は", "{山田|やまだ}", "です"],
         "suffix": "。",
-        "en": "Ms. Yamada is a teacher.",
-        "zhHant": "山田小姐是老師。"
+        "en": "My father’s name is Yamada.",
+        "zhHant": "爸爸的名字是山田。"
       },
       {
         "prefix": "",
-        "pieces": ["{学校|がっこう}は", "8{時|じ}", "{半|はん}", "です"],
+        "pieces": ["これは", "{私|わたし}の", "{学校|がっこう}", "です"],
         "suffix": "。",
-        "en": "School is at 8:30.",
-        "zhHant": "學校是八點半。"
+        "en": "This is my school.",
+        "zhHant": "這是我的學校。"
       }
     ]
   },
@@ -252,17 +252,17 @@
     "order": [
       {
         "prefix": "すみません、",
-        "pieces": ["これは", "だれ", "の{本|ほん}", "です"],
+        "pieces": ["これは", "だれの", "{本|ほん}", "です"],
         "suffix": "か。",
         "en": "Excuse me, whose book is this?",
         "zhHant": "不好意思，這是誰的書？"
       },
       {
         "prefix": "",
-        "pieces": ["お", "{名前|なまえ}は", "{何|なん}", "です"],
+        "pieces": ["{先生|せんせい}の", "お{名前|なまえ}は", "{何|なに}", "です"],
         "suffix": "か。",
-        "en": "What is your name?",
-        "zhHant": "請問您叫什麼名字？"
+        "en": "What is the teacher’s name?",
+        "zhHant": "老師叫什麼名字？"
       }
     ]
   },
@@ -348,10 +348,10 @@
       },
       {
         "prefix": "",
-        "pieces": ["これも", "100", "{円|えん}", "です"],
+        "pieces": ["これも", "{田中|たなか}さんの", "{本|ほん}", "です"],
         "suffix": "か。",
-        "en": "Is this one 100 yen too?",
-        "zhHant": "這個也是一百日圓嗎？"
+        "en": "Is this Tanaka’s book, too?",
+        "zhHant": "這也是田中的書嗎？"
       }
     ]
   },
@@ -430,14 +430,14 @@
     "order": [
       {
         "prefix": "",
-        "pieces": ["あれは", "だれ", "の{本|ほん}", "です"],
-        "suffix": "か。",
-        "en": "Whose book is that over there?",
-        "zhHant": "那是誰的書？"
+        "pieces": ["あれは", "{母|はは}の", "{学校|がっこう}", "です"],
+        "suffix": "。",
+        "en": "That over there is my mother’s school.",
+        "zhHant": "那是媽媽的學校。"
       },
       {
         "prefix": "{私|わたし}の",
-        "pieces": ["{母|はは}は", "{英語|えいご}", "の{先生|せんせい}", "です"],
+        "pieces": ["{母|はは}は", "{英語|えいご}の", "{先生|せんせい}", "です"],
         "suffix": "。",
         "en": "My mother is an English teacher.",
         "zhHant": "我媽媽是英文老師。"
@@ -529,7 +529,7 @@
       },
       {
         "prefix": "",
-        "pieces": ["あれは", "{田中|たなか}さん", "の{本|ほん}", "じゃ"],
+        "pieces": ["あれは", "{田中|たなか}さんの", "{本|ほん}", "じゃ"],
         "suffix": "ありません。",
         "en": "That over there is not Mr. Tanaka's book.",
         "zhHant": "那不是田中先生的書。"

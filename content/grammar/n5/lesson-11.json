@@ -237,9 +237,9 @@
     ],
     "order": [
       {
-        "prefix": "{風邪|かぜ}を",
-        "pieces": ["{引|ひ}きました", "が", "{学校|がっこう}へ", "{行|い}き"],
-        "suffix": "ました。",
+        "prefix": "{風邪|かぜ}を{引|ひ}きました",
+        "pieces": ["が", "{学校|がっこう}", "へ", "{行|い}きました"],
+        "suffix": "。",
         "en": "I caught a cold, but I went to school.",
         "zhHant": "我感冒了，但還是去了學校。"
       }
@@ -402,8 +402,8 @@
     "order": [
       {
         "prefix": "{朝|あさ}、{時間|じかん}が",
-        "pieces": ["ない", "ときは", "パンを", "{食|た}べ"],
-        "suffix": "ます。",
+        "pieces": ["ない", "ときは", "パン", "を"],
+        "suffix": "{食|た}べます。",
         "en": "In the morning, when I don't have time, I eat bread.",
         "zhHant": "早上沒時間的時候，我就吃麵包。"
       }
@@ -475,10 +475,10 @@
     "order": [
       {
         "prefix": "コーヒーを{二|ふた}つください。それから、",
-        "pieces": ["{牛乳|ぎゅうにゅう}", "も", "お{願|ねが}い", "し"],
-        "suffix": "ます。",
-        "en": "Two coffees, please. And milk too, please.",
-        "zhHant": "請給我兩杯咖啡。另外也請給我牛奶。"
+        "pieces": ["この", "パン", "も", "ください"],
+        "suffix": "。",
+        "en": "Two coffees, please. And this bread too, please.",
+        "zhHant": "請給我兩杯咖啡。還有，這個麵包也請給我。"
       }
     ]
   }

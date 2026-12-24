@@ -68,6 +68,7 @@ for (const size of SIZES)
     parts: [
       ['grammar:N4:4', 'order'],
       ['grammar:N3:5', 'spot'],
+      ['grammar:N2:9', 'spot'],
       ['grammar:N4:3', 'build'],
     ],
   }))

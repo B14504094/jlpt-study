@@ -296,8 +296,8 @@
     "order": [
       {
         "prefix": "お{世話|せわ}になった{先生|せんせい}に、{結局|けっきょく}",
-        "pieces": ["お{礼|れい}を", "{言|い}え", "ず", "じまい"],
-        "suffix": "だった。",
+        "pieces": ["お{礼|れい}", "も", "{言|い}えずじまい", "だった"],
+        "suffix": "。",
         "en": "In the end, I never managed to thank the teacher who had done so much for me.",
         "zhHant": "到最後，還是沒能向照顧過我的老師道謝。"
       }

@@ -77,10 +77,10 @@
     "order": [
       {
         "prefix": "{家|いえ}から{会社|かいしゃ}まで{二時間|にじかん}もかかるなら、",
-        "pieces": ["{早|はや}く", "{出|で}かけ", "なければならない", "わけ"],
+        "pieces": ["{朝|あさ}", "{早|はや}く", "{出|で}かけなければならない", "わけ"],
         "suffix": "ですね。",
-        "en": "If it takes two hours from home to the office, that means you have to leave early.",
-        "zhHant": "從家裡到公司要花兩個小時的話，也就是說必須很早出門呢。"
+        "en": "If it takes two hours from home to work, no wonder you have to leave early in the morning.",
+        "zhHant": "從家裡到公司要花兩個小時的話，難怪早上得早點出門。"
       }
     ]
   },
@@ -305,8 +305,8 @@
     "order": [
       {
         "prefix": "{部長|ぶちょう}に{頼|たの}まれた{仕事|しごと}なので、",
-        "pieces": ["{途中|とちゅう}で", "やめる", "わけには", "いき"],
-        "suffix": "ません。",
+        "pieces": ["{途中|とちゅう}で", "やめる", "わけには", "いきません"],
+        "suffix": "。",
         "en": "It's a job my manager asked me to do, so I can't give up halfway.",
         "zhHant": "這是部長交代的工作，總不能做到一半就放棄。"
       }

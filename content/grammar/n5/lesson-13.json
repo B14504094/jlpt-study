@@ -73,16 +73,16 @@
     ],
     "order": [
       {
-        "prefix": "{妹|いもうと}は",
-        "pieces": ["{料理|りょうり}", "が{上手|じょうず}", "に", "なり"],
-        "suffix": "ました。",
+        "prefix": "{妹|いもうと}は{料理|りょうり}",
+        "pieces": ["が", "{上手|じょうず}", "に", "なりました"],
+        "suffix": "。",
         "en": "My little sister has gotten good at cooking.",
         "zhHant": "我妹妹變得很會做菜。"
       },
       {
         "prefix": "{兄|あに}は",
-        "pieces": ["{大学|だいがく}", "の{先生|せんせい}", "に", "なり"],
-        "suffix": "ました。",
+        "pieces": ["{大学|だいがく}の", "{先生|せんせい}", "に", "なりました"],
+        "suffix": "。",
         "en": "My older brother became a university teacher.",
         "zhHant": "我哥哥當上了大學老師。"
       }
@@ -153,15 +153,15 @@
     ],
     "order": [
       {
-        "prefix": "カレーを",
-        "pieces": ["{二|ふた}つ", "と", "コーヒー", "を{一|ひと}つ"],
-        "suffix": "ください。",
-        "en": "Two curries and one coffee, please.",
-        "zhHant": "請給我兩份咖哩和一杯咖啡。"
+        "prefix": "すみません、カレー",
+        "pieces": ["を", "{二|ふた}つ", "と", "コーヒーを"],
+        "suffix": "{一|ひと}つください。",
+        "en": "Excuse me, two curries and one coffee, please.",
+        "zhHant": "不好意思，請給我兩份咖哩和一杯咖啡。"
       },
       {
         "prefix": "あの",
-        "pieces": ["{白|しろ}い", "シャツ", "を{一枚|いちまい}", "ください"],
+        "pieces": ["{白|しろ}い", "シャツを", "{一枚|いちまい}", "ください"],
         "suffix": "。",
         "en": "One of those white shirts over there, please.",
         "zhHant": "我要一件那邊的白襯衫。"
@@ -242,16 +242,16 @@
     ],
     "order": [
       {
-        "prefix": "わたしは",
-        "pieces": ["{会社|かいしゃ}の{人|ひと}", "からお{菓子|かし}", "を", "もらい"],
-        "suffix": "ました。",
+        "prefix": "わたしは{会社|かいしゃ}の{人|ひと}",
+        "pieces": ["から", "お{菓子|かし}", "を", "もらいました"],
+        "suffix": "。",
         "en": "I got some sweets from someone at work.",
         "zhHant": "我收到公司同事送的點心。"
       },
       {
-        "prefix": "{誕生日|たんじょうび}に",
-        "pieces": ["{姉|あね}", "がセーター", "を", "くれ"],
-        "suffix": "ました。",
+        "prefix": "{誕生日|たんじょうび}に{姉|あね}",
+        "pieces": ["が", "セーター", "を", "くれました"],
+        "suffix": "。",
         "en": "My older sister gave me a sweater for my birthday.",
         "zhHant": "生日的時候，姊姊送了我一件毛衣。"
       }
@@ -331,16 +331,16 @@
     ],
     "order": [
       {
-        "prefix": "きのうは",
-        "pieces": ["どうして", "{学校|がっこう}", "へ{来|き}", "ません"],
-        "suffix": "でしたか。",
-        "en": "Why didn't you come to school yesterday?",
-        "zhHant": "你昨天為什麼沒來學校？"
+        "prefix": "きのうはどうして",
+        "pieces": ["{私|わたし}の", "うち", "へ", "{来|き}ませんでした"],
+        "suffix": "か。",
+        "en": "Why didn’t you come to my house yesterday?",
+        "zhHant": "你昨天為什麼沒來我家？"
       },
       {
         "prefix": "{机|つくえ}の",
-        "pieces": ["{上|うえ}", "に{何|なに}", "が", "あり"],
-        "suffix": "ますか。",
+        "pieces": ["{上|うえ}", "に", "{何|なに}が", "あります"],
+        "suffix": "か。",
         "en": "What is on the desk?",
         "zhHant": "桌子上有什麼？"
       }
@@ -420,11 +420,11 @@
     ],
     "order": [
       {
-        "prefix": "きのうの{晩|ばん}ご{飯|はん}で",
-        "pieces": ["{何|なに}", "も", "{飲|の}み", "ません"],
-        "suffix": "でした。",
-        "en": "I didn't drink anything at dinner yesterday.",
-        "zhHant": "昨天吃晚餐時我什麼都沒喝。"
+        "prefix": "{冷蔵庫|れいぞうこ}の",
+        "pieces": ["{中|なか}に", "は", "{何|なに}も", "ありません"],
+        "suffix": "。",
+        "en": "There is nothing in the fridge.",
+        "zhHant": "冰箱裡什麼都沒有。"
       },
       {
         "prefix": "{兄|あに}は{駅|えき}で",
@@ -512,18 +512,18 @@
     ],
     "order": [
       {
-        "prefix": "きのう",
-        "pieces": ["{郵便局|ゆうびんきょく}", "で{切手|きって}", "を{十枚|じゅうまい}", "{買|か}い"],
-        "suffix": "ました。",
-        "en": "I bought ten stamps at the post office yesterday.",
-        "zhHant": "我昨天在郵局買了十張郵票。"
+        "prefix": "きのう{郵便局|ゆうびんきょく}",
+        "pieces": ["で", "{切手|きって}を{十枚|じゅうまい}", "{買|か}って", "{帰|かえ}りました"],
+        "suffix": "。",
+        "en": "Yesterday I bought ten stamps at the post office and went home.",
+        "zhHant": "我昨天在郵局買了十張郵票才回家。"
       },
       {
-        "prefix": "テーブルの{上|うえ}に",
-        "pieces": ["{小|ちい}さい", "コップ", "が{六|むっ}つ", "あり"],
-        "suffix": "ます。",
-        "en": "There are six small glasses on the table.",
-        "zhHant": "桌上有六個小杯子。"
+        "prefix": "{机|つくえ}の{上|うえ}に、{本|ほん}が",
+        "pieces": ["{三冊|さんさつ}", "と", "{鉛筆|えんぴつ}が", "{二本|にほん}"],
+        "suffix": "あります。",
+        "en": "There are three books and two pencils on the desk.",
+        "zhHant": "書桌上有三本書和兩枝鉛筆。"
       }
     ]
   }

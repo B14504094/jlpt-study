@@ -260,9 +260,9 @@
         "zhHant": "我想山田先生喜歡日本菜。"
       },
       {
-        "prefix": "{明日|あした}は{雨|あめ}が",
-        "pieces": ["{降|ふ}ら", "ない", "と", "{思|おも}い"],
-        "suffix": "ます。",
+        "prefix": "{明日|あした}は",
+        "pieces": ["{雨|あめ}", "が", "{降|ふ}らない", "と"],
+        "suffix": "{思|おも}います。",
         "en": "I don't think it will rain tomorrow.",
         "zhHant": "我想明天不會下雨。"
       }
@@ -431,7 +431,7 @@
     "order": [
       {
         "prefix": "{明日|あした}は",
-        "pieces": ["{雨|あめ}が", "{降|ふ}ら", "ない", "でしょう"],
+        "pieces": ["{雨|あめ}", "が", "{降|ふ}らない", "でしょう"],
         "suffix": "。",
         "en": "It probably won't rain tomorrow.",
         "zhHant": "明天大概不會下雨吧。"
@@ -522,9 +522,9 @@
     ],
     "order": [
       {
-        "prefix": "{来年|らいねん}は{国|くに}へ",
-        "pieces": ["{帰|かえ}ら", "ない", "つもり", "です"],
-        "suffix": "。",
+        "prefix": "{来年|らいねん}は",
+        "pieces": ["{国|くに}", "へ", "{帰|かえ}らない", "つもり"],
+        "suffix": "です。",
         "en": "I plan not to go back to my country next year.",
         "zhHant": "明年我打算不回國。"
       },

@@ -68,7 +68,7 @@
     "order": [
       {
         "prefix": "{朝|あさ}から{何|なに}も{食|た}べていないので、",
-        "pieces": ["おなかが", "すいて", "たまり", "ません"],
+        "pieces": ["おなか", "が", "すいて", "たまりません"],
         "suffix": "。",
         "en": "I haven't eaten anything since this morning, so I'm starving.",
         "zhHant": "我從早上到現在什麼都沒吃，餓得受不了。"
@@ -153,7 +153,7 @@
     "order": [
       {
         "prefix": "{子|こ}どもが{熱|ねつ}を{出|だ}して、{仕事|しごと}{中|ちゅう}も",
-        "pieces": ["{心配|しんぱい}で", "{仕方|しかた}が", "あり", "ませんでした"],
+        "pieces": ["{心配|しんぱい}", "で", "{仕方|しかた}が", "ありませんでした"],
         "suffix": "。",
         "en": "My child had a fever, and I was terribly worried even while I was at work.",
         "zhHant": "孩子發燒了，我連上班的時候都擔心得不得了。"
@@ -229,7 +229,7 @@
     "order": [
       {
         "prefix": "{毎日|まいにち}{寒|さむ}いなあ。{早|はや}く",
-        "pieces": ["{春|はる}に", "なら", "ない", "かなあ"],
+        "pieces": ["{春|はる}", "に", "ならない", "かなあ"],
         "suffix": "。",
         "en": "It's cold every day. I wish spring would hurry up and come.",
         "zhHant": "每天都好冷喔，真希望春天快點來。"
@@ -305,8 +305,8 @@
     "order": [
       {
         "prefix": "{彼女|かのじょ}の{悲|かな}しい{話|はなし}を{聞|き}いて、",
-        "pieces": ["{私|わたし}も", "{泣|な}か", "ずには", "いられません"],
-        "suffix": "でした。",
+        "pieces": ["{私|わたし}", "も", "{泣|な}かずには", "いられませんでした"],
+        "suffix": "。",
         "en": "Hearing her sad story, I couldn't help crying too.",
         "zhHant": "聽了她悲傷的故事，我也忍不住哭了。"
       }
@@ -381,7 +381,7 @@
     "order": [
       {
         "prefix": "{道|みち}に{迷|まよ}ったなら、",
-        "pieces": ["{誰|だれ}かに", "{聞|き}け", "ば", "よかった"],
+        "pieces": ["{誰|だれ}か", "に", "{聞|き}けば", "よかった"],
         "suffix": "のに。",
         "en": "If you got lost, you should have asked someone.",
         "zhHant": "如果迷路了，問一下別人就好了嘛。"

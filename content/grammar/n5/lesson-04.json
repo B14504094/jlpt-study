@@ -76,8 +76,8 @@
     ],
     "order": [
       {
-        "prefix": "{私|わたし}は{毎朝|まいあさ}、",
-        "pieces": ["バス", "で{駅|えき}", "へ{行|い}き", "ます"],
+        "prefix": "{私|わたし}は{毎朝|まいあさ}、バス",
+        "pieces": ["で", "{駅|えき}", "へ", "{行|い}きます"],
         "suffix": "。",
         "en": "I go to the station by bus every morning.",
         "zhHant": "我每天早上搭公車去車站。"
@@ -161,18 +161,18 @@
     ],
     "order": [
       {
-        "prefix": "{土曜日|どようび}に",
-        "pieces": ["{父|ちち}", "と{山|やま}", "へ{行|い}き", "ました"],
+        "prefix": "{土曜日|どようび}に{父|ちち}",
+        "pieces": ["と", "{山|やま}", "へ", "{行|い}きました"],
         "suffix": "。",
         "en": "I went to the mountains with my father on Saturday.",
         "zhHant": "我星期六和爸爸去了山上。"
       },
       {
-        "prefix": "{私|わたし}は{毎日|まいにち}、",
-        "pieces": ["{友達|ともだち}", "と{一緒|いっしょ}", "に{学校|がっこう}", "へ{行|い}きます"],
+        "prefix": "{私|わたし}は{毎日|まいにち}、{友達|ともだち}",
+        "pieces": ["と", "{学校|がっこう}", "で", "{勉強|べんきょう}します"],
         "suffix": "。",
-        "en": "I go to school together with my friend every day.",
-        "zhHant": "我每天和朋友一起去學校。"
+        "en": "I study with my friend at school every day.",
+        "zhHant": "我每天和朋友在學校讀書。"
       }
     ]
   },
@@ -253,18 +253,18 @@
     ],
     "order": [
       {
-        "prefix": "{会社|かいしゃ}は",
-        "pieces": ["{九時|くじ}", "から{五時|ごじ}", "まで", "です"],
-        "suffix": "。",
-        "en": "The office is open from nine to five.",
-        "zhHant": "公司從九點到五點。"
+        "prefix": "{学校|がっこう}は{九時|くじ}から",
+        "pieces": ["{午後|ごご}", "の", "{三時|さんじ}", "まで"],
+        "suffix": "です。",
+        "en": "School is from nine until three in the afternoon.",
+        "zhHant": "學校從九點上到下午三點。"
       },
       {
-        "prefix": "{私|わたし}は{毎日|まいにち}、",
-        "pieces": ["うち", "から{駅|えき}", "まで{行|い}き", "ます"],
+        "prefix": "{昨日|きのう}、{駅|えき}から",
+        "pieces": ["{友達|ともだち}の", "うち", "まで", "{行|い}きました"],
         "suffix": "。",
-        "en": "I go from home to the station every day.",
-        "zhHant": "我每天從家裡去到車站。"
+        "en": "Yesterday I went from the station to my friend’s house.",
+        "zhHant": "我昨天從車站到了朋友家。"
       }
     ]
   },
@@ -345,15 +345,15 @@
     ],
     "order": [
       {
-        "prefix": "{昨日|きのう}、",
-        "pieces": ["{友達|ともだち}", "の{母|はは}", "に{会|あ}い", "ました"],
+        "prefix": "{昨日|きのう}、{友達|ともだち}の",
+        "pieces": ["お{母|かあ}さん", "に", "{会|あ}いました", "よ"],
         "suffix": "。",
-        "en": "I met my friend's mother yesterday.",
-        "zhHant": "我昨天見到了朋友的媽媽。"
+        "en": "I met my friend’s mother yesterday, you know.",
+        "zhHant": "我昨天遇到朋友的媽媽了喔。"
       },
       {
-        "prefix": "{私|わたし}は",
-        "pieces": ["{父|ちち}", "に{日本語|にほんご}", "を{教|おし}え", "ます"],
+        "prefix": "{私|わたし}は{父|ちち}",
+        "pieces": ["に", "{日本語|にほんご}", "を", "{教|おし}えます"],
         "suffix": "。",
         "en": "I teach my father Japanese.",
         "zhHant": "我教爸爸日文。"
@@ -437,18 +437,18 @@
     ],
     "order": [
       {
-        "prefix": "すみません、",
-        "pieces": ["どの", "{電車|でんしゃ}", "が{東京|とうきょう}", "へ{行|い}きます"],
+        "prefix": "すみません、どの{電車|でんしゃ}",
+        "pieces": ["が", "{東京|とうきょう}", "へ", "{行|い}きます"],
         "suffix": "か。",
         "en": "Excuse me, which train goes to Tokyo?",
         "zhHant": "不好意思，請問哪一班電車開往東京？"
       },
       {
         "prefix": "あ、",
-        "pieces": ["{電車|でんしゃ}", "が", "{来|き}", "ました"],
+        "pieces": ["{電車|でんしゃ}", "が", "{来|き}ました", "よ"],
         "suffix": "。",
-        "en": "Oh, the train has come.",
-        "zhHant": "啊，電車來了。"
+        "en": "Oh, the train has come!",
+        "zhHant": "啊，電車來了喔。"
       }
     ]
   },
@@ -530,15 +530,15 @@
     "order": [
       {
         "prefix": "{明日|あした}の",
-        "pieces": ["{旅行|りょこう}は", "{九時|くじ}", "から", "ですね"],
-        "suffix": "。",
+        "pieces": ["{旅行|りょこう}は", "{九時|くじ}", "から", "です"],
+        "suffix": "ね。",
         "en": "Tomorrow's trip starts at nine, right?",
         "zhHant": "明天的旅行從九點開始，對吧？"
       },
       {
         "prefix": "{先生|せんせい}は{今|いま}、",
-        "pieces": ["{学校|がっこう}", "の{中|なか}", "にいます", "よ"],
-        "suffix": "。",
+        "pieces": ["{学校|がっこう}の", "{中|なか}", "に", "います"],
+        "suffix": "よ。",
         "en": "The teacher is in the school now, you know.",
         "zhHant": "老師現在在學校裡喔。"
       }

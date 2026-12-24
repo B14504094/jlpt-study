@@ -390,8 +390,8 @@
     "order": [
       {
         "prefix": "{近|ちか}くのコンビニで{払|はら}えるので、",
-        "pieces": ["{銀行|ぎんこう}", "まで", "{行|い}か", "ずに"],
-        "suffix": "{済|す}みます。",
+        "pieces": ["{銀行|ぎんこう}", "まで", "{行|い}かずに", "{済|す}みます"],
+        "suffix": "。",
         "en": "You can pay at a nearby convenience store, so you don't have to go all the way to the bank.",
         "zhHant": "可以在附近的便利商店付款，就不必特地跑到銀行了。"
       }
@@ -466,7 +466,7 @@
     "order": [
       {
         "prefix": "{妹|いもうと}は{好|す}き{嫌|きら}いが{多|おお}くて、",
-        "pieces": ["{野菜|やさい}を", "{食|た}べ", "よう", "と"],
+        "pieces": ["{野菜|やさい}", "を", "{食|た}べよう", "と"],
         "suffix": "しません。",
         "en": "My little sister is a picky eater and won't eat vegetables.",
         "zhHant": "妹妹很挑食，不肯吃青菜。"
