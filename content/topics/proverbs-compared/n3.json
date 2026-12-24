@@ -121,6 +121,7 @@
             "{朱|しゅ}に{交|まじ}われば{赤|あか}くなる"
           ],
           "answer": 1,
+          "free": true,
           "explain": {
             "en": "He is keen now, so he should start now: {鉄|てつ}は{熱|あつ}いうちに{打|う}て. The others are about experts making mistakes, careless words and bad company.",
             "zhHant": "他現在正有幹勁，應該馬上開始：「{鉄|てつ}は{熱|あつ}いうちに{打|う}て」。其他幾句說的是高手也會失誤、說話不小心，以及交友的影響。"
@@ -136,6 +137,7 @@
             { "en": "People become like their friends.", "zhHant": "人會變得和身邊的朋友一樣。" }
           ],
           "answer": 0,
+          "free": true,
           "explain": {
             "en": "{光陰|こういん} is time and {矢|や} is an arrow: time goes by like an arrow. The other meanings belong to {鉄|てつ}は{熱|あつ}いうちに{打|う}て, {口|くち}は{災|わざわ}いの{元|もと} and {朱|しゅ}に{交|まじ}われば{赤|あか}くなる.",
             "zhHant": "「{光陰|こういん}」是時間，「{矢|や}」是箭：時間像箭一樣飛逝。其他意思分別屬於「{鉄|てつ}は{熱|あつ}いうちに{打|う}て」「{口|くち}は{災|わざわ}いの{元|もと}」「{朱|しゅ}に{交|まじ}われば{赤|あか}くなる」。"
@@ -150,6 +152,28 @@
           "answer": 0,
           "translation": { "en": "Careless talk leads to trouble.", "zhHant": "禍從口出。" },
           "explain": { "en": "{災|わざわ}い is disaster, trouble. さいわい is {幸|さいわ}い, the opposite: good luck.", "zhHant": "「{災|わざわ}い」是災禍。「さいわい」是「{幸|さいわ}い」，意思相反，是幸運。" }
+        },
+        {
+          "id": "n3-q-proverbs-compared-21",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{光陰|こういん}{矢|や}のごとし",
+          "read": "光陰",
+          "options": ["こういん", "こうおん", "ひかりかげ", "こういち"],
+          "answer": 0,
+          "translation": { "en": "Time flies like an arrow.", "zhHant": "光陰似箭。" },
+          "explain": { "en": "{光|こう} is こう and {陰|いん} is いん: こういん.", "zhHant": "「{光|こう}」唸「こう」，「{陰|いん}」唸「いん」：「こういん」。" }
+        },
+        {
+          "id": "n3-q-proverbs-compared-23",
+          "ask": { "en": "How does Japanese say “while it is hot” in this proverb?", "zhHant": "這句諺語的『趁熱』，日語怎麼說？" },
+          "ja": "{鉄|てつ}は{熱|あつ}い（　）{打|う}て",
+          "options": ["うちに", "まえに", "たびに", "とおりに"],
+          "answer": 0,
+          "translation": { "en": "Strike while the iron is hot.", "zhHant": "打鐵趁熱。" },
+          "explain": {
+            "en": "うちに means “while it is still so”. まえに is before, たびに every time and とおりに just as.",
+            "zhHant": "「うちに」表示『趁還是…的時候』。「まえに」是之前，「たびに」是每次，「とおりに」是照著。"
+          }
         }
       ]
     },

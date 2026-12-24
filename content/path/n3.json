@@ -112,12 +112,16 @@
           "lesson": 2
         },
         {
-          "kind": "kanji",
-          "lesson": 3
+          "kind": "vocab",
+          "lesson": 107
         },
         {
           "kind": "review",
           "n": 2
+        },
+        {
+          "kind": "kanji",
+          "lesson": 3
         },
         {
           "kind": "kanji",
@@ -166,12 +170,12 @@
           "lesson": 15
         },
         {
-          "kind": "grammar",
-          "lesson": 3
-        },
-        {
           "kind": "review",
           "n": 3
+        },
+        {
+          "kind": "grammar",
+          "lesson": 3
         },
         {
           "kind": "kanji",
@@ -200,6 +204,10 @@
         {
           "kind": "reading",
           "format": "short"
+        },
+        {
+          "kind": "review",
+          "n": 4
         }
       ]
     },
@@ -224,16 +232,16 @@
           "lesson": 20
         },
         {
-          "kind": "review",
-          "n": 4
-        },
-        {
           "kind": "vocab",
           "lesson": 21
         },
         {
           "kind": "grammar",
           "lesson": 4
+        },
+        {
+          "kind": "vocab",
+          "lesson": 108
         },
         {
           "kind": "kanji",
@@ -252,6 +260,10 @@
           "lesson": 23
         },
         {
+          "kind": "review",
+          "n": 5
+        },
+        {
           "kind": "vocab",
           "lesson": 24
         },
@@ -262,10 +274,6 @@
         {
           "kind": "listening",
           "format": "quick"
-        },
-        {
-          "kind": "review",
-          "n": 5
         }
       ]
     },
@@ -306,6 +314,10 @@
           "lesson": 10
         },
         {
+          "kind": "review",
+          "n": 6
+        },
+        {
           "kind": "vocab",
           "lesson": 28
         },
@@ -320,10 +332,6 @@
         {
           "kind": "topic",
           "topic": "conjunctions"
-        },
-        {
-          "kind": "review",
-          "n": 6
         }
       ]
     },
@@ -360,6 +368,10 @@
           "lesson": 6
         },
         {
+          "kind": "review",
+          "n": 7
+        },
+        {
           "kind": "kanji",
           "lesson": 11
         },
@@ -376,10 +388,6 @@
           "lesson": 35
         },
         {
-          "kind": "review",
-          "n": 7
-        },
-        {
           "kind": "vocab",
           "lesson": 36
         },
@@ -394,6 +402,10 @@
         {
           "kind": "reading",
           "format": "medium"
+        },
+        {
+          "kind": "review",
+          "n": 8
         }
       ]
     },
@@ -426,12 +438,12 @@
           "lesson": 7
         },
         {
-          "kind": "kanji",
-          "lesson": 14
+          "kind": "vocab",
+          "lesson": 109
         },
         {
-          "kind": "review",
-          "n": 8
+          "kind": "kanji",
+          "lesson": 14
         },
         {
           "kind": "kanji",
@@ -444,6 +456,10 @@
         {
           "kind": "vocab",
           "lesson": 42
+        },
+        {
+          "kind": "review",
+          "n": 9
         },
         {
           "kind": "vocab",
@@ -484,10 +500,6 @@
           "lesson": 46
         },
         {
-          "kind": "review",
-          "n": 9
-        },
-        {
           "kind": "grammar",
           "lesson": 8
         },
@@ -498,6 +510,10 @@
         {
           "kind": "kanji",
           "lesson": 17
+        },
+        {
+          "kind": "review",
+          "n": 10
         },
         {
           "kind": "vocab",
@@ -538,10 +554,6 @@
           "lesson": 51
         },
         {
-          "kind": "review",
-          "n": 10
-        },
-        {
           "kind": "vocab",
           "lesson": 52
         },
@@ -552,6 +564,10 @@
         {
           "kind": "kanji",
           "lesson": 18
+        },
+        {
+          "kind": "review",
+          "n": 11
         },
         {
           "kind": "kanji",
@@ -572,10 +588,6 @@
         {
           "kind": "reading",
           "format": "long"
-        },
-        {
-          "kind": "review",
-          "n": 11
         }
       ]
     },
@@ -608,6 +620,14 @@
           "lesson": 10
         },
         {
+          "kind": "review",
+          "n": 12
+        },
+        {
+          "kind": "vocab",
+          "lesson": 110
+        },
+        {
           "kind": "topic",
           "topic": "ending-particles"
         },
@@ -628,10 +648,6 @@
           "lesson": 60
         },
         {
-          "kind": "review",
-          "n": 12
-        },
-        {
           "kind": "vocab",
           "lesson": 61
         },
@@ -642,6 +658,10 @@
         {
           "kind": "listening",
           "format": "task"
+        },
+        {
+          "kind": "review",
+          "n": 13
         }
       ]
     },
@@ -682,10 +702,6 @@
           "lesson": 23
         },
         {
-          "kind": "review",
-          "n": 13
-        },
-        {
           "kind": "vocab",
           "lesson": 65
         },
@@ -700,6 +716,10 @@
         {
           "kind": "topic",
           "topic": "casual"
+        },
+        {
+          "kind": "review",
+          "n": 14
         }
       ]
     },
@@ -736,10 +756,6 @@
           "topic": "ending-combinations"
         },
         {
-          "kind": "review",
-          "n": 14
-        },
-        {
           "kind": "grammar",
           "lesson": 12
         },
@@ -754,6 +770,10 @@
         {
           "kind": "kanji",
           "lesson": 26
+        },
+        {
+          "kind": "review",
+          "n": 15
         },
         {
           "kind": "vocab",
@@ -774,10 +794,6 @@
         {
           "kind": "reading",
           "format": "info"
-        },
-        {
-          "kind": "review",
-          "n": 15
         }
       ]
     },
@@ -810,6 +826,10 @@
           "topic": "onomatopoeia-forms"
         },
         {
+          "kind": "review",
+          "n": 16
+        },
+        {
           "kind": "grammar",
           "lesson": 13
         },
@@ -830,10 +850,6 @@
           "lesson": 79
         },
         {
-          "kind": "review",
-          "n": 16
-        },
-        {
           "kind": "vocab",
           "lesson": 80
         },
@@ -844,6 +860,10 @@
         {
           "kind": "listening",
           "format": "point"
+        },
+        {
+          "kind": "review",
+          "n": 17
         }
       ]
     },
@@ -884,10 +904,6 @@
           "lesson": 30
         },
         {
-          "kind": "review",
-          "n": 17
-        },
-        {
           "kind": "vocab",
           "lesson": 84
         },
@@ -902,6 +918,10 @@
         {
           "kind": "topic",
           "topic": "proverbs"
+        },
+        {
+          "kind": "review",
+          "n": 18
         }
       ]
     },
@@ -938,10 +958,6 @@
           "lesson": 31
         },
         {
-          "kind": "review",
-          "n": 18
-        },
-        {
           "kind": "kanji",
           "lesson": 32
         },
@@ -956,6 +972,10 @@
         {
           "kind": "vocab",
           "lesson": 92
+        },
+        {
+          "kind": "review",
+          "n": 19
         },
         {
           "kind": "topic",
@@ -992,10 +1012,6 @@
           "lesson": 95
         },
         {
-          "kind": "review",
-          "n": 19
-        },
-        {
           "kind": "grammar",
           "lesson": 16
         },
@@ -1012,6 +1028,10 @@
           "lesson": 96
         },
         {
+          "kind": "review",
+          "n": 20
+        },
+        {
           "kind": "vocab",
           "lesson": 97
         },
@@ -1026,10 +1046,6 @@
         {
           "kind": "listening",
           "format": "summary"
-        },
-        {
-          "kind": "review",
-          "n": 20
         }
       ]
     },
@@ -1066,6 +1082,10 @@
           "lesson": 17
         },
         {
+          "kind": "review",
+          "n": 21
+        },
+        {
           "kind": "topic",
           "topic": "confusables"
         },
@@ -1080,10 +1100,6 @@
         {
           "kind": "kanji",
           "lesson": 37
-        },
-        {
-          "kind": "review",
-          "n": 21
         },
         {
           "kind": "vocab",

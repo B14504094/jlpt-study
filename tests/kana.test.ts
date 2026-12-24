@@ -78,6 +78,12 @@ describe('furigana markup', () => {
     expect(furiganaProblems('水を飲む', '{水|みず}を{飲|の}みます').length).toBeGreaterThan(0)
   })
 
+  it('lets words in Latin letters show how they are read, but not kana', () => {
+    expect(furiganaProblems('SNSに載せる', '{SNS|エスエヌエス}に{載|の}せる')).toEqual([])
+    expect(furiganaProblems('ICカード', '{ICカード|アイシーカード}')).toEqual([])
+    expect(furiganaProblems('カード', '{カード|かーど}').length).toBeGreaterThan(0)
+  })
+
   it('builds word furigana around okurigana', () => {
     expect(wordFurigana('食べ物', 'たべもの')).toBe('{食|た}べ{物|もの}')
     expect(wordFurigana('学校', 'がっこう')).toBe('{学校|がっこう}')

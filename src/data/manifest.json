@@ -351,20 +351,47 @@
     },
     {
       "level": "N3",
-      "vocab": 2106,
-      "vocabLessons": 106,
+      "vocab": 2186,
+      "vocabLessons": 110,
       "vocabNames": {
         "106": {
           "en": "Extra everyday words",
           "zhHant": "補充常用單字"
+        },
+        "107": {
+          "en": "Phone, internet and work",
+          "zhHant": "手機、網路與工作"
+        },
+        "108": {
+          "en": "Shopping and food",
+          "zhHant": "購物與飲食"
+        },
+        "109": {
+          "en": "Travel, transport and signs",
+          "zhHant": "旅行、交通與標示"
+        },
+        "110": {
+          "en": "Home, school and health",
+          "zhHant": "居家、學校與健康"
         }
       },
-      "oldWords": [],
+      "oldWords": [
+        "n3-v-2008",
+        "n3-v-1922",
+        "n3-v-1131",
+        "n3-v-1787",
+        "n3-v-1368"
+      ],
       "notAsked": {
         "chinese": [
           "n3-q-proverbs-compared-01",
+          "n3-q-proverbs-compared-02",
+          "n3-q-proverbs-compared-03",
           "n3-q-loanwords-12",
-          "n3-q-confusables-11"
+          "n3-q-confusables-10",
+          "n3-q-confusables-11",
+          "n3-q-confusables-12",
+          "n3-q-confusables-14"
         ],
         "other": []
       },
@@ -455,7 +482,7 @@
         },
         "proverbs-compared": {
           "sections": 3,
-          "quiz": 9
+          "quiz": 11
         },
         "loanwords": {
           "sections": 5,
@@ -463,14 +490,14 @@
         },
         "confusables": {
           "sections": 3,
-          "quiz": 9
+          "quiz": 13
         },
         "near-synonyms": {
           "sections": 3,
           "quiz": 8
         }
       },
-      "path": 216
+      "path": 220
     },
     {
       "level": "N2",

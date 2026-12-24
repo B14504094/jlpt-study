@@ -49,7 +49,8 @@ export function furiganaProblems(ja: string, markup: string): string[] {
   for (const seg of parseFurigana(markup)) {
     if (seg.rt !== undefined) {
       if (!KANA_ONLY_RE.test(seg.rt)) problems.push(`reading is not kana: {${seg.base}|${seg.rt}}`)
-      if (!hasKanji(seg.base)) problems.push(`ruby base has no kanji: {${seg.base}|${seg.rt}}`)
+      // Words in Latin letters (SNS, ICカード) show how they are read too.
+      if (!hasKanji(seg.base) && !/[A-Z]/.test(seg.base)) problems.push(`ruby base has no kanji: {${seg.base}|${seg.rt}}`)
     } else if (hasKanji(seg.base)) {
       problems.push(`kanji without furigana in "${seg.base}"`)
     }

@@ -519,9 +519,12 @@ the next begins, and gets its part in `CONTENT-REVIEW.md`. Work is on branch `co
 
 ### Where it stands (2026-12-24)
 - **N5 is live** (commit 281feee, deployed 2026-12-24; live smoke suite 52 of 52). The tag before it is `before-n5-content` = 5f1118e.
-- **N4 is judged and complete** on `content-questions` and goes out together with the N5 fixes and the new practice mix and the ★ questions cut again
-  (tag `before-n4-content` = the commit that is live then, 5c3309a).
-- N3, N2 and N1 follow one at a time: words, 舊詞, topics, questions, two judges, report, tag, deploy, live smoke.
+- **N4 is live** together with the N5 fixes, the new practice mix and the ★ questions cut again (commit 566ed91, deployed 2026-12-24;
+  live smoke suite 54 of 54). The tag before it is `before-n4-content` = 5c3309a.
+- **N3 is judged and complete** on `content-questions`: 85 new words in lessons 107–110, 5 words on the 舊詞 list, 316 written questions
+  (331 written, 30 failed the first round, 15 written again, 1 failed twice). The tag before it is `before-n3-content` = 566ed91.
+- Words in Latin letters (SNS, ICカード) may carry furigana, so the app shows how they are read and can ask them in a sentence.
+- N2 and N1 follow one at a time: words, 舊詞, topics, questions, two judges, report, tag, deploy, live smoke.
 - **Prepared for N3–N1** in `content/drafts/` (nothing applied, nothing judged): `words3.txt`, `words2.txt`, `words1.txt` (86, 39 and 30 new words with examples),
   `old321.py` (words that go to 舊詞, with what people say now; so far it only prints the matches), `topics321.py` with `topic.py`
   (marks the free topic questions and adds 45 new ones; tried on a copy, wording checks pass), `WRITER-PROMPT.md` (instructions for the writers).

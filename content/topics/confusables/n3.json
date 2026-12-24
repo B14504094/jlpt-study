@@ -185,6 +185,7 @@
           "ja": "{熱|ねつ}があるかどうか、（　）を{測|はか}ってみましょう。",
           "options": ["{気温|きおん}", "{水温|すいおん}", "{体温|たいおん}", "{室温|しつおん}"],
           "answer": 2,
+          "free": true,
           "translation": {
             "en": "Let's take your temperature to see whether you have a fever.",
             "zhHant": "量一下體溫，看看有沒有發燒吧。"
@@ -214,6 +215,7 @@
           "ja": "（　）は{一度|いちど}しかないから、{好|す}きなことをしたいです。",
           "options": ["{生活|せいかつ}", "{人生|じんせい}", "{暮|く}らし", "{体温|たいおん}"],
           "answer": 1,
+          "free": true,
           "translation": {
             "en": "You only live once, so I want to do what I love.",
             "zhHant": "人生只有一次，所以我想做自己喜歡的事。"
@@ -232,6 +234,40 @@
           "answer": 0,
           "translation": { "en": "According to the weather forecast, tomorrow's high will be 30 degrees.", "zhHant": "根據天氣預報，明天的最高氣溫是三十度。" },
           "explain": { "en": "{温|おん} is read おん in {気温|きおん}, {体温|たいおん} and {温度|おんど}.", "zhHant": "「{温|おん}」在「{気温|きおん}」「{体温|たいおん}」「{温度|おんど}」裡都唸「おん」。" }
+        },
+        {
+          "id": "n3-q-confusables-21",
+          "ask": { "en": "How is the underlined word read?", "zhHant": "畫線的單字怎麼唸？" },
+          "ja": "{人生|じんせい}は{一度|いちど}しかないから、{好|す}きなことをしたいです。",
+          "read": "人生",
+          "options": ["じんせい", "にんせい", "じんしょう", "ひとせい"],
+          "answer": 0,
+          "translation": { "en": "You only live once, so I want to do what I like.", "zhHant": "人生只有一次，所以我想做自己喜歡的事。" },
+          "explain": { "en": "{人|ひと} is じん here, as in {日本人|にほんじん}, and {生|せい} is せい.", "zhHant": "這裡的「{人|ひと}」唸「じん」（和「{日本人|にほんじん}」一樣），「{生|せい}」唸「せい」。" }
+        },
+        {
+          "id": "n3-q-confusables-22",
+          "ask": { "en": "You feel ill and take your temperature. Which verb goes with {熱|ねつ}?", "zhHant": "你不舒服，要量體溫。「{熱|ねつ}」要配哪一個動詞？" },
+          "ja": "{体|からだ}が{熱|あつ}いので、{熱|ねつ}を（　）みました。",
+          "options": ["はかって", "かぞえて", "くらべて", "ためて"],
+          "answer": 0,
+          "translation": { "en": "I felt hot, so I took my temperature.", "zhHant": "身體很燙，所以我量了體溫。" },
+          "explain": {
+            "en": "Taking your temperature is {熱|ねつ}をはかる. かぞえる is to count, くらべる to compare and ためる to save up.",
+            "zhHant": "量體溫說「{熱|ねつ}をはかる」。「かぞえる」是數，「くらべる」是比較，「ためる」是存。"
+          }
+        },
+        {
+          "id": "n3-q-confusables-23",
+          "ask": { "en": "It is a hot summer day. Which spelling is right?", "zhHant": "夏天的大熱天。要用哪一個漢字？" },
+          "ja": "{今日|きょう}は{朝|あさ}から{気温|きおん}が{高|たか}くて、とても（　）です。",
+          "options": ["{暑|あつ}い", "{熱|あつ}い", "{厚|あつ}い"],
+          "answer": 0,
+          "translation": { "en": "The temperature has been high since morning, and it is very hot today.", "zhHant": "今天從早上氣溫就很高，非常熱。" },
+          "explain": {
+            "en": "Hot weather is {暑|あつ}い. {熱|あつ}い is for things you touch, such as soup, and {厚|あつ}い means thick.",
+            "zhHant": "天氣熱用「{暑|あつ}い」。「{熱|あつ}い」用在摸得到的東西（例如湯），「{厚|あつ}い」是厚。中文都寫『熱』，要特別注意。"
+          }
         }
       ]
     },
@@ -314,6 +350,7 @@
           "ja": "{泳|およ}ぐ{前|まえ}には、{必|かなら}ず（　）{運動|うんどう}をしましょう。",
           "options": ["{用意|ようい}", "{準備|じゅんび}", "{支度|したく}", "きっかけ"],
           "answer": 1,
+          "free": true,
           "translation": {
             "en": "Always do warm-up exercises before you swim.",
             "zhHant": "游泳前一定要做暖身運動。"
@@ -321,6 +358,18 @@
           "explain": {
             "en": "Warm-up exercises are always {準備|じゅんび}{運動|うんどう}, a fixed compound. {用意|ようい} and {支度|したく} also mean getting ready but never combine with {運動|うんどう}, and きっかけ is a trigger.",
             "zhHant": "暖身運動一定說「{準備|じゅんび}{運動|うんどう}」，這是固定的複合詞。「{用意|ようい}」和「{支度|したく}」雖然也是準備的意思，但不能和「{運動|うんどう}」組合；「きっかけ」則是契機。"
+          }
+        },
+        {
+          "id": "n3-q-confusables-24",
+          "ask": { "en": "You ask a new friend what first made them come to Japan.", "zhHant": "你問新朋友，當初是因為什麼來日本的。" },
+          "ja": "{日本|にほん}へ{来|く}ることになった（　）は{何|なん}ですか。",
+          "options": ["きっかけ", "チャンス", "{支度|したく}", "{都合|つごう}"],
+          "answer": 0,
+          "translation": { "en": "What made you come to Japan?", "zhHant": "你當初為什麼會來日本？" },
+          "explain": {
+            "en": "きっかけ is the thing that started it. チャンス is a good opportunity, {支度|したく} is getting ready and {都合|つごう} is whether the time suits you.",
+            "zhHant": "「きっかけ」是事情的開端、契機。「チャンス」是好機會，「{支度|したく}」是準備，「{都合|つごう}」是時間方不方便。"
           }
         }
       ]
