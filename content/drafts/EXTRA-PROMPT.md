@@ -86,6 +86,16 @@ why: …
 - The meaning after ` = ` in natural English and natural Chinese, line by line. Say Lin / 林, no 小姐／先生, no guess about she or he: use
   the names, "they", 對方, or leave it out.
 
+## Faults the judges found in N5 (avoid them)
+- An option that fits after all, in some ordinary situation: セーター beside コート, {元気|げんき}に or {静|しず}かに beside {一緒|いっしょ}に, a time or an adverb
+  that can stand anywhere (いつも, {毎日|まいにち}, {一緒|いっしょ}に), {名前|なまえ}を{入|い}れて beside {書|か}いて. Best are options of the same kind that the sentence excludes.
+- Stiff Japanese made only to force the answer: {弟|おとうと}は{十五歳|じゅうごさい}の{男|おとこ}の{子|こ}です, {大学|だいがく}の{学生|がくせい}です. And small slips: {足元|あしもと}に{気|き}をつけて (not {足|あし}に),
+  with a toothache one goes to the {歯医者|はいしゃ}, one invites with 〜ませんか (not 〜ますか), a friend's invitation is not refused with {結構|けっこう}です,
+  the police do not call a stranger おばさん.
+- Chinese that goes around a word so that it does not match the kanji, and is no longer natural (進出綠地的地方, 在喫茶的店家, 小酌一下). Natural wording comes
+  first: then ask something else instead.
+- An English and a Chinese text that do not say the same (停駛了 for "it is not coming").
+
 ## How to work
 1. Read the files you are given.
 2. Write to your draft file with the Write tool, in parts of about 40 words; add to the file with further parts (`<name>-1.txt`,
