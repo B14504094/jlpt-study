@@ -516,3 +516,21 @@ the next begins, and gets its part in `CONTENT-REVIEW.md`. Work is on branch `co
   right in two places, scenes that do not force the answer, verbs whose kanji gives them away).
 - を with 好き and ほしい is not asked as a mistake: many native speakers say it.
 - The N5 path has 121 steps now (two more word lessons).
+
+### Where it stands (2026-12-24, stopped at the usage limit in the middle of N4)
+- **N5** is on `main` (commit 281feee, tag before it: `before-n5-content` = 5f1118e): 392 questions, words, topics, report. The deploy
+  was still running when this was written: look at the run "Deploy to GitHub Pages" and its `live-smoke` job first. If live-smoke shows
+  a real fault, go back to the tag with a new commit.
+- **N4** is on the branch `content-questions` only, not on `main`. Its words and topics are done and already live with N5. `content/drills/n4.json`
+  holds 395 drafts for the grammar points (mistake, similar) that **no two judges have passed yet**, and N5 has 4 rewrites
+  that are not judged either (n5-d-0477 to 0480), so `validate` and `tests/judged.test.ts` fail on this branch until that is done.
+- **Next steps for N4**
+  1. Judge `redo-n4a` (6 batches) and `redo-n4b` (3 batches) in `.judge/` with judges A and B, two or three batches per agent. Judge A had
+     finished batches 001 and 002 of `redo-n4a`; B none. In a fresh copy make the batches again with `npx tsx scripts/judge/rows.ts redo-n4a`.
+  2. `content/drafts/draft-w1.txt` (partner, usage) and `draft-w2.txt` (sameKanji, life) come from a writer that was stopped: they may be
+     incomplete. `npx tsx scripts/drills.ts check n4 <file>`, write what is missing (about 40 of each), `add`, merge, judge.
+  3. `scripts/judge/apply.ts <sets>`, `scripts/drills.ts fails n4 <file>`, rewrite once, judge again, `drop` what fails twice.
+  4. The report part for N4 in `CONTENT-REVIEW.md`, full check, tag `before-n4-content`, push to `main`, live smoke.
+- **Prepared for N3–N1** in `content/drafts/` (nothing applied, nothing judged): `words3.txt`, `words2.txt`, `words1.txt` (86, 39 and 30 new words with examples),
+  `old321.py` (words that go to 舊詞, with what people say now; so far it only prints the matches), `topics321.py` with `topic.py`
+  (marks the free topic questions and adds 45 new ones; tried on a copy, wording checks pass), `WRITER-PROMPT.md` (instructions for the writers).
