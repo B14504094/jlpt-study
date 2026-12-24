@@ -26,6 +26,7 @@ Decisions taken alone, and things skipped (for the report):
 - **Limits in the test** (`tests/repeat-rate.test.ts`): words 5% in round 2 and 10% in round 6, measured over all lessons of a level.
 - **More sentences** (`content/extra/<level>.json`, written with `content/drafts/EXTRA-PROMPT.md`, checked and stored with `scripts/extra.ts`, judged with `scripts/judge/PROMPT-EXTRA.md`): asked with four or five options, typed, read or heard, in lesson practice only. A sentence knows the first lesson after which everything in it is taught; an earlier lesson uses it once 80% of the words up to there are learned. Options that would have made a sentence wait were left out where three easy ones stay.
 - **Dialogues**: a talk takes the place of up to two questions of a round (15 as before), its two questions stand together, and it comes at most once a round. They count as 生活日語: that switch and "JLPT questions only" leave them out. Reports work as for every question.
+- **Readings**: the judges miss a planted wrong reading more often than other faults, so every reading of the new sentences was also compared with the dictionary (`.judge/rep/readings.ts`) and each difference looked at in its sentence: none was wrong.
 - **Failed sentences were dropped, not rewritten**; failed dialogues were repaired by hand and judged again by both judges.
 
 Repeats in rounds 2 to 6 (reader of Chinese; `npx tsx scripts/repeat-rate.ts`):
