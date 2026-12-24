@@ -517,18 +517,10 @@ the next begins, and gets its part in `CONTENT-REVIEW.md`. Work is on branch `co
 - を with 好き and ほしい is not asked as a mistake: many native speakers say it.
 - The N5 path has 121 steps now (two more word lessons).
 
-### Where it stands (2026-12-24, stopped at the usage limit in the middle of N4)
+### Where it stands (2026-12-24)
 - **N5 is live** (commit 281feee, deployed 2026-12-24; live smoke suite 52 of 52). The tag before it is `before-n5-content` = 5f1118e.
-- (older note, see the review below for the state now) **N4** is on the branch `content-questions` only, not on `main`. Its words and topics are done and already live with N5. `content/drills/n4.json`
-  holds 395 drafts for the grammar points (mistake, similar) that **no two judges have passed yet**, and N5 has 4 rewrites
-  that are not judged either (n5-d-0477 to 0480), so `validate` and `tests/judged.test.ts` fail on this branch until that is done.
-- **Next steps for N4**
-  1. Judge `redo-n4a` (6 batches) and `redo-n4b` (3 batches) in `.judge/` with judges A and B, two or three batches per agent. Judge A had
-     finished batches 001 and 002 of `redo-n4a`; B none. In a fresh copy make the batches again with `npx tsx scripts/judge/rows.ts redo-n4a`.
-  2. `content/drafts/draft-w1.txt` (partner, usage) and `draft-w2.txt` (sameKanji, life) come from a writer that was stopped: they may be
-     incomplete. `npx tsx scripts/drills.ts check n4 <file>`, write what is missing (about 40 of each), `add`, merge, judge.
-  3. `scripts/judge/apply.ts <sets>`, `scripts/drills.ts fails n4 <file>`, rewrite once, judge again, `drop` what fails twice.
-  4. The report part for N4 in `CONTENT-REVIEW.md`, full check, tag `before-n4-content`, push to `main`, live smoke.
+- **N4 is judged and complete** on `content-questions` and goes out together with the N5 fixes and the new practice mix (tag `before-n4-content` = 281feee).
+- N3, N2 and N1 follow one at a time: words, 舊詞, topics, questions, two judges, report, tag, deploy, live smoke.
 - **Prepared for N3–N1** in `content/drafts/` (nothing applied, nothing judged): `words3.txt`, `words2.txt`, `words1.txt` (86, 39 and 30 new words with examples),
   `old321.py` (words that go to 舊詞, with what people say now; so far it only prints the matches), `topics321.py` with `topic.py`
   (marks the free topic questions and adds 45 new ones; tried on a copy, wording checks pass), `WRITER-PROMPT.md` (instructions for the writers).
@@ -577,7 +569,7 @@ N1     grammar   chinese       204           0%        0%        0%       92%   
 N1     grammar   other         204           0%        0%        0%       91%        0%        9%           0%
 ```
 
-**Part 3, the N4 drafts repaired: done, not judged yet.** 476 drafts now: mistake 153, similar 195, 搭配 38, 用法 38, 同字不同音 30, 生活日語 22.
+**Part 3, the N4 drafts repaired: done.** 476 drafts went to the judges: mistake 153, similar 195, 搭配 38, 用法 38, 同字不同音 30, 生活日語 22.
 - About 120 mistakes were only broken verb forms. 49 went, 70 were written again as real confusions or as `similar` questions; about 50 are
   left, a third of the mistakes. All sentences the reviewer named are replaced.
 - 用法 is new from the ground up: the wrong sentences use the word with its Chinese meaning, or in place of the word it is confused with.
@@ -585,3 +577,8 @@ N1     grammar   other         204           0%        0%        0%       91%   
 - 生活日語 may explain up to three words no lesson teaches (`gloss:`, shown under the text as in the exam questions), so an
   announcement keeps its real words: 混雑時には, 温めますか, まもなく.
 - The rules stand in `content/drafts/WRITER-PROMPT.md`; the judges' instructions say the same in general words.
+
+**Part 4, N4 finished.** Two judges read all 476 drafts; each found all 46 planted bad questions. 443 passed, 23 of the 33 others were written
+again once, 21 of those passed: **464 questions** (12 dropped).
+- Dropped for good: two sentences with 開いてある／開いておく (ひらく also takes を, so they are right Japanese), 休みなようです, 来ないで as a reason,
+  電気を／ついたまま (two places can be changed), the plain intention form of 買う, four 同字不同音 whose other options were not real readings, 趣味 and 弟を…言いました.
