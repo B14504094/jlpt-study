@@ -2,6 +2,80 @@
 
 Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with every module** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study): foundations (kana, pronunciation, sentence basics), kanji, vocabulary, grammar, conjugation, the core and expression topics, reading, listening, the JLPT guide, a timed mock exam (N4 adds 用法 usage items, N2 adds 語形成 word formation) and the study path. All five levels are done; what is left is native review (see "For native review" under each phase).
 
+## THE REPEAT-RATE PLAN (received 2026-12-25 01:55; the user is asleep until about 12:00)
+
+Status is kept in "Where the plan stands" right below; the plan itself follows word for word.
+
+### Where the plan stands
+
+- [x] Plan saved here; hourly task set in the session ("If the repeat-rate plan in PROGRESS.md isn't finished, carry on…"; cancel it when all is done).
+- [ ] Part 1: built, tested, deployed
+- [ ] Part 2 (N5): written, judged, deployed
+- [ ] Part 3 (N4): written, judged, deployed
+- [ ] Part 4 (N3–N1 grammar): written, judged, deployed
+- [ ] Measured again after each part; final report given; hourly task cancelled
+
+Decisions taken alone, and things skipped (for the report):
+
+### The plan, word for word
+
+> I'm asleep for about 10 hours, so nobody can answer you. Work through this whole plan by yourself.
+>
+> BEFORE YOU START
+> 1. Save this whole plan (all rules and Parts 1 to 4) in PROGRESS.md.
+> 2. Set up a recurring task in this session, every hour: "If the repeat-rate plan in PROGRESS.md isn't finished, carry on from where it stopped. If it is finished, cancel this task." This is so you start again by yourself after the usage limit resets.
+>
+> NIGHT RULES
+> - Don't ask me anything. Take the safer choice and write it down in PROGRESS.md.
+> - Commit and push after every small step, so nothing is lost if the limit hits.
+> - If something fails twice, note it, skip it and go on.
+> - Never deploy anything unjudged or with failing tests. If the live site breaks, roll back first, then look for the cause.
+>
+> MY EARLIER RULES (they apply to everything new)
+> - Everything must be logically correct, with exactly one right answer. Nothing debatable or controversial. Unsure means drop it.
+> - No speaking questions.
+> - Nothing before it is taught. In N5, polite forms come first, and plain forms only from the step that teaches them.
+> - Not crowded: short sentences, one language on the screen at a time, no extra text on the pages.
+> - It must work for both kinds of user. Chinese readers get no question they can answer by matching characters. Non-Chinese readers get everything they need explained in English.
+> - Skip, the report button, the question type switches and the "JLPT questions only" setting must work with every new question.
+> - Don't use 舊詞 in new sentences, and don't mark something as a mistake if Japanese people really say it.
+> - 用法 questions: every option is one sentence, and the right one is not clearly the longest.
+> - Keep the practice mix rules (reading questions at most one third, and so on).
+> - Don't burn my usage: at most 2 subagents at a time, on Sonnet.
+>
+> GOAL
+> Repeating a lesson should not feel redundant. A reviewer built every lesson's practice 6 times (chinese reader, signature() from practiceMix.ts). Questions already seen: words 35-45% in run 2 and about 70% in run 6; grammar 28-56% in run 2 and 72-88% in run 6. But word lessons can already give about 9-10 rounds of different questions, N5/N4 grammar about 6, N3-N1 grammar only about 3.7 (worst 2.1). So the main cause is random picking, then one example sentence per word. Do the parts in order and deploy each before the next.
+>
+> PART 1: REMEMBER WHAT WAS ASKED (all levels, no new content)
+> 1. Save which questions each learner has seen, when, and right or wrong. Keep it small and capped, separate from the main progress, and include it in the export file.
+> 2. Practice, topic drills, conjugation drills and review pick in this order: never seen, then seen longest ago. A sentence used in the last two rounds of a lesson is not used again while others are left.
+> 3. The same word or grammar point comes back in a different way. After a right answer, use a harder type (meaning, then in a sentence, then 搭配／用法／similar, then typing or building a sentence). After a wrong answer, ask it again soon, with another sentence or type if there is one.
+> 4. A custom quiz with a chosen number of questions also prefers unseen ones. "Go through all", shared links and a quiz in progress must not change.
+> 5. When a learner has done every question of a lesson, say so in one short line on the result page, 「這一課的題目你都做過了」, with a button to the next step and one to their mistakes. Practising again still works.
+> 6. Add scripts/repeat-rate.ts, which measures the repeats for all lessons over 6 rounds, and a test for these limits: round 2 at most 5%, round 6 at most 10% for words. For grammar, no repeats until the lesson's questions run out. Changing only the wrong options does not make a question new.
+>
+> PART 2: N5
+> 1. Two more example sentences for every word (759 words). Each shows a different everyday situation or a different use of the word. Changing only a name, number or place does not count.
+> 2. In early lessons few words are known. A sentence may use later words or grammar if it is marked with the step where everything in it has been taught. It then appears only from that step on, so old lessons get fresh sentences as the learner moves forward.
+> 3. One short dialogue or message per word lesson and grammar lesson (4 to 6 lines, a real situation, using that lesson's words), with 2 questions about what it means. Use the existing reading question screen, at most one per practice round.
+> 4. Lesson pages stay as they are: don't show the extra sentences there. They are for practice only.
+>
+> PART 3: N4
+> The same as Part 2 for all 719 words and all N4 lessons.
+>
+> PART 4: N3, N2, N1 GRAMMAR ONLY
+> For each of the 386 grammar points: three more sentences in different situations, and at least one more good question (similar grammar, or a real mistake). Aim for at least 6 rounds of different questions per lesson. No new word sentences at these levels for now: measure again after Part 1 and tell me if any lessons are still short.
+>
+> CHECKING AND DEPLOYING
+> - Quality over number. If a sentence is only filler, leave it out and tell me the count.
+> - Every new sentence and question passes two separate judges, with planted bad ones to check the judges. They check my earlier rules above, natural Japanese, correct furigana, and correct 繁中 and English.
+> - Follow WRITER-PROMPT.md. No new question types.
+> - Keep ids and saved progress working, keep the limits on files per page, and keep offline use working.
+> - For each deploy: tag first, all tests must pass, run the live smoke suite once, and roll back if it fails. Update CONTENT-REVIEW.md and PROGRESS.md.
+>
+> WHEN I'M BACK
+> Give me one short report in plain words: what is live, what is left, the repeat rate before and after for each level, how many sentences, dialogues and questions were added and dropped, and anything you are unsure about.
+
 ## Counts
 
 `npm run coverage -- --md` prints the full table for every module and level; `content/levels.json` lists the levels
