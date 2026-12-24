@@ -34,7 +34,7 @@ describe('words people no longer say', () => {
   })
 
   it('give their place only to a new word, so that no other word changes its lesson', () => {
-    const pinned = new Set(Object.values(readPinned()).flatMap((ls) => ls.flatMap((l) => l.ids)))
+    const pinned = new Set(Object.values(readPinned()).flatMap((ls) => (ls ?? []).flatMap((l) => l.ids)))
     for (const l of levels) {
       const by = Object.entries(listed).flatMap(([id, o]) => (o.by && id.startsWith(l.code) ? [o.by] : []))
       const last = l.vocab.map((v) => v.id).filter((id) => !pinned.has(id) && !by.includes(id)).sort().at(-1)!
