@@ -44,7 +44,9 @@ export function writeBatches(set: string, rows: readonly Row[], max = MAX) {
   for (const [i, b] of batches.entries()) {
     // (Of the kinds the batch holds: a judge of 用法 questions gets faulty 用法 questions.)
     const kinds = new Set(b.rows.map((r) => r.line.split(' ')[0]))
-    const mine = controls.filter((c) => c.type === b.type && (b.type !== 'drill' || kinds.has(c.line.split(' ')[0])))
+    // (From N3 on the sentences are those of grammar points: faulty patterns there, faulty words before.)
+    const patterns = ['N3', 'N2', 'N1'].includes(b.rows[0].level)
+    const mine = controls.filter((c) => c.type === b.type && (b.type !== 'drill' || kinds.has(c.line.split(' ')[0])) && (b.type !== 'sent' || c.key.startsWith('control:pattern:') === patterns))
     const rng = rngOf(`${set}${i}`)
     for (let k = 0; k < Math.min(['drill', 'sent', 'talk'].includes(b.type) ? 5 : 3, mine.length); k++) {
       const c = mine[Math.floor(rng() * mine.length)]

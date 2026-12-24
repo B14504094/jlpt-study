@@ -674,6 +674,8 @@ export function controlRows(types: readonly string[]): Row[] {
     add(type, q, a, w, `${q} ✔ ${a} ✘ ${opts(w)}`, bad)
     if (head && out.length > before) out[out.length - 1].head = head
   }
+  // (Last, and with keys of their own: the keys above count on in the sets judged before.)
+  if (types.includes('sent')) EXTRA_CONTROLS.pattern.forEach(([q, a, w, bad], i) => out.push({ key: `control:pattern:${i}`, type: 'sent', level: 'all', q, a, w, line: `${q} ✔ ${a} ✘ ${opts(w)}`, data: { bad } }))
   return out.filter((r) => (r.data as { bad: string }).bad)
 }
 
