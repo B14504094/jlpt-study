@@ -36,6 +36,27 @@ ja: この《{薬|くすり}》は{苦|にが}いですから、{子供|こど�
   sentences, one should use only words and grammar taught up to the word's own lesson or soon after it, wherever that is possible; the
   other may use anything of the level (it is then shown later). Never a word that is in no lesson of the level ("not taught at N5").
 
+## Sentences for a grammar point: three for each point in your list (N3, N2, N1)
+```
+# n3-g-001
+ja: {暗|くら}く《ならないうちに》、{家|いえ}に{帰|かえ}りましょう。
+mean: Let's go home before it gets dark. | 趁天還沒黑，我們回家吧。
+wrong: なるところに / なったとたんに / なるたびに / なった{最中|さいちゅう}に
+```
+- The `# ` line has the id of the point. Inside 《 》 stands the pattern, with the part of the verb before it when the form before it is
+  what one learns; the options have the same form or one that a learner would build. All above counts here too, but for the length: 10 to 32
+  characters, one sentence.
+- `wrong`: four other patterns (or forms), best the ones it is confused with. **The sentence alone must rule them out**, no meaning is shown:
+  both halves together must force the relation (cause, contrast, condition, time, degree). A pattern that is "also possible, with another
+  nuance" is a second right answer: change the sentence or the option. Never two options that mean the same (ため／おかげ in a neutral sentence,
+  に{対|たい}して／について, からには／{以上|いじょう}は).
+- The three show different situations and, when the point has more than one use, its different uses; also different from the sentences under
+  "has". Use words of the level and below; the lesson stands beside words of its own level, so easy words are safe.
+
+**And one more question for each point**, into a second file (`…-q.txt`), in the format of `WRITER-PROMPT.md` (`# mistake` or `# similar`,
+for a few points `# partner`), checked with `npx tsx scripts/drills.ts check <level> <file>`. Not the same scene, mistake or pair of patterns
+as the questions listed under the point. Leave a point out when no good one is left.
+
 ## Dialogues: one for every lesson in your list
 ```
 ## vocab:3

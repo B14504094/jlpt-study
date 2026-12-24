@@ -9,8 +9,8 @@ Status is kept in "Where the plan stands" right below; the plan itself follows w
 ### Where the plan stands
 
 - [x] Plan saved here; hourly task set in the session ("If the repeat-rate plan in PROGRESS.md isn't finished, carry on…"; cancel it when all is done).
-- [x] Part 1: built, tested (1,113 unit tests, 398 browser tests), pushed to main for deploying; the version before is tagged `before-asked`
-- [ ] Part 2 (N5): written, judged, deployed
+- [x] Part 1: built, tested (1,113 unit tests, 398 browser tests), LIVE since 2026-12-25 02:32 (commit b2ba75a, live smoke suite passed); the version before is tagged `before-asked`
+- [ ] Part 2 (N5): written, judged, deployed (the app side is built, commit f57a77f: `src/lib/extra.ts`, `scripts/extra.ts`, `content/extra/`; drafts are being written and judged)
 - [ ] Part 3 (N4): written, judged, deployed
 - [ ] Part 4 (N3–N1 grammar): written, judged, deployed
 - [ ] Measured again after each part; final report given; hourly task cancelled
