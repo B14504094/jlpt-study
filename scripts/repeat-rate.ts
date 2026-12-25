@@ -14,7 +14,7 @@ import { lessonSize, lessonsOf, rounds, type LessonKind } from './lib/rounds.ts'
 const args = process.argv.slice(2)
 const at = args.indexOf('--rounds')
 const ROUNDS = at >= 0 ? Number(args[at + 1]) : 6
-const wanted = args.filter((a, i) => /^n[1-5]$/i.test(a) && i !== at + 1).map(parseLevel)
+const wanted = args.filter((a, i) => /^n[1-5]$/i.test(a) && (at < 0 || i !== at + 1)).map(parseLevel)
 const forget = args.includes('--forget')
 const only = args.includes('--only') ? args[args.indexOf('--only') + 1] : undefined
 const pc = (a: number, b: number) => `${Math.round((100 * a) / Math.max(1, b))}%`

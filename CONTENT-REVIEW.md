@@ -406,19 +406,19 @@ Lin is choosing a bag. 林在挑包包。 (grammar:12)
 
 Which bag does Lin buy? 林買了哪個包包？ — ✔ The small red one ／ 紅色的小包包 ✘ The big black one; The small black one; The big red one
 
-What is the trouble with the black bag? 黑色的包包有什麼問題？ — ✔ It is bigger than Lin wants ／ 尺寸超出需要 ✘ It is too small; It costs too much; It is too heavy
+What does Lin say about the colours? 關於顏色，林怎麼說？ — ✔ Lin likes black better than red ／ 比起紅色，更喜歡黑色 ✘ Lin likes red better than black; Lin likes both the same; Lin likes neither of them
 
-A busy morning before school. 上學前忙碌的早上。 (vocab:28)
+A busy morning: Tom lives with the Tanaka family. 湯姆寄宿在田中家，早上很匆忙。 (vocab:28)
 
-- 母：トム、もう八時ですよ。学校が始まりますよ。
+- 田中：トムさん、もう八時ですよ。学校が始まりますよ。
 - トム：今、歯を磨いています。すぐ出かけます。
-- 母：お弁当を忘れないでくださいね。
+- 田中：お弁当を忘れないでくださいね。
 - トム：はい。走って行きます。
-- 母：危ないですから、走らないで。
+- 田中：危ないですから、走らないでくださいね。
 
-What is Tom doing when they talk? 說話的時候湯姆正在做什麼？ — ✔ Brushing teeth ／ 刷牙 ✘ Eating breakfast; Running to school; Making a lunch box
+When is Tom going to leave? 湯姆說什麼時候出門？ — ✔ Right away ／ 馬上 ✘ In ten minutes; After breakfast; After Tanaka leaves
 
-What does the mother not want Tom to do? 媽媽不希望湯姆做什麼？ — ✔ Run on the way ／ 路上奔跑 ✘ Take a lunch box; Brush teeth; Go to school
+What does Tanaka not want Tom to do? 田中不希望湯姆做什麼？ — ✔ Run to school ／ 用跑的去學校 ✘ Walk to school; Take a lunch box; Brush teeth
 
 ## N4
 
@@ -870,7 +870,7 @@ They could be answered without knowing Japanese. Other learners still get them.
 
 ### More sentences and short dialogues for practice
 
-1351 sentences for 712 words and 52 short dialogues with 103 questions; 63 sentences and 1 dialogues were dropped because a judge had a doubt. They are asked in practice only, never shown on the lesson pages, and a sentence with words of later lessons waits until those are learned. (`content/extra/n4.json`)
+1405 sentences for 737 words and 52 short dialogues with 103 questions; 63 sentences and 1 dialogues were dropped because a judge had a doubt. They are asked in practice only, never shown on the lesson pages, and a sentence with words of later lessons waits until those are learned. (`content/extra/n4.json`)
 
 | Item | Sentence | Wrong options | 中文 | English |
 | --- | --- | --- | --- | --- |
@@ -894,7 +894,7 @@ An announcement at a station. 車站的廣播。 (vocab:25)
 
 Why are the trains late? 列車為什麼誤點？ — ✔ A computer is out of order ／ 電腦出了問題 ✘ Someone was on the line; Heavy rain; There are too many trains
 
-What are passengers asked to do? 廣播請旅客怎麼做？ — ✔ Wait behind the line ／ 在線內等車 ✘ Go to another platform; Come back in twenty minutes; Use a different train
+What are passengers asked to do? 廣播請旅客怎麼做？ — ✔ Wait behind the line ／ 站在線後面等車 ✘ Go to another platform; Come back in twenty minutes; Use a different train
 
 A man buys fruit at a shop. 在店裡買水果。 (grammar:13)
 
@@ -904,9 +904,9 @@ A man buys fruit at a shop. 在店裡買水果。 (grammar:13)
 - 店員：ええ。でも、奥さんも買えますよ。
 - 客：じゃあ、妻と三個ずつ買います。
 
-How many apples do the customer and his wife buy together? 客人和太太兩個人一共買幾個蘋果？ — ✔ Six ／ 六個 ✘ Three; Two; As many as they like
+How many apples do the customer and his wife buy together? 客人和太太兩個人一共買幾個蘋果？ — ✔ Six ／ 六個 ✘ Three; Two; Four
 
-What does the customer think of the limit? 客人覺得能買的數量怎麼樣？ — ✔ Too few ／ 太少了 ✘ Too many; Just right; Too hard to understand
+What does the customer think of the limit? 客人覺得能買的數量怎麼樣？ — ✔ Too few ／ 太少了 ✘ Too many; Just right; Any number is fine
 
 ## N3
 

@@ -71,9 +71,34 @@ Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with ever
 ### Where it stands
 
 - [x] 1. Kanji practice (built and tested, not live yet): unseen questions first, then those from longest ago, wrong answers soon again; more of the taught words and the new N5/N4 sentences; the lessons with few questions looked at; the "all done" line; in `scripts/repeat-rate.ts` and its test
-- [x] 2. All 203 dialogue questions gone through for Chinese that nobody would say: 67 questions repaired; two readers from a Taiwanese point of view then read all 203 with 13 planted wordings (both found all 13) and four more were repaired
-- [x] 3. N4 grammar lessons 16, 13, 11 and 6 topped up to about 6 rounds: 54 new sentences, all four lessons have 6 or more rounds (before judging)
-- [ ] Judged twice, full check, tag, live, live smoke suite once, short report
+- [x] 2. All 203 dialogue questions gone through for Chinese that nobody would say. 67 of them (40 N5, 27 N4) were changed, or had a line of their dialogue changed, and were judged again; two readers from a Taiwanese point of view then read all 203 with 13 planted wordings (both found all 13) and four more were repaired. The judges doubted eight of the changed ones (four could be answered by matching characters): repaired as well, and passed by both judges
+- [x] 3. N4 grammar lessons 16, 13, 11 and 6 topped up: 54 new sentences, none dropped by the judges; every N4 grammar lesson now has at least 6.1 rounds of different questions, for both kinds of reader
+- [x] Judged twice, with planted faults. One judge missed 1 of 4 and 1 of 3 planted readings in two batches: those two verdict files were not counted and a fresh judge read the batches again
+- [ ] Checked (1,160 unit tests, 401 browser tests), pushed to main for deploying; the version before is tagged `before-kanji-rounds`; live smoke suite once, short report
+
+Kanji repeats in rounds 2 to 6 (everything answered right; every lesson; `npx tsx scripts/repeat-rate.ts --only kanji`):
+
+| | before | now |
+|---|---|---|
+| N5, reader of Chinese | 30 46 63 70 77% | 0 0 0 0 3% |
+| N4, reader of Chinese | 30 52 63 72 79% | 0 0 0 0 0% |
+| N3, reader of Chinese | 19 39 54 63 70% | 0 0 0 0 1% |
+| N2, reader of Chinese | 33 56 67 75 80% | 0 0 1 4 19% |
+| N1, reader of Chinese | 57 69 74 79 81% | 30 33 39 52 61% (lessons 1–75: 0 1 10 31 47; optional 76–123: 77 84 84 84 84) |
+| N5, other readers | 50 62 73 78 79% | 0 0 0 0 0% |
+| N4, other readers | 45 60 69 76 81% | 0 0 0 0 0% |
+| N3, other readers | 45 57 65 72 79% | 0 0 0 0 0% |
+| N2, other readers | 46 59 68 77 82% | 1 1 1 1 1% (only lesson 38) |
+| N1, other readers | 59 69 78 84 88% | 0 1 32 36 37% (lessons 1–75: 0 0 0 0 1) |
+
+No question comes back while its lesson has one left that was not asked. What repeats does so because the lesson runs out:
+
+- N2 lesson 38 has one kanji (隻), and no word in the app is written with it.
+- The kanji of N1 lessons 76–123 (optional) are in no word of the app either: a reader of Chinese gets one or two questions for each.
+- N1 (and a few N2) lessons have few words for each kanji, so a reader of Chinese has seen everything after 3 to 5 rounds.
+- N4 lesson 6 had 2.4 rounds because its words were not used: now 5.9.
+- A kanji round is 13 questions for everybody (readers who don't know Chinese had about 26).
+- The options of N4's kanji questions are in two files now, as the one file had become too large (`scripts/vite-lesson-data.ts`).
 
 ### The request, word for word
 
