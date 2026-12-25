@@ -23,7 +23,8 @@ import { usageQuestion } from '../src/lib/checkpoint.ts'
 import { checkReading } from '../src/lib/kana.ts'
 import { KANA_TABLES, inScript, kanaCount, kanaList } from '../src/lib/kanaChart.ts'
 import { SKIP_TEST_SIZE, buildKanaSession, buildKanaSkipTest, soundOf } from '../src/lib/kanaDrill.ts'
-import { buildKanjiSession, kanjiFillQuestion, kanjiMeaning, kanjiMeaningQuestion } from '../src/lib/kanjiDrill.ts'
+import { kanjiFillQuestion, kanjiMeaning, kanjiMeaningQuestion } from '../src/lib/kanjiDrill.ts'
+import { buildKanjiPractice } from '../src/lib/kanjiPractice.ts'
 import { ITEM_SKILL, buildMock, mockSupply, scoreMock, scoringSectionOf, testSectionOf } from '../src/lib/mock.ts'
 import { doneKey, nextStep, pathStepKey, pathTotals, stepLink, stepProgress, type PathInput } from '../src/lib/path.ts'
 import { clozeMark, clozeQuestions, listeningQuestion, passageQuestions, transcript } from '../src/lib/reading.ts'
@@ -139,8 +140,8 @@ describe('kanji drills', () => {
 
   it('a lesson session covers every kanji of the lesson', () => {
     const lesson = pool.filter((k) => k.lesson === 1)
-    const qs = buildKanjiSession(lesson, vocabById, mulberry32(5))
-    const covered = new Set(qs.flatMap((q) => q.itemIds))
+    const qs = buildKanjiPractice(lesson, vocabById, {}, mulberry32(5))
+    const covered = new Set(qs.filter((q) => q.kind !== 'memory').flatMap((q) => q.itemIds))
     for (const k of lesson) expect(covered.has(k.id)).toBe(true)
   })
 

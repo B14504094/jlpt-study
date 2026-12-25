@@ -6,7 +6,7 @@
  * sentence, which word goes with it, typing or building it), soon after a wrong one; and a sentence of the last two
  * rounds waits while there are others.
  */
-import { recentSince, type Memory } from './asked.ts'
+import { freshness, pairKey, recentSince, type Memory } from './asked.ts'
 import { mixOf, signature, type MixGroup } from './practiceMix.ts'
 import { practiceType, type PracticeType, type TypePrefs } from './practiceTypes.ts'
 import type { Rng } from './rng.ts'
@@ -55,9 +55,11 @@ export interface Candidate {
   sentence?: string
   /** The word whose reading it asks: once a round. */
   reads?: string
+  /** How hard it is, where its kind does not say it. */
+  tier?: number
 }
 
-export const candidate = (q: Question, item: string, more: Pick<Candidate, 'sentence' | 'reads'> = {}): Candidate => {
+export const candidate = (q: Question, item: string, more: Pick<Candidate, 'sentence' | 'reads' | 'tier'> = {}): Candidate => {
   const { group, reading } = mixOf(q)
   return { q, item, sig: signature(q), type: practiceType(q), group, reading, ...more }
 }
@@ -71,6 +73,8 @@ export interface RoundRules {
   /** How much more often a kind comes up. */
   weight?: (t: PracticeType) => number
 }
+
+const hard = (c: Candidate) => c.tier ?? tierOf(c.type)
 
 interface Past {
   /** Newest question about it that was answered: how hard, and how it went. */
@@ -117,7 +121,7 @@ export class Round {
       const p = this.past.get(c.item)
       const n = (p?.n ?? 0) + 1
       if (a.result === 'skipped') this.past.set(c.item, p ? { ...p, n } : { round: 0, tier: 0, right: true, n })
-      else if (!p || a.round > p.round || (a.round === p.round && !(a.result === 'right') && p.right)) this.past.set(c.item, { round: a.round, tier: tierOf(c.type), right: a.result === 'right', n })
+      else if (!p || a.round > p.round || (a.round === p.round && !(a.result === 'right') && p.right)) this.past.set(c.item, { round: a.round, tier: hard(c), right: a.result === 'right', n })
       else this.past.set(c.item, { ...p, n })
     }
     for (const c of all) if (!fresh.has(c.item)) this.over.add(c.item)
@@ -149,13 +153,18 @@ export class Round {
       Math.min(400, (past?.n ?? 0) * 40) +
       (!past && known?.has(c.item) ? 300 : 0) +
       (!past && !here && c.type === first ? -300 : 0) +
-      Math.abs(tierOf(c.type) - want) * (past ? 60 : 15) +
+      Math.abs(hard(c) - want) * (past ? 60 : 15) +
       80 * Math.log(1 + (this.types.get(c.type) ?? 0)) -
       40 * Math.log(w)
     )
   }
 
-  private readonly open = (c: Candidate) => !this.sigs.has(c.sig) && !(c.reads && this.read.has(c.reads))
+  private readonly open = (c: Candidate, twice = false) => !this.sigs.has(c.sig) && !(c.reads && !twice && this.read.has(c.reads))
+
+  /** Was the item missed the last time it was asked about? */
+  missed(item: string): boolean {
+    return this.past.get(item)?.right === false
+  }
 
   add(c: Candidate): void {
     this.out.push(c)
@@ -166,13 +175,13 @@ export class Round {
     if (c.reads) this.read.add(c.reads)
   }
 
-  /** Up to `n` new questions among those `allowed` (asked again after each one). */
-  take(n: number, allowed: (c: Candidate) => boolean): void {
+  /** Up to `n` new questions among those `allowed` (asked again after each one). `twice`: also a second reading of one word. */
+  take(n: number, allowed: (c: Candidate) => boolean, twice = false): void {
     for (let k = 0; k < n; k++) {
       let best: Candidate | undefined
       let least = Infinity
       for (const c of this.all) {
-        if (!this.open(c) || !this.isFresh(c) || !allowed(c)) continue
+        if (!this.open(c, twice) || !this.isFresh(c) || !allowed(c)) continue
         const x = this.cost(c)
         if (x < least) [best, least] = [c, x]
       }
@@ -196,6 +205,17 @@ export class Round {
       this.add(best)
     }
   }
+}
+
+/** The game at the end of a round: of some draws the one whose pairs were not in the last ones. */
+export function freshGame(draw: () => Question | undefined, memory: Memory): Question | undefined {
+  const used = (q: Question) => q.itemIds.reduce((n, id) => n + freshness(pairKey(id), memory), 0) / q.itemIds.length + (freshness(signature(q), memory) ? 1e9 : 0)
+  let best = draw()
+  for (let i = 0; best && used(best) > 0 && i < 12; i++) {
+    const q = draw()
+    if (q && used(q) < used(best)) best = q
+  }
+  return best
 }
 
 /** Has every one of these been answered (a skipped question was not)? */

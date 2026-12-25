@@ -44,14 +44,19 @@ export function writeBatches(set: string, rows: readonly Row[], max = MAX) {
   for (const [i, b] of batches.entries()) {
     // (Of the kinds the batch holds: a judge of 用法 questions gets faulty 用法 questions.)
     const kinds = new Set(b.rows.map((r) => r.line.split(' ')[0]))
-    // (From N3 on the sentences are those of grammar points: faulty patterns there, faulty words before.)
-    const patterns = ['N3', 'N2', 'N1'].includes(b.rows[0].level)
+    // (Among the sentences of grammar points faulty patterns, among those of words faulty words.)
+    const patterns = b.rows.filter((r) => (r.data as { point?: boolean } | undefined)?.point).length * 2 > b.rows.length
     const mine = controls.filter((c) => c.type === b.type && (b.type !== 'drill' || kinds.has(c.line.split(' ')[0])) && (b.type !== 'sent' || c.key.startsWith('control:pattern:') === patterns))
     const rng = rngOf(`${set}${i}`)
-    for (let k = 0; k < Math.min(['drill', 'sent', 'talk'].includes(b.type) ? 5 : 3, mine.length); k++) {
-      const c = mine[Math.floor(rng() * mine.length)]
-      if (!b.rows.includes(c)) b.rows.splice(1 + Math.floor(rng() * b.rows.length), 0, c)
+    const plant = (from: readonly Row[], n: number) => {
+      for (let k = 0; k < Math.min(n, from.length); k++) {
+        const c = from[Math.floor(rng() * from.length)]
+        if (!b.rows.includes(c)) b.rows.splice(1 + Math.floor(rng() * b.rows.length), 0, c)
+      }
     }
+    plant(mine, ['drill', 'sent', 'talk'].includes(b.type) ? 5 : 3)
+    // Among the talks always some whose Chinese nobody would say.
+    if (b.type === 'talk') plant(mine.filter((c) => (c.data as { bad: string }).bad === 'ZH'), 4)
   }
   const index: { batch: string; type: string; keys: string[] }[] = []
   batches.forEach((b, i) => {

@@ -13,6 +13,7 @@ import { buildGrammarPractice, buildMistakesPractice, buildVocabPractice } from 
 import { buildReviewSession, type ItemLookup } from '../src/lib/questions.ts'
 import { mulberry32, sample } from '../src/lib/rng.ts'
 import { speedKanji, speedVocab } from '../src/lib/speedRound.ts'
+import { kanjiExtraAt } from '../scripts/lib/rounds.ts'
 import { withCheckedGrammar, withCheckedKanji, withCheckedVocab } from './helpers.ts'
 
 // The pages load the lessons that their questions are about, and the judged options of those, not the whole level
@@ -98,7 +99,7 @@ describe('each page loads the options its questions need', () => {
             const rng = mulberry32(seed)
             if (kind === 'vocab') return buildVocabPractice(x.vocab.filter((v) => v.lesson === lesson), { ctx: lessonCtx(x as never, 'vocab', lesson), drills }, rng)
             if (kind === 'grammar') return buildGrammarPractice(x.grammar.filter((v) => v.lesson === lesson), { ctx: lessonCtx(x as never, 'grammar', lesson), drills }, rng)
-            return buildKanjiPractice(x.kanji.filter((v) => v.lesson === lesson), words, { parts, strokes }, rng)
+            return buildKanjiPractice(x.kanji.filter((v) => v.lesson === lesson), words, { parts, strokes, extra: words === allWords ? kanjiExtraAt(l, lesson) : got.kanjiExtra }, rng)
           }
           for (let s = 0; s < 4; s++) expect(bare(make(got.data, got.words, s)), `${kind} ${lesson}`).toBe(bare(make(d, allWords, s)))
           // The words and points its written questions are about are shown with the answer, wherever they are taught.

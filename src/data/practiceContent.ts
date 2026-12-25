@@ -1,11 +1,11 @@
 /** What one lesson's practice is made of. */
-import { NO_EXTRA, type LessonExtra } from '../lib/extra.ts'
+import { NO_EXTRA, type KanjiExtra, type LessonExtra } from '../lib/extra.ts'
 import type { FoldedKanji } from '../lib/foldedKanji.ts'
 import type { KanjiParts } from '../lib/kanjiPractice.ts'
 import { lessonOptionItems } from '../lib/optionScope.ts'
 import { kanjiLessons, type Reader } from '../lib/readerPath.ts'
 import { loadFoldedKanji, loadKanjiParts, loadKanjiStrokes, loadLevel, withItems, type LevelData } from './index.ts'
-import { loadExtras, loadKanjiWords, loadOptions } from './options.ts'
+import { loadExtras, loadKanjiExtra, loadKanjiWords, loadOptions } from './options.ts'
 import type { Drill, Level, StrokeFile, VocabItem } from './schema.ts'
 
 export interface PracticeStep {
@@ -17,8 +17,9 @@ export interface PracticeStep {
 
 export interface PracticeContent {
   data: LevelData
-  /** For a kanji lesson: the words under its kanji. */
+  /** For a kanji lesson: the words under its kanji, and further ones with them. */
   words: ReadonlyMap<string, VocabItem>
+  kanjiExtra?: KanjiExtra
   strokes?: StrokeFile
   parts?: KanjiParts
   /** The kanji a reader of Chinese meets in this vocabulary lesson. */
@@ -34,14 +35,15 @@ export async function loadPractice(level: Level, { kind, lesson, to }: PracticeS
   if (kind === 'kanji') {
     const lessons = kanjiLessons({ lesson, to })
     const data = await loadLevel(level, { kanji: lessons, path: true })
-    const [words, strokes, parts] = await Promise.all([
+    const [words, kanjiExtra, strokes, parts] = await Promise.all([
       loadKanjiWords(data.kanji),
+      loadKanjiExtra(level, lessons),
       // Tracing and building the kanji: without the files (offline before they were saved) those kinds stay out.
       Promise.all(lessons.map((l) => loadKanjiStrokes(level, l))).then((files) => Object.assign({}, ...files) as StrokeFile, () => undefined),
       loadKanjiParts().catch(() => undefined),
       loadOptions(lessons.flatMap((l) => lessonOptionItems(data, kind, l))),
     ])
-    return { data, words, strokes, parts, folded: [], drills: [], extra: NO_EXTRA }
+    return { data, words, kanjiExtra, strokes, parts, folded: [], drills: [], extra: NO_EXTRA }
   }
   const [data, extras, folded] = await Promise.all([
     loadLevel(level, kind === 'vocab' ? { vocab: [lesson], path: true } : { grammar: [lesson], path: true }),

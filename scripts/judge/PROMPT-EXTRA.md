@@ -24,12 +24,14 @@ The learner sees **only the Japanese sentence** and picks one of the options; th
 
 `###` and the lines below it are a short talk or message: `- Japanese ＝ English | Chinese`. The questions about it follow: `ask: … ## why: … ✔ right answer ✘ a) … b) …`. The learner sees the Japanese lines, the question and the options (in English or Chinese); the translation and `why` come after the answer. Ask yourself: is every line natural for these people in this situation (ANS), are the readings right (RD) and the translations (TR)? Does the talk say the right answer clearly, and is every other option clearly not what it says (letters)? Is the reason right (WHY)? Can the answer be found without understanding the Japanese — by common sense, or by a reader of Chinese just from the characters (FREE)? A fault of the talk itself is flagged on its first question.
 
+And read the question and all four options once more only as Chinese: would people in Taiwan really say it like that? A wording that walks around an everyday word, that is stiff, translated word for word or used only on the Mainland gets `ZH`, in the right option as well as in a wrong one, even when the meaning is clear.
+
 ## What to write
 
 One verdict file per batch file, one line per question, every question, in order. Every line repeats the first 4 characters of the ✔ answer after ` = `, so that nobody loses count:
 
 - `12 ok = 起[お]` — right, natural, fair
 - `12 x b = … | why` or `12 x bd = … | why` — these wrong options could be argued for (letters only)
-- `12 x ANS = … | why`, and in the same way `RD`, `TR`, `SAME`, `T`, `WHY`, `FREE`
+- `12 x ANS = … | why`, and in the same way `RD`, `TR`, `ZH`, `SAME`, `T`, `WHY`, `FREE`
 
 Combine with commas: `12 x a,TR = … | …`. A few words after ` | ` are enough; say what is wrong and, if you can, what would be right. Nothing else in the file: no header, no blank lines, no commentary.

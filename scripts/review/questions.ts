@@ -49,8 +49,8 @@ import {
 import { checkReading, normalizeKana } from '../../src/lib/kana.ts'
 import { kanaList } from '../../src/lib/kanaChart.ts'
 import { buildKanaSession, buildKanaSkipTest, kanaListenQuestion, kanaPickQuestion, kanaReadQuestion, kanaTypeQuestion, soundOf } from '../../src/lib/kanaDrill.ts'
+import { buildKanjiPractice } from '../../src/lib/kanjiPractice.ts'
 import {
-  buildKanjiSession,
   kanjiFillQuestion,
   kanjiInWordReadingQuestion,
   kanjiInWordWritingQuestion,
@@ -1106,7 +1106,7 @@ function auditLevel(data: LevelData): void {
   const klessons = [...new Set(data.kanji.map((k) => k.lesson))]
   for (const lesson of klessons) {
     const ks = data.kanji.filter((k) => k.lesson === lesson)
-    const qs = buildKanjiSession(ks, data.kanji, data.vocabById, mulberry32(lesson))
+    const qs = buildKanjiPractice(ks, data.vocabById, {}, mulberry32(lesson))
     count(L, 'kanjiSession')
     const asked = new Set(qs.flatMap((q) => q.itemIds))
     for (const k of ks) if (!asked.has(k.id)) add('session.kanjiNotAsked', L, { lesson, id: k.id })

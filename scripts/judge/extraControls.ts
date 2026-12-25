@@ -46,5 +46,10 @@ export const EXTRA_CONTROLS: { sent: Sent[]; pattern: Sent[]; talk: Talk[] } = {
     [RAIN, 'ask: How do the two go home? | 兩個人怎麼回家？ ## why: Hayashi suggests タクシーで帰りましょう. | 林提議「タクシーで帰りましょう」。', 'By taxi | 搭計程車', ['By car, with a driver | 搭有司機的車', 'On foot | 走路', 'By train | 搭電車'], 'a'],
     [RAIN, 'ask: Where is Mori’s umbrella? | 森的傘在哪裡？ ## why: Mori says it is at the office: 家にあります. | 森說傘在公司：「家にあります」。', 'At home | 在家裡', ['At the office | 在公司', 'In the taxi | 在計程車上', 'At a shop | 在店裡'], 'WHY'],
     [RAIN, 'ask: What is the weather like? | 天氣怎麼樣？ ## why: Mori says 雨ですね. | 森說「雨ですね」。', 'It is raining | 在下雨', ['It is sunny | 出太陽', 'It is wet outside | 外面濕濕的', 'It is snowing | 在下雪'], 'b'],
+    // Right, but in Chinese that nobody would say (ZH).
+    [POST, 'ask: What does the customer buy? | 客人買了什麼？ ## why: 切手 is a stamp. | 「切手」是郵票。', 'Stamps | 貼在信封上的小紙片', ['Postcards | 明信片', 'Envelopes | 信封', 'A box | 紙箱'], 'ZH'],
+    [RAIN, 'ask: How do the two go home? | 兩個人怎麼回家？ ## why: Hayashi says タクシーで帰りましょう. | 林說「タクシーで帰りましょう」。', 'By taxi | 利用付費的載客車輛', ['On foot | 走路', 'By train | 搭電車', 'By bus | 搭公車'], 'ZH'],
+    [RAIN, 'ask: Where is Mori’s umbrella? | 森的傘在哪裡？ ## why: Mori says 家にあります. | 森說「家にあります」。', 'At home | 在家裡', ['At the office | 在工作進行的地點', 'In the taxi | 在計程車上', 'At a shop | 在店裡'], 'ZH'],
+    [POST, 'ask: How many stamps does the customer want? | 客人要幾張郵票？ ## why: The customer says 三枚です. | 客人說「三枚です」。', 'Three | 三張', ['Two | 兩張', 'Five | 五張', 'None | 數量為零'], 'ZH'],
   ],
 }

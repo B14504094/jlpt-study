@@ -3,9 +3,10 @@ import { Link, useParams, useSearchParams } from 'react-router'
 import { loadKanji, parseLevelParam, useLoad } from '../data/index.ts'
 import { loadPractice, type PracticeContent, type PracticeStep } from '../data/practiceContent.ts'
 import { useT } from '../i18n/index.ts'
-import { freshestOf, memoryOf } from '../lib/asked.ts'
-import { reachedExtra } from '../lib/extra.ts'
-import { buildKanjiPractice } from '../lib/kanjiPractice.ts'
+import { memoryOf } from '../lib/asked.ts'
+import { reachedExtra, reachedKanjiExtra } from '../lib/extra.ts'
+import { buildKanjiPractice, kanjiDone, type KanjiPracticeOptions } from '../lib/kanjiPractice.ts'
+import { pathStepKey } from '../lib/path.ts'
 import { lessonCtx } from '../lib/practiceGen.ts'
 import { buildGrammarPractice, buildVocabPractice, lessonDone, type PracticeOptions } from '../lib/practiceSession.ts'
 import { typePrefs } from '../lib/practiceTypes.ts'
@@ -48,7 +49,7 @@ export function PracticePage() {
   )
 }
 
-function PracticeRun({ data, words, strokes, parts, folded, drills, extra, kind, lesson, to }: PracticeContent & PracticeStep) {
+function PracticeRun({ data, words, kanjiExtra, strokes, parts, folded, drills, extra, kind, lesson, to }: PracticeContent & PracticeStep) {
   const t = useT()
   const vocabLabel = useVocabLessonLabel()
   const level = data.level
@@ -63,7 +64,7 @@ function PracticeRun({ data, words, strokes, parts, folded, drills, extra, kind,
     const { cards, mistakes, skipped } = useProgress.getState()
     // Kinds switched off in Settings stay out; the kinds the learner gets wrong come up more.
     const { offTypes, typeScope, reader } = useSettings.getState()
-    const items = [...data.vocab, ...data.grammar, ...folded]
+    const items = [...data.vocab, ...data.grammar, ...data.kanji, ...folded]
     return {
       prefs: typePrefs(offTypes, mistakes, voiceNow.current, typeScope),
       reader,
@@ -75,18 +76,21 @@ function PracticeRun({ data, words, strokes, parts, folded, drills, extra, kind,
       ...(kind === 'vocab' && { folded }),
     }
   }
+  /** The same for a kanji lesson; a step of several is taught where its last one is. */
+  const kanjiOptions = (): KanjiPracticeOptions => {
+    const { prefs, reader, known, memory } = options()
+    const { cards, skipped } = useProgress.getState()
+    return { prefs, reader, known, memory, strokes, parts, extra: kanjiExtra && reachedKanjiExtra(kanjiExtra, data.path, `kanji:${to ?? lesson}`, { cards, skipped }) }
+  }
   const lessonWords = kind === 'vocab' ? data.vocab.filter((v) => v.lesson === lesson) : []
   const points = kind === 'grammar' ? data.grammar.filter((p) => p.lesson === lesson) : []
+  // (A step of readers of Chinese has only the kanji that differ from Chinese.)
+  const lessonKanji = () => stepKanji({ lesson, to, read: to !== undefined && useSettings.getState().reader === 'chinese' ? true : undefined }, data.kanji)
   const questions = useMemo(() => {
-    const opts = options()
-    if (kind === 'vocab') return buildVocabPractice(lessonWords, opts, mulberry32(seed))
-    if (kind === 'grammar') return buildGrammarPractice(points, opts, mulberry32(seed))
-    const read = to !== undefined && opts.reader === 'chinese' ? true : undefined
-    const mine = stepKanji({ lesson, to, read }, data.kanji)
-    const rng = mulberry32(seed)
-    // A kanji has few questions: of several rounds, the one with the fewest that were asked before.
-    return freshestOf(() => buildKanjiPractice(mine, words, { prefs: opts.prefs, strokes, parts, reader: opts.reader }, rng), (qs) => qs, opts.memory!)
-  }, [data, words, strokes, parts, folded, drills, extra, kind, lesson, to, seed]) // eslint-disable-line react-hooks/exhaustive-deps
+    if (kind === 'vocab') return buildVocabPractice(lessonWords, options(), mulberry32(seed))
+    if (kind === 'grammar') return buildGrammarPractice(points, options(), mulberry32(seed))
+    return buildKanjiPractice(lessonKanji(), words, kanjiOptions(), mulberry32(seed))
+  }, [data, words, kanjiExtra, strokes, parts, folded, drills, extra, kind, lesson, to, seed]) // eslint-disable-line react-hooks/exhaustive-deps
 
   // Only the exam's types (Settings) can leave a lesson with few questions: say so, and where to widen it.
   const short = useMemo(() => useSettings.getState().typeScope === 'jlpt' && questions.length < MIN_SESSION, [questions])
@@ -125,11 +129,14 @@ function PracticeRun({ data, words, strokes, parts, folded, drills, extra, kind,
           )
         }
         onRestart={() => setSeed(randomSeed())}
-        allAsked={kind === 'kanji' ? undefined : () => lessonDone(kind, kind === 'vocab' ? lessonWords : points, options(), memoryOf(useAsked.getState().map))}
+        allAsked={() => {
+          const memory = memoryOf(useAsked.getState().map)
+          return kind === 'kanji' ? kanjiDone(lessonKanji(), words, kanjiOptions(), memory) : lessonDone(kind, kind === 'vocab' ? lessonWords : points, options(), memory)
+        }}
         next={
           <NextStep
             level={level}
-            step={`${kind}:${lesson}`}
+            step={pathStepKey({ kind, lesson, ...(to && { to }) })}
             last={
               <Link to={exitTo} className={btn('primary')}>
                 {t('practice.summary.done')}

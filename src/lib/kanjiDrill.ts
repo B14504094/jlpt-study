@@ -83,7 +83,7 @@ export function kanjiTypedReadingQuestion(k: Pick<Kanji, 'id' | 'char' | 'on' | 
 }
 
 /** Words of the level that contain the kanji (from `compounds`). */
-function compoundsOf(k: Kanji, vocab: ReadonlyMap<string, VocabItem>): VocabItem[] {
+export function compoundsOf(k: Kanji, vocab: ReadonlyMap<string, VocabItem>): VocabItem[] {
   return k.compounds.map((id) => vocab.get(id)).filter((v): v is VocabItem => !!v)
 }
 
@@ -95,6 +95,18 @@ export function readingWords(k: Kanji, vocab: ReadonlyMap<string, VocabItem>): s
   return [...new Set(compoundsOf(k, vocab).filter((v) => kanjiReadingQuestion(v, () => 0)).map((v) => v.word))]
 }
 
+/** How this word with the kanji is read, in its example sentence. */
+export function wordReading(k: Kanji, v: VocabItem, rng: Rng): McQuestion | undefined {
+  const q = kanjiReadingQuestion(v, rng)
+  return q && { ...q, qid: `kr-${k.id}-${v.id}`, itemIds: [k.id], section: undefined }
+}
+
+/** This word with the kanji, written in kana: how is it written? Only where the wrong spellings get this kanji wrong. */
+export function wordWriting(k: Kanji, v: VocabItem, rng: Rng, reader?: Reader): McQuestion | undefined {
+  const q = reader === 'chinese' ? readerWritingQuestion(v, rng, k.char) : kanjiWritingQuestion(v, rng, k.char)
+  return q && { ...q, qid: `${reader === 'chinese' ? 'kz' : 'kw'}-${k.id}-${v.id}`, itemIds: [k.id], section: undefined }
+}
+
 /** How a word containing the kanji is read, in its example sentence. */
 export function kanjiInWordReadingQuestion(
   k: Kanji,
@@ -104,8 +116,8 @@ export function kanjiInWordReadingQuestion(
 ): McQuestion | undefined {
   for (const v of shuffle(compoundsOf(k, vocab), rng)) {
     if (asked?.has(v.word)) continue
-    const q = kanjiReadingQuestion(v, rng)
-    if (q) return { ...q, qid: `kr-${k.id}-${v.id}`, itemIds: [k.id], section: undefined }
+    const q = wordReading(k, v, rng)
+    if (q) return q
   }
   return undefined
 }
@@ -118,18 +130,11 @@ export function kanjiInWordWritingQuestion(
   reader?: Reader,
 ): McQuestion | undefined {
   const words = shuffle(compoundsOf(k, vocab), rng)
-  if (reader === 'chinese') {
-    for (const v of words) {
-      const q = readerWritingQuestion(v, rng, k.char)
-      if (q) return { ...q, qid: `kz-${k.id}-${v.id}`, itemIds: [k.id], section: undefined }
-    }
-    return undefined
-  }
   // A word whose wrong spellings replace this kanji first: the question is about it.
-  const about = (v: VocabItem) => (v.checked?.kw ?? []).filter((w) => !w.includes(k.char)).length
+  const about = (v: VocabItem) => (reader === 'chinese' ? 0 : (v.checked?.kw ?? []).filter((w) => !w.includes(k.char)).length)
   for (const v of words.sort((a, b) => about(b) - about(a))) {
-    const q = kanjiWritingQuestion(v, rng, k.char)
-    if (q) return { ...q, qid: `kw-${k.id}-${v.id}`, itemIds: [k.id], section: undefined }
+    const q = wordWriting(k, v, rng, reader)
+    if (q) return q
   }
   return undefined
 }
@@ -154,64 +159,6 @@ export function kanjiFillQuestion(k: Kanji, vocab: ReadonlyMap<string, unknown>,
 
 /** Typed readings of a single kanji in one lesson: words, not lone characters, are what is worth typing. */
 export const TYPED_KANJI_MAX = 1
-
-/** One meaning question per kanji, plus one question that uses the kanji in a word. */
-export function buildKanjiSession(
-  lesson: readonly Kanji[],
-  vocab: ReadonlyMap<string, VocabItem>,
-  rng: Rng,
-  reader: Reader = 'other',
-): Question[] {
-  const out: Question[] = []
-  // The word of each reading question, so that two kanji are not both asked in 友達.
-  const asked = new Set<string>()
-  const inWordReading = (k: Kanji) => {
-    const q = kanjiInWordReadingQuestion(k, vocab, rng, asked)
-    const word = q && wordAsked(q, vocab)
-    if (word) asked.add(word)
-    return q
-  }
-  const known = lesson.filter((k) => meaningKnown(k, reader))
-  out.push(...shuffle(known, rng).flatMap((k) => kanjiTypedReadingQuestion(k) ?? []).slice(0, TYPED_KANJI_MAX))
-  for (const k of lesson) {
-    // A reader of Chinese who knows the kanji: how it is read in a word; in another form also its Japanese
-    // spelling in a word.
-    if (known.includes(k)) {
-      const inWord = inWordReading(k) ?? kanjiOwnReadingQuestion(k, rng)
-      if (inWord) out.push(inWord)
-      if (!readingsOnly(k, reader)) {
-        const spelling = kanjiInWordWritingQuestion(k, vocab, rng, reader)
-        if (spelling) out.push(spelling)
-      }
-      continue
-    }
-    const meaning = kanjiKindFits('m', k, reader) ? kanjiMeaningQuestion(k, rng) : undefined
-    if (meaning) out.push(meaning)
-    const makers = shuffle(
-      [
-        () => inWordReading(k),
-        () => kanjiInWordWritingQuestion(k, vocab, rng, reader),
-        () => (kanjiKindFits('f', k, reader) ? kanjiFillQuestion(k, vocab, rng) : undefined),
-      ],
-      rng,
-    )
-    // A kanji with no usable compound gets a question on its own readings instead.
-    let asked = false
-    for (const make of makers) {
-      const q = make()
-      if (q) {
-        out.push(q)
-        asked = true
-        break
-      }
-    }
-    if (!asked) {
-      const own = kanjiOwnReadingQuestion(k, rng)
-      if (own) out.push(own)
-    }
-  }
-  return shuffle(out, rng)
-}
 
 /** The word whose reading a kanji question asks, if it does. */
 export function wordAsked(q: Question, vocab: ReadonlyMap<string, VocabItem>): string | undefined {

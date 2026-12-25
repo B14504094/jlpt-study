@@ -109,7 +109,7 @@ export function extraRows(level: Level): Row[] {
     const head = v ? `${v.word}[${v.reading}] ＝ ${gloss(v)} ・ already in the lesson: ${v.example.ja}` : `${p!.pattern} ＝ ${both(p!.meaning)} ・ already in the lesson: ${p!.examples.map((e) => P(e.furigana)).join(' ')}`
     const q = `${R(s.ja)} ## meaning: ${two(s)}`
     const w = s.wrong.map(R)
-    out.push({ key: `sent:${s.id}`, type: 'sent', level, q, a: R(s.right), w, head, line: `${q} ✔ ${R(s.right)} ✘ ${opts(w)}` })
+    out.push({ key: `sent:${s.id}`, type: 'sent', level, q, a: R(s.right), w, head, line: `${q} ✔ ${R(s.right)} ✘ ${opts(w)}`, data: { point: !!p } })
   }
   for (const d of dialogues) {
     const head = `${two(d.scene)}\n${d.lines.map((l) => `- ${R(l.ja)} ＝ ${two(l)}`).join('\n')}`

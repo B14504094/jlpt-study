@@ -644,8 +644,11 @@ export const KanjiSchema = z.strictObject({
 export type Kanji = z.infer<typeof KanjiSchema> & { checked?: CheckedKanji; words?: readonly KanjiWord[] }
 /** A word under a kanji: how it is written, read and what it means, and the lesson that has the rest. */
 export type KanjiWord = Pick<VocabItem, 'id' | 'level' | 'lesson' | 'word' | 'reading' | 'alt' | 'meanings' | 'zh'>
-/** What a question on the kanji uses of the word beside that: its sentence, and the judged readings and spellings. */
-export type KanjiWordRest = Pick<VocabItem, 'example' | 'checked'>
+/**
+ * What a question on the kanji uses of the word beside that: its sentence, its other readings, and the judged readings and
+ * spellings. A word with the kanji that its page does not show has everything here.
+ */
+export type KanjiWordRest = Pick<VocabItem, 'example' | 'readings' | 'checked'> & Partial<KanjiWord>
 
 /** A word written with the same characters as a Chinese word but meaning something else. */
 export const FalseFriendSchema = z.strictObject({

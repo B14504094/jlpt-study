@@ -39,7 +39,7 @@ ja: この《{薬|くすり}》は{苦|にが}いですから、{子供|こど�
   sentences, one should use only words and grammar taught up to the word's own lesson or soon after it, wherever that is possible; the
   other may use anything of the level (it is then shown later). Never a word that is in no lesson of the level ("not taught at N5").
 
-## Sentences for a grammar point: three for each point in your list (N3, N2, N1)
+## Sentences for a grammar point: three for each point in your list, or as many as it says (N4 to N1)
 ```
 # n3-g-001
 ja: {暗|くら}く《ならないうちに》、{家|いえ}に{帰|かえ}りましょう。

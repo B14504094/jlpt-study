@@ -1,11 +1,12 @@
 /**
  * Practising a lesson again and again (scripts/repeat-rate.ts): 6 rounds of every lesson of every level, right answers. A
  * question is a repeat when it asks the same of the same item in the same sentence; other wrong options do not make it new.
+ * Lessons of words, of grammar and of kanji.
  */
 import { describe, expect, it } from 'vitest'
 import { LEVELS } from '../src/data/schema.ts'
 import { mixOf } from '../src/lib/practiceMix.ts'
-import { lessonSize, lessonsOf, rounds } from '../scripts/lib/rounds.ts'
+import { kanjiSteps, lessonSize, lessonsOf, rounds, type Lesson } from '../scripts/lib/rounds.ts'
 
 describe.each(LEVELS)('questions asked before, at %s', (level) => {
   it.each(['chinese', 'other'] as const)('words: few in the second round and the sixth (%s)', (reader) => {
@@ -24,6 +25,22 @@ describe.each(LEVELS)('questions asked before, at %s', (level) => {
       const rs = rounds(level, 'grammar', lesson, reader)
       rs.forEach((r, i) => expect(r.repeats === 0 || r.over, `lesson ${lesson}, round ${i + 1}`).toBe(true))
       expect(rs[0].questions.length).toBeGreaterThanOrEqual(10)
+    }
+  })
+})
+
+describe.each(LEVELS)('questions asked before in kanji practice, at %s', (level) => {
+  it.each(['chinese', 'other'] as const)('none until the questions of the lesson run out (%s)', (reader) => {
+    // Every lesson, and for readers of Chinese the steps of their path: several lessons, only the kanji that differ.
+    const steps: Lesson[] = [...lessonsOf(level, 'kanji'), ...(reader === 'chinese' ? kanjiSteps(level, reader) : [])]
+    for (const lesson of steps) {
+      const rs = rounds(level, 'kanji', lesson, reader)
+      rs.forEach((r, i) => {
+        const where = `${JSON.stringify(lesson)}, round ${i + 1}`
+        expect(r.repeats === 0 || r.over, where).toBe(true)
+        expect(r.questions.length, where).toBeLessThanOrEqual(15)
+        expect(new Set(r.questions.map((q) => q.qid)).size, where).toBe(r.questions.length)
+      })
     }
   })
 })

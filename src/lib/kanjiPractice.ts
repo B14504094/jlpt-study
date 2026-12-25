@@ -5,13 +5,29 @@
  */
 import { toHiragana } from 'wanakana'
 import type { Kanji, Localized, StrokeFile, VocabItem } from '../data/schema.ts'
-import { meaningKnown, readingsOnly, type Reader } from './readerPath.ts'
-import { buildKanjiSession, kanjiInWordReadingQuestion, kanjiInWordWritingQuestion, kanjiMeaning, kanjiReadings, wordAsked } from './kanjiDrill.ts'
-import { mixTypes, pickType, practiceType, typeAllowed, type PracticeType, type TypePrefs } from './practiceTypes.ts'
+import { NO_MEMORY, type Memory } from './asked.ts'
 import { MIN_WRONG } from './checked.ts'
-import { MIN_PAIRS, matchQuestion } from './questions.ts'
-import { shuffle, type Rng } from './rng.ts'
-import { ja, type MatchPair, type McQuestion, type MemoryQuestion, type PartsQuestion, type Question, type WriteQuestion } from './types.ts'
+import { extraReading, type KanjiExtra, type ReadSentence } from './extra.ts'
+import { Round, allAsked, candidate, freshGame, type Candidate } from './freshPick.ts'
+import {
+  compoundsOf,
+  kanjiFillQuestion,
+  kanjiMeaning,
+  kanjiMeaningQuestion,
+  kanjiOwnReadingQuestion,
+  kanjiReadings,
+  kanjiTypedReadingQuestion,
+  TYPED_KANJI_MAX,
+  wordReading,
+  wordWriting,
+} from './kanjiDrill.ts'
+import { signature } from './practiceMix.ts'
+import { mixTypes, pickType, practiceType, typeAllowed, type TypePrefs } from './practiceTypes.ts'
+import { canTypeReading, MIN_PAIRS, matchQuestion, vocabTypeQuestion } from './questions.ts'
+import { meaningKnown, readingsOnly, type Reader } from './readerPath.ts'
+import { kanjiKindFits } from './readerRules.ts'
+import { mulberry32, shuffle, type Rng } from './rng.ts'
+import { ja, type MatchPair, type MemoryQuestion, type PartsQuestion, type Question, type WriteQuestion } from './types.ts'
 
 let counter = 0
 const qid = (kind: string, key: string) => `${kind}-${key}-${++counter}`
@@ -118,61 +134,122 @@ export interface KanjiPracticeOptions {
   parts?: KanjiParts
   /** A reader of Chinese gets no meaning or building questions on kanji they know (lib/readerPath.ts). */
   reader?: Reader
+  /**
+   * More words with the kanji, and more sentences, those the learner can read by now (lib/extra.ts: reachedKanjiExtra).
+   * An offline copy saved before there were any has none: then only the words on the kanji pages are asked about.
+   */
+  extra?: KanjiExtra
+  /** Kanji the learner already knows. */
+  known?: ReadonlySet<string>
+  /** What the learner was asked before (lib/asked.ts): new questions come first. */
+  memory?: Memory
 }
 
-/**
- * A kanji lesson's practice: the kanji drill's questions (a meaning question and a question with a word for each
- * kanji), some of the word questions swapped for tracing or building the kanji, mixed (never three of a kind in
- * a row where the kinds allow it), then memory pairs.
- */
-export function buildKanjiPractice(
-  lesson: readonly Kanji[],
-  vocab: ReadonlyMap<string, VocabItem>,
-  opts: KanjiPracticeOptions,
-  rng: Rng,
-): Question[] {
-  // The drill's questions of the kinds that are on (only the exam's 漢字読み and 表記 when only JLPT types are wanted).
+// ---------- everything a kanji lesson can ask ----------
+
+/** Every question on these kanji, of the kinds that are on: on the kanji itself, and on each word with it in each of its sentences. */
+export function kanjiCandidates(lesson: readonly Kanji[], vocab: ReadonlyMap<string, VocabItem>, opts: KanjiPracticeOptions, rng: Rng): Candidate[] {
   const reader = opts.reader ?? 'other'
-  const all = buildKanjiSession(lesson, vocab, rng, reader)
-  const base = all.filter((q) => typeAllowed(practiceType(q), opts.prefs))
-  // A kanji whose word question was of a kind that is off gets a 漢字読み or 表記 question instead, if those are on.
-  if (base.length < all.length) {
-    const asked = new Set(base.filter((q) => practiceType(q) !== 'kanji').flatMap((q) => q.itemIds))
-    for (const k of lesson) {
-      if (asked.has(k.id) || meaningKnown(k, reader)) continue
-      const makers = shuffle(
-        [
-          typeAllowed('kanjiReading', opts.prefs) && (() => kanjiInWordReadingQuestion(k, vocab, rng, new Set(base.flatMap((q) => wordAsked(q, vocab) ?? [])))),
-          typeAllowed('kanjiWriting', opts.prefs) && (() => kanjiInWordWritingQuestion(k, vocab, rng, reader)),
-        ].filter((m): m is () => McQuestion | undefined => !!m),
-        rng,
-      )
-      for (const make of makers) {
-        const q = make()
-        if (q) {
-          base.push(q)
-          break
-        }
+  const others = opts.extra?.words.flatMap((w) => vocab.get(w.id) ?? []) ?? []
+  const sentences = new Map<string, ReadSentence[]>()
+  for (const s of opts.extra?.sentences ?? []) sentences.set(s.item, [...(sentences.get(s.item) ?? []), s])
+  const out: Candidate[] = []
+  for (const k of lesson) {
+    const add = (q: Question | undefined, more: Pick<Candidate, 'sentence' | 'reads' | 'tier'> = {}) => {
+      if (q && typeAllowed(practiceType(q), opts.prefs)) out.push(candidate(q, k.id, more))
+    }
+    // A reader of Chinese who knows the kanji: how it is read, and its Japanese form when it has another one.
+    if (meaningKnown(k, reader)) add(kanjiTypedReadingQuestion(k), { tier: 4 })
+    else {
+      if (kanjiKindFits('m', k, reader)) add(kanjiMeaningQuestion(k, rng), { tier: 1 })
+      if (kanjiKindFits('f', k, reader)) add(kanjiFillQuestion(k, vocab, rng), { tier: 3, sentence: k.checked?.fill && `ex:${k.checked.fill.id}` })
+      if (opts.parts) add(partsQuestion(k, opts.parts, rng), { tier: 3 })
+    }
+    add(kanjiOwnReadingQuestion(k, rng))
+    const written = !readingsOnly(k, reader)
+    if (written && opts.strokes) add(kanjiWriteQuestion(k, opts.strokes))
+    for (const v of new Set([...compoundsOf(k, vocab), ...others.filter((x) => x.word.includes(k.char))])) {
+      const example = `ex:${v.id}`
+      add(wordReading(k, v, rng), { sentence: example, reads: v.word })
+      if (written) add(wordWriting(k, v, rng, reader), { sentence: example, tier: 3 })
+      // Its reading, typed: the question the word's own lesson asks. (The other readings it accepts come with `extra`.)
+      if (opts.extra && canTypeReading(v)) {
+        const q = vocabTypeQuestion(v)
+        add({ ...q, key: signature(q), itemIds: [k.id] }, { reads: v.word })
+      }
+      for (const s of sentences.get(v.id) ?? []) {
+        const q = extraReading(s, v, rng)
+        add(q && { ...q, itemIds: [k.id] }, { sentence: s.id, reads: v.word })
       }
     }
   }
-  const used = new Map<PracticeType, number>([['kanji', 0]])
-  const extra: Question[] = []
-  // About one kanji in two also gets a hands-on question, picked by weight like the other kinds.
-  for (const k of shuffle(lesson, rng).slice(0, Math.max(1, Math.ceil(lesson.length / 2)))) {
-    // Known kanji: none (the same in Chinese) or tracing the Japanese form only (another form).
-    if (readingsOnly(k, reader)) continue
-    const kinds = (['write', 'parts'] as const).filter((t) =>
-      t === 'write' ? !!opts.strokes?.[k.char] : !meaningKnown(k, reader) && !!opts.parts?.[k.char],
-    )
-    const kind = pickType(kinds, used, opts.prefs, rng)
-    const q =
-      kind === 'write' ? kanjiWriteQuestion(k, opts.strokes!) : kind === 'parts' ? partsQuestion(k, opts.parts!, rng) : undefined
-    if (q && kind) {
-      extra.push(q)
-      used.set(kind, (used.get(kind) ?? 0) + 1)
-    }
-  }
-  const game = lesson.length >= 4 && typeAllowed('memory', opts.prefs) ? kanjiMemoryQuestion(lesson, rng) : undefined
-  return [...mixTypes([...base, ...extra], rng), ...(game ? [game] : [])]
+  return out
 }
+
+/** "One of its readings", of the kanji alone. */
+const alone = (c: Candidate) => c.q.kind === 'mc' && c.q.variant === 'kanjiOwnReading'
+
+// ---------- a round ----------
+
+/** Questions in a round, with the game: as many as in the other lessons, and at most four on one kanji. */
+export const kanjiRoundSize = (kanji: number) => Math.min(4 * kanji, Math.min(15, Math.max(10, kanji + 3)))
+
+/** Typed answers in a round, while there is something else to ask. */
+const TYPED_MAX = 4
+
+/**
+ * A kanji lesson's practice, 10 to 15 questions: every kanji once, then more on some of them; what it means, how a word
+ * with it is read and written, tracing it, building it. It ends with memory pairs. New questions come first, one that was
+ * missed soon again, and nothing is asked again while the lesson has a question left (lib/freshPick.ts).
+ */
+export function buildKanjiPractice(lesson: readonly Kanji[], vocab: ReadonlyMap<string, VocabItem>, opts: KanjiPracticeOptions, rng: Rng): Question[] {
+  if (lesson.length === 0) return []
+  const reader = opts.reader ?? 'other'
+  const memory = opts.memory ?? NO_MEMORY
+  const all = kanjiCandidates(lesson, vocab, opts, rng)
+  const round = new Round(all, memory, { prefs: opts.prefs, known: opts.known }, rng)
+  // The game with the same kanji as one before is no new question.
+  const game = lesson.length >= 4 && typeAllowed('memory', opts.prefs) ? freshGame(() => kanjiMemoryQuestion(lesson, rng), memory) : undefined
+  const newGame = !!game && !memory.of(signature(game))
+  const slots = kanjiRoundSize(lesson.length) - (newGame ? 1 : 0)
+  const left = () => slots - round.out.length
+
+  // One single kanji to type at most; and while other questions are left, few typed ones, readings for a third (a reader of
+  // Chinese: half) of those on kanji that can be asked in another way, and none on the reading of a kanji alone.
+  const once = (c: Candidate) => c.group !== 'typedKanji' || round.count((x) => x.group === 'typedKanji') < TYPED_KANJI_MAX
+  const inWords = new Set(all.filter((c) => c.reads).map((c) => c.item))
+  const onlyRead = new Set(lesson.filter((k) => readingsOnly(k, reader)).map((k) => k.id))
+  const reads = (c: Candidate) => (c.reading || alone(c)) && !onlyRead.has(c.item)
+  const mixed = (c: Candidate) =>
+    once(c) &&
+    !(alone(c) && inWords.has(c.item)) &&
+    (c.q.kind !== 'type' || round.count((x) => x.q.kind === 'type') < TYPED_MAX) &&
+    (!reads(c) || round.count(reads) < Math.floor(slots / (reader === 'chinese' ? 2 : 3)))
+
+  // Every kanji once, and those missed the last time twice. A kanji whose every question was asked waits for the others.
+  const on = (k: Kanji) => round.count((c) => c.item === k.id)
+  const each = (kanji: readonly Kanji[]) => {
+    for (const allowed of [mixed, once]) for (const k of kanji) if (left() > 0 && !on(k)) round.take(1, (c) => c.item === k.id && allowed(c))
+  }
+  const order = shuffle(lesson, rng)
+  const missed = order.filter((k) => round.missed(k.id))
+  each(missed)
+  for (const k of missed) if (on(k) === 1 && left() > lesson.length - missed.length) round.take(1, (c) => c.item === k.id && mixed(c))
+  each(order)
+  round.take(left(), mixed)
+  round.take(left(), once)
+  round.take(left(), once, true)
+  const end = newGame || left() > 0 ? game : undefined
+  // All asked: again, those from longest ago first.
+  const again = () => left() - (end && !newGame ? 1 : 0)
+  round.again(again(), mixed)
+  round.again(again(), once)
+  return [...mixTypes(shuffle(round.out.map((c) => c.q), rng), rng), ...(end ? [end] : [])]
+}
+
+/** Has the learner answered every question of this lesson? (Single kanji to type come one a round: they are not waited for.) */
+export const kanjiDone = (lesson: readonly Kanji[], vocab: ReadonlyMap<string, VocabItem>, opts: KanjiPracticeOptions, memory: Memory): boolean =>
+  allAsked(
+    kanjiCandidates(lesson, vocab, opts, mulberry32(1)).filter((c) => c.group !== 'typedKanji'),
+    memory,
+  )

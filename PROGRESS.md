@@ -2,13 +2,77 @@
 
 Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with every module** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study): foundations (kana, pronunciation, sentence basics), kanji, vocabulary, grammar, conjugation, the core and expression topics, reading, listening, the JLPT guide, a timed mock exam (N4 adds 用法 usage items, N2 adds 語形成 word formation) and the study path. All five levels are done; what is left is native review (see "For native review" under each phase).
 
+## STUDY BUDDY 「讀書小夥伴」 (received 2026-12-25 12:47; starts when the kanji round below is live)
+
+### Where it stands
+
+- [ ] 0. The kanji round (next section) finished and live
+- [ ] 1. 「我的圖片」: add (PNG, JPG, WebP), crop, shrink to 512 px, 「去除白色背景」 with a preview, moods, delete, delete all, export/import as a separate file
+- [ ] 2. The switch 「讀書小夥伴」 (off by default), 「安靜」/「熱鬧」, 「先收起來」
+- [ ] 3. Home, result pages, stage / checkpoint / level finished, empty pages; 熱鬧: feedback area, a break after three rounds
+- [ ] 4. Sticker book 「貼紙簿」
+- [ ] 5. Script and credits for built-in pictures (none yet: invisible)
+- [ ] 6. Tests, three screen sizes, light and dark; full check, tag, live, live smoke suite once
+- [ ] 7. Short report with screenshots (grey placeholders)
+
+### The request, word for word
+
+> Add an optional "study buddy" to the site: small Q版 pictures that keep the learner company, with one switch to turn it all on or off. If the kanji repeat job is still running, finish and deploy that first. If you already started an earlier version of this prompt, change it to match this one.
+>
+> WHERE THE PICTURES COME FROM
+> 1. 「我的圖片」 (main way): in Settings the learner picks pictures from their own device and chooses a mood for each: hello, study, think, happy, cheer, comfort, sleep, celebrate, sticker. One picture can have several moods. They are saved only in this browser (IndexedDB) and never uploaded or sent anywhere. Say so in one short line.
+> 2. When a picture is added: accept PNG, JPG and WebP, crop the empty edges, shrink it to at most 512 px, and offer 「去除白色背景」 with a preview. Remove only the white connected to the outer edge, never white inside the drawing. Never enlarge a small picture (one of mine is 300x300).
+> 3. Let the learner change the mood, delete a picture, delete all, and export/import the pictures as one separate file, to move them to another device. The normal progress export stays small and doesn't include them.
+> 4. Built-in pictures (optional, for everyone): originals go in buddy-source/ (in .gitignore) with credits.csv: file, artist, link, permission or licence, changed (yes/no). A script makes small WebP files (at most 40 KB each). A picture without complete credits is never added to the repo or the site. There are none yet, so this part stays invisible for now.
+> 5. Don't draw or generate Miku, and don't download pictures from the web. Test with plain grey placeholders that never go live. Never commit my own pictures.
+> 6. If a mood has no picture, use the closest one. If there are no pictures at all, turning the buddy on opens 「我的圖片」.
+>
+> THE SWITCH
+> 1. Settings: 「讀書小夥伴」 on/off, off by default. When it's on, one more choice: 「安靜」 (default) or 「熱鬧」.
+> 2. Tapping the buddy gives 「先收起來」, which turns it off right away and keeps the pictures.
+> 3. Off means really off: no pictures loaded, no empty space, and the site looks exactly as it does now.
+>
+> WHERE IT APPEARS
+> 安靜:
+> - Home: a small buddy beside today's step, with a different hello for morning, evening and late at night.
+> - Result page: by score. 90% or more: cheer. 60-89%: happy. Under 60%: comfort, always kind, never teasing.
+> - Finishing a stage, passing a checkpoint, finishing a level: celebrate.
+> - Empty pages (nothing to review, no mistakes): sleep.
+> 熱鬧 adds:
+> - A tiny reaction in the feedback area after an answer. Never before it, and never a hint.
+> - After three practice rounds in a row, a suggestion on the result page to take a break.
+>
+> STICKER BOOK 「貼紙簿」
+> - One page, opened from Home or Settings only when the buddy is on. Each finished stage gives one sticker, placed on the manuscript paper. Stickers not earned yet are empty squares.
+> - Use the progress that is already saved, so people get stickers for stages they finished before. With few pictures, reuse them neatly (small turns, different sizes).
+> - Only for fun: it never locks lessons, and there are no points, no streak pressure and no notifications.
+>
+> LOOK
+> - It must fit the 原稿用紙 design: like a sticker on the paper, with a thin white edge so dark outlines still show in dark mode. One buddy per screen at most, about 72 to 96 px, never the main thing.
+> - It never covers or moves text, furigana, options or buttons. Its space is reserved so nothing jumps. Check 360x640, 390x664 and desktop, light and dark.
+> - One short line of text at most, in the chosen language only (繁體中文 or English). No quotes from songs, no music, no voice.
+> - Small movements only, and none when the device asks for reduced motion. Pictures are decoration for screen readers.
+> - Don't change the site's name, icon or colours.
+>
+> CREDITS (only when built-in pictures exist)
+> - About page: every picture's artist, link and licence, and "This site features Hatsune Miku, © Crypton Future Media, Inc. 2007, licensed under CC BY-NC 3.0". For changed or fan-made pictures say "features an adaptation of Hatsune Miku". Link https://creativecommons.org/licenses/by-nc/3.0/ and https://piapro.net/license.
+> - Say it is an unofficial, free, non-commercial fan use, not connected with Crypton. Never add ads, donations or anything paid while they are in the site.
+>
+> SPEED AND TESTS
+> - Load the buddy's code and pictures only when it is on, after the page itself. It must work offline. Keep the limits on files per page.
+> - Tests: off gives zero buddy requests and no change on the pages, nothing is ever sent over the network when a picture is added, white background removal keeps white inside the drawing, the right mood shows in each place, 「先收起來」 works, pictures survive a reload, a site update and an export/import, a full or blocked storage shows a clear message, old saves still work, and nothing moves or gets covered on the three screen sizes.
+> - At most 2 subagents, on Sonnet. Tag first, all tests must pass, deploy, run the live smoke suite once, and roll back if it fails. Update PROGRESS.md.
+>
+> WHEN DONE
+> Tell me in short plain words how to add my pictures and turn the buddy on. Send me screenshots with the grey placeholders: Home, a result page, the sticker book and 「我的圖片」, on a phone, light and dark.
+
 ## KANJI PRACTICE, DIALOGUE ANSWERS, FOUR N4 LESSONS (received 2026-12-25 12:09)
 
 ### Where it stands
 
-- [ ] 1. Kanji practice: unseen questions first, then those from longest ago, wrong answers soon again; more of the taught words and the new N5/N4 sentences; the lessons with few questions looked at; the "all done" line; in `scripts/repeat-rate.ts` and its test
-- [ ] 2. All 203 dialogue questions gone through for Chinese that nobody would say
-- [ ] 3. N4 grammar lessons 16, 13, 11 and 6 topped up to about 6 rounds
+- [x] 1. Kanji practice (built and tested, not live yet): unseen questions first, then those from longest ago, wrong answers soon again; more of the taught words and the new N5/N4 sentences; the lessons with few questions looked at; the "all done" line; in `scripts/repeat-rate.ts` and its test
+- [x] 2. All 203 dialogue questions gone through for Chinese that nobody would say: 67 questions repaired; two readers from a Taiwanese point of view then read all 203 with 13 planted wordings (both found all 13) and four more were repaired
+- [x] 3. N4 grammar lessons 16, 13, 11 and 6 topped up to about 6 rounds: 54 new sentences, all four lessons have 6 or more rounds (before judging)
 - [ ] Judged twice, full check, tag, live, live smoke suite once, short report
 
 ### The request, word for word

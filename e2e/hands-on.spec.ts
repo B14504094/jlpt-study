@@ -213,7 +213,10 @@ test.describe('desktop, dark, Chinese', () => {
       await expect(done.or(q)).toBeVisible()
       if (await done.isVisible()) break
       expect(['write', 'parts', 'memory']).not.toContain(await q.getAttribute('data-type'))
-      await page.keyboard.press('1')
+      if ((await q.getAttribute('data-kind')) === 'type') {
+        await q.locator('input').fill('あ')
+        await page.keyboard.press('Enter')
+      } else await page.keyboard.press('1')
       await expect(page.getByTestId('feedback')).toBeVisible()
       await page.getByTestId('next').click()
     }

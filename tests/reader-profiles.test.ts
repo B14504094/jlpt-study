@@ -9,7 +9,7 @@ import { describe, expect, it } from 'vitest'
 import { KanjiFileSchema, PathFileSchema, type Kanji, type Level, type VocabItem } from '../src/data/schema.ts'
 import { buildExport, parseExport } from '../src/lib/backup.ts'
 import { stepSources } from '../src/lib/customQuiz.ts'
-import { buildKanjiSession, kanjiQuestionForId, kanjiTypedReadingQuestion } from '../src/lib/kanjiDrill.ts'
+import { kanjiQuestionForId, kanjiTypedReadingQuestion } from '../src/lib/kanjiDrill.ts'
 import { buildKanjiPractice } from '../src/lib/kanjiPractice.ts'
 import { checkTyped } from '../src/lib/practiceGen.ts'
 import { FOLDED_MAX, buildVocabPractice, vocabCandidates } from '../src/lib/practiceSession.ts'
@@ -498,19 +498,17 @@ describe('kanji drills of each profile', () => {
   it('ask a reader of Chinese only readings of a kanji the same as in Chinese', () => {
     expect(same.length).toBeGreaterThan(3)
     for (let seed = 1; seed <= 20; seed++) {
-      const qs = buildKanjiSession(same, vocab, mulberry32(seed), 'chinese')
-      expect([...types(qs)].every((t) => t === 'kanjiReading'), `seed ${seed}`).toBe(true)
       const practice = buildKanjiPractice(same, vocab, { strokes: N5.strokes }, mulberry32(seed))
       expect(types(practice).has('kanji')).toBe(true)
+      // How a word with it is read, one of its own readings, and the pairs at the end.
       const zh = buildKanjiPractice(same, vocab, { strokes: N5.strokes, reader: 'chinese' }, mulberry32(seed))
-      for (const t of ['kanji', 'write', 'parts']) expect(types(zh).has(t as never), `seed ${seed} ${t}`).toBe(false)
+      for (const q of zh) expect(q.kind === 'memory' || practiceType(q) === 'kanjiReading' || (q.kind === 'mc' && q.variant === 'kanjiOwnReading'), `seed ${seed} ${q.qid}`).toBe(true)
     }
   })
 
   it('still ask other learners meanings and handwriting', () => {
-    const qs = buildKanjiSession(same, vocab, mulberry32(3))
-    expect(qs.some((q) => q.kind === 'mc' && q.variant === 'kanjiMeaning')).toBe(true)
     const practice = buildKanjiPractice(lesson, vocab, { strokes: N5.strokes }, mulberry32(3))
+    expect(practice.some((q) => q.kind === 'mc' && q.variant === 'kanjiMeaning')).toBe(true)
     expect(practice.some((q) => q.kind === 'write')).toBe(true)
   })
 
@@ -530,7 +528,7 @@ describe('kanji drills of each profile', () => {
     const meaning = N4.kanji.filter((x) => x.tags.includes('meaningDiffers'))
     const vocab = new Map<string, VocabItem>([...N5.vocab, ...N4.vocab].map((v) => [v.id, v]))
     expect(meaningKnown(meaning[0], 'chinese')).toBe(false)
-    const qs = buildKanjiSession(meaning, vocab, mulberry32(5), 'chinese')
+    const qs = buildKanjiPractice(meaning, vocab, { reader: 'chinese' }, mulberry32(5))
     expect(qs.some((q) => q.kind === 'mc' && q.variant === 'kanjiMeaning')).toBe(true)
   })
 

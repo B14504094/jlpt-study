@@ -13,12 +13,26 @@ import { sample, type Rng } from './rng.ts'
 import { isLearned, type Card } from './srs.ts'
 import { ja, loc, type McQuestion, type Question, type TypeQuestion } from './types.ts'
 
+/** By the lesson something waits for (`vocab:12`): its items, and how many items are taught by the end of it. */
+export type Later = Readonly<Record<string, { ids: readonly string[]; taught: number }>>
+
 /** What a lesson's file has: its sentences and talks, and what the learner has to know for those that wait. */
 export interface LessonExtra extends ExtraFile {
-  /** By the lesson they wait for (`vocab:12`): its items, and how many items are taught by the end of it. */
-  later?: Readonly<Record<string, { ids: readonly string[]; taught: number }>>
+  later?: Later
 }
 export const NO_EXTRA: LessonExtra = { sentences: [], dialogues: [] }
+
+/** A sentence to read a word in: without the choices of the question on the word itself. */
+export type ReadSentence = Omit<ExtraSentence, 'wrong' | 'typed'>
+
+/** What a kanji lesson's file has beside the words under its kanji (scripts/lib/kanjiExtra.ts). */
+export interface KanjiExtra {
+  /** Other words with one of its kanji, and the lesson from which on they are known. */
+  words: readonly { id: string; step: string }[]
+  /** Further sentences of all these words. */
+  sentences: readonly ReadSentence[]
+  later?: Later
+}
 
 export interface Studied {
   cards: Readonly<Record<string, Card>>
@@ -27,8 +41,8 @@ export interface Studied {
 /** So much of a lesson has to be learned to have come that far (as on the study path). */
 const SHARE = 0.8
 
-/** The sentences and talks the learner can read in this lesson (`vocab:3`) by now. */
-export function reachedExtra(extra: LessonExtra, path: PathFile | null, step: string, { cards, skipped = {} }: Studied): LessonExtra {
+/** Has the learner come to the lesson something waits for? Always when it is no later than their own (`vocab:3`). */
+function reached(later: Later | undefined, path: PathFile | null, step: string, { cards, skipped = {} }: Studied): (x: { step: string }) => boolean {
   const here = positionIn(path, step)
   const level = path?.level ?? ''
   const code = `${level.toLowerCase()}-`
@@ -40,24 +54,35 @@ export function reachedExtra(extra: LessonExtra, path: PathFile | null, step: st
       Object.keys(skipped).filter((k) => k.startsWith(`${level}:vocab:`) || k.startsWith(`${level}:grammar:`)).length * 20
     return known
   }
-  const reached = new Map<string, boolean>()
-  const ok = (x: { step: string }): boolean => {
+  const open = new Map<string, boolean>()
+  return (x) => {
     if (positionIn(path, x.step) <= here) return true
-    let r = reached.get(x.step)
+    let r = open.get(x.step)
     if (r === undefined) {
-      const l = extra.later?.[x.step]
+      const l = later?.[x.step]
       r = !!l && (`${level}:${x.step}` in skipped || l.ids.filter((id) => isLearned(cards[id])).length >= Math.ceil(l.ids.length * SHARE)) && count() >= l.taught * SHARE
-      reached.set(x.step, r)
+      open.set(x.step, r)
     }
     return r
   }
+}
+
+/** The sentences and talks the learner can read in this lesson by now. */
+export function reachedExtra(extra: LessonExtra, path: PathFile | null, step: string, studied: Studied): LessonExtra {
+  const ok = reached(extra.later, path, step, studied)
   return { ...extra, sentences: extra.sentences.filter(ok), dialogues: extra.dialogues.filter(ok) }
+}
+
+/** The further words and sentences for a kanji lesson that the learner can read by now. */
+export function reachedKanjiExtra(extra: KanjiExtra, path: PathFile | null, step: string, studied: Studied): KanjiExtra {
+  const ok = reached(extra.later, path, step, studied)
+  return { ...extra, words: extra.words.filter(ok), sentences: extra.sentences.filter(ok) }
 }
 
 /** Choices beside the right one. */
 const WRONG = 3
-const whole = (s: ExtraSentence) => s.ja.replace(BLANK, s.right)
-const mean = (s: ExtraSentence) => ({ en: s.en, zhHant: s.zhHant })
+const whole = (s: ReadSentence) => s.ja.replace(BLANK, s.right)
+const mean = (s: ReadSentence) => ({ en: s.en, zhHant: s.zhHant })
 
 /** Which word stands in the sentence (文脈規定), or which form of the pattern (文法形式の判断)? */
 export function extraChoice(s: ExtraSentence, rng: Rng): McQuestion {
@@ -96,7 +121,7 @@ export function extraTyped(s: ExtraSentence, v: VocabItem): TypeQuestion | undef
 }
 
 /** How is the word read? With the wrong readings the judges passed for the word as it stands here. */
-export function extraReading(s: ExtraSentence, v: VocabItem, rng: Rng): McQuestion | undefined {
+export function extraReading(s: ReadSentence, v: VocabItem, rng: Rng): McQuestion | undefined {
   const target = v.example.target
   if (!v.checked?.kr || stripFurigana(s.right) !== target) return undefined
   const q = kanjiReadingQuestion(v, rng)

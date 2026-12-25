@@ -399,7 +399,8 @@ const questionsLib = await import('../../src/lib/questions.ts')
 const { buildVocabSession, buildGrammarSession, wordTxt } = questionsLib
 wordFuri = (v) => (wordTxt(v) as Q).furi
 const kanjiLib = await import('../../src/lib/kanjiDrill.ts')
-const { buildKanjiSession, kanjiQuestionForId } = kanjiLib
+const { kanjiQuestionForId } = kanjiLib
+const { buildKanjiPractice } = await import('../../src/lib/kanjiPractice.ts')
 const { buildKanaSession, buildKanaSkipTest, SKIP_TEST_SIZE } = await import('../../src/lib/kanaDrill.ts')
 const { KANA_TABLES } = await import('../../src/lib/kanaChart.ts')
 const { buildConjSession, DRILL_ADJ_FORMS, DRILL_KINDS } = await import('../../src/lib/conjDrill.ts')
@@ -503,7 +504,7 @@ function fuzzKanji() {
       const rng = mulberry32(seed * 15485863)
       const [lesson, ks] = choice(rng, lessons)
       CTX = `${ld.level} kanji lesson ${lesson} (${ks.length} kanji) seed ${seed}`
-      const qs = buildKanjiSession(ks, ld.kanji, wordsFor(ld), mulberry32(seed)) as Q[]
+      const qs = buildKanjiPractice(ks, wordsFor(ld), {}, mulberry32(seed)) as Q[]
       if (qs.length === 0) fail('kanjiSession.empty', '')
       for (const k of ks) {
         const n = qs.filter((q) => q.itemIds[0] === k.id).length

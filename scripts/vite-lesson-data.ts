@@ -34,9 +34,9 @@ import type { Plugin } from 'vite'
 import { OLD_LESSON, type Drill, type ExtraFile, type GrammarPoint, type Kanji, type KanjiWord, type KanjiWordRest, type Level, type Localized, type PathFile, type VocabItem } from '../src/data/schema.ts'
 import { expandGrammar, expandKanji, expandVocab, type CheckedFile, type Lookup } from '../src/lib/checked.ts'
 import type { LessonExtra } from '../src/lib/extra.ts'
-import { pathStepKey } from '../src/lib/path.ts'
 import { foldKanji, vocabOrder } from '../src/lib/foldedKanji.ts'
 import { searchDocs, type TopicSource } from '../src/lib/search.ts'
+import { kanjiExtra, laterOf } from './lib/kanjiExtra.ts'
 
 const ID = 'virtual:lesson-data'
 const RESOLVED = '\0' + ID
@@ -55,7 +55,7 @@ export const LESSONS_PER_FILE = {
   strokes: { n5: 8, n4: 17, n3: 19, n2: 19, n1: 31 },
   'vocab-options': { n5: 20, n4: 19, n3: 22, n2: 23, n1: 23 },
   'grammar-options': { n5: 14, n4: 16, n3: 17, n2: 18, n1: 17 },
-  'kanji-options': { n5: 8, n4: 17, n3: 13, n2: 13, n1: 25 },
+  'kanji-options': { n5: 8, n4: 9, n3: 13, n2: 13, n1: 25 },
 } as const satisfies Record<string, Record<Code, number>>
 export type PackKind = keyof typeof LESSONS_PER_FILE
 const PACK_KINDS = Object.keys(LESSONS_PER_FILE) as PackKind[]
@@ -157,6 +157,19 @@ export function lessonData(root: string): Plugin {
     const stored = read<CheckedFile>(file('checked', lv), watch) ?? { vocab: {}, grammar: {}, kanji: {} }
     return { of, file: stored }
   }
+  /** A word as the kanji pages show it. */
+  const shortWord = (v: VocabItem): KanjiWord => ({ id: v.id, level: v.level, lesson: v.lesson, word: v.word, reading: v.reading, meanings: v.meanings, ...(v.alt?.length ? { alt: v.alt } : {}), ...(v.zh ? { zh: v.zh } : {}) })
+  const storedWord = (v: Pick<VocabItem, 'id' | 'level'>, watch: (p: string) => void) => read<CheckedFile>(file('checked', v.level.toLowerCase()), watch)?.vocab[v.id]
+  /** The level's words with their judged readings, and those of the easier ones (for scripts/lib/kanjiExtra.ts). */
+  const kanjiSources = (lv: Code, watch: (p: string) => void) =>
+    LEVELS.slice(0, LEVELS.indexOf(lv) + 1).map((l) => {
+      const d = level(l, watch)
+      const vocab = (d.vocab as unknown as VocabItem[]).map((v) => {
+        const kr = storedWord(v, watch)?.kr
+        return { ...v, checked: kr && { m: [], kr } }
+      })
+      return { level: l.toUpperCase() as Level, vocab, grammar: d.grammarFile?.points ?? [], path: d.path, extra: d.extra }
+    })
   const lessonsOf = (items: Lessoned[]) => [...new Set(items.map((i) => i.lesson))].sort((a, b) => a - b)
 
   /** The packs of a kind: the lessons are numbered from 1 without gaps (`npm run validate` checks it). */
@@ -175,15 +188,8 @@ export function lessonData(root: string): Plugin {
     const sentences = d.extra.sentences.filter((s) => ids.has(s.item))
     const dialogues = d.extra.dialogues.filter((x) => x.lesson === step)
     if (!sentences.length && !dialogues.length) return {}
-    const steps = d.path?.stages.flatMap((s) => s.steps).map(pathStepKey) ?? []
-    const itemsAt = (key: string) => {
-      const [kind, n] = key.split(':')
-      const all: readonly (Lessoned & { id?: string })[] = kind === 'vocab' ? d.vocab : kind === 'grammar' ? (d.grammarFile?.points ?? []) : []
-      return all.filter((x) => x.lesson === Number(n)).map((x) => x.id!)
-    }
-    const waits = [...new Set([...sentences, ...dialogues].map((x) => x.step))].filter((s) => steps.indexOf(s) > steps.indexOf(step))
-    const later = Object.fromEntries(waits.map((s) => [s, { ids: itemsAt(s), taught: steps.slice(0, steps.indexOf(s) + 1).reduce((n, x) => n + itemsAt(x).length, 0) }]))
-    return { extra: { sentences, dialogues, ...(waits.length && { later }) } }
+    const later = laterOf({ vocab: d.vocab as unknown as VocabItem[], grammar: d.grammarFile?.points ?? [], path: d.path }, [...sentences, ...dialogues].map((x) => x.step), step)
+    return { extra: { sentences, dialogues, ...(later && { later }) } }
   }
 
   /** { lesson: its data } for the lessons of one file. */
@@ -193,6 +199,7 @@ export function lessonData(root: string): Plugin {
     const vocab = d.vocab as unknown as VocabItem[]
     const points = (d.grammarFile?.points ?? []) as unknown as GrammarPoint[]
     const kanji = (d.kanjiFile?.kanji ?? []) as unknown as Kanji[]
+    const sources = kind === 'kanji-options' ? kanjiSources(lv, watch) : []
     // { id: options } of the lesson's items that have any, and its written questions; `others`: the words and points of
     // other lessons that those are about (shown with the answer), whole, so that a quiz does not load their lessons.
     const options = <T extends Lessoned & { id: string }, S>(lesson: number, items: readonly T[], stored: Record<string, S>, expand: (item: T, s: S) => unknown) => {
@@ -221,7 +228,7 @@ export function lessonData(root: string): Plugin {
               ...k,
               words: [...new Set([...k.compounds, ...(c!.file.kanji[k.id]?.fill ? [c!.file.kanji[k.id].fill!.v] : [])])].flatMap((id): KanjiWord[] => {
                 const v = c!.of.vocab.get(id)
-                return v ? [{ id, level: v.level, lesson: v.lesson, word: v.word, reading: v.reading, meanings: v.meanings, ...(v.alt?.length ? { alt: v.alt } : {}), ...(v.zh ? { zh: v.zh } : {}) }] : []
+                return v ? [shortWord(v)] : []
               }),
             }))
         case 'strokes':
@@ -236,17 +243,22 @@ export function lessonData(root: string): Plugin {
         }
         case 'kanji-options': {
           // With what a question on a kanji uses of the words under it, beside what the kanji's pack has of them: they are
-          // from up to thirty lessons, of this level and the easier ones.
-          const words = Object.fromEntries(
-            [...new Set(kanji.filter((k) => k.lesson === lesson).flatMap((k) => k.compounds))].flatMap((id): [string, KanjiWordRest][] => {
-              const v = c!.of.vocab.get(id)
-              if (!v) return []
-              const s = checkedOf(v.level.toLowerCase(), watch).file.vocab[id]
-              const { kr, kw, kz } = s ? expandVocab(v, s, c!.of) : {}
-              return [[id, { example: v.example, ...(s && { checked: { m: [], ...(kr && { kr }), ...(kw && { kw }), ...(kz && { kz }) } }) }]]
-            }),
-          )
-          return { ...options(lesson, kanji, c!.file.kanji, (_k, s) => expandKanji(s, c!.of)), words }
+          // from up to thirty lessons, of this level and the easier ones. And the other words with it, and more sentences.
+          const rest = (id: string): KanjiWordRest | undefined => {
+            const v = c!.of.vocab.get(id)
+            if (!v) return undefined
+            const s = storedWord(v, watch)
+            const { kr, kw, kz } = s ? expandVocab(v, s, c!.of) : {}
+            return { example: v.example, ...(v.readings && { readings: v.readings }), ...(s && { checked: { m: [], ...(kr && { kr }), ...(kw && { kw }), ...(kz && { kz }) } }) }
+          }
+          const extra = kanjiExtra(lv.toUpperCase() as Level, lesson, kanji, sources)
+          const words: Record<string, KanjiWordRest> = {}
+          for (const id of new Set(kanji.filter((k) => k.lesson === lesson).flatMap((k) => k.compounds))) {
+            const r = rest(id)
+            if (r) words[id] = r
+          }
+          for (const { id } of extra.words) words[id] = { ...shortWord(c!.of.vocab.get(id)!), ...rest(id)! }
+          return { ...options(lesson, kanji, c!.file.kanji, (_k, s) => expandKanji(s, c!.of)), words, extra }
         }
       }
     }

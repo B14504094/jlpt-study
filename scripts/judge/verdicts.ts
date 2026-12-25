@@ -15,7 +15,7 @@ export interface Verdict {
 export const oneJudge = (set: string) => set.startsWith('third')
 
 /** `9 T = …` is `9 x T = …`: a judge who writes only the code still means a flag. */
-export const withX = (line: string): string => line.replace(/^(\s*\d+\.?\s+)(?=(?:T|ANS|RD|TR|SAME|WHY|FREE)\b[^|=]*=)/, '$1x ')
+export const withX = (line: string): string => line.replace(/^(\s*\d+\.?\s+)(?=(?:T|ANS|RD|TR|ZH|SAME|WHY|FREE)\b[^|=]*=)/, '$1x ')
 
 export function readVerdicts(set: string, judge: string, batch: string): Map<number, Verdict> | undefined {
   const file = join('.judge', set, `${batch}.${oneJudge(set) ? 'C' : judge}.txt`)

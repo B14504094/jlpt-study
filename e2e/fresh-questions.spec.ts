@@ -48,35 +48,36 @@ test('a second round of a lesson has none of the questions of the first', async 
   expect(Object.keys(both).length).toBeGreaterThanOrEqual(Object.keys(first).length + 10)
 })
 
-test('every question of a lesson answered: the result page says so, with the next step and the mistakes', async ({ page }) => {
-  const keys = JSON.parse(execFileSync(process.execPath, ['--import', 'tsx', 'scripts/lesson-keys.ts', 'N5', 'grammar', '2', 'other'], { encoding: 'utf8' })) as string[]
-  const all = Object.fromEntries(keys.map((k) => [k, 4 * 1000 + 1]))
-  await start(page, all, 'zh-Hant')
-  await page.goto('./#/practice/N5/grammar/2')
-  // Practising again works, and an answer keeps it done; a skipped question would be left to do.
-  await expect(question(page)).toBeVisible()
-  for (let i = 0; i < 40 && (await question(page).count()); i++) {
-    const kind = await question(page).getAttribute('data-kind')
-    if ((await answerHandsOn(page, kind)) === undefined) {
-      if (kind === 'mc' || kind === 'spot' || kind === 'order') await page.keyboard.press('1')
-      else if (kind === 'type') {
-        await question(page).locator('input').fill('あ')
-        await page.keyboard.press('Enter')
-      } else if (kind === 'build') {
-        const n = await page.locator('[data-testid^="tile-"]').count()
-        for (let k = 0; k < n; k++) await page.getByTestId(`tile-${k}`).click()
-        await page.getByTestId('build-check').click()
-      } else throw new Error(`cannot answer ${kind}`)
-      await expect(page.getByTestId('feedback')).toBeVisible()
-      await page.getByTestId('next').click()
+for (const lessons of ['grammar', 'kanji'])
+  test(`every question of a lesson answered (${lessons}): the result page says so, with the next step and the mistakes`, async ({ page }) => {
+    const keys = JSON.parse(execFileSync(process.execPath, ['--import', 'tsx', 'scripts/lesson-keys.ts', 'N5', lessons, '2', 'other'], { encoding: 'utf8' })) as string[]
+    const all = Object.fromEntries(keys.map((k) => [k, 4 * 1000 + 1]))
+    await start(page, all, 'zh-Hant')
+    await page.goto(`./#/practice/N5/${lessons}/2`)
+    // Practising again works, and an answer keeps it done; a skipped question would be left to do.
+    await expect(question(page)).toBeVisible()
+    for (let i = 0; i < 40 && (await question(page).count()); i++) {
+      const kind = await question(page).getAttribute('data-kind')
+      if ((await answerHandsOn(page, kind)) === undefined) {
+        if (kind === 'mc' || kind === 'spot' || kind === 'order') await page.keyboard.press('1')
+        else if (kind === 'type') {
+          await question(page).locator('input').fill('あ')
+          await page.keyboard.press('Enter')
+        } else if (kind === 'build') {
+          const n = await page.locator('[data-testid^="tile-"]').count()
+          for (let k = 0; k < n; k++) await page.getByTestId(`tile-${k}`).click()
+          await page.getByTestId('build-check').click()
+        } else throw new Error(`cannot answer ${kind}`)
+        await expect(page.getByTestId('feedback')).toBeVisible()
+        await page.getByTestId('next').click()
+      }
+      await expect(page.getByTestId('feedback')).toHaveCount(0)
     }
-    await expect(page.getByTestId('feedback')).toHaveCount(0)
-  }
-  await expect(page.getByTestId('all-asked')).toHaveText('這一課的題目你都做過了。')
-  await expect(page.getByTestId('to-next-step')).toBeVisible()
-  await page.getByTestId('to-mistakes').click()
-  await expect(page).toHaveURL(/#\/mistakes/)
-})
+    await expect(page.getByTestId('all-asked')).toHaveText('這一課的題目你都做過了。')
+    await expect(page.getByTestId('to-next-step')).toBeVisible()
+    await page.getByTestId('to-mistakes').click()
+    await expect(page).toHaveURL(/#\/mistakes/)
+  })
 
 test('a new quiz of a number of questions asks others; the same link stays the same quiz', async ({ page }) => {
   await start(page)

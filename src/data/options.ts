@@ -8,7 +8,7 @@
  * The written questions of a lesson (src/lib/drills.ts) are in the same file.
  */
 import { lessonData } from 'virtual:lesson-data'
-import { NO_EXTRA, type LessonExtra } from '../lib/extra.ts'
+import { NO_EXTRA, type KanjiExtra, type LessonExtra } from '../lib/extra.ts'
 import { optionKind, type OptionItem } from '../lib/optionScope.ts'
 import { positionIn } from '../lib/practiceGen.ts'
 import { SPEED_MIN_ITEMS } from '../lib/speedRound.ts'
@@ -27,6 +27,8 @@ type OptionFile = Readonly<Record<string, OptionItem['checked']>> & {
   /** Kanji: what questions use of the words under them. */
   readonly words?: Readonly<Record<string, KanjiWordRest>>
 }
+/** A kanji lesson's file has other words and sentences in `extra` than a lesson of words (scripts/lib/kanjiExtra.ts). */
+type KanjiOptionFile = Omit<OptionFile, 'extra'> & { readonly extra?: KanjiExtra }
 const optionFile = (kind: 'vocab' | 'grammar' | 'kanji', level: Level, lesson: number) => loadLesson<OptionFile>(`${kind}-options`, level, lesson, {})
 
 /** Load the options of these items (their lessons' files) and put them on the items. Fails when a file does not load. */
@@ -70,7 +72,7 @@ export async function loadKanjiWords(kanji: readonly Kanji[]): Promise<Map<strin
   for (const f of files)
     for (const [id, rest] of Object.entries(f.words ?? {})) {
       const word = short.get(id)
-      if (word) out.set(id, { ...word, ...rest } as VocabItem)
+      if (word || rest.word) out.set(id, { ...word, ...rest } as VocabItem)
     }
   // What a version before the packs saved has no words there: they come from their own lessons (those that were found
   // there just now, for `short`).
@@ -82,6 +84,19 @@ export async function loadKanjiWords(kanji: readonly Kanji[]): Promise<Map<strin
   // The word of a missing-kanji question only has to be there: the question has its text itself.
   for (const [id, word] of short) if (!out.has(id)) out.set(id, word as VocabItem)
   return out
+}
+
+/**
+ * More words and sentences for the practice of these kanji lessons. None in a copy that was saved before there were any:
+ * its practice has the words on the kanji pages only.
+ */
+export async function loadKanjiExtra(level: Level, lessons: readonly number[]): Promise<KanjiExtra | undefined> {
+  const files = (await Promise.all(lessons.map((l) => optionFile('kanji', level, l)))) as unknown as KanjiOptionFile[]
+  const all = files.flatMap((f) => f.extra ?? [])
+  if (all.length < files.length) return undefined
+  // Two lessons may share a word, and so its sentences.
+  const once = <T extends { id: string }>(xs: readonly T[]) => [...new Map([...xs].reverse().map((x) => [x.id, x])).values()].reverse()
+  return { words: once(all.flatMap((x) => x.words)), sentences: once(all.flatMap((x) => x.sentences)), later: Object.assign({}, ...all.map((x) => x.later)) }
 }
 
 /** What the questions of a lesson need beside its own items: its written questions, what those are about, and the verbs. */

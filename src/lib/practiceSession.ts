@@ -6,8 +6,8 @@
 import type { Reader } from './readerPath.ts'
 import { falseFriend, patternFits, vocabKindFits } from './readerRules.ts'
 import type { FoldedKanji } from './foldedKanji.ts'
-import { NO_MEMORY, freshness, oldestFirst, pairKey, type Memory } from './asked.ts'
-import { Round, allAsked, candidate, type Candidate } from './freshPick.ts'
+import { NO_MEMORY, oldestFirst, type Memory } from './asked.ts'
+import { Round, allAsked, candidate, freshGame, type Candidate } from './freshPick.ts'
 import { drillAllowed, drillQuestion } from './drills.ts'
 import { dialogueQuestions, extraQuestions } from './extra.ts'
 import { kanjiQuestionForId, kanjiTypedReadingQuestion, TYPED_KANJI_MAX, wordAsked } from './kanjiDrill.ts'
@@ -332,17 +332,10 @@ export function grammarCandidates(lesson: readonly GrammarPoint[], opts: Practic
 function lastGame(lesson: readonly VocabItem[], opts: PracticeOptions, memory: Memory, rng: Rng): Question | undefined {
   const kind = lesson.length >= 4 ? pickGame(opts.prefs, rng) : undefined
   if (!kind) return undefined
-  const draw = () => {
+  return freshGame(() => {
     const q = kind === 'memory' ? vocabMemoryQuestion(lesson, rng, opts.reader) : matchQuestion(lesson, rng, undefined, opts.reader)
     return q && q.pairs.length >= MIN_PAIRS ? q : undefined
-  }
-  const used = (q: Question) => q.itemIds.reduce((n, id) => n + freshness(pairKey(id), memory), 0) / q.itemIds.length + (freshness(signature(q), memory) ? 1e9 : 0)
-  let best = draw()
-  for (let i = 0; best && used(best) > 0 && i < 12; i++) {
-    const q = draw()
-    if (q && used(q) < used(best)) best = q
-  }
-  return best
+  }, memory)
 }
 
 /**
