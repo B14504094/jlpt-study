@@ -12,8 +12,8 @@ Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with ever
 - [x] 3. Home, result pages, stage / checkpoint / level finished, empty pages; 熱鬧: feedback area, a break after three rounds
 - [x] 4. Sticker book 「貼紙簿」
 - [x] 5. Script and credits for built-in pictures (none yet: invisible); tried once with grey placeholders, which were removed again
-- [ ] 6. Tests, three screen sizes, light and dark; full check, tag `before-buddy`, live, live smoke suite once
-- [ ] 7. Short report with screenshots (grey placeholders)
+- [x] 6. Tests, three screen sizes, light and dark; full check (1,198 unit tests, 430 browser tests). LIVE since 2026-12-25 13:57 (commit df0a6f4, live smoke suite passed once, 57 of 57); the version before is tagged `before-buddy`
+- [x] 7. Short report with screenshots (grey placeholders)
 
 ### How it is built
 
