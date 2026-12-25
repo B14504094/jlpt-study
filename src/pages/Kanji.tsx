@@ -11,7 +11,7 @@ import { pathStepKey } from '../lib/path.ts'
 import { kanjiLessons, meaningKnown, readingsOnly, stepKanji, wordsToWatch, type Reader } from '../lib/readerPath.ts'
 import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
-import { Ja } from '../components/Ja.tsx'
+import { Ja, JaWords } from '../components/Ja.tsx'
 import { Loc } from '../components/Loc.tsx'
 import { WordRow } from '../components/items.tsx'
 import { LessonEnd, LessonHead, LessonNav, around } from '../components/lesson.tsx'
@@ -32,14 +32,18 @@ export function Readings({ kanji, className = '' }: { kanji: Pick<Kanji, 'on' | 
       {kanji.on.length > 0 && (
         <>
           <dt className="font-semibold text-soft">{t('kanji.on')}</dt>
-          <dd lang="ja">{kanji.on.join('、')}</dd>
+          <dd>
+            <JaWords words={kanji.on} />
+          </dd>
         </>
       )}
       {kanji.kun.length > 0 && (
         <>
           <dt className="font-semibold text-soft">{t('kanji.kun')}</dt>
           {/* The okurigana is set off with a middle dot (ひと・つ), not KANJIDIC2's "." and "-" marks. */}
-          <dd lang="ja">{kanji.kun.map((r) => r.replace(/-/g, '').replace(/\./g, '・')).join('、')}</dd>
+          <dd>
+            <JaWords words={kanji.kun.map((r) => r.replace(/-/g, '').replace(/\./g, '・'))} />
+          </dd>
         </>
       )}
     </dl>

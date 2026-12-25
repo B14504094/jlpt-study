@@ -43,7 +43,7 @@ type Wrap = (run: string, skip?: number) => ReactNode
 
 /**
  * Lines break between phrases, never inside a word. Browsers differ (Chrome has `auto-phrase`, Safari breaks anywhere), so
- * the places are worked out here (lib/squares.ts) and marked with <wbr>; the text in between is kept together.
+ * the places are worked out here (lib/squares.ts) and marked with <wbr>; the text in between is kept together (index.css).
  */
 function wrapper(text: string, narrow = false): Wrap {
   const places = lineBreaks(text, narrow)
@@ -240,6 +240,15 @@ export function Ja({ text, mark, furigana, tappable = true, className = '', bloc
   )
 }
 
+/** Japanese without readings: a pattern, a rule, a sentence quoted in an explanation. */
+export function JaText({ text, className, narrow }: { text: string; className?: string; narrow?: boolean }) {
+  return (
+    <span lang="ja" className={className}>
+      {wrapper(text, narrow)(text)}
+    </span>
+  )
+}
+
 /** A longer one (a pattern with its other form) may have to break on a small phone. */
 const WHOLE = 12
 
@@ -248,10 +257,14 @@ export function JaWords({ words, sep = '、', className = '' }: { words: readonl
   return (
     <span lang="ja" className={className}>
       {words.map((w, i) => (
-        <span key={i} className={w.length <= WHOLE ? 'whitespace-nowrap' : 'phrased'}>
-          {w}
-          {i < words.length - 1 && sep}
-        </span>
+        <Fragment key={i}>
+          <span className={w.length <= WHOLE ? 'whitespace-nowrap' : 'phrased'}>
+            {w.length <= WHOLE ? w : wrapper(w)(w)}
+            {i < words.length - 1 && sep}
+          </span>
+          {/* (Safari goes on in the same line without it, and off the page.) */}
+          <wbr />
+        </Fragment>
       ))}
     </span>
   )

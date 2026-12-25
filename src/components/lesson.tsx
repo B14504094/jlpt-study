@@ -5,6 +5,7 @@ import type { GrammarPoint, VocabItem } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { ExampleLine, WordHead, WordNotes, patternMark, targetMark } from './items.tsx'
 import { ChevronRight } from './icons.tsx'
+import { JaText } from './Ja.tsx'
 import { Loc } from './Loc.tsx'
 import { Pattern } from './Squares.tsx'
 import { More } from './study.tsx'
@@ -125,10 +126,10 @@ export function PointEntry({ point, own = false }: { point: GrammarPoint; own?: 
         <Loc text={point.meaning} block className="entry-mean" />
         <dl className="entry-form">
           <dt>{t('grammar.formation')}</dt>
-          <dd lang="ja">
+          <dd>
             {/* One pattern a line: "A；B；C" would otherwise wrap in the middle of a pattern. */}
             {formLines(point.formation).map((line) => (
-              <span key={line}>{line}</span>
+              <JaText key={line} text={line} />
             ))}
           </dd>
         </dl>

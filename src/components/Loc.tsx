@@ -4,48 +4,38 @@ import type { Txt } from '../lib/types.ts'
 import { useLang } from '../i18n/index.ts'
 import { stripFurigana } from '../lib/furigana.ts'
 import { useSettings } from '../store/settings.ts'
-import { Ja } from './Ja.tsx'
+import { Ja, JaText } from './Ja.tsx'
 
 // A run of Japanese inside other text: kana, kanji and furigana groups such as {書|か}.
 const JA_RUN =
   /((?:\{[^{}|]+\|[^{}|]+\}|[぀-ヿ㐀-䶿一-鿿々〜ー])(?:\{[^{}|]+\|[^{}|]+\}|[぀-ヿ㐀-䶿一-鿿々〜ー・／＋（）　])*)/
 
-/** Quoted Japanese: with furigana when the text carries furigana markup. */
-function japanese(textIn: string, key: number): ReactNode {
-  // A short word or pattern is kept whole on one line: no 'ま / す-form' or 'うち / に' at a line end.
-  // keep-all, not nowrap: with white-space: nowrap Firefox did not move the word to the next line and it
-  // ran up to 151 px past a 375 px screen (topic pages).
-  const keep = stripFurigana(textIn).length <= 14 ? '[word-break:keep-all]' : ''
-  return textIn.includes('{') ? (
-    <Ja key={key} text={textIn} className={keep} />
-  ) : (
-    <span key={key} lang="ja" className={keep}>
-      {textIn}
-    </span>
-  )
+/** Quoted Japanese: with furigana when the text carries furigana markup. It breaks between phrases, as every sentence does. */
+function japanese(textIn: string, key: number, narrow?: boolean): ReactNode {
+  return textIn.includes('{') ? <Ja key={key} text={textIn} narrow={narrow} /> : <JaText key={key} text={textIn} narrow={narrow} />
 }
 
 /** Wrap Japanese that appears inside English or Chinese text in `lang="ja"`. */
-function withJapanese(textIn: string, lang: 'en' | 'zh-Hant'): ReactNode {
+function withJapanese(textIn: string, lang: 'en' | 'zh-Hant', narrow?: boolean): ReactNode {
   if (lang === 'zh-Hant') {
     // In Chinese text, Japanese is always written inside 「 」.
     const parts = textIn.split(/(「[^」]*」)/)
     return parts.map((p, i) =>
       p.startsWith('「') && p.endsWith('」') ? (
-        <Fragment key={i}>「{japanese(p.slice(1, -1), i)}」</Fragment>
+        <Fragment key={i}>「{japanese(p.slice(1, -1), i, narrow)}」</Fragment>
       ) : (
         <Fragment key={i}>{p}</Fragment>
       ),
     )
   }
   const parts = textIn.split(JA_RUN)
-  return parts.map((p, i) => (i % 2 === 1 ? japanese(p, i) : <Fragment key={i}>{p}</Fragment>))
+  return parts.map((p, i) => (i % 2 === 1 ? japanese(p, i, narrow) : <Fragment key={i}>{p}</Fragment>))
 }
 
-export function LangText({ lang, children, className }: { lang: 'en' | 'zh-Hant'; children: string; className?: string }) {
+export function LangText({ lang, children, className, narrow }: { lang: 'en' | 'zh-Hant'; children: string; className?: string; narrow?: boolean }) {
   return (
     <span lang={lang} className={className}>
-      {withJapanese(children, lang)}
+      {withJapanese(children, lang, narrow)}
     </span>
   )
 }
@@ -56,6 +46,8 @@ interface LocProps {
   /** Put the second language on the same line instead of below. */
   inline?: boolean
   block?: boolean
+  /** In a narrow column: see Ja.tsx. */
+  narrow?: boolean
 }
 
 /**
@@ -65,7 +57,7 @@ interface LocProps {
 export const LOC_OTHER = 'loc-other'
 
 /** Meaning / explanation text in the learner's language, or both when "show both" is on. */
-export function Loc({ text, className = '', inline = false, block = false }: LocProps) {
+export function Loc({ text, className = '', inline = false, block = false, narrow }: LocProps) {
   const lang = useLang()
   const both = useSettings((s) => s.showBoth)
   const other = lang === 'en' ? 'zh-Hant' : 'en'
@@ -73,14 +65,16 @@ export function Loc({ text, className = '', inline = false, block = false }: Loc
   const Tag = block ? 'div' : 'span'
   return (
     <Tag className={className}>
-      <LangText lang={lang}>{value(lang)}</LangText>
+      <LangText lang={lang} narrow={narrow}>
+        {value(lang)}
+      </LangText>
       {both &&
         (inline ? (
-          <LangText lang={other} className={`${LOC_OTHER} ml-2 text-[0.9em] text-soft`}>
+          <LangText lang={other} narrow={narrow} className={`${LOC_OTHER} ml-2 text-[0.9em] text-soft`}>
             {value(other)}
           </LangText>
         ) : (
-          <LangText lang={other} className={`${LOC_OTHER} mt-1.5 block text-[0.9em] text-soft`}>
+          <LangText lang={other} narrow={narrow} className={`${LOC_OTHER} mt-1.5 block text-[0.9em] text-soft`}>
             {value(other)}
           </LangText>
         ))}

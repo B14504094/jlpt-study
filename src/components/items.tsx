@@ -10,7 +10,7 @@ import { conjugableOf } from '../lib/wordClass.ts'
 import type { Mark } from '../lib/types.ts'
 import { useSettings } from '../store/settings.ts'
 import { AheadNotes } from './Ahead.tsx'
-import { Ja } from './Ja.tsx'
+import { Ja, JaText, JaWords } from './Ja.tsx'
 import { LangText, Loc } from './Loc.tsx'
 import { SpeakButton } from './ui.tsx'
 import { ChevronRight } from './icons.tsx'
@@ -114,7 +114,7 @@ export function WordNotes({ item }: { item: VocabItem | OldWord }) {
           <>
             {' ‧ '}
             {labelled(lang, t('lesson.alsoWritten'))}
-            <span lang="ja">{item.alt.join('、')}</span>
+            <JaWords words={item.alt} />
           </>
         )}
       </p>
@@ -224,9 +224,7 @@ export function PointRow({ point }: { point: Pick<GrammarPoint, 'id' | 'pattern'
     <li className="line-row">
       <Link to={`/grammar/${point.id}`} data-testid="point-row">
         <span className="min-w-0 flex-1">
-          <span lang="ja" className="text-xl font-semibold leading-relaxed">
-            {point.pattern}
-          </span>
+          <JaText text={point.pattern} className="text-xl font-semibold leading-relaxed" />
           <Loc text={point.meaning} block className="text-soft" />
         </span>
         <ChevronRight className="shrink-0 text-soft" />
@@ -242,9 +240,7 @@ export function GrammarRow({ point, badge }: { point: Pick<GrammarPoint, 'id' | 
       className="item-row"
     >
       <div className="min-w-0 flex-1">
-        <div lang="ja" className="text-xl font-semibold">
-          {point.pattern}
-        </div>
+        <JaText text={point.pattern} className="block text-xl font-semibold" />
         <Loc text={point.meaning} block className="text-sm text-soft" />
       </div>
       {badge}
@@ -261,14 +257,12 @@ export function GrammarBrief({ point, headless = false }: { point: GrammarPoint;
     <div>
       {!headless && (
         <>
-          <div lang="ja" className="text-xl font-semibold">
-            {point.pattern}
-          </div>
+          <JaText text={point.pattern} className="block text-xl font-semibold" />
           <Loc text={point.meaning} block className="font-medium" />
         </>
       )}
       <p className="text-soft">
-        {labelled(lang, t('grammar.formation'))}<span lang="ja">{point.formation}</span>
+        {labelled(lang, t('grammar.formation'))}<JaText text={point.formation} />
       </p>
       <Loc text={point.explanation} block className="measure mt-2" />
       <Link to={`/grammar/${point.id}`} className="mt-1 inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-act">

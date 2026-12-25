@@ -11,7 +11,7 @@ import { speak, useJapaneseVoice } from '../lib/speech.ts'
 import type { Grade } from '../lib/srs.ts'
 import { ENDING_JA, type BuildQuestion, type Mark, type MatchQuestion, type McQuestion, type OrderQuestion, type PoliteEnding, type SpotQuestion, type TypeQuestion } from '../lib/types.ts'
 import { Answer, Answers, ResultMark, answerSize } from './answers.tsx'
-import { Ja, THE_BLANK, type Blanks } from './Ja.tsx'
+import { Ja, JaText, THE_BLANK, type Blanks } from './Ja.tsx'
 import { LangText, Loc, TxtView } from './Loc.tsx'
 import { ListeningPlayer } from './listening.tsx'
 import { PassageBlock } from './reading.tsx'
@@ -840,8 +840,8 @@ export function FlashView({
           )}
           <Loc text={vocab ? meaningText(vocab) : grammar!.meaning} block className="text-title font-semibold" />
           {grammar && (
-            <p lang="ja" className="mt-1 text-soft">
-              {grammar.formation}
+            <p className="mt-1 text-soft">
+              <JaText text={grammar.formation} />
             </p>
           )}
           {example && <ExampleLine className="mt-4 border-t border-line pt-3" {...example} />}

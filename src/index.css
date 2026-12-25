@@ -138,21 +138,23 @@ button {
 }
 
 /*
- * Line breaking: Japanese breaks between phrases (not inside 食べま|す), never starts a line with a
- * small kana or a closing mark, and a paragraph's last line is never a single character.
+ * Line breaking: Japanese breaks where components/Ja.tsx marks a place (not inside 食べま|す), or after a mark such as 、.
+ * It never starts a line with a small kana or a closing mark, and a paragraph's last line is never a single character.
  */
 :lang(ja) {
   line-break: strict;
-  word-break: auto-phrase;
+  word-break: keep-all;
   overflow-wrap: anywhere;
+}
+/* (Safari's pretty cuts words that would fit; a property that only Safari has.) */
+@supports (-webkit-nbsp-mode: normal) {
+  :lang(ja) {
+    text-wrap: wrap;
+  }
 }
 /* In a table the column gets the width of its longest word instead. */
 .topic-table :lang(ja) {
   overflow-wrap: normal;
-}
-/* components/Ja.tsx marks where a line may break. */
-.phrased {
-  word-break: keep-all;
 }
 body {
   text-wrap: pretty;

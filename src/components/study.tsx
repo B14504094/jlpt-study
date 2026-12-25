@@ -218,12 +218,12 @@ export function TopicBlockView({ block, level }: { block: TopicBlock; level?: Le
           {block.items.map((it, i) => (
             <div key={i} className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5 py-1">
               <dt className="flex items-center gap-1">
-                <Ja text={it.ja} className="text-lg font-semibold leading-loose" />
+                <Ja text={it.ja} narrow className="text-lg font-semibold leading-loose" />
                 <SpeakButton text={stripFurigana(it.ja)} />
               </dt>
               <dd className="min-w-0 flex-1 basis-40 break-words [overflow-wrap:anywhere]">
-                <Loc text={it.meaning} />
-                {it.note && <Loc text={it.note} block className="text-sm text-soft" />}
+                <Loc text={it.meaning} narrow />
+                {it.note && <Loc text={it.note} narrow block className="text-sm text-soft" />}
               </dd>
             </div>
           ))}
@@ -324,7 +324,7 @@ function TableBlock({ block, level, label }: { block: Extract<TopicBlock, { type
                       // Short words stay whole; a sentence gets a minimum width instead of breaking after four characters.
                       <Ja text={c} narrow className={`text-lg leading-loose ${stripFurigana(c).length <= 8 ? 'whitespace-nowrap' : 'is-sentence'}`} />
                     ) : (
-                      <Loc text={c} />
+                      <Loc text={c} narrow />
                     )}
                   </td>
                 ))}

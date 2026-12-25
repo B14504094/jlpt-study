@@ -120,7 +120,7 @@ function GuideBody({ guide, level }: { guide: Guide; level: Level }) {
                     testid={`item-${it.id}`}
                     title={
                       <>
-                        <Name text={it.name} /> <Ja text={it.ja} className="font-normal text-soft" />
+                        <Name text={it.name} /> <Ja text={it.ja} narrow className="font-normal text-soft" />
                       </>
                     }
                     note={info.mock[it.id] && t('guide.inMock', { n: info.mock[it.id]! })}

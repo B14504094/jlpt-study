@@ -18,6 +18,7 @@ import {
 import { drillPrompt } from '../lib/conjDrill.ts'
 import type { Conjugable } from '../lib/wordClass.ts'
 import { Arrow, ConjTable, FormName, Furi, GroupName, LevelChip } from '../components/conj.tsx'
+import { JaText } from '../components/Ja.tsx'
 import { LangText, Loc, Name } from '../components/Loc.tsx'
 import { Chip, PageHeader, Part, Segmented, btn } from '../components/ui.tsx'
 
@@ -110,10 +111,9 @@ function GrammarLinks({ ids, grammar, later }: { ids: readonly string[]; grammar
             <Link
               key={id}
               to={`/grammar/${id}`}
-              lang="ja"
               className="inline-flex min-h-11 items-center text-act underline underline-offset-4"
             >
-              {point.pattern}
+              <JaText text={point.pattern} />
             </Link>
           ) : null
         })}

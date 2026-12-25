@@ -2,6 +2,53 @@
 
 Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with every module** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study): foundations (kana, pronunciation, sentence basics), kanji, vocabulary, grammar, conjugation, the core and expression topics, reading, listening, the JLPT guide, a timed mock exam (N4 adds 用法 usage items, N2 adds 語形成 word formation) and the study path. All five levels are done; what is left is native review (see "For native review" under each phase).
 
+## LINE BREAKS INSIDE WORDS, THE WHOLE SITE (received 2026-12-25 15:50)
+
+Rollback tag: `before-line-breaks` on `5057a8a`. Branch `content-questions`.
+
+- [x] One shared rule in `src/lib/squares.ts` for running text, narrow tables, squares, blanks and ★ (`NOT_THERE` is gone). `INSIDE`: places inside a word (｜), where the segmenter took a kana of the word for a particle. `WHOLE`: words that stay whole. `JOINTS`: where a long phrase may break; `NARROW_JOINTS`: only in a narrow column.
+- [x] Explanations did not use the rule at all: quotes, patterns and formation lines broke where the browser liked (Chrome `auto-phrase`, Safari anywhere). Now `JaText` / `JaWords` (`components/Ja.tsx`), and `:lang(ja)` is `keep-all`: Japanese breaks only at a `<wbr>` or after a mark. New Japanese on a page: use `Ja`, `JaText` or `JaWords`, never a bare `<span lang="ja">` for more than a word.
+- [x] Safari: `text-wrap: pretty` cut words that would fit (off there), and word lists ran off the level pages (a `<wbr>` between words).
+- [x] Long phrases can still break: none is longer than 14 characters. 360 px, 206 pages in both languages, and 249 views of lessons and quizzes (blanks, ★, readings): nothing scrolls sideways, nothing is cut off.
+- [x] Tests: `tests/line-breaks.test.ts` (the examples, then every Japanese text in src/data against a dictionary; 24 of its tests fail on the version before) and `e2e/line-breaks.spec.ts` (the real line ends at 360 px; also passes in Safari's engine and Firefox: `E2E_BROWSERS=all`).
+- [x] Three samples of 200 changed places read; the mistakes in them are fixed
+- [x] scratch_w.py deleted (empty, nothing used it)
+- [ ] Full check, deploy, live smoke suite once
+
+Texts on the pages that could break inside a word: 1,943 before (1,415 with kanji, 323 of them at も|ら, and 528 readings in kana), 0 after. Real line ends inside a word at 360 px: 79 of 206 pages before, 0 after (Chrome); 36 of 135 before, the 5 exam guides after (Safari's engine: 文の文法2（文|の組み立て）).
+
+Left as they are: on squares, 91 rows (before: 877) still cut a word that is longer than the row, mostly katakana of 9 letters and more. Two topic tables scroll that did not (N3 particles, N1 linking particles, Chinese only: 「により」 and 「かどうか」 were cut there), one no longer does.
+
+The request, word for word:
+
+> Yes, fix it across the whole site, but not only もらう. I checked every text in src/data with lineBreaks(): about 750 can break inside a word, and only half of those are もらう.
+>
+> Examples:
+> - 教えても|らいました, 払っても|らって, 返事はも|らえない
+> - 最後までや|ります, だれもや|りたがらない
+> - してはい|けない, してはい|けません
+> - 来られないんで|すか, ペンがないんで|すか
+> - わかりに|くかった, 見極めに|くくなって
+> - といった|らありゃしない
+> - 買い物をした|りします, 洗濯した|りしました
+> - コピーしてありま|すか, 六つありま|すね
+> - かたくな|い, おもしろくな|い
+> - で|んき (words written only in kana)
+>
+> 1. Fix it in src/lib/squares.ts, so sentences, questions, dialogues, readings and explanations all get it. The narrow tables already have some of this in NOT_THERE: use one shared rule for both.
+> 2. Keep the good breaks: は|いつも, は|いき, で|もう一度, まで|もっと, 書いて|ください.
+> 3. A long phrase must still be able to break somewhere: no sideways scroll at 360 px and nothing cut off, in the squares, the blanks and the ★ questions too.
+> 4. Add a test that runs over every Japanese text in src/data and fails if a line can break inside one of these words. Add the examples above, good and bad, as fixed cases. Read a sample of 200 changed places yourself before going live.
+> 5. scratch_w.py in the main folder looks like a leftover. If nothing uses it, delete it.
+>
+> Leave these as they are: the tables that still scroll, the long readings, and the width of Review and Mistakes when they have content.
+>
+> RULES
+> - No subagents needed. Tag first. All tests pass, deploy, run the live smoke suite once, roll back if it fails.
+> - Change only where lines break: no wording, ids or saved progress. Never force-push.
+> - Update PROGRESS.md.
+> - Final report: short, plain words. Say how many texts could break inside a word before and after, and list any that are left.
+
 ## SEVEN LAYOUT FIXES (received 2026-12-25, after the study buddy)
 
 ### Where it stands

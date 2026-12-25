@@ -14,7 +14,7 @@ import { useSettings } from '../store/settings.ts'
 import { Reaction } from './Buddy.tsx'
 import { CheckIcon, CrossIcon, SkipIcon } from './icons.tsx'
 import { GrammarBrief, VocabCard } from './items.tsx'
-import { Ja } from './Ja.tsx'
+import { Ja, JaText } from './Ja.tsx'
 import { Loc, TxtView } from './Loc.tsx'
 import { SpotFix, builtSentence, spotFixed } from './questions.tsx'
 import { Squares } from './Squares.tsx'
@@ -245,9 +245,7 @@ export function Feedback({
           </div>
         ) : versus ? null : point ? (
           <p className="mt-2">
-            <span lang="ja" className="mr-3 font-semibold">
-              {point.pattern}
-            </span>
+            <JaText text={point.pattern} className="mr-3 font-semibold" />
             <Loc text={point.meaning} />
           </p>
         ) : item ? (

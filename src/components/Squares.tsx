@@ -5,7 +5,7 @@ import { parseFurigana, segsReading, splitAt, stripFurigana } from '../lib/furig
 import { bestCols, isShort, PHONE_COLS, phrases, rowsOf, WORD_COLS, type Cell, type Part } from '../lib/squares.ts'
 import type { Mark } from '../lib/types.ts'
 import type { FuriganaMode } from '../store/settings.ts'
-import { useFurigana } from './Ja.tsx'
+import { JaText, useFurigana } from './Ja.tsx'
 import { DESKTOP, useMinWidth } from './Shell.tsx'
 
 /** Squares in a row at most: 8 on a phone (glyphs of 28 px and more), 12 on a tablet, 16 on a computer. */
@@ -147,9 +147,7 @@ export function Pattern({ text }: { text: string }) {
     return (
       <span lang="ja" className="q-text block font-ja" data-testid="pattern">
         {text.split(/(?<=[／、])/).map((alt, i) => (
-          <span key={i} className="inline-block">
-            {alt}
-          </span>
+          <JaText key={i} text={alt} className="inline-block" />
         ))}
       </span>
     )
