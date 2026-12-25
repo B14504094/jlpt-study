@@ -11,7 +11,7 @@ Rollback tag: `before-ruby-breaks` on `68577ea`. Branch `content-questions`.
 - [x] 3. `e2e/line-breaks.spec.ts` with `e2e/line-ends.ts`: 48 page views (vocab, grammar and topics of all five levels, both keigo pages, 8 in English), 7 widths from 320 to 430 px, in Chrome 159, in an older Chrome when Playwright has one here (153), and in Safari's engine. In Chrome 159 the splits before a reading do not show by themselves, so the test also looks for readings that are not held (`looseReadings`): that works on GitHub too. Unit tests: `tests/readings.test.ts`, `tests/line-breaks.test.ts`.
 - [x] 4. Nothing else moved: see the numbers.
 - [x] 1,262 unit tests and 467 browser tests pass; tagged
-- [ ] Deployed, live smoke suite once
+- [x] LIVE since 2026-12-26 00:51 as `960d942`; live smoke suite once, 57 of 57
 
 Line ends inside a word, before and after:
 
