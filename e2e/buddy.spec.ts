@@ -544,6 +544,24 @@ test.describe('its moods', () => {
     await says(page, en['buddy.comfort'])
   })
 
+  test('pictures that change in another tab show here, and the round still counts once', async ({ page }) => {
+    await withBuddy(page, { buddy: { lively: true } })
+    await round(page, 1, 0)
+    await expect(buddy(page)).toBeVisible()
+    expect((await state(page)).rounds.n).toBe(1)
+    const other = await page.context().newPage()
+    await other.goto('./manifest.webmanifest')
+    await other.evaluate(() => {
+      const s = JSON.parse(localStorage.getItem('jlpt.buddy.v1')!)
+      s.state.pictures = 8
+      localStorage.setItem('jlpt.buddy.v1', JSON.stringify(s))
+    })
+    await page.waitForTimeout(800)
+    await expect(buddy(page)).toBeVisible()
+    expect((await state(page)).rounds.n).toBe(1)
+    await other.close()
+  })
+
   test('without a picture for a mood it takes the closest one', async ({ page }) => {
     await start(page, { buddy: on({ pictures: 2 }) })
     await page.goto('./manifest.webmanifest')

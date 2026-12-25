@@ -6,7 +6,7 @@ import { setBuddy, useBuddy } from '../store/buddy.ts'
 import { pictureFor, type Shown } from './gallery.ts'
 import type { Mood } from './moods.ts'
 import { keepOffline } from './offline.ts'
-import { sceneOf } from './scene.ts'
+import { sceneOf, type Scene } from './scene.ts'
 
 export function Buddy({ moment, say }: { moment: Moment; say?: (what: Said) => void }) {
   const t = useT()
@@ -16,10 +16,14 @@ export function Buddy({ moment, say }: { moment: Moment; say?: (what: Said) => v
   // Another picture was added, or this one deleted, in another tab.
   const pictures = useBuddy((s) => s.pictures)
   const key = JSON.stringify(moment)
+  // What it shows is found once for a moment: a round counts once, however often its picture changes.
+  const found = useRef<{ key: string; scene: Promise<Scene> }>(undefined)
   useEffect(() => {
+    if (found.current?.key !== key) found.current = { key, scene: sceneOf(moment) }
+    const { scene: soon } = found.current
     let gone = false
     void (async () => {
-      const scene = await sceneOf(moment)
+      const scene = await soon
       const picture = await pictureFor(scene.mood)
       if (gone || !picture) return
       setNow({ ...picture, mood: scene.mood })
