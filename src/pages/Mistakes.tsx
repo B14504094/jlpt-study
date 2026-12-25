@@ -25,7 +25,7 @@ import { GrammarRow, VocabCard } from '../components/items.tsx'
 import { Session } from '../components/Session.tsx'
 import { KanjiRow, QuizRow } from '../components/study.tsx'
 import { Name } from '../components/Loc.tsx'
-import { Button, EmptyState, PageHeader, btn } from '../components/ui.tsx'
+import { Button, EmptyState, PageHeader, ShortPage, btn } from '../components/ui.tsx'
 import { Loaded, lookupOf, studiedIn } from './common.tsx'
 import { topicTitle } from './Topic.tsx'
 import { quizRefs } from '../lib/topicDrill.ts'
@@ -35,11 +35,13 @@ const mistakeIds = () => Object.keys(useProgress.getState().mistakes)
 export function MistakesPage() {
   const t = useT()
   const state = useItems(mistakeIds, false)
+  const mistakes = useProgress((s) => s.mistakes)
+  const gone = goneIds(useSettings((s) => s.reader))
   return (
-    <div>
+    <ShortPage on={Object.keys(mistakes).every((id) => gone.has(id))}>
       <PageHeader title={t('mistakes.title')} />
       <Loaded state={state}>{(all) => <MistakesList all={all} />}</Loaded>
-    </div>
+    </ShortPage>
   )
 }
 

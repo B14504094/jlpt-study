@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from 'react'
+import { useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import type { Kanji, Level, Localized, TopicBlock, TopicQuiz, TopicSection } from '../data/schema.ts'
 import { useLang, useT } from '../i18n/index.ts'
@@ -183,9 +183,6 @@ export function PitchWord({ reading, accent }: { reading: string; accent: number
 
 // ---------- topic page blocks ----------
 
-const cellClass = 'border border-line px-2 py-1.5 align-middle'
-
-
 /**
  * One block of a topic page: text, examples, table, word list, dialogue or pitch accent. `level` is the
  * page's level, for notes on grammar a sentence uses before that level's study path teaches it.
@@ -264,6 +261,34 @@ export function TopicBlockView({ block, level }: { block: TopicBlock; level?: Le
   }
 }
 
+/** Something that may be wider than the screen: it scrolls sideways, and fades out at the side where there is more of it. */
+function SideScroll({ label, children }: { label: string; children: ReactNode }) {
+  const box = useRef<HTMLDivElement>(null)
+  const [more, setMore] = useState('')
+  useLayoutEffect(() => {
+    const el = box.current
+    if (!el) return
+    // (A pixel of room: the widths are rounded.)
+    const look = () => setMore([el.scrollLeft > 1 && 'before', el.scrollLeft + el.clientWidth < el.scrollWidth - 1 && 'after'].filter(Boolean).join(' '))
+    look()
+    el.addEventListener('scroll', look, { passive: true })
+    const size = typeof ResizeObserver === 'undefined' ? undefined : new ResizeObserver(look)
+    size?.observe(el)
+    if (el.firstElementChild) size?.observe(el.firstElementChild)
+    return () => {
+      el.removeEventListener('scroll', look)
+      size?.disconnect()
+    }
+  }, [])
+  return (
+    <div className="side-scroll" data-more={more}>
+      <div ref={box} className="overflow-x-auto" tabIndex={0} role="region" aria-label={label}>
+        {children}
+      </div>
+    </div>
+  )
+}
+
 /** Rows a long table shows before "Show all". */
 const TABLE_KEY_ROWS = 4
 
@@ -273,39 +298,41 @@ function TableBlock({ block, level, label }: { block: Extract<TopicBlock, { type
   const long = block.rows.length > 6
   const [all, setAll] = useState(!long)
   return (
-    <div className="overflow-x-auto" tabIndex={0} role="region" aria-label={label}>
-      <table className={`w-full border-collapse text-left text-sm ${block.head.length >= 4 ? 'min-w-[34rem]' : block.head.length === 3 ? 'min-w-[26rem]' : ''}`}>
-        {block.caption && (
-          <caption className="mb-1 text-left text-sm font-semibold text-soft">
-            <Name text={block.caption} />
-          </caption>
-        )}
-        <thead>
-          <tr>
-            {block.head.map((h, i) => (
-              <th key={i} className={`${cellClass} bg-shade font-semibold`}>
-                <Name text={h} />
-              </th>
-            ))}
-          </tr>
-        </thead>
-        <tbody>
-          {block.rows.map((row, i) => (
-            <tr key={i} hidden={!all && i >= TABLE_KEY_ROWS}>
-              {row.map((c, j) => (
-                <td key={j} className={cellClass}>
-                  {typeof c === 'string' ? (
-                    // Short words stay whole; a sentence gets a minimum width instead of breaking after four characters.
-                    <Ja text={c} className={`text-lg leading-loose ${stripFurigana(c).length <= 8 ? 'whitespace-nowrap' : 'inline-block min-w-[10rem]'}`} />
-                  ) : (
-                    <Loc text={c} />
-                  )}
-                </td>
+    <div>
+      <SideScroll label={label}>
+        <table className="topic-table">
+          {block.caption && (
+            <caption className="mb-1 text-left text-sm font-semibold text-soft">
+              <Name text={block.caption} />
+            </caption>
+          )}
+          <thead>
+            <tr>
+              {block.head.map((h, i) => (
+                <th key={i}>
+                  <Name text={h} />
+                </th>
               ))}
             </tr>
-          ))}
-        </tbody>
-      </table>
+          </thead>
+          <tbody>
+            {block.rows.map((row, i) => (
+              <tr key={i} hidden={!all && i >= TABLE_KEY_ROWS}>
+                {row.map((c, j) => (
+                  <td key={j} className={typeof c === 'string' ? undefined : 'is-text'}>
+                    {typeof c === 'string' ? (
+                      // Short words stay whole; a sentence gets a minimum width instead of breaking after four characters.
+                      <Ja text={c} narrow className={`text-lg leading-loose ${stripFurigana(c).length <= 8 ? 'whitespace-nowrap' : 'is-sentence'}`} />
+                    ) : (
+                      <Loc text={c} />
+                    )}
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </SideScroll>
       {long && (
         <button
           type="button"

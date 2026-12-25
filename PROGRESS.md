@@ -6,13 +6,13 @@ Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with ever
 
 ### Where it stands
 
-- [ ] 1. Topic pages: centred with the list closed, reading position kept
-- [ ] 2. The button of that list 44x44
-- [ ] 3. Short pages: one centred column of 40rem on a computer
-- [ ] 4. Topic tables fit at 360 px, or fade at the side that has more
-- [ ] 5. Lesson lists in two columns: titles of a row level
-- [ ] 6. Link rows: arrow inside the link and the hover colour
-- [ ] 7. Conjugation page: each form a closed row
+- [x] 1. Topic pages: centred with the list closed (space left and right equal: 108, 144, 230 and 464 px at 1024, 1280, 1452 and 1920), reading position kept (`keepPlace` in `components/Shell.tsx`). With the list open nothing moved.
+- [x] 2. The button of that list 44x44
+- [x] 3. Short pages: one centred column of 40rem from 1024 px (`ShortPage` in `components/ui.tsx`); pixel for pixel the same as before at 360 and 820 px. The results of placement, speed, kana drill and kana test use the same column as their start pages; mock and checkpoint only the start page. Review with cards due and Mistakes with mistakes keep their width.
+- [x] 4. Topic tables (574, both languages) at 360 px. Three columns: 279 of 367 fit (before: none); four: 36 of 159 (before: none); two: all 40. The rest scroll and fade at the side that has more (`SideScroll` in `components/study.tsx`). Text sizes unchanged. No Japanese word is cut: a line breaks only between phrases and, in these tables, at the joints of a long one (`lineBreaks(text, true)` in `lib/squares.ts`).
+- [x] 5. Lesson lists in two columns: titles of a row level (`.rows .list-row`), on all tabs and on Learn
+- [x] 6. Link rows: arrow inside the link and the hover colour, 0.75rem of colour at each side. A word's row too; its speaker button stays a button of its own.
+- [x] 7. Conjugation page: each form a closed row (name, meaning, one example); 18,000 → 9,200 px on a computer, 30,500 → 14,200 on a phone. `#/conjugation#form-te` opens a form and goes to it; the link of a conjugation lesson uses it.
 - [ ] 8. Looked at (four sizes, light and dark, both languages); full check, tag `before-layout-fixes`, live, live smoke suite once
 - [ ] 9. Short report with four screenshots
 

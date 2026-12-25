@@ -208,8 +208,10 @@ export function WordRow({ item }: { item: KanjiWord }) {
   return (
     <li className="line-row">
       <Link to={`/word/${item.id}`} data-testid="word-row">
-        <Ja text={wordFurigana(item.word, item.reading)} tappable={false} className="text-xl font-semibold leading-relaxed" />
-        <Loc text={meaningText(item)} block className="text-soft" />
+        <span className="min-w-0 flex-1">
+          <Ja text={wordFurigana(item.word, item.reading)} tappable={false} className="text-xl font-semibold leading-relaxed" />
+          <Loc text={meaningText(item)} block className="text-soft" />
+        </span>
       </Link>
       <SpeakButton text={item.reading} className="-mr-2" />
     </li>
@@ -221,12 +223,14 @@ export function PointRow({ point }: { point: Pick<GrammarPoint, 'id' | 'pattern'
   return (
     <li className="line-row">
       <Link to={`/grammar/${point.id}`} data-testid="point-row">
-        <span lang="ja" className="text-xl font-semibold leading-relaxed">
-          {point.pattern}
+        <span className="min-w-0 flex-1">
+          <span lang="ja" className="text-xl font-semibold leading-relaxed">
+            {point.pattern}
+          </span>
+          <Loc text={point.meaning} block className="text-soft" />
         </span>
-        <Loc text={point.meaning} block className="text-soft" />
+        <ChevronRight className="shrink-0 text-soft" />
       </Link>
-      <ChevronRight className="shrink-0 text-soft" />
     </li>
   )
 }

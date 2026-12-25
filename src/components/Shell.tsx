@@ -4,7 +4,7 @@
  * strip (store/layout.ts). Everything else is one column.
  */
 import { createContext, useContext, useEffect, useState, useSyncExternalStore, type ReactNode } from 'react'
-import { createPortal } from 'react-dom'
+import { createPortal, flushSync } from 'react-dom'
 import { create } from 'zustand'
 import { useT } from '../i18n/index.ts'
 import { SidebarIcon } from './icons.tsx'
@@ -75,7 +75,7 @@ export function SideColumn({ label, collapsed, onToggle, inert, children }: { la
           aria-keyshortcuts="["
           title={`${name} [`}
           data-testid="toggle-left"
-          className={`flex h-9 w-9 shrink-0 items-center justify-center text-soft hover:bg-wash ${collapsed ? 'self-center' : 'mb-1 self-end'}`}
+          className={`-mt-1 flex h-11 w-11 shrink-0 items-center justify-center text-soft hover:bg-wash ${collapsed ? 'self-center' : '-mr-1 self-end'}`}
         >
           <SidebarIcon side="left" open={!collapsed} />
         </button>
@@ -85,6 +85,38 @@ export function SideColumn({ label, collapsed, onToggle, inert, children }: { la
       </div>
     </aside>
   )
+}
+
+/** Below the header (3.5rem) and a little air: where reading starts on a scrolled page. */
+const READING_LINE = 64
+
+/** What is being read: the first part of the page that starts below the header, or the long one that is under it, and how far into it. */
+function readingAt(main: HTMLElement) {
+  const parts = [...main.querySelectorAll('h1, h2, h3, p, li, tr, div, summary')].map((part) => ({ part, box: part.getBoundingClientRect() })).filter(({ box }) => box.height > 0)
+  const next = parts.find(({ box }) => box.top >= READING_LINE && box.top < innerHeight / 2)
+  if (next) return { part: next.part, share: 0 }
+  const under = parts.findLast(({ box }) => box.top < READING_LINE && box.bottom > READING_LINE)
+  return under && { part: under.part, share: (READING_LINE - under.box.top) / under.box.height }
+}
+
+/** The last one, and where the page was scrolled to then: closing and opening again without a scroll in between comes back to the same place. */
+let held: { at: ReturnType<typeof readingAt>; scrolled: number } | undefined
+
+/** Runs `change`, which gives the page another width, and scrolls so that what is being read stays at its height on the screen. */
+export function keepPlace(main: HTMLElement | null, change: () => void) {
+  const at = main && scrollY > 0 ? (held?.at?.part.isConnected && Math.abs(held.scrolled - scrollY) < 1 ? held.at : readingAt(main)) : undefined
+  const height = () => {
+    const box = at?.part.getBoundingClientRect()
+    return box && at ? box.top + at.share * box.height : 0
+  }
+  const before = height()
+  // The browser keeps its own place in some cases, and in some browsers: not both.
+  const root = document.documentElement.style
+  root.setProperty('overflow-anchor', 'none')
+  flushSync(change)
+  window.scrollBy({ top: height() - before, behavior: 'instant' })
+  held = { at, scrolled: scrollY }
+  requestAnimationFrame(() => requestAnimationFrame(() => root.removeProperty('overflow-anchor')))
 }
 
 /** Runs `action` on the `[` key: not while typing, with a modifier, or behind a dialog. */

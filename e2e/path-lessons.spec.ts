@@ -75,7 +75,7 @@ test('a conjugation lesson: rule, table and examples, a drill with Skip, and 80%
   await expect(page.getByTestId('lesson-table')).toContainText('Group 3')
   await expect(page.getByTestId('sound-table')).toContainText('んで')
   await expect(page.getByTestId('lesson-examples').locator('li')).toHaveCount(4)
-  await expect(page.getByTestId('lesson-reference')).toHaveAttribute('href', '#/conjugation')
+  await expect(page.getByTestId('lesson-reference')).toHaveAttribute('href', '#/conjugation#form-te')
 
   // Skip a question, and fail the drill: the step stays open.
   await page.getByTestId('lesson-start').click()

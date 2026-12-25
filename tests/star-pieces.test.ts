@@ -11,7 +11,7 @@ import { join } from 'node:path'
 let tok: Tokenizer
 beforeAll(async () => {
   tok = await loadTokenizer()
-})
+}, 60_000)
 const cut = (prefix: string, pieces: [string, string, string, string], suffix: string, pattern = '〜') =>
   starProblems(tok, { prefix, pieces, suffix, en: '', zhHant: '' }, [pattern])
 

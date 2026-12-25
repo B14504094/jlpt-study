@@ -90,6 +90,23 @@ describe('line breaks in running text', () => {
   })
 })
 
+describe('a narrow column', () => {
+  const cutNarrow = (text: string) => [...text].map((c, i) => (lineBreaks(text, true).has(i) ? '|' : '') + c).join('')
+  it('breaks a long phrase at its joints, and after a slash or a dot, never before one', () => {
+    expect(cutNarrow('ここに書いてください。')).toBe('ここに|書いて|ください。')
+    expect(cutNarrow('行きます／行きません')).toBe('行きます／|行きません')
+    expect(cutNarrow('安い／安くない')).toBe('安い／|安くない')
+    expect(cutNarrow('安全保障・社会保障')).toBe('安全保障・|社会保障')
+    expect(cutNarrow('品質を保証する・保証書')).toBe('品質を|保証する・|保証書')
+  })
+  it('never cuts もらう, やる, 行かない or できません', () => {
+    for (const text of ['友だちに手伝ってもらう。', '宿題をやる。', '今日は学校に行かない。', '漢字を読むことができません。', '早く帰らなくてはいけない。']) expect(cutNarrow(text)).not.toMatch(/も\|ら|や\|る|か\|な|で\|き|い\|け/)
+  })
+  it('allows every break of a wide line but the wrong ones', () => {
+    expect(cutNarrow('兄は医者です。')).toBe(cut('兄は医者です。'))
+  })
+})
+
 describe('Taiwan forms', () => {
   it('are those of the kanji of the course', () => {
     const wrong: string[] = []

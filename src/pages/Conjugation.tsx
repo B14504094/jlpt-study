@@ -1,5 +1,5 @@
-import { useState, type ReactNode } from 'react'
-import { Link } from 'react-router'
+import { useEffect, useState, type ReactNode } from 'react'
+import { Link, useLocation } from 'react-router'
 import { conjReference as ref } from '../data/conjugation.ts'
 import { loadGrammarIndex, useLoad, type GrammarIndex } from '../data/index.ts'
 import type { ConjGlossedWord, ConjWord, Localized } from '../data/schema.ts'
@@ -149,7 +149,8 @@ function VerbNote({ w, group, forms, tag }: { w: ConjGlossedWord; group: ConjGro
   )
 }
 
-function FormCard({ form, grammar }: { form: VerbForm; grammar: GrammarMap | undefined }) {
+/** One form: a row with its name, what it does and one example; it opens to the rules of the three groups and the rest. */
+function FormCard({ form, grammar, open, onOpen }: { form: VerbForm; grammar: GrammarMap | undefined; open: boolean; onOpen: (open: boolean) => void }) {
   const t = useT()
   const f = ref.forms.find((x) => x.form === form)
   if (!f) return null
@@ -159,37 +160,43 @@ function FormCard({ form, grammar }: { form: VerbForm; grammar: GrammarMap | und
     { group: 2, rule: f.rules.g2, examples: [f.examples.g2] },
     { group: 3, rule: f.rules.g3, examples: [SURU, KURU] },
   ]
+  const example = conjugate(f.examples.g1.word, f.examples.g1.reading, 1, form)
   return (
-    <div id={`form-${form}`} data-testid={`form-${form}`} className="scroll-mt-20 border-t border-line py-5 first:border-t-0 first:pt-0">
-      <div className="flex items-baseline justify-between gap-2">
-        <h3 className="text-xl font-bold">
-          <FormName form={form} />
-        </h3>
-        <span title={t('conj.level', { level })}>
+    <details id={`form-${form}`} data-testid={`form-${form}`} open={open} onToggle={(e) => onOpen(e.currentTarget.open)} className="fold form-row scroll-mt-20">
+      <summary>
+        <div>
+          <h3 className="text-xl font-bold">
+            <FormName form={form} />
+          </h3>
+          {example && <Arrow from={drillPrompt({ ...f.examples.g1, group: 1 }, form)} to={example} className="text-lg" />}
+        </div>
+      </summary>
+      <div className="fold-body">
+        <p title={t('conj.level', { level })}>
           <LevelChip level={level} />
-        </span>
-      </div>
-      <Prose text={f.use} />
-      <div className="form-rules">
-        {rows.map((r) => (
-          <div key={r.group}>
-            <GroupLabel group={r.group} />
-            <Prose text={r.rule} />
-            <div className="mt-1 flex flex-wrap gap-x-5 gap-y-1 text-lg">
-              {r.examples.map((e) => (
-                <FormArrow key={e.word} w={e} group={r.group} form={form} />
-              ))}
+        </p>
+        <Prose text={f.use} />
+        <div className="form-rules">
+          {rows.map((r) => (
+            <div key={r.group}>
+              <GroupLabel group={r.group} />
+              <Prose text={r.rule} />
+              <div className="mt-1 flex flex-wrap gap-x-5 gap-y-1 text-lg">
+                {r.examples.map((e) => (
+                  <FormArrow key={e.word} w={e} group={r.group} form={form} />
+                ))}
+              </div>
             </div>
-          </div>
-        ))}
+          ))}
+        </div>
+        <div className="grid gap-1.5">
+          {exceptionsFor(form).map((e) => (
+            <ExceptionNote key={e} id={e} />
+          ))}
+        </div>
+        <GrammarLinks ids={f.grammar} grammar={grammar} later={level} />
       </div>
-      <div className="grid gap-1.5">
-        {exceptionsFor(form).map((e) => (
-          <ExceptionNote key={e} id={e} />
-        ))}
-      </div>
-      <GrammarLinks ids={f.grammar} grammar={grammar} later={level} />
-    </div>
+    </details>
   )
 }
 
@@ -204,6 +211,22 @@ export function ConjugationPage() {
   const [filter, setFilter] = useState<LevelFilter>('all')
   const forms = VERB_FORMS.filter((f) => filter === 'all' || VERB_FORM_LEVEL[f] === filter)
   const jump = (id: string) => document.getElementById(id)?.scrollIntoView({ block: 'start' })
+  const [opened, setOpened] = useState<ReadonlySet<VerbForm>>(new Set())
+  const open = (form: VerbForm, on: boolean) => setOpened((now) => (now.has(form) === on ? now : new Set(on ? [...now, form] : [...now].filter((x) => x !== form))))
+  // A link to a form (#/conjugation#form-te) opens it and goes to it; one to another part of the page goes there.
+  const { hash, key } = useLocation()
+  useEffect(() => {
+    const id = decodeURIComponent(hash.slice(1))
+    if (!id) return
+    const form = VERB_FORMS.find((f) => `form-${f}` === id)
+    if (form) {
+      setFilter((now) => (now === 'all' || now === VERB_FORM_LEVEL[form] ? now : 'all'))
+      open(form, true)
+    }
+    // After the page is drawn with it open, and after a new page has gone to its top (Layout.tsx).
+    const timer = setTimeout(() => jump(id))
+    return () => clearTimeout(timer)
+  }, [hash, key])
 
   return (
     <article data-testid="conjugation-page">
@@ -294,7 +317,7 @@ export function ConjugationPage() {
         </div>
         <div>
           {forms.map((form) => (
-            <FormCard key={form} form={form} grammar={grammar} />
+            <FormCard key={form} form={form} grammar={grammar} open={opened.has(form)} onOpen={(on) => open(form, on)} />
           ))}
         </div>
       </Section>

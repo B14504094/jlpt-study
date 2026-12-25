@@ -5,7 +5,7 @@ import { parseLevelParam } from '../data/index.ts'
 import { useQuizContent } from '../data/quizContent.ts'
 import type { ConjLessonId, Level, Localized, VocabItem } from '../data/schema.ts'
 import { useLang, useT } from '../i18n/index.ts'
-import { FORM_JA, looksIchidan, type ConjForm, type ConjGroup } from '../lib/conjugate.ts'
+import { FORM_JA, isVerbForm, looksIchidan, type ConjForm, type ConjGroup } from '../lib/conjugate.ts'
 import { GROUP_KEY, drillPrompt } from '../lib/conjDrill.ts'
 import {
   LESSON_LEVEL,
@@ -98,6 +98,8 @@ function LessonBody({ level, lesson, taught }: { level: Level; lesson: ConjLesso
   const record = useProgress((s) => s.done[doneKey.conjLesson(level, lesson)])
   const examples = useMemo(() => lessonExamples(lesson, taught), [lesson, taught])
   const enough = pool.length >= 4
+  // The rules of all forms open at the one of this lesson.
+  const form = lessonForms(lesson).find((f) => f !== GROUP_KEY && isVerbForm(f))
 
   return (
     <div data-testid="conj-lesson">
@@ -111,7 +113,7 @@ function LessonBody({ level, lesson, taught }: { level: Level; lesson: ConjLesso
           {lesson === 'groups' ? <GroupsTable pool={pool} /> : lesson === 'adj' ? <AdjTable pool={pool} /> : <VerbTable lesson={lesson} pool={pool} />}
         </div>
         {(lesson === 'te' || lesson === 'ta') && <SoundTable lesson={lesson} pool={pool} />}
-        <Link to="/conjugation" className="mt-2 inline-flex min-h-11 items-center gap-1 font-semibold text-act" data-testid="lesson-reference">
+        <Link to={form ? `/conjugation#form-${form}` : '/conjugation'} className="mt-2 inline-flex min-h-11 items-center gap-1 font-semibold text-act" data-testid="lesson-reference">
           {t('conjLesson.reference')}
           <ChevronRight />
         </Link>

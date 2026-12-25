@@ -11,17 +11,17 @@ import type { ChoiceQuestion } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
 import { Test, type Answers } from '../components/Test.tsx'
-import { Button, EmptyState, PageHeader, ProgressBar } from '../components/ui.tsx'
+import { Button, EmptyState, PageHeader, ProgressBar, ShortPage } from '../components/ui.tsx'
 import { AnswerReview } from './Checkpoint.tsx'
 import { useStart } from './common.tsx'
 
 export function PlacementPage() {
   const t = useT()
   return (
-    <div>
+    <ShortPage>
       <PageHeader title={t('placement.title')} back="/" />
       <PlacementBody />
-    </div>
+    </ShortPage>
   )
 }
 

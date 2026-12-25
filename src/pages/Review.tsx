@@ -21,32 +21,40 @@ import { useAsked } from '../store/asked.ts'
 import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
 import { Session } from '../components/Session.tsx'
-import { Button, EmptyState, PageHeader, btn } from '../components/ui.tsx'
+import { Button, EmptyState, PageHeader, ShortPage, btn } from '../components/ui.tsx'
 import { Loaded, lookupOf, studiedIn, useStart } from './common.tsx'
 import { ItemRow } from './Mistakes.tsx'
 
 /** Cards in one review. */
 const REVIEW_SIZE = 20
 
+interface Run {
+  seed: number
+  questions: Question[]
+}
+
 export function ReviewPage() {
   const t = useT()
   // The cards that are due, not all that were studied.
   const state = useItems(() => dueIds(useProgress.getState().cards, dayNumber(), goneIds(useSettings.getState().reader)), true)
+  // The question list is frozen when a run starts; answering changes what is due.
+  const [run, setRun] = useResumable<Run | null>('run', null)
+  const cards = useProgress((s) => s.cards)
+  const gone = goneIds(useSettings((s) => s.reader))
+  const none = useMemo(() => dueIds(cards, dayNumber(), gone).length === 0, [cards, gone])
   return (
-    <div>
+    <ShortPage on={none && !run}>
       <PageHeader title={t('review.title')} />
-      <Loaded state={state}>{(all) => <ReviewBody all={all} />}</Loaded>
-    </div>
+      <Loaded state={state}>{(all) => <ReviewBody all={all} run={run} setRun={setRun} />}</Loaded>
+    </ShortPage>
   )
 }
 
-function ReviewBody({ all }: { all: ItemData }) {
+function ReviewBody({ all, run, setRun }: { all: ItemData; run: Run | null; setRun: (run: Run | null) => void }) {
   const t = useT()
   const cards = useProgress((s) => s.cards)
   const gone = goneIds(useSettings((s) => s.reader))
   const due = useMemo(() => dueIds(cards, dayNumber(), gone).filter((id) => isKnownItem(id, all)), [cards, all, gone])
-  // The question list is frozen when a run starts; answering changes what is due.
-  const [run, setRun] = useResumable<{ seed: number; questions: Question[] } | null>('run', null)
 
   const voice = useJapaneseVoice()
   const { start, busy, error } = useStart(async () => {

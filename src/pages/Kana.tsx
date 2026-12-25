@@ -18,7 +18,7 @@ import { Loc, Term } from '../components/Loc.tsx'
 import { Session } from '../components/Session.tsx'
 import { StrokeOrder } from '../components/study.tsx'
 import { Test, type Answers } from '../components/Test.tsx'
-import { Button, Dialog, PageHeader, Part, Result, Segmented, SpeakButton, btn } from '../components/ui.tsx'
+import { Button, Dialog, PageHeader, Part, Result, Segmented, ShortPage, SpeakButton, btn } from '../components/ui.tsx'
 import { AnswerReview } from './Checkpoint.tsx'
 import { Loaded } from './common.tsx'
 import { StepNav } from './StepNav.tsx'
@@ -217,10 +217,10 @@ export function KanaDrillPage() {
   // Strokes for writing: loaded beside the notes; without them (offline before they were saved) Write is off.
   const strokes = useLoad('kana-strokes', () => loadStrokes('kana').catch(() => undefined))
   return (
-    <div>
+    <ShortPage>
       <PageHeader title={t('kana.drill')} back="/kana" />
       <Loaded state={state}>{(notes) => <KanaDrill notes={notes} strokes={strokes.status === 'ready' ? strokes.data : undefined} />}</Loaded>
-    </div>
+    </ShortPage>
   )
 }
 
@@ -322,6 +322,14 @@ function KanaDrill({ notes, strokes }: { notes: KanaNotes; strokes?: StrokeFile 
 // ---------- skip test ----------
 
 export function KanaTestPage() {
+  return (
+    <ShortPage>
+      <KanaTest />
+    </ShortPage>
+  )
+}
+
+function KanaTest() {
   const t = useT()
   const markDone = useProgress((s) => s.markDone)
   const [run, setRun] = useResumable<{ seed: number; questions: ChoiceQuestion[] } | null>('skip', null)

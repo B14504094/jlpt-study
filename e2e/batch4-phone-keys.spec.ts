@@ -52,20 +52,24 @@ test('the grammar lists fit at 768 px', async ({ page }) => {
 })
 
 // M-069: wide topic tables were squeezed to one character per line instead of scrolling.
-test('topic tables scroll instead of squeezing at 375 px', async ({ page }) => {
-  await englishUi(page)
-  await page.setViewportSize({ width: 375, height: 812 })
-  for (const r of ['#/topic/keigo?level=N1', '#/topic/particles?level=N1']) {
+test('topic tables scroll instead of squeezing at 360 px', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang: 'zh-Hant' }, version: 1 })))
+  await page.setViewportSize({ width: 360, height: 640 })
+  for (const r of ['#/topic/keigo?level=N1', '#/topic/keigo?level=N2', '#/topic/particles?level=N1', '#/topic/question-how?level=N5']) {
     await page.goto('./' + r)
     await page.waitForLoadState('networkidle')
     await page.waitForTimeout(1200)
-    // a table with 4+ columns must keep a readable width (and scroll inside its wrapper), not squeeze to the screen
-    const info = await page.evaluate(() => ({
-      page: document.documentElement.scrollWidth <= window.innerWidth,
-      squeezed: [...document.querySelectorAll('table')].filter((t) => t.rows[0]?.cells.length >= 4 && t.getBoundingClientRect().width < 480).length,
-    }))
-    expect(info.page, r).toBe(true)
-    expect(info.squeezed, r).toBe(0)
+    // Every column keeps a readable width (the table scrolls inside its wrapper if that is too much): three characters
+    // of a translation in a line, two of a heading.
+    const info = await page.evaluate(() => {
+      const cells = [...document.querySelectorAll<HTMLElement>('.topic-table :is(th, td.is-text)')].filter((c) => c.offsetWidth > 0)
+      return {
+        page: document.documentElement.scrollWidth <= window.innerWidth,
+        cells: cells.length > 10,
+        squeezed: cells.filter((c) => c.clientWidth - 8 < parseFloat(getComputedStyle(c).fontSize) * (c.tagName === 'TH' ? 2 : 2.9)).map((c) => c.textContent),
+      }
+    })
+    expect(info, r).toEqual({ page: true, cells: true, squeezed: [] })
   }
 })
 

@@ -16,6 +16,8 @@ interface JaProps {
   tappable?: boolean
   className?: string
   block?: boolean
+  /** In a narrow column: a line may also break at the joints of a phrase (書いて|ください). */
+  narrow?: boolean
   /** The blanks of the text, each under what stands between its brackets: a space, or its number in a longer text. */
   blanks?: Blanks
 }
@@ -43,8 +45,8 @@ type Wrap = (run: string, skip?: number) => ReactNode
  * Lines break between phrases, never inside a word. Browsers differ (Chrome has `auto-phrase`, Safari breaks anywhere), so
  * the places are worked out here (lib/squares.ts) and marked with <wbr>; the text in between is kept together.
  */
-function wrapper(text: string): Wrap {
-  const places = lineBreaks(text)
+function wrapper(text: string, narrow = false): Wrap {
+  const places = lineBreaks(text, narrow)
   let at = 0
   return (run, skip = 0) => {
     const out: ReactNode[] = []
@@ -204,7 +206,7 @@ export function useFurigana(segs: readonly Seg[], furigana?: FuriganaMode | 'nev
 }
 
 /** Japanese text: always `lang="ja"` (Japanese glyph forms), with optional furigana. */
-export function Ja({ text, mark, furigana, tappable = true, className = '', block = false, blanks }: JaProps) {
+export function Ja({ text, mark, furigana, tappable = true, className = '', block = false, narrow, blanks }: JaProps) {
   const segs = parseFurigana(text)
   const hang = overhangs(segs)
   const { ref, withRt, className: furi, tap } = useFurigana(segs, furigana, tappable)
@@ -228,7 +230,7 @@ export function Ja({ text, mark, furigana, tappable = true, className = '', bloc
         {renderSegs(after, withRt, 'a', hang, wrap, blanks)}
       </>
     )
-  } else body = renderSegs(segs, withRt, 's', hang, wrapper(segs.map((s) => s.base).join('')), blanks)
+  } else body = renderSegs(segs, withRt, 's', hang, wrapper(segs.map((s) => s.base).join(''), narrow), blanks)
 
   const Tag = block ? 'p' : 'span'
   return (

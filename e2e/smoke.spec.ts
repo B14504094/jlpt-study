@@ -186,6 +186,7 @@ test('the conjugation guide, a word table and the drill work on a phone', { tag:
   await expect(page.getByTestId('conjugation-page')).toBeVisible()
   for (const form of VERB_FORMS) await expect(page.getByTestId(`form-${form}`)).toBeVisible()
   const te = page.getByTestId('form-te')
+  await te.locator('summary').click()
   await expect(te).toContainText('N5')
   await expect(te).toContainText('Group 1')
   await expect(te).toContainText('Exception')

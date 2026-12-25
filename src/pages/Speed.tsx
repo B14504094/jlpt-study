@@ -23,7 +23,7 @@ import { Stage, StageBar } from '../components/Stage.tsx'
 import { useFocusMode } from '../components/Shell.tsx'
 import { VocabCard } from '../components/items.tsx'
 import { KanjiRow } from '../components/study.tsx'
-import { Button, EmptyState, PageHeader, Result, btn } from '../components/ui.tsx'
+import { Button, EmptyState, PageHeader, Result, ShortPage, btn } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
 import { useVocabLessonLabel } from './vocabLabel.ts'
 
@@ -168,18 +168,18 @@ function SpeedRun({ data, kind, lesson }: { data: LevelData; kind: Kind; lesson:
   const title = kind === 'vocab' ? vocabLabel.title(level, lesson) : kanjiLessonTitle(t, level, lesson)
   if (items.length === 0) {
     return (
-      <div>
+      <ShortPage>
         <PageHeader title={t('speed.title')} back={exitTo} />
         <EmptyState>
           <p data-testid="speed-empty">{t('speed.empty')}</p>
         </EmptyState>
-      </div>
+      </ShortPage>
     )
   }
 
   const choices: Txt[] | undefined = item && (item.claim ? [0, 1].map((c) => ({ t: 'loc', text: { en: translate('en', c ? 'speed.no' : 'speed.yes'), zhHant: translate('zh-Hant', c ? 'speed.no' : 'speed.yes') } })) : item.options)
   return (
-    <div data-testid="speed" data-phase={phase}>
+    <ShortPage data-testid="speed" data-phase={phase}>
       <PageHeader title={t('speed.title')} back={phase === 'run' ? undefined : exitTo} />
       {phase !== 'run' && <p className="-mt-2 mb-6 text-soft">{title}</p>}
 
@@ -305,6 +305,6 @@ function SpeedRun({ data, kind, lesson }: { data: LevelData; kind: Kind; lesson:
           )}
         </div>
       )}
-    </div>
+    </ShortPage>
   )
 }

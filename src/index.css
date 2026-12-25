@@ -146,6 +146,10 @@ button {
   word-break: auto-phrase;
   overflow-wrap: anywhere;
 }
+/* In a table the column gets the width of its longest word instead. */
+.topic-table :lang(ja) {
+  overflow-wrap: normal;
+}
 /* components/Ja.tsx marks where a line may break. */
 .phrased {
   word-break: keep-all;

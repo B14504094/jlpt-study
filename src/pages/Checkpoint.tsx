@@ -26,7 +26,7 @@ import { Ja, THE_BLANK } from '../components/Ja.tsx'
 import { BuildView, McView, OrderView, SpotFix, SpotView, builtSentence } from '../components/questions.tsx'
 import { Test, type Answers } from '../components/Test.tsx'
 import { Pager } from '../components/Pager.tsx'
-import { Button, Chip, EmptyState, PageHeader, Part, ProgressBar, Result, Toggle, btn } from '../components/ui.tsx'
+import { Button, Chip, EmptyState, PageHeader, Part, ProgressBar, Result, ShortPage, Toggle, btn } from '../components/ui.tsx'
 import { Loaded, NotFound, useStart } from './common.tsx'
 import { StepNav } from './StepNav.tsx'
 
@@ -232,7 +232,7 @@ function CheckpointBody({ data }: { data: LevelData }) {
   const listed = conj ? [...sections, 'conjugation' as const] : sections
   const approx = listed.reduce((n, id) => n + (id === 'reading' ? DEFAULT_COUNTS.reading * reading : DEFAULT_COUNTS[id]), 0)
   return (
-    <>
+    <ShortPage>
       <PageHeader title={title} back={back} />
       <div className="measure">
         <p>
@@ -272,7 +272,7 @@ function CheckpointBody({ data }: { data: LevelData }) {
         </div>
       </div>
       <StepNav level={level} step="checkpoint" />
-    </>
+    </ShortPage>
   )
 }
 

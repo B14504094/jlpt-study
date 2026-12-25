@@ -98,14 +98,60 @@ export function breaks(text: string): { phrase: Set<number>; word: Set<number> }
   return { phrase, word }
 }
 
+/**
+ * Where a phrase has a joint of its own, for a narrow column: 書いて|ください, ご協力|いただけますか, 上手じゃ|ない,
+ * 暗く|なりました, チャンスかも|しれません, 〜てしまう、|〜てしまった. The second group starts the new line.
+ */
+const JOINTS = [
+  /([てで])(?=くださ|くれ|くん|いただ|もら|あげ|さしあげ|しま[いうっわ]|い[るたまなれ]|いらっしゃ|いう|おり|おき|あり|ある|ほし|み[たるま])/g,
+  /(て)(?=きた|きま)/g,
+  /([\u4e00-\u9fffきぎしちびみりいえけげせてべめれ])(?=ください|くださる|くださ[いっ]|いただ[いきけ])/g,
+  /(では|じゃ)(?=な[いか]|ありま)/g,
+  /([くに])(?=なりま|なった|なられ)/g,
+  /(く)(?=ない|なか|ありま)/g,
+  /([うるいくすつぬむぐんし])(?=でしょう|でした|だろう)/g,
+  /([るたい])(?=とおり|ところ|つもり|はず)/g,
+  /(ば|たら)(?=いい|する)/g,
+  /(を)(?=[^、。？！」』）])/g,
+  /([\u4e00-\u9fff])(?=いたし|いかが)/g,
+  /(昨日|今日|明日|毎日|来月|先月|去年|来年|今年)(?=[ご\u4e00-\u9fff])(?![中末])/g,
+  /(とても|めっちゃ|ちょっと|おはよう|ありがとう)(?=[おござ\u4e00-\u9fff])/g,
+  /(申し訳)(?=ありま|ござい)/g,
+  /(っと|ことに)(?=しま|した)/g,
+  /(かも)(?=しれ)/g,
+  /(ければ|なくては)(?=なり|なら|いけ)/g,
+  /(という)(?=こと|もの|わけ)/g,
+]
+/** After these a narrow column always has a place, never before a slash or a dot: 安い／|安くない, 安全保障・|社会保障. */
+const MARKS = [/[、。？！／](?=[^」』）、。？！／])/g, /[^・／]{2}・(?=[^・／]{2})/g]
+
+/** Not places at all: inside もらう, もって, やる, はく and いけない (the segmenter takes the first kana for a particle), and inside 行かない. */
+const NOT_THERE = [/[てでを]も(?=ら|っ)/g, /をや(?=る|っ)/g, /をは(?=[いき])/g, /はい(?=け)/g, /[かさたばまらわ](?=な[いかく])/g, /.(?=[／・])/g]
+/** The longest phrase that stays whole in a narrow column. */
+const NARROW_PHRASE = 6
+
 /** The longest phrase that is never cut in running text; a longer one may also break between its words. */
 const LONG_PHRASE = 9
 const placesOf = new Map<string, ReadonlySet<number>>()
 
-/** Where a line of running text may break (positions in `text`, which may hold a blank). */
-export function lineBreaks(text: string): ReadonlySet<number> {
-  let out = placesOf.get(text)
+/** Where a line of running text may break (positions in `text`, which may hold a blank); `narrow`: at the joints of a phrase too. */
+export function lineBreaks(text: string, narrow = false): ReadonlySet<number> {
+  const key = narrow ? `${text}|` : text
+  let out = placesOf.get(key)
   if (out) return out
+  if (narrow) {
+    const ends = (patterns: RegExp[]) => patterns.flatMap((p) => [...text.matchAll(p)].map((m) => m.index + m[0].length))
+    const places = new Set([...lineBreaks(text), ...ends(MARKS)])
+    for (const at of ends(NOT_THERE)) places.delete(at)
+    const edges = [0, ...[...places].sort((a, b) => a - b), text.length]
+    for (const at of ends(JOINTS)) {
+      const k = edges.findIndex((e) => e > at)
+      if (k > 0 && edges[k] - edges[k - 1] > NARROW_PHRASE) places.add(at)
+    }
+    out = places
+    placesOf.set(key, out)
+    return out
+  }
   const hole = text.indexOf(BLANK)
   const flat = hole < 0 ? text : text.replace(BLANK, HOLE)
   const { phrase, word } = breaks(flat)

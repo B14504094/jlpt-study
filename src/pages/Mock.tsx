@@ -16,7 +16,7 @@ import { useProgress } from '../store/progress.ts'
 import { CheckIcon } from '../components/icons.tsx'
 import { LangText } from '../components/Loc.tsx'
 import { Test, type Answers } from '../components/Test.tsx'
-import { Button, Chip, EmptyState, PageHeader, Part, ProgressBar, Result, btn } from '../components/ui.tsx'
+import { Button, Chip, EmptyState, PageHeader, Part, ProgressBar, Result, ShortPage, btn } from '../components/ui.tsx'
 import { AnswerReview } from './Checkpoint.tsx'
 import { Loaded, NotFound, useStart } from './common.tsx'
 import { StepNav } from './StepNav.tsx'
@@ -152,7 +152,7 @@ function MockBody({ data, guide }: { data: LevelData; guide: Guide }) {
   }
 
   return (
-    <>
+    <ShortPage>
       <PageHeader title={title} back={back} />
       <div className="measure">
         <p>{t('mock.intro', { level })}</p>
@@ -176,7 +176,7 @@ function MockBody({ data, guide }: { data: LevelData; guide: Guide }) {
         </div>
       </div>
       <StepNav level={level} step="mock" />
-    </>
+    </ShortPage>
   )
 }
 

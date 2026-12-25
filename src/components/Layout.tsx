@@ -1,4 +1,4 @@
-import { useEffect, type CSSProperties, type ReactNode } from 'react'
+import { useCallback, useEffect, useRef, type CSSProperties, type ReactNode } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router'
 import { goneIds, parseTopicParam } from '../data/index.ts'
 import { useLang, useT, type Key } from '../i18n/index.ts'
@@ -16,7 +16,7 @@ import { BookIcon, HomeIcon, InfoIcon, MistakeIcon, ReviewIcon, SearchIcon, Sett
 import { ErrorBoundary } from './ErrorBoundary.tsx'
 import { KnownKanjiSync } from './knownKanji.ts'
 import { LanguagePicker } from './LanguagePicker.tsx'
-import { DESKTOP, SideColumn, SideSlots, useBracketKey, useFocus, useMinWidth, useSlotElement } from './Shell.tsx'
+import { DESKTOP, SideColumn, SideSlots, keepPlace, useBracketKey, useFocus, useMinWidth, useSlotElement } from './Shell.tsx'
 
 function useApplyTheme() {
   const theme = useSettings((s) => s.theme)
@@ -40,7 +40,11 @@ const WIDTH = 'max-w-3xl md:max-w-4xl lg:max-w-[80rem] wide:max-w-[96rem]'
 const TOPIC_PAGE = /^\/topic\/([^/]+)$/
 
 /** Width of the collapsed sidebar: one button. */
-const STRIP = '2.25rem'
+const STRIP = '2.75rem'
+
+/** The contents beside the page; collapsed, a strip as wide on the other side, so that the page stands in the middle. */
+const SIDE_OPEN = 'lg:grid-cols-[var(--side,16rem)_minmax(0,62rem)]'
+const SIDE_CLOSED = 'lg:grid-cols-[var(--side)_minmax(0,62rem)_var(--side)] lg:justify-center'
 
 interface NavItem {
   to: string
@@ -67,7 +71,10 @@ export function Layout() {
   const [side, setSide] = useSlotElement()
   const { sideCollapsed } = useLayout()
   const hasSide = !focus && !!parseTopicParam(TOPIC_PAGE.exec(location.pathname)?.[1])
-  useBracketKey(desktop && hasSide && chosen !== null, toggleSide)
+  const main = useRef<HTMLElement>(null)
+  // The page changes its width: what the learner is reading stays where it is.
+  const toggle = useCallback(() => keepPlace(main.current, toggleSide), [])
+  useBracketKey(desktop && hasSide && chosen !== null, toggle)
 
   useEffect(() => {
     document.documentElement.lang = lang
@@ -213,17 +220,17 @@ export function Layout() {
       {/* One column, centred. Focus mode: the question alone. */}
       <div
         className={`mx-auto w-full flex-1 px-4 ${
-          hasSide ? `${WIDTH} lg:grid lg:grid-cols-[var(--side,16rem)_minmax(0,62rem)] lg:gap-12` : `max-w-3xl ${focus ? 'lg:max-w-[64rem]' : 'lg:max-w-[62rem]'}`
+          hasSide ? `${WIDTH} lg:grid lg:gap-12 ${sideCollapsed ? SIDE_CLOSED : SIDE_OPEN}` : `max-w-3xl ${focus ? 'lg:max-w-[64rem]' : 'lg:max-w-[62rem]'}`
         }`}
         style={(sideCollapsed ? { '--side': STRIP } : {}) as CSSProperties}
       >
         <SideSlots.Provider value={side}>
           {hasSide && (
-            <SideColumn label={t('topic.contents')} collapsed={sideCollapsed} onToggle={toggleSide} inert={chosen === null}>
+            <SideColumn label={t('topic.contents')} collapsed={sideCollapsed} onToggle={toggle} inert={chosen === null}>
               <div ref={setSide} />
             </SideColumn>
           )}
-          <main inert={chosen === null} className={`min-w-0 ${focus ? '' : 'pt-5 pb-28 sm:pb-10'}`}>
+          <main ref={main} inert={chosen === null} className={`min-w-0 ${focus ? '' : 'pt-5 pb-28 sm:pb-10'}`}>
             <ErrorBoundary key={location.pathname}>
               <Outlet />
             </ErrorBoundary>

@@ -250,7 +250,7 @@ export function Menu({ label, describedBy, testid, children }: { label: string; 
 /** A row of a list that opens a page: its text, a quiet line under it, then what is known about it (progress, a badge). */
 export function ListRow({ to, children, sub, right, className = '', ...rest }: { to: string; children: ReactNode; sub?: ReactNode; right?: ReactNode; className?: string; 'data-testid'?: string }) {
   return (
-    <Link to={to} className={`flex min-h-14 items-center gap-3 border-b border-line py-3 hover:bg-wash ${className}`} {...rest}>
+    <Link to={to} className={`list-row flex min-h-14 gap-3 border-b border-line py-3 hover:bg-wash ${className}`} {...rest}>
       <span className="min-w-0 flex-1">
         {children}
         {sub && <span className="block text-xs text-soft">{sub}</span>}
@@ -339,6 +339,19 @@ export function Result({
       {children}
       <div className="actions">{actions}</div>
     </section>
+  )
+}
+
+/**
+ * A page with little on it: on a computer one column in the middle, the heading and the links at its end included
+ * (styles/pages.css). `on`: whether it is one now. Not while a question or a test has the screen to itself.
+ */
+export function ShortPage({ on = true, children, ...rest }: { on?: boolean; children: ReactNode; 'data-testid'?: string; 'data-phase'?: string }) {
+  const focus = useFocus()
+  return (
+    <div className={on && !focus ? 'short-page' : undefined} {...rest}>
+      {children}
+    </div>
   )
 }
 

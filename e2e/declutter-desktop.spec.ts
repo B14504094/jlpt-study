@@ -80,7 +80,7 @@ test.describe('phone', () => {
     // A long table shows its first rows and "Show all".
     const all = page.getByTestId('table-all').first()
     await all.scrollIntoViewIfNeeded()
-    const rows = all.locator('xpath=preceding-sibling::table[1]//tbody/tr')
+    const rows = all.locator('xpath=preceding-sibling::*[1]//tbody/tr')
     const total = await rows.count()
     expect(await rows.locator('visible=true').count()).toBe(4)
     await all.click()
