@@ -2,6 +2,34 @@
 
 Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with every module** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study): foundations (kana, pronunciation, sentence basics), kanji, vocabulary, grammar, conjugation, the core and expression topics, reading, listening, the JLPT guide, a timed mock exam (N4 adds 用法 usage items, N2 adds 語形成 word formation) and the study path. All five levels are done; what is left is native review (see "For native review" under each phase).
 
+## KANJI PRACTICE, DIALOGUE ANSWERS, FOUR N4 LESSONS (received 2026-12-25 12:09)
+
+### Where it stands
+
+- [ ] 1. Kanji practice: unseen questions first, then those from longest ago, wrong answers soon again; more of the taught words and the new N5/N4 sentences; the lessons with few questions looked at; the "all done" line; in `scripts/repeat-rate.ts` and its test
+- [ ] 2. All 203 dialogue questions gone through for Chinese that nobody would say
+- [ ] 3. N4 grammar lessons 16, 13, 11 and 6 topped up to about 6 rounds
+- [ ] Judged twice, full check, tag, live, live smoke suite once, short report
+
+### The request, word for word
+
+> Good work. Yes, top up the four N4 grammar lessons, and fix two things a reviewer found. Then stop.
+>
+> 1. KANJI PRACTICE STILL REPEATS. Your table only covered words and grammar. Measured over 6 rounds with everything answered right, Chinese reader, round 2 / round 6: N5 25% / 74%, N4 30% / 79%, N3 18% / 70%, N2 34% / 78%, N1 58% / 81%. Non-Chinese readers are worse (about 50-70% / 74-89%). The cause: kanji practice takes the freshest of 16 random draws (freshestOf in src/lib/asked.ts) instead of picking unseen questions like words and grammar do.
+> - Pick it the same way: never seen first, then longest ago, and wrong answers come back soon.
+> - Most of the repeats are 「畫線部分怎麼唸」 for Chinese readers and the basic kanji questions for the others. Use more of the taught words that contain the kanji, and the new N5/N4 sentences where they fit.
+> - Some lessons have very few questions (one N2 lesson has only about 1 round, one N4 lesson about 2.5). Check why, and fix it if there are enough taught words.
+> - Show 「這一課的題目你都做過了」 for kanji lessons too.
+> - Add kanji to scripts/repeat-rate.ts and to its test: no repeats until the lesson's questions run out.
+>
+> 2. STRANGE CHINESE IN DIALOGUE ANSWERS. Some right answers were reworded so far that no one would say them: n5-t-037 腦袋不舒服, n5-t-042 尺寸超出需要, n5-t-052 鼓鼓的, n5-t-043 路上奔跑, n5-t-048 這一餐吃海鮮. Go through all 203 dialogue questions. Every option must be normal 繁中 that a Taiwanese person would say. If the natural answer can be found by matching characters, ask about something else in the dialogue instead of bending the Chinese.
+>
+> 3. N4 GRAMMAR LESSONS 16, 13, 11 AND 6: add enough good sentences or questions for about 6 rounds. No filler: if a lesson can't reach it, tell me.
+>
+> RULES: the same as before (MY EARLIER RULES and CHECKING AND DEPLOYING in PROGRESS.md). Two judges with planted bad ones, at most 2 subagents on Sonnet, all tests pass, tag first, live smoke suite once, roll back if it fails.
+>
+> Tell me in short plain words when it's live, with the kanji repeat rate before and after for each level.
+
 ## THE REPEAT-RATE PLAN (received 2026-12-25 01:55; the user is asleep until about 12:00)
 
 Status is kept in "Where the plan stands" right below; the plan itself follows word for word.
