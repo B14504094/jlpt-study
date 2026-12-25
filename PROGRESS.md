@@ -13,7 +13,7 @@ Rollback tag: `before-progress-estimate` on `960d942`. Branch `content-questions
 - [x] 5. Look: calm, both languages, no extra file on Home; Home no longer moves while it loads (it did before, by up to 260 px)
 - [x] 6. Tests: `tests/estimate.test.ts`, `tests/estimate-learners.test.ts`, `tests/exams.test.ts`, `tests/step-days.test.ts`, `e2e/progress.spec.ts`
 - [x] 1,306 unit tests and 485 browser tests pass; tagged
-- [ ] Deploy, live smoke suite once
+- [x] LIVE since 2026-12-26 02:19 as `b3fa85c`; live smoke suite once, 57 of 57
 
 How often the real month was inside the range (200 made-up learners who were not used to choose the range; `SHOW=1 npx vitest run tests/estimate-learners.test.ts` prints it):
 
