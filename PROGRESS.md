@@ -13,8 +13,10 @@ Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with ever
 - [x] 5. Lesson lists in two columns: titles of a row level (`.rows .list-row`), on all tabs and on Learn
 - [x] 6. Link rows: arrow inside the link and the hover colour, 0.75rem of colour at each side. A word's row too; its speaker button stays a button of its own.
 - [x] 7. Conjugation page: each form a closed row (name, meaning, one example); 18,000 → 9,200 px on a computer, 30,500 → 14,200 on a phone. `#/conjugation#form-te` opens a form and goes to it; the link of a conjugation lesson uses it.
-- [ ] 8. Looked at (four sizes, light and dark, both languages); full check, tag `before-layout-fixes`, live, live smoke suite once
-- [ ] 9. Short report with four screenshots
+- [x] 8. Looked at 20 pages at the four sizes, light and dark, both languages (320 pictures). 1,201 unit tests and 444 browser tests pass (new: `e2e/layout-fixes.spec.ts`, 14 tests, 13 of them fail on the version before). LIVE since 2026-12-25 15:43 as `5057a8a`; live smoke suite once, 57 of 57. The version before: tag `before-layout-fixes` (`df0a6f4`).
+- [x] 9. Short report with four screenshots
+
+Tests time out when a game runs on the computer: use `W=4 bash ../check.sh` then.
 
 ### The request, word for word
 
