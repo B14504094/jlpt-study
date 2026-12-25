@@ -114,6 +114,23 @@ function finished(ids: readonly string[], doneMap: PathInput['done']): StepProgr
 
 const flag = (on: boolean): StepProgress => ({ done: on ? 1 : 0, total: 1, complete: on })
 
+/** The key in `done` that finishes a step, for the steps with one: a lesson is finished by its cards, a skill step by its items. */
+export function stepDoneKey(step: PathStep, level: Level): string | undefined {
+  switch (step.kind) {
+    case 'kana':
+      return doneKey.kana()
+    case 'topic':
+      return doneKey.topic(step.topic, level)
+    case 'conjugation':
+      return step.lesson ? doneKey.conjLesson(level, step.lesson) : doneKey.conj(level)
+    case 'review':
+      return doneKey.review(level, step.n)
+    case 'guide':
+    case 'mock':
+      return doneKey[step.kind](level)
+  }
+}
+
 /** Ids of the reading or listening items a step covers. */
 export function stepItemIds(step: PathStep, input: Pick<PathInput, 'reading' | 'listening'>): string[] {
   if (step.kind === 'reading') {
@@ -133,23 +150,13 @@ export function stepProgress(step: PathStep, input: PathInput): StepProgress {
       return learned(input.grammar.filter((g) => g.lesson === step.lesson).map((g) => g.id), cards)
     case 'kanji':
       return learned(stepKanji(step, input.kanji).map((k) => k.id), cards)
-    case 'kana':
-      return flag(doneKey.kana() in done)
-    case 'topic':
-      return flag(doneKey.topic(step.topic, level) in done)
-    case 'conjugation':
-      return flag((step.lesson ? doneKey.conjLesson(level, step.lesson) : doneKey.conj(level)) in done)
-    case 'review':
-      return flag(doneKey.review(level, step.n) in done)
     case 'reading':
     case 'listening':
       return finished(stepItemIds(step, input), done)
-    case 'guide':
-      return flag(doneKey.guide(level) in done)
-    case 'mock':
-      return flag(doneKey.mock(level) in done)
     case 'checkpoint':
       return flag(input.checkpointPassed)
+    default:
+      return flag(stepDoneKey(step, level)! in done)
   }
 }
 

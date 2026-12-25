@@ -46,6 +46,9 @@ files the app loads from `src/data/`. The authoring workflow and every rule
 for writing content are in [`content/README.md`](content/README.md).
 [`PROGRESS.md`](PROGRESS.md) lists what is finished and what comes next.
 
+- Official JLPT dates go into [`src/data/exams.json`](src/data/exams.json), one entry for each exam of a city: `{ "city": "taipei" or "hongkong", "date": "2027-07-04", "signUp": { "from": "2027-03-25", "to": "2027-04-10" }, "source": "https://www.jlpt.tw/…", "checked": "2026-12-26" }`; leave out `signUp` until it is published (the days in this example are made up).
+- Only pages of jlpt.jp, jlpt.tw and japanese-edu.org.hk count as a source. Without an entry the site shows the first Sunday of July or December as 「預計」; run `npm run validate` after a change.
+
 ## Licences
 
 - Source code: MIT, see [`LICENSE`](LICENSE).

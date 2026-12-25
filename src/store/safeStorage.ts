@@ -7,6 +7,8 @@ const setFailing = (failing: boolean) => {
 }
 
 const memory = new Map<string, string>()
+/** Names whose newest value could not be written: what is in localStorage is older than what is in memory. */
+const unsaved = new Set<string>()
 
 // Reading `localStorage` itself can throw (storage blocked), so every access is guarded.
 const ls = (): Storage | undefined => {
@@ -25,6 +27,8 @@ export interface SyncStorage {
 }
 export const safeStorage: SyncStorage = {
   getItem: (name) => {
+    // Reading a save again (another tab, lib/stepDays.ts) must not bring back the state from before the storage was full.
+    if (unsaved.has(name)) return memory.get(name) ?? null
     try {
       const v = ls()?.getItem(name)
       if (v !== undefined) return v ?? memory.get(name) ?? null
@@ -40,13 +44,16 @@ export const safeStorage: SyncStorage = {
       const s = ls()
       if (!s) throw new Error('no storage')
       s.setItem(name, value)
+      unsaved.delete(name)
       setFailing(false)
     } catch {
+      unsaved.add(name)
       setFailing(true)
     }
   },
   removeItem: (name) => {
     memory.delete(name)
+    unsaved.delete(name)
     try {
       ls()?.removeItem(name)
     } catch {

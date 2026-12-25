@@ -2,6 +2,90 @@
 
 Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with every module** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study): foundations (kana, pronunciation, sentence basics), kanji, vocabulary, grammar, conjugation, the core and expression topics, reading, listening, the JLPT guide, a timed mock exam (N4 adds 用法 usage items, N2 adds 語形成 word formation) and the study path. All five levels are done; what is left is native review (see "For native review" under each phase).
 
+## PROGRESS ESTIMATE AND NEXT JLPT (received 2026-12-26)
+
+Rollback tag: `before-progress-estimate` on `960d942`. Branch `content-questions`.
+
+- [x] 1. Home line (`src/components/Estimate.tsx`), page `#/progress` (`src/pages/Progress.tsx`), switch `settings.estimate`
+- [x] 2. The day each step is first finished for real: `stepDays` in the saved progress and the export file (`src/lib/stepDays.ts`, `src/store/watchSteps.ts`)
+- [x] 3. The estimate (`src/lib/estimate.ts`)
+- [x] 4. Next JLPT (`src/lib/exams.ts`, `src/data/exams.json`), sign-up links
+- [x] 5. Look: calm, both languages, no extra file on Home; Home no longer moves while it loads (it did before, by up to 260 px)
+- [x] 6. Tests: `tests/estimate.test.ts`, `tests/estimate-learners.test.ts`, `tests/exams.test.ts`, `tests/step-days.test.ts`, `e2e/progress.spec.ts`
+- [x] 1,306 unit tests and 485 browser tests pass; tagged
+- [ ] Deploy, live smoke suite once
+
+How often the real month was inside the range (200 made-up learners who were not used to choose the range; `SHOW=1 npx vitest run tests/estimate-learners.test.ts` prints it):
+
+| Asked at | Inside the range | Width of the range |
+| --- | --- | --- |
+| 25% of a level | 87% | 4.5 months |
+| 50% | 91% | 3.7 months |
+| 75% | 98% | 2.7 months |
+
+All together 92%. Old saves, whose steps have no days: 87%, 93%, 97%.
+
+Decided on the way:
+
+- `stepDays`: `N5` is the day the level was first looked at, `N5:vocab:3` the day of a step, `''` a step finished before days were kept, `-` a review that was only carried over (not speed).
+- The range comes from the learner's own speeds (last 28 days, all days, all days with breaks) and from how much their weeks differ.
+- A break of more than 14 days is also left out of the 28 days of the current level: else the first step after a break gives a date years away. In the first days after it the speed of the whole time counts.
+- A range wider than 12 months is shown as 「約 1 年半後」; more than 10 years away as 「還太遠，先不估算」.
+- A level before the one the learner started in, not finished: 「已跳過」. Home counts it neither as passed nor as work.
+- The main file may not grow (size limits in `e2e/batch4-load-storage.spec.ts`): the speed round and the conjugation lessons now load when they are opened, so it is 1,052,834 bytes with the estimate and was 1,053,781 without it.
+- With a full storage, reading the save again (another tab, or before a day is kept) brought back the state from before it was full. `src/store/safeStorage.ts` now keeps what could not be written.
+- Two older browser tests depended on a random question or seed and failed now and then (`fresh-questions`, `declutter-desktop`); they now check the real rule.
+- Official dates on 2026-12-26: jlpt.tw has 4 July 2027 for Taipei (in the file); nothing on sign-up, on December, or for Hong Kong. www.jlpt.jp was closed for maintenance, so the links are the organisers' own home pages, not from overseas_list.html. www.japanese-edu.org.hk answers automatic visits with a robot check, so whether it opens was not checked; open it once by hand.
+
+The request, word for word:
+
+> Add a progress estimate (when I will finish each level at my own speed) and the next JLPT in Taipei or Hong Kong. Keep it calm and small: my friend finds crowded screens tiring. Use at most 2 subagents, on Sonnet.
+>
+> 1. WHERE
+> - Home: one quiet line near the stats, for example 「N5 約 2027 年 2–3 月學完 ‧ 下次 JLPT 還有 190 天」. It opens a new page, #/progress, 「學習進度」. Nothing else is added to Home.
+> - The page has three short parts: next JLPT, the five levels, my speed.
+> - One switch in Settings hides the line on Home. On by default.
+>
+> 2. SAVE WHEN STEPS ARE FINISHED
+> - Cards have no date, so the site cannot know my speed yet. Save the day each study-path step is first finished for real, per level. Make it an optional field in the saved progress and the export file, so older saves and files still work.
+> - If a finished step is only noticed later, use the last study day before that, not today.
+> - Existing users: use the dates already in `done`. For finished steps with no date, start from: steps finished for real / days since the first day in `days`. Real dates replace this as they come in.
+> - Skipped steps are not speed; they only make the remaining work smaller. Levels opened by the placement test do not count as passed.
+>
+> 3. THE ESTIMATE
+> - Speed = steps finished for real per week, rest days included.
+> - The level I am on: my speed over the last 28 days. If I have done fewer than 10 steps in it, use the speed of the levels I already passed.
+> - Levels after that: my speed over all passed levels plus this one. Leave out breaks longer than 14 days.
+> - Work left = unfinished steps on the path of my own version (Chinese reader or not). Levels differ a lot in size, so never reuse the number of days of another level.
+> - Show a range of months, wider the further away it is: 「約 2027 年 8–10 月」. More than two years away: 「約 2 年半後」. Never one exact day.
+> - Fewer than 7 days or 5 steps so far: 「再學幾天就能估算」. Nothing finished in the last 28 days: 「完成下一步後會重新估算」. Never show a silly date.
+> - The five levels, one row each: passed = how long it really took; now = steps done / total and the estimate; later = the estimate.
+> - Under them, one small line: 「學完路線不等於一定合格，可以先做模擬考。」 with a link to the mock test. Say 「學完」, never 「合格」 or 「達到」.
+>
+> 4. NEXT JLPT
+> - A small switch 台北 / 香港, remembered. First guess from the browser's time zone: Asia/Hong_Kong = 香港, everything else = 台北. Never ask for location.
+> - Both cities hold it in July and December, on the first Sunday. Work the date out by that rule, in UTC+8, so it never goes out of date: the next ones are 2027-07-04 and 2027-12-05. On the exam day show 「今天」; from the next day show the next exam.
+> - The 2027 dates are not officially published yet, so show 「預計」. Put official dates and sign-up periods in one small file (src/data/exams.json), each with its source link and the day it was checked. A date in that file replaces the rule and removes 「預計」. Only official pages count: jlpt.jp, jlpt.tw, japanese-edu.org.hk. If you cannot open them, leave the file empty and tell me. Never guess.
+> - Sign-up: 「報名通常在 3–4 月（7 月場）、8–9 月（12 月場），以官網為準」, with a link to the organiser of the chosen city: LTTC for 台北, 香港日本語教育研究會 for 香港. Take the links from https://www.jlpt.jp/tw/application/overseas_list.html and check that they open.
+> - One line joins both parts: 「照現在的速度，考試前可以學完 N5，N4 學到約 60%」. If my next level just misses the exam and needs at most 1.5 times my speed, add: 「想在考前學完 N4：每週約 8 步」. Otherwise leave that out.
+>
+> 5. LOOK
+> - Same design as the rest of the site. No red, no warning, no "behind", no charts, no new pictures. Chinese and English.
+> - Home must not load any extra data file for this. Step counts come from the manifest.
+>
+> 6. TESTS
+> - Made-up learners: brand new; 3 days in; steady; only weekends; a one-month break; N5 passed and N4 started; placed into N3; many skipped steps; everything finished; both reader versions.
+> - Simulate 200 learners with uneven days, and compare the estimate at 25%, 50% and 75% of a level with the real finish. The real month should be inside the range at least 80% of the time. If not, adjust the range.
+> - Dates: the day before, the day of and the day after 2027-07-04 and 2027-12-05, New Year, and a device in another time zone.
+> - Old saves and old export files load, and nothing is lost. Two open tabs do not overwrite each other.
+> - 360x640, 820x1100, 1452x900, light and dark, Chinese and English: no sideways scroll, no split words, nothing moves on Home while it loads.
+>
+> RULES
+> - Tag first. All tests pass, deploy, run the live smoke suite once, roll back if it fails.
+> - Keep all ids and everyone's saved progress working. Never force-push. No other unfinished work goes live with this.
+> - Update PROGRESS.md, and add two lines to the README on how to fill in official exam dates.
+> - Final report: short, plain words, with how often the real month was inside the range, and screenshots of Home and the new page on phone and desktop.
+
 ## LINE BREAKS BEFORE A READING (received 2026-12-25, evening)
 
 Rollback tag: `before-ruby-breaks` on `68577ea`. Branch `content-questions`.

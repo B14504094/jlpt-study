@@ -37,6 +37,7 @@ import { drillProblems, itemsOf, lostWords } from './lib/drills.ts'
 import { dialogueProblems, extraText, sentenceProblems } from './lib/extra.ts'
 import { computeManifest, levelCounts, sameCounts } from './lib/manifest.ts'
 import { readOldWords } from './lib/oldWords.ts'
+import { ExamsSchema } from '../src/lib/exams.ts'
 import { computeParticles, loadTokenizer, PARTICLES_FILE } from './lib/particles.ts'
 import { starProblems } from './lib/starPieces.ts'
 import {
@@ -483,6 +484,12 @@ else {
   const r = ManifestSchema.safeParse(readJson(manifestFile))
   if (!r.success) add('manifest.json', '', zodProblems(r.error))
   else if (!sameCounts(r.data, computeManifest())) problems.push('manifest.json: counts are stale (run npm run data:merge)')
+}
+
+// The official exam dates: real days, one for each exam of a city, and only from the organisers' own pages.
+{
+  const r = ExamsSchema.safeParse(readJson(join(DATA, 'exams.json')))
+  if (!r.success) add('exams.json', '', zodProblems(r.error))
 }
 
 const tokenizer = await loadTokenizer()

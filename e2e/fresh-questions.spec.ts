@@ -79,20 +79,33 @@ for (const lessons of ['grammar', 'kanji'])
     await expect(page).toHaveURL(/#\/mistakes/)
   })
 
-test('a new quiz of a number of questions asks others; the same link stays the same quiz', async ({ page }) => {
-  await start(page)
-  await page.goto('./#/quiz/take/7?src=vocab:N5:6&types=meaning,kanjiReading,context&n=10&order=mixed&mode=practice&v=3&rd=other&seed=7')
-  await page.getByTestId('quiz-begin').click()
-  await skipAllQuiz(page)
-  const first = await saved(page)
-  await page.getByTestId('quiz-new').click()
-  await expect(question(page)).toBeVisible()
-  await expect(page).toHaveURL(/&pick=[0-9a-z]{60}\b/)
-  await skipAllQuiz(page)
-  const both = await saved(page)
-  expect(Object.keys(first).filter((k) => both[k] !== first[k])).toEqual([])
-  expect(Object.keys(both)).toHaveLength(20)
-})
+// The new quiz has a random seed. With most seeds it would ask some question again, so the link says which to ask instead
+// (`pick`); with a few, such as the second one here, all of its questions are new anyway and the link stays short.
+for (const [seed, listed] of [[12345, true], [1592988041, false]] as const) {
+  test(`a new quiz of a number of questions asks others; the same link stays the same quiz (${listed ? 'chosen' : 'all new anyway'})`, async ({ page }) => {
+    await start(page)
+    await page.goto('./#/quiz/take/7?src=vocab:N5:6&types=meaning,kanjiReading,context&n=10&order=mixed&mode=practice&v=3&rd=other&seed=7')
+    await page.getByTestId('quiz-begin').click()
+    await skipAllQuiz(page)
+    const first = await saved(page)
+    // (lib/rng.ts randomSeed: the time, mixed with a random number.)
+    await page.evaluate((seed) => {
+      const now = Date.now
+      let last = 0
+      Date.now = () => (last = now())
+      Math.random = () => (((last ^ seed) >>> 0) + 0.5) / 0xffffffff
+    }, seed)
+    await page.getByTestId('quiz-new').click()
+    await expect(question(page)).toBeVisible()
+    if (listed) await expect(page).toHaveURL(/&pick=[0-9a-z]{60}\b/)
+    await expect(page).toHaveURL(new RegExp(`/take/${seed}\\?`))
+    expect(page.url().includes('pick=')).toBe(listed)
+    await skipAllQuiz(page)
+    const both = await saved(page)
+    expect(Object.keys(first).filter((k) => both[k] !== first[k])).toEqual([])
+    expect(Object.keys(both)).toHaveLength(20)
+  })
+}
 async function skipAllQuiz(page: Page) {
   await expect(question(page)).toBeVisible()
   for (let n = 0; n < 40 && (await question(page).count()); n++) {

@@ -10,7 +10,7 @@ import { Ja } from '../components/Ja.tsx'
 import { LessonEnd, LessonHead, WordEntry } from '../components/lesson.tsx'
 import { Loaded, NotFound, learnedCount } from './common.tsx'
 import { KanjiGlyph, Readings } from './Kanji.tsx'
-import { SpeedLink } from './Speed.tsx'
+import { SpeedLink } from '../components/SpeedLink.tsx'
 import { StepNav } from './StepNav.tsx'
 import { useVocabLessonLabel } from './vocabLabel.ts'
 

@@ -997,6 +997,8 @@ export const ManifestSchema = z.strictObject({
       reading: z.partialRecord(z.enum(MANIFEST_READING), count),
       listening: z.partialRecord(z.enum(LISTENING_FORMATS), count),
       topics: z.partialRecord(TopicIdSchema, z.strictObject({ sections: count, quiz: count })),
+      /** Steps on the path of each kind of reader (lib/readerPath.ts): how much work a level is, without its files. */
+      steps: z.strictObject({ other: count, chinese: count }),
       /** Steps on the study path. */
       path: count,
     }),

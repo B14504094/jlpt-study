@@ -70,7 +70,7 @@ test.describe('computer', () => {
 
   test('no page but a topic has a side column', async ({ page }) => {
     await start(page)
-    for (const route of ['', 'path/N5', 'learn', 'level/N5', 'level/N5/vocab/1', 'level/N5/grammar/1', 'level/N5/kanji/1', 'level/N5/conjugation/te', 'grammar/n5-g-001', 'word/n5-v-0390', 'kanji/n5-k-020', 'quiz', 'review', 'mistakes', 'search', 'settings', 'about', 'kana', 'conjugation', 'conjugation/drill', 'guide/N5', 'mock/N5', 'checkpoint/N5', 'list/vocab', 'topic/particles/drill/N5']) {
+    for (const route of ['', 'path/N5', 'learn', 'level/N5', 'level/N5/vocab/1', 'level/N5/grammar/1', 'level/N5/kanji/1', 'level/N5/conjugation/te', 'grammar/n5-g-001', 'word/n5-v-0390', 'kanji/n5-k-020', 'quiz', 'review', 'mistakes', 'search', 'progress', 'settings', 'about', 'kana', 'conjugation', 'conjugation/drill', 'guide/N5', 'mock/N5', 'checkpoint/N5', 'list/vocab', 'topic/particles/drill/N5']) {
       await page.goto(`./#/${route}`)
       await expect(page.locator('main h1').first(), route).toBeAttached()
       for (const id of ['column-left', 'toggle-left']) await expect(page.getByTestId(id), `${route} ${id}`).toHaveCount(0)

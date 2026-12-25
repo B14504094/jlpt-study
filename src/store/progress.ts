@@ -5,6 +5,7 @@ import { LEVELS, type Level } from '../data/schema.ts'
 import { ExportSchema } from '../lib/backup.ts'
 import { afterOpening } from '../lib/lastLevel.ts'
 import { dayKey, dayNumber, review, type Card, type Grade } from '../lib/srs.ts'
+import type { StepDays } from '../lib/stepDays.ts'
 import { safeStorage, syncAcrossTabs, type SyncStorage } from './safeStorage.ts'
 
 export interface CheckpointRecord {
@@ -42,6 +43,8 @@ export interface ProgressState {
   speed: Record<string, number>
   /** The level of the lesson or path step studied last: the one Home shows (lib/homeLevel.ts). */
   last?: Level
+  /** The day each study-path step was first finished for real (lib/stepDays.ts), for the estimate of when a level is finished. */
+  stepDays?: StepDays
 }
 
 export interface DoneRecord {
@@ -65,6 +68,7 @@ export const EMPTY_PROGRESS: ProgressState = {
   skipped: {},
   speed: {},
   last: undefined,
+  stepDays: undefined,
 }
 
 interface ProgressActions {
@@ -90,13 +94,15 @@ interface ProgressActions {
   unskipStep: (...keys: string[]) => void
   /** Mark several steps done (without a score) and forget some keys of `done`, in one change. */
   settleSteps: (finish: string[], forget: string[]) => void
+  /** Keep the days of steps finished for real. A day that is there stays: it is the first one. */
+  keepStepDays: (found: StepDays) => void
   replace: (state: ProgressState) => void
   reset: () => void
 }
 
 export const PROGRESS_KEY = 'jlpt.progress.v1'
 
-const FIELDS = ['cards', 'mistakes', 'days', 'checkpoints', 'unlocked', 'conj', 'done', 'skipped', 'speed', 'last'] as const
+const FIELDS = ['cards', 'mistakes', 'days', 'checkpoints', 'unlocked', 'conj', 'done', 'skipped', 'speed', 'last', 'stepDays'] as const
 
 /** The fields of a saved state that pass the same checks as an imported file; the rest fall back to empty. */
 function validFields(saved: unknown): { good: Partial<ProgressState>; bad: boolean } {
@@ -237,6 +243,7 @@ export const useProgress = create<ProgressState & ProgressActions>()(
           for (const k of forget) delete done[k]
           return { done }
         }),
+      keepStepDays: (found) => set((s) => ({ stepDays: { ...found, ...s.stepDays } })),
       replace: (state) => set({ ...EMPTY_PROGRESS, ...state }),
       reset: () => set({ ...EMPTY_PROGRESS }),
     }),
@@ -257,6 +264,6 @@ export const useProgress = create<ProgressState & ProgressActions>()(
 syncAcrossTabs(PROGRESS_KEY, () => useProgress.persist.rehydrate(), true)
 
 export function pickProgress(s: ProgressState): ProgressState {
-  const { cards, mistakes, days, checkpoints, unlocked, conj, done, skipped, speed, last } = s
-  return { cards, mistakes, days, checkpoints, unlocked, conj: conj ?? {}, done: done ?? {}, skipped: skipped ?? {}, speed: speed ?? {}, last }
+  const { cards, mistakes, days, checkpoints, unlocked, conj, done, skipped, speed, last, stepDays } = s
+  return { cards, mistakes, days, checkpoints, unlocked, conj: conj ?? {}, done: done ?? {}, skipped: skipped ?? {}, speed: speed ?? {}, last, stepDays }
 }

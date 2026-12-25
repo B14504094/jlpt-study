@@ -18,7 +18,7 @@ import { LessonEnd, LessonHead, LessonNav, around } from '../components/lesson.t
 import { StrokeOrder } from '../components/study.tsx'
 import { Fold, PageHeader, SpeakButton } from '../components/ui.tsx'
 import { Loaded, NotFound, learnedCount } from './common.tsx'
-import { SpeedLink } from './Speed.tsx'
+import { SpeedLink } from '../components/SpeedLink.tsx'
 import { StepNav } from './StepNav.tsx'
 
 

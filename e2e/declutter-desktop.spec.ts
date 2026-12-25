@@ -162,7 +162,10 @@ test.describe('computer', () => {
     if ((await q.getAttribute('data-kind')) === 'mc' && (await page.getByTestId('option-3').count())) {
       const a = await page.getByTestId('option-0').boundingBox()
       const b = await page.getByTestId('option-1').boundingBox()
-      expect(b!.y).toBe(a!.y)
+      // Under each other: parts of sentences, which are long, and the answers beside a dialogue or a text. (The first
+      // question is a different one each time.)
+      if (await q.locator(".answers[data-size='clause'], .q-side > .answers").count()) expect(b!.y).toBeGreaterThan(a!.y)
+      else expect(b!.y).toBe(a!.y)
     }
   })
 

@@ -127,6 +127,9 @@ export function SettingsPage() {
             ]}
           />
         </Row>
+        <Row title={t('settings.estimate')} desc={t('settings.estimate.desc')}>
+          <Toggle checked={s.estimate} onChange={(v) => s.set({ estimate: v })} label={t('settings.estimate')} />
+        </Row>
         <Row title={t('settings.speech')} desc={t(voice ? 'settings.speech.ok' : 'settings.speech.none')}>
           {voice && (
             <Button variant="secondary" onClick={() => speak('こんにちは。日本語の勉強を始めましょう。')}>

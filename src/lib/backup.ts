@@ -7,6 +7,7 @@ import { cleanDrill, useDrill, type DrillSettings } from '../store/drill.ts'
 import type { ProgressState } from '../store/progress.ts'
 import type { SettingsState } from '../store/settings.ts'
 import type { AskedMap } from './asked.ts'
+import { CITIES } from './exams.ts'
 import { MIN_EASE, dayNumber } from './srs.ts'
 
 const levelSchema = z.enum(LEVELS)
@@ -43,6 +44,9 @@ export const ExportSchema = z.object({
       typeScope: z.enum(['all', 'jlpt']),
       // Reads Chinese characters (lib/readerPath.ts); added with the two learner profiles.
       reader: z.enum(['chinese', 'other']),
+      // The line on Home about when a level is finished, and the city of the exam; added with the estimate.
+      estimate: z.boolean(),
+      examCity: z.enum(CITIES),
     })
     .partial()
     .optional(),
@@ -79,6 +83,8 @@ export const ExportSchema = z.object({
     speed: z.record(z.string(), z.number().int().min(0)).default({}),
     // The level studied last; not there before the first lesson.
     last: levelSchema.optional(),
+    // The day each study-path step was first finished (lib/stepDays.ts); older exports do not have it.
+    stepDays: z.record(z.string(), z.string().regex(/^(\d{4}-\d{2}-\d{2}|-)?$/)).optional(),
   }),
 })
 export type ExportFile = z.infer<typeof ExportSchema>
@@ -102,6 +108,7 @@ export function buildExport(progress: ProgressState, settings: SettingsState, no
       skipped: progress.skipped ?? {},
       speed: progress.speed ?? {},
       ...(progress.last && { last: progress.last }),
+      ...(progress.stepDays && { stepDays: progress.stepDays }),
     },
   }
 }

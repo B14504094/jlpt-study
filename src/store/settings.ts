@@ -1,5 +1,6 @@
 import { create } from 'zustand'
 import { createJSONStorage, persist } from 'zustand/middleware'
+import { CITIES, type City } from '../lib/exams.ts'
 import type { TypeScope } from '../lib/jlptFormat.ts'
 import type { Reader } from '../lib/readerPath.ts'
 import { safeStorage, syncAcrossTabs } from './safeStorage.ts'
@@ -39,6 +40,10 @@ export interface SettingsState {
    * from the language of the explanations. Saves from before it existed are `other`: nothing changes for them.
    */
   reader: Reader
+  /** The line on Home that says when the level is finished and when the next JLPT is. */
+  estimate: boolean
+  /** Where the learner takes the JLPT; not there until they choose (lib/exams.ts guesses). */
+  examCity?: City
 }
 
 export const DEFAULT_SETTINGS: SettingsState = {
@@ -54,6 +59,7 @@ export const DEFAULT_SETTINGS: SettingsState = {
   typeScope: 'all',
   kinds: 2,
   reader: 'other',
+  estimate: true,
 }
 
 /** Kinds added since a save: with only the exam's types chosen, the ones that are not the exam's are off. */
@@ -73,7 +79,8 @@ export function mergeSaved<S extends SettingsState>(saved: unknown, current: S):
   const offTypes = Array.isArray(s.offTypes) ? s.offTypes.filter((x): x is string => typeof x === 'string') : []
   const typeScope: TypeScope = s.typeScope === 'jlpt' ? 'jlpt' : 'all'
   const reader = s.reader === 'chinese' ? 'chinese' : 'other'
-  return { ...current, ...s, lang: s.lang === 'en' || s.lang === 'zh-Hant' ? s.lang : null, offTypes: knowKinds(offTypes, typeScope, s.kinds), typeScope, kinds: 2, reader }
+  const examCity = CITIES.find((c) => c === s.examCity)
+  return { ...current, ...s, lang: s.lang === 'en' || s.lang === 'zh-Hant' ? s.lang : null, offTypes: knowKinds(offTypes, typeScope, s.kinds), typeScope, kinds: 2, reader, estimate: s.estimate !== false, examCity }
 }
 
 export const useSettings = create<SettingsState & SettingsActions>()(
@@ -89,7 +96,7 @@ export const useSettings = create<SettingsState & SettingsActions>()(
 syncAcrossTabs(SETTINGS_KEY, () => useSettings.persist.rehydrate())
 
 export function pickSettings(s: SettingsState): SettingsState {
-  const { lang, showBoth, furigana, romaji, theme, unlockAll, timer, listenRate, offTypes, typeScope, reader } = s
+  const { lang, showBoth, furigana, romaji, theme, unlockAll, timer, listenRate, offTypes, typeScope, reader, estimate, examCity } = s
   return {
     lang,
     showBoth,
@@ -103,5 +110,7 @@ export function pickSettings(s: SettingsState): SettingsState {
     typeScope: typeScope === 'jlpt' ? 'jlpt' : 'all',
     kinds: 2,
     reader: reader === 'chinese' ? 'chinese' : 'other',
+    estimate: estimate !== false,
+    ...(examCity && { examCity }),
   }
 }

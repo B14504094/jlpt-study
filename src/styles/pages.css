@@ -27,6 +27,10 @@
     color: var(--color-soft);
     font-size: 0.875rem;
   }
+  /* What stands below something that is still loading (pages/Home.tsx): shown once it has its place. */
+  .home[data-waiting] > :is(.home-side, .home-foot, section[data-testid='persist-tip']) {
+    visibility: hidden;
+  }
   .home-hint {
     margin-top: 0.5rem;
     color: var(--color-soft);
@@ -153,6 +157,86 @@
     margin-top: 1rem;
     color: var(--color-soft);
     font-size: 0.875rem;
+  }
+  /* When the level is finished and when the exam is: one quiet line, and a whole one to press. Its two halves stay whole. */
+  .home-when {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: center;
+    gap: 0 0.35rem;
+    min-height: 2.75rem;
+    margin-top: 0.25rem;
+    color: var(--color-soft);
+    font-size: 0.875rem;
+  }
+  @media (hover: hover) {
+    .home-when:hover {
+      color: var(--color-act);
+      text-decoration: underline;
+    }
+  }
+  .home-when > span:first-child::first-letter,
+  .level-rows .row-text::first-letter {
+    text-transform: uppercase;
+  }
+
+  /* ---------- study progress: the next exam, the five levels, the speed ---------- */
+  .progress-page > .page-part:first-child {
+    margin-top: 0;
+    border-top: 0;
+    padding-top: 0;
+  }
+  /* What needs the files of the levels is not shown before they are here; its space is. */
+  .progress-page[data-loading] :is(.row-text, .row-steps) {
+    visibility: hidden;
+  }
+  .exam-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+  .exam-date {
+    font-size: 1.125rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .exam-signup {
+    margin-top: 0.75rem;
+    color: var(--color-soft);
+    font-size: 0.875rem;
+  }
+  .level-rows {
+    border-top: 1px solid var(--color-line);
+  }
+  .level-rows li {
+    display: grid;
+    grid-template-columns: 2.25rem minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0 0.5rem;
+    min-height: 3rem;
+    border-bottom: 1px solid var(--color-line);
+    padding-block: 0.5rem;
+  }
+  .level-rows .row-level {
+    color: var(--color-soft);
+    font-weight: 600;
+  }
+  .level-rows li[data-state='now'] :is(.row-level, .row-text) {
+    color: var(--color-ink);
+    font-weight: 700;
+  }
+  .level-rows .row-text svg {
+    display: inline;
+    margin-right: 0.15rem;
+    vertical-align: -0.2em;
+  }
+  .level-rows .row-steps {
+    color: var(--color-soft);
+    font-size: 0.875rem;
+    font-variant-numeric: tabular-nums;
   }
 
   /* ---------- the path: one line from the first step to the last ---------- */

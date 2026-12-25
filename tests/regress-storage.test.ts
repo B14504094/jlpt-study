@@ -56,6 +56,24 @@ describe('progress store persistence', () => {
     expect(useStorageStatus.getState().failing).toBe(true)
   })
 
+  it('answers that could not be saved are not replaced when the older save is read again', async () => {
+    const p = await load()
+    p.getState().answer(['a'], 3)
+    failWrites = true
+    p.getState().answer(['b'], 3)
+    await p.persist.rehydrate()
+    expect(Object.keys(p.getState().cards).sort()).toEqual(['a', 'b'])
+    // There is room again: everything is saved, and from then on what another tab saves counts.
+    failWrites = false
+    p.getState().answer(['c'], 3)
+    const saved = JSON.parse(store.get(KEY)!)
+    expect(Object.keys(saved.state.cards).sort()).toEqual(['a', 'b', 'c'])
+    saved.state.cards.d = saved.state.cards.a
+    store.set(KEY, JSON.stringify(saved))
+    await p.persist.rehydrate()
+    expect(Object.keys(p.getState().cards).sort()).toEqual(['a', 'b', 'c', 'd'])
+  })
+
   it('a wrong-shape save loads as empty progress and keeps a backup (M-063)', async () => {
     save({ cards: null })
     const p = await load()

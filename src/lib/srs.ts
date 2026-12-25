@@ -37,6 +37,13 @@ export function dayKey(date: Date = new Date()): string {
   return `${y}-${m}-${d}`
 }
 
+/** `YYYY-MM-DD` as a day number, and back; NaN when there is no such day. */
+export function dayOf(key: string): number {
+  const day = Date.parse(`${key}T00:00:00Z`) / DAY_MS
+  return dateOf(day) === key ? day : NaN
+}
+export const dateOf = (day: number): string => (Number.isFinite(day) ? new Date(day * DAY_MS).toISOString().slice(0, 10) : '')
+
 export function newCard(today: number): Card {
   return { ef: 2.5, iv: 0, reps: 0, due: today, lapses: 0 }
 }

@@ -1,9 +1,10 @@
-import type { ReactNode } from 'react'
+import { useEffect, useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
-import { hasContent, goneIds, useOutline, type LevelOutline } from '../data/index.ts'
+import { hasContent, goneIds, useOutline, type Loadable, type LevelOutline } from '../data/index.ts'
 import { LEVELS, type Level, type PathFile, type PathStep } from '../data/schema.ts'
 import { useT, type Key } from '../i18n/index.ts'
 import { homeLevel } from '../lib/homeLevel.ts'
+import { usePersistence } from '../lib/persist.ts'
 import { nextStep, pathStepKey, stepLink, stepState, type PathInput } from '../lib/path.ts'
 import { stageInks } from '../lib/sheet.ts'
 import { dayNumber, dueIds, isLearned } from '../lib/srs.ts'
@@ -14,6 +15,7 @@ import { useQuizRuns } from '../store/quizRuns.ts'
 import { CheckIcon, ChevronRight, LockIcon } from '../components/icons.tsx'
 import { Name } from '../components/Loc.tsx'
 import { StickersLink, WithBuddy } from '../components/Buddy.tsx'
+import { EstimateLine } from '../components/Estimate.tsx'
 import { PersistTip } from '../components/PersistTip.tsx'
 import { ResumeQuizCard } from '../components/ResumeQuiz.tsx'
 import { Sheet } from '../components/Sheet.tsx'
@@ -32,12 +34,15 @@ export function HomePage() {
   ).length
   const resume = useQuizRuns((s) => s.runs.length > 0)
   const level = useProgress(homeLevel)
+  const estimate = useSettings((s) => s.estimate)
+  const outline = useOutline(level)
+  const waiting = useWaiting(!!level && outline.status === 'loading')
   return (
-    <div className="home">
+    <div className="home" data-waiting={waiting || undefined}>
       <h1 className="sr-only">{t('app.name')}</h1>
       {level && (
         <OnPath
-          level={level}
+          state={outline}
           side={
             (due > 0 || resume) && (
               <div className="home-side">
@@ -69,14 +74,32 @@ export function HomePage() {
           </p>
         )}
         <Stats />
+        {level && estimate && <EstimateLine outline={outline.status === 'ready' ? outline.data : undefined} />}
       </div>
     </div>
   )
 }
 
-function OnPath({ level, side }: { level: Level; side: ReactNode }) {
-  const state = useOutline(level)
-  // While the outline loads its space is kept, so the page below does not jump.
+/** Home waits this long at most before it shows what does not need the outline. */
+const PATIENCE_MS = 2500
+
+/**
+ * True while it is not known how high the parts above are: the outline of the level is on its way, or whether there is a
+ * tip about saving. What comes below them is not shown before (styles/pages.css), so nothing on Home moves. A slow
+ * connection does not hold it back for long.
+ */
+function useWaiting(loading: boolean): boolean {
+  const tip = usePersistence((s) => s.status === 'unknown')
+  const [late, setLate] = useState(false)
+  useEffect(() => {
+    const timer = setTimeout(() => setLate(true), PATIENCE_MS)
+    return () => clearTimeout(timer)
+  }, [])
+  return (loading || tip) && !late
+}
+
+function OnPath({ state, side }: { state: Loadable<LevelOutline>; side: ReactNode }) {
+  // While the outline loads its space is kept, so the page is not much shorter for a moment.
   if (state.status === 'loading')
     return (
       <>

@@ -22,6 +22,7 @@ import {
   type TopicFile,
   type VocabItem,
 } from '../../src/data/schema.ts'
+import { stepCounts } from '../../src/lib/readerPath.ts'
 import { notAsked } from '../../src/lib/topicReader.ts'
 
 const optional = <T>(file: string): T | undefined => (existsSync(file) ? readJson<T>(file) : undefined)
@@ -88,6 +89,7 @@ export function levelCounts(level: Level): LevelCounts {
     ]),
     listening: tally(listen?.items.map((i) => i.format) ?? []),
     topics,
+    steps: path ? stepCounts(path) : { other: 0, chinese: 0 },
     path: path?.stages.reduce((n, s) => n + s.steps.length, 0) ?? 0,
   }
 }

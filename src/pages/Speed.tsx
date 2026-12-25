@@ -3,7 +3,6 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { parseLevelParam, useLoad, type LevelData } from '../data/index.ts'
 import { loadOptions, loadSpeed } from '../data/options.ts'
-import type { Level } from '../data/schema.ts'
 import { translate, useT } from '../i18n/index.ts'
 import { speedItems } from '../lib/optionScope.ts'
 import { reportableSpeed } from '../lib/reports.ts'
@@ -28,18 +27,6 @@ import { Loaded, NotFound } from './common.tsx'
 import { useVocabLessonLabel } from './vocabLabel.ts'
 
 type Kind = 'vocab' | 'kanji'
-
-/** The link to a lesson's speed round, with the best score so far. */
-export function SpeedLink({ level, kind, lesson, className = '' }: { level: Level; kind: Kind; lesson: number; className?: string }) {
-  const t = useT()
-  const best = useProgress((s) => s.speed?.[speedKey(level, kind, lesson)])
-  return (
-    <Link to={`/speed/${level}/${kind}/${lesson}`} className={btn('secondary', className)} data-testid="speed-open">
-      {t('speed.open')}
-      {best !== undefined && <span className="ml-2 text-sm font-normal opacity-80">{t('speed.best', { n: best })}</span>}
-    </Link>
-  )
-}
 
 export function SpeedPage() {
   const params = useParams()

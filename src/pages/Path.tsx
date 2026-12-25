@@ -25,6 +25,7 @@ import { isLearned } from '../lib/srs.ts'
 import { readerPath, stepCounts } from '../lib/readerPath.ts'
 import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
+import { watchSteps } from '../store/watchSteps.ts'
 import { CheckIcon, ChevronRight } from '../components/icons.tsx'
 import { Loc, Name } from '../components/Loc.tsx'
 import { Sheet } from '../components/Sheet.tsx'
@@ -49,6 +50,8 @@ export function usePathInput(data: LevelOutline): PathInput {
   const skipped = useProgress((s) => s.skipped)
   const input = useMemo(() => pathInput(data, { cards, done, passed, skipped }), [data, cards, done, passed, skipped])
   useCarryReviews(data, input)
+  // After the reviews are carried: their effect runs first.
+  useEffect(() => watchSteps(data), [data])
   return input
 }
 
