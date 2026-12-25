@@ -1,6 +1,7 @@
 import { useRef, type ComponentType } from 'react'
 import { createHashRouter, createRoutesFromElements, Route, RouterProvider } from 'react-router'
 import { Layout } from './components/Layout.tsx'
+import { BuddyPage } from './pages/BuddyPage.tsx'
 import { CheckpointPage } from './pages/Checkpoint.tsx'
 import { useLoad } from './data/index.ts'
 import { importFile } from './lib/loadFile.ts'
@@ -93,6 +94,8 @@ const router = createHashRouter(
       <Route path="placement" lazy={page(() => import('./pages/Placement.tsx'), 'PlacementPage')} />
       <Route path="search" element={<SearchPage />} />
       <Route path="settings" lazy={page(() => import('./pages/Settings.tsx'), 'SettingsPage')} />
+      <Route path="settings/pictures" element={<BuddyPage name="PicturesPage" />} />
+      <Route path="stickers" element={<BuddyPage name="StickersPage" />} />
       <Route path="about" lazy={page(() => import('./pages/About.tsx'), 'AboutPage')} />
       <Route path="*" element={<NotFound />} />
     </Route>,

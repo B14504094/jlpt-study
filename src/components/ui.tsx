@@ -3,6 +3,7 @@ import { Link } from 'react-router'
 import { useT } from '../i18n/index.ts'
 import { retrying } from '../lib/loadFile.ts'
 import { speak, useJapaneseVoice } from '../lib/speech.ts'
+import { WithBuddy, type Moment } from './Buddy.tsx'
 import { useDialogFocus } from './dialog.ts'
 import { CheckIcon, ChevronLeft, ChevronRight, CrossIcon, DotsIcon, SpeakerIcon } from './icons.tsx'
 import { useFocus } from './Shell.tsx'
@@ -307,6 +308,7 @@ export function Result({
   children,
   valueProps,
   noteProps,
+  buddy,
 }: {
   title: ReactNode
   value: ReactNode
@@ -317,14 +319,18 @@ export function Result({
   children?: ReactNode
   valueProps?: Record<`data-${string}`, string | number | undefined>
   noteProps?: Record<`data-${string}`, string | number | undefined>
+  /** For the study buddy, when it is on: how it went. */
+  buddy?: Omit<Extract<Moment, { at: 'result' }>, 'at'>
 }) {
   return (
     <section>
-      <h2 className="text-title font-bold">{title}</h2>
-      <p className="mt-3 text-6xl font-bold leading-tight tabular-nums" {...valueProps}>
-        {value}
-        {of !== undefined && <span className="text-2xl font-normal text-soft"> / {of}</span>}
-      </p>
+      <WithBuddy moment={buddy && { at: 'result', ...buddy }} line="under">
+        <h2 className="text-title font-bold">{title}</h2>
+        <p className="mt-3 text-6xl font-bold leading-tight tabular-nums" {...valueProps}>
+          {value}
+          {of !== undefined && <span className="text-2xl font-normal text-soft"> / {of}</span>}
+        </p>
+      </WithBuddy>
       {note && (
         <p className="mt-1 text-lg text-soft" {...noteProps}>
           {note}
@@ -336,11 +342,13 @@ export function Result({
   )
 }
 
-/** Nothing to show here: why, and what to do instead. */
-export function EmptyState({ children, action, ...rest }: { children: ReactNode; action?: ReactNode; 'data-testid'?: string }) {
+/** Nothing to show here: why, and what to do instead. `asleep`: everything is done, and the study buddy, when it is on, sleeps there. */
+export function EmptyState({ children, action, asleep = false, ...rest }: { children: ReactNode; action?: ReactNode; asleep?: boolean; 'data-testid'?: string }) {
   return (
     <div className="grid justify-items-start gap-4 border-y border-line py-10" {...rest}>
-      <div className="measure text-soft">{children}</div>
+      <WithBuddy moment={asleep ? { at: 'empty' } : undefined}>
+        <div className="measure text-soft">{children}</div>
+      </WithBuddy>
       {action}
     </div>
   )

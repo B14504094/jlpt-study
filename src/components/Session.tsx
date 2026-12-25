@@ -265,6 +265,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
         <Result
           title={t('practice.summary.title')}
           value={`${Math.round((correct / results.length) * 100)}%`}
+          buddy={{ score: Math.round((correct / results.length) * 100), practice: true, praised: correct === results.length }}
           note={
             <>
               {t(correct === results.length ? 'practice.summary.perfect' : 'practice.summary.score', { correct, total: results.length })}

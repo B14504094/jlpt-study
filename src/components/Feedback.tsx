@@ -11,6 +11,7 @@ import { meaningText } from '../lib/questions.ts'
 import { taiwanForm } from '../lib/taiwanForms.ts'
 import type { Question, Txt } from '../lib/types.ts'
 import { useSettings } from '../store/settings.ts'
+import { Reaction } from './Buddy.tsx'
 import { CheckIcon, CrossIcon, SkipIcon } from './icons.tsx'
 import { GrammarBrief, VocabCard } from './items.tsx'
 import { Ja } from './Ja.tsx'
@@ -162,7 +163,9 @@ export function Feedback({
   return (
     <div ref={panel} className="panel" data-testid="panel">
       <div className="feedback" data-testid="feedback" data-correct={outcome}>
-        <Verdict ref={verdict} id={verdictId} outcome={outcome} />
+        <Reaction outcome={outcome}>
+          <Verdict ref={verdict} id={verdictId} outcome={outcome} />
+        </Reaction>
 
         {differs.length > 0 && (
           <Versus

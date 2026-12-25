@@ -5,6 +5,8 @@ import { LEVELS } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { PageHeader, Part } from '../components/ui.tsx'
 import { BuildInfo } from '../components/BuildInfo.tsx'
+import { BUILT_IN } from '../data/buddyPictures.ts'
+import { BuddyCredits } from './BuddyCredits.tsx'
 
 const LINKS = [
   ['Open Anki JLPT Decks', 'https://github.com/jamsinclair/open-anki-jlpt-decks'],
@@ -70,6 +72,8 @@ export function AboutPage() {
           ))}
         </ul>
       </Part>
+
+      <BuddyCredits pictures={BUILT_IN} />
 
       <Part title={t('about.licence.title')}>
         <Para>{t('about.licence.body')}</Para>

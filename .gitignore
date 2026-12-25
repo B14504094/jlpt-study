@@ -20,3 +20,6 @@ dist-head/
 
 # judges' notes for the one-right-answer audit: kept on the branch no-debatable (content/judged.json is what main needs)
 /.judge/
+
+# originals of the pictures of the study buddy, with credits.csv (scripts/buddy-pictures.ts)
+buddy-source/

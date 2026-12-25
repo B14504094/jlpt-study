@@ -232,6 +232,7 @@ function MockResult({
       <Result
         title={t(score.passed ? 'mock.pass' : 'mock.fail')}
         value={score.total.score}
+        buddy={{ score: Math.round((100 * score.total.score) / score.total.max), passed: score.passed ? 'test' : undefined }}
         of={score.total.max}
         valueProps={{ 'data-testid': 'mock-total' }}
         note={t('mock.passMark', { n: score.total.pass })}

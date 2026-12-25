@@ -3,6 +3,7 @@
 @import './styles/squares.css';
 @import './styles/practice.css';
 @import './styles/pages.css';
+@import './styles/buddy.css';
 
 @custom-variant dark (&:where(.dark, .dark *));
 

@@ -101,6 +101,7 @@ function MistakesList({ all }: { all: ItemData }) {
   if (ids.length === 0) {
     return (
       <EmptyState
+        asleep
         action={
           <Link to="/" className={btn('primary')}>
             {t('common.goHome')}

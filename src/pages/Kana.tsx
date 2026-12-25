@@ -345,6 +345,7 @@ export function KanaTestPage() {
         <Result
           title={t(passed ? 'kana.test.pass' : 'kana.test.fail')}
           value={`${result.pct}%`}
+          buddy={{ score: result.pct, passed: passed ? 'test' : undefined }}
           note={t('practice.summary.score', { correct: result.correct, total: result.total })}
           actions={
             <>

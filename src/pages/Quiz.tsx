@@ -514,6 +514,7 @@ function QuizResults({
       <Result
         title={t(run.only ? 'quiz.result.retryTitle' : 'quiz.result.title')}
         value={`${percent(score.overall)}%`}
+        buddy={{ score: percent(score.overall), practice: true, praised: wrong.length === 0 }}
         valueProps={{ 'data-testid': 'quiz-percent' }}
         note={
           <>

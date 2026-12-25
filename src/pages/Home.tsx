@@ -13,6 +13,7 @@ import { useSettings } from '../store/settings.ts'
 import { useQuizRuns } from '../store/quizRuns.ts'
 import { CheckIcon, ChevronRight, LockIcon } from '../components/icons.tsx'
 import { Name } from '../components/Loc.tsx'
+import { StickersLink, WithBuddy } from '../components/Buddy.tsx'
 import { PersistTip } from '../components/PersistTip.tsx'
 import { ResumeQuizCard } from '../components/ResumeQuiz.tsx'
 import { Sheet } from '../components/Sheet.tsx'
@@ -119,7 +120,9 @@ function OnPathBody({ data, path: written, side }: { data: LevelOutline; path: P
     return (
       <>
         <section className="home-next">
-          <h2 className="home-step">{t('path.complete', { level: data.level })}</h2>
+          <WithBuddy moment={{ at: 'home', level: data.level, complete: true }} line="above">
+            <h2 className="home-step">{t('path.complete', { level: data.level })}</h2>
+          </WithBuddy>
           {passed ? (
             <Link to={`/path/${data.level}`} className={btn('primary', 'home-go')} data-testid="path-link">
               {t('home.readSheet')}
@@ -129,6 +132,7 @@ function OnPathBody({ data, path: written, side }: { data: LevelOutline; path: P
               {t('home.go.test')}
             </Link>
           )}
+          <StickersLink />
         </section>
         {side}
       </>
@@ -153,9 +157,11 @@ function OnPathBody({ data, path: written, side }: { data: LevelOutline; path: P
         <Sheet lines={[{ text: stage.sheet, inks }]} cols={desktop ? 16 : tablet ? 14 : 10} label={t('sheet.progress', { n: done, m: stage.steps.length })} />
         {/* The first visit: what the squares are. */}
         {now === 0 && <p className="home-hint">{t('sheet.hint', { level: data.level })}</p>}
-        <h2 className="home-step">
-          <StepTitle step={step} data={data} />
-        </h2>
+        <WithBuddy moment={{ at: 'home', level: data.level, complete: false }} line="above">
+          <h2 className="home-step">
+            <StepTitle step={step} data={data} />
+          </h2>
+        </WithBuddy>
         <Link to={stepLink(step, data.level)} className={btn('primary', 'home-go')} data-testid="next-step">
           {t(stepAction(step, stepState(step, input).done > 0))}
         </Link>
@@ -171,6 +177,7 @@ function OnPathBody({ data, path: written, side }: { data: LevelOutline; path: P
           {t('path.open', { level: data.level })}
           <ChevronRight />
         </Link>
+        <StickersLink />
       </section>
     </>
   )

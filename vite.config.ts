@@ -4,7 +4,7 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { VitePWA } from 'vite-plugin-pwa'
 import { dataChunkName, lessonData } from './scripts/vite-lesson-data.ts'
-import { offlineList, PRECACHE } from './scripts/vite-offline.ts'
+import { BUDDY_CACHE, buddyChunkName, buddyOffline, offlineList, PRECACHE } from './scripts/vite-offline.ts'
 
 // GitHub Pages serves the site from https://<user>.github.io/jlpt-study/
 export const BASE = '/jlpt-study/'
@@ -70,19 +70,26 @@ export default defineConfig({
             handler: 'CacheFirst',
             options: { cacheName: LEVEL_CACHE, cacheableResponse: { statuses: [200] }, matchOptions: { ignoreVary: true } },
           },
+          {
+            // The study buddy, asked for only while it is on.
+            urlPattern: /\/(?:assets\/)?buddy\/[^/]+\.(?:js|webp)$/,
+            handler: 'CacheFirst',
+            options: { cacheName: BUDDY_CACHE, cacheableResponse: { statuses: [200] }, matchOptions: { ignoreVary: true } },
+          },
         ],
         maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,
       },
     }),
+    buddyOffline(),
   ],
   build: {
     target: 'es2022',
     chunkSizeWarningLimit: 1500,
     rolldownOptions: {
       // A level's data goes in its own folder (assets/n4/reading-….js): the offline copy is made level by level.
-      output: { chunkFileNames: (c) => `assets/${dataChunkName(c.facadeModuleId) ?? '[name]'}-[hash].js` },
+      output: { chunkFileNames: (c) => `assets/${dataChunkName(c.facadeModuleId) ?? buddyChunkName(c.facadeModuleId) ?? '[name]'}-[hash].js` },
     },
   },
 })

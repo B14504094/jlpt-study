@@ -2,18 +2,28 @@
 
 Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with every module** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study): foundations (kana, pronunciation, sentence basics), kanji, vocabulary, grammar, conjugation, the core and expression topics, reading, listening, the JLPT guide, a timed mock exam (N4 adds 用法 usage items, N2 adds 語形成 word formation) and the study path. All five levels are done; what is left is native review (see "For native review" under each phase).
 
-## STUDY BUDDY 「讀書小夥伴」 (received 2026-12-25 12:47; starts when the kanji round below is live)
+## STUDY BUDDY 「讀書小夥伴」 (received 2026-12-25 12:47)
 
 ### Where it stands
 
-- [ ] 0. The kanji round (next section) finished and live
-- [ ] 1. 「我的圖片」: add (PNG, JPG, WebP), crop, shrink to 512 px, 「去除白色背景」 with a preview, moods, delete, delete all, export/import as a separate file
-- [ ] 2. The switch 「讀書小夥伴」 (off by default), 「安靜」/「熱鬧」, 「先收起來」
-- [ ] 3. Home, result pages, stage / checkpoint / level finished, empty pages; 熱鬧: feedback area, a break after three rounds
-- [ ] 4. Sticker book 「貼紙簿」
-- [ ] 5. Script and credits for built-in pictures (none yet: invisible)
-- [ ] 6. Tests, three screen sizes, light and dark; full check, tag, live, live smoke suite once
+- [x] 0. The kanji round (next section) finished and live
+- [x] 1. 「我的圖片」: add (PNG, JPG, WebP), crop, shrink to 512 px, 「去除白色背景」 with a preview, moods, delete, delete all, export/import as a separate file
+- [x] 2. The switch 「讀書小夥伴」 (off by default), 「安靜」/「熱鬧」, 「先收起來」
+- [x] 3. Home, result pages, stage / checkpoint / level finished, empty pages; 熱鬧: feedback area, a break after three rounds
+- [x] 4. Sticker book 「貼紙簿」
+- [x] 5. Script and credits for built-in pictures (none yet: invisible); tried once with grey placeholders, which were removed again
+- [ ] 6. Tests, three screen sizes, light and dark; full check, tag `before-buddy`, live, live smoke suite once
 - [ ] 7. Short report with screenshots (grey placeholders)
+
+### How it is built
+
+- `src/store/buddy.ts` (`jlpt.buddy.v1`: on, lively, number of pictures, stages seen, rounds) and `src/components/Buddy.tsx` (the places: `WithBuddy`, `Reaction`, `StickersLink`) are the only parts in the app's main code. Everything else is one file, `assets/buddy/buddy-*.js` (from `src/buddy/`), loaded only while the buddy is on, after the page.
+- Pictures: IndexedDB `jlpt-buddy`, never in the export of the progress. `src/buddy/picture.ts` crops, shrinks and offers the picture without its white; `src/buddy/pixels.ts` has the pixel work (flood fill from the edge, so white inside the drawing stays).
+- What it shows and says: `src/buddy/scene.ts`; which mood stands in for another: `src/buddy/moods.ts`. A round under 60% is always comforted, also when it finished a stage; Home celebrates that stage at the next visit.
+- Offline: the file is in the cache `jlpt-buddy`, which exists only while the buddy is on; `buddyOffline()` in `scripts/vite-offline.ts` lets a new service worker fetch the new file there, and only there.
+- Built-in pictures: put originals named after their moods (`happy+cheer-2.png`) and `credits.csv` in `buddy-source/`, then `npx tsx scripts/buddy-pictures.ts --write`. Without complete credits a picture is left out; `tests/buddy-pictures.test.ts` checks what is in the repository.
+- Off is off: 56 pages (14 routes, phone and desktop, light and dark, both languages) were compared with the version before as pictures, byte for byte: no difference. Settings has the new part.
+- Tests: `tests/buddy-*.test.ts`, `e2e/buddy.spec.ts` (grey figures from `e2e/greyPicture.ts`, never part of the site).
 
 ### The request, word for word
 
@@ -74,7 +84,7 @@ Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with ever
 - [x] 2. All 203 dialogue questions gone through for Chinese that nobody would say. 67 of them (40 N5, 27 N4) were changed, or had a line of their dialogue changed, and were judged again; two readers from a Taiwanese point of view then read all 203 with 13 planted wordings (both found all 13) and four more were repaired. The judges doubted eight of the changed ones (four could be answered by matching characters): repaired as well, and passed by both judges
 - [x] 3. N4 grammar lessons 16, 13, 11 and 6 topped up: 54 new sentences, none dropped by the judges; every N4 grammar lesson now has at least 6.1 rounds of different questions, for both kinds of reader
 - [x] Judged twice, with planted faults. One judge missed 1 of 4 and 1 of 3 planted readings in two batches: those two verdict files were not counted and a fresh judge read the batches again
-- [ ] Checked (1,160 unit tests, 401 browser tests), pushed to main for deploying; the version before is tagged `before-kanji-rounds`; live smoke suite once, short report
+- [x] Checked (1,160 unit tests, 401 browser tests), LIVE since 2026-12-25 13:22 (commit ef5eeed, live smoke suite passed once, 56 of 56); the version before is tagged `before-kanji-rounds`; reported
 
 Kanji repeats in rounds 2 to 6 (everything answered right; every lesson; `npx tsx scripts/repeat-rate.ts --only kanji`):
 

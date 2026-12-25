@@ -70,6 +70,12 @@ export interface PathInput {
   skipped?: Readonly<Record<string, unknown>>
 }
 
+/** The same from a level's outline and the saved progress. */
+export const pathInput = (
+  { level, vocab, grammar, kanji, reading, listening }: Omit<PathInput, 'cards' | 'done' | 'checkpointPassed' | 'skipped'>,
+  { cards, done, passed, skipped }: Pick<PathInput, 'cards' | 'done' | 'skipped'> & { passed: boolean },
+): PathInput => ({ level, vocab, grammar, kanji, reading, listening, cards, done, checkpointPassed: passed, skipped })
+
 /** Key of a skipped step in the progress store: `N5:vocab:3`. */
 export function skipKey(level: Level, step: PathStep): string {
   return `${level}:${pathStepKey(step)}`

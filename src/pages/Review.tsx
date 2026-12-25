@@ -83,6 +83,7 @@ function ReviewBody({ all }: { all: ItemData }) {
   if (due.length === 0) {
     return (
       <EmptyState
+        asleep
         action={
           <Link to="/" className={btn('primary')}>
             {t('common.goHome')}

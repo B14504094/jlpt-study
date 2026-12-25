@@ -309,6 +309,7 @@ function ResultView({
       <Result
         title={t(result.passed ? 'checkpoint.result.pass' : 'checkpoint.result.fail')}
         value={`${result.percent}%`}
+        buddy={{ score: result.percent, passed: result.passed ? 'checkpoint' : undefined }}
         valueProps={{ 'data-testid': 'checkpoint-percent' }}
         note={
           <>

@@ -261,6 +261,7 @@ function SpeedRun({ data, kind, lesson }: { data: LevelData; kind: Kind; lesson:
           <Result
             title={t('speed.over')}
             value={t('speed.points', { n: right })}
+            buddy={{ score: Math.round((100 * right) / Math.max(1, right + wrong)), practice: true }}
             valueProps={{ 'data-testid': 'speed-score', 'data-right': right, 'data-wrong': wrong }}
             note={t('speed.score', { correct: right, wrong })}
             actions={

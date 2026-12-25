@@ -9,6 +9,7 @@ import {
   doneKey,
   finishedSkips,
   nextStep,
+  pathInput,
   pathStepKey,
   pathTotals,
   reviewCovers,
@@ -46,21 +47,7 @@ export function usePathInput(data: LevelOutline): PathInput {
   const done = useProgress((s) => s.done)
   const passed = useProgress((s) => s.checkpoints[data.level]?.passed ?? false)
   const skipped = useProgress((s) => s.skipped)
-  const input = useMemo(
-    () => ({
-      level: data.level,
-      vocab: data.vocab,
-      grammar: data.grammar,
-      kanji: data.kanji,
-      reading: data.reading,
-      listening: data.listening,
-      cards,
-      done,
-      checkpointPassed: passed,
-      skipped,
-    }),
-    [data, cards, done, passed, skipped],
-  )
+  const input = useMemo(() => pathInput(data, { cards, done, passed, skipped }), [data, cards, done, passed, skipped])
   useCarryReviews(data, input)
   return input
 }

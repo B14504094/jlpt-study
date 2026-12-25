@@ -15,8 +15,10 @@ import { pickSettings, useSettings, type FuriganaMode, type LangCode, type Theme
 import { Button, Fold, PageHeader, Part, Segmented, Toggle } from '../components/ui.tsx'
 import { BuildInfo } from '../components/BuildInfo.tsx'
 import { OfflineCard } from '../components/OfflineCard.tsx'
+import { useBuddy } from '../store/buddy.ts'
+import { BuddySettings } from './BuddySettings.tsx'
 
-function Row({ title, desc, children }: { title: string; desc?: string; children: ReactNode }) {
+export function Row({ title, desc, children }: { title: string; desc?: string; children: ReactNode }) {
   return (
     <div className="set-row">
       <div className="min-w-0 flex-1 basis-48">
@@ -27,6 +29,9 @@ function Row({ title, desc, children }: { title: string; desc?: string; children
     </div>
   )
 }
+
+/** Another progress: the stages finished in it are not news for the study buddy. */
+const forgetSeen = () => useBuddy.getState().on && useBuddy.setState({ seen: {} })
 
 export function SettingsPage() {
   const t = useT()
@@ -55,6 +60,7 @@ export function SettingsPage() {
       // Display preferences travel with the file; the language in use on this device stays.
       if (parsed.settings) s.set({ ...parsed.settings, lang: s.lang })
       useAsked.getState().replace(parsed.asked)
+      forgetSeen()
       if (parsed.drill) useDrill.getState().set(cleanDrill(parsed.drill as Partial<DrillSettings>))
       // The store saves synchronously; a refused write (storage full) leaves the import in memory only.
       if (useStorageStatus.getState().failing) setMessage({ ok: false, text: t('settings.import.unsaved') })
@@ -130,6 +136,8 @@ export function SettingsPage() {
         </Row>
       </Part>
 
+      <BuddySettings />
+
       <Part title={t('settings.types')}>
         <Row title={t('quiz.scope')} desc={t('settings.scope.desc')}>
           <Segmented<TypeScope>
@@ -189,6 +197,7 @@ export function SettingsPage() {
               if (!window.confirm(t('settings.reset.confirm'))) return
               useProgress.getState().reset()
               useAsked.getState().replace({})
+              forgetSeen()
               setMessage({ ok: true, text: t('settings.reset.done') })
             }}
           >
