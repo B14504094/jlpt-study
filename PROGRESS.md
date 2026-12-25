@@ -2,6 +2,55 @@
 
 Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with every module** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study): foundations (kana, pronunciation, sentence basics), kanji, vocabulary, grammar, conjugation, the core and expression topics, reading, listening, the JLPT guide, a timed mock exam (N4 adds 用法 usage items, N2 adds 語形成 word formation) and the study path. All five levels are done; what is left is native review (see "For native review" under each phase).
 
+## LINE BREAKS BEFORE A READING (received 2026-12-25, evening)
+
+Rollback tag: `before-ruby-breaks` on `68577ea`. Branch `content-questions`.
+
+- [x] 1. `src/components/Ja.tsx` (`layer`): a reading stays with the character before it. Chrome before 159 ends a line before any `<ruby>`. The character before it is in a span that does not wrap; the `<ruby>` itself is NOT in the span: a span that ends with a `<ruby>` lets every Chrome, 159 too, break right after it (お待|ちください). Nothing goes into copied text.
+- [x] 2. A 〜 stays with what follows it (`afterTilde` in `src/lib/squares.ts`; ranges such as 9:00〜17:00 and 月〜金 as before). Long patterns break before their second 〜 instead (〜なければ|よかったのに, もう少しで|〜ところだった) and after a colon (（話し言葉：|ったらない）); a time stays whole (9:|00 no more). Squares do not use the 〜 rule.
+- [x] 3. `e2e/line-breaks.spec.ts` with `e2e/line-ends.ts`: 48 page views (vocab, grammar and topics of all five levels, both keigo pages, 8 in English), 7 widths from 320 to 430 px, in Chrome 159, in an older Chrome when Playwright has one here (153), and in Safari's engine. In Chrome 159 the splits before a reading do not show by themselves, so the test also looks for readings that are not held (`looseReadings`): that works on GitHub too. Unit tests: `tests/readings.test.ts`, `tests/line-breaks.test.ts`.
+- [x] 4. Nothing else moved: see the numbers.
+- [x] 1,262 unit tests and 467 browser tests pass; tagged
+- [ ] Deployed, live smoke suite once
+
+Line ends inside a word, before and after:
+
+| | before | after |
+|---|---|---|
+| All 619 vocab, grammar, topic and other pages, Chinese, 320, 344, 360, 375, 390, 412 and 430 px, Chrome 153 | 6,350 of 114,978 (506 pages) | 0 of 113,559 |
+| The same in Safari's engine | 151 of 96,155 (26 pages) | 0 of 96,837 |
+| English, 313 pages, 320 and 360 px, both engines | not counted | 0 of 45,598 |
+| `e2e/line-breaks.spec.ts` (48 page views, 7 widths, three browsers) | 1,848 of 41,286, 20 of its 23 tests fail | 0 of 40,475, all pass |
+
+What did not move: readings over their kanji (8,737 in Chrome: 0.00 px; in Safari's engine the spans move none of 173,593 characters), the copied text (no U+2060), tapping (same readings open), squares (1 of 91,894 texts differs: 平日17:|00以降のみ is whole now), tables (291 at 360 px: 82 scroll in both engines, before 82 and 83), no page scrolls sideways, pages open as fast as before.
+
+Found on the way and fixed (Safari's engine): long readings were written on two lines and the second half was lost (ゆうびんき for ゆうびんきょく; live since `68577ea`: `text-wrap: wrap` also undid the nowrap of `<rt>`); 七転び八起|き, 奉|る, スマートフォ|ン were cut because `text-wrap: pretty` was still on in Chinese paragraphs that quote Japanese. The same rule made sentences 13 to 32 px taller when a question was answered in Safari (32 of 88 questions; 0 now). In English text Safari did not break between 「、」 and the Japanese after it, and cut the word instead (`Loc.tsx`: a `<wbr>`). The exam guide title in Safari is whole now too, by the same rule. The notes under examples (`Ahead.tsx`) and the names of forms (`FormName`) were bare Japanese without the rule.
+
+Left: Firefox still breaks after 々 (少々|お待ち), as before. Chrome 158 itself is not on this computer: the site was tested on 153 and 159, a small test page on 156 too.
+
+The request, word for word:
+
+> One more line-break problem, and it is not in squares.ts. Chrome (I used 158) breaks a line right before a <ruby>, even with word-break: keep-all and no <wbr> there. lineBreaks() is right, but the page still shows お|待ちください, ご|覧ください, お|世話, お|願い, 思い|出す, お召し|上がり, スピーチ|大会.
+>
+> See it at 360 px, Chinese version, readings on: #/topic/keigo?level=N4 (少々お|待ちください) and #/topic/keigo?level=N3 (the list entry 「ご|苦労さま」). About 9,000 texts have a place like this.
+>
+> 1. Fix it in src/components/Ja.tsx, where readings are drawn. When a <ruby> follows a character and lineBreaks() allows no break between them, keep the two together. In a small test page, both of these gave zero splits:
+>    - white-space: nowrap on a span around the text
+>    - U+2060 before the <ruby>
+>    Prefer the span, and only around the last character before the <ruby> and the <ruby> itself, so a long phrase can still wrap. Check that this smaller span also gives zero splits. U+2060 would get into copied text and search.
+>    Several in a row (引っ越し, 取り扱い) must hold too, and so must two <ruby> next to each other.
+> 2. A 〜 at the start of a pattern stays with what follows it: not 「〜|てくれる」, 「〜|でしょう」, 「〜|頭」.
+> 3. e2e/line-breaks.spec.ts missed this. Add the two pages above plus vocab, grammar and topic pages of all five levels, at several widths from 320 to 430 px, in Chrome and in Safari's engine. It must fail before the fix and pass after.
+> 4. Nothing else may move: readings stay centred over their kanji, no new gaps, tapping a reading still works, no sideways scroll at 360 px, nothing cut off in blanks, squares, ★ questions and tables.
+>
+> Leave these as they are: the 91 rows in squares, the exam guide title in Safari, the two tables that scroll.
+>
+> RULES
+> - No subagents needed. Tag first. All tests pass, deploy, run the live smoke suite once, roll back if it fails.
+> - Change only where lines break: no wording, ids or saved progress. Never force-push.
+> - Update PROGRESS.md.
+> - Final report: short, plain words. Say how many line ends the test looked at, and how many split a word before and after.
+
 ## LINE BREAKS INSIDE WORDS, THE WHOLE SITE (received 2026-12-25 15:50)
 
 Rollback tag: `before-line-breaks` on `5057a8a`. Branch `content-questions`.

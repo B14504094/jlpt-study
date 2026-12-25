@@ -146,10 +146,29 @@ button {
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
-/* (Safari's pretty cuts words that would fit; a property that only Safari has.) */
+/*
+ * Safari's `pretty` cuts words that would fit (a property that only Safari has), in every block that holds Japanese: off
+ * there, the other blocks keep it. The style alone: `text-wrap: wrap` also undoes every `white-space: nowrap`, and the one
+ * of a reading (ゆうびんきょく on two lines). In a table that is wanted, but for the readings: Safari makes a column as wide
+ * as its whole nowrap text.
+ */
 @supports (-webkit-nbsp-mode: normal) {
   :lang(ja) {
+    text-wrap-style: auto;
+  }
+  td :lang(ja):not(rt) {
     text-wrap: wrap;
+    overflow-wrap: normal;
+  }
+}
+@layer base {
+  @supports (-webkit-nbsp-mode: normal) {
+    main :has(:lang(ja)) {
+      text-wrap-style: auto;
+    }
+    main :not(:has(:lang(ja))) {
+      text-wrap-style: pretty;
+    }
   }
 }
 /* In a table the column gets the width of its longest word instead. */

@@ -1,7 +1,7 @@
 import { Fragment, useLayoutEffect, useRef, useState, type KeyboardEvent, type ReactNode } from 'react'
 import { BLANK } from '../data/schema.ts'
 import { KANJI_RE, parseFurigana, segsReading, splitAt, stripFurigana, type Seg } from '../lib/furigana.ts'
-import { lineBreaks } from '../lib/squares.ts'
+import { afterTilde, lineBreaks, type Narrow } from '../lib/squares.ts'
 import type { Mark } from '../lib/types.ts'
 import { useSettings, type FuriganaMode } from '../store/settings.ts'
 import { needsReading, useKnownKanji } from './knownKanji.ts'
@@ -38,36 +38,98 @@ export type Blanks = Readonly<Record<string, Blank | undefined>>
 /** The key of the one blank of a sentence. */
 export const THE_BLANK = '　'
 
-/** Writes a run of the text with the places where a line may break; `skip` characters are passed over (the blank). */
-type Wrap = (run: string, skip?: number) => ReactNode
+/** What is drawn in a line: characters, or an element that stands for `length` of them (a group with its reading, a blank). */
+type Bit = string | { length: number; node: ReactNode }
+
+/** Draws the next bits of the text, with the places where a line may break. */
+type Lay = (bits: readonly Bit[]) => ReactNode[]
+
+/** Between one of these and a reading, or a reading and one of these, a line ends only where lib/squares.ts allows it. */
+const LETTER = /^[\p{L}\p{N}]/u
 
 /**
  * Lines break between phrases, never inside a word. Browsers differ (Chrome has `auto-phrase`, Safari breaks anywhere), so
  * the places are worked out here (lib/squares.ts) and marked with <wbr>; the text in between is kept together (index.css).
+ *
+ * Two places need a span that does not wrap as well:
+ * - Before a reading (お|待ちください): Chrome before 159 breaks before any <ruby>. The span holds the one character before
+ *   it. The <ruby> stays outside: a span that ends with one lets every Chrome break after it (お待|ちください).
+ * - After 〜 (〜|てくれる), where every browser breaks: the span holds it and the next character (after a reading, one more).
+ *
+ * `rubies`: where the groups with a reading start.
  */
-function wrapper(text: string, narrow = false): Wrap {
+function layer(text: string, rubies: ReadonlySet<number>, narrow?: Narrow): Lay {
   const places = lineBreaks(text, narrow)
+  const tildes = new Set(afterTilde(text).filter((i) => !places.has(i)))
   let at = 0
-  return (run, skip = 0) => {
+  return (bits) => {
     const out: ReactNode[] = []
-    let from = 0
-    for (let i = 0; i < Math.max(run.length, skip ? 1 : 0); i++) {
-      if (!places.has(at + i)) continue
-      out.push(run.slice(from, i), <wbr key={at + i} />)
-      from = i
+    let span: ReactNode[] | undefined
+    let run = ''
+    /** The next character belongs to the span. */
+    let held = false
+    const write = () => {
+      if (run) (span ?? out).push(run)
+      run = ''
     }
-    out.push(run.slice(from))
-    at += run.length + skip
-    return out.length === 1 ? run : out
+    const close = () => {
+      write()
+      if (span) out.push(<span key={`s${at}`} className="whitespace-nowrap">{span}</span>)
+      span = undefined
+    }
+    /** One character or element, `end` is the place after it. */
+    const step = (end: number, ch: string, node?: ReactNode) => {
+      if (!held) {
+        if (span) close()
+        if (places.has(at)) {
+          write()
+          out.push(<wbr key={`w${at}`} />)
+        }
+      }
+      const joined = !places.has(end) && LETTER.test(text.slice(end, end + 2))
+      held = tildes.has(end) || (held && rubies.has(at) && joined)
+      if (!span && (held || (joined && rubies.has(end) && LETTER.test(ch)))) {
+        write()
+        span = []
+      }
+      if (node) {
+        write()
+        ;(span ?? out).push(<Fragment key={at}>{node}</Fragment>)
+      } else run += ch
+      at = end
+    }
+    for (const bit of bits) {
+      if (typeof bit !== 'string') step(at + bit.length, '', bit.node)
+      else for (const ch of bit) step(at + ch.length, ch)
+    }
+    close()
+    return out
   }
+}
+
+/** Where the groups with a reading start. */
+function rubyStarts(segs: readonly Seg[]): Set<number> {
+  const out = new Set<number>()
+  let at = 0
+  for (const s of segs) {
+    if (s.rt !== undefined) out.add(at)
+    at += s.base.length
+  }
+  return out
 }
 
 type WithRt = boolean | ((s: Seg) => boolean)
 
+/** The text as it is drawn: a reading that the learner does not need is left out. */
+const shown = (segs: readonly Seg[], withRt: WithRt): Seg[] =>
+  segs.map((s) => (s.rt === undefined || (typeof withRt === 'function' ? withRt(s) : withRt) ? s : { base: s.base }))
+const baseOf = (segs: readonly Seg[]) => segs.map((s) => s.base).join('')
+
 /** What stands in the blank, with its own readings and places to break. */
 function words(text: string, withRt: WithRt): ReactNode {
-  const segs = parseFurigana(text)
-  return renderSegs(segs, withRt, 'w', overhangs(segs), wrapper(segs.map((s) => s.base).join('')))
+  const all = parseFurigana(text)
+  const segs = shown(all, withRt)
+  return layer(baseOf(segs), rubyStarts(segs))(bitsOf(segs, withRt, overhangs(all)))
 }
 
 function BlankBox({ blank: { options = [], ems, fill }, label, withRt, closed }: { blank: Blank; label: string; withRt: WithRt; closed: boolean }) {
@@ -92,36 +154,25 @@ function BlankBox({ blank: { options = [], ems, fill }, label, withRt, closed }:
 }
 
 /** Plain text, which may hold blanks. */
-function plain(textIn: string, key: string, wrap: Wrap, withRt: WithRt, blanks: Blanks = {}): ReactNode {
+function plain(textIn: string, withRt: WithRt, blanks: Blanks): Bit[] {
   // Every second piece is what stands between the brackets of a blank.
   const parts = textIn.split(/（(　|[１-９])）/)
-  if (parts.length === 1) return <Fragment key={key}>{wrap(textIn)}</Fragment>
-  return (
-    <Fragment key={key}>
-      {parts.map((p, i) => {
-        if (i % 2) return null
-        const label = i > 0 ? parts[i - 1] : undefined
-        // The number of another question: as it is printed.
-        const other = label !== undefined && label !== THE_BLANK && !blanks[label]
-        // A closing mark right after the blank stays on its line.
-        const mark = label !== undefined && !other ? (/^[。、？！」』）]+/.exec(p)?.[0] ?? '') : ''
-        return (
-          <Fragment key={i}>
-            {other && wrap(`（${label}）`)}
-            {label !== undefined && !other && wrap('', BLANK.length)}
-            {label !== undefined && !other && (
-              <span className="whitespace-nowrap">
-                <BlankBox blank={blanks[label] ?? {}} label={label} withRt={withRt} closed={mark !== ''} />
-                {mark}
-              </span>
-            )}
-            {mark && void wrap(mark)}
-            {wrap(p.slice(mark.length))}
-          </Fragment>
-        )
-      })}
-    </Fragment>
-  )
+  return parts.flatMap((p, i): Bit[] => {
+    if (i % 2) return []
+    if (i === 0) return [p]
+    const label = parts[i - 1]
+    // The number of another question: as it is printed.
+    if (label !== THE_BLANK && !blanks[label]) return [`（${label}）`, p]
+    // A closing mark right after the blank stays on its line.
+    const mark = /^[。、？！」』）]+/.exec(p)?.[0] ?? ''
+    const node = (
+      <span className="whitespace-nowrap">
+        <BlankBox blank={blanks[label] ?? {}} label={label} withRt={withRt} closed={mark !== ''} />
+        {mark}
+      </span>
+    )
+    return [{ length: BLANK.length + mark.length, node }, p.slice(mark.length)]
+  })
 }
 
 /**
@@ -147,20 +198,17 @@ function overhangs(segs: Seg[]): Map<Seg, string> {
   return out
 }
 
-function renderSegs(segs: Seg[], withRt: WithRt, prefix: string, hang: Map<Seg, string>, wrap: Wrap, blanks?: Blanks): ReactNode[] {
-  return segs.map((s, i) =>
-    s.rt !== undefined && (typeof withRt === 'function' ? withRt(s) : withRt) ? (
-      <Fragment key={prefix + i}>
-        {wrap('', s.base.length)}
-        <ruby>
-          {s.base}
-          <rt style={hang.has(s) ? { marginInline: hang.get(s) } : undefined}>{s.rt}</rt>
-        </ruby>
-      </Fragment>
-    ) : (
-      plain(s.base, prefix + i, wrap, withRt, blanks)
-    ),
-  )
+function bitsOf(segs: readonly Seg[], withRt: WithRt, hang: Map<Seg, string>, blanks: Blanks = {}): Bit[] {
+  return segs.flatMap((s): Bit[] => {
+    if (s.rt === undefined) return plain(s.base, withRt, blanks)
+    const node = (
+      <ruby>
+        {s.base}
+        <rt style={hang.has(s) ? { marginInline: hang.get(s) } : undefined}>{s.rt}</rt>
+      </ruby>
+    )
+    return [{ length: s.base.length, node }]
+  })
 }
 
 /**
@@ -214,23 +262,25 @@ export function Ja({ text, mark, furigana, tappable = true, className = '', bloc
   let body: ReactNode
   if (mark) {
     const { before, mid, after } = splitAt(segs, mark.start, mark.end)
-    const text = (list: Seg[]) => list.map((s) => s.base).join('')
-    const wrap = wrapper(text(before) + (mark.mode === 'kana' ? segsReading(mid) : text(mid)) + text(after))
-    // Written in the order they are read: each run moves the place in the text on.
-    const start = renderSegs(before, withRt, 'b', hang, wrap, blanks)
-    let middle: ReactNode
-    if (mark.mode === 'kana') middle = <span className="ja-underline">{wrap(segsReading(mid))}</span>
-    else if (mark.mode === 'nofuri') middle = <span className="ja-underline">{renderSegs(mid, false, 'm', hang, wrap, blanks)}</span>
-    else if (mark.mode === 'highlight') middle = <mark className="ja-highlight">{renderSegs(mid, withRt, 'm', hang, wrap, blanks)}</mark>
-    else middle = <span className="ja-underline">{renderSegs(mid, withRt, 'm', hang, wrap, blanks)}</span>
+    const parts = [
+      shown(before, withRt),
+      mark.mode === 'kana' ? [{ base: segsReading(mid) }] : shown(mid, mark.mode === 'nofuri' ? false : withRt),
+      shown(after, withRt),
+    ]
+    const lay = layer(parts.map(baseOf).join(''), rubyStarts(parts.flat()))
+    // Drawn in the order they are read: each part moves the place in the text on.
+    const [start, middle, end] = parts.map((p) => lay(bitsOf(p, withRt, hang, blanks)))
     body = (
       <>
         {start}
-        {middle}
-        {renderSegs(after, withRt, 'a', hang, wrap, blanks)}
+        {mark.mode === 'highlight' ? <mark className="ja-highlight">{middle}</mark> : <span className="ja-underline">{middle}</span>}
+        {end}
       </>
     )
-  } else body = renderSegs(segs, withRt, 's', hang, wrapper(segs.map((s) => s.base).join(''), narrow), blanks)
+  } else {
+    const list = shown(segs, withRt)
+    body = layer(baseOf(list), rubyStarts(list), narrow)(bitsOf(list, withRt, hang, blanks))
+  }
 
   const Tag = block ? 'p' : 'span'
   return (
@@ -240,11 +290,14 @@ export function Ja({ text, mark, furigana, tappable = true, className = '', bloc
   )
 }
 
+const NO_RUBIES: ReadonlySet<number> = new Set()
+const plainWords = (text: string, narrow?: Narrow) => layer(text, NO_RUBIES, narrow)([text])
+
 /** Japanese without readings: a pattern, a rule, a sentence quoted in an explanation. */
-export function JaText({ text, className, narrow }: { text: string; className?: string; narrow?: boolean }) {
+export function JaText({ text, className, narrow }: { text: string; className?: string; narrow?: Narrow }) {
   return (
     <span lang="ja" className={className}>
-      {wrapper(text, narrow)(text)}
+      {plainWords(text, narrow)}
     </span>
   )
 }
@@ -259,7 +312,7 @@ export function JaWords({ words, sep = '、', className = '' }: { words: readonl
       {words.map((w, i) => (
         <Fragment key={i}>
           <span className={w.length <= WHOLE ? 'whitespace-nowrap' : 'phrased'}>
-            {w.length <= WHOLE ? w : wrapper(w)(w)}
+            {w.length <= WHOLE ? w : plainWords(w)}
             {i < words.length - 1 && sep}
           </span>
           {/* (Safari goes on in the same line without it, and off the page.) */}

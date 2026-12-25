@@ -5,7 +5,7 @@ import { beforeAll, describe, expect, it } from 'vitest'
 import { loadTokenizer, type Tokenizer } from '../scripts/lib/particles.ts'
 import { BLANK } from '../src/data/schema.ts'
 import { stripFurigana } from '../src/lib/furigana.ts'
-import { bestCols, isShort, lineBreaks, PHONE_COLS, phrases, rowsOf } from '../src/lib/squares.ts'
+import { afterTilde, bestCols, isShort, lineBreaks, PHONE_COLS, phrases, rowsOf } from '../src/lib/squares.ts'
 
 const KANA = /[ぁ-ゖァ-ヺ]/
 const JA_RUN = /((?:\{[^{}|]+\|[^{}|]+\}|[぀-ヿ㐀-䶿一-鿿々〜ー])(?:\{[^{}|]+\|[^{}|]+\}|[぀-ヿ㐀-䶿一-鿿々〜ー・／＋（）　])*)/
@@ -54,7 +54,7 @@ const GOOD = new Set(
   もあろう|者が もあろう|者が… もあろう|者が、 はやむを|得なか 「だめで|もとも 、だめで|もとも ば（から|したら うまでも|なく うまでも|なく、 んはどの|人です
   もうとは|めがお っしょに|ひるご ょにひる|ごはん 品をいつ|お届け は気味が|悪く見 について|いける 。農家は|種をま みどり|銀行の 、みどり|銀行の
   天ぷらは|さくさ が、味は|さほど 酒を一切|口にし づまりが|ひどい クシャル|ハラス ポレート|ガバナ インフラ|ストラ
-    わずには|いられ ずには|いられ さずには|いられ けずには|いられ せずには|いられ ）ずには|いられ
+    わずには|いられ ずには|いられ さずには|いられ けずには|いられ せずには|いられ ）ずには|いられ ：〜ちゃ|いられ
 `
     .trim()
     .split(/\s+/),
@@ -80,6 +80,7 @@ describe('the examples', () => {
     ['りんごが六つありますね。', 'りんごが|六つありますね。'],
     ['想像にかたくない。', '想像に|かたくない。'],
     ['この本はあまりおもしろくない。', 'この|本は|あまり|おもしろくない。'],
+    ['平日は10:30に開く。', '平日は|10:30に|開く。'],
     ['でんき', 'でんき'],
     ['もらいました', 'もらいました'],
     // The good places stay.
@@ -121,6 +122,29 @@ describe('the examples', () => {
   it('ません|でした only in a table', () => {
     expect(cut('朝はコーヒーしか飲みませんでした。')).toBe('朝は|コーヒーしか|飲みませんでした。')
     expect(cut('朝はコーヒーしか飲みませんでした。', true)).toBe('朝は|コーヒーしか|飲みません|でした。')
+  })
+  it('〜 stays with what follows it, a range does not', () => {
+    for (const text of ['〜てくれる', '〜でしょう', '〜頭', '〜（よ）うとする', 'お〜する', '〜なければなりません', '〜を〜と言う', '第〜条', '〜月〜日']) {
+      expect(cut(text), text).not.toMatch(/〜\|/)
+      expect(afterTilde(text), text).toEqual([...text].flatMap((c, i) => (c === '〜' ? [i + 1] : [])))
+    }
+    for (const text of ['平日9:00〜17:00', '月〜金18:00', '7月下旬〜8月上旬', '〜、', '「〜」', '〜（　）']) expect(afterTilde(text), text).toEqual([])
+    // A long pattern breaks before its second 〜.
+    expect(cut('〜なければよかったのに')).toBe('〜なければ|よかったのに')
+    expect(cut('もう少しで〜ところだった')).toBe('もう少しで|〜ところだった')
+    // Quoted in a narrow column a short one too, and お〜ください as お待ち|ください does.
+    expect(at('せっかく〜のに', lineBreaks('せっかく〜のに', 'quote'))).toBe('せっかく|〜のに')
+    expect(at('お〜ください', lineBreaks('お〜ください', 'quote'))).toBe('お〜|ください')
+    expect(cut('せっかく〜のに', true)).toBe('せっかく〜のに')
+  })
+  it('a phrase that is longer than a narrow column has a place', () => {
+    expect(cut('タクシーで行ったほうがいいですよ。')).toBe('タクシーで|行ったほうが|いいですよ。')
+    expect(cut('先生にも送っとかなきゃだめだよ。')).toBe('先生にも|送っとかなきゃ|だめだよ。')
+    expect(cut('ちょっとよろしいですか。')).toBe('ちょっと|よろしいですか。')
+    expect(cut('（話し言葉：ったらない）')).toBe('（話し言葉：|ったらない）')
+    expect(cut('Vなかった形（書かなかった・食べなかった）')).toMatch(/形\|（書かなかった・\|/)
+    expect(cut('（口語：〜ちゃいられない／〜じゃいられない）')).toMatch(/：\|?〜ちゃ\|いられない／/)
+    expect(cut('アフターサービスが充実している', true)).toBe('アフター|サービス|が|充実している')
   })
   it('squares cut a long verb where its parts meet', () => {
     const rows = (text: string, cols = PHONE_COLS) =>
@@ -177,6 +201,15 @@ describe('every Japanese text in src/data', () => {
     }
     expect(wrong).toEqual([])
   }, 120_000)
+
+  it('never breaks after a 〜 that stands for a word', () => {
+    const wrong = texts.flatMap((text) => {
+      if (!text.includes('〜')) return []
+      const held = afterTilde(text)
+      return [false, true].filter((narrow) => held.some((i) => lineBreaks(text, narrow).has(i))).map((narrow) => cut(text, narrow))
+    })
+    expect(wrong).toEqual([])
+  })
 
   it('has a place before a line of a phone is full', () => {
     const width = (s: string) => [...s].reduce((n, c) => n + (/[ -~]/.test(c) ? 0.55 : 1), 0)

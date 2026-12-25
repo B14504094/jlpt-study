@@ -49,7 +49,7 @@ export function FormName({ form, className = '', gloss = true }: { form: ConjFor
   const lang = useLang()
   return (
     <span className={`inline-flex flex-wrap items-baseline gap-x-1.5 ${className}`}>
-      <span lang="ja" className="font-ja font-semibold">
+      <span lang="ja" className="whitespace-nowrap font-ja font-semibold">
         {FORM_JA[form]}
       </span>
       {gloss && (

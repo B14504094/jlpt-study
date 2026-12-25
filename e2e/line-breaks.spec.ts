@@ -1,54 +1,21 @@
+import { existsSync, readdirSync } from 'node:fs'
+import { chromium, webkit, type Browser } from '@playwright/test'
+import { cutReadings, lineEnds, looseReadings, openFresh } from './line-ends.ts'
 import { expect, test, type Page } from './test.ts'
 
 // A line of Japanese ends only where lib/squares.ts allows it (<wbr>) or after a mark such as 「、」, also inside a
 // highlighted word and in a sentence quoted in an explanation. (tests/line-breaks.test.ts checks the places themselves.)
-// Safari and Firefox break lines in their own way: E2E_BROWSERS=all.
+// Safari and Firefox break lines in their own way: E2E_BROWSERS=all. The pages of the five levels are read in Chrome, in
+// Safari's engine and in an older Chrome here in every run: before version 159 it broke a line before every reading.
 
 test.use({ viewport: { width: 360, height: 740 } })
 
-const start = (page: Page) =>
-  page.addInitScript(() => {
-    if (localStorage.getItem('jlpt.settings.v1')) return
-    localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang: 'zh-Hant', reader: 'chinese', unlockAll: true }, version: 1 }))
-  })
+const start = (page: Page, lang = 'zh-Hant') =>
+  page.addInitScript((lang) => {
+    if (!location.protocol.startsWith('http') || localStorage.getItem('jlpt.settings.v1')) return
+    localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang, reader: lang === 'en' ? 'other' : 'chinese', unlockAll: true }, version: 1 }))
+  }, lang)
 
-/** The line ends at a place that is not allowed (「書いて|もらう」), and how many line ends were looked at. */
-const lineEnds = (page: Page) =>
-  page.evaluate(() => {
-    const wrong: string[] = []
-    let seen = 0
-    const range = document.createRange()
-    for (const el of document.querySelectorAll<HTMLElement>('main [lang="ja"]')) {
-      if (el.parentElement!.closest('[lang="ja"]') || el.closest('.sheet, table, .sr-only') || !el.checkVisibility()) continue
-      let text = ''
-      let bottom = -1
-      let free = false
-      const walk = document.createTreeWalker(el, NodeFilter.SHOW_ALL)
-      for (let n = walk.nextNode(); n; n = walk.nextNode()) {
-        if (n instanceof HTMLElement) {
-          // A box (a blank, a control) and a line of its own are no part of a word.
-          if (n.tagName === 'WBR' || !/^(inline|ruby.*)$/.test(getComputedStyle(n).display)) free = true
-          continue
-        }
-        if (!(n instanceof Text) || n.parentElement!.closest('rt, .sr-only, .blank-box, .slot')) continue
-        for (let i = 0; i < n.data.length; i++) {
-          range.setStart(n, i)
-          range.setEnd(n, i + 1)
-          const r = range.getBoundingClientRect()
-          if (/\s/.test(n.data[i])) free = true
-          if (!r.width || /\s/.test(n.data[i])) continue
-          if (bottom >= 0 && r.bottom - bottom > 20) {
-            seen++
-            if (!free && /[\p{L}ー]$/u.test(text) && /[\p{L}ー]/u.test(n.data[i])) wrong.push(`${text.slice(-6)}|${n.data.slice(i, i + 5)}`)
-          }
-          bottom = r.bottom
-          text += n.data[i]
-          free = false
-        }
-      }
-    }
-    return { wrong, seen }
-  })
 /** What goes past the edge of the phone, apart from what scrolls by itself. */
 const cutOff = (page: Page) =>
   page.evaluate(() => {
@@ -60,19 +27,11 @@ const cutOff = (page: Page) =>
     }
     return out
   })
-const open = async (page: Page, route: string) => {
-  await page.goto(`./#/${route}`)
-  await expect(page.locator('main h1').first()).toBeAttached()
-  await page.waitForLoadState('networkidle')
-  await page.evaluate(() => document.fonts.ready)
-}
-
 test('on a phone no line ends inside a word: examples, explanations, readings, topics, lists', async ({ page }) => {
   await start(page)
   let seen = 0
   for (const route of ['level/N2/grammar/3', 'level/N1/grammar/6', 'level/N4/vocab/3', 'reading/n2-rd-002', 'topic/giving-receiving?level=N4', 'conjugation', 'level/N5?tab=grammar', 'level/N3/vocab/9']) {
-    await open(page, route)
-    await page.evaluate(() => document.querySelectorAll('main details').forEach((d) => d.setAttribute('open', '')))
+    await openFresh(page, `./#/${route}`)
     const found = await lineEnds(page)
     seen += found.seen
     expect.soft(found.wrong, route).toEqual([])
@@ -104,3 +63,64 @@ for (const type of ['grammarFill', 'order', 'typedCloze', 'spot']) {
     }
   })
 }
+
+/** Vocab, grammar and topic pages of every level, and some in the English version, where the labels are longer. */
+const PAGES: Record<string, string[]> = {
+  N5: ['level/N5/vocab/5', 'level/N5/vocab/37', 'level/N5/grammar/3', 'level/N5/grammar/12', 'topic/sentence-basics?level=N5', 'topic/keigo?level=N5', 'topic/question-how?level=N5', 'topic/proverbs?level=N5'],
+  N4: ['level/N4/vocab/5', 'level/N4/vocab/25', 'level/N4/grammar/4', 'level/N4/grammar/14', 'topic/keigo?level=N4', 'topic/kosoado?level=N4', 'topic/giving-receiving?level=N4', 'topic/loanwords?level=N4'],
+  N3: ['level/N3/vocab/25', 'level/N3/vocab/73', 'level/N3/grammar/2', 'level/N3/grammar/11', 'topic/keigo?level=N3', 'topic/numbers?level=N3', 'topic/loanwords?level=N3', 'topic/confusables?level=N3'],
+  N2: ['level/N2/vocab/5', 'level/N2/vocab/69', 'level/N2/grammar/3', 'level/N2/grammar/16', 'topic/keigo?level=N2', 'topic/casual?level=N2', 'topic/proverbs?level=N2', 'topic/loanwords?level=N2'],
+  N1: ['level/N1/vocab/41', 'level/N1/vocab/133', 'level/N1/grammar/6', 'level/N1/grammar/13', 'topic/keigo?level=N1', 'topic/particles?level=N1', 'topic/yojijukugo?level=N1', 'topic/loanwords?level=N1'],
+  English: ['level/N5/grammar/9', 'level/N3/grammar/5', 'level/N2/grammar/4', 'level/N2/grammar/13', 'level/N1/grammar/9', 'level/N1/grammar/13', 'topic/keigo?level=N4', 'topic/keigo?level=N3'],
+}
+const WIDTHS = [320, 344, 360, 375, 390, 412, 430]
+
+/** An older Chrome that an earlier Playwright left on this computer; without one its tests are skipped. */
+function olderChrome(): string | undefined {
+  const now = chromium.executablePath()
+  const [root, dir] = /^(.*[\\/])(chromium-\d+)(?=[\\/])/.exec(now)?.slice(1) ?? []
+  if (!root || !existsSync(root)) return undefined
+  const number = (d: string) => Number(d.split('-')[1])
+  const older = readdirSync(root).filter((d) => /^chromium-\d+$/.test(d) && number(d) < number(dir))
+  return older.map((d) => now.replace(dir, d)).find(existsSync)
+}
+const ENGINES: [name: string, open: () => Promise<Browser>, here: () => boolean][] = [
+  ['Chrome', () => chromium.launch(), () => true],
+  ['Chrome before 159', () => chromium.launch({ executablePath: olderChrome() }), () => olderChrome() !== undefined],
+  ["Safari's engine", () => webkit.launch(), () => existsSync(webkit.executablePath())],
+]
+
+for (const [name, launch, here] of ENGINES)
+  for (const [level, routes] of Object.entries(PAGES))
+    test(`from 320 to 430 px no line ends inside a word: ${level} pages in ${name}`, async ({ baseURL }, info) => {
+      // These open their own browsers: once is enough when every browser runs this file.
+      test.skip(!/^chromium(-375)?$/.test(info.project.name), 'read in the first project')
+      test.skip(!here(), 'this browser is not installed')
+      const browser = await launch()
+      const page = await browser.newPage({ viewport: { width: 360, height: 740 }, baseURL, locale: 'zh-TW', serviceWorkers: 'block' })
+      await start(page, level === 'English' ? 'en' : undefined)
+      const wrong: string[] = []
+      let ends = 0
+      let readings = 0
+      for (const route of routes) {
+        await openFresh(page, `./#/${route}`)
+        if (name.startsWith('Chrome')) {
+          const found = await looseReadings(page)
+          readings += found.seen
+          wrong.push(...found.loose.map((x) => `${route}, loose reading: ${x}`))
+        }
+        wrong.push(...(await cutReadings(page)).map((x) => `${route}, reading on two lines: ${x}`))
+        for (const width of WIDTHS) {
+          await page.setViewportSize({ width, height: 740 })
+          await page.evaluate(() => new Promise((ok) => requestAnimationFrame(() => requestAnimationFrame(ok))))
+          const lines = await lineEnds(page)
+          ends += lines.seen
+          wrong.push(...lines.wrong.map((x) => `${route}, ${width} px: ${x}`), ...(await cutOff(page)).map((x) => `${route}, ${width} px, cut off: ${x}`))
+        }
+      }
+      info.annotations.push({ type: 'line ends', description: `${browser.version()}: ${ends} looked at, ${wrong.filter((x) => / px: /.test(x)).length} inside a word` })
+      await browser.close()
+      expect(wrong).toEqual([])
+      expect(ends).toBeGreaterThan(500)
+      if (name.startsWith('Chrome')) expect(readings).toBeGreaterThan(30)
+    })

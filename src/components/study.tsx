@@ -218,7 +218,8 @@ export function TopicBlockView({ block, level }: { block: TopicBlock; level?: Le
           {block.items.map((it, i) => (
             <div key={i} className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5 py-1">
               <dt className="flex items-center gap-1">
-                <Ja text={it.ja} narrow className="text-lg font-semibold leading-loose" />
+                {/* (Safari makes the box of a word with a long reading too narrow, and cuts the word.) */}
+                <Ja text={it.ja} narrow className={`text-lg font-semibold leading-loose ${stripFurigana(it.ja).length <= 8 ? 'whitespace-nowrap' : ''}`} />
                 <SpeakButton text={stripFurigana(it.ja)} />
               </dt>
               <dd className="min-w-0 flex-1 basis-40 break-words [overflow-wrap:anywhere]">
@@ -310,7 +311,7 @@ function TableBlock({ block, level, label }: { block: Extract<TopicBlock, { type
             <tr>
               {block.head.map((h, i) => (
                 <th key={i}>
-                  <Name text={h} />
+                  <Name text={h} narrow />
                 </th>
               ))}
             </tr>

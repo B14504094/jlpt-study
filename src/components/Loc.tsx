@@ -12,7 +12,7 @@ const JA_RUN =
 
 /** Quoted Japanese: with furigana when the text carries furigana markup. It breaks between phrases, as every sentence does. */
 function japanese(textIn: string, key: number, narrow?: boolean): ReactNode {
-  return textIn.includes('{') ? <Ja key={key} text={textIn} narrow={narrow} /> : <JaText key={key} text={textIn} narrow={narrow} />
+  return textIn.includes('{') ? <Ja key={key} text={textIn} narrow={narrow} /> : <JaText key={key} text={textIn} narrow={narrow && 'quote'} />
 }
 
 /** Wrap Japanese that appears inside English or Chinese text in `lang="ja"`. */
@@ -29,7 +29,16 @@ function withJapanese(textIn: string, lang: 'en' | 'zh-Hant', narrow?: boolean):
     )
   }
   const parts = textIn.split(JA_RUN)
-  return parts.map((p, i) => (i % 2 === 1 ? japanese(p, i, narrow) : <Fragment key={i}>{p}</Fragment>))
+  return parts.map((p, i) => {
+    if (i % 2 === 1) return japanese(p, i, narrow)
+    // (Safari does not break between a mark and the Japanese after it: it cut the word instead.)
+    return (
+      <Fragment key={i}>
+        {p}
+        {/[、。！？]$/.test(p) && <wbr />}
+      </Fragment>
+    )
+  })
 }
 
 export function LangText({ lang, children, className, narrow }: { lang: 'en' | 'zh-Hant'; children: string; className?: string; narrow?: boolean }) {
@@ -86,12 +95,14 @@ export function Loc({ text, className = '', inline = false, block = false, narro
  * A name: the title of a page, lesson, stage or topic, a menu entry, a table heading. Always in the learner's language
  * alone, like the rest of the interface: "show both languages" is for meanings and explanations (`Loc`).
  */
-export function Name({ text, className, block = false }: { text: Localized; className?: string; block?: boolean }) {
+export function Name({ text, className, block = false, narrow }: { text: Localized; className?: string; block?: boolean; narrow?: boolean }) {
   const lang = useLang()
   const Tag = block ? 'div' : 'span'
   return (
     <Tag className={className}>
-      <LangText lang={lang}>{lang === 'en' ? text.en : text.zhHant}</LangText>
+      <LangText lang={lang} narrow={narrow}>
+        {lang === 'en' ? text.en : text.zhHant}
+      </LangText>
     </Tag>
   )
 }

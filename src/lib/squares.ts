@@ -74,8 +74,8 @@ const INSIDE = new RegExp(
   [
     // No word begins with ん, and very few with ら to ろ or け: 教えても｜らう, した｜り, 知って｜る, してはい｜けない, よ｜ければ.
     /｜(?:ん|[らりるれろ](?!いしゅう|いねん|いげつ|んご|ゆう|ょこう|ょう|すで|すに|んしゅう|んらく|きし|いぞう|うそく|くに)|け(?![がさちむんいしっだど]|れど|な[すしさ]))/,
-    // A number: 22,｜000円.
-    /[0-9０-９,.]｜[0-9０-９,円]/,
+    // A number, a time: 22,｜000円, 9:｜00.
+    /[0-9０-９,.]｜[0-9０-９,円]|[0-9]:｜[0-9]/,
     // Endings: 食べ｜ました, 行か｜ない, 行か｜ず, 行か｜まい, 食べて｜た, よ｜さ, 帰らなく｜ちゃ, 作り｜ながら.
     /ま｜(?:し[たてょ]|せん)|くだ｜さ|ら｜し[いく]|なく｜し/,
     /｜(?:まし[たょ]|ます(?!ま)|ません|まい(?:$|[^ぁ-ゖ]|[かがとし])|ちゃ[^ん]|へん(?:$|[。、])|ながら)/,
@@ -117,8 +117,21 @@ const INSIDE = new RegExp(
 /** Is this place inside a word? */
 const inside = (text: string, at: number) => {
   const last = text[at - 1]
-  if (/[、。！？\s]/.test(last) || (!HIRAGANA.test(text[at]) && !/[りが0-9０-９,.]/.test(last))) return false
+  if (/[、。！？\s]/.test(last) || (!HIRAGANA.test(text[at]) && !/[りが0-9０-９,.:]/.test(last))) return false
   return INSIDE.test(`${text.slice(Math.max(0, at - 4), at)}｜${text.slice(at, at + 5)}`)
+}
+/**
+ * Right after a 〜 that stands for a word: 〜｜てくれる, お〜｜する, 〜｜頭. It stays with what follows it. A range is no such
+ * place: 9:00〜17:00, 月〜金.
+ */
+export function afterTilde(text: string): number[] {
+  const out: number[] = []
+  for (const { index: i } of text.matchAll(/[〜～]/g)) {
+    const range = /[0-9０-９]$|(?:^|[^〜～])[月火水木金土日]$/.exec(text.slice(0, i))?.[0]
+    if (range && (/[0-9０-９]/.test(range) || /^[月火水木金土日]/.test(text.slice(i + 1)))) continue
+    if (/^[\p{L}々（]/u.test(text.slice(i + 1)) && !text.startsWith(BLANK, i + 1) && text[i + 1] !== HOLE) out.push(i + 1)
+  }
+  return out
 }
 /** A word written only in kana: でんき, もらいました. */
 const KANA_WORD = /^[ぁ-ゖー.]{1,12}$/
@@ -220,16 +233,30 @@ const JOINTS = [
   /(くて)(?=[^はもいか])/g,
   /([ァ-ヺー]{3})(?=ペーパー|ストア|レストラン|ハラスメント|ガバナンス|ストーミング|リテラシー|ストラクチャー)/g,
 ]
+/** Only in a phrase that could fill a line, in a narrow column too. */
+const LONG_JOINTS = [/(ほうが)(?=いい|よ)/g, /(ちょっと)(?=よろし)/g, /(なきゃ|なくちゃ|ちゃ|ては|では|ないと)(?=だめ)/g, /(形)(?=（.{4})/g]
+/** Only in a line that has a label beside it, which is short on a small phone (how a grammar point is formed). */
+const LABEL_JOINTS = [/([〜～]ちゃ)(?=いられ)/g]
 const ends = (text: string, patterns: readonly RegExp[]) => patterns.flatMap((p) => [...text.matchAll(p)].map((m) => m.index + m[0].length))
 const jointsOf = (text: string, joints = JOINTS) => ends(text, joints).filter((at) => !inside(text, at) && !CLOSING.test(text.slice(at)))
 
 /** Only in a narrow column. */
-const NARROW_JOINTS = [/(です)(?=けど)/g, /(た)(?=でしょう)/g, /(円)(?=お[\u4e00-\u9fff])/g, /([^（「『〜／＝+\sおご])(?=（[^　])/g, /(当社)(?=[ァ-ヺ])/g, /([\u4e00-\u9fff]{2})(?=切れ)/g]
+const NARROW_JOINTS = [/(です)(?=けど)/g, /(た)(?=でしょう)/g, /(円)(?=お[\u4e00-\u9fff])/g, /([^（「『〜／＝+\sおご])(?=（[^　])/g, /(当社)(?=[ァ-ヺ])/g, /([\u4e00-\u9fff]{2})(?=切れ)/g, /([ァ-ヺー]{3})(?=サービス|スケジュール|キャスター)/g, /([ァ-ヺー]{8})(?=[をがはにでの])/g]
 
 /** After a mark there is always a place, never before a slash, a dot or a colon: 安い／|安くない. */
 const MARKS = [/[、。？！／；](?=[^」』）、。？！／；])/g]
 /** In a narrow column, and in a long list, after a dot too: 安全保障・|社会保障. */
 const DOTS = [/[^・／]{2}・(?=[^・／]{2})/g]
+
+/** A long pattern breaks before its second 〜: 疑問詞を伴って|〜ことか. */
+const BEFORE_TILDE = [/[^〜～][^\P{L}おご](?=[〜～][\p{L}（])/gu]
+
+/** And a long phrase after a colon: （話し言葉：|ったらない）, （丁寧形：|〜てやみません）. */
+const AFTER_COLON = [/：(?=.{4})/g]
+
+/** One quoted in a narrow column breaks there from five characters on, and as お待ち|ください does: 〜のは|〜だ, お〜|ください. */
+const NARROW_TILDE = [...BEFORE_TILDE, /[おご]〜(?=くださ|いただ)/g]
+const TILDE_PHRASE = 4
 
 const NO_MARK = [/.(?=[／・：；])/g]
 /** The longest phrase that stays whole in a narrow column. */
@@ -241,11 +268,13 @@ const LONG_PHRASE = 9
 const LINE_PHRASE = 10
 /** And this one would fill the line. */
 const FULL_LINE = 13
+/** The text is in a narrow column, by itself or as a pattern quoted in a sentence. */
+export type Narrow = boolean | 'quote'
 const placesOf = new Map<string, ReadonlySet<number>>()
 
 /** Where a line of running text may break (positions in `text`, which may hold a blank); `narrow`: at the joints of a phrase too. */
-export function lineBreaks(text: string, narrow = false): ReadonlySet<number> {
-  const key = narrow ? `${text}|` : text
+export function lineBreaks(text: string, narrow: Narrow = false): ReadonlySet<number> {
+  const key = narrow ? `${text}|${narrow}` : text
   let out = placesOf.get(key)
   if (!out) {
     if (placesOf.size > 4000) placesOf.clear()
@@ -254,7 +283,7 @@ export function lineBreaks(text: string, narrow = false): ReadonlySet<number> {
   return out
 }
 
-function findBreaks(text: string, narrow: boolean): Set<number> {
+function findBreaks(text: string, narrow: Narrow): Set<number> {
   const places = new Set<number>()
   /** Adds the places that are in a piece longer than `longest`. */
   const split = (more: Iterable<number>, longest: number) => {
@@ -268,14 +297,21 @@ function findBreaks(text: string, narrow: boolean): Set<number> {
     const hole = text.indexOf(BLANK)
     const flat = hole < 0 ? text : text.replace(BLANK, HOLE)
     const { phrase, word } = breaks(flat)
+    for (const i of afterTilde(flat)) {
+      phrase.delete(i)
+      word.delete(i)
+    }
     const at = (i: number) => (hole >= 0 && i > hole ? i + BLANK.length - 1 : i)
     for (const p of phrase) places.add(at(p))
     split([...word].filter((w) => !weak(flat, w)).map(at), LONG_PHRASE)
   }
   for (const p of ends(text, narrow ? [...MARKS, ...DOTS] : MARKS)) places.add(p)
   for (const p of ends(text, NO_MARK)) places.delete(p)
+  split([...ends(text, AFTER_COLON), ...ends(text, BEFORE_TILDE), ...jointsOf(text, LONG_JOINTS)], LINE_PHRASE)
+  split(ends(text, LABEL_JOINTS), LONG_PHRASE - 1)
   const joints = jointsOf(text)
   if (narrow) {
+    if (narrow === 'quote') split(ends(text, NARROW_TILDE), TILDE_PHRASE)
     split(joints, NARROW_PHRASE)
     split(jointsOf(text, NARROW_JOINTS), NARROW_PHRASE)
   } else {

@@ -61,12 +61,14 @@ export function ExampleLine({
 
 /** A word with its reading, said once: above the kanji, or after it where readings are hidden, or in romaji. */
 export function WordHead({ item, size = 'md', furigana }: { item: VocabItem; size?: 'md' | 'lg'; furigana?: 'never' }) {
+  // (Safari makes the box of a word with a long reading too narrow, and cuts the word: 奉|る.)
+  const whole = item.word.length <= 6 ? 'whitespace-nowrap' : ''
   return (
     <span className="inline-flex flex-col">
       <Ja
         text={wordFurigana(item.word, item.reading)}
         furigana={furigana}
-        className={size === 'lg' ? 'text-4xl font-semibold leading-relaxed' : 'text-2xl font-semibold leading-relaxed'}
+        className={`${size === 'lg' ? 'text-4xl' : 'text-2xl'} font-semibold leading-relaxed ${whole}`}
       />
       {furigana !== 'never' && <WordReading item={item} />}
     </span>
