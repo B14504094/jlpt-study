@@ -151,14 +151,23 @@ export function storedDerived(checked: ReadonlyMap<Level, CheckedFile>): Stored[
 /** The fewest wrong options a question may have: topic pages also ask "着て or 切って?", with two choices. */
 const fewest = (key: string) => (/^od[dk]:/.test(key) ? 3 : key.startsWith('topic') ? 1 : key.startsWith('sent:') ? 3 : 2)
 
+/** Every written and derived question as it is now; read from the files once. */
+let current: Stored[] | undefined
+function currentQuestions(): Stored[] {
+  if (!current) {
+    const checked = readChecked()
+    current = [...storedAuthored(checked), ...storedDerived(checked), ...LEVELS.flatMap((l) => storedItems(l, checked.get(l)!))]
+  }
+  return current
+}
+
 /**
  * The rule of the question bank: every question the app can ask was passed by two judges as it is now, with no
  * option they did not pass. Conjugation and verb-group questions are made by rule, and judged by rule.
  */
 export function judgedProblems(ledger: Ledger = readLedger()): string[] {
   const out: string[] = []
-  const checked = readChecked()
-  const all = [...storedAuthored(checked), ...storedDerived(checked), ...LEVELS.flatMap((l) => storedItems(l, checked.get(l)!))]
+  const all = currentQuestions()
   for (const x of all) {
     const p = ledgerProblem(x, ledger)
     if (p) out.push(`judged: ${x.key} ${p} (${x.q.slice(0, 40)}): judge it again (scripts/judge)`)

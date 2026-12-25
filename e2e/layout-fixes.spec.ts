@@ -127,6 +127,7 @@ test.describe('computer', () => {
       await start(page, { lang })
       for (const route of ['level/N5?tab=grammar', 'level/N3?tab=grammar', 'level/N4', 'level/N5?tab=reading', 'level/N3?tab=listening', 'learn']) {
         await open(page, route)
+        await expect(page.locator('.rows').first()).toBeVisible()
         const apart = await page.evaluate(() => {
           const out: string[] = []
           let rows = 0
@@ -190,6 +191,7 @@ test.describe('phone', () => {
     for (const route of ['topic/particles?level=N5', 'topic/polite-plain?level=N5', 'topic/confusables?level=N1']) {
       await open(page, route)
       const table = page.locator('.side-scroll').first()
+      await expect(table).toBeVisible()
       const m = await table.evaluate((el) => {
         const scroll = el.firstElementChild!
         const cells = [...el.querySelectorAll<HTMLElement>('td, th')].filter((c) => c.offsetWidth > 0)
