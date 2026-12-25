@@ -2,6 +2,47 @@
 
 Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with every module** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study): foundations (kana, pronunciation, sentence basics), kanji, vocabulary, grammar, conjugation, the core and expression topics, reading, listening, the JLPT guide, a timed mock exam (N4 adds 用法 usage items, N2 adds 語形成 word formation) and the study path. All five levels are done; what is left is native review (see "For native review" under each phase).
 
+## SEVEN LAYOUT FIXES (received 2026-12-25, after the study buddy)
+
+### Where it stands
+
+- [ ] 1. Topic pages: centred with the list closed, reading position kept
+- [ ] 2. The button of that list 44x44
+- [ ] 3. Short pages: one centred column of 40rem on a computer
+- [ ] 4. Topic tables fit at 360 px, or fade at the side that has more
+- [ ] 5. Lesson lists in two columns: titles of a row level
+- [ ] 6. Link rows: arrow inside the link and the hover colour
+- [ ] 7. Conjugation page: each form a closed row
+- [ ] 8. Looked at (four sizes, light and dark, both languages); full check, tag `before-layout-fixes`, live, live smoke suite once
+- [ ] 9. Short report with four screenshots
+
+### The request, word for word
+
+> Fix these layout problems. Use at most 2 subagents, on Sonnet.
+>
+> 1. Topic pages, list closed (Layout.tsx). On desktop the content sticks to the left: at 1452 px wide there is 100 px free on the left and 360 on the right. Cause: the grid still has only two columns when the list is collapsed.
+>    Fix: when collapsed, use three columns, var(--side) minmax(0,62rem) var(--side), with justify-content: center.
+>    With the list open, nothing changes. Opening or closing it keeps the reading position.
+>    Browser test: with the list closed, left and right space differ by 2 px at most at 1024, 1280, 1452 and 1920 wide, with no sideways scroll.
+> 2. The button that opens and closes that list is 36x36 px. Make it 44x44.
+> 3. Short pages on desktop: placement, speed challenge, kana drill, kana test, mock start, checkpoint start, and Review and Mistakes when empty. Their content sits in the left half of a 960 px column and the rest is empty.
+>    Put the whole page, heading and previous/next links included, in one centred column of about 40rem. Phone and tablet stay the same.
+> 4. Topic tables on phones: three-column tables are 416 px wide in a 328 px box, so the last column is cut mid-word with nothing to show it scrolls.
+>    First try to make them fit at 360 px: smaller cell padding, narrower first column, normal wrapping, text no smaller than now. Where a table still cannot fit, show a soft fade on the side that has more, and remove it at the end of the scroll.
+> 5. Level pages on desktop, two-column lesson lists: titles in the same row are not level (grammar tab: 4 of 7 rows, up to 40 px apart). Align every row to the top.
+> 6. .line-row links (for example 容易混淆的文法): the hover colour stops before the arrow, and the arrow is outside the link. Make the whole row, arrow included, the link and the hover area, with a little space between the text and the edge of the colour.
+> 7. Conjugation page: about 16,900 px long on desktop and 29,000 on a phone. More than half is 各種變化形.
+>    Show each form there as one closed row: name, meaning, one example. Tapping opens the full content. Links to a form open it and scroll to it. Remove no content.
+>
+> Check every changed page at 360x640, 820x1100, 1452x900 and 1920x1080, in light and dark, Chinese and English.
+>
+> RULES
+> - Tag first. All tests pass, deploy, run the live smoke suite once, roll back if it fails.
+> - Keep all ids and everyone's saved progress working. Never force-push. No other unfinished work goes live with this.
+> - Do not change the study buddy or its pictures.
+> - Update PROGRESS.md.
+> - Final report: short, plain words. Say what changed and anything you left out. Include screenshots of a topic page with the list closed, the placement page, a topic table on a phone and the conjugation page.
+
 ## STUDY BUDDY 「讀書小夥伴」 (received 2026-12-25 12:47)
 
 ### Where it stands
