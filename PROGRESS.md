@@ -13,7 +13,7 @@ Rollback tag: `before-line-breaks` on `5057a8a`. Branch `content-questions`.
 - [x] Tests: `tests/line-breaks.test.ts` (the examples, then every Japanese text in src/data against a dictionary; 24 of its tests fail on the version before) and `e2e/line-breaks.spec.ts` (the real line ends at 360 px; also passes in Safari's engine and Firefox: `E2E_BROWSERS=all`).
 - [x] Three samples of 200 changed places read; the mistakes in them are fixed
 - [x] scratch_w.py deleted (empty, nothing used it)
-- [ ] Full check, deploy, live smoke suite once
+- [x] 1,240 unit tests and 449 browser tests pass. LIVE since 2026-12-25 20:53 as `68577ea`; live smoke suite once, 57 of 57.
 
 Texts on the pages that could break inside a word: 1,943 before (1,415 with kanji, 323 of them at も|ら, and 528 readings in kana), 0 after. Real line ends inside a word at 360 px: 79 of 206 pages before, 0 after (Chrome); 36 of 135 before, the 5 exam guides after (Safari's engine: 文の文法2（文|の組み立て）).
 
