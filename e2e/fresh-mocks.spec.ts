@@ -37,14 +37,15 @@ test('a text counts as met once its page was open', async ({ page }) => {
   await expect.poll(async () => Object.keys(await met(page))).toEqual(['n5-rd-002', 'n5-ls-003'])
 })
 
-test('a mock exam shows the texts that were never met, and remembers only those it has shown', async ({ page }) => {
+test('a mock exam shows the texts written for it, and remembers only those it has shown', async ({ page }) => {
   page.on('dialog', (d) => d.accept())
   const { passages, cloze } = await data<Reading>('reading/n5.json')
-  const of = (f: string) => passages.filter((p) => p.format === f).map((p) => p.id)
-  // Everything was read but one text of each kind (two short ones); half of it before the app kept a list.
-  const fresh = [of('short')[1], of('short')[3], of('medium')[1], of('info')[0], cloze[1].id]
-  const read = [...passages, ...cloze].map((p) => p.id).filter((id) => !fresh.includes(id))
-  await open(page, Object.fromEntries(read.slice(0, 4).map((id) => [id, 29_000_000])), Object.fromEntries(read.slice(4).map((id) => [id, { at: 1_700_000_000_000 }])))
+  const { sets } = await data<{ sets: Reading[] }>('mock/n5.json')
+  // Everything of the study path was read; half of it before the app kept a list. The first exam was taken, too.
+  const read = [...passages, ...cloze].map((p) => p.id)
+  const taken = [...sets[0].passages, ...sets[0].cloze].map((p) => p.id)
+  const fresh = [...sets[1].passages, ...sets[1].cloze].map((p) => p.id)
+  await open(page, Object.fromEntries([...read.slice(0, 4), ...taken].map((id) => [id, 29_000_000])), Object.fromEntries(read.slice(4).map((id) => [id, { at: 1_700_000_000_000 }])))
   await page.goto('./#/mock/N5')
   await page.getByTestId('mock-start').click()
   await expect(page.getByTestId('test')).toBeVisible()
@@ -53,7 +54,7 @@ test('a mock exam shows the texts that were never met, and remembers only those 
   const next = page.getByTestId('test-next')
   await expect(next).toBeVisible()
   while (await next.count()) await next.click()
-  await expect.poll(async () => Object.keys(await met(page)).filter((id) => !read.includes(id)).sort()).toEqual([...fresh].sort())
+  await expect.poll(async () => Object.keys(await met(page)).filter((id) => !read.includes(id) && !taken.includes(id)).sort()).toEqual([...fresh].sort())
   // The recordings of the last section were not played: they are still new.
-  expect(Object.keys(await met(page)).filter((id) => id.includes('-ls-'))).toEqual([])
+  expect(Object.keys(await met(page)).filter((id) => /-(ls|xl)-/.test(id))).toEqual([])
 })

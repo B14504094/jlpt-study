@@ -12,7 +12,7 @@ o + 飲み物とセーター / お昼ご飯と飲み物 / 傘とセーター / �
 =task #102 First day in the shop | 打工第一天
 s スーパーで店の女の人と、アルバイトの男の人が話しています。 | In a supermarket a woman who works there and a new part-time worker, a man, are talking. | 超市裡，女店員和打工的男生正在說話。
 q 男の人は、このあとまず何をしますか。 | What does the man do first? | 男人接下來首先要做什麼？
-F 今日からよろしくね。まず、野菜を並べてもらおうかな。 | Welcome on your first day. First, maybe I'll have you put out the vegetables. | 今天開始請多指教。先請你把蔬菜排好好了。
+F 今日からよろしくね。まず、野菜を並べてもらおうかな。 | Welcome on your first day. First, maybe I'll have you put out the vegetables. | 今天開始請多指教。先請你把蔬菜排一排好了。
 M はい。あの、手を洗ってからのほうがいいですか。 | Yes. Should I wash my hands before that? | 好。那個，要先洗手嗎？
 F もちろん、そうして。あ、でも、その服ではだめね。店の服があるから、それを着てから手を洗って。 | Of course, please do. Oh, but you can't wear those clothes. We have shop clothes, so put those on and then wash your hands. | 當然，請先洗手。啊，不過穿這件衣服不行。店裡有制服，你先換上再洗手。
 M わかりました。野菜のあとは、何をしますか。 | All right. What do I do after the vegetables? | 知道了。蔬菜排完以後要做什麼？
@@ -58,7 +58,7 @@ o + コンサートの後の写真 / 海へ行ったときの写真 / 教室で�
 s 日本語学校で、先生が話しています。 | At a Japanese language school, a teacher is speaking. | 日語學校裡，老師正在說話。
 q 学生は明日、どこに集まりますか。 | Where do the students meet tomorrow? | 學生明天要在哪裡集合？
 F 明日は工場を見に行きますが、集まる場所が変わりました。駅の前に集まると言いましたが、明日は駅の前でお祭りがあって、人がとても多いそうです。それで、学校の前からバスで行くことにしました。 | Tomorrow we are going to see a factory, but the meeting place has changed. I said we would meet in front of the station, but I hear there is a festival there tomorrow and it will be very crowded. So we have decided to go by bus from the school. | 明天要去參觀工廠，不過集合地點改了。我之前說在車站前面集合，不過聽說明天車站前有祭典，人會很多。所以決定從學校前面坐巴士去。
-F 九時までに、学校の入口に来てください。教室には入らないでくださいね。十時に、工場の前で、工場の人が待っています。 | Please come to the school entrance by nine. Please don't go into the classroom. At ten, someone from the factory will be waiting for us in front of it. | 請在九點以前到學校的入口。請不要進教室喔。十點的時候，工廠的人會在工廠前面等我們。
+F 九時までに、学校の入口に来てください。教室には入らないでくださいね。十時に、工場の前で、工場の人が待っています。 | Please come to the school entrance by nine. Please don't go into the classroom. At ten, someone from the factory will be waiting for us in front of the factory. | 請在九點以前到學校的入口。請不要進教室喔。十點的時候，工廠的人會在工廠前面等我們。
 o + 学校の入口 / 駅の前 / 教室の中 / 工場の前
 ! 九時までに、学校の入口に来てください. The station was the old plan, the classroom is not to be used, and in front of the factory the guide is waiting. | 「九時までに、学校の入口に来てください」。車站是原本的計畫，教室說不要進去，工廠前面是工廠的人等候的地方。
 
@@ -172,11 +172,11 @@ M 焼きすぎたの？ | Did you bake it too long? | 烤太久了嗎？
 F ううん、とてもきれいに焼けたの。でも、食べてみたら、甘くなくて。砂糖と塩を間違えちゃったの。 | No, it was baked beautifully. But when I tried it, it wasn't sweet. I'd mixed up the sugar and the salt. | 沒有，烤得很漂亮。可是吃了一口，不甜。我把糖和鹽弄錯了。
 M え、それは大変だ。 | Oh no, that's terrible. | 咦，那可糟了。
 F でも、二回目はおいしくて、妹も全部食べてくれた。 | But the second one was good, and my sister ate it all. | 不過第二次很好吃，妹妹全部吃完了。
-o + 塩を入れてしまったから / 焼きすぎてしまったから / 妹が食べてしまったから / 砂糖が足りなかったから
+o + 塩を入れてしまったから / 焼きすぎてしまったから / 妹が食べてしまったから / ケーキが小さすぎたから
 ! 砂糖と塩を間違えちゃった: salt went in instead of sugar. It was baked beautifully, and her sister ate the second cake. | 「砂糖と塩を間違えちゃった」，把鹽當成糖放進去了。烤得很漂亮，妹妹吃掉的是第二個。
 
 =point #117 What the message is about | 語音留言的內容
-s 女の人が、男の人の電話に話しています。 | A woman is leaving a message on a man's phone. | 女人正在男人的電話裡留言。
+s 男の人が、留守番電話を聞いています。 | A man is listening to his voicemail. | 男人正在聽電話留言。
 q 女の人が、一番伝えたいことは何ですか。 | What does the woman want to say most of all? | 女人最想傳達的是什麼？
 F 山田さん、林です。昨日はありがとうございました。あの、昨日お借りした本のことなんですが、中に写真が一枚入っていました。海の前で、ご家族で撮ったものです。 | Mr Yamada, this is Hayashi. Thank you for yesterday. It's about the book I borrowed from you: there was a photo in it. It was taken by the sea, with your family. | 山田先生，我是林。昨天謝謝你。那個，昨天跟你借的書裡面夾著一張照片，是在海邊和家人一起拍的。
 F 大切な写真だと思うので、明日会社でお渡ししますね。本は、読み終わったら返します。失礼します。 | I think it's precious, so I'll give it to you at the office tomorrow. I'll return the book when I've finished it. Goodbye. | 我想應該是很重要的照片，明天在公司拿給你。書我看完了再還。再見。
@@ -209,7 +209,7 @@ s 図書館で本を探していますが、見つかりません。図書館の
 + この本がどこにあるか、教えていただけませんか。 | Could you tell me where this book is? | 可以請您告訴我這本書在哪裡嗎？
 - この本をいつまで借りられるか、教えていただけませんか。 | Could you tell me until when I can borrow this book? | 可以請您告訴我這本書可以借到什麼時候嗎？
 - この本をどこで見つけたか、教えましょうか。 | Shall I tell you where I found this book? | 要不要我告訴你在哪裡找到這本書的？
-! You want to know the place: どこにあるか. The second asks about the time, and the third would tell the librarian something. | 想知道的是地方，用「どこにあるか」。第二句問的是期限；第三句變成自己要告訴館員。
+! You want to know the place: どこにあるか. いつまで asks about the time, and 教えましょうか offers to tell the librarian something. | 想知道的是地方，用「どこにあるか」。「いつまで」問的是期限；「教えましょうか」變成自己要告訴館員。
 
 =utterance #122 You step on someone's foot | 踩到別人的腳
 s 込んでいるバスの中で、隣の人の足を踏んでしまいました。何と言いますか。 | On a crowded bus you have stepped on the foot of the person next to you. What do you say? | 在擁擠的公車上，你踩到旁邊的人的腳。要說什麼？
@@ -230,21 +230,21 @@ F 熱はもう下がりましたか。 | Has your fever gone down? | 燒退了�
 + ええ、薬を飲んだら、よくなりました。 | Yes, I took some medicine and got better. | 退了，吃了藥就好多了。
 - ええ、今日は昨日より寒いですね。 | Yes, it's colder today than yesterday. | 對啊，今天比昨天冷呢。
 - いいえ、まだ薬を売っていません。 | No, they don't sell the medicine yet. | 沒有，還沒開始賣藥。
-! She asks about your fever. The second speaks of the weather, and the third of a shop. | 她問的是你的發燒。第二句講天氣，第三句講的是賣藥。
+! She asks about your fever. 寒いですね speaks of the weather, and 売っていません of a shop. | 她問的是你的發燒。「寒いですね」講的是天氣，「売っていません」講的是賣藥。
 
 =quick #125 The window | 窗戶
 M 寒いので、窓を閉めてもいいですか。 | It's cold. May I close the window? | 有點冷，我可以關窗嗎？
 + ええ、どうぞ。 | Yes, please do. | 可以，請。
-- いいえ、もう寒くないですよ。 | No, I'm not cold any more. | 不會，我已經不冷了。
+- ええ、昨日は寒かったですね。 | Yes, it was cold yesterday. | 對啊，昨天很冷呢。
 - ええ、開けてください。 | Yes, please open it. | 好，請打開。
-! どうぞ gives permission. He is the one who is cold, so 寒くない does not answer him, and 開けて is the opposite. | 「どうぞ」表示同意。覺得冷的是他，說自己不冷並沒有回答問題；「開けて」則正好相反。
+! どうぞ gives permission. 昨日は speaks of the weather yesterday, and 開けて is the opposite. | 「どうぞ」表示同意。「昨日は〜」說的是昨天的天氣；「開けて」則正好相反。
 
 =quick #126 How to read a kanji | 漢字怎麼唸
 F この漢字、何と読むか知っていますか。 | Do you know how this kanji is read? | 你知道這個漢字怎麼唸嗎？
 + さあ、私もわかりません。 | Well, I don't know either. | 嗯，我也不知道。
 - はい、毎日漢字を読んでいます。 | Yes, I read kanji every day. | 對，我每天都讀漢字。
 - はい、読んだら返してください。 | Yes, please return it when you've read it. | 好，看完請還我。
-! The question is whether you know the reading. The second tells about a habit, and the third is about lending something. | 她問你知不知道讀音。第二句說的是習慣，第三句是借東西時說的。
+! The question is whether you know the reading. 毎日読んでいます tells about a habit, and 返してください is about something you have lent. | 她問你知不知道讀音。「毎日読んでいます」說的是習慣，「返してください」是借東西給人時說的。
 
 =quick #127 Lunch together | 一起吃午餐
 M もうお昼、食べちゃった？ | Have you had lunch already? | 你吃過午餐了嗎？
@@ -265,10 +265,10 @@ M 夏休みの旅行、どこへ行くか、もう決めた？ | Have you decide
 + うん、九州にしたよ。 | Yes, I've chosen Kyushu. | 嗯，決定去九州了。
 - うん、八月の初めだよ。 | Yes, at the beginning of August. | 嗯，八月初。
 - うん、とても楽しかったよ。 | Yes, it was great fun. | 嗯，玩得很開心。
-! どこへ asks for the place. The second tells when, and the third speaks of a trip that is over. | 「どこへ」問的是地點。第二句回答的是時間，第三句說的是已經結束的旅行。
+! どこへ asks for the place. 八月の初め tells when, and 楽しかった speaks of a trip that is over. | 「どこへ」問的是地點。「八月の初め」回答的是時間，「楽しかった」說的是已經結束的旅行。
 
 =quick #130 The road was busy | 路上塞車
-F 遅かったですね。何かあったんですか。 | You're late. Did something happen? | 你好晚喔，發生什麼事了嗎？
+F 遅かったですね。何かあったんですか。 | You're late. Did something happen? | 你怎麼這麼晚？發生什麼事了嗎？
 + すみません、道が込んでいて。 | I'm sorry, the roads were busy. | 不好意思，路上塞車。
 - いいえ、何もいりません。 | No, I don't need anything. | 不用，我什麼都不需要。
 - そうですね。もう遅いですね。 | Yes, it's getting late. | 對啊，已經很晚了呢。
@@ -279,7 +279,7 @@ M その電話、使いやすいですか。 | Is that phone easy to use? | 那�
 + ええ、前のより軽くて、いいですよ。 | Yes, it's lighter than my old one. I like it. | 好用，比以前的輕，很不錯。
 - ええ、どうぞ使ってください。 | Yes, please use it. | 可以，請用。
 - ええ、駅の近くで買いました。 | Yes, I bought it near the station. | 對，在車站附近買的。
-! He asks what it is like to use. The second gives him permission to use it, and the third tells where it was bought. | 他問的是好不好用。第二句是准許他使用，第三句說的是在哪裡買的。
+! He asks what it is like to use. 使ってください gives him permission to use it, and 買いました tells where it was bought. | 他問的是好不好用。「使ってください」是准許他使用，「買いました」說的是在哪裡買的。
 
 =quick #132 Help with moving | 幫忙搬家
 F 日曜日に引っ越すんだけど、手伝ってもらえないかな。 | I'm moving on Sunday. Could you help me? | 我星期天要搬家，可以來幫我嗎？

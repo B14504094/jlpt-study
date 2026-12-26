@@ -16,6 +16,7 @@ import {
   type Localized,
   type Manifest,
   type ManifestReading,
+  type MoreTexts,
   type OldWord,
   type PathFile,
   type ReadingFile,

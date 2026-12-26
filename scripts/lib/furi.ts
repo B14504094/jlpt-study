@@ -125,9 +125,26 @@ export function group(word: string, reading: string): string {
   return parts.map((p) => (hasKanji(p) ? `{${p}|${m[i++]}}` : p)).join('')
 }
 
+/** What the tokenizer reads wrong again and again, by the words around it (方 a person, 間 a time, 後 afterwards …). */
+const AROUND: [RegExp, string][] = [
+  [/(?<=[たるくうつぬむぶすいのな])方(?=は|に|には|と|も|の|を|から|、)/g, '{方|かた}'],
+  [/(?<=長い|[るたの])(?<!いつの)間(?!に合|違)(?=[はにもの、席ず]|$)/g, '{間|あいだ}'],
+  [/(?<=[のた])後(?=[でものは、に]|$)/g, '{後|あと}'],
+  [/(?<=一番)上/g, '{上|うえ}'],
+  [/(?<=一番)下/g, '{下|した}'],
+  [/洗濯物/g, '{洗濯|せんたく}{物|もの}'],
+  [/辛(?=すぎ|く|さ|そう|か)/g, '{辛|から}'],
+  [/(?<!を)行(?=っ(?:て|た))/g, '{行|い}'],
+  [/(?<=(?:おなか|お腹)[がはも]?)空(?=[いか])/g, '{空|す}'],
+  [/今(?=[ァ-ヶ])/g, '{今|いま}'],
+  [/来(?=られ|させ|よう)/g, '{来|こ}'],
+  [/何(?=て(?:[？。、]|言|書))/g, '{何|なん}'],
+  [/三軒/g, '{三軒|さんげん}'],
+]
+
 export function furi(text: string, tok: Tokenizer): string {
   // What the writer has marked stays.
-  return text
+  return AROUND.reduce((s, [re, to]) => s.split(/(\{[^{}]*\})/).map((p, i) => (i % 2 ? p : p.replace(re, to))).join(''), text)
     .split(/(\{[^{}]*\})/)
     .map((part, i) => (i % 2 ? part : plain(part, tok)))
     .join('')

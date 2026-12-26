@@ -370,7 +370,7 @@ for (const set of sets) {
   for (const b of index) {
     const A = readVerdicts(set, 'A', b.batch)
     const B = readVerdicts(set, 'B', b.batch)
-    const copied = ['drill', 'sent', 'talk'].includes(b.type) ? answers : undefined
+    const copied = ['drill', 'sent', 'talk', 'text'].includes(b.type) ? answers : undefined
     const [a, z] = [batchProblem(b.keys, A, controls, copied), batchProblem(b.keys, B, controls, copied)]
     const p = [a && `A: ${a}`, z && `B: ${z}`].filter(Boolean).join('; ')
     if (p) {

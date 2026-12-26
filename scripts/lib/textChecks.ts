@@ -15,6 +15,10 @@ export function textSetProblems(s: TextSet, level: Level): string[] {
     ...s.cloze.flatMap((c) => clozeProblems(c, level).map((x) => `${c.id}: ${x}`)),
     ...s.items.flatMap((it) => listeningProblems(it, level).map((x) => `${it.id}: ${x}`)),
   ]
+  // The options are not shown in the order they were written in, so an explanation names them by their words.
+  const COUNTS = /第[一二三四]句[^，。]{0,4}[說講問是變回]|最後一句|\b[Tt]he (?:second|third|last|last one) (?:tells|speaks|asks|gives|says|would|is about)/
+  for (const [id, e] of [...s.passages.flatMap((p) => p.questions.map((q) => [p.id, q.explain] as const)), ...s.cloze.flatMap((c) => c.blanks.map((b) => [c.id, b.explain] as const)), ...s.items.map((i) => [i.id, i.explain] as const)])
+    if (COUNTS.test(e.en) || COUNTS.test(e.zhHant)) out.push(`${id}: the explanation counts the options`)
   // Who takes the longest option, or always the same place, must not do better than by chance (reading options are shuffled).
   const groups = {
     reading: s.passages.flatMap((p) => p.questions),

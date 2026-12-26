@@ -33,7 +33,7 @@ import {
   zodProblems,
 } from './lib/checks.ts'
 import { readFileSync } from 'node:fs'
-import { drillProblems, itemsOf, lostWords } from './lib/drills.ts'
+import { drillProblems, itemsOf, lostWords, placeTexts } from './lib/drills.ts'
 import { dialogueProblems, extraText, sentenceProblems } from './lib/extra.ts'
 import { computeManifest, levelCounts, sameCounts } from './lib/manifest.ts'
 import { readOldWords } from './lib/oldWords.ts'
@@ -43,6 +43,7 @@ import { starProblems } from './lib/starPieces.ts'
 import {
   AHEAD_FILE,
   FormDetector,
+  GrammarDetector,
   audit,
   buildAhead,
   grammarPoints,
@@ -53,6 +54,8 @@ import {
   type AheadContent,
   type FullTokenizer,
   type LevelData, foldedLevels } from './lib/taught.ts'
+import { mockTexts, moreTexts, textsToPlace } from './lib/texts.ts'
+import { mockShortages, textSetProblems } from './lib/textChecks.ts'
 import { WORD_BASELINE_FILE, wordAudit, wordProblems, type WordBaseline } from './lib/taughtWords.ts'
 import { judgedProblems, readChecked } from './judge/stored.ts'
 import { freeMarks, freeQuestions, storeMarks } from './lib/freeMarks.ts'
@@ -71,6 +74,8 @@ import {
   LEVELS,
   ListeningFileSchema,
   ManifestSchema,
+  MockTextsSchema,
+  MoreTextsSchema,
   OldWordSchema,
   PathFileSchema,
   ReadingFileSchema,
@@ -83,12 +88,14 @@ import {
   type Drill,
   type ExtraFile,
   type GrammarFile,
+  type Guide,
   type KanjiFile,
   type Level,
   type ListeningFile,
   type OldWord,
   type PathFile,
   type ReadingFile,
+  type TextSet,
   type TopicFile,
   type TopicIndex,
   type VocabItem,
@@ -265,6 +272,31 @@ for (const file of listJson(join(DATA, 'listening'))) {
   }
   listeningFiles.set(level, r.data)
 }
+
+// ---------- texts for the mock exams only, and extra practice ----------
+const textSets = new Map<Level, TextSet[]>()
+for (const kind of ['mock', 'more'] as const)
+  for (const file of listJson(join(DATA, kind))) {
+    const name = `${kind}/${basename(file)}`
+    const level = basename(file, '.json').toUpperCase() as Level
+    const r = (kind === 'mock' ? MockTextsSchema : MoreTextsSchema).safeParse(readJson(file))
+    if (!r.success) {
+      add(name, '', zodProblems(r.error))
+      continue
+    }
+    if (r.data.level !== level) problems.push(`${name}: level ${r.data.level} in file for ${level}`)
+    const sets: TextSet[] = 'sets' in r.data ? r.data.sets : [r.data]
+    textSets.set(level, [...(textSets.get(level) ?? []), ...sets])
+    for (const s of sets) {
+      for (const x of [...s.passages, ...s.cloze, ...s.items]) {
+        if (ids.has(x.id)) add(name, x.id, ['duplicate id'])
+        ids.add(x.id)
+        // Exam texts have ids of their own (xr, xc, xl), so that nothing else can take them for practice.
+        if (kind === 'mock' ? !/^n[1-5]-x[rcl]-/.test(x.id) : !/^n[1-5]-(rd|cz|ls)-[1-9]/.test(x.id)) add(name, x.id, [`not an id of ${kind === 'mock' ? 'an exam' : 'extra practice'}`])
+      }
+      problems.push(...textSetProblems(s, level).map((p) => `${name}: ${p}`))
+    }
+  }
 
 // ---------- topics ----------
 const topicFiles = new Map<string, TopicFile>()
@@ -527,6 +559,19 @@ else if (JSON.stringify(readJson(PARTICLES_FILE)) !== JSON.stringify(computePart
       ...wordProblems(wordAudit(zh, tokenizer as unknown as FullTokenizer), baseline),
     ]
     problems.push(...more.filter((p) => !seen.has(same(p))).map((p) => `(path of readers of Chinese) ${p}`))
+    // The texts of the mock exams and the extra practice: as they are written, and nothing in them that their level does not teach.
+    const guide = readJson<Guide>(join(DATA, 'guide.json'))
+    for (const level of LEVELS) {
+      const made = { mock: mockTexts(level, tokenizer), more: moreTexts(level, tokenizer) }
+      const sets = textSets.get(level) ?? []
+      for (const [kind, x] of Object.entries(made)) {
+        const file = join(DATA, kind, `${level.toLowerCase()}.json`)
+        if (JSON.stringify(x) !== (existsSync(file) ? JSON.stringify(readJson(file)) : undefined)) problems.push(`${kind}/${level.toLowerCase()}.json is stale (run npm run data:merge -- ${level.toLowerCase()})`)
+      }
+      made.mock?.sets.forEach((s, i) => problems.push(...mockShortages(s, guide.levels.find((l) => l.level === level)!).map((p) => `mock/${level.toLowerCase()}.json, exam ${i + 1}: ${p}`)))
+      const placed = placeTexts(sets.flatMap(textsToPlace), level, [taughtLevels, zh], new FormDetector(tokenizer as unknown as FullTokenizer, vocabWords()), new GrammarDetector(taughtLevels, tokenizer as unknown as FullTokenizer))
+      for (const [id, p] of placed) if (p.problem) problems.push(`${id}: ${p.problem}`)
+    }
     // Topic pages after the grammar their titles name, and not too many in a row (scripts/lib/topicOrder.ts), for both.
     // The paths as they were (content/path/before.json) name steps and points of today: else a learner's place is lost.
     const former = FormerPathsSchema.parse(readJson(join('content', 'path', 'before.json')))

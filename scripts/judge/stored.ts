@@ -170,7 +170,7 @@ export function judgedProblems(ledger: Ledger = readLedger()): string[] {
   const all = currentQuestions()
   for (const x of all) {
     const p = ledgerProblem(x, ledger)
-    if (p) out.push(`judged: ${x.key} ${p} (${x.q.slice(0, 40)}): judge it again (scripts/judge)`)
+    if (p) out.push(`judged: ${x.key} ${p} (${x.q.slice(0, 40).replaceAll('\n', ' ')}): judge it again (scripts/judge)`)
     else if (!x.exact && !/^(order|spot|rewrite|mp)/.test(x.key) && x.w.length < fewest(x.key)) out.push(`judged: ${x.key} has too few wrong options`)
   }
   const keys = new Set(all.map((x) => x.key))

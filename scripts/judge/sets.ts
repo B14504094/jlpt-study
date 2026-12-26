@@ -1,5 +1,6 @@
 /** The questions of each set, as judge rows (see rows.ts). */
 import { EXTRA_CONTROLS } from './extraControls.ts'
+import { TEXT_CONTROLS } from './textControls.ts'
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import {
   LEVELS,
@@ -8,7 +9,10 @@ import {
   type Level,
   type ListeningItem,
   type Localized,
+  type MockTexts,
+  type MoreTexts,
   type ReadingFile,
+  type TextSet,
   type TopicFile,
   type VocabItem,
 } from '../../src/data/schema.ts'
@@ -121,6 +125,39 @@ export function extraRows(level: Level): Row[] {
   return out
 }
 
+/** The texts of the mock exams and the extra practice (content/texts), whole: the judges are the first who read them. */
+export function textRows(level: Level): Row[] {
+  const file = <T,>(kind: string) => (existsSync(`src/data/${kind}/${level.toLowerCase()}.json`) ? dataFile<T>(`${kind}/${level.toLowerCase()}.json`) : undefined)
+  const more = file<MoreTexts>('more')
+  const sets: TextSet[] = [...(file<MockTexts>('mock')?.sets ?? []), ...(more ? [more] : [])]
+  const out: Row[] = []
+  const add = (id: string, i: number, head: string, question: string, why: Localized, options: readonly string[], answer: number) => {
+    const q = `${question} ## why: ${P(why.en)} | ${P(why.zhHant)}`
+    const [a, w] = [R(options[answer]), options.filter((_, n) => n !== answer).map(R)]
+    out.push({ key: `text:${id}:${i}`, type: 'text', level, q: `${head}\n${q}`, a, w, head, line: `${q} ✔ ${a} ✘ ${opts(w)}` })
+  }
+  const lines = (s: string) => s.split('\n').join(' / ')
+  const top = (kind: string, x: { title: Localized; translation: Localized }, ja: (string | undefined)[], words: readonly { ja: string; meaning: Localized }[] = []) =>
+    [
+      `${kind} (${level}): ${two(x.title)}`,
+      ...ja.filter((l): l is string => !!l).map(R),
+      `EN ${lines(x.translation.en)}`,
+      `ZH ${lines(x.translation.zhHant)}`,
+      ...(words.length ? [`WORDS ${words.map((g) => `${R(g.ja)} = ${two(g.meaning)}`).join('; ')}`] : []),
+    ].join('\n')
+  for (const s of sets) {
+    for (const p of s.passages) {
+      const n = p.notice
+      const table = n?.table && [n.table.head, ...n.table.rows].map((r) => `| ${r.join(' | ')} |`)
+      const head = top(p.format, p, [...p.text, ...(p.textB ? ['(second text)', ...p.textB] : []), n && `【${n.title}】`, ...(n?.lines ?? []), ...(table || [])], p.glossary)
+      p.questions.forEach((q, i) => add(p.id, i, head, R(q.q), q.explain, q.options, q.answer))
+    }
+    for (const c of s.cloze) c.blanks.forEach((b, i) => add(c.id, i, top('cloze', c, c.text), `blank ${i + 1}`, b.explain, b.options, b.answer))
+    for (const it of s.items) add(it.id, 0, top(it.format, it, [it.setup, ...it.script.map((l) => `${l.speaker}：${l.ja}`)], it.gloss), it.question ? R(it.question) : '(heard)', it.explain, it.options, it.answer)
+  }
+  return out
+}
+
 export function authored(): Row[] {
   const out: Row[] = []
   for (const l of LEVELS) {
@@ -155,7 +192,7 @@ export function authored(): Row[] {
     for (const it of d.listening)
       out.push(mc('listening', l, `listen:${it.id}`, `[${it.format}] ${[it.setup && P(it.setup), ...it.script.map((s) => `${s.speaker}：${P(s.ja)}`), it.question && `Q: ${P(it.question)}`].filter(Boolean).join(' / ')}`, it.options.map(P), it.answer))
   }
-  for (const l of LEVELS) out.push(...drillRows(l), ...extraRows(l))
+  for (const l of LEVELS) out.push(...drillRows(l), ...extraRows(l), ...textRows(l))
   for (const f of topicFiles())
     for (const at of f.levels)
       for (const s of at.sections)
@@ -675,6 +712,7 @@ export function controlRows(types: readonly string[]): Row[] {
     if (head && out.length > before) out[out.length - 1].head = head
   }
   // (Last, and with keys of their own: the keys above count on in the sets judged before.)
+  if (types.includes('text')) TEXT_CONTROLS.forEach(([head, q, a, w, bad], i) => out.push({ key: `control:text:${i}`, type: 'text', level: 'all', q, a, w, head, line: `${q} ✔ ${a} ✘ ${opts(w)}`, data: { bad } }))
   if (types.includes('sent')) EXTRA_CONTROLS.pattern.forEach(([q, a, w, bad], i) => out.push({ key: `control:pattern:${i}`, type: 'sent', level: 'all', q, a, w, line: `${q} ✔ ${a} ✘ ${opts(w)}`, data: { bad } }))
   return out.filter((r) => (r.data as { bad: string }).bad)
 }

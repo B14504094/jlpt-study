@@ -1,16 +1,34 @@
 /** Mock exams take the reading texts and recordings a learner has never met, then those met longest ago (lib/seenTexts.ts). */
 import { beforeEach, describe, expect, it } from 'vitest'
-import type { Guide, ListeningFile, ReadingFile } from '../src/data/schema.ts'
+import type { Guide, Level, ListeningFile, MockTexts, MoreTexts, ReadingFile, TextSet } from '../src/data/schema.ts'
 import { buildExport, parseExport } from '../src/lib/backup.ts'
-import { buildMock, type MockSection } from '../src/lib/mock.ts'
+import { buildMock, type MockContent, type MockSection } from '../src/lib/mock.ts'
 import { mulberry32 } from '../src/lib/rng.ts'
-import { cleanTexts, minuteNow, seenTexts, textOf, unseenFirst, type TextMap } from '../src/lib/seenTexts.ts'
+import { cleanTexts, minuteNow, moreSet, seenTexts, textOf, unseenFirst, type TextMap } from '../src/lib/seenTexts.ts'
 import { useAsked } from '../src/store/asked.ts'
 import { EMPTY_PROGRESS } from '../src/store/progress.ts'
 import { DEFAULT_SETTINGS } from '../src/store/settings.ts'
+import { isKnownItem } from '../src/lib/questions.ts'
+import { lessonData } from '../scripts/vite-lesson-data.ts'
+import { fileURLToPath } from 'node:url'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { dataFile, levelFiles } from './helpers.ts'
 
 const guide = dataFile<Guide>('guide.json')
+const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'] as const
+const optional = <T>(kind: string, level: Level) => (existsSync(`src/data/${kind}/${level.toLowerCase()}.json`) ? dataFile<T>(`${kind}/${level.toLowerCase()}.json`) : undefined)
+const contentOf = (level: Level): MockContent & { reading: ReadingFile } => ({
+  ...levelFiles(level),
+  level,
+  checkpoint: null,
+  reading: dataFile<ReadingFile>(`reading/${level.toLowerCase()}.json`),
+  listening: dataFile<ListeningFile>(`listening/${level.toLowerCase()}.json`).items,
+  exams: optional<MockTexts>('mock', level)?.sets,
+  more: optional<MoreTexts>('more', level),
+})
+const idsOf = (s: TextSet) => [...s.passages, ...s.cloze, ...s.items].map((x) => x.id)
+/** The levels with texts for exams only, and for how many exams. */
+const EXAMS = LEVELS.map((level) => [level, contentOf(level).exams?.length ?? 0] as const).filter(([, n]) => n)
 const textsOf = (sections: readonly MockSection[]) => [...new Set(sections.flatMap((s) => s.parts.flatMap((p) => p.questions.map(textOf))).filter((id) => id !== undefined))]
 
 describe('what a learner has met', () => {
@@ -56,8 +74,7 @@ describe('what a learner has met', () => {
 
 describe('mock exams', () => {
   for (const level of ['N5', 'N4', 'N3', 'N2', 'N1'] as const) {
-    const l = level.toLowerCase()
-    const content = { ...levelFiles(level), level, checkpoint: null, reading: dataFile<ReadingFile>(`reading/${l}.json`), listening: dataFile<ListeningFile>(`listening/${l}.json`).items }
+    const content = { ...contentOf(level), exams: undefined, more: undefined }
     const info = guide.levels.find((x) => x.level === level)!
     const mock = (seed: number, texts: TextMap) => textsOf(buildMock(content, info, mulberry32(seed), seenTexts(texts, {})))
     const all = [...content.reading.passages.map((p) => ({ id: p.id, kind: p.format as string })), ...content.reading.cloze.map((c) => ({ id: c.id, kind: 'cloze' })), ...content.listening.map((i) => ({ id: i.id, kind: `listen ${i.format}` }))]
@@ -77,4 +94,76 @@ describe('mock exams', () => {
       }
     })
   }
+})
+
+describe('texts that only exams show', () => {
+  const mock = (level: Level, seed: number, texts: TextMap) => textsOf(buildMock(contentOf(level), guide.levels.find((x) => x.level === level)!, mulberry32(seed), seenTexts(texts, {})))
+
+  it('there are two exams of them at N5 and N4', () => {
+    expect(Object.fromEntries(EXAMS)).toMatchObject({ N5: 2, N4: 2 })
+  })
+
+  for (const [level, exams] of EXAMS)
+    it(`${level}: after all the practice, the first ${exams} mock exam(s) show nothing met before, one set each`, () => {
+      const content = contentOf(level)
+      for (let seed = 1; seed <= 10; seed++) {
+        // Everything one can practise was done, long ago or today.
+        let texts: TextMap = Object.fromEntries([...idsOf({ ...content.reading, items: [...content.listening] }), ...(content.more ? idsOf(content.more) : [])].map((id, i) => [id, 1 + (i % 50)]))
+        for (let n = 0; n < exams; n++) {
+          const taken = mock(level, seed * 10 + n, texts)
+          expect(taken.filter((id) => texts[id])).toEqual([])
+          expect([...taken].sort()).toEqual(idsOf(content.exams![n]).sort())
+          texts = { ...texts, ...Object.fromEntries(taken.map((id) => [id, 100 + n])) }
+        }
+        // The next one takes what was met longest ago: here, none of the exam that has just been taken.
+        const later = mock(level, seed, texts)
+        expect(later.length).toBe(idsOf(content.exams![0]).length)
+        expect(later.filter((id) => texts[id] === 100 + exams - 1)).toEqual([])
+      }
+    })
+
+  it('are in no other file, not in the search, and no page or list knows them', () => {
+    const examIds = EXAMS.flatMap(([level]) => contentOf(level).exams!.flatMap(idsOf))
+    expect(new Set(examIds).size).toBe(examIds.length)
+    for (const id of examIds) expect(id).toMatch(/^n[1-5]-x[rcl]-\d{3}$/)
+    const files = (dir: string): string[] => readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? files(`${dir}/${e.name}`) : [`${dir}/${e.name}`]))
+    for (const f of files('src/data')) {
+      if (!f.endsWith('.json') || f.startsWith('src/data/mock/')) continue
+      expect(/n[1-5]-x[rcl]-\d/.test(readFileSync(f, 'utf8')), f).toBe(false)
+    }
+    const plugin = lessonData(fileURLToPath(new URL('..', import.meta.url)))
+    for (const level of LEVELS) expect((plugin.load as (this: unknown, id: string) => string).call({ addWatchFile() {} }, `\0virtual:lesson-data/search/${level.toLowerCase()}`)).not.toMatch(/n[1-5]-x[rcl]-\d/)
+    const none = { vocab: new Map(), grammar: new Map(), kanji: new Map() }
+    for (const id of examIds) expect(isKnownItem(id, none)).toBe(false)
+    // Only the mock exams load the file.
+    const loads = files('src').filter((f) => /\.tsx?$/.test(f) && /exams: true/.test(readFileSync(f, 'utf8')))
+    expect(loads).toEqual(['src/pages/Mock.tsx'])
+  })
+})
+
+describe('extra practice', () => {
+  const more = ['a', 'b', 'c', 'd'].map((id) => ({ id }))
+  const path = ['p', 'q'].map((id) => ({ id }))
+  const set = (times: Record<string, number>, last: string[] = [], seed = 1) => moreSet(more, path, 2, (id) => times[id] ?? 0, mulberry32(seed), last)
+
+  it('never met first; a text of the path only once it was met there, and never the set just finished', () => {
+    for (let seed = 0; seed < 20; seed++) {
+      expect(set({ a: 5, b: 6 }, [], seed).sort()).toEqual(['c', 'd'])
+      expect(set({ a: 5, b: 6, c: 7, d: 8 }, ['c', 'd'], seed)).toEqual(['a', 'b'])
+      // `p` was read on the path before all of these; `q` never: it is still a step to do.
+      expect(set({ a: 5, b: 6, c: 7, d: 8, p: 2 }, ['c', 'd'], seed)).toEqual(['p', 'a'])
+      expect(set({ a: 5, b: 6, c: 7, d: 8 }, ['a', 'b', 'c', 'd'], seed)).toEqual(['a', 'b'])
+    }
+  })
+
+  for (const level of ['N5', 'N4'] as const)
+    it(`${level}: as many of every kind as on the path, so the supply is twice what it was`, () => {
+      const content = contentOf(level)
+      const count = (s: TextSet) => {
+        const out: Record<string, number> = { cloze: s.cloze.length }
+        for (const x of [...s.passages, ...s.items]) out[x.format] = (out[x.format] ?? 0) + 1
+        return out
+      }
+      expect(count(content.more!)).toEqual(count({ ...content.reading, items: [...content.listening] }))
+    })
 })

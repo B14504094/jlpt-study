@@ -3,7 +3,7 @@ who F=Post office clerk|郵局人員 M=Man|男
 s 郵便局で男の人と女の人が話しています。 | At a post office, a man and a woman are talking. | 郵局裡，男人和女人正在說話。
 q 男の人は、このあとすぐ何をしますか。 | What does the man do right after this? | 男人接下來馬上要做什麼？
 M すみません。この荷物を国へ出したいんですが。 | Excuse me. I'd like to send this parcel to my country. | 不好意思，我想把這個包裹寄回國。
-F はい。中に何がありますか。 | Yes. What is in it? | 好的，裡面是什麼？
+F はい。中に何が入っていますか。 | Yes. What is in it? | 好的，裡面是什麼？
 M 本とセーターです。もう箱に入れました。 | Books and a sweater. I've already put them in the box. | 書和毛衣，已經裝進箱子裡了。
 F わかりました。じゃ、この紙に、箱の中のものを書いてください。お金はそのあとでいいです。 | All right. Then please write on this paper what is in the box. You can pay after that. | 知道了。那請在這張紙上寫下箱子裡的東西，錢等寫完再付就好。
 M はい。ペンを借りてもいいですか。 | Yes. May I borrow a pen? | 好。可以借一支筆嗎？
@@ -18,11 +18,11 @@ q 男の人は何階へ行きますか。 | Which floor does the man go to? | �
 M おはようございます。ニコニコ銀行の田中です。十時に中村さんに会います。 | Good morning. I'm Tanaka from Nikoniko Bank. I'm meeting Mr or Ms Nakamura at ten. | 早安，我是微笑銀行的田中。我十點和中村先生有約。
 F おはようございます。中村は今、四階の部屋にいます。 | Good morning. Nakamura is now in a room on the fourth floor. | 早安。中村現在在四樓的房間。
 M 四階ですね。 | The fourth floor, right? | 四樓對吧？
-F あ、でも、会うところは三階です。三階の右の部屋で待っていてください。中村もすぐに行きます。 | Ah, but the place for the meeting is on the third floor. Please wait in the room on the right on the third floor. Nakamura will come soon. | 啊，不過見面的地方在三樓。請在三樓右邊的房間等，中村馬上過去。
+F あ、でも、田中さんは三階へ行ってください。三階の右の部屋で待っていてください。中村もすぐに行きます。 | Ah, but please go to the third floor, and wait in the room on the right there. Nakamura will come soon. | 啊，不過田中先生請到三樓。請在三樓右邊的房間等，中村馬上過去。
 M わかりました。ありがとうございます。 | I see. Thank you. | 知道了，謝謝。
 keep
 o 一階 / 二階 / + 三階 / 四階
-! 会うところは三階です: he waits on the third floor. The fourth is only where Nakamura is now. | 「会うところは三階です」，他要在三樓等。四樓是中村現在所在的地方。
+! 三階へ行ってください: he waits on the third floor. The fourth is only where Nakamura is now. | 「三階へ行ってください」，他要在三樓等。四樓是中村現在所在的地方。
 
 =task #103 What to bring to the picnic | 野餐要帶什麼
 s 大学で男の学生と女の学生が話しています。 | At a university, two students are talking. | 大學裡，男學生和女學生正在說話。
@@ -35,7 +35,7 @@ F ありますよ。じゃ、それを持っていきますね。 | Yes, I have 
 o + カメラ / おにぎり / 果物 / 飲み物
 ! それを持っていきますね: それ is the camera. The food and the fruit are Yamada's and the man's part, and he brings the drinks by car. | 「それを持っていきますね」的「それ」是相機。吃的和水果由山田他們準備，飲料男學生開車載。
 
-=task #104 At the dentist's | 牙醫預約
+=task #104 The next appointment | 下次看診
 who F=Receptionist|櫃檯人員 M=Man|男
 s 病院で女の人と男の人が話しています。 | At a clinic, a woman and a man are talking. | 診所裡，女人和男人正在說話。
 q 男の人は次、いつ病院へ来ますか。 | When does the man come to the clinic next? | 男人下次什麼時候來診所？
@@ -88,11 +88,11 @@ q 男の人は何を切りますか。 | What does the man cut? | 男人要切�
 M 何かしましょうか。 | Shall I do something? | 要不要我做點什麼？
 F ありがとう。じゃ、野菜を洗ってください。 | Thank you. Then please wash the vegetables. | 謝謝。那請你洗蔬菜。
 M はい。洗いました。これ、全部切りますか。 | Yes. I've washed them. Shall I cut them all? | 好。洗好了。這些全部都要切嗎？
-F 大きい野菜は、私が切ります。あなたは、そこの卵とりんごを切ってください。 | I'll cut the big vegetables. You cut the eggs and the apple there, please. | 大的蔬菜我來切。請你切那邊的蛋和蘋果。
+F いいえ、野菜は私が切ります。そこのパンとりんごを切ってください。 | No, I'll cut the vegetables. Please cut the bread and the apple there. | 不用，蔬菜我來切。請你切那邊的麵包和蘋果。
 M わかりました。肉はどうしますか。 | All right. What about the meat? | 知道了。肉呢？
 F 肉は、今日は使いません。 | We're not using the meat today. | 肉今天不用。
-o + 卵とりんご / 野菜とりんご / 卵と肉 / 野菜と肉
-! そこの卵とりんごを切ってください. He only washed the vegetables, the woman cuts them, and the meat is not used today. | 「そこの卵とりんごを切ってください」。蔬菜他只負責洗，由女人切；肉今天不用。
+o + パンとりんご / 野菜とりんご / パンと肉 / 野菜と肉
+! そこのパンとりんごを切ってください. He only washed the vegetables, the woman cuts them, and the meat is not used today. | 「そこのパンとりんごを切ってください」。蔬菜他只負責洗，由女人切；肉今天不用。
 
 =point #109 Why he moved | 為什麼搬家
 s 会社で女の人と男の人が話しています。 | At a company, a woman and a man are talking. | 公司裡，女人和男人正在說話。
@@ -118,9 +118,9 @@ o + 動物園へ行きました / 山へ行きました / うちで休みまし�
 
 =point #111 How he gets to work | 怎麼上班
 s 女の人と男の人が話しています。 | A woman and a man are talking. | 女人和男人正在說話。
-q 男の人は今日、何で会社へ来ましたか。 | How did the man come to the office today? | 男人今天怎麼來公司的？
+q 男の人は今日、何に乗って会社へ来ましたか。 | What did the man take to get to the office today? | 男人今天坐什麼來公司？
 F おはようございます。今日も自転車ですか。 | Good morning. By bicycle again today? | 早安，今天也是騎腳踏車嗎？
-M いいえ、朝、雨が降っていましたから、自転車は乗りませんでした。 | No, it was raining this morning, so I didn't take the bicycle. | 沒有，早上在下雨，所以沒騎車。
+M いいえ、朝、雨が降っていましたから、自転車には乗りませんでした。 | No, it was raining this morning, so I didn't take the bicycle. | 沒有，早上在下雨，所以沒騎車。
 F じゃ、バスですか。 | By bus, then? | 那是坐公車？
 M バスを待っていましたけど、なかなか来ませんでした。それで、父の車で来ました。 | I waited for the bus, but it just didn't come. So I came in my father's car. | 我等了公車，可是一直不來。所以坐我爸爸的車來的。
 F そうですか。よかったですね。 | I see. That was lucky. | 這樣啊，太好了。
@@ -197,9 +197,9 @@ s 大学に有名な絵があります。写真を撮りたいです。大学の
 =utterance #119 Buying two | 要買兩個
 s パン屋にいます。このパンを二つ買いたいです。店の人に何と言いますか。 | You are in a bakery. You want two of these rolls. What do you say to the shop assistant? | 你在麵包店，想買兩個這種麵包。要對店員說什麼？
 + すみません、これを二つください。 | Excuse me, two of these, please. | 不好意思，這個請給我兩個。
-- すみません、これは二つありますか。 | Excuse me, are there two of these? | 不好意思，這個有兩個嗎？
+- すみません、これを二つあげましょうか。 | Excuse me, shall I give you two of these? | 不好意思，這個我送你兩個好嗎？
 - すみません、これを二つ売ってもいいですか。 | Excuse me, may I sell two of these? | 不好意思，這個我可以賣兩個嗎？
-! 〜を二つください is how you buy two. ありますか only asks whether there are two, and 売る is what the shop does. | 買兩個說「〜を二つください」。「ありますか」只是問有沒有兩個；「売る」是店家做的事。
+! 〜を二つください is how you buy two. あげましょうか offers to give them away, and 売る is what the shop does. | 買兩個說「〜を二つください」。「あげましょうか」是要送給對方；「売る」是店家做的事。
 
 =utterance #120 Going home before the others | 比別人早回家
 s 友達のうちで遊びました。もう九時ですから、帰ります。友達に何と言いますか。 | You have spent some time at a friend's home. It is nine now, so you are going home. What do you say to your friend? | 你在朋友家玩，已經九點了，要回家。要對朋友說什麼？
@@ -269,4 +269,4 @@ M 土曜日も働いていますか。 | Do you work on Saturdays too? | 你星�
 + いいえ、休みは土曜日と日曜日です。 | No, I'm off on Saturdays and Sundays. | 沒有，我星期六和星期天休息。
 - いいえ、銀行で働いています。 | No, I work at a bank. | 沒有，我在銀行工作。
 - はい、日曜日は忙しくないです。 | Yes, I'm not busy on Sundays. | 對，我星期天不忙。
-! The question is about Saturdays: no, that is a day off. 銀行で tells where, and the last one speaks of Sundays. | 問的是星期六，回答不是，星期六是休息日。「銀行で」說的是在哪裡工作；最後一句說的是星期天。
+! The question is about Saturdays: no, that is a day off. 銀行で tells where, and 日曜日は speaks of Sundays. | 問的是星期六，回答不是，星期六是休息日。「銀行で」說的是在哪裡工作；「日曜日は」說的是星期天。

@@ -707,7 +707,7 @@ const choiceQuestion = z.strictObject({
 })
 
 export const ReadingPassageSchema = z.strictObject({
-  id: z.string().regex(/^n[1-5]-rd-\d{3}$/),
+  id: z.string().regex(/^n[1-5]-(rd|xr)-\d{3}$/),
   format: z.enum(READING_FORMATS),
   title: LocalizedSchema,
   /** Paragraphs. For information retrieval this is the short lead-in before the notice (may be empty). */
@@ -730,7 +730,7 @@ export type ReadingPassage = z.infer<typeof ReadingPassageSchema>
 
 /** Text grammar (文章の文法): a passage with numbered blanks （１）（２）… */
 export const ClozeSchema = z.strictObject({
-  id: z.string().regex(/^n[1-5]-cz-\d{3}$/),
+  id: z.string().regex(/^n[1-5]-(cz|xc)-\d{3}$/),
   title: LocalizedSchema,
   text: z.array(text).min(1),
   translation: LocalizedSchema,
@@ -757,7 +757,7 @@ export const SPEAKERS = ['N', 'M', 'F', 'M2', 'F2'] as const
 export type Speaker = (typeof SPEAKERS)[number]
 
 export const ListeningItemSchema = z.strictObject({
-  id: z.string().regex(/^n[1-5]-ls-\d{3}$/),
+  id: z.string().regex(/^n[1-5]-(ls|xl)-\d{3}$/),
   format: z.enum(LISTENING_FORMATS),
   title: LocalizedSchema,
   /** Read by the narrator first: the situation (and for 発話表現 the question 何と言いますか). */
@@ -781,6 +781,17 @@ export type ListeningItem = z.infer<typeof ListeningItemSchema>
 
 export const ListeningFileSchema = z.strictObject({ level: LevelSchema, items: z.array(ListeningItemSchema).min(1) })
 export type ListeningFile = z.infer<typeof ListeningFileSchema>
+
+// ---------- texts for mock exams only, and extra practice (content/texts) ----------
+
+const textSet = { passages: z.array(ReadingPassageSchema), cloze: z.array(ClozeSchema), items: z.array(ListeningItemSchema) }
+/** Texts and recordings that only mock exams show, in sets of one exam each. In a file of their own: practice never loads it. */
+export const MockTextsSchema = z.strictObject({ level: LevelSchema, sets: z.array(z.strictObject(textSet)).min(1) })
+export type MockTexts = z.infer<typeof MockTextsSchema>
+/** More to practise (「再練一組」), beside the texts of the study path. */
+export const MoreTextsSchema = z.strictObject({ level: LevelSchema, ...textSet })
+export type MoreTexts = z.infer<typeof MoreTextsSchema>
+export type TextSet = Omit<MoreTexts, 'level'>
 
 // ---------- JLPT guide ----------
 
@@ -1035,6 +1046,8 @@ export const ManifestSchema = z.strictObject({
       /** Passages per reading format, plus text-grammar (cloze) passages. */
       reading: z.partialRecord(z.enum(MANIFEST_READING), count),
       listening: z.partialRecord(z.enum(LISTENING_FORMATS), count),
+      /** Passages and recordings beside those of the path, for 「再練一組」. */
+      more: z.strictObject({ reading: z.partialRecord(z.enum(MANIFEST_READING), count), listening: z.partialRecord(z.enum(LISTENING_FORMATS), count) }).optional(),
       topics: z.partialRecord(TopicIdSchema, z.strictObject({ sections: count, quiz: count })),
       /** Steps on the path of each kind of reader (lib/readerPath.ts): how much work a level is, without its files. */
       steps: z.strictObject({ other: count, chinese: count }),

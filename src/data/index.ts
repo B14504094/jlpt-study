@@ -22,10 +22,13 @@ import {
   type ListeningItem,
   type Localized,
   type Manifest,
+  type MockTexts,
+  type MoreTexts,
   type OldWord,
   type PathFile,
   type ReadingFile,
   type StrokeFile,
+  type TextSet,
   type TopicFile,
   type TopicId,
   type TopicIndex,
@@ -45,6 +48,9 @@ export const topicIndex = topicIndexJson as TopicIndex
 const checkpointFiles = import.meta.glob<CheckpointData>('./checkpoint/*.json', { import: 'default' })
 const readingFiles = import.meta.glob<ReadingFile>('./reading/*.json', { import: 'default' })
 const listeningFiles = import.meta.glob<ListeningFile>('./listening/*.json', { import: 'default' })
+// Texts that only mock exams show, and extra practice (content/texts): nothing but the pages for them loads these.
+const mockFiles = import.meta.glob<MockTexts>('./mock/*.json', { import: 'default' })
+const moreFiles = import.meta.glob<MoreTexts>('./more/*.json', { import: 'default' })
 const pathFiles = import.meta.glob<PathFile>('./path/*.json', { import: 'default' })
 const topicFiles = import.meta.glob<TopicFile>('./topics/*.json', { import: 'default' })
 
@@ -95,6 +101,10 @@ export interface LevelData {
   kanjiById: Map<string, Kanji>
   reading: ReadingFile | null
   listening: ListeningItem[]
+  /** The texts that only mock exams show, one set for each exam. */
+  exams?: TextSet[]
+  /** Extra practice beside the study path. */
+  more?: TextSet | null
   path: PathFile | null
 }
 
@@ -111,6 +121,8 @@ export interface LevelScope {
   checkpoint?: boolean
   reading?: boolean
   listening?: boolean
+  /** What only a mock exam takes: its own texts, and the extra practice. */
+  exams?: boolean
 }
 
 export function levelInfo(level: Level) {
@@ -156,9 +168,9 @@ export function topicsAt(level: Level, reader: Reader): TopicIndex {
 }
 
 /** One of the files of `import.meta.glob` (`./reading/n5.json`), or `fallback` when there is none. */
-function load<T>(files: Record<string, () => Promise<T>>, kind: string, level: Level, fallback: T): Promise<T> {
+function load<T>(files: Record<string, () => Promise<T>>, kind: string, level: Level, fallback: T, optional = false): Promise<T> {
   const file = files[`./${kind}/${codeOf(level)}.json`]
-  return file ? cached(levelFiles as Map<string, Promise<T>>, `${kind}/${level}`, () => loadLevelFile(kind, level, file)) : Promise.resolve(fallback)
+  return file ? cached(levelFiles as Map<string, Promise<T>>, `${kind}/${level}`, () => loadLevelFile(kind, level, file, optional)) : Promise.resolve(fallback)
 }
 const levelFiles = new Map<string, Promise<unknown>>()
 
@@ -236,6 +248,9 @@ export function loadSkills(level: Level): Promise<SkillData> {
     ]).then(([reading, listeningFile]) => ({ level, reading, listening: listeningFile?.items ?? [] })),
   )
 }
+
+/** Extra practice in reading and listening; null when the level has none (the manifest says so: `more`). */
+export const loadMore = (level: Level): Promise<MoreTexts | null> => load<MoreTexts | null>(moreFiles, 'more', level, null)
 
 export type GrammarIndex = ReadonlyMap<string, LevelOutline['grammar'][number]>
 let grammarIndexPromise: Promise<GrammarIndex> | undefined
@@ -346,7 +361,9 @@ export function loadConjVocabOf(levels: readonly Level[]): Promise<VocabItem[]> 
 export async function loadLevel(level: Level, scope: LevelScope): Promise<LevelData> {
   // (A quiz on every lesson has every verb.)
   const allWords = scope.vocab === 'all' || new Set(scope.vocab).size === lessonsOf('vocab', level).length
-  const [lessons, verbs, grammar, kanji, checkpoint, reading, listening, path] = await Promise.all([
+  // (Without a connection, and until they are saved after an update, an exam does without them: it was so before they came.)
+  const orNot = <T>(p: Promise<T | null>) => p.catch(() => null)
+  const [lessons, verbs, grammar, kanji, checkpoint, reading, listening, path, exams, more] = await Promise.all([
     loadLessons<VocabItem>('vocab', level, scope.vocab),
     scope.verbs && !allWords ? loadConjVocab(level) : [],
     loadLessons<GrammarPoint>('grammar', level, scope.grammar),
@@ -355,8 +372,10 @@ export async function loadLevel(level: Level, scope: LevelScope): Promise<LevelD
     scope.reading ? load<ReadingFile | null>(readingFiles, 'reading', level, null) : null,
     scope.listening ? load<ListeningFile | null>(listeningFiles, 'listening', level, null) : null,
     scope.path ? loadPath(level) : null,
+    scope.exams ? orNot(load<MockTexts | null>(mockFiles, 'mock', level, null, true)) : null,
+    scope.exams ? orNot(load<MoreTexts | null>(moreFiles, 'more', level, null, true)) : null,
   ])
-  return levelData(level, { vocab: withWords(lessons, verbs), grammar, kanji, checkpoint, reading, listening: listening?.items ?? [], path })
+  return levelData(level, { vocab: withWords(lessons, verbs), grammar, kanji, checkpoint, reading, listening: listening?.items ?? [], path, ...(exams && { exams: exams.sets }), ...(more && { more }) })
 }
 
 const levelData = (level: Level, x: Omit<LevelData, 'level' | 'vocabById' | 'grammarById' | 'kanjiById'>): LevelData => ({

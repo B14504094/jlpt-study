@@ -92,6 +92,20 @@
         "utterance": 6,
         "quick": 8
       },
+      "more": {
+        "reading": {
+          "short": 4,
+          "medium": 3,
+          "info": 2,
+          "cloze": 2
+        },
+        "listening": {
+          "task": 8,
+          "point": 7,
+          "utterance": 6,
+          "quick": 8
+        }
+      },
       "topics": {
         "pronunciation": {
           "sections": 8,
@@ -295,6 +309,20 @@
         "point": 8,
         "utterance": 6,
         "quick": 9
+      },
+      "more": {
+        "reading": {
+          "short": 5,
+          "medium": 3,
+          "info": 2,
+          "cloze": 2
+        },
+        "listening": {
+          "task": 9,
+          "point": 8,
+          "utterance": 6,
+          "quick": 9
+        }
       },
       "topics": {
         "particles": {

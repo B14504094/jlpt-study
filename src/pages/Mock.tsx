@@ -25,7 +25,7 @@ import { StepNav } from './StepNav.tsx'
 
 export function MockPage() {
   const level = parseLevelParam(useParams().level)
-  const state = useLoad(level, () => Promise.all([loadLevel(level!, { vocab: 'all', grammar: 'all', checkpoint: true, reading: true, listening: true }), loadGuide()]).then(([data, guide]) => ({ data, guide })))
+  const state = useLoad(level, () => Promise.all([loadLevel(level!, { vocab: 'all', grammar: 'all', checkpoint: true, reading: true, listening: true, exams: true }), loadGuide()]).then(([data, guide]) => ({ data, guide })))
   if (!level) return <NotFound />
   return <Loaded state={state}>{({ data, guide }) => <MockBody key={level} data={data} guide={guide} />}</Loaded>
 }

@@ -80,7 +80,7 @@ test.describe('computer', () => {
   for (const showBoth of [false, true])
     test(`Chinese: titles, menus and the sidebar show no English (show both languages: ${showBoth})`, async ({ page }) => {
       await start(page, { lang: 'zh-Hant', showBoth, unlockAll: true })
-      const routes = ['', 'path/N5', 'path/N1', 'learn', 'level/N5?tab=grammar', 'level/N5?tab=kanji', 'level/N4?tab=conjugation', 'level/N5/grammar/1', 'level/N5/reading/short', 'level/N5/listening/task', 'level/N5/conjugation/masu', 'grammar/n5-g-001', 'word/n5-v-0323', 'search?q=%E5%8A%A9%E8%A9%9E', 'kana', 'kana/drill', 'topic/numbers?level=N5', 'topic/particles/drill/N5', 'guide/N5', 'conjugation', 'quiz?level=N5']
+      const routes = ['', 'path/N5', 'path/N1', 'learn', 'level/N5?tab=grammar', 'level/N5?tab=kanji', 'level/N4?tab=conjugation', 'level/N5/grammar/1', 'level/N5/reading/short', 'level/N5/listening/task', 'level/N5/reading/info/more', 'level/N5/listening/point/more', 'level/N5/conjugation/masu', 'grammar/n5-g-001', 'word/n5-v-0323', 'search?q=%E5%8A%A9%E8%A9%9E', 'kana', 'kana/drill', 'topic/numbers?level=N5', 'topic/particles/drill/N5', 'guide/N5', 'conjugation', 'quiz?level=N5']
       for (const route of routes) {
         await page.goto(`./#/${route}`)
         await expect(page.locator('main h1').first()).toBeAttached()

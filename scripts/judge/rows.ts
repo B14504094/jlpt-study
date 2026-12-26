@@ -33,8 +33,8 @@ export function writeBatches(set: string, rows: readonly Row[], max = MAX) {
   for (const type of types) {
     let cur: (typeof batches)[number] | undefined
     for (const r of rows.filter((x) => x.type === type)) {
-      const size = r.line.length + (r.head?.length ?? 0)
-      if (!cur || cur.size + size > (['drill', 'sent', 'talk'].includes(type) ? Math.min(max, DRILL_CHARS) : max)) batches.push((cur = { type, rows: [], size: 0 }))
+      const size = r.line.length + (r.type === 'text' && r.head === cur?.rows.at(-1)?.head ? 0 : (r.head?.length ?? 0))
+      if (!cur || cur.size + size > (['drill', 'sent', 'talk', 'text'].includes(type) ? Math.min(max, DRILL_CHARS) : max)) batches.push((cur = { type, rows: [], size: 0 }))
       cur.rows.push(r)
       cur.size += size
     }
@@ -51,10 +51,14 @@ export function writeBatches(set: string, rows: readonly Row[], max = MAX) {
     const plant = (from: readonly Row[], n: number) => {
       for (let k = 0; k < Math.min(n, from.length); k++) {
         const c = from[Math.floor(rng() * from.length)]
-        if (!b.rows.includes(c)) b.rows.splice(1 + Math.floor(rng() * b.rows.length), 0, c)
+        if (b.rows.includes(c)) continue
+        let at = 1 + Math.floor(rng() * b.rows.length)
+        // (Not between two questions of one text.)
+        while (at < b.rows.length && b.rows[at].head && b.rows[at].head === b.rows[at - 1].head) at++
+        b.rows.splice(at, 0, c)
       }
     }
-    plant(mine, ['drill', 'sent', 'talk'].includes(b.type) ? 5 : 3)
+    plant(mine, b.type === 'text' ? 4 : ['drill', 'sent', 'talk'].includes(b.type) ? 5 : 3)
     // Among the talks always some whose Chinese nobody would say.
     if (b.type === 'talk') plant(mine.filter((c) => (c.data as { bad: string }).bad === 'ZH'), 4)
   }

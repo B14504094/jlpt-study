@@ -38,15 +38,14 @@ o + 朝、空が明るくなる時間です。 / 夕方、空が暗くなる時�
 p 駅の前の旅行会社に、これがあります。 | This is at the travel agency in front of the station. | 車站前的旅行社有這張傳單。
 n 夏の一日バス旅行 | One-day bus trips in summer | 夏天的一日巴士旅行
 l バスは駅の前から出ます。帰りも駅の前に着きます。 | The buses leave from in front of the station and come back to the same place. | 巴士從車站前出發，回程也在車站前下車。
-l 子供のお金は半分です。 | Children pay half. | 小孩半價。
-l 行きたい人は、旅行の一週間前に電話をください。 | If you want to go, please call one week before the trip. | 想參加的人請在旅行的一個星期前打電話來。
+l 子供は半分のお金で行くことができます。 | Children pay half. | 小孩半價。
+l 行きたい人は、先に電話をください。 | If you want to go, please call first. | 想參加的人請先打電話來。
 h 番号 / 行く所 / 出る時間 / 帰る時間 / お金 | Number / Where / Leaves / Back / Price | 編號 / 地點 / 出發 / 回來 / 費用
 r 1 / 海（泳ぐことができます） / 8:00 / 19:00 / 4,500円 | 1 / Sea (you can swim) / 8:00 / 19:00 / 4,500 yen | 1 / 海邊（可以游泳） / 8:00 / 19:00 / 4,500日圓
 r 2 / 海と古い町 / 9:00 / 17:30 / 4,800円 | 2 / Sea and an old town / 9:00 / 17:30 / 4,800 yen | 2 / 海邊和老街 / 9:00 / 17:30 / 4,800日圓
-r 3 / 山と大きい池 / 8:30 / 17:00 / 3,900円 | 3 / Mountains and a big lake / 8:30 / 17:00 / 3,900 yen | 3 / 山和大池塘 / 8:30 / 17:00 / 3,900日圓
+r 3 / 山と大きい池 / 8:30 / 17:00 / 3,900円 | 3 / Mountains and a big pond / 8:30 / 17:00 / 3,900 yen | 3 / 山和大池塘 / 8:30 / 17:00 / 3,900日圓
 r 4 / 海と動物園 / 10:00 / 17:00 / 6,000円 | 4 / Sea and a zoo / 10:00 / 17:00 / 6,000 yen | 4 / 海邊和動物園 / 10:00 / 17:00 / 6,000日圓
 g 旅行会社 = travel agency | 旅行社
-g 一週間前 = one week before | 一個星期前
 g 動物園 = zoo | 動物園
 g 帰り = the way back | 回程
 q 大人のキムさんは、海へ行きたいです。お金は五千円までです。午後六時に、駅で友達に会います。キムさんはどの旅行に行きますか。
@@ -54,7 +53,7 @@ o + 2番の旅行 / 1番の旅行 / 3番の旅行 / 4番の旅行
 ! Trips 1, 2 and 4 go to the sea. Number 1 is back only at 19:00, after the meeting at six, and number 4 costs 6,000 yen. Number 2 costs 4,800 yen and is back at 17:30. | 去海邊的有1、2、4號。1號晚上七點才回來，趕不上六點的約；4號要6,000日圓，超過五千。2號是4,800日圓，五點半就回來。
 
 =cloze #002 My father's cooking | 爸爸做的菜
-p 父は料理（１）とても上手です。会社が休みの日は、いつも台所で何か作っています。 | My father is very good at cooking. On his days off he is always making something in the kitchen. | 我爸爸很會做菜。公司休息的日子，他總是在廚房做些什麼。
+p 父は料理（１）とても上手です。会社が休みの日は、いつも台所で何か作っています。 | My father is very good at cooking. On his days off he is always making something in the kitchen. | 我爸爸很會做菜。公司放假的日子，他總是在廚房做些什麼。
 p 父の料理はきれいですから、私たちはいつも（２）まえに写真を撮ります。 | His dishes look beautiful, so we always take a photo before we eat. | 爸爸做的菜很漂亮，所以我們總是在吃之前拍照。
 p 先週の日曜日は、りんごのお菓子を作りました。でも、父は砂糖を（３）。とても甘くて、母も私も少しだけ食べました。父は「ごめん、ごめん。次は（４）おいしいのを作るよ」と言いました。 | Last Sunday he made an apple dessert. But he put in too much sugar. It was very sweet, and Mum and I ate only a little. He said, "Sorry, sorry. Next time I'll make a better one." | 上星期天，他做了蘋果點心。可是爸爸糖放太多了，非常甜，媽媽和我都只吃了一點。爸爸說：『抱歉抱歉，下次我會做更好吃的。』
 o + が / を / に / で
@@ -72,7 +71,7 @@ s 教室で先生と学生が話しています。 | In a classroom, the teacher
 q 学生はうちで何をしなければなりませんか。 | What does the student have to do at home? | 學生在家必須做什麼？
 F 来週の火曜日は授業がありません。でも、宿題がありますよ。 | There is no class next Tuesday. But there is homework. | 下星期二不上課，不過有作業喔。
 M 先生、また漢字の練習ですか。 | Is it kanji practice again? | 老師，又是練習漢字嗎？
-F いいえ、漢字はもういいです。家族の写真を一枚見て、作文を書いてください。 | No, no more kanji. Please look at one photo of your family and write a composition. | 不是，漢字已經可以了。請看一張家人的照片，寫一篇作文。
+F いいえ、漢字はもういいです。家族の写真を一枚見て、作文を書いてください。 | No, no more kanji. Please look at one photo of your family and write a composition. | 不是，漢字就不用了。請看一張家人的照片，寫一篇作文。
 M 写真も持ってきますか。 | Do we bring the photo too? | 照片也要帶來嗎？
 F 写真は要りません。作文だけ、木曜日に出してください。 | We don't need the photo. Just hand in the composition on Thursday. | 照片不用。只要在星期四交作文就好。
 o + 作文を書きます / 漢字を練習します / 写真を撮ります / 本を読みます
@@ -105,8 +104,8 @@ o + 箸 / お皿 / コップ / 花瓶
 =task #028 Packing a bag | 整理行李
 s うちで女の人と男の人が話しています。明日、二人は飛行機に乗ります。 | At home, a woman and a man are talking. Tomorrow they are taking a plane. | 家裡，女人和男人正在說話。明天兩個人要坐飛機。
 q 男の人は小さいかばんに何を入れますか。 | What does the man put in the small bag? | 男人要在小包包裡放什麼？
-M このかばんに全部入れました。 | I've put everything in this bag. | 我把東西全部放進這個行李箱了。
-F 薬もその大きいかばんですか。飛行機の中で飲むでしょう？ | The medicine too, in that big one? You take it on the plane, don't you? | 藥也放在那個大的裡面嗎？你在飛機上要吃吧？
+M このかばんに全部入れたよ。 | I've put everything in this bag. | 我把東西全部放進這個行李箱了。
+F 薬もその大きいかばんに入れたの？飛行機の中で飲むでしょう？ | The medicine too, in that big one? You take it on the plane, don't you? | 藥也放在那個大的裡面嗎？你在飛機上要吃吧？
 M あ、そうだね。小さいかばんに入れるよ。それから、本も。 | Oh, right. I'll put it in the small one. And a book too. | 啊，對喔。我放到小包包裡。還有書也是。
 F 本は私が二冊持っているから、要らないよ。それより、上着は？飛行機の中は寒いよ。 | I have two books, so you don't need one. But what about a jacket? It's cold on the plane. | 書我帶了兩本，不用了。倒是外套呢？飛機上很冷喔。
 M 上着は着ていくから、大丈夫。じゃ、これだけだね。 | I'll be wearing my jacket, so that's fine. Then it's just this. | 外套我會穿著去，沒問題。那就只有這個了。
@@ -116,7 +115,7 @@ o + 薬 / 薬と本 / 本と上着 / 薬と上着
 =task #029 The coffee machine | 咖啡機
 s 会社で女の人と男の人が話しています。 | At a company, a woman and a man are talking. | 公司裡，女人和男人正在說話。
 q 女の人はどのボタンを押しますか。 | Which button does the woman press? | 女人要按哪一個按鈕？
-F すみません、コーヒーを飲みたいんですが、どのボタンを押しますか。 | Excuse me, I'd like a coffee. Which button do I press? | 不好意思，我想喝咖啡，要按哪個按鈕？
+F すみません、コーヒーを飲みたいんですが、どのボタンですか。 | Excuse me, I'd like a coffee. Which button is it? | 不好意思，我想喝咖啡，要按哪個按鈕？
 M ここにカップを置いて、ボタンを押します。赤いのは熱いコーヒー、青いのは冷たいコーヒーです。 | Put a cup here and press a button. The red one is hot coffee, the blue one is cold coffee. | 把杯子放在這裡，然後按按鈕。紅色的是熱咖啡，藍色的是冰咖啡。
 F この白いボタンは？ | And this white button? | 這個白色按鈕呢？
 M それは熱い牛乳です。緑のはお茶です。 | That's hot milk. The green one is tea. | 那是熱牛奶。綠色的是茶。
@@ -157,7 +156,7 @@ M いいえ、仕事は英語だけです。 | No, at work it's only English. | 
 F じゃ、旅行ですか。 | For travelling, then? | 那是為了旅行嗎？
 M いいえ、兄の奥さんが台湾の人なんです。奥さんは日本語が上手ですけど、奥さんの両親は日本語がわかりません。二人と話したいんです。 | No, my elder brother's wife is Taiwanese. She speaks good Japanese, but her parents don't understand it. I want to talk with the two of them. | 不是，我嫂嫂是台灣人。她日文很好，但是她爸媽不懂日文。我想和他們兩位說話。
 F それは大切ですね。 | That's important. | 那很重要呢。
-o + 奥さんの両親と話したいから / 奥さんと中国語で話したいから / 仕事で使うから / 台湾を旅行したいから
+o + お兄さんの奥さんの両親と話したいから / お兄さんの奥さんと中国語で話したいから / 仕事で使うから / 台湾を旅行したいから
 ! He wants to talk with the parents of his brother's wife, who understand no Japanese (二人と話したいんです). She herself speaks Japanese well, his work needs only English, and to travelling he says いいえ. | 他想和嫂嫂的爸媽說話，他們不懂日文（「二人と話したいんです」）。嫂嫂日文很好，工作只用英文，問到旅行時他回答「いいえ」。
 
 =point #033 At the department store | 在百貨公司
@@ -170,7 +169,7 @@ F 帽子だけ買いました。それから、駅の前の店でお菓子を買
 o + 帽子 / コート / 靴 / 帽子とお菓子
 ! 帽子だけ買いました: only a hat. The coats were too expensive and the shoes too small, and the sweets were from a shop in front of the station. | 「帽子だけ買いました」，只買了帽子。大衣太貴，鞋子太小；點心是在車站前的店買的，不是百貨公司。
 
-=point #034 How many go to the lake | 幾個人去
+=point #034 How many go to the mountains | 幾個人去
 s 大学で男の学生と女の学生が話しています。 | At a university, two students are talking. | 大學裡，男學生和女學生正在說話。
 q 明日、何人で山へ行きますか。 | How many people are going to the mountains tomorrow? | 明天總共幾個人去山上？
 M 明日の山、五人で行くんですね。 | So five of us are going to the mountains tomorrow. | 明天去山上，是五個人去對吧。
@@ -208,14 +207,14 @@ o + ホテルで働きました / 国へ帰りました / 海で泳ぎました 
 who F=Customer|客人 M=Shop assistant|店員
 s 女の人が店に電話をかけています。 | A woman is calling a shop. | 女人正在打電話到店裡。
 q 店は今日、何時に閉まりますか。 | At what time does the shop close today? | 店今天幾點關門？
-F もしもし、店は八時まで開いていますか。 | Hello, are you open until eight? | 喂，請問你們營業到八點嗎？
+F もしもし、そちらは八時まで開いていますか。 | Hello, are you open until eight? | 喂，請問你們營業到八點嗎？
 M いつもは八時までですが、日曜日は六時に閉まります。 | Usually until eight, but on Sundays we close at six. | 平常到八點，不過星期天六點關門。
 F 今日は土曜日ですから、大丈夫ですね。 | Today is Saturday, so it's all right, isn't it? | 今天是星期六，所以沒問題吧。
-M すみません、今日は店の人が少ないので、七時に閉めます。 | I'm sorry, today we have few staff, so we close at seven. | 不好意思，今天店裡人手少，七點就關門。
+M すみません、今日は休みの人が多いので、七時に閉めます。 | I'm sorry, many of our staff are off today, so we close at seven. | 不好意思，今天請假的人很多，七點就關門。
 F わかりました。じゃ、六時ごろ行きます。 | All right. Then I'll come at about six. | 知道了，那我六點左右過去。
 keep
 o 五時 / 六時 / + 七時 / 八時
-! Today they close at seven, because there are few staff. Eight is the usual time, and six the time on Sundays and also when she wants to come. | 今天因為店裡人手少，七點關門。八點是平常的時間，六點是星期天的時間，也是她打算過去的時間。
+! Today they close at seven, because many of the staff are off. Eight is the usual time, and six the time on Sundays and also when she wants to come. | 今天因為請假的人多，七點關門。八點是平常的時間，六點是星期天的時間，也是她打算過去的時間。
 
 =utterance #038 A friend with a headache | 頭痛的朋友
 s 友達は頭が痛いです。薬がありません。友達に何と言いますか。 | Your friend has a headache and no medicine. What do you say? | 朋友頭痛，沒有藥。你要對朋友說什麼？
@@ -262,9 +261,9 @@ F 週末は何をしますか。 | What are you doing at the weekend? | 週末�
 =quick #044 Is this the right train | 是不是這班車
 M すみません、この電車は大阪へ行きますか。 | Excuse me, does this train go to Osaka? | 不好意思，這班電車到大阪嗎？
 + いいえ、向こうの電車ですよ。 | No, it's the train over there. | 不到，是對面那班車喔。
-- はい、一緒に行きましょう。 | Yes, let's go together. | 好，我們一起去吧。
-- 一時間ぐらいかかります。 | It takes about an hour. | 大概要一個小時。
-! The question is whether this is the right train: the answer says no and shows the right one. 行きましょう answers an invitation, and 一時間 tells how long it takes. | 問的是這班車有沒有到，回答不是並告訴對方是哪一班。「行きましょう」是回答邀約；「一時間」說的是要多久。
+- はい、大阪は初めてです。 | Yes, it is my first time in Osaka. | 對，我是第一次去大阪。
+- いいえ、電車は好きじゃありません。 | No, I don't like trains. | 不，我不喜歡坐電車。
+! The question is whether this is the right train: the answer says no and shows the right one. 初めてです tells whether you have been there before, and 好きじゃありません tells what you like. | 問的是這班車有沒有到，回答不是並告訴對方是哪一班。「初めてです」說的是以前有沒有去過；「好きじゃありません」說的是喜不喜歡。
 
 =quick #045 The new teacher's name | 新老師的名字
 F 新しい先生の名前、もう覚えましたか。 | Have you learnt the new teacher's name yet? | 新老師的名字，你記住了嗎？

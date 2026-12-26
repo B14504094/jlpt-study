@@ -10,7 +10,8 @@ import { shuffle, type Rng } from './rng.ts'
 /** Id → the minute it was last shown. */
 export type TextMap = Readonly<Record<string, number>>
 
-const TEXT_ID = /^n[1-5]-(rd|cz|ls)-\d{3}$/
+// (`x…`: texts that only mock exams show, content/texts.)
+const TEXT_ID = /^n[1-5]-(rd|cz|ls|xr|xc|xl)-\d{3}$/
 export const isTextId = (id: string) => TEXT_ID.test(id)
 
 /** The reading text or recording a question is about. */
@@ -31,5 +32,20 @@ export const NEVER_SEEN: SeenAt = () => 0
 export const seenTexts = (texts: TextMap, done: Readonly<Record<string, { at: number }>>): SeenAt => (id) =>
   Math.max(texts[id] ?? 0, id in done ? Math.max(1, Math.floor(done[id].at / 60_000)) : 0)
 
-/** All of them, in the order to show them: never met first, then longest ago; those met together in any order. */
-export const unseenFirst = <T extends { id: string }>(all: readonly T[], seenAt: SeenAt, rng: Rng): T[] => shuffle(all, rng).sort((a, b) => seenAt(a.id) - seenAt(b.id))
+/**
+ * All of them, in the order to show them: never met first, then longest ago; those met together in any order. `rank`:
+ * among those never met the lower ones come first (the exam a text was written for).
+ */
+export const unseenFirst = <T extends { id: string }>(all: readonly T[], seenAt: SeenAt, rng: Rng, rank: (id: string) => number = () => 0): T[] =>
+  shuffle(all, rng).sort((a, b) => seenAt(a.id) - seenAt(b.id) || (seenAt(a.id) ? 0 : rank(a.id) - rank(b.id)))
+
+/**
+ * A set of extra practice (「再練一組」): texts never met; once none is left, those met longest ago, and among them those of
+ * the study path that were met. `last`: the set just finished, which does not come again at once.
+ */
+export function moreSet(more: readonly { id: string }[], path: readonly { id: string }[], n: number, seenAt: SeenAt, rng: Rng, last: readonly string[] = []): string[] {
+  const pool = [...more, ...path.filter((x) => seenAt(x.id) > 0)]
+  const just = new Set(last)
+  const inOrder = (xs: typeof pool) => unseenFirst(xs, seenAt, rng).map((x) => x.id)
+  return [...inOrder(pool.filter((x) => !just.has(x.id))), ...inOrder(pool.filter((x) => just.has(x.id)))].slice(0, n)
+}

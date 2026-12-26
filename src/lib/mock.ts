@@ -18,6 +18,7 @@ import {
   type ReadingFile,
   type ReadingFormat,
   type TestSection,
+  type TextSet,
   type VocabItem,
 } from '../data/schema.ts'
 import {
@@ -107,8 +108,24 @@ export interface MockContent {
   checkpoint: CheckpointData | null
   reading: ReadingFile | null
   listening: readonly ListeningItem[]
+  /** Texts that only exams show, one set for each of the first exams. */
+  exams?: readonly TextSet[] | null
+  /** Extra practice beside the study path (「再練一組」). */
+  more?: TextSet | null
   /** Kanji of this level and the easier ones (readings for the kanji-writing options). */
   kanji?: readonly Kanji[]
+}
+
+/** Every text and recording an exam can take, and the exam it was written for (0, 1 …; those of practice come after them). */
+function allTexts({ reading, listening, exams, more }: MockContent) {
+  const sets = [...(exams ?? []), { passages: reading?.passages ?? [], cloze: reading?.cloze ?? [], items: listening }, ...(more ? [more] : [])]
+  const order = new Map((exams ?? []).flatMap((s, i) => [...s.passages, ...s.cloze, ...s.items].map((x) => [x.id, i] as const)))
+  return {
+    passages: sets.flatMap((s) => s.passages),
+    cloze: sets.flatMap((s) => s.cloze),
+    items: sets.flatMap((s) => s.items),
+    rank: (id: string) => order.get(id) ?? order.size,
+  }
 }
 
 /**
@@ -116,7 +133,8 @@ export interface MockContent {
  * and grammar items, passages for reading and text grammar, recordings for listening.
  */
 export function mockSupply(content: MockContent): Record<ItemType, number> {
-  const { vocab, grammar, checkpoint, reading, listening } = content
+  const { vocab, grammar, checkpoint } = content
+  const texts = allTexts(content)
   const kanjiWords = kanjiCandidates(vocab)
   const out = Object.fromEntries(ITEM_TYPES.map((t) => [t, 0])) as Record<ItemType, number>
   out.kanjiReading = kanjiWords.filter((v) => v.checked?.kr).length
@@ -128,10 +146,10 @@ export function mockSupply(content: MockContent): Record<ItemType, number> {
   out.grammarForm = grammar.filter((p) => p.fill.length > 0).length
   out.sentenceOrder = grammar.filter((p) => p.order.length > 0).length
   for (const [t, format] of Object.entries(PASSAGE_FORMAT) as [ItemType, ReadingFormat | 'cloze'][]) {
-    out[t] = format === 'cloze' ? (reading?.cloze.length ?? 0) : (reading?.passages.filter((p) => p.format === format).length ?? 0)
+    out[t] = format === 'cloze' ? texts.cloze.length : texts.passages.filter((p) => p.format === format).length
   }
   for (const [t, format] of Object.entries(LISTENING_FORMAT) as [ItemType, ListeningFormat][]) {
-    out[t] = listening.filter((i) => i.format === format).length
+    out[t] = texts.items.filter((i) => i.format === format).length
   }
   return out
 }
@@ -149,10 +167,11 @@ export interface MockSection {
 
 /**
  * Build one mock exam. Item types without enough content get fewer questions. The texts and recordings are those the
- * learner has never met, then those met longest ago.
+ * learner has never met (of the sets written for exams first, one set for each exam), then those met longest ago.
  */
 export function buildMock(content: MockContent, guide: GuideLevel, rng: Rng, seenAt: SeenAt = NEVER_SEEN): MockSection[] {
-  const { level, vocab, grammar, checkpoint, reading, listening } = content
+  const { level, vocab, grammar, checkpoint } = content
+  const all = allTexts(content)
   const usedWords = new Set<string>()
   const usedPoints = new Set<string>()
   const kanjiWords = kanjiCandidates(vocab)
@@ -181,7 +200,7 @@ export function buildMock(content: MockContent, guide: GuideLevel, rng: Rng, see
     }
     return out
   }
-  const texts = <T extends { id: string }>(list: readonly T[], n: number) => unseenFirst(list, seenAt, rng).slice(0, n)
+  const texts = <T extends { id: string }>(list: readonly T[], n: number) => unseenFirst(list, seenAt, rng, all.rank).slice(0, n)
   const pick = <T>(list: readonly T[]) => list[Math.floor(rng() * list.length)]
 
   const make = (t: ItemType, n: number): ChoiceQuestion[] => {
@@ -211,12 +230,12 @@ export function buildMock(content: MockContent, guide: GuideLevel, rng: Rng, see
         return sample(checkpoint?.wordFormation ?? [], n, rng).map((w) => wordFormationQuestion(w, rng))
       default: {
         const passage = PASSAGE_FORMAT[t]
-        if (passage === 'cloze') return texts(reading?.cloze ?? [], n).flatMap((c) => clozeQuestions(c, rng))
+        if (passage === 'cloze') return texts(all.cloze, n).flatMap((c) => clozeQuestions(c, rng))
         if (passage) {
-          return texts(reading?.passages.filter((p) => p.format === passage) ?? [], n).flatMap((p) => passageQuestions(p, rng))
+          return texts(all.passages.filter((p) => p.format === passage), n).flatMap((p) => passageQuestions(p, rng))
         }
         const format = LISTENING_FORMAT[t]
-        return texts(listening.filter((i) => i.format === format), n).map(listeningQuestion)
+        return texts(all.items.filter((i) => i.format === format), n).map(listeningQuestion)
       }
     }
   }
