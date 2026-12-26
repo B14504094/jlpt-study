@@ -7,8 +7,8 @@ Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with ever
 Four parts in order, each live before the next one starts, without asking. Branch `content-questions`. At most 2 subagents, on Sonnet.
 
 - [x] Part 1: mocks take unseen texts and recordings first ("Part 1, as built" below). Tag `before-fresh-mocks`. Live 2026-12-27 01:29 as `50e04c0`, 57 of 57 live tests pass
-- [ ] Part 2: N5 and N4: exam-only sets for two mocks, twice the practice. Tag `before-new-texts`
-- [ ] Part 3: short lessons, and topic chapters with 10 of up to 24 questions
+- [x] Part 2: N5 and N4: exam-only sets for two mocks, twice the practice. Tag `before-new-texts`. Live 2026-12-27 02:24 as `68a8a80`, 57 of 57 live tests pass
+- [ ] Part 3: short lessons, and topic chapters with 10 of up to 24 questions ("Part 3, as built" below). Tag `before-topic-rounds`
 - [ ] Part 4: N3, N2, N1: exam-only sets for one mock, then twice the practice
 
 **Where to continue:** the first part above without a tick; what is done of it is written below.
@@ -28,6 +28,15 @@ Four parts in order, each live before the next one starts, without asking. Branc
 - **Offline**: the new files are saved with their level like the others. Without a connection before that, a mock is made of the practice texts as before.
 - **Judging**: question type `text` (`scripts/judge/PROMPT-TEXT.md`, 14 planted faulty ones in `textControls.ts`). 224 questions, three rounds; about 45 texts were changed for it. What it found most: explanations that counted the options (now an error in `textChecks.ts`), readings of 方, 間, 後, unnatural lines, loose Chinese.
 - **Tests**: `tests/seen-texts.test.ts` (after all practice, the first two mocks of N5 and N4 show no text met before; ids of exams appear in no other file), `e2e/more-practice.spec.ts`, `e2e/fresh-mocks.spec.ts`, `e2e/side-columns.spec.ts`.
+
+### Part 3, as built
+
+- **Rounds of ten** (`topicRound` in `src/lib/topicDrill.ts`, `src/pages/Topic.tsx`): every topic chapter asks at most 10 questions, those never asked first, then missed ones, then those asked longest ago; the sections take turns. The memory is that of the lessons (`src/lib/asked.ts`). The numbers page asks 4 by ear and 6 written ones. 80 % of a round finishes the chapter; one that is finished stays finished.
+- **More questions**, 236 in 18 chapter levels (before → now): noun-clauses N5 8 → 24, done-and-change N5 8 → 24, if-forms N4 8 → 24, seems-heard N4 8 → 24, be-let-make N4 8 → 24, particles N5 9 → 24 and N4 8 → 23, particles-place N5 9 → 22, particles-linking N5 11 → 21, transitivity N5 14 → 24 and N4 13 → 24, giving-receiving N5 12 → 24 and N4 13 → 24, counters N5 16 → 24 and N4 9 → 22, keigo N5 8 → 21 and N4 13 → 24, polite-plain N5 9 → 23. Written as plain text and stored with `scripts/topicQuiz.ts` (`check`, `add`, `fix`, `drop`); it never gives an id again that a moved question once had (`src/data/topicSplits.ts`).
+- **Short lessons**, different questions (reader of Chinese): N4 grammar 8 35 → 80, 9 39 → 80, N5 grammar 13 55 → 78, N4 words 34 58 → 79, N3 words 106 35 → 78. To have five rounds everywhere, N5 words 1, 2, 37 and N5 kanji 5 got some, too. 142 sentences and 29 written questions.
+- **Measuring**: `scripts/repeat-rate.ts` also shows the topic chapters, the texts of reading and listening and mock exams (`scripts/lib/textRounds.ts`; `--only topics|texts|mocks`).
+- **Judging**: three rounds, every planted fault caught by both judges. What they found most: options that are right without the situation (「この店は八時に閉めます」, 「工場に働いている」), sentences too near to the example of the lesson.
+- **Tests**: `tests/topic-rounds.test.ts` (rounds, chapters, short lessons, five rounds in every N5 and N4 lesson, texts, mocks), `e2e/topic-rounds.spec.ts`.
 
 The request, word for word:
 

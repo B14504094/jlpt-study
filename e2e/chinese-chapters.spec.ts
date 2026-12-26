@@ -93,8 +93,8 @@ const plain = (o: string | { zhHant: string }) => (typeof o === 'string' ? o : o
 const sounds = JSON.parse(readFileSync(new URL('../src/data/topics/pronunciation.json', import.meta.url), 'utf8')) as { levels: { sections: { quiz: Quiz[] }[] }[] }
 const quizzes = sounds.levels[0].sections.flatMap((s) => s.quiz)
 
-/** Answers every question of the drill about the sounds, all of them right; the questions that were asked. */
-async function drill(page: Page): Promise<Quiz[]> {
+/** Answers every question of one round about the sounds, all of them right; the questions that were asked (`before`: in the round before). */
+async function drill(page: Page, before: Quiz[] = []): Promise<Quiz[]> {
   const asked: Quiz[] = []
   for (;;) {
     const question = page.getByTestId('question')
@@ -107,7 +107,8 @@ async function drill(page: Page): Promise<Quiz[]> {
         return copy.textContent!
       }),
     )
-    const q = quizzes.find((q) => !asked.includes(q) && q.options.length === shown.length && q.options.every((o) => shown.some((s) => s.includes(plain(o)))))!
+    const fits = quizzes.filter((q) => !asked.includes(q) && q.options.length === shown.length && q.options.every((o) => shown.some((s) => s.includes(plain(o)))))
+    const q = (fits.find((q) => !before.includes(q)) ?? fits[0])!
     expect(q, shown.join(' / ')).toBeDefined()
     asked.push(q)
     await question.getByTestId(`option-${shown.findIndex((s) => s.includes(plain(q.options[q.answer])))}`).click()
@@ -118,6 +119,7 @@ async function drill(page: Page): Promise<Quiz[]> {
 }
 
 test('the sounds: words to tell apart by ear, and without a voice they are left out', async ({ browser }) => {
+  // (The 20 questions of the chapter come in rounds of ten, those never asked first.)
   const run = async (has: boolean) => {
     const context = await browser.newContext()
     const page = await context.newPage()
@@ -125,15 +127,19 @@ test('the sounds: words to tell apart by ear, and without a voice they are left 
     await voice(page, has)
     await page.goto('./#/topic/pronunciation/drill/N5')
     const asked = await drill(page)
+    expect(asked).toHaveLength(10)
+    await page.getByTestId('session-summary').getByRole('button', { name: '再練一次' }).click()
+    asked.push(...(await drill(page, asked)))
     const said = await page.evaluate(() => (window as unknown as { said: string[] }).said)
     await context.close()
     return { asked, said }
   }
   const [withVoice, without] = await Promise.all([run(true), run(false)])
   expect(withVoice.asked).toHaveLength(20)
+  expect(new Set(withVoice.asked).size).toBe(20)
   expect(withVoice.asked.filter((q) => q.hear).map((q) => q.hear)).toHaveLength(5)
   expect(withVoice.said).toEqual(expect.arrayContaining(['ぎん', 'まだ', 'いたい', 'いつ', 'つうがく']))
-  expect(without.asked).toHaveLength(15)
+  expect(new Set(without.asked).size).toBe(15)
   expect(without.asked.filter((q) => q.hear)).toEqual([])
 })
 

@@ -58,7 +58,7 @@ export function writeBatches(set: string, rows: readonly Row[], max = MAX) {
         b.rows.splice(at, 0, c)
       }
     }
-    plant(mine, b.type === 'text' ? 4 : ['drill', 'sent', 'talk'].includes(b.type) ? 5 : 3)
+    plant(mine, b.type === 'text' ? 4 : ['drill', 'sent', 'talk'].includes(b.type) ? 5 : Math.max(3, Math.min(8, Math.round(b.rows.length / 20))))
     // Among the talks always some whose Chinese nobody would say.
     if (b.type === 'talk') plant(mine.filter((c) => (c.data as { bad: string }).bad === 'ZH'), 4)
   }

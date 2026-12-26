@@ -496,7 +496,7 @@
           "ja": "{店|みせ}の{人|ひと}に{荷物|にもつ}を（　）。",
           "options": [
             "{送|おく}ってもらいました",
-            "{送|おく}らせました",
+            "{送|おく}ってくれました",
             "{送|おく}られました"
           ],
           "answer": 0,
@@ -505,8 +505,8 @@
             "zhHant": "我請店員幫我把東西寄回家。"
           },
           "explain": {
-            "en": "You asked politely, and it was done for you: 〜てもらう.",
-            "zhHant": "是有禮貌地拜託，對方為你做的，用「〜てもらう」。"
+            "en": "You asked politely, and it was done for you: 〜てもらう. The one who does it takes に.",
+            "zhHant": "是有禮貌地拜託，對方為你做的，用「〜てもらう」，做的人用「に」。"
           }
         }
       ]

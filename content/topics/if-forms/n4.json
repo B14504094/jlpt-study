@@ -712,7 +712,7 @@
           "ja": "{時間|じかん}が（　）、{電話|でんわ}します。",
           "options": [
             "なかったら",
-            "ないと",
+            "なくて",
             "ないのに"
           ],
           "answer": 0,
@@ -721,8 +721,8 @@
             "zhHant": "沒有時間的話，我會打電話。"
           },
           "explain": {
-            "en": "What you intend to do follows, so 〜たら, not 〜と.",
-            "zhHant": "後面是自己的打算，用「〜たら」，不能用「〜と」。"
+            "en": "It is not certain yet: なかったら, 'if I don't have'. なくて would give a reason.",
+            "zhHant": "還不確定有沒有時間，用「なかったら」。「なくて」是說原因。"
           }
         }
       ]

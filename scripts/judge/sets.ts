@@ -612,7 +612,16 @@ export function controlRows(types: readonly string[]): Row[] {
     ['駅（　）歩いて十分かかります。', 'から', ['を', 'まで', 'が'], 'b'],
   ]
   for (const [q, a, w, bad] of FILLS) add('fill', q, a, w, `${q} ✔ ${a} ✘ ${opts(w)}`, bad)
-  for (const [q, a, w, bad] of FILLS.slice(0, 5)) add('topic', q, a, w, `${q} ✔ ${a} ✘ ${opts(w)}`, bad)
+  // (Questions of the topic chapters mostly come with a situation, so their faulty ones do too.)
+  const TOPICS: typeof FILLS = [
+    ...FILLS.slice(0, 5),
+    ['You ask a friend to call you after the meeting.／你請朋友在會議結束以後打電話給你。 会議が（　）、電話してください。', '終わったら', ['終わると', '終わったあとで', '終わるなら'], 'b'],
+    ['友達（　）この本をもらいました。', 'に', ['を', 'から', 'へ'], 'b'],
+    ['You are asked whether you have eaten. You have not.／有人問你吃了沒有，你還沒吃。 「もう食べましたか。」「いいえ、（　）。」', 'まだです', ['まだ食べていません', 'もう食べました', 'まだでした'], 'a'],
+    ['You look at the dark clouds.／你看著天上的烏雲。 雨が（　）。', '降りそうです', ['降るそうです', '降ったそうです', '降りだしそうです'], 'c'],
+    ['There are two big dogs.／有兩隻大狗。 大きい犬が（　）います。', '二匹', ['二枚', '二頭', '二冊'], 'b'],
+  ]
+  for (const [q, a, w, bad] of TOPICS) add('topic', q, a, w, `${q} ✔ ${a} ✘ ${opts(w)}`, bad)
   const CX: [string, string, string[], string][] = [
     ['（　）は日本の車です。', 'あれ', ['高い', 'これ', '歩く', '静か', 'とても'], 'b'],
     ['（　）はお元気ですか。', 'お母さん', ['机', '電車', '友達', '雨', '病院'], 'c'],

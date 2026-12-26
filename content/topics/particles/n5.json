@@ -105,11 +105,10 @@
           }
         },
         {
-          "id": "n5-q-particles-22",
+          "id": "n5-q-particles-37",
           "ja": "{土曜日|どようび}は{働|はたら}きます。{日曜日|にちようび}（　）{休|やす}みます。",
           "options": [
             "は",
-            "を",
             "へ",
             "で"
           ],
@@ -124,7 +123,7 @@
           }
         },
         {
-          "id": "n5-q-particles-23",
+          "id": "n5-q-particles-38",
           "ask": {
             "en": "What does the sentence talk about?",
             "zhHant": "這句話在談論什麼？"
@@ -155,7 +154,7 @@
           }
         },
         {
-          "id": "n5-q-particles-24",
+          "id": "n5-q-particles-39",
           "ask": {
             "en": "You eat meat, but not fish.",
             "zhHant": "你吃肉，但是不吃魚。"
@@ -329,7 +328,7 @@
           }
         },
         {
-          "id": "n5-q-particles-25",
+          "id": "n5-q-particles-40",
           "ja": "{私|わたし}は{日本|にほん}の{映画|えいが}（　）{好|す}きです。",
           "options": [
             "が",
@@ -348,7 +347,7 @@
           }
         },
         {
-          "id": "n5-q-particles-26",
+          "id": "n5-q-particles-41",
           "ja": "だれ（　）この{水|みず}を{飲|の}みましたか。",
           "options": [
             "が",
@@ -367,7 +366,7 @@
           }
         },
         {
-          "id": "n5-q-particles-27",
+          "id": "n5-q-particles-42",
           "ja": "{部屋|へや}に、{新|あたら}しいテレビ（　）あります。",
           "options": [
             "が",
@@ -513,7 +512,7 @@
           }
         },
         {
-          "id": "n5-q-particles-28",
+          "id": "n5-q-particles-43",
           "ask": {
             "en": "Pick the natural answer.",
             "zhHant": "請選出最自然的回答。"
@@ -535,7 +534,7 @@
           }
         },
         {
-          "id": "n5-q-particles-29",
+          "id": "n5-q-particles-44",
           "ja": "「あそこに{犬|いぬ}がいますね。」「ああ、あの{犬|いぬ}（　）、{毎日|まいにち}{来|き}ますよ。」",
           "options": [
             "は",
@@ -810,14 +809,14 @@
           },
           "options": [
             "{私|わたし}の{先生|せんせい}の{車|くるま}",
-            "{私|わたし}の{先生|せんせい}{車|くるま}",
+            "{私|わたし}の{先生|せんせい}{車|しゃ}",
             "{私|わたし}{先生|せんせい}の{車|くるま}",
             "{車|くるま}の{先生|せんせい}の{私|わたし}"
           ],
           "answer": 0,
           "explain": {
-            "en": "の stands between each two nouns, and the thing itself comes last.",
-            "zhHant": "每兩個名詞之間都要用「の」，而且要說的東西放在最後。"
+            "en": "の joins each noun to the next, and the thing itself comes last.",
+            "zhHant": "這裡的名詞之間都要用「の」，要說的東西放在最後。"
           }
         },
         {

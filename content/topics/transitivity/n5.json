@@ -163,13 +163,13 @@
           },
           "options": [
             "ドア（　）{開|あ}けます。",
-            "ドア（　）{開|あ}きます。",
-            "ドア（　）{閉|し}まります。"
+            "ドア（　）{閉|し}まります。",
+            "{店|みせ}（　）{閉|し}まります。"
           ],
           "answer": 0,
           "explain": {
-            "en": "{開|あ}けます is done to something, so ドアを. The other two happen by themselves: ドアが.",
-            "zhHant": "「{開|あ}けます」是對東西做的動作，用「ドアを」。另外兩個是自己發生的，用「ドアが」。"
+            "en": "{開|あ}けます is done to something, so ドアを. The other two happen by themselves, with が.",
+            "zhHant": "「{開|あ}けます」是對東西做的動作，用「ドアを」。另外兩個是自己發生的，用「が」。"
           }
         }
       ]
@@ -453,7 +453,7 @@
         },
         {
           "id": "n5-q-transitivity-17",
-          "ja": "この{店|みせ}は、いつも{八時|はちじ}に（　）。",
+          "ja": "{電車|でんしゃ}のドアが（　）。",
           "options": [
             "{閉|し}まります",
             "{閉|し}めます",
@@ -462,12 +462,12 @@
           ],
           "answer": 0,
           "translation": {
-            "en": "This shop always closes at eight.",
-            "zhHant": "這家店每天八點關門。"
+            "en": "The doors of the train are closing.",
+            "zhHant": "電車的門要關了。"
           },
           "explain": {
-            "en": "The shop closes by itself, so to speak: {店|みせ}が{閉|し}まる.",
-            "zhHant": "說店關門用自動詞：「{店|みせ}が{閉|し}まる」。"
+            "en": "The doors move by themselves (ドアが): {閉|し}まる.",
+            "zhHant": "門自己關上，用「ドアが」，所以是「{閉|し}まる」。"
           }
         },
         {
@@ -681,9 +681,9 @@
           },
           "ja": "{学生|がくせい}が{部屋|へや}に（　）。",
           "options": [
-            "{入|はい}りました",
-            "{入|い}れました",
-            "{消|け}しました",
+            "はいりました",
+            "いれました",
+            "けしました",
             "つけました"
           ],
           "answer": 0,

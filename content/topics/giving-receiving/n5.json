@@ -235,7 +235,7 @@
         },
         {
           "id": "n5-q-giving-receiving-15",
-          "ja": "{母|はは}の{誕生|たんじょう}{日|び}に、{花|はな}を（　）。",
+          "ja": "{私|わたし}は、{母|はは}の{誕生|たんじょう}{日|び}に{花|はな}を（　）。",
           "options": [
             "あげました",
             "くれました",
@@ -278,8 +278,8 @@
             "zhHant": "姊姊給了朋友點心。"
           },
           "explain": {
-            "en": "With あげる the giver takes は. に stands after the one who gets it.",
-            "zhHant": "用「あげる」時，給的人用「は」，收的人用「に」。"
+            "en": "With あげる the giver is the subject, here {姉|あね}は. に stands after the one who gets it.",
+            "zhHant": "用「あげる」時，給的人是主語，這裡是「{姉|あね}は」。收的人用「に」。"
           }
         }
       ]

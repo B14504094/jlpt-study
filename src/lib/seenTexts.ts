@@ -39,6 +39,12 @@ export const seenTexts = (texts: TextMap, done: Readonly<Record<string, { at: nu
 export const unseenFirst = <T extends { id: string }>(all: readonly T[], seenAt: SeenAt, rng: Rng, rank: (id: string) => number = () => 0): T[] =>
   shuffle(all, rng).sort((a, b) => seenAt(a.id) - seenAt(b.id) || (seenAt(a.id) ? 0 : rank(a.id) - rank(b.id)))
 
+/** How many texts make a set of extra practice, by format; one, if not said. */
+export const SET_SIZE: Record<'reading' | 'listening', Partial<Record<string, number>>> = {
+  reading: { short: 2 },
+  listening: { task: 3, point: 3, summary: 3, utterance: 4, quick: 5, integrated: 2 },
+}
+
 /**
  * A set of extra practice (「再練一組」): texts never met; once none is left, those met longest ago, and among them those of
  * the study path that were met. `last`: the set just finished, which does not come again at once.

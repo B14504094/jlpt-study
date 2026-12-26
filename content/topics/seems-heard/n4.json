@@ -124,13 +124,13 @@
           },
           "options": [
             "{明日|あした}は{雪|ゆき}が{降|ふ}るそうです。",
-            "{明日|あした}は{雪|ゆき}が{降|ふ}りそうです。",
-            "{明日|あした}は{雪|ゆき}が{降|ふ}ったようです。"
+            "{明日|あした}は{雪|ゆき}が{降|ふ}ったそうです。",
+            "{明日|あした}は{雪|ゆき}が{降|ふ}りたそうです。"
           ],
           "answer": 0,
           "explain": {
-            "en": "You pass on what you heard: the plain form and そう.",
-            "zhHant": "照樣說出聽到的事：普通形加「そう」。"
+            "en": "You pass on what you heard: the plain form and そう. Tomorrow is still to come, so {降|ふ}る.",
+            "zhHant": "照樣說出聽到的事：普通形加「そう」。明天的事還沒發生，用「{降|ふ}る」。"
           }
         },
         {

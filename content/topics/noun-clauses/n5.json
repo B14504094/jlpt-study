@@ -172,7 +172,7 @@
             "zhHant": "這是我在日本買的茶。"
           },
           "explain": {
-            "en": "After a verb nothing stands before the noun.",
+            "en": "Nothing stands between the verb and the noun.",
             "zhHant": "動詞後面直接接名詞，中間什麼都不加。"
           }
         },
@@ -318,13 +318,13 @@
         {
           "id": "n5-q-noun-clauses-15",
           "ask": {
-            "en": "You ask politely: 'Do you know the restaurant we are going to tomorrow?'",
-            "zhHant": "你想有禮貌地問：『明天我們要去的那家餐廳，你知道嗎？』"
+            "en": "You ask: 'Do you know the restaurant we are going to tomorrow?'",
+            "zhHant": "你想問：『明天我們要去的那家餐廳，你知道嗎？』"
           },
           "ja": "{明日|あした}、{私|わたし}たちが（　）レストランを{知|し}っていますか。",
           "options": [
             "{行|い}く",
-            "{行|い}きます",
+            "{行|い}くの",
             "{行|い}って"
           ],
           "answer": 0,
@@ -333,8 +333,8 @@
             "zhHant": "明天我們要去的那家餐廳，你知道嗎？"
           },
           "explain": {
-            "en": "The polite part is the end, {知|し}っていますか. Before レストラン the verb stays plain.",
-            "zhHant": "禮貌的部分在句尾「{知|し}っていますか」。「レストラン」前面的動詞用普通形。"
+            "en": "The verb stands right before レストラン, in the plain form and without の.",
+            "zhHant": "動詞用普通形，直接放在「レストラン」前面，不加「の」。"
           }
         },
         {
@@ -486,7 +486,7 @@
           "options": [
             "が",
             "は",
-            "に"
+            "を"
           ],
           "answer": 0,
           "translation": {
@@ -601,8 +601,8 @@
           "ja": "あそこで（　）{子供|こども}は、だれですか。",
           "options": [
             "{待|ま}っている",
-            "{待|ま}つ",
-            "{待|ま}っています"
+            "{待|ま}っているの",
+            "{待|ま}って"
           ],
           "answer": 0,
           "translation": {
@@ -610,8 +610,8 @@
             "zhHant": "在那裡等人的小孩是誰？"
           },
           "explain": {
-            "en": "Waiting there now is {待|ま}っている. Before a noun the plain form stands.",
-            "zhHant": "現在正在等，用「{待|ま}っている」，而且名詞前面用普通形。"
+            "en": "Waiting there now is {待|ま}っている, and {子供|こども} follows at once, without の.",
+            "zhHant": "現在正在等，用「{待|ま}っている」，後面直接接「{子供|こども}」，不加「の」。"
           }
         },
         {
@@ -636,7 +636,7 @@
           "ja": "{今|いま}、{電話|でんわ}で（　）{人|ひと}は、{私|わたし}の{先生|せんせい}です。",
           "options": [
             "{話|はな}している",
-            "{話|はな}す",
+            "{話|はな}して",
             "{話|はな}しているの"
           ],
           "answer": 0,

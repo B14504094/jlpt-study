@@ -19,6 +19,7 @@
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { TopicQuizSchema, type Localized, type TopicLevel, type TopicQuiz } from '../src/data/schema.ts'
+import { MOVED_QUIZ_IDS } from '../src/data/topicSplits.ts'
 import { stripFurigana } from '../src/lib/furigana.ts'
 import { zodProblems } from './lib/checks.ts'
 import { furi, furiEn, furiZh } from './lib/furi.ts'
@@ -88,7 +89,9 @@ function nextId(topic: string, level: string): string {
   const key = `${level}-q-${topic}`
   if (!numbers.has(key)) {
     const all = everyFile().flatMap((f) => [...readFileSync(f, 'utf8').matchAll(new RegExp(`"${key}-(\\d{2})"`, 'g'))].map((m) => Number(m[1])))
-    numbers.set(key, Math.max(0, ...all))
+    // The old number of a question that moved to another page is not used again (src/data/topicSplits.ts).
+    const moved = Object.keys(MOVED_QUIZ_IDS).filter((id) => id.slice(0, -3) === key).map((id) => Number(id.slice(-2)))
+    numbers.set(key, Math.max(0, ...all, ...moved))
   }
   numbers.set(key, numbers.get(key)! + 1)
   return `${key}-${String(numbers.get(key)).padStart(2, '0')}`

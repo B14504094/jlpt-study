@@ -44,8 +44,10 @@ test('the Sentence basics drill tests ideas only and lists the meaning of every 
   await start(page, 'zh-Hant')
   await page.goto('./#/topic/sentence-basics/drill/N5')
   const seen = new Set<string>()
-  for (let n = 0; n < 12; n++) {
+  // (12 questions, ten a round: the second round has the rest.)
+  for (let n = 0; n < 20; n++) {
     const question = page.getByTestId('question')
+    if (n === 10) await page.getByTestId('session-summary').getByRole('button', { name: '再練一次' }).click()
     await expect(question).toBeVisible()
     const text = (await question.innerText()).replace(/\s+/g, '')
     for (const form of ['ません', 'ました', 'くない', 'かった', 'でした', 'じゃ']) expect(text, text).not.toContain(form)
@@ -56,9 +58,7 @@ test('the Sentence basics drill tests ideas only and lists the meaning of every 
       seen.add('gloss')
     }
     await page.getByTestId('option-0').click()
-    const next = page.getByTestId('next')
-    if (!(await next.isVisible())) break
-    await next.click()
+    await page.getByTestId('next').click()
   }
   expect(seen.has('gloss')).toBe(true)
 })

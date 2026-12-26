@@ -13,7 +13,7 @@ import { ReportButton } from '../components/report.tsx'
 import { listeningQuestion, passageQuestions, passageView, clozeQuestions } from '../lib/reading.ts'
 import { useResumable } from '../lib/resume.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
-import { moreSet, seenTexts } from '../lib/seenTexts.ts'
+import { SET_SIZE, moreSet, seenTexts } from '../lib/seenTexts.ts'
 import type { McQuestion, PassageView } from '../lib/types.ts'
 import { useAsked, useSeen } from '../store/asked.ts'
 import { useProgress } from '../store/progress.ts'
@@ -397,12 +397,6 @@ function ListeningText({ level, item, header, onScore, after, sum }: TextRun & {
 
 export const MoreReadingPage = () => <MorePage skill="reading" />
 export const MoreListeningPage = () => <MorePage skill="listening" />
-
-/** How many texts make a set. */
-const SET_SIZE: Record<Skill, Partial<Record<string, number>>> = {
-  reading: { short: 2 },
-  listening: { task: 3, point: 3, summary: 3, utterance: 4, quick: 5, integrated: 2 },
-}
 
 type AnyText = ReadingPassage | Cloze | ListeningItem
 const textsOf = (d: TextSet, skill: Skill, format: string): AnyText[] =>
