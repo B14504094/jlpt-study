@@ -2,6 +2,49 @@
 
 Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with every module** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study): foundations (kana, pronunciation, sentence basics), kanji, vocabulary, grammar, conjugation, the core and expression topics, reading, listening, the JLPT guide, a timed mock exam (N4 adds 用法 usage items, N2 adds 語形成 word formation) and the study path. All five levels are done; what is left is native review (see "For native review" under each phase).
 
+## NO COUNTDOWN TO THE EXAM (received 2026-12-26)
+
+Rollback tag: `before-no-countdown` on `b3fa85c`. Branch `content-questions`. It replaces what the request below says about the days left, 「今天」, the per cent and the steps a week.
+
+- [x] 1. Only the date of the next JLPT, on Home and on `#/progress`; 「預計」 in front while it is not official, on Home too. Settings text and English texts changed, unused texts deleted
+- [x] 2. The line with the steps a week needed is gone, with its code and tests
+- [x] 3. `beforeExam` in `src/lib/estimate.ts` says which level is sure and which is possible
+- [x] 4. The city switch stays where it was pressed: "Expected" made the date longer and moved it to another row on an English phone screen (`.exam-date` keeps the room)
+- [ ] Full check
+- [ ] Live
+
+Decided on the way:
+
+- Your example (57 of 115 steps in 21 days) is a learner whose lessons have no saved day, as everyone's are on 2026-12-26: N3 is 「2027 年 4–7 月」, so N4 is sure and N3 possible. When every step has its day the range is narrower: N3 is 「4–6 月」 and is sure itself, by the same rule. Both are tested (`tests/estimate.test.ts`).
+- With no sure level, only the first unfinished level is named as possible.
+- 200 made-up learners, asked every three weeks (`SHOW=1 npx vitest run tests/estimate-learners.test.ts`): a sure level was finished before the exam 748 of 763 times (98%), a possible one 426 of 726 (59%).
+
+The request, word for word:
+
+> Three small changes to the exam part. No subagents needed.
+>
+> 1. NO COUNTDOWN. Show only the date of the next JLPT, never how many days are left.
+>    - Home line: 「N5 約 2027 年 1–2 月學完 ‧ 下次 JLPT：2027 年 7 月 4 日」. If it needs two lines on a phone, break after the ‧, never inside a date.
+>    - #/progress: only the date, with 「預計」 in front when it is not official. Remove 「還有 190 天」 and the special text 「今天」. From the day after the exam, show the next one.
+>    - Also change the description in Settings that mentions the days left, and the English texts. Delete the texts that are no longer used.
+>
+> 2. REMOVE 「想在考前學完 N2：每週約 19 步」 completely, with its code and tests.
+>
+> 3. MAKE THE PLAN LINE CAREFUL. Now it uses only the middle of the estimate: someone half through N5 after 3 weeks reads 「考試前可以學完 N3，N2 學到約 90%」, while the list below says N3 may take until July.
+>    - A level is "sure" when its whole range ends before the month of the exam. It is "possible" when only its middle estimate is before the exam.
+>    - Sure and possible: 「考試前應該可以學完 N4，順利的話還有 N3。」 Only sure: 「考試前應該可以學完 N4。」 Only possible: 「順利的話，考試前可以學完 N5。」 Neither: no line.
+>    - Name the highest sure level and at most the one level after it. No percentages.
+>    - Test case: Chinese reader, 57 of 115 N5 steps in 21 days, today 2026-12-26, exam 2027-07-04. It must say N4 is sure and N3 is possible, and never mention N2.
+>
+> Keep everything else: the ranges, the five levels, my speed, the city switch, the sign-up line and its links.
+>
+> RULES
+> - Tag first. All tests pass, deploy, run the live smoke suite once, roll back if it fails.
+> - Keep everyone's saved progress working. Never force-push.
+> - Check Home and #/progress at 360x640 and 1452x900, light and dark, Chinese and English.
+> - Update PROGRESS.md.
+> - Final report: short, plain words, with a phone screenshot of Home and of #/progress.
+
 ## PROGRESS ESTIMATE AND NEXT JLPT (received 2026-12-26)
 
 Rollback tag: `before-progress-estimate` on `960d942`. Branch `content-questions`.

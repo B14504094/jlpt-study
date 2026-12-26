@@ -2,10 +2,11 @@ import { describe, expect, test } from 'vitest'
 import { levelInfo } from '../src/data/index.ts'
 import type { Level } from '../src/data/schema.ts'
 import { beforeExam, estimate, when, type Estimate } from '../src/lib/estimate.ts'
+import { nextExam } from '../src/lib/exams.ts'
 import type { Reader } from '../src/lib/readerPath.ts'
 import { dayOf } from '../src/lib/srs.ts'
 import { EMPTY_PROGRESS, type ProgressState } from '../src/store/progress.ts'
-import { mulberry32, noon, plus, savedOn, stepKeys, study } from './learners.ts'
+import { mulberry32, noon, plus, savedOn, stepKeys, study, withoutDays } from './learners.ts'
 
 // Every example is on this day, unless it says otherwise.
 const TODAY = '2026-12-26'
@@ -141,7 +142,7 @@ describe('learners', () => {
     expect(e).toMatchObject({ state: 'done', finish: {}, steps: total })
     expect(e.current).toBeUndefined()
     expect(e.levels.every((x) => x.passed && x.took! > 20 && x.took! < 80)).toBe(true)
-    expect(beforeExam(e, 100)).toBeUndefined()
+    expect(beforeExam(e, '2027-07-04', noon(TODAY))).toEqual({})
   })
 
   test('both versions of the path: each reader has their own amount of work', () => {
@@ -211,23 +212,61 @@ describe('what is said about a time to come', () => {
 })
 
 describe('by the exam', () => {
-  const e = at(savedOn(TODAY, 'other', ['N5', 'N4'], plan(daysBack(39), 1, 40)))
-  test('the levels that are finished by then, and how far the next one is', () => {
-    // N5 in 81 days, N4 118 days later.
-    expect(beforeExam(e, 190)).toEqual({ finished: 'N5', next: { level: 'N4', percent: 90 }, push: { level: 'N4', perWeek: 8 } })
-    expect(beforeExam(e, 60)).toEqual({ next: { level: 'N5', percent: 80 }, push: { level: 'N5', perWeek: 10 } })
-    expect(beforeExam(e, 210)).toEqual({ finished: 'N4', next: { level: 'N3', percent: 10 } })
-    // Far more than half as fast again: not a word about it.
-    expect(beforeExam(e, 120)).toEqual({ finished: 'N5', next: { level: 'N4', percent: 30 } })
-    expect(beforeExam(e, 2000)).toEqual({ finished: 'N1' })
+  const EXAM = '2027-07-04'
+  const ready = at(savedOn(TODAY, 'other', ['N5'], plan(daysBack(39), 1, 40)))
+  /** Levels with these ranges: the first day, the likely one and the last. */
+  const said = (finish: Partial<Record<Level, [string, string, string]>>, exam = EXAM, day = TODAY) => {
+    const days = (d: string) => dayOf(d) - dayOf(day)
+    return beforeExam({ ...ready, finish: Object.fromEntries(Object.entries(finish).map(([l, [from, likely, to]]) => [l, { from: days(from), days: days(likely), to: days(to) }])) }, exam, noon(day))
+  }
+
+  test('half of N5 after three weeks: N4 for sure, N3 with some luck, and not a word about N2', () => {
+    for (const first of [20, 21]) {
+      const days = daysBack(first)
+      const life = { days, finished: Array.from({ length: 57 }, (_, i) => days[Math.floor((i * days.length) / 57)]) }
+      const p = savedOn(TODAY, 'chinese', ['N5'], life)
+      // On that day the site has only just begun to keep the days of steps: lessons have none.
+      const e = at(withoutDays(p, TODAY), 'chinese')
+      expect(e.levels[0]).toMatchObject({ done: 57, total: 115 })
+      expect(months(e, 'N3')).toEqual({ kind: 'months', from: [2027, 4], to: [2027, 7] })
+      expect(beforeExam(e, EXAM, noon(TODAY))).toEqual({ sure: 'N4', possible: 'N3' })
+      // With a day for each of them the range is narrower: N3 ends in June, so it is sure.
+      const known = at(p, 'chinese')
+      expect(months(known, 'N3')).toEqual({ kind: 'months', from: [2027, 4], to: [2027, 6] })
+      expect(beforeExam(known, EXAM, noon(TODAY)).sure).toBe('N3')
+    }
+  })
+
+  test('sure: the whole range is before the month of the exam', () => {
+    expect(said({ N5: ['2027-05-01', '2027-05-20', '2027-06-30'] })).toEqual({ sure: 'N5' })
+    // The list says 5–7 月, and the exam is in July.
+    expect(said({ N5: ['2027-05-01', '2027-05-20', '2027-07-01'] })).toEqual({ possible: 'N5' })
+    expect(said({ N5: ['2027-10-01', '2027-11-01', '2027-11-30'] }, '2027-12-05', '2027-09-01')).toEqual({ sure: 'N5' })
+    expect(said({ N5: ['2027-10-01', '2027-11-01', '2027-12-01'] }, '2027-12-05', '2027-09-01')).toEqual({ possible: 'N5' })
+  })
+  test('possible: the likely day is before the exam', () => {
+    expect(said({ N5: ['2027-06-01', '2027-07-03', '2027-08-20'] })).toEqual({ possible: 'N5' })
+    expect(said({ N5: ['2027-06-01', '2027-07-04', '2027-08-20'] })).toEqual({})
+    expect(said({ N5: ['2027-08-01', '2027-09-04', '2027-10-20'] })).toEqual({})
+  })
+  test('only the last sure level is named, and at most the one after it', () => {
+    const sure: [string, string, string] = ['2027-02-01', '2027-03-01', '2027-04-01']
+    const possible: [string, string, string] = ['2027-05-01', '2027-06-01', '2027-08-01']
+    const late: [string, string, string] = ['2027-08-01', '2027-09-01', '2027-11-01']
+    expect(said({ N5: sure, N4: sure, N3: possible, N2: possible, N1: late })).toEqual({ sure: 'N4', possible: 'N3' })
+    expect(said({ N5: sure, N4: sure, N3: late, N2: late, N1: late })).toEqual({ sure: 'N4' })
+    expect(said({ N3: possible, N2: possible, N1: late })).toEqual({ possible: 'N3' })
+    expect(said({ N3: late, N2: late, N1: late })).toEqual({})
+    expect(said({ N1: sure })).toEqual({ sure: 'N1' })
   })
   test('nothing on the day itself, or without an estimate', () => {
-    expect(beforeExam(e, 0)).toBeUndefined()
-    expect(beforeExam(at(EMPTY_PROGRESS), 100)).toBeUndefined()
+    expect(beforeExam(at(savedOn(TODAY, 'other', ['N5'], plan(daysBack(39), 3, 120))), TODAY, noon(TODAY))).toEqual({})
+    expect(beforeExam(at(EMPTY_PROGRESS), EXAM, noon(TODAY))).toEqual({})
   })
 })
 
 test('no learner ever gets a silly answer', () => {
+  let said = 0
   for (let seed = 1; seed <= 60; seed++) {
     const rng = mulberry32(seed)
     const habit = { week: Array<number>(7).fill(0.05 + rng() * 0.9), steps: 0.2 + rng() * 5, uneven: 0.8, mood: 0.4, pause: 0.03, pauseDays: [3, 60] as [number, number] }
@@ -243,6 +282,16 @@ test('no learner ever gets a silly answer', () => {
       }
       expect(e.state === 'ready').toBe(Object.keys(e.finish).length > 0)
       for (const x of e.levels) expect(x.done).toBeLessThanOrEqual(x.total)
+      // What is said about the exam never contradicts the list of levels.
+      const exam = nextExam('hongkong', noon(day).getTime(), []).date
+      const { sure, possible } = beforeExam(e, exam, noon(day))
+      if (sure) {
+        const w = months(e, sure, day)
+        expect(w.kind === 'months' && `${w.to[0]}-${String(w.to[1]).padStart(2, '0')}` < exam.slice(0, 7), `${day} ${sure}`).toBe(true)
+        said++
+      }
+      if (sure && possible) expect(possible.slice(1)).toBe(String(Number(sure.slice(1)) - 1))
     }
   }
+  expect(said).toBeGreaterThan(100)
 })

@@ -121,6 +121,12 @@ export function savedOn(day: string, reader: Reader, levels: readonly Level[], {
   return { ...p, last: p.last ?? levels[0], stepDays }
 }
 
+/** The save of a learner from before the days of steps were kept, looked at on `day`: lessons have no day. */
+export const withoutDays = (p: ProgressState, day: string): ProgressState => ({
+  ...p,
+  stepDays: Object.fromEntries(Object.entries(p.stepDays!).map(([k, d]) => [k, !k.includes(':') ? day : /:(vocab|grammar|kanji):/.test(k) ? '' : d])),
+})
+
 /** The outline of a level as the pages get it (enough of it for the path). */
 export function outlineOf(level: Level) {
   const file = <T>(kind: string): T => JSON.parse(readFileSync(new URL(`../src/data/${kind}/${level.toLowerCase()}.json`, import.meta.url), 'utf8'))

@@ -7,7 +7,7 @@ import zh from '../src/i18n/zh-Hant.json' with { type: 'json' }
 import type { Level } from '../src/data/schema.ts'
 import type { Reader } from '../src/lib/readerPath.ts'
 import type { ProgressState } from '../src/store/progress.ts'
-import { mulberry32, plus, savedOn, stepKeys, study, withResults } from '../tests/learners.ts'
+import { mulberry32, plus, savedOn, stepKeys, study, withoutDays, withResults } from '../tests/learners.ts'
 
 // The line on Home (when the level is finished, when the next JLPT is) and the page behind it, #/progress.
 // tests/estimate.test.ts and tests/exams.test.ts check what is worked out; here it is what the learner sees and saves.
@@ -59,7 +59,7 @@ test.describe('the line on Home', () => {
     await start(page, { progress: MID })
     await page.goto('./#/')
     await expect(line(page)).toBeVisible()
-    expect(await text(page, 'estimate-line')).toMatch(/^N5 約 2027 年 \d(–\d)? 月學完 ‧ 下次 JLPT 還有 190 天$/)
+    expect(await text(page, 'estimate-line')).toMatch(/^N5 約 2027 年 \d(–\d)? 月學完 ‧ 下次 JLPT：2027 年 7 月 4 日$/)
     expect((await line(page).boundingBox())!.height).toBeGreaterThanOrEqual(44)
     await line(page).click()
     await expect(page.locator('main h1')).toHaveText('學習進度')
@@ -70,7 +70,7 @@ test.describe('the line on Home', () => {
     await start(page)
     await page.goto('./#/')
     await expect(line(page)).toBeVisible()
-    expect(await text(page, 'estimate-line')).toBe('再學幾天就能估算 ‧ 下次 JLPT 還有 190 天')
+    expect(await text(page, 'estimate-line')).toBe('再學幾天就能估算 ‧ 下次 JLPT：2027 年 7 月 4 日')
     // A first visit leaves nothing in the saved progress.
     expect((await saved(page)).stepDays).toBeUndefined()
     const { stepDays, days, ...rest } = MID
@@ -81,7 +81,7 @@ test.describe('the line on Home', () => {
     await put({ ...rest, days, last: 'N1', checkpoints: Object.fromEntries(['N5', 'N4', 'N3', 'N2', 'N1'].map((l) => [l, { best: 90, passed: true, attempts: 1, at: noon(TODAY).getTime() }])) })
     await page.reload()
     await expect(line(page)).toBeVisible()
-    expect(await text(page, 'estimate-line')).toBe('下次 JLPT 還有 190 天')
+    expect(await text(page, 'estimate-line')).toBe('下次 JLPT：2027 年 7 月 4 日')
   })
 
   test('one switch in the settings hides it, and it stays hidden', async ({ page }) => {
@@ -213,7 +213,7 @@ test.describe('the page', () => {
     expect(await text(page, 'row-N5')).toMatch(/^N5 學完了，花了約 \d 個月$/)
     expect(await text(page, 'row-N4')).toMatch(/^N4 約 2027 年 .*月學完 \d+ \/ 104 步$/)
     for (const l of ['N3', 'N2', 'N1']) expect(await text(page, `row-${l}`)).toMatch(new RegExp(`^${l} 約 .*學完$`))
-    expect(await text(page, 'exam-plan')).toMatch(/^照現在的速度，考試前可以學完 N4，N3 學到約 \d0%。$/)
+    expect(await text(page, 'exam-plan')).toBe('考試前應該可以學完 N4。')
     expect(await text(page, 'speed')).toMatch(/每週約 \d+ 步 最近 28 天，休息的日子也算在內 2026 年 \d+ 月 \d+ 日開始，已學完 \d+ 步。$/)
     // Finishing the path is not passing the exam, and the page never says so.
     expect(await text(page, 'levels')).toContain('學完路線不等於一定合格，可以先做模擬考。')
@@ -228,10 +228,9 @@ test.describe('the page', () => {
     await expect(page.getByRole('radio', { name: '台北' })).toBeChecked()
     expect(await text(page, 'exam-date')).toBe('2027 年 7 月 4 日')
     // The date of Taipei is published, that of Hong Kong is not.
-    expect(await text(page, 'exam-days')).toBe('還有 190 天')
     await expect(page.getByTestId('organiser')).toHaveAttribute('href', 'https://www.jlpt.tw/')
     await page.getByRole('radio', { name: '香港' }).click()
-    expect(await text(page, 'exam-days')).toBe('預計 ‧ 還有 190 天')
+    expect(await text(page, 'exam-date')).toBe('預計 2027 年 7 月 4 日')
     await expect(page.getByTestId('organiser')).toHaveAttribute('href', 'https://www.japanese-edu.org.hk/')
     expect(await text(page, 'next-exam')).toContain('報名通常在 3–4 月（7 月場）、8–9 月（12 月場），以官網為準。')
     await page.reload()
@@ -250,27 +249,70 @@ test.describe('the page', () => {
     await there.close()
   })
 
-  test('the exam day says today, also on a device in another time zone; the day after, the next exam', async ({ browser }) => {
-    for (const [moment, zone, date, days, home] of [
-      ['2027-07-03T12:00:00+08:00', 'Asia/Taipei', '2027 年 7 月 4 日', '還有 1 天', '下次 JLPT 還有 1 天'],
-      ['2027-07-04T09:00:00+08:00', 'Asia/Taipei', '2027 年 7 月 4 日', '今天', '今天考 JLPT'],
+  test('the switch stays where it was pressed, on a phone too', async ({ browser }) => {
+    for (const lang of ['zh-Hant', 'en'])
+      for (const day of [TODAY, '2027-08-01', '2027-06-01'])
+        for (const width of [360, 1452]) {
+          const page = await browser.newPage({ serviceWorkers: 'block', timezoneId: 'Asia/Taipei', viewport: { width, height: 800 } })
+          await start(page, { settings: { lang }, day })
+          await page.goto('./#/progress')
+          await expect(page.locator('.progress-page[data-loading]')).toHaveCount(0)
+          await page.evaluate(() => document.fonts.ready)
+          const place = async () => {
+            const box = (await page.getByRole('radio').nth(1).boundingBox())!
+            return [Math.round(box.x), Math.round(box.y)]
+          }
+          const before = await place()
+          await page.getByRole('radio').nth(1).click()
+          await expect(page.getByRole('radio').nth(1)).toBeChecked()
+          const after = await place()
+          // (The name of the city chosen is bold: a pixel or two.)
+          expect(Math.abs(after[0] - before[0]), `${lang}, ${day}, ${width}`).toBeLessThanOrEqual(4)
+          expect(after[1], `${lang}, ${day}, ${width}`).toBe(before[1])
+          await page.close()
+        }
+  })
+
+  test('only the date, on the exam day too and wherever the device is; the day after, the next exam', async ({ browser }) => {
+    for (const [moment, zone, date] of [
+      ['2027-07-03T12:00:00+08:00', 'Asia/Taipei', '2027 年 7 月 4 日'],
+      ['2027-07-04T09:00:00+08:00', 'Asia/Taipei', '2027 年 7 月 4 日'],
       // Still 3 July in New York, already 4 July in Auckland.
-      ['2027-07-04T09:00:00+08:00', 'America/New_York', '2027 年 7 月 4 日', '今天', '今天考 JLPT'],
-      ['2027-07-03T23:00:00+08:00', 'Pacific/Auckland', '2027 年 7 月 4 日', '還有 1 天', '下次 JLPT 還有 1 天'],
-      ['2027-07-05T00:30:00+08:00', 'America/New_York', '2027 年 12 月 5 日', '預計 ‧ 還有 153 天', '下次 JLPT 還有 153 天'],
-      ['2027-12-05T09:00:00+08:00', 'Asia/Taipei', '2027 年 12 月 5 日', '預計 ‧ 今天', '今天考 JLPT'],
-      ['2027-12-06T09:00:00+08:00', 'Asia/Taipei', '2028 年 7 月 2 日', '預計 ‧ 還有 209 天', '下次 JLPT 還有 209 天'],
+      ['2027-07-04T09:00:00+08:00', 'America/New_York', '2027 年 7 月 4 日'],
+      ['2027-07-03T23:00:00+08:00', 'Pacific/Auckland', '2027 年 7 月 4 日'],
+      ['2027-07-05T00:30:00+08:00', 'America/New_York', '預計 2027 年 12 月 5 日'],
+      ['2027-12-05T09:00:00+08:00', 'Asia/Taipei', '預計 2027 年 12 月 5 日'],
+      ['2027-12-06T09:00:00+08:00', 'Asia/Taipei', '預計 2028 年 7 月 2 日'],
     ]) {
       const page = await browser.newPage({ serviceWorkers: 'block', timezoneId: zone })
       await start(page)
       await page.clock.setFixedTime(new Date(moment))
       await page.goto('./#/progress')
       expect(await text(page, 'exam-date'), moment).toBe(date)
-      expect(await text(page, 'exam-days'), moment).toBe(days)
+      // Never how many days are left.
+      expect(await text(page, 'next-exam'), moment).not.toMatch(/還有|今天|\d 天/)
       await page.goto('./#/')
-      await expect(line(page)).toContainText(home)
+      await expect(line(page)).toBeVisible()
+      expect(await text(page, 'estimate-line'), moment).toBe(`再學幾天就能估算 ‧ 下次 JLPT：${date}`)
       await page.close()
     }
+  })
+
+  test('half of N5 after three weeks: N4 for sure, N3 with some luck, and nothing about N2', async ({ page }) => {
+    const days = Array.from({ length: 21 }, (_, i) => plus(TODAY, i - 20))
+    const life = { days, finished: Array.from({ length: 57 }, (_, i) => days[Math.floor((i * 21) / 57)]) }
+    const { stepDays: _, ...old } = withResults(withoutDays(savedOn(TODAY, 'chinese', ['N5'], life), TODAY), 'chinese')
+    // The lessons too: their cards are there, only the days are not.
+    const { cards } = withResults(savedOn(TODAY, 'chinese', ['N5'], life), 'chinese')
+    await start(page, { progress: { ...old, cards } })
+    await page.goto('./#/progress')
+    expect(await text(page, 'row-N5')).toMatch(/ 57 \/ 115 步$/)
+    expect(await text(page, 'row-N3')).toBe('N3 約 2027 年 4–7 月學完')
+    expect(await text(page, 'exam-plan')).toBe('考試前應該可以學完 N4，順利的話還有 N3。')
+    expect(await text(page, 'next-exam')).not.toMatch(/N2|%|每週/)
+    await page.evaluate((k) => localStorage.setItem(k, JSON.stringify({ state: { ...JSON.parse(localStorage.getItem(k)!).state, lang: 'en' }, version: 1 })), SETTINGS)
+    await page.reload()
+    expect(await text(page, 'exam-plan')).toBe('You should finish N4 before the exam, and N3 too if all goes well.')
   })
 })
 
@@ -301,6 +343,12 @@ test.describe('layout', () => {
             if (Math.max(...tops) - Math.min(...tops) > 8) out.push(m[0])
           }
         }
+      }
+      // The date of the exam is on one line; on Home a line may end after the ‧, not in the date.
+      for (const el of document.querySelectorAll('.home-when > span:last-child, .exam-date')) {
+        range.selectNodeContents(el)
+        const tops = [...range.getClientRects()].filter((r) => r.width).map((r) => r.top)
+        if (Math.max(...tops) - Math.min(...tops) > 8) out.push(el.textContent)
       }
       return out
     })

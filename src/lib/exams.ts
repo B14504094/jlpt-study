@@ -63,8 +63,6 @@ export const examToday = (now: number = Date.now()): number => Math.floor((now +
 export interface NextExam {
   /** `YYYY-MM-DD`. */
   date: string
-  /** 0 on the day itself. */
-  days: number
   /** What the organiser published; without it the date is only expected. */
   official?: Exam
 }
@@ -78,10 +76,9 @@ export function nextExam(city: City, now: number = Date.now(), published: readon
     .flatMap((y) => [7, 12].map((month) => ({ y, month })))
     .map(({ y, month }): NextExam => {
       const found = own.find((e) => sessionOf(e.date) === `${y}-${month}`)
-      const date = found?.date ?? firstSunday(y, month)
-      return { date, days: dayOf(date) - today, ...(found && { official: found }) }
+      return { date: found?.date ?? firstSunday(y, month), ...(found && { official: found }) }
     })
-    .find((e) => e.days >= 0)!
+    .find((e) => dayOf(e.date) >= today)!
 }
 
 /** Before the learner chooses: by the time zone of the device. The site never asks where they are. */

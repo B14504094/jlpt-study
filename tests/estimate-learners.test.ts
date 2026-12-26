@@ -5,10 +5,10 @@
  */
 import { expect, test } from 'vitest'
 import type { Level } from '../src/data/schema.ts'
-import { estimate, when, type Estimate } from '../src/lib/estimate.ts'
+import { beforeExam, estimate, when, type Estimate } from '../src/lib/estimate.ts'
+import { nextExam } from '../src/lib/exams.ts'
 import { dayOf } from '../src/lib/srs.ts'
-import type { ProgressState } from '../src/store/progress.ts'
-import { anyHabit, mulberry32, noon, savedOn, stepKeys, study } from './learners.ts'
+import { anyHabit, mulberry32, noon, plus, savedOn, stepKeys, study, withoutDays } from './learners.ts'
 
 const LEARNERS = 200
 const SHARES = [0.25, 0.5, 0.75]
@@ -25,12 +25,6 @@ function says(e: Estimate, level: Level, at: string, real: string): { right: boo
   }
   return { right: w.kind === 'years' && Math.abs((dayOf(real) - dayOf(at)) / 182.6 - w.halves) <= 1, months: NaN }
 }
-
-/** The save of a learner from before the days of steps were kept, looked at today: lessons have no day. */
-const before = (p: ProgressState, at: string): ProgressState => ({
-  ...p,
-  stepDays: Object.fromEntries(Object.entries(p.stepDays!).map(([k, day]) => [k, !k.includes(':') ? at : /:(vocab|grammar|kanji):/.test(k) ? '' : day])),
-})
 
 const tally: Record<string, { right: number; all: number; months: number[] }> = {}
 const count = (name: string, x: { right: boolean; months: number } | undefined) => {
@@ -55,7 +49,7 @@ for (let i = 0; i < LEARNERS; i++) {
     const at = life.finished[start + Math.round(size * share) - 1]
     const saved = savedOn(at, reader, levels, life)
     count(`${share * 100}%`, says(estimate(saved, reader, {}, noon(at)), levels[second ? 1 : 0], at, real))
-    count(`old save ${share * 100}%`, says(estimate(before(saved, at), reader, {}, noon(at)), levels[second ? 1 : 0], at, real))
+    count(`old save ${share * 100}%`, says(estimate(withoutDays(saved, at), reader, {}, noon(at)), levels[second ? 1 : 0], at, real))
   }
 }
 const part = (names: string[]) => names.reduce((n, k) => n + tally[k].right, 0) / names.reduce((n, k) => n + tally[k].all, 0)
@@ -77,4 +71,32 @@ test('the same for learners whose lessons have no day yet', () => {
 
 test('a range is not so wide that it says nothing', () => {
   for (const k of parts) expect(tally[k].months.reduce((a, b) => a + b, 0) / tally[k].months.length, k).toBeLessThan(6)
+})
+
+test('a level that is called sure is finished before the exam at least 9 times of 10', () => {
+  const kept = { sure: [0, 0], possible: [0, 0] }
+  for (let i = 0; i < LEARNERS; i++) {
+    const rng = mulberry32(2_027_000 + i)
+    const reader = i % 2 ? 'chinese' : 'other'
+    const levels = [['N5', 'N4', 'N3'], ['N4', 'N3', 'N2']][Math.floor(i / 2) % 2] as Level[]
+    const life = study(rng, anyHabit(rng), levels.reduce((n, l) => n + stepKeys(l, reader).length, 0), '2026-02-01')
+    const end = (level: Level) => life.finished[levels.slice(0, levels.indexOf(level) + 1).reduce((n, l) => n + stepKeys(l, reader).length, 0) - 1]
+    // Every three weeks, until the first level is finished.
+    for (let at = plus('2026-02-01', 21); at < end(levels[0]) && at < '2027-07-04'; at = plus(at, 21)) {
+      const saved = savedOn(at, reader, levels, life)
+      const exam = nextExam('hongkong', noon(at).getTime(), []).date
+      for (const p of [saved, withoutDays(saved, at)])
+        for (const [k, level] of Object.entries(beforeExam(estimate(p, reader, {}, noon(at)), exam, noon(at))) as ['sure' | 'possible', Level][]) {
+          if (!levels.includes(level)) continue
+          kept[k][1]++
+          if (end(level) < exam) kept[k][0]++
+        }
+    }
+  }
+  if (process.env.SHOW) process.stdout.write(`\nfinished before the exam: sure ${kept.sure.join(' of ')}, possible ${kept.possible.join(' of ')}\n`)
+  expect(kept.sure[1]).toBeGreaterThan(100)
+  expect(kept.sure[0] / kept.sure[1]).toBeGreaterThanOrEqual(0.9)
+  // Neither a promise nor empty words.
+  expect(kept.possible[0] / kept.possible[1]).toBeGreaterThan(0.4)
+  expect(kept.possible[0] / kept.possible[1]).toBeLessThan(0.9)
 })

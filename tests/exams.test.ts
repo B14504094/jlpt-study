@@ -5,29 +5,24 @@ import { dateOf, dayOf } from '../src/lib/srs.ts'
 
 /** A moment in Taipei and Hong Kong. */
 const there = (day: string, time = '12:00') => Date.parse(`${day}T${time}:00+08:00`)
-const byRule = (day: string, time?: string) => {
-  const e = nextExam('hongkong', there(day, time), [])
-  return [e.date, e.days]
-}
+const byRule = (day: string, time?: string) => nextExam('hongkong', there(day, time), []).date
 
 describe('the first Sunday of July and December', () => {
   test('the day before, the day of and the day after', () => {
-    expect(byRule('2027-07-03')).toEqual(['2027-07-04', 1])
-    expect(byRule('2027-07-04')).toEqual(['2027-07-04', 0])
-    expect(byRule('2027-07-05')).toEqual(['2027-12-05', 153])
-    expect(byRule('2027-12-04')).toEqual(['2027-12-05', 1])
-    expect(byRule('2027-12-05')).toEqual(['2027-12-05', 0])
-    expect(byRule('2027-12-06')).toEqual(['2028-07-02', 209])
+    expect(byRule('2027-07-03')).toBe('2027-07-04')
+    expect(byRule('2027-07-04')).toBe('2027-07-04')
+    expect(byRule('2027-07-05')).toBe('2027-12-05')
+    expect(byRule('2027-12-04')).toBe('2027-12-05')
+    expect(byRule('2027-12-05')).toBe('2027-12-05')
+    expect(byRule('2027-12-06')).toBe('2028-07-02')
   })
-  test('the whole exam day is today, until midnight there', () => {
-    expect(byRule('2027-07-04', '00:00')).toEqual(['2027-07-04', 0])
-    expect(byRule('2027-07-04', '23:59')).toEqual(['2027-07-04', 0])
-    expect(byRule('2027-07-03', '23:59')).toEqual(['2027-07-04', 1])
+  test('its date stays the whole day, until midnight there', () => {
+    expect(byRule('2027-07-04', '00:00')).toBe('2027-07-04')
+    expect(byRule('2027-07-04', '23:59')).toBe('2027-07-04')
+    expect(byRule('2027-07-05', '00:00')).toBe('2027-12-05')
   })
   test('over New Year', () => {
-    expect(byRule('2026-12-26')).toEqual(['2027-07-04', 190])
-    expect(byRule('2026-12-31')).toEqual(['2027-07-04', 185])
-    expect(byRule('2027-01-01')).toEqual(['2027-07-04', 184])
+    for (const day of ['2026-12-26', '2026-12-31', '2027-01-01']) expect(byRule(day)).toBe('2027-07-04')
   })
   test('always a Sunday from the 1st to the 7th, for years to come', () => {
     for (let day = dayOf('2027-01-01'), n = 0; n < 60; n++) {
@@ -40,9 +35,9 @@ describe('the first Sunday of July and December', () => {
   test('the day is that of Taipei and Hong Kong, wherever the device is', () => {
     // 18:00 on 3 July in New York is 06:00 on 4 July there; 20:00 on 4 July in Los Angeles is 11:00 on 5 July there.
     expect(dateOf(examToday(Date.parse('2027-07-03T18:00:00-04:00')))).toBe('2027-07-04')
-    expect(nextExam('taipei', Date.parse('2027-07-03T18:00:00-04:00'), []).days).toBe(0)
+    expect(nextExam('taipei', Date.parse('2027-07-03T18:00:00-04:00'), []).date).toBe('2027-07-04')
     expect(nextExam('taipei', Date.parse('2027-07-04T20:00:00-07:00'), []).date).toBe('2027-12-05')
-    expect(nextExam('taipei', Date.parse('2027-07-05T00:30:00+13:00'), []).days).toBe(0)
+    expect(nextExam('taipei', Date.parse('2027-07-05T00:30:00+13:00'), []).date).toBe('2027-07-04')
   })
 })
 
@@ -50,12 +45,12 @@ describe('official dates', () => {
   const exam = (x: Partial<Exam>): Exam => ({ city: 'taipei', date: '2027-07-04', source: 'https://www.jlpt.tw/Info/RegInfo.aspx', checked: '2026-12-26', ...x })
   test('take the place of the worked-out date, only in their city', () => {
     const moved = [exam({ date: '2027-07-11' })]
-    expect(nextExam('taipei', there('2027-07-05'), moved)).toEqual({ date: '2027-07-11', days: 6, official: moved[0] })
-    expect(nextExam('hongkong', there('2027-07-04'), moved)).toEqual({ date: '2027-07-04', days: 0 })
+    expect(nextExam('taipei', there('2027-07-05'), moved)).toEqual({ date: '2027-07-11', official: moved[0] })
+    expect(nextExam('hongkong', there('2027-07-04'), moved)).toEqual({ date: '2027-07-04' })
     // Earlier than the rule: it is over.
     expect(nextExam('taipei', there('2027-07-01'), [exam({ date: '2027-06-27' })]).date).toBe('2027-12-05')
     // Old ones stay in the file and do no harm.
-    expect(nextExam('taipei', there('2027-07-05'), [exam({})])).toEqual({ date: '2027-12-05', days: 153 })
+    expect(nextExam('taipei', there('2027-07-05'), [exam({})])).toEqual({ date: '2027-12-05' })
   })
   test('the file in the project is right, and says where each date is from', () => {
     expect(ExamsSchema.safeParse(published).error).toBeUndefined()

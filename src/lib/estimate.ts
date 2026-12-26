@@ -214,37 +214,28 @@ export function when(finish: Finish, now = new Date()): When {
   return { kind: 'months', from, to }
 }
 
+/** The last level that is finished before the exam for sure, and the one after it, or the first one, when it can be. */
 export interface BeforeExam {
-  /** The last level finished by then, and how much of the one after it (or of the level being studied) in per cent. */
-  finished?: Level
-  next?: { level: Level; percent: number }
-  /** The level that is only just not finished by then, and the steps a week that would do it. */
-  push?: { level: Level; perWeek: number }
+  sure?: Level
+  possible?: Level
 }
 
-/** How much faster the learner would have to be, at most, for the exam to be worth a mention. */
-const PUSH = 1.5
-
-/** How far the learner comes by the exam in `days` days at their own speed. */
-export function beforeExam(e: Estimate, days: number): BeforeExam | undefined {
-  if (e.state !== 'ready' || days <= 0) return undefined
-  let left = days
-  let work = 0
+/**
+ * What the learner can count on by the exam on `date` (`YYYY-MM-DD`). Sure: even the latest month of the range is before
+ * the month of the exam. Possible: the likely day is before the exam, but not the whole range.
+ */
+export function beforeExam(e: Estimate, date: string, now = new Date()): BeforeExam {
+  const today = dayNumber(now)
   const out: BeforeExam = {}
-  for (const x of e.levels.filter((l) => !l.passed && !l.jumped)) {
-    const own = x.level === e.current ? e.speed : e.later
-    const todo = x.total - x.done
-    work += todo
-    if (todo / own <= left) {
-      left -= todo / own
-      out.finished = x.level
+  for (const level of LEVELS) {
+    const finish = e.finish[level]
+    if (!finish) continue
+    if (Math.round(today + finish.to) < dayOf(`${date.slice(0, 7)}-01`)) {
+      out.sure = level
       continue
     }
-    // In tens, and never 100: it is not finished.
-    const percent = Math.min(90, Math.round(((x.done + left * own) / x.total) * 10) * 10)
-    if (percent > 0) out.next = { level: x.level, percent }
-    if (e.finish[x.level]!.days <= PUSH * days) out.push = { level: x.level, perWeek: Math.ceil((work / days) * 7) }
+    if (Math.round(today + finish.days) < dayOf(date)) out.possible = level
     break
   }
-  return out.finished || out.next ? out : undefined
+  return out
 }

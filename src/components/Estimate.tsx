@@ -26,7 +26,7 @@ export function useEstimate(outlines: readonly LevelOutline[]): Estimate {
 }
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
-export const monthName = (lang: Lang, month: number): string | number => (lang === 'en' ? MONTHS[month - 1] : month)
+const monthName = (lang: Lang, month: number): string | number => (lang === 'en' ? MONTHS[month - 1] : month)
 
 /** When a level is finished, or why there is no estimate yet: "約 2027 年 2–3 月學完". A line never ends inside the months. */
 export function finishText(t: T, lang: Lang, e: Estimate, level: Level): ReactNode {
@@ -58,12 +58,19 @@ export function finishText(t: T, lang: Lang, e: Estimate, level: Level): ReactNo
   )
 }
 
+/** 2027 年 7 月 4 日. */
+export function dateText(t: T, lang: Lang, date: string): string {
+  const [y, m, d] = date.split('-').map(Number)
+  return t('progress.date', { y, m: monthName(lang, m), d })
+}
+
 /** One quiet line; a press opens the page about it. `outline`: of the level Home shows, once it is there. */
 export function EstimateLine({ outline }: { outline?: LevelOutline }) {
   const t = useT()
   const lang = useLang()
   const e = useEstimate(useMemo(() => (outline ? [outline] : []), [outline]))
-  const { days } = nextExam(useCity())
+  const exam = nextExam(useCity())
+  const date = dateText(t, lang, exam.date)
   return (
     <Link to="/progress" className="home-when" data-testid="estimate-line">
       {e.state !== 'done' && (
@@ -72,7 +79,7 @@ export function EstimateLine({ outline }: { outline?: LevelOutline }) {
           {finishText(t, lang, e, e.current!)} ‧
         </span>
       )}
-      <span>{days ? t('progress.exam.in', { n: days }) : t('progress.exam.today')}</span>
+      <span className="whitespace-nowrap">{t('progress.exam.on', { date: exam.official ? date : t('progress.exam.expected', { date }) })}</span>
     </Link>
   )
 }

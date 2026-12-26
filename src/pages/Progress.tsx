@@ -2,13 +2,13 @@ import { useMemo } from 'react'
 import { Link } from 'react-router'
 import { loadOutline, useLoad, type LevelOutline } from '../data/index.ts'
 import { LEVELS, type Level } from '../data/schema.ts'
-import { useLang, useT, type Lang, type T } from '../i18n/index.ts'
+import { useLang, useT, type T } from '../i18n/index.ts'
 import { beforeExam, type Estimate, type LevelWork } from '../lib/estimate.ts'
 import { CITIES, ORGANISER, nextExam, type City } from '../lib/exams.ts'
 import { homeLevel } from '../lib/homeLevel.ts'
 import { useProgress, type ProgressState } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
-import { finishText, monthName, useCity, useEstimate } from '../components/Estimate.tsx'
+import { dateText, finishText, useCity, useEstimate } from '../components/Estimate.tsx'
 import { CheckIcon } from '../components/icons.tsx'
 import { PageHeader, Part, Segmented, ShortPage } from '../components/ui.tsx'
 import { usePathInput } from './Path.tsx'
@@ -52,43 +52,28 @@ function Look({ data }: { data: LevelOutline }) {
   return null
 }
 
-function dateText(t: T, lang: Lang, date: string): string {
-  const [y, m, d] = date.split('-').map(Number)
-  return t('progress.date', { y, m: monthName(lang, m), d })
-}
-
 function ExamPart({ estimate: e }: { estimate: Estimate }) {
   const t = useT()
   const lang = useLang()
   const city = useCity()
   const set = useSettings((s) => s.set)
   const exam = nextExam(city)
-  const plan = beforeExam(e, exam.days)
+  const { sure, possible } = beforeExam(e, exam.date)
   const signUp = exam.official?.signUp
+  const date = dateText(t, lang, exam.date)
   return (
     <Part title={t('progress.exam')} data-testid="next-exam">
       <div className="exam-row">
-        <div>
-          <p className="exam-date" data-testid="exam-date">
-            {dateText(t, lang, exam.date)}
-          </p>
-          <p className="text-soft" data-testid="exam-days">
-            {!exam.official && `${t('progress.exam.expected')} ‧ `}
-            {exam.days ? t('progress.exam.left', { n: exam.days }) : t('progress.exam.now')}
-          </p>
-        </div>
+        <p className="exam-date" data-testid="exam-date">
+          {exam.official ? date : t('progress.exam.expected', { date })}
+        </p>
         <Segmented<City> label={t('progress.exam.city')} value={city} onChange={(examCity) => set({ examCity })} options={CITIES.map((c) => ({ value: c, label: t(`progress.city.${c}`) }))} />
       </div>
-      {plan && (
+      {(sure || possible) && (
         <p className="mt-3" data-testid="exam-plan">
-          {plan.finished && plan.next
-            ? t('progress.plan.both', { level: plan.finished, next: plan.next.level, n: plan.next.percent })
-            : plan.finished
-              ? t('progress.plan.finished', { level: plan.finished })
-              : t('progress.plan.part', { level: plan.next!.level, n: plan.next!.percent })}
+          {sure && possible ? t('progress.plan.both', { level: sure, next: possible }) : sure ? t('progress.plan.sure', { level: sure }) : t('progress.plan.possible', { level: possible! })}
         </p>
       )}
-      {plan?.push && <p data-testid="exam-push">{t('progress.plan.push', { level: plan.push.level, n: plan.push.perWeek })}</p>}
       <p className="exam-signup">
         {signUp ? t('progress.signUp.dates', { from: dateText(t, lang, signUp.from), to: dateText(t, lang, signUp.to) }) : t('progress.signUp')}{' '}
         <a href={ORGANISER[city]} target="_blank" rel="noreferrer" className={LINK} data-testid="organiser">
