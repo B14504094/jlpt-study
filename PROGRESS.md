@@ -8,7 +8,7 @@ Four parts in order, each live before the next one starts, without asking. Branc
 
 - [x] Part 1: mocks take unseen texts and recordings first ("Part 1, as built" below). Tag `before-fresh-mocks`. Live 2026-12-27 01:29 as `50e04c0`, 57 of 57 live tests pass
 - [x] Part 2: N5 and N4: exam-only sets for two mocks, twice the practice. Tag `before-new-texts`. Live 2026-12-27 02:24 as `68a8a80`, 57 of 57 live tests pass
-- [ ] Part 3: short lessons, and topic chapters with 10 of up to 24 questions ("Part 3, as built" below). Tag `before-topic-rounds`
+- [x] Part 3: short lessons, and topic chapters with 10 of up to 24 questions ("Part 3, as built" below). Tag `before-topic-rounds`. Live 2026-12-27 03:14 as `0f770cb`, 57 of 57 live tests pass
 - [ ] Part 4: N3, N2, N1: exam-only sets for one mock, then twice the practice
 
 **Where to continue:** the first part above without a tick; what is done of it is written below.
