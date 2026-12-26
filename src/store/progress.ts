@@ -4,6 +4,7 @@ import { migrateMovedIds, migrateProgress } from '../data/movedIds.ts'
 import { LEVELS, type Level } from '../data/schema.ts'
 import { ExportSchema } from '../lib/backup.ts'
 import { afterOpening } from '../lib/lastLevel.ts'
+import { NEW_PARTS } from '../lib/path.ts'
 import { dayKey, dayNumber, review, type Card, type Grade } from '../lib/srs.ts'
 import type { StepDays } from '../lib/stepDays.ts'
 import { safeStorage, syncAcrossTabs, type SyncStorage } from './safeStorage.ts'
@@ -37,7 +38,7 @@ export interface ProgressState {
   /**
    * Study-path steps the learner skipped, keyed `<level>:<step key>` (lib/path.ts skipKey), with the time.
    * A skipped step counts as complete until the learner unskips it; finishing it for real removes the entry.
-   * 0 or -1 instead of a time: the path changed behind the learner (lib/path.ts NEW_BEHIND).
+   * 0, -1 or -2 instead of a time: the path changed behind the learner (lib/path.ts NEW_BEHIND).
    */
   skipped: Record<string, number>
   /** Best speed-round score per lesson, keyed `<level>:<vocab|kanji>:<lesson>` (lib/speedRound.ts speedKey). */
@@ -224,7 +225,13 @@ export const useProgress = create<ProgressState & ProgressActions>()(
         set((s) => {
           const prev = s.done[key]
           const best = score === undefined ? prev?.score : Math.max(score, prev?.score ?? 0)
-          return { done: { ...s.done, [key]: best === undefined ? { at: Date.now() } : { at: Date.now(), score: best } } }
+          const done = { ...s.done, [key]: best === undefined ? { at: Date.now() } : { at: Date.now(), score: best } }
+          // A finished topic page that got new sections is not marked 「新」 any more.
+          const step = key.replace(/^(topic:.+):(N\d)$/, '$2:$1')
+          if (s.skipped[step] !== NEW_PARTS) return { done }
+          const skipped = { ...s.skipped }
+          delete skipped[step]
+          return { done, skipped }
         }),
       skipStep: (...keys) => set((s) => ({ skipped: { ...s.skipped, ...Object.fromEntries(keys.map((k) => [k, Date.now()])) } })),
       recordSpeed: (key, score) => set((s) => (score > (s.speed?.[key] ?? 0) ? { speed: { ...s.speed, [key]: score } } : {})),
@@ -243,9 +250,10 @@ export const useProgress = create<ProgressState & ProgressActions>()(
       name: PROGRESS_KEY,
       // Version 2: the N5 Sentence basics topic was split; version 3: the conjugation lessons and the review
       // steps; version 4: the long topics were split; version 5: the kanji no word uses left the numbered lessons
-      // (data/movedIds.ts); version 6: the level studied last; version 7: chapters changed their places on the path.
+      // (data/movedIds.ts); version 6: the level studied last; version 7: chapters changed their places on the path;
+      // version 8: new chapters joined it.
       // A later bump must convert here as well instead of dropping the save.
-      version: 7,
+      version: 8,
       storage: createJSONStorage(() => guardedStorage),
       migrate: (state, version) => migrateProgress((state ?? {}) as ProgressState, version) as ProgressState,
       // Ids of items that moved to another level are renamed on load (data/movedIds.ts).

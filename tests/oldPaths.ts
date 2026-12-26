@@ -28,14 +28,14 @@ export const card = { ef: 2.5, iv: 6, reps: 2, due: 20500, lapses: 0 }
 export type Saved = Pick<ProgressState, 'cards' | 'done' | 'skipped' | 'checkpoints' | 'stepDays'>
 export const nothing = (): Saved => ({ cards: {}, done: {}, skipped: {}, checkpoints: {} })
 
-/** The path as version 6 of the saved progress knew it. */
-export const oldSteps = (level: Level, reader: Reader) => readerPath(formerPath(outlines[level].path, 6)!, reader).stages.flatMap((s) => s.steps)
+/** The path as a former version of the saved progress knew it: 6, before the chapters were put in order; 7, before the new chapters. */
+export const oldSteps = (level: Level, reader: Reader, version = 6) => readerPath(formerPath(outlines[level].path, version)!, reader).stages.flatMap((s) => s.steps)
 export const newPath = (level: Level, reader: Reader) => readerPath(outlines[level].path, reader)
 
 /** What the site saved when a step of the old path was finished. */
-export function finish(saved: Saved, level: Level, step: PathStep) {
+export function finish(saved: Saved, level: Level, step: PathStep, version = 6) {
   const o = outlines[level]
-  const items = (former as FormerPaths)[level]?.[6]?.items ?? {}
+  const items = (former as FormerPaths)[level]?.[version]?.items ?? {}
   const was = new Set(Object.values(items).flat())
   const learned = (ids: string[]) => ids.forEach((id) => (saved.cards[id] = card))
   if (step.kind === 'vocab') learned(o.vocab.filter((v) => v.lesson === step.lesson).map((v) => v.id))
@@ -46,8 +46,8 @@ export function finish(saved: Saved, level: Level, step: PathStep) {
   else saved.done[stepDoneKey(step, level)!] = { at: 1, score: 85 }
 }
 /** Everything before place `n` finished, but for the steps `without`. */
-export const upTo = (level: Level, reader: Reader, n: number, without: number[] = []): Saved => {
+export const upTo = (level: Level, reader: Reader, n: number, without: number[] = [], version = 6): Saved => {
   const saved = nothing()
-  oldSteps(level, reader).slice(0, n).forEach((s, i) => without.includes(i) || finish(saved, level, s))
+  oldSteps(level, reader, version).slice(0, n).forEach((s, i) => without.includes(i) || finish(saved, level, s, version))
   return saved
 }

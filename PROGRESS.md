@@ -21,6 +21,26 @@ Three parts, each live before the next one starts. Branch `content-questions`.
 - Notes that name a lesson by its number are checked in `tests/topic-order.test.ts`.
 - `Skills.tsx` and `Checkpoint.tsx` load when they are opened, which keeps the start file under its limit.
 
+### Part 2, as built
+
+| Chapter | Page | Where | For |
+| --- | --- | --- | --- |
+| Sounds | `pronunciation/n5`, four new sections | N5 stage 1 | readers of Chinese |
+| Pitch | `pitch-accent/n5`, new opening | N5 | readers of Chinese; the others keep the old one |
+| 『的』 | `noun-clauses/n5` and grammar point `n5-g-085` (lesson 9), three order and three fill questions | N5 stage 6, after grammar 9 | everyone |
+| 『了』 | `done-and-change/n5` | N5 stage 9, after grammar 14 | everyone |
+| 『如果』 | `if-forms/n4` | N4 stage 4, after grammar 3 | readers of Chinese |
+| 『好像、聽說』 | `seems-heard/n4` | N4 stage 8, after grammar 7 | readers of Chinese |
+| 『被、讓、叫、給』 | `be-let-make/n4` | N4 stage 9, after grammar 9 | readers of Chinese |
+
+- Steps now: N5 117 for readers of Chinese and 123 for the others, N4 108 and 119.
+- New in the data: `for` on a paragraph and on a topic (who sees it), blocks of `pairs` (two words side by side, each with a speaker), `hear` on a question (told apart by ear; left out without a Japanese voice), `grown` (new parts on an old page).
+- Saved progress is version 8 (`migrateNewChapters` in `src/data/movedIds.ts`). A Chinese reader at 57 of 115 N5 steps has the same next step and reads 57 of 117. Whoever finished the page on sounds keeps it finished, with 「新」 until its questions are passed once more.
+- `scripts/path-reviews.ts` can hold a review in its place (`REVIEW_AFTER`): the one between the passive and the causative.
+- The new tables fit on a phone in both languages. A full-page screenshot of Playwright makes them look cut at the right edge; the page itself is fine.
+- Two judges read 68 questions and about 220 texts in three rounds and found every planted mistake. What they found and is fixed: a question where なら was also possible, "never" where "usually not" is right, English in the present for a Japanese past.
+- Checked before the deploy: 1,355 unit tests and 497 browser tests pass. Tests: `tests/moved-path.test.ts` (from every place of the old paths), `tests/topic-reader.test.ts`, `e2e/chinese-chapters.spec.ts`.
+
 The request, word for word:
 
 > Improve how the site teaches Chinese readers, and fix the order of some chapters. Three parts; put each one live before starting the next, so I can stop after any part. At most 2 subagents, on Sonnet.

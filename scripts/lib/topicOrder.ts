@@ -14,6 +14,7 @@ export const MAX_TOPICS_IN_A_ROW = 3
 
 /** Patterns a page may name in a title before their grammar lesson: `<level> <topic>` → pattern → why. */
 export const TOPIC_BEFORE_GRAMMAR: Readonly<Record<string, Readonly<Record<string, string>>>> = {
+  'N5 pronunciation': { か: 'the sound か next to が, not the particle', が: 'the sound が next to か, not the particle' },
   'N5 sentence-basics': { ます: 'the first page of all shows that a sentence ends in です or ます; how to make the ます-form comes with its drill and lesson 3' },
   'N5 particles-place': { から: 'から here is "from" (〜から〜まで, lesson 4), not the "because" of lesson 11' },
 }

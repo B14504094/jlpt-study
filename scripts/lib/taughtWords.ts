@@ -73,6 +73,8 @@ function checked(t: Token): boolean {
   return true
 }
 
+/** 歌わされる, 待たされる: the tokenizer finds 歌わす and 待たす. */
+const A_TO_U: Record<string, string> = { わ: 'う', か: 'く', が: 'ぐ', た: 'つ', な: 'ぬ', ば: 'ぶ', ま: 'む', ら: 'る' }
 const E_TO_U: Record<string, string> = { え: 'う', け: 'く', げ: 'ぐ', せ: 'す', て: 'つ', ね: 'ぬ', べ: 'ぶ', め: 'む', れ: 'る' }
 
 /** Texts looking for their place: the first vocabulary or grammar lesson after which all their words are taught. */
@@ -138,6 +140,7 @@ export function wordAudit(levels: readonly LevelData[], tokenizer: FullTokenizer
         for (const s of page?.sections ?? [])
           for (const b of s.blocks) {
             if (b.type === 'terms') b.items.forEach((it) => teach(it.ja))
+            if (b.type === 'pairs') b.items.forEach((it) => [it.a, it.b].forEach((w) => teach(w.ja)))
             if (b.type === 'table') b.rows.forEach((r) => r.forEach((c) => typeof c === 'string' && stripFurigana(c).length <= 8 && teach(c)))
           }
       }
@@ -158,6 +161,7 @@ export function wordAudit(levels: readonly LevelData[], tokenizer: FullTokenizer
           if (ok(base) || ok(k.surface_form)) continue
           // The potential of a taught verb (話せる → 話す), and お / ご before a taught word (お寺).
           if (k.pos === '動詞' && E_TO_U[base.at(-2) ?? ''] && base.endsWith('る') && ok(base.slice(0, -2) + E_TO_U[base.at(-2)!])) continue
+          if (k.pos === '動詞' && A_TO_U[base.at(-2) ?? ''] && base.endsWith('す') && ok(base.slice(0, -2) + A_TO_U[base.at(-2)!])) continue
           if (/^[おご御]/.test(base) && ok(base.slice(1))) continue
           // 人々 (repeated 人), 多く (the adverb of 多い)
           if (/^.々$/.test(base) && ok(base[0])) continue

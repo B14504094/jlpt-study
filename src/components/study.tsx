@@ -230,6 +230,22 @@ export function TopicBlockView({ block, level }: { block: TopicBlock; level?: Le
           ))}
         </dl>
       )
+    case 'pairs':
+      return (
+        <ul className="pairs">
+          {block.items.map((it, i) => (
+            <li key={i}>
+              {[it.a, it.b].map((w) => (
+                <div key={w.ja}>
+                  <Ja text={w.ja} narrow className="text-lg font-semibold leading-loose" />
+                  <SpeakButton text={stripFurigana(w.ja)} />
+                  <Loc text={w.meaning} narrow block className="text-sm text-soft" />
+                </div>
+              ))}
+            </li>
+          ))}
+        </ul>
+      )
     case 'dialogue':
       return (
         <div className="grid gap-2 rounded-sm border border-line p-3">

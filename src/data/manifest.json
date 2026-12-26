@@ -57,13 +57,24 @@
           "n5-q-near-synonyms-03"
         ],
         "other": [
+          "n5-q-pronunciation-15",
+          "n5-q-pronunciation-16",
+          "n5-q-pronunciation-17",
+          "n5-q-pronunciation-18",
+          "n5-q-pronunciation-19",
+          "n5-q-pronunciation-20",
+          "n5-q-pronunciation-21",
+          "n5-q-pronunciation-22",
+          "n5-q-pronunciation-23",
+          "n5-q-pronunciation-24",
+          "n5-q-pronunciation-25",
           "n5-q-near-synonyms-11",
           "n5-q-near-synonyms-12",
           "n5-q-near-synonyms-13",
           "n5-q-near-synonyms-14"
         ]
       },
-      "grammar": 84,
+      "grammar": 85,
       "grammarLessons": 14,
       "checkpoint": true,
       "kanji": 79,
@@ -83,8 +94,8 @@
       },
       "topics": {
         "pronunciation": {
-          "sections": 4,
-          "quiz": 9
+          "sections": 8,
+          "quiz": 20
         },
         "pitch-accent": {
           "sections": 2,
@@ -201,13 +212,21 @@
         "near-synonyms": {
           "sections": 4,
           "quiz": 14
+        },
+        "noun-clauses": {
+          "sections": 4,
+          "quiz": 8
+        },
+        "done-and-change": {
+          "sections": 4,
+          "quiz": 8
         }
       },
       "steps": {
-        "other": 121,
-        "chinese": 115
+        "other": 123,
+        "chinese": 117
       },
-      "path": 122
+      "path": 124
     },
     {
       "level": "N4",
@@ -349,13 +368,25 @@
         "confusables": {
           "sections": 6,
           "quiz": 17
+        },
+        "if-forms": {
+          "sections": 4,
+          "quiz": 8
+        },
+        "seems-heard": {
+          "sections": 4,
+          "quiz": 8
+        },
+        "be-let-make": {
+          "sections": 4,
+          "quiz": 8
         }
       },
       "steps": {
         "other": 119,
-        "chinese": 105
+        "chinese": 108
       },
-      "path": 119
+      "path": 122
     },
     {
       "level": "N3",

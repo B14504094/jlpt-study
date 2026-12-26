@@ -245,6 +245,17 @@ export function migrateMovedPath<T extends StepKeyed>(state: T): T {
   return out as T
 }
 
+/**
+ * Version 8: new chapters joined the paths of N5 and N4 (a verb or sentence before a noun, 了, 如果 …). Whoever is past
+ * their place goes on where they are (lib/movedPath.ts); a level that still waits from an older path keeps that marker.
+ */
+export function migrateNewChapters<T extends StepKeyed>(state: T): T {
+  if (!isRecord(state)) return state
+  const done = isRecord(state.done) ? state.done : {}
+  const marks = Object.fromEntries(Object.entries(markMovedPath(state, done, 7)).filter(([k]) => k.endsWith(':N5') || k.endsWith(':N4')))
+  return Object.keys(marks).length ? ({ ...state, done: { ...done, ...marks } } as T) : state
+}
+
 /** Every migration a save or backup of `version` still needs, in order. */
 export function migrateProgress<T extends StepKeyed>(state: T, version: number): T {
   let out = state
@@ -254,5 +265,6 @@ export function migrateProgress<T extends StepKeyed>(state: T, version: number):
   if (version < 5) out = migrateKanjiLessons(out)
   if (version < 6) out = withLastLevel(out)
   if (version < 7) out = migrateMovedPath(out)
+  if (version < 8) out = migrateNewChapters(out)
   return out
 }

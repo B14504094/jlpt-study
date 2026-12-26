@@ -11,13 +11,14 @@
  * - It is found again on the new path by the steps that kept their order.
  * - A lesson whose points were divided otherwise stays finished. When a point came to it that the learner has not learned
  *   yet, it is marked as new.
+ * - A topic page they have finished that got new sections stays finished, and is marked too.
  * - The reviews have new numbers. Each takes over the result of the old one that asked most of its steps.
  */
 import { CARRY_REVIEWS_KEY, movedMarker } from '../data/movedIds.ts'
 import paths from '../data/formerPaths.json' with { type: 'json' }
 import type { FormerPaths, PathFile, PathStep } from '../data/schema.ts'
 import type { ProgressState } from '../store/progress.ts'
-import { NEW_BEHIND, PASS_SHARE, STILL_DONE, doneKey, pathInput, pathStepKey, reviewsToCarry, skipKey, skipKeys, stepState, type PathInput } from './path.ts'
+import { NEW_BEHIND, NEW_PARTS, PASS_SHARE, STILL_DONE, doneKey, pathInput, pathStepKey, reviewsToCarry, skipKey, skipKeys, stepDoneKey, stepState, type PathInput } from './path.ts'
 import { readerPath, type Reader } from './readerPath.ts'
 import { isLearned } from './srs.ts'
 
@@ -82,7 +83,8 @@ export function settlePath(data: Outline, reader: Reader, saved: Saved, now = Da
 
   // Which lesson a point was in: most are in the same one.
   const lessonWas = new Map(Object.entries(was?.items ?? {}).flatMap(([key, ids]) => ids.map((id) => [id, Number(key.split(':')[1])] as const)))
-  const grammarWas = data.grammar.map((g) => (lessonWas.has(g.id) ? { id: g.id, lesson: lessonWas.get(g.id)! } : g))
+  // (A point that its lesson did not have then is a new one.)
+  const grammarWas = data.grammar.flatMap((g) => (lessonWas.has(g.id) ? { id: g.id, lesson: lessonWas.get(g.id)! } : was?.items && `grammar:${g.lesson}` in was.items ? [] : g))
   const before = pathInput({ ...data, grammar: grammarWas }, { cards: saved.cards, done, passed: tested, skipped: saved.skipped })
   // Saves from before there were reviews (data/movedIds.ts): those they had passed count as done.
   if (carry) for (const n of reviewsToCarry(oldFile, before)) done[doneKey.review(level, n)] ??= { at: now }
@@ -126,7 +128,7 @@ export function settlePath(data: Outline, reader: Reader, saved: Saved, now = Da
   const input = pathInput(data, { cards: saved.cards, done, passed: tested, skipped })
   const oldLesson = new Map(old.flatMap((s, i) => (s.kind === 'grammar' ? [[s.lesson, finished[i]] as const] : [])))
   /** A point the learner has finished with the lesson it was in. */
-  const known = (g: { id: string }) => oldLesson.get(grammarWas.find((w) => w.id === g.id)!.lesson) ?? false
+  const known = (g: { id: string }) => oldLesson.get(grammarWas.find((w) => w.id === g.id)?.lesson ?? 0) ?? false
   /** What the learner had left out before their place, and the step that was next, are still to do. */
   const behind = (i: number, i0: number | undefined) => {
     if (i0 === undefined) return true
@@ -143,8 +145,10 @@ export function settlePath(data: Outline, reader: Reader, saved: Saved, now = Da
     const points = step.kind === 'grammar' && was.items ? data.grammar.filter((g) => g.lesson === step.lesson) : []
     const mark = (value: number) => skipKeys(level, step).forEach((k) => (skipped[k] = value))
     const added = points.some((g) => !known(g) && !isLearned(saved.cards[g.id]))
+    const grown = was.grown?.[key]
     if (complete || had) {
       if (had && added) mark(NEW_BEHIND)
+      else if (doneWas[stepDoneKey(step, level) ?? ''] && (grown === 'all' || grown === reader)) mark(NEW_PARTS)
       else if (!complete) mark(STILL_DONE)
     } else if (points.length && points.every(known)) mark(STILL_DONE)
     else if (i < here && behind(i, i0)) mark(NEW_BEHIND)

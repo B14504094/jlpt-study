@@ -61,7 +61,8 @@ function TopicBody({ file }: { file: TopicFile }) {
   if (moved) return <Navigate to={`/topic/${moved.topic}?level=${page.level}#${moved.section}`} replace />
 
   // The topics of the level in their order, for the one before and the one after.
-  const topics = topicsAt(page.level)
+  const reader = useSettings((s) => s.reader)
+  const topics = topicsAt(page.level, reader)
 
   return (
     <div data-testid={`topic-${file.id}`}>
@@ -160,7 +161,7 @@ function TopicDrill({ whole, level }: { whole: TopicFile; level: Level }) {
   const questions = useMemo(() => {
     const rng = mulberry32(seed)
     // A drill asks all of them: new ones and missed ones first, then those from longest ago.
-    const base: Question[] = oldestFirst(buildTopicSession(file, level, rng), memoryOf(useAsked.getState().map))
+    const base: Question[] = oldestFirst(buildTopicSession(file, level, rng, voiceNow.current), memoryOf(useAsked.getState().map))
     // The numbers page also asks numbers, times, dates and prices by ear (with a Japanese voice).
     if (file.id !== 'numbers' || !typeAllowed('numbers', { off: new Set(useSettings.getState().offTypes as PracticeType[]), voice: voiceNow.current })) return base
     return mixTypes([...base, ...numberQuestions(level, 4, rng)], rng)

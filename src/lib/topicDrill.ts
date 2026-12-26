@@ -39,13 +39,14 @@ export function quizQuestion(ref: QuizRef, rng: Rng): McQuestion {
     const at = quiz.read ? stripFurigana(quiz.ja).indexOf(quiz.read) : -1
     q.prompt = at < 0 ? ja(quiz.ja) : ja(quiz.ja, { start: at, end: at + quiz.read!.length, mode: 'nofuri' })
   }
+  if (quiz.hear) q.audio = quiz.hear
   if (quiz.ask) q.ask = quiz.ask
   if (quiz.translation) q.translation = quiz.translation
   if (quiz.gloss) q.gloss = quiz.gloss
   return q
 }
 
-/** Every quiz question of a topic at one level, in random order. */
-export function buildTopicSession(file: TopicFile, level: Level, rng: Rng): McQuestion[] {
-  return shuffle(quizRefs(file, level), rng).map((r) => quizQuestion(r, rng))
+/** Every quiz question of a topic at one level, in random order; what is heard needs a Japanese voice. */
+export function buildTopicSession(file: TopicFile, level: Level, rng: Rng, voice = true): McQuestion[] {
+  return shuffle(quizRefs(file, level).filter((r) => voice || !r.quiz.hear), rng).map((r) => quizQuestion(r, rng))
 }

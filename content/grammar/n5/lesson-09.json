@@ -604,5 +604,141 @@
         "zhHant": "我哥哥在車站等人。"
       }
     ]
+  },
+  {
+    "id": "n5-g-085",
+    "level": "N5",
+    "lesson": 9,
+    "pattern": "普通形＋名詞",
+    "formation": "V普通形 + 名詞（読む本・読まない本・読んだ本・読まなかった本・読んでいる本）",
+    "meaning": {
+      "en": "the … that …; the … who …",
+      "zhHant": "…的（人、東西、時候）"
+    },
+    "explanation": {
+      "en": "A whole sentence can describe a noun. It stands before the noun, its verb is in the plain form, and nothing comes between them: 昨日買った本 is 'the book I bought yesterday'. The one who does it takes が inside: 母が作った料理, 'the food my mother made'. The whole group then works as one noun, with は, が, を and so on after it: 母が作った料理を食べました.",
+      "zhHant": "一整個句子可以用來說明名詞。句子放在名詞前面，動詞用普通形，中間什麼都不加：「昨日買った本」是『昨天買的書』。小句子裡的主語用「が」：「母が作った料理」是『媽媽做的菜』。合起來就當成一個名詞來用，後面照樣接「は」「が」「を」等助詞：「母が作った料理を食べました」。"
+    },
+    "notes": {
+      "en": "There is no word for 'that', 'which' or 'who', and no の: ✗ 昨日買ったの本. の only joins a noun to a noun. Don't keep the ます-form either, even in a polite sentence: ✗ 昨日買いました本. Politeness shows only at the end. Inside the group は is not used: ✗ 母は作った料理. For how someone looks now, use 〜ている: シャツを着ている人 is the person who has a shirt on.",
+      "zhHant": "語順和中文一樣，但是『的』不能照著翻成「の」：✗「昨日買ったの本」。「の」只用來連接名詞和名詞。動詞也不能用「〜ます」「〜ました」：✗「昨日買いました本」，禮貌不禮貌只看句尾。小句子裡的主語不用「は」：✗「母は作った料理」。說現在的樣子要用「〜ている」：『穿白襯衫的人』是「白いシャツを着ている人」。"
+    },
+    "keys": [
+      "(?:[うくぐすつぬぶむる]|[ただ]|ない)(?:本|人|料理|映画)"
+    ],
+    "examples": [
+      {
+        "ja": "昨日買った本はとても面白いです。",
+        "furigana": "{昨日|きのう}{買|か}った{本|ほん}はとても{面白|おもしろ}いです。",
+        "en": "The book I bought yesterday is very interesting.",
+        "zhHant": "昨天買的書很有趣。"
+      },
+      {
+        "ja": "母が作った料理を食べました。",
+        "furigana": "{母|はは}が{作|つく}った{料理|りょうり}を{食|た}べました。",
+        "en": "I ate the food my mother made.",
+        "zhHant": "我吃了媽媽做的菜。"
+      },
+      {
+        "ja": "肉を食べない人もいます。",
+        "furigana": "{肉|にく}を{食|た}べない{人|ひと}もいます。",
+        "en": "There are also people who don't eat meat.",
+        "zhHant": "也有不吃肉的人。"
+      },
+      {
+        "ja": "あそこで本を読んでいる人は誰ですか。",
+        "furigana": "あそこで{本|ほん}を{読|よ}んでいる{人|ひと}は{誰|だれ}ですか。",
+        "en": "Who is the person reading a book over there?",
+        "zhHant": "在那裡看書的人是誰？"
+      }
+    ],
+    "similar": [
+      "n5-g-005",
+      "n5-g-028",
+      "n5-g-049",
+      "n5-g-050"
+    ],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "昨日（　）本は面白いです。",
+        "furigana": "{昨日|きのう}（　）{本|ほん}は{面白|おもしろ}いです。",
+        "options": [
+          "{買|か}いました",
+          "{買|か}った",
+          "{買|か}って",
+          "{買|か}ったの"
+        ],
+        "answer": 1,
+        "en": "The book I bought yesterday is interesting.",
+        "zhHant": "昨天買的書很有趣。"
+      },
+      {
+        "kind": "particle",
+        "ja": "これは母（　）作った料理です。",
+        "furigana": "これは{母|はは}（　）{作|つく}った{料理|りょうり}です。",
+        "options": [
+          "は",
+          "を",
+          "が",
+          "で"
+        ],
+        "answer": 2,
+        "en": "This is the food my mother made.",
+        "zhHant": "這是媽媽做的菜。"
+      },
+      {
+        "kind": "form",
+        "ja": "コーヒーを（　）人もいます。",
+        "furigana": "コーヒーを（　）{人|ひと}もいます。",
+        "options": [
+          "{飲|の}みません",
+          "{飲|の}まなくて",
+          "{飲|の}まないの",
+          "{飲|の}まない"
+        ],
+        "answer": 3,
+        "en": "There are also people who don't drink coffee.",
+        "zhHant": "也有不喝咖啡的人。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "",
+        "pieces": [
+          "{昨日|きのう}",
+          "{買|か}った",
+          "{本|ほん}",
+          "は"
+        ],
+        "suffix": "とても{面白|おもしろ}いです。",
+        "en": "The book I bought yesterday is very interesting.",
+        "zhHant": "昨天買的書很有趣。"
+      },
+      {
+        "prefix": "これは",
+        "pieces": [
+          "{母|はは}",
+          "が",
+          "{作|つく}った",
+          "{料理|りょうり}"
+        ],
+        "suffix": "です。",
+        "en": "This is the food my mother made.",
+        "zhHant": "這是媽媽做的菜。"
+      },
+      {
+        "prefix": "あそこで",
+        "pieces": [
+          "{本|ほん}を",
+          "{読|よ}んで",
+          "いる",
+          "{人|ひと}"
+        ],
+        "suffix": "は{誰|だれ}ですか。",
+        "en": "Who is the person reading a book over there?",
+        "zhHant": "在那裡看書的人是誰？"
+      }
+    ]
   }
 ]

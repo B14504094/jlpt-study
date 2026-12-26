@@ -32,7 +32,8 @@ test('57 of the 115 N5 steps: the same next step, and 「新」 on what came beh
     await expect(page.getByTestId(`step-${key}`)).toHaveAttribute('data-complete', 'true')
     await expect(page.getByTestId(`step-${key}`).getByTestId('new-label')).toHaveText('新')
   }
-  await expect(page.getByTestId('new-label')).toHaveCount(2)
+  // (And the page on sounds has new parts: e2e/chinese-chapters.spec.ts.)
+  await expect(page.getByTestId('new-label')).toHaveCount(3)
   await expect(page.locator('main')).not.toContainText('已跳過')
   // No sideways scroll with the label on.
   expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0)

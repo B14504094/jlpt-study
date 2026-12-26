@@ -1,0 +1,389 @@
+{
+  "topic": "if-forms",
+  "level": "N4",
+  "sections": [
+    {
+      "id": "which-if",
+      "title": {
+        "en": "Which if?",
+        "zhHant": "先看後半句"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "for": "chinese",
+          "text": {
+            "en": "Chinese 『如果』 fits almost anything. In Japanese, look at the second half first. The typical mistake is と before a request: ✗ {駅|えき}に{着|つ}くと、{電話|でんわ}してください → {駅|えき}に{着|つ}いたら、{電話|でんわ}してください. When in doubt, 〜たら is the safest.",
+            "zhHant": "中文的『如果』後面幾乎什麼都能接，日文要先看後半句在說什麼。最常見的錯誤是在請求前面用「と」：✗「{駅|えき}に{着|つ}くと、{電話|でんわ}してください」→「{駅|えき}に{着|つ}いたら、{電話|でんわ}してください」。拿不定主意的時候，「〜たら」最安全。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "en": "Ask yourself",
+              "zhHant": "先問自己"
+            },
+            {
+              "en": "Use",
+              "zhHant": "用"
+            },
+            {
+              "en": "Example",
+              "zhHant": "例子"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Is a request, a plan or an invitation coming?",
+                "zhHant": "後面是請求、打算或邀請？"
+              },
+              "〜たら",
+              "{駅|えき}に{着|つ}いたら、{電話|でんわ}してください。"
+            ],
+            [
+              {
+                "en": "Does it happen every time?",
+                "zhHant": "每次都會這樣？"
+              },
+              "〜と",
+              "このボタンを{押|お}すと、お{茶|ちゃ}が{出|で}ます。"
+            ],
+            [
+              {
+                "en": "Is it what you need to do for a good result?",
+                "zhHant": "想說只要這樣做，就會有好結果？"
+              },
+              "〜ば",
+              "{毎日|まいにち}{練習|れんしゅう}すれば、{上手|じょうず}になります。"
+            ],
+            [
+              {
+                "en": "Did the other person just say it?",
+                "zhHant": "對方剛剛說的事？"
+              },
+              "〜なら",
+              "{京都|きょうと}へ{行|い}くなら、{電車|でんしゃ}が{便利|べんり}ですよ。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "for": "chinese",
+          "text": {
+            "en": "〜ば cannot stand before a request either when it follows an action: ✗ {着|つ}けば、{電話|でんわ}してください. After ある or an adjective it can: {時間|じかん}があれば、{来|き}てください.",
+            "zhHant": "「〜ば」前面是動作的時候，後面也不能接請求：✗「{着|つ}けば、{電話|でんわ}してください」。前面是「ある」或形容詞時就可以：「{時間|じかん}があれば、{来|き}てください」。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-if-forms-01",
+          "ja": "{駅|えき}に（　）、{電話|でんわ}してください。",
+          "options": [
+            "{着|つ}いたら",
+            "{着|つ}くと",
+            "{着|つ}けば"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Call me when you get to the station.",
+            "zhHant": "到了車站的話，請打電話給我。"
+          },
+          "explain": {
+            "en": "A request comes after it, so 〜たら. と never takes a request, and 〜ば doesn't after an action.",
+            "zhHant": "後面是請求，所以用「〜たら」。「〜と」後面不能接請求，「〜ば」前面是動作時也不能。"
+          }
+        },
+        {
+          "id": "n4-q-if-forms-02",
+          "ja": "{時間|じかん}が（　）、{電話|でんわ}してください。",
+          "options": [
+            "あれば",
+            "あると"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Call me if you have time.",
+            "zhHant": "有時間的話，請打電話給我。"
+          },
+          "explain": {
+            "en": "ある tells a state, so 〜ば can stand before a request. と cannot.",
+            "zhHant": "「ある」說的是狀態，所以「〜ば」後面可以接請求。「〜と」不行。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "as-soon-as",
+      "title": {
+        "en": "Every time, or that one time",
+        "zhHant": "『一…就…』：每次，還是那一次"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "for": "chinese",
+          "text": {
+            "en": "Not every 『一…就…』 is と. What happens every time takes と: {春|はる}になると、{暖|あたた}かくなります. What happened that one time takes 〜たら、〜た: {窓|まど}を{開|あ}けたら、{雪|ゆき}が{降|ふ}っていました. And for a plan, as in 『我一到家就打電話』, use 〜たら: ✗ {家|いえ}に{着|つ}くと、{電話|でんわ}します → {家|いえ}に{着|つ}いたら、{電話|でんわ}します.",
+            "zhHant": "『一…就…』不一定是「〜と」。每次都會這樣的，用「〜と」：「{春|はる}になると、{暖|あたた}かくなります」。那一次發生的事，可以用「〜たら、〜た」：「{窓|まど}を{開|あ}けたら、{雪|ゆき}が{降|ふ}っていました」。如果是打算，例如『我一到家就打電話』，要用「〜たら」：✗「{家|いえ}に{着|つ}くと、{電話|でんわ}します」→「{家|いえ}に{着|つ}いたら、{電話|でんわ}します」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{春|はる}になると、{暖|あたた}かくなります。",
+              "en": "When spring comes, it gets warm.",
+              "zhHant": "一到春天就變暖和。",
+              "note": {
+                "en": "Every year.",
+                "zhHant": "每年都是這樣。"
+              }
+            },
+            {
+              "ja": "{窓|まど}を{開|あ}けたら、{雪|ゆき}が{降|ふ}っていました。",
+              "en": "When I opened the window, it was snowing.",
+              "zhHant": "一打開窗戶，發現在下雪。",
+              "note": {
+                "en": "That one time, and it is over.",
+                "zhHant": "只有那一次，而且已經過去了。"
+              }
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-if-forms-03",
+          "ask": {
+            "en": "You promise a friend: 'I'll call you as soon as I get home today.' How do you say it?",
+            "zhHant": "你答應朋友：『我今天一到家就打電話給你。』怎麼說？"
+          },
+          "options": [
+            "{家|いえ}に{着|つ}いたら、{電話|でんわ}します。",
+            "{家|いえ}に{着|つ}くと、{電話|でんわ}します。",
+            "{家|いえ}に{着|つ}くなら、{電話|でんわ}します。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "It is a plan for today, so 〜たら. With と it would have to happen by itself, every time.",
+            "zhHant": "這是今天的打算，所以用「〜たら」。「〜と」說的是每次都會這樣的事。"
+          }
+        },
+        {
+          "id": "n4-q-if-forms-04",
+          "ja": "{窓|まど}を（　）、{雪|ゆき}が{降|ふ}っていました。",
+          "options": [
+            "{開|あ}けたら",
+            "{開|あ}けるなら",
+            "{開|あ}ければ"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "When I opened the window, it was snowing.",
+            "zhHant": "一打開窗戶，發現在下雪。"
+          },
+          "explain": {
+            "en": "You opened it and then you saw it: 〜たら、〜た.",
+            "zhHant": "打開以後才看到，用「〜たら、〜た」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "you-said-so",
+      "title": {
+        "en": "You just said it: なら",
+        "zhHant": "『你要去的話』：「〜なら」"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "for": "chinese",
+          "text": {
+            "en": "A friend says 'I'm going to Kyoto' and you give advice: that is なら. With なら the second half may come first in time: {京都|きょうと}へ{行|い}くなら、この{本|ほん}を{読|よ}んでください means before you go. With {行|い}ったら it is after you get there.",
+            "zhHant": "朋友說『我要去京都』，你接著給意見，就用「〜なら」。「〜なら」後半句的事可以先做：「{京都|きょうと}へ{行|い}くなら、この{本|ほん}を{読|よ}んでください」是去之前先看。說成「{行|い}ったら」，就變成到了京都以後才看。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{京都|きょうと}へ{行|い}くなら、この{本|ほん}を{読|よ}んでください。",
+              "en": "If you're going to Kyoto, read this book.",
+              "zhHant": "你要去京都的話，請看這本書。",
+              "note": {
+                "en": "Before the trip.",
+                "zhHant": "去之前先看。"
+              }
+            },
+            {
+              "ja": "{京都|きょうと}へ{行|い}ったら、この{店|みせ}で{食|た}べてください。",
+              "en": "When you get to Kyoto, eat at this restaurant.",
+              "zhHant": "到了京都的話，請在這家店吃。",
+              "note": {
+                "en": "After you arrive.",
+                "zhHant": "到了以後才吃。"
+              }
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-if-forms-05",
+          "ask": {
+            "en": "A friend is going to Hokkaido next week. You tell them to buy a coat here first.",
+            "zhHant": "朋友下週要去北海道，你建議他先在這裡買大衣。"
+          },
+          "ja": "{北海道|ほっかいどう}へ（　）、ここでコートを{買|か}ってください。",
+          "options": [
+            "{行|い}くなら",
+            "{行|い}ったら",
+            "{行|い}くと"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "If you're going to Hokkaido, buy a coat here.",
+            "zhHant": "你要去北海道的話，請在這裡買大衣。"
+          },
+          "explain": {
+            "en": "The coat has to be bought before the trip, so なら. {行|い}ったら would mean after you get there.",
+            "zhHant": "大衣要在出發前買，所以用「〜なら」。「{行|い}ったら」是到了以後才買。"
+          }
+        },
+        {
+          "id": "n4-q-if-forms-08",
+          "ask": {
+            "en": "A friend says: 'I want to buy a camera.' You recommend a shop.",
+            "zhHant": "朋友說：『我想買相機。』你推薦一家店。"
+          },
+          "ja": "カメラを（　）、あの{店|みせ}がいいですよ。",
+          "options": [
+            "{買|か}うなら",
+            "{買|か}ったら",
+            "{買|か}うと"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "If you're buying a camera, that shop is good.",
+            "zhHant": "你要買相機的話，那家店不錯喔。"
+          },
+          "explain": {
+            "en": "You give advice on what your friend just said, and it comes before the buying: なら.",
+            "zhHant": "針對朋友剛說的話給意見，而且是買之前的事，所以用「〜なら」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "four-ways",
+      "title": {
+        "en": "One trip, four ways",
+        "zhHant": "同一件事，四種說法"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "for": "chinese",
+          "text": {
+            "en": "『去京都的話』 can be any of the four. What you want to say after it decides.",
+            "zhHant": "『去京都的話』四種都說得通，要看你後面想說什麼。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "{京都|きょうと}へ{行|い}くと、いつもこの{店|みせ}で{食|た}べます。",
+              "meaning": {
+                "en": "When I go to Kyoto, I always eat at this restaurant.",
+                "zhHant": "我每次去京都，都在這家店吃。"
+              },
+              "note": {
+                "en": "と: every time",
+                "zhHant": "「と」：每次都這樣"
+              }
+            },
+            {
+              "ja": "{京都|きょうと}へ{行|い}けば、{古|ふる}い{建物|たてもの}が{見|み}られます。",
+              "meaning": {
+                "en": "If you go to Kyoto, you can see old buildings.",
+                "zhHant": "只要去京都，就看得到古老的建築。"
+              },
+              "note": {
+                "en": "ば: you only need to go",
+                "zhHant": "「ば」：只要去就可以"
+              }
+            },
+            {
+              "ja": "{京都|きょうと}へ{行|い}ったら、{電話|でんわ}してください。",
+              "meaning": {
+                "en": "When you get to Kyoto, call me.",
+                "zhHant": "到了京都的話，請打電話給我。"
+              },
+              "note": {
+                "en": "たら: a request, after you arrive",
+                "zhHant": "「たら」：到了以後的請求"
+              }
+            },
+            {
+              "ja": "{京都|きょうと}へ{行|い}くなら、{電車|でんしゃ}が{便利|べんり}ですよ。",
+              "meaning": {
+                "en": "If you're going to Kyoto, the train is convenient.",
+                "zhHant": "你要去京都的話，搭電車很方便喔。"
+              },
+              "note": {
+                "en": "なら: advice on what the other person said",
+                "zhHant": "「なら」：聽對方說要去，給意見"
+              }
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-if-forms-06",
+          "ask": {
+            "en": "A friend says: 'I'm going to Kyoto tomorrow.' You tell them to buy the ticket today.",
+            "zhHant": "朋友說：『我明天要去京都。』你請朋友今天就先買票。"
+          },
+          "ja": "{京都|きょうと}へ（　）、{今日|きょう}、{切符|きっぷ}を{買|か}ってください。",
+          "options": [
+            "{行|い}くなら",
+            "{行|い}ったら",
+            "{行|い}くと"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "If you're going to Kyoto, please buy the ticket today.",
+            "zhHant": "你要去京都的話，請今天先買票。"
+          },
+          "explain": {
+            "en": "You answer what your friend just said, and the ticket is for today, before the trip: なら.",
+            "zhHant": "你在回應朋友剛說的事，而且票要在出發前買，所以用「〜なら」。"
+          }
+        },
+        {
+          "id": "n4-q-if-forms-07",
+          "ask": {
+            "en": "How do you say 'When I go to Kyoto, I always eat at this restaurant'?",
+            "zhHant": "『我每次去京都，都在這家店吃。』怎麼說？"
+          },
+          "options": [
+            "{京都|きょうと}へ{行|い}くと、いつもこの{店|みせ}で{食|た}べます。",
+            "{京都|きょうと}へ{行|い}ったら、この{店|みせ}で{食|た}べてください。",
+            "{京都|きょうと}へ{行|い}くなら、この{店|みせ}で{食|た}べてください。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "It is like this every time, so と. The other two ask somebody else to eat there.",
+            "zhHant": "每次都這樣，所以用「〜と」。另外兩句是請別人去那家店吃。"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "topic": "noun-clauses",
+  "level": "N5",
+  "sections": [
+    {
+      "id": "no-or-not",
+      "title": {
+        "en": "What stands before a noun",
+        "zhHant": "『的』什麼時候是「の」"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "for": "chinese",
+          "text": {
+            "en": "Chinese joins all of these to the noun with 『的』. In Japanese only a noun takes の. After an い-adjective and after a verb there is nothing: ✗ {昨日|きのう}{買|か}ったの{本|ほん}. A verb goes straight before the noun: {昨日|きのう}{買|か}った{本|ほん}.",
+            "zhHant": "『我的書』『新的書』『昨天買的書』，中文都用『的』。日文只有名詞後面才用「の」。「い」形容詞和動詞的後面什麼都不加：✗「{昨日|きのう}{買|か}ったの{本|ほん}」。動詞直接放在名詞前面：「{昨日|きのう}{買|か}った{本|ほん}」。"
+          }
+        },
+        {
+          "type": "text",
+          "for": "other",
+          "text": {
+            "en": "Everything that describes a noun stands before it, even a whole sentence: 'the book I bought yesterday' is {昨日|きのう}{買|か}った{本|ほん}, word for word 'yesterday bought book'. There is no word for 'that' or 'which', and no の: ✗ {昨日|きのう}{買|か}ったの{本|ほん}. Only a noun takes の.",
+            "zhHant": "說明名詞的部分全都放在名詞前面，一整個句子也一樣：「{昨日|きのう}{買|か}った{本|ほん}」。中間什麼都不加：✗「{昨日|きのう}{買|か}ったの{本|ほん}」。只有名詞後面才用「の」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "en": "Meaning",
+              "zhHant": "意思"
+            },
+            {
+              "en": "Japanese",
+              "zhHant": "日文"
+            },
+            {
+              "en": "Between them",
+              "zhHant": "中間加什麼"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "my book",
+                "zhHant": "我的書"
+              },
+              "{私|わたし}の{本|ほん}",
+              {
+                "en": "noun + の",
+                "zhHant": "名詞＋「の」"
+              }
+            ],
+            [
+              {
+                "en": "a new book",
+                "zhHant": "新的書"
+              },
+              "{新|あたら}しい{本|ほん}",
+              {
+                "en": "い-adjective: nothing",
+                "zhHant": "「い」形容詞：不加"
+              }
+            ],
+            [
+              {
+                "en": "a book I like",
+                "zhHant": "喜歡的書"
+              },
+              "{好|す}きな{本|ほん}",
+              {
+                "en": "な-adjective + な",
+                "zhHant": "「な」形容詞＋「な」"
+              }
+            ],
+            [
+              {
+                "en": "the book I bought yesterday",
+                "zhHant": "昨天買的書"
+              },
+              "{昨日|きのう}{買|か}った{本|ほん}",
+              {
+                "en": "verb: nothing",
+                "zhHant": "動詞：不加"
+              }
+            ]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-noun-clauses-01",
+          "ask": {
+            "en": "How do you say 'the book I bought yesterday'?",
+            "zhHant": "『昨天買的書』怎麼說？"
+          },
+          "options": [
+            "{昨日|きのう}{買|か}った{本|ほん}",
+            "{昨日|きのう}{買|か}ったの{本|ほん}",
+            "{昨日|きのう}{買|か}ったな{本|ほん}"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "A verb goes straight before the noun, with nothing between them.",
+            "zhHant": "動詞直接放在名詞前面，中間什麼都不加。"
+          }
+        },
+        {
+          "id": "n5-q-noun-clauses-02",
+          "ask": {
+            "en": "Which blank needs の?",
+            "zhHant": "哪一個（　）要填「の」？"
+          },
+          "options": [
+            "{先生|せんせい}（　）{本|ほん}",
+            "{昨日|きのう}{読|よ}んだ（　）{本|ほん}",
+            "{新|あたら}しい（　）{本|ほん}"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Only the noun {先生|せんせい} takes の: {先生|せんせい}の{本|ほん}. A verb and an い-adjective take nothing.",
+            "zhHant": "只有名詞「{先生|せんせい}」後面要加「の」：「{先生|せんせい}の{本|ほん}」。動詞和「い」形容詞後面都不加。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "plain-form",
+      "title": {
+        "en": "Use the plain form",
+        "zhHant": "動詞用普通形"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "for": "chinese",
+          "text": {
+            "en": "Chinese verbs don't change, so it is easy to keep the ます-form: ✗ {明日|あした}{見|み}ます{映画|えいが}. Before a noun the verb is in the plain form: {明日|あした}{見|み}る{映画|えいが}. That does not make the sentence casual. How polite you are shows only at the end: {明日|あした}{見|み}る{映画|えいが}は{何|なん}ですか.",
+            "zhHant": "中文的動詞不變化，所以很容易直接用「〜ます」：✗「{明日|あした}{見|み}ます{映画|えいが}」。名詞前面的動詞要用普通形：「{明日|あした}{見|み}る{映画|えいが}」。這樣說並不會不禮貌，禮貌不禮貌只看句尾：「{明日|あした}{見|み}る{映画|えいが}は{何|なん}ですか。」"
+          }
+        },
+        {
+          "type": "text",
+          "for": "other",
+          "text": {
+            "en": "Before a noun the verb is in the plain form, also in a polite sentence: ✗ {明日|あした}{見|み}ます{映画|えいが} → {明日|あした}{見|み}る{映画|えいが}. How polite you are shows only at the end: {明日|あした}{見|み}る{映画|えいが}は{何|なん}ですか.",
+            "zhHant": "名詞前面的動詞用普通形，在禮貌的句子裡也一樣：✗「{明日|あした}{見|み}ます{映画|えいが}」→「{明日|あした}{見|み}る{映画|えいが}」。禮貌不禮貌只看句尾：「{明日|あした}{見|み}る{映画|えいが}は{何|なん}ですか。」"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{明日|あした}{見|み}る{映画|えいが}は{日本|にほん}の{映画|えいが}です。",
+              "en": "The movie we are seeing tomorrow is Japanese.",
+              "zhHant": "明天要看的電影是日本電影。"
+            },
+            {
+              "ja": "コーヒーを{飲|の}まない{人|ひと}もいます。",
+              "en": "There are also people who don't drink coffee.",
+              "zhHant": "也有不喝咖啡的人。"
+            },
+            {
+              "ja": "{昨日|きのう}{来|こ}なかった{人|ひと}は{誰|だれ}ですか。",
+              "en": "Who are the people who didn't come yesterday?",
+              "zhHant": "昨天沒來的人是誰？"
+            },
+            {
+              "ja": "{昨日|きのう}{食|た}べた{料理|りょうり}は{美味|おい}しかったです。",
+              "en": "The food we ate yesterday was delicious.",
+              "zhHant": "昨天吃的菜很好吃。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-noun-clauses-03",
+          "ja": "{明日|あした}（　）{映画|えいが}は{何|なん}ですか。",
+          "options": [
+            "{見|み}る",
+            "{見|み}ます",
+            "{見|み}るの"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "What is the movie we are seeing tomorrow?",
+            "zhHant": "明天要看的電影是什麼？"
+          },
+          "explain": {
+            "en": "Plain form before a noun, and no の.",
+            "zhHant": "名詞前面用普通形，而且不加「の」。"
+          }
+        },
+        {
+          "id": "n5-q-noun-clauses-04",
+          "ask": {
+            "en": "How do you say 'people who don't drink coffee'?",
+            "zhHant": "『不喝咖啡的人』怎麼說？"
+          },
+          "options": [
+            "コーヒーを{飲|の}まない{人|ひと}",
+            "コーヒーを{飲|の}みません{人|ひと}",
+            "コーヒーを{飲|の}まないの{人|ひと}"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "The plain negative {飲|の}まない goes straight before {人|ひと}.",
+            "zhHant": "否定的普通形「{飲|の}まない」直接放在「{人|ひと}」前面。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ga-inside",
+      "title": {
+        "en": "が, not は, inside",
+        "zhHant": "裡面的主語用「が」"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "In 'the cake Mom made' the one who made it takes が: ✗ {母|はは}は{作|つく}ったケーキ → {母|はは}が{作|つく}ったケーキ. は is for what the whole sentence is about. So it stays with the big sentence: これは{母|はは}が{作|つく}ったケーキです.",
+            "zhHant": "『媽媽做的蛋糕』裡，做蛋糕的人要用「が」：✗「{母|はは}は{作|つく}ったケーキ」→「{母|はは}が{作|つく}ったケーキ」。「は」說的是整個句子的主題，所以只留給外面的大句子：「これは{母|はは}が{作|つく}ったケーキです。」"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "これは{母|はは}が{作|つく}ったケーキです。",
+              "en": "This is the cake my mother made.",
+              "zhHant": "這是我媽媽做的蛋糕。"
+            },
+            {
+              "ja": "{父|ちち}が{読|よ}んでいる{本|ほん}は{面白|おもしろ}いです。",
+              "en": "The book my father is reading is interesting.",
+              "zhHant": "我爸爸在看的書很有趣。"
+            },
+            {
+              "ja": "{友達|ともだち}が{来|く}る{日|ひ}は{日曜日|にちようび}です。",
+              "en": "The day my friend is coming is Sunday.",
+              "zhHant": "朋友要來的那天是星期天。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-noun-clauses-05",
+          "ja": "これは{母|はは}（　）{作|つく}った{料理|りょうり}です。",
+          "options": [
+            "が",
+            "は",
+            "を"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "This is the food my mother made.",
+            "zhHant": "這是我媽媽做的菜。"
+          },
+          "explain": {
+            "en": "{母|はは} is the one who made it, inside the description of {料理|りょうり}, so it takes が.",
+            "zhHant": "「{母|はは}」是做菜的人，在說明「{料理|りょうり}」的小句子裡，所以用「が」。"
+          }
+        },
+        {
+          "id": "n5-q-noun-clauses-06",
+          "ask": {
+            "en": "How do you say 'the day my friend is coming'?",
+            "zhHant": "『朋友要來的那天』怎麼說？"
+          },
+          "options": [
+            "{友達|ともだち}が{来|く}る{日|ひ}",
+            "{友達|ともだち}は{来|く}る{日|ひ}",
+            "{友達|ともだち}が{来|く}るの{日|ひ}",
+            "{友達|ともだち}が{来|き}ます{日|ひ}"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "が inside, the plain form, and no の.",
+            "zhHant": "裡面用「が」，動詞用普通形，後面不加「の」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "teiru-noun",
+      "title": {
+        "en": "How someone looks now: 〜ている",
+        "zhHant": "『戴帽子的人』用「〜ている」"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "for": "chinese",
+          "text": {
+            "en": "Chinese says 『戴帽子的人』 without any sign of 'now'. In Japanese, how someone looks at the moment takes 〜ている: {帽子|ぼうし}をかぶっている{人|ひと}. {帽子|ぼうし}をかぶる{人|ひと} is someone who wears hats, or is about to put one on.",
+            "zhHant": "中文說『戴帽子的人』，看不出是現在戴著，還是平常會戴。日文說的如果是現在的樣子，要用「〜ている」：「{帽子|ぼうし}をかぶっている{人|ひと}」。「{帽子|ぼうし}をかぶる{人|ひと}」是『平常會戴帽子的人』或『等一下要戴帽子的人』。"
+          }
+        },
+        {
+          "type": "text",
+          "for": "other",
+          "text": {
+            "en": "How someone looks at the moment takes 〜ている: {帽子|ぼうし}をかぶっている{人|ひと} is the person with a hat on. {帽子|ぼうし}をかぶる{人|ひと} is someone who wears hats, or is about to put one on.",
+            "zhHant": "說現在的樣子，要用「〜ている」：「{帽子|ぼうし}をかぶっている{人|ひと}」是『現在戴著帽子的人』。「{帽子|ぼうし}をかぶる{人|ひと}」是『平常會戴帽子的人』或『等一下要戴帽子的人』。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{帽子|ぼうし}をかぶっている{人|ひと}は{兄|あに}です。",
+              "en": "The person with the hat on is my older brother.",
+              "zhHant": "戴帽子的人是我哥哥。"
+            },
+            {
+              "ja": "あそこで{本|ほん}を{読|よ}んでいる{人|ひと}は{誰|だれ}ですか。",
+              "en": "Who is the person reading a book over there?",
+              "zhHant": "在那裡看書的人是誰？"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-noun-clauses-07",
+          "ask": {
+            "en": "You point at someone in a white shirt. How do you say 'the person in the white shirt'?",
+            "zhHant": "你指著一個現在穿白襯衫的人。『穿白襯衫的人』怎麼說？"
+          },
+          "options": [
+            "{白|しろ}いシャツを{着|き}ている{人|ひと}",
+            "{白|しろ}いシャツを{着|き}る{人|ひと}",
+            "{白|しろ}いシャツを{着|き}ているの{人|ひと}"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "What someone has on now takes 〜ている, and there is no の before the noun.",
+            "zhHant": "現在穿在身上，要用「〜ている」，而且名詞前面不加「の」。"
+          }
+        },
+        {
+          "id": "n5-q-noun-clauses-08",
+          "ja": "あそこで{本|ほん}を{読|よ}んで（　）{人|ひと}は{誰|だれ}ですか。",
+          "options": [
+            "いる",
+            "います",
+            "いるの"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Who is the person reading a book over there?",
+            "zhHant": "在那裡看書的人是誰？"
+          },
+          "explain": {
+            "en": "{読|よ}んでいる is the plain form of {読|よ}んでいます. Nothing stands between it and {人|ひと}.",
+            "zhHant": "「{読|よ}んでいる」是「{読|よ}んでいます」的普通形，和「{人|ひと}」之間什麼都不加。"
+          }
+        }
+      ]
+    }
+  ]
+}

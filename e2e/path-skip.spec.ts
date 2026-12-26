@@ -25,7 +25,7 @@ test('a skipped step counts as done, is labelled, and can be unskipped', { tag: 
   await expect(page.getByTestId('stage-start').getByTestId('unskip-kana')).toHaveText('取消跳過')
   await page.keyboard.press('Escape')
   await expect(next).toContainText('發音')
-  await expect(page.getByTestId('path')).toContainText('已完成 1/121 步')
+  await expect(page.getByTestId('path')).toContainText('已完成 1/123 步')
   await expect(page.getByTestId('stage-start')).toContainText('1 / 4')
 
   // The list of skipped steps, reached from the progress line.
@@ -49,7 +49,7 @@ test('a skipped step counts as done, is labelled, and can be unskipped', { tag: 
   await expect(kana).toHaveAttribute('data-skipped', 'true')
   await page.goto('./#/level/N5')
   await expect(page.getByTestId('next-step')).toBeVisible()
-  await expect(page.locator('main')).toContainText('已完成 1/121 步')
+  await expect(page.locator('main')).toContainText('已完成 1/123 步')
   await expect(page.locator('main')).toContainText('發音')
 })
 
@@ -77,7 +77,7 @@ test('finishing a skipped step for real removes its Skipped label', async ({ pag
   await expect(page.getByTestId('menu-kana')).toHaveCount(0)
   await expect(page.getByTestId('skipped-steps').getByTestId('skipped-kana')).toHaveCount(0)
   await expect(page.getByTestId('skipped-jump')).toHaveText('1 skipped')
-  await expect(page.getByTestId('path')).toContainText('2 of 121 steps done')
+  await expect(page.getByTestId('path')).toContainText('2 of 123 steps done')
   // Its skip is forgotten, so the label cannot come back.
   await expect.poll(() => page.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('jlpt.progress.v1')!).state.skipped))).toEqual(['N5:topic:pronunciation'])
 })

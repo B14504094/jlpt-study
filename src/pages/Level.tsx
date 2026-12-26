@@ -9,6 +9,7 @@ import { JaWords } from '../components/Ja.tsx'
 import { Name } from '../components/Loc.tsx'
 import { Button, DoneMark, EmptyState, ListRow, PageHeader, Part, Segmented, btn } from '../components/ui.tsx'
 import { doneKey } from '../lib/path.ts'
+import { useSettings } from '../store/settings.ts'
 import { Loaded, NotFound, learnedCount, useIsUnlocked } from './common.tsx'
 import { FalseFriends } from './Kanji.tsx'
 import { NextStepCard } from './Path.tsx'
@@ -80,6 +81,8 @@ function LevelBody({ data }: { data: LevelOutline }) {
   const [params, setParams] = useSearchParams()
   const tab: Tab = (TABS as readonly string[]).includes(params.get('tab') ?? '') ? (params.get('tab') as Tab) : 'vocab'
   const info = levelInfo(level)
+  const reader = useSettings((s) => s.reader)
+  const topics = topicsAt(level, reader)
   const vocabLabel = useVocabLessonLabel()
   // The tab bar scrolls sideways on a narrow phone: keep the chosen tab in view.
   const tabBar = useRef<HTMLDivElement>(null)
@@ -218,10 +221,10 @@ function LevelBody({ data }: { data: LevelOutline }) {
         </ul>
       )}
 
-      {topicsAt(level).length > 0 && (
+      {topics.length > 0 && (
         <Part title={t('level.topics')} data-testid="level-topics">
           <ul className="rows">
-            {topicsAt(level).map((x) => (
+            {topics.map((x) => (
               <li key={x.id}>
                 <ListRow to={`/topic/${x.id}?level=${level}`} right={doneKey.topic(x.id, level) in done ? <DoneMark /> : undefined}>
                   <Name text={x.title} />

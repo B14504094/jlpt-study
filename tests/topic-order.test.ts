@@ -74,6 +74,7 @@ describe('the stages of N5 and N4', () => {
     for (const r of ['chinese', 'other'] as const) {
       const keys = readerPath(pathOf('N4'), r).stages.flatMap((s) => s.steps).map(pathStepKey)
       const between = keys.slice(keys.indexOf('grammar:8') + 1, keys.indexOf('conjugation:causative'))
+      expect(keys.indexOf('grammar:8')).toBe(keys.indexOf('conjugation:passive') + 1)
       expect(between.filter((k) => k.startsWith('vocab:'))).toHaveLength(2)
       expect(between.some((k) => k.startsWith('review:'))).toBe(true)
     }

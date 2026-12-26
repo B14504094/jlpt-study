@@ -26,8 +26,8 @@ export const ExportSchema = z.object({
   // Version 2: made after the N5 Sentence basics split; version 3: after the conjugation lessons and review
   // steps were added; version 4: after the long topics were split; version 5: after the kanji no
   // word uses left the numbered lessons; version 6: with the level studied last; version 7: after chapters changed their
-  // places on the path. Older files are converted on import.
-  version: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4), z.literal(5), z.literal(6), z.literal(7)]),
+  // places on the path; version 8: after new chapters joined it. Older files are converted on import.
+  version: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4), z.literal(5), z.literal(6), z.literal(7), z.literal(8)]),
   exportedAt: z.string(),
   settings: z
     .object({
@@ -93,7 +93,7 @@ export type ExportFile = z.infer<typeof ExportSchema>
 export function buildExport(progress: ProgressState, settings: SettingsState, now = new Date(), drill?: DrillSettings, asked?: AskedMap): ExportFile {
   return {
     app: 'jlpt-study',
-    version: 7,
+    version: 8,
     exportedAt: now.toISOString(),
     settings: { ...settings },
     ...(drill ? { drill: { ...drill } } : {}),

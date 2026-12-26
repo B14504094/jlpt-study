@@ -637,5 +637,93 @@
       "N3",
       "N1"
     ]
+  },
+  {
+    "id": "noun-clauses",
+    "group": "core",
+    "module": 8,
+    "ja": "{名詞|めいし}の{前|まえ}の{文|ぶん}",
+    "title": {
+      "en": "A verb or sentence before a noun",
+      "zhHant": "『的』：動詞或句子＋名詞"
+    },
+    "summary": {
+      "en": "The book I bought yesterday, the person with the hat on: what stands before a noun, and in which form.",
+      "zhHant": "『昨天買的書』『戴帽子的人』：名詞前面的動詞和句子怎麼說。"
+    },
+    "levels": [
+      "N5"
+    ]
+  },
+  {
+    "id": "done-and-change",
+    "group": "core",
+    "module": 8,
+    "ja": "〜ました・〜ています・〜なりました",
+    "title": {
+      "en": "Done, not yet, changed",
+      "zhHant": "『了』：做完了、還沒、變了"
+    },
+    "summary": {
+      "en": "What is finished, what is still to do, how things are now and what has changed.",
+      "zhHant": "做完的事、還沒做的事、現在的狀態和變化，各有不同的說法。"
+    },
+    "levels": [
+      "N5"
+    ]
+  },
+  {
+    "id": "if-forms",
+    "group": "core",
+    "module": 8,
+    "ja": "と・ば・たら・なら",
+    "title": {
+      "en": "と, ば, たら and なら",
+      "zhHant": "『如果』『…的話』『一…就…』"
+    },
+    "summary": {
+      "en": "Four ways to say if and when, and how to choose.",
+      "zhHant": "四種說法，看後半句來選。"
+    },
+    "for": "chinese",
+    "levels": [
+      "N4"
+    ]
+  },
+  {
+    "id": "seems-heard",
+    "group": "core",
+    "module": 8,
+    "ja": "そう・よう・みたい・らしい",
+    "title": {
+      "en": "Seems, looks, I hear",
+      "zhHant": "『好像』『看起來』『聽說』"
+    },
+    "summary": {
+      "en": "I see it, I conclude it, I heard it: choose by where you know it from.",
+      "zhHant": "看到的、自己判斷的、聽來的：看你是怎麼知道的來選。"
+    },
+    "for": "chinese",
+    "levels": [
+      "N4"
+    ]
+  },
+  {
+    "id": "be-let-make",
+    "group": "core",
+    "module": 8,
+    "ja": "られる・させる・もらう・くれる",
+    "title": {
+      "en": "『被』, 『讓』, 『叫』 and 『給』 in Japanese",
+      "zhHant": "『被』『讓』『叫』『給』"
+    },
+    "summary": {
+      "en": "One Chinese word, several Japanese forms: ask who wants it.",
+      "zhHant": "中文同一個字，日文有好幾種說法：先想是誰想要這樣做。"
+    },
+    "for": "chinese",
+    "levels": [
+      "N4"
+    ]
   }
 ]

@@ -279,7 +279,9 @@ test('the foundations, kanji, topics, exam skills, mock test and study path work
   await expect(page.getByTestId('next-step')).toBeVisible()
   await page.getByRole('link', { name: en['nav.learn'], exact: true }).first().click()
   await expect(page.getByTestId('path-N5')).toBeVisible()
-  for (const x of topics) await expect(page.getByTestId(`topic-link-${x.id}`)).toBeVisible()
+  // (A chapter that starts from Chinese is only for readers of Chinese.)
+  for (const x of topics) await expect(page.getByTestId(`topic-link-${x.id}`)).toHaveCount('for' in x ? 0 : 1)
+  await expect(page.getByTestId('topic-link-particles')).toBeVisible()
   await expect(page.getByTestId('conjugation-link')).toBeVisible()
   await noOverflow()
 

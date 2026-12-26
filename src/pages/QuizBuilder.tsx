@@ -65,7 +65,7 @@ function levelSources(o: LevelOutline, reader: Reader): Record<SourceKind, Sourc
     grammar: o.grammarLessons.map((l) => item('grammar', l.lesson, { kind: 'grammar', lesson: l.lesson })),
     // The optional lessons after the path's (kanji no word uses) are not for readers of Chinese.
     kanji: Array.from({ length: info.kanjiLessons + (reader === 'chinese' ? 0 : info.extraKanjiLessons) }, (_, i) => item('kanji', i + 1, { kind: 'kanji', lesson: i + 1 })),
-    topic: topicsAt(level).map((x) => item('topic', x.id, { kind: 'topic', topic: x.id as TopicId })),
+    topic: topicsAt(level, reader).map((x) => item('topic', x.id, { kind: 'topic', topic: x.id as TopicId })),
     // A form's step is the level's lesson that teaches it, or the level's drill step.
     conj: info.vocab > 0 ? conjFormsAt(level).map((f) => item('conj', f, { kind: 'conjugation', lesson: conjLessonIn(level, f, o.path) })) : [],
     reading: [

@@ -160,7 +160,7 @@ export function authored(): Row[] {
     for (const at of f.levels)
       for (const s of at.sections)
         for (const z of s.quiz)
-          out.push(mc('topic', at.level, `topic:${z.id}`, [z.ask && both(z.ask), z.ja && P(z.ja)].filter(Boolean).join(' '), (z.options as (string | Localized)[]).map(both), z.answer))
+          out.push(mc('topic', at.level, `topic:${z.id}`, [z.ask && both(z.ask), z.hear && `(the learner hears: ${P(z.hear)})`, z.ja && P(z.ja)].filter(Boolean).join(' '), (z.options as (string | Localized)[]).map(both), z.answer))
   return out
 }
 

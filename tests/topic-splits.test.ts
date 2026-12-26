@@ -38,7 +38,8 @@ describe('the split topic pages', () => {
         return sections.length >= 6 || tables >= 3
       }).map((l) => `${l} ${t.id}`),
     )
-    expect(long).toEqual(['N5 numbers', 'N5 counters'])
+    // The sounds: four short sections for everybody and four for readers of Chinese, about what their ear mixes up.
+    expect(long).toEqual(['N5 pronunciation', 'N5 numbers', 'N5 counters'])
   })
 
   it('every moved section and question is where the table says, once', () => {
@@ -83,7 +84,7 @@ describe('saved progress across the split', () => {
 
   it('a save made after the split is left alone', () => {
     const s = state()
-    expect(migrateProgress(s as never, 7)).toBe(s)
+    expect(migrateProgress(s as never, 8)).toBe(s)
   })
 
   it('mistakes and review cards keep their question under its new id', () => {

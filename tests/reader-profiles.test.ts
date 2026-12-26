@@ -339,7 +339,7 @@ describe('saves from before the kanji lessons were renumbered', () => {
     expect(out.speed).toEqual({ 'N1:kanji:4': 20, 'N1:vocab:1': 9 })
     // (Both levels wait for the places of their chapters: tests/moved-path.test.ts.)
     expect(out.done).toEqual({ 'moved-path:6:N5': { at: 0 }, 'moved-path:6:N2': { at: 0 }, 'moved-path:6:N1': { at: 0 }, 'review:N1:1': { at: 1, score: 90 }, 'review:N1:4': { at: 3, score: 60 }, [`review:N1:${REVIEW_MOVES.N1.length}`]: { at: 4 }, 'review:N2:7': { at: 5 } })
-    expect(migrateProgress(save, 7)).toBe(save)
+    expect(migrateProgress(save, 8)).toBe(save)
   })
 
   it('an N1 path that was finished stays finished', () => {

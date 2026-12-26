@@ -151,7 +151,7 @@ test('a review step quizzes the steps since the last review; passing it finishes
 
   // The level page shows the path progress.
   await page.goto('./#/level/N5')
-  await expect(page.locator('main')).toContainText('1 of 121 steps done')
+  await expect(page.locator('main')).toContainText('1 of 123 steps done')
 })
 
 test('a save from before the lessons keeps its conjugation step and gets the reviews it had passed', async ({ page }) => {

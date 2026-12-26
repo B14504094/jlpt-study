@@ -290,7 +290,7 @@ describe('saved progress across the version-3 path', () => {
     for (const l of lessonsAt('N4')) expect(out.skipped[skipKey('N4', { kind: 'conjugation', lesson: l })]).toBe(7)
     expect(out.done[CARRY_REVIEWS_KEY('N5')]).toBeDefined()
     // A save already on the newest version is left alone; an empty one has nothing to carry over.
-    expect(migrateProgress(old, 7)).toBe(old)
+    expect(migrateProgress(old, 8)).toBe(old)
     expect(migrateProgress({ done: {}, skipped: {} }, 2).done).toEqual({})
   })
 

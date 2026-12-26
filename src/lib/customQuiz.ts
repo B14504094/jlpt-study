@@ -672,7 +672,7 @@ export function sourceUnits(key: string, content: QuizContent, lists: QuizConfig
       return data.kanji.filter((k) => k.lesson === lesson && !(content.pathReview && readingsOnly(k, content.reader ?? 'other'))).map((k) => kanjiUnit(k, data, content, key))
     case 'topic': {
       const file = content.topics.get(s.id as TopicId)
-      return file ? [...quizRefs(topicFor(file, content.legacy ? 'other' : (content.reader ?? 'other')), s.level).map((r) => topicUnit(r, key)), ...(s.id === 'numbers' ? numberUnits(s.level, key) : [])] : []
+      return file ? [...quizRefs(topicFor(file, content.legacy ? 'other' : (content.reader ?? 'other')), s.level).filter((r) => !r.quiz.hear).map((r) => topicUnit(r, key)), ...(s.id === 'numbers' ? numberUnits(s.level, key) : [])] : []
     }
     case 'conj':
       return conjUnits(content, s.level, s.id as ConjTarget, key)

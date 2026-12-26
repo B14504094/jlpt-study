@@ -75,6 +75,15 @@
       "blocks": [
         {
           "type": "text",
+          "for": "chinese",
+          "text": {
+            "en": "In Chinese every syllable has a tone of its own. In Japanese the whole word has one shape: the voice drops once at most, and after the drop it stays low. So don't give each kana a tone, only notice where the word drops. In the Tokyo accent some words never drop (the flat type) and others drop after a certain beat. The first beat is low, unless the drop comes right after it.",
+            "zhHant": "中文的每個字都有自己的聲調，例如『媽、麻、馬、罵』。日語不同：整個詞只有一個高低的形狀，音高最多下降一次，降下來以後就不再升高。所以不要替每個假名配一個聲調，只要注意整個詞在哪裡下降。東京腔的單字有的完全不下降（平板型），有的在某一拍之後下降。除非第一拍之後就下降，否則第一拍是低的。"
+          }
+        },
+        {
+          "type": "text",
+          "for": "other",
           "text": {
             "en": "English stresses a syllable by making it louder and longer. Japanese does not: every beat keeps the same length and loudness, and the voice is either high or low. What matters is where the pitch falls. In Tokyo speech a word either never falls (flat), or falls after one particular beat. The first beat is low unless the fall comes right after it.",
             "zhHant": "英語用加強、拉長來表示重音；日語不是這樣。日語每一拍的長短和強弱都差不多，只有聲音的高低不同，重點在於音高從哪裡往下降。東京腔的單字要嘛完全不下降（平板型），要嘛在某一拍之後下降。除非第一拍之後就下降，否則第一拍是低的。"
@@ -172,7 +181,7 @@
           "answer": 0,
           "explain": {
             "en": "Japanese accent is a change of pitch. Length and loudness stay the same, unlike English stress.",
-            "zhHant": "日語的重音是音高的變化。長短和強弱不變，這一點和英語的重音不同。"
+            "zhHant": "日語的高低重音只改變聲音的高低，每一拍的長短和強弱都差不多。和中文不同的是，高低屬於整個詞，不是每個假名各有一個聲調。"
           }
         },
         {

@@ -1,0 +1,345 @@
+{
+  "topic": "be-let-make",
+  "level": "N4",
+  "sections": [
+    {
+      "id": "who-wants-it",
+      "title": {
+        "en": "One 『讓』, four forms",
+        "zhHant": "一個『讓』，四種說法"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "for": "chinese",
+          "text": {
+            "en": "Chinese 『讓』 can order, force, ask or tell of a kindness. Japanese has a form for each. So ask first: who wants it? The typical mistake is 〜させる for a favour: ✗ {友達|ともだち}に{手伝|てつだ}わせました sounds as if you gave your friend an order.",
+            "zhHant": "中文的『讓』可以是命令、勉強、拜託，也可以是別人對你好。日文各有不同的說法，所以先想一想：是誰想要這樣做？最常見的錯誤是拜託別人也用「〜させる」：✗「{友達|ともだち}に{手伝|てつだ}わせました」聽起來像是你命令朋友幫忙。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "en": "Meaning",
+              "zhHant": "中文"
+            },
+            {
+              "en": "Japanese",
+              "zhHant": "日文"
+            },
+            {
+              "en": "Who wants it?",
+              "zhHant": "誰想要？"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Mom made my brother eat",
+                "zhHant": "媽媽讓弟弟吃"
+              },
+              "{母|はは}は{弟|おとうと}に{食|た}べさせました",
+              {
+                "en": "Mom",
+                "zhHant": "媽媽要他吃"
+              }
+            ],
+            [
+              {
+                "en": "The teacher made me sing",
+                "zhHant": "老師讓我唱歌"
+              },
+              "{先生|せんせい}に{歌|うた}わされました",
+              {
+                "en": "the teacher, not me",
+                "zhHant": "老師要，我不想"
+              }
+            ],
+            [
+              {
+                "en": "I had a friend help me",
+                "zhHant": "我讓朋友幫忙"
+              },
+              "{友達|ともだち}に{手伝|てつだ}ってもらいました",
+              {
+                "en": "I do, I asked",
+                "zhHant": "我拜託朋友的"
+              }
+            ],
+            [
+              {
+                "en": "A friend let me see photos",
+                "zhHant": "朋友讓我看照片"
+              },
+              "{友達|ともだち}が{写真|しゃしん}を{見|み}せてくれました",
+              {
+                "en": "my friend, to be kind",
+                "zhHant": "朋友，出於好意"
+              }
+            ]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-be-let-make-01",
+          "ask": {
+            "en": "You asked a friend for help with moving, and you are grateful. How do you say 『我讓朋友幫忙』?",
+            "zhHant": "搬家時你拜託朋友幫忙，心裡很感謝。『我讓朋友幫忙。』怎麼說？"
+          },
+          "options": [
+            "{友達|ともだち}に{手伝|てつだ}ってもらいました。",
+            "{友達|ともだち}に{手伝|てつだ}わせました。",
+            "{友達|ともだち}に{手伝|てつだ}わされました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "You asked and your friend was kind: 〜てもらう. 〜させる sounds like an order.",
+            "zhHant": "是你拜託、朋友好心幫你，所以用「〜てもらう」。「〜させる」聽起來像命令。"
+          }
+        },
+        {
+          "id": "n4-q-be-let-make-02",
+          "ask": {
+            "en": "You didn't want to sing, but the teacher made you. How do you say it?",
+            "zhHant": "你不想唱歌，可是老師要你唱。『老師讓我唱歌。』怎麼說？"
+          },
+          "options": [
+            "{先生|せんせい}に{歌|うた}わされました。",
+            "{先生|せんせい}に{歌|うた}ってもらいました。",
+            "{先生|せんせい}が{歌|うた}ってくれました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "You sang although you didn't want to: 〜させられる. In the other two the teacher sings.",
+            "zhHant": "不想唱卻不得不唱，用「〜させられる」。另外兩句唱歌的都是老師。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bei",
+      "title": {
+        "en": "『被』: the passive",
+        "zhHant": "『被』：被動形"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "for": "chinese",
+          "text": {
+            "en": "〜られる is 『被』, and it goes further: Japanese also says {雨|あめ}に{降|ふ}られました, which Chinese cannot. But when someone kindly does something for you, you don't normally use 〜られる: ✗ {友達|ともだち}に{傘|かさ}を{貸|か}されました → {友達|ともだち}に{傘|かさ}を{貸|か}してもらいました.",
+            "zhHant": "「〜られる」就是『被』，但是用得更廣：日文可以說「{雨|あめ}に{降|ふ}られました」，中文不能說『被雨下了』。不過，別人好心為你做的事，通常不用「〜られる」：✗「{友達|ともだち}に{傘|かさ}を{貸|か}されました」→「{友達|ともだち}に{傘|かさ}を{貸|か}してもらいました」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{弟|おとうと}にケーキを{食|た}べられました。",
+              "en": "My little brother ate my cake.",
+              "zhHant": "我的蛋糕被弟弟吃掉了。",
+              "note": {
+                "en": "And I am not happy about it.",
+                "zhHant": "我很不高興。"
+              }
+            },
+            {
+              "ja": "{帰|かえ}る{途中|とちゅう}で{雨|あめ}に{降|ふ}られました。",
+              "en": "I got rained on on the way home.",
+              "zhHant": "回家的路上淋到雨了。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-be-let-make-03",
+          "ask": {
+            "en": "Your little brother ate your cake without asking, and you are angry. What do you say?",
+            "zhHant": "弟弟沒問你就吃掉了你的蛋糕，你很生氣。你會怎麼說？"
+          },
+          "options": [
+            "{弟|おとうと}にケーキを{食|た}べられました。",
+            "{弟|おとうと}にケーキを{食|た}べさせました。",
+            "{弟|おとうと}にケーキを{食|た}べてもらいました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Something bad happened to you: 〜られる. In the other two you wanted your brother to eat it.",
+            "zhHant": "發生了讓你困擾的事，用「〜られる」。另外兩句都是你要弟弟吃的。"
+          }
+        },
+        {
+          "id": "n4-q-be-let-make-04",
+          "ask": {
+            "en": "It was raining and a friend helped you. You are grateful.",
+            "zhHant": "下雨了，朋友幫了你，你很感謝。"
+          },
+          "ja": "{友達|ともだち}に{傘|かさ}を（　）。",
+          "options": [
+            "{貸|か}してもらいました",
+            "{貸|か}されました",
+            "{貸|か}させました"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "A friend lent me an umbrella.",
+            "zhHant": "朋友借了我一把傘。"
+          },
+          "explain": {
+            "en": "A kindness that you received: 〜てもらう.",
+            "zhHant": "得到別人的好意，用「〜てもらう」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jiao",
+      "title": {
+        "en": "『叫』, 『請』: 〜させる or 〜てもらう",
+        "zhHant": "『叫』和『請』：「〜させる」「〜てもらう」"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "for": "chinese",
+          "text": {
+            "en": "〜させる is for parents and children, or a boss and their people: the one who says it is above. For a teacher, a doctor or a friend use 〜てもらう: ✗ {先生|せんせい}に{作文|さくぶん}を{見|み}させました → {先生|せんせい}に{作文|さくぶん}を{見|み}てもらいました.",
+            "zhHant": "「〜させる」是上面的人叫下面的人做事，例如父母對孩子、上司對部下。對老師、醫生和朋友，要用「〜てもらう」：✗「{先生|せんせい}に{作文|さくぶん}を{見|み}させました」→「{先生|せんせい}に{作文|さくぶん}を{見|み}てもらいました」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{母|はは}は{弟|おとうと}に{部屋|へや}を{掃除|そうじ}させました。",
+              "en": "My mother made my little brother clean his room.",
+              "zhHant": "媽媽叫弟弟打掃房間。"
+            },
+            {
+              "ja": "{先生|せんせい}に{作文|さくぶん}を{見|み}てもらいました。",
+              "en": "I had my teacher look at my composition.",
+              "zhHant": "我請老師看了我的作文。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-be-let-make-05",
+          "ask": {
+            "en": "How do you say 'I had a doctor look at it'?",
+            "zhHant": "『我請醫生看過了。』怎麼說？"
+          },
+          "options": [
+            "{医者|いしゃ}に{見|み}てもらいました。",
+            "{医者|いしゃ}に{見|み}させました。",
+            "{医者|いしゃ}に{見|み}られました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "You don't give a doctor orders. Asking someone to do something for you is 〜てもらう.",
+            "zhHant": "不能命令醫生。請別人為自己做事，用「〜てもらう」。"
+          }
+        },
+        {
+          "id": "n4-q-be-let-make-06",
+          "ask": {
+            "en": "How do you say 'My mother made my little brother clean his room'?",
+            "zhHant": "『媽媽叫弟弟打掃房間。』怎麼說？"
+          },
+          "ja": "{母|はは}は{弟|おとうと}に{部屋|へや}を（　）。",
+          "options": [
+            "{掃除|そうじ}させました",
+            "{掃除|そうじ}されました",
+            "{掃除|そうじ}させられました"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "My mother made my little brother clean his room.",
+            "zhHant": "媽媽叫弟弟打掃房間。"
+          },
+          "explain": {
+            "en": "Mom gives the order, brother does the work: 〜させる.",
+            "zhHant": "媽媽下命令，弟弟做事，用「〜させる」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hai-gei",
+      "title": {
+        "en": "『害我』, 『給我』: 〜させられる or 〜てくれる",
+        "zhHant": "『害我』和『給我』：「〜させられる」「〜てくれる」"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "for": "chinese",
+          "text": {
+            "en": "Both have me in Chinese: 『害我等』, 『幫我拿』. If I had to do it and didn't want to, I am the subject: {私|わたし}は{一時間|いちじかん}{待|ま}たされました. If someone did it for me, they are the subject: {友達|ともだち}が{待|ま}ってくれました.",
+            "zhHant": "中文都有『我』：『害我等』『幫我拿』。我不想做卻不得不做，主語是我：「{私|わたし}は{一時間|いちじかん}{待|ま}たされました」。別人為我做，主語是對方：「{友達|ともだち}が{待|ま}ってくれました」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{友達|ともだち}に{一時間|いちじかん}{待|ま}たされました。",
+              "en": "My friend kept me waiting for an hour.",
+              "zhHant": "朋友害我等了一個小時。"
+            },
+            {
+              "ja": "{友達|ともだち}が{駅|えき}で{待|ま}ってくれました。",
+              "en": "My friend waited for me at the station.",
+              "zhHant": "朋友在車站等我。",
+              "note": {
+                "en": "I am grateful.",
+                "zhHant": "我很感謝。"
+              }
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-be-let-make-07",
+          "ask": {
+            "en": "Your friend was late, and you stood in the rain for an hour. What do you say?",
+            "zhHant": "朋友遲到，你在雨中站了一個小時。你會怎麼說？"
+          },
+          "options": [
+            "{友達|ともだち}に{一時間|いちじかん}{待|ま}たされました。",
+            "{友達|ともだち}に{一時間|いちじかん}{待|ま}ってもらいました。",
+            "{友達|ともだち}が{一時間|いちじかん}{待|ま}ってくれました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "You had to wait and didn't want to: 〜させられる. In the other two your friend does the waiting.",
+            "zhHant": "不想等卻不得不等，用「〜させられる」。另外兩句等的人都是朋友。"
+          }
+        },
+        {
+          "id": "n4-q-be-let-make-08",
+          "ja": "{母|はは}が{駅|えき}まで{迎|むか}えに{来|き}て（　）。",
+          "options": [
+            "くれました",
+            "もらいました",
+            "あげました"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "My mother came to the station to pick me up.",
+            "zhHant": "媽媽來車站接我。"
+          },
+          "explain": {
+            "en": "{母|はは} is the subject and does it for you: 〜てくれる.",
+            "zhHant": "主語是「{母|はは}」，是她為你做的，所以用「〜てくれる」。"
+          }
+        }
+      ]
+    }
+  ]
+}

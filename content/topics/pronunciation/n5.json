@@ -270,6 +270,536 @@
           }
         }
       ]
+    },
+    {
+      "id": "voiced",
+      "title": {
+        "en": "か and が: voiceless and voiced",
+        "zhHant": "「か」和「が」：聲帶有沒有振動"
+      },
+      "for": "chinese",
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "The Chinese k and g (as in 『靠』 and 『高』) differ in the puff of air: k has one, g has none, and the voice is silent in both. Japanese か and が differ in the voice: it is silent in か and hums from the start in が. So が is not a Chinese g. Say it that way and people may hear か. た and だ, ぱ and ば work the same. Put a finger on your throat: with が you should feel it hum.",
+            "zhHant": "『靠』（ㄎ）和『高』（ㄍ）差在吐氣：『ㄎ』會吐出一口氣，『ㄍ』不會，兩個音的聲帶都不振動。「か」和「が」差在聲帶：「か」不振動，「が」一開始就振動。所以「が」不是『ㄍ』，唸成『ㄍ』，日本人容易聽成「か」。「た」和「だ」、「ぱ」和「ば」也一樣。把手指放在喉嚨上，唸「が」時要感覺得到振動。"
+          }
+        },
+        {
+          "type": "pairs",
+          "items": [
+            {
+              "a": {
+                "ja": "きん",
+                "meaning": {
+                  "en": "gold",
+                  "zhHant": "金"
+                }
+              },
+              "b": {
+                "ja": "ぎん",
+                "meaning": {
+                  "en": "silver",
+                  "zhHant": "銀"
+                }
+              }
+            },
+            {
+              "a": {
+                "ja": "また",
+                "meaning": {
+                  "en": "again",
+                  "zhHant": "又、再"
+                }
+              },
+              "b": {
+                "ja": "まだ",
+                "meaning": {
+                  "en": "not yet, still",
+                  "zhHant": "還、還沒"
+                }
+              }
+            },
+            {
+              "a": {
+                "ja": "パス",
+                "meaning": {
+                  "en": "a pass",
+                  "zhHant": "通行證"
+                }
+              },
+              "b": {
+                "ja": "バス",
+                "meaning": {
+                  "en": "bus",
+                  "zhHant": "公車"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-pronunciation-15",
+          "ask": {
+            "en": "Listen. Which word is it?",
+            "zhHant": "聽聽看，是哪一個詞？"
+          },
+          "hear": "ぎん",
+          "options": [
+            "きん",
+            "ぎん"
+          ],
+          "answer": 1,
+          "explain": {
+            "en": "ぎん is silver: the voice hums from the start. In きん, gold, it is silent at first.",
+            "zhHant": "「ぎん」是『銀』，聲帶從一開始就振動。「きん」是『金』，開頭的聲帶不振動。"
+          }
+        },
+        {
+          "id": "n5-q-pronunciation-16",
+          "ask": {
+            "en": "Listen. Which word is it?",
+            "zhHant": "聽聽看，是哪一個詞？"
+          },
+          "hear": "まだ",
+          "options": [
+            "また",
+            "まだ"
+          ],
+          "answer": 1,
+          "explain": {
+            "en": "まだ, not yet: the voice goes on through だ. In また, again, it stops for a moment before た.",
+            "zhHant": "「まだ」是『還沒』，唸到「だ」聲帶一直在振動。「また」是『又』，聲帶在「た」前面會停一下。"
+          }
+        },
+        {
+          "id": "n5-q-pronunciation-17",
+          "ask": {
+            "en": "What tells か and が apart in Japanese?",
+            "zhHant": "日語靠什麼分辨「か」和「が」？"
+          },
+          "options": [
+            {
+              "en": "The voice: it hums in が and is silent in か",
+              "zhHant": "聲帶：「が」會振動，「か」不會"
+            },
+            {
+              "en": "The puff of air: か has none",
+              "zhHant": "吐氣：「か」不吐氣"
+            },
+            {
+              "en": "The pitch: が is always high",
+              "zhHant": "高低：「が」一定是高音"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Japanese listens for the voice, not for the puff of air as Chinese does.",
+            "zhHant": "日語聽的是聲帶有沒有振動，不像中文聽的是有沒有吐氣。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "soft-ta",
+      "title": {
+        "en": "Why わたし can sound like わだし",
+        "zhHant": "為什麼「わたし」聽起來像「わだし」"
+      },
+      "for": "chinese",
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At the start of a word か, た and ぱ come with a little puff of air. In the middle of a word there is almost none, so the た of わたし sounds like the Chinese d in 『打』, and you may think you heard わだし. The voice is still silent, so it is た. When you say it yourself, don't push out air as in 『他』.",
+            "zhHant": "「か」「た」「ぱ」在詞的開頭會吐一點氣，在詞的中間幾乎不吐氣。所以「わたし」的「た」聽起來像『打』的『ㄉ』，讓人以為是「わだし」。其實聲帶沒有振動，還是「た」。自己說的時候，詞中間的「た」也不要像『他』的『ㄊ』那樣用力吐氣。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "わたし",
+              "meaning": {
+                "en": "I",
+                "zhHant": "我"
+              }
+            },
+            {
+              "ja": "いたい",
+              "meaning": {
+                "en": "it hurts",
+                "zhHant": "痛"
+              }
+            },
+            {
+              "ja": "なか",
+              "meaning": {
+                "en": "inside",
+                "zhHant": "裡面"
+              }
+            },
+            {
+              "ja": "はっぱ",
+              "meaning": {
+                "en": "leaf",
+                "zhHant": "葉子"
+              }
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-pronunciation-18",
+          "ask": {
+            "en": "Why can わたし sound like わだし to you?",
+            "zhHant": "「わたし」為什麼聽起來像「わだし」？"
+          },
+          "options": [
+            {
+              "en": "In the middle of a word た has almost no puff of air",
+              "zhHant": "詞中間的「た」幾乎不吐氣"
+            },
+            {
+              "en": "In the middle of a word the voice hums in た",
+              "zhHant": "詞中間的「た」聲帶會振動"
+            },
+            {
+              "en": "た is left out when people speak fast",
+              "zhHant": "說得快的時候「た」會省略"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Without the puff of air it sounds like the Chinese d. The voice is still silent, so it is た.",
+            "zhHant": "少了吐氣，聽起來就像中文的『ㄉ』。但是聲帶沒有振動，還是「た」。"
+          }
+        },
+        {
+          "id": "n5-q-pronunciation-19",
+          "ask": {
+            "en": "Listen. Which word is it?",
+            "zhHant": "聽聽看，是哪一個詞？"
+          },
+          "hear": "いたい",
+          "options": [
+            "いたい",
+            "いだい"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "いたい, it hurts. There is little air in this た, but the voice stops for a moment. In いだい, great, it hums all the way.",
+            "zhHant": "「いたい」是『痛』。這個「た」不太吐氣，但是聲帶會停一下。「いだい」是『偉大』，聲帶從頭到尾都在振動。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tsu-su",
+      "title": {
+        "en": "つ, す and ちゅ",
+        "zhHant": "「つ」「す」「ちゅ」"
+      },
+      "for": "chinese",
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "For つ the tip of the tongue first touches the back of the upper teeth, then lets go into an s, as in Mandarin 『次』. For す it never touches and the air flows all the time, as in 『四』. ちゅ starts like ち, with the middle of the tongue raised, as in Mandarin 『去』. The lips are not rounded in any of the three.",
+            "zhHant": "「つ」：舌尖先頂住上排牙齒的後面，再放開，像國語『次』的開頭。「す」：舌尖不頂住，氣一直流出來，像『四』的開頭。「ちゅ」：和「ち」一樣，把舌頭的中間抬高，像國語『去』的開頭。三個音的嘴唇都不要嘟起來。"
+          }
+        },
+        {
+          "type": "pairs",
+          "items": [
+            {
+              "a": {
+                "ja": "いす",
+                "meaning": {
+                  "en": "chair",
+                  "zhHant": "椅子"
+                }
+              },
+              "b": {
+                "ja": "いつ",
+                "meaning": {
+                  "en": "when",
+                  "zhHant": "什麼時候"
+                }
+              }
+            },
+            {
+              "a": {
+                "ja": "すき",
+                "meaning": {
+                  "en": "liking",
+                  "zhHant": "喜歡"
+                }
+              },
+              "b": {
+                "ja": "つき",
+                "meaning": {
+                  "en": "moon",
+                  "zhHant": "月亮"
+                }
+              }
+            },
+            {
+              "a": {
+                "ja": "つうがく",
+                "meaning": {
+                  "en": "going to school",
+                  "zhHant": "上學、通學"
+                }
+              },
+              "b": {
+                "ja": "ちゅうがく",
+                "meaning": {
+                  "en": "junior high school",
+                  "zhHant": "國中、初中"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-pronunciation-20",
+          "ask": {
+            "en": "Listen. Which word is it?",
+            "zhHant": "聽聽看，是哪一個詞？"
+          },
+          "hear": "いつ",
+          "options": [
+            "いす",
+            "いつ"
+          ],
+          "answer": 1,
+          "explain": {
+            "en": "いつ, when: the air stops for a moment before つ. In いす, chair, it keeps flowing.",
+            "zhHant": "「いつ」是『什麼時候』，「つ」的前面氣會停一下。「いす」是『椅子』，氣一直流出來。"
+          }
+        },
+        {
+          "id": "n5-q-pronunciation-21",
+          "ask": {
+            "en": "Listen. Which word is it?",
+            "zhHant": "聽聽看，是哪一個詞？"
+          },
+          "hear": "つうがく",
+          "options": [
+            "つうがく",
+            "ちゅうがく"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "つうがく, going to school. ちゅうがく is junior high school: its ちゅ starts like ち.",
+            "zhHant": "「つうがく」是『上學』。「ちゅうがく」是『國中』，「ちゅ」的開頭和「ち」一樣。"
+          }
+        },
+        {
+          "id": "n5-q-pronunciation-22",
+          "ask": {
+            "en": "What does the tip of the tongue do in つ?",
+            "zhHant": "發「つ」的時候，舌尖要怎麼做？"
+          },
+          "options": [
+            {
+              "en": "It touches the back of the upper teeth, then lets go",
+              "zhHant": "先頂住上排牙齒的後面，再放開"
+            },
+            {
+              "en": "It touches nothing, and the air flows all the time",
+              "zhHant": "完全不頂住，讓氣一直流出來"
+            },
+            {
+              "en": "It curls back",
+              "zhHant": "往後捲起來"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "つ is a short stop and then an s. If the tongue touches nothing, it becomes す.",
+            "zhHant": "「つ」是先停一下，再發出「す」那樣的音。舌尖不頂住就變成「す」了。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mouth-shape",
+      "title": {
+        "en": "ら, ふ, う, え and お",
+        "zhHant": "「ら」「ふ」「う」「え」「お」"
+      },
+      "for": "chinese",
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "These five look like sounds you have in Chinese, but the mouth does something else.",
+            "zhHant": "這幾個音中文好像都有，其實嘴巴的動作不一樣。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "en": "Kana",
+              "zhHant": "假名"
+            },
+            {
+              "en": "It is not",
+              "zhHant": "不是"
+            },
+            {
+              "en": "How to say it",
+              "zhHant": "怎麼發音"
+            }
+          ],
+          "rows": [
+            [
+              "ら",
+              {
+                "en": "l as in 『拉』, or Mandarin r as in 『日』",
+                "zhHant": "『拉』的『ㄌ』，也不是國語『日』的『ㄖ』"
+              },
+              {
+                "en": "Tap the ridge behind the teeth once, very short",
+                "zhHant": "舌尖在上牙齦輕輕彈一下就放開"
+              }
+            ],
+            [
+              "ふ",
+              {
+                "en": "f as in 『夫』",
+                "zhHant": "『夫』的『ㄈ』"
+              },
+              {
+                "en": "No teeth: blow softly through both lips, as on hot soup",
+                "zhHant": "牙齒不碰嘴唇，兩片嘴唇靠近，像吹涼熱湯那樣輕輕吹氣"
+              }
+            ],
+            [
+              "う",
+              {
+                "en": "Mandarin u as in 『烏』",
+                "zhHant": "國語『烏』的『ㄨ』"
+              },
+              {
+                "en": "Keep the lips relaxed, not pushed forward",
+                "zhHant": "嘴唇放鬆，不要嘟起來"
+              }
+            ],
+            [
+              "え",
+              {
+                "en": "ei as in Mandarin 『北』",
+                "zhHant": "國語『北』的『ㄟ』"
+              },
+              {
+                "en": "Keep the mouth still, with no い at the end",
+                "zhHant": "嘴形從頭到尾不動，結尾不要滑到「い」"
+              }
+            ],
+            [
+              "お",
+              {
+                "en": "ou as in Mandarin 『歐』",
+                "zhHant": "國語『歐』的『ㄡ』"
+              },
+              {
+                "en": "Keep the mouth still, with no う at the end",
+                "zhHant": "嘴形從頭到尾不動，結尾不要滑到「う」"
+              }
+            ]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-pronunciation-23",
+          "ask": {
+            "en": "How do you say ふ?",
+            "zhHant": "「ふ」要怎麼發音？"
+          },
+          "options": [
+            {
+              "en": "Blow softly through both lips, without the teeth",
+              "zhHant": "兩片嘴唇靠近，輕輕吹氣，牙齒不碰嘴唇"
+            },
+            {
+              "en": "Put the upper teeth on the lower lip",
+              "zhHant": "上排牙齒輕輕碰著下唇"
+            },
+            {
+              "en": "Push the lips forward as far as you can",
+              "zhHant": "嘴唇用力往前嘟"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "With the teeth on the lip it would be the f of 『夫』.",
+            "zhHant": "上排牙齒碰到下唇，就變成『夫』的『ㄈ』了。"
+          }
+        },
+        {
+          "id": "n5-q-pronunciation-24",
+          "ask": {
+            "en": "How do you say the consonant of ら?",
+            "zhHant": "「ら」開頭的子音要怎麼發？"
+          },
+          "options": [
+            {
+              "en": "Tap once with the tip of the tongue and let go",
+              "zhHant": "舌尖輕輕彈一下就放開"
+            },
+            {
+              "en": "Hold the tip of the tongue in place, as in 『拉』",
+              "zhHant": "舌尖頂住一會兒，像『拉』那樣"
+            },
+            {
+              "en": "Curl the tongue back without touching anything",
+              "zhHant": "舌頭往後捲，不碰到上面"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "One short tap. Held longer it is the l of 『拉』; curled back it is the Mandarin r of 『日』.",
+            "zhHant": "只彈一下。頂得太久就像『拉』的『ㄌ』，捲起來就像國語『日』的『ㄖ』。"
+          }
+        },
+        {
+          "id": "n5-q-pronunciation-25",
+          "ask": {
+            "en": "What does the mouth do while you say え?",
+            "zhHant": "發「え」的時候，嘴形怎麼變？"
+          },
+          "options": [
+            {
+              "en": "It does not move",
+              "zhHant": "從頭到尾不動"
+            },
+            {
+              "en": "It ends in い",
+              "zhHant": "最後滑到「い」"
+            },
+            {
+              "en": "It ends in う",
+              "zhHant": "最後滑到「う」"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "え stays the same to the end. With an い at the end it is the ei of 『北』.",
+            "zhHant": "「え」到最後都是同一個音。結尾滑到「い」，就像『北』的『ㄟ』了。"
+          }
+        }
+      ]
     }
   ]
 }

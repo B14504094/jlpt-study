@@ -297,8 +297,8 @@
         "zhHant": "人際與禮貌"
       },
       "about": {
-        "en": "The dictionary form, the た-form and the plain style, when to use the polite or the plain style, the sentence-ending particles of everyday speech, and polite language.",
-        "zhHant": "學習辭書形、「た」形和普通體，了解禮貌體與普通體的使用時機、日常說話的句尾助詞，以及禮貌的說法。"
+        "en": "The dictionary form, the た-form and the plain style, sentences before a noun, when to use the polite or the plain style, the sentence-ending particles of everyday speech, and polite language.",
+        "zhHant": "學習辭書形、「た」形和普通體，用句子說明名詞（『昨天買的書』），了解禮貌體與普通體的使用時機、日常說話的句尾助詞，以及禮貌的說法。"
       },
       "sheet": "{昼|ひる}は、{学校|がっこう}の{食堂|しょくどう}で、{友達|ともだち}と{日本語|にほんご}を{話|はな}します。",
       "steps": [
@@ -339,6 +339,10 @@
           "topic": "question-how"
         },
         {
+          "kind": "topic",
+          "topic": "noun-clauses"
+        },
+        {
           "kind": "vocab",
           "lesson": 18
         },
@@ -355,12 +359,12 @@
           "lesson": 19
         },
         {
-          "kind": "grammar",
-          "lesson": 10
-        },
-        {
           "kind": "review",
           "n": 7
+        },
+        {
+          "kind": "grammar",
+          "lesson": 10
         },
         {
           "kind": "topic",
@@ -409,12 +413,12 @@
           "lesson": 11
         },
         {
-          "kind": "topic",
-          "topic": "conjunctions"
-        },
-        {
           "kind": "review",
           "n": 8
+        },
+        {
+          "kind": "topic",
+          "topic": "conjunctions"
         },
         {
           "kind": "listening",
@@ -449,12 +453,12 @@
           "lesson": 26
         },
         {
-          "kind": "topic",
-          "topic": "ending-combinations"
-        },
-        {
           "kind": "review",
           "n": 9
+        },
+        {
+          "kind": "topic",
+          "topic": "ending-combinations"
         },
         {
           "kind": "vocab",
@@ -503,12 +507,12 @@
           "lesson": 30
         },
         {
-          "kind": "vocab",
-          "lesson": 31
-        },
-        {
           "kind": "review",
           "n": 10
+        },
+        {
+          "kind": "vocab",
+          "lesson": 31
         },
         {
           "kind": "kanji",
@@ -535,8 +539,8 @@
         "zhHant": "時間與日常表達"
       },
       "about": {
-        "en": "Already and not yet, about when and how often, particles that link and limit, and set phrases, with practice in listening.",
-        "zhHant": "學習『已經』和『還沒』、大約的時間和次數、連接與限定的助詞，以及固定搭配，並練習聽力。"
+        "en": "Already, not yet and what has changed, about when and how often, particles that link and limit, and set phrases, with practice in listening.",
+        "zhHant": "學習『已經』『還沒』和『變了』、大約的時間和次數、連接與限定的助詞，以及固定搭配，並練習聽力。"
       },
       "sheet": "{日本語|にほんご}は{難|むずか}しいですが、とてもおもしろいです。",
       "steps": [
@@ -554,15 +558,19 @@
         },
         {
           "kind": "topic",
+          "topic": "done-and-change"
+        },
+        {
+          "kind": "review",
+          "n": 11
+        },
+        {
+          "kind": "topic",
           "topic": "particles-linking"
         },
         {
           "kind": "vocab",
           "lesson": 34
-        },
-        {
-          "kind": "review",
-          "n": 11
         },
         {
           "kind": "topic",
@@ -607,16 +615,16 @@
           "format": "point"
         },
         {
+          "kind": "review",
+          "n": 12
+        },
+        {
           "kind": "reading",
           "format": "info"
         },
         {
           "kind": "topic",
           "topic": "near-synonyms"
-        },
-        {
-          "kind": "review",
-          "n": 12
         }
       ]
     },

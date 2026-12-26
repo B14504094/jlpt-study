@@ -1,0 +1,389 @@
+{
+  "topic": "seems-heard",
+  "level": "N4",
+  "sections": [
+    {
+      "id": "source",
+      "title": {
+        "en": "Where do you know it from?",
+        "zhHant": "你是怎麼知道的？"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "for": "chinese",
+          "text": {
+            "en": "Chinese 『好像』 fits everything. Japanese asks where you know it from: did you see it, work it out yourself, or hear it? おいしそう and おいしいそう differ in one い, and they don't mean the same.",
+            "zhHant": "中文的『好像』什麼情況都能用。日文要分清楚你是怎麼知道的：自己看到的，自己判斷的，還是聽別人說的？「おいしそう」和「おいしいそう」只差一個「い」，意思就不同了。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "en": "Meaning",
+              "zhHant": "意思"
+            },
+            {
+              "en": "Japanese",
+              "zhHant": "日文"
+            },
+            {
+              "en": "Source",
+              "zhHant": "根據"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "It looks delicious",
+                "zhHant": "看起來很好吃"
+              },
+              "おいしそうです",
+              {
+                "en": "what you see",
+                "zhHant": "看到的"
+              }
+            ],
+            [
+              {
+                "en": "It seems to have rained",
+                "zhHant": "好像下過雨"
+              },
+              "{雨|あめ}が{降|ふ}ったようです",
+              {
+                "en": "signs, and you conclude it",
+                "zhHant": "有線索，自己判斷"
+              }
+            ],
+            [
+              {
+                "en": "I hear it is delicious",
+                "zhHant": "聽說很好吃"
+              },
+              "おいしいそうです",
+              {
+                "en": "what you heard",
+                "zhHant": "聽來的，照樣說"
+              }
+            ],
+            [
+              {
+                "en": "I hear it is delicious, I think",
+                "zhHant": "聽說好像很好吃"
+              },
+              "おいしいらしいです",
+              {
+                "en": "what you heard, not quite sure",
+                "zhHant": "聽來的，不太確定"
+              }
+            ]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-seems-heard-01",
+          "ask": {
+            "en": "You are looking at a cake in a shop window. Nobody has told you anything about it. What do you say?",
+            "zhHant": "你看著店裡的蛋糕，沒有聽別人說過好不好吃。你會怎麼說？"
+          },
+          "options": [
+            "おいしそうですね。",
+            "おいしいそうですね。",
+            "おいしいらしいですね。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "You see it yourself: drop い and add そう. The other two pass on what someone said.",
+            "zhHant": "是自己看到的，所以去掉「い」再加「そう」。另外兩句說的都是聽來的事。"
+          }
+        },
+        {
+          "id": "n4-q-seems-heard-02",
+          "ask": {
+            "en": "In the morning the road is wet. You work out for yourself that it rained yesterday. What do you say?",
+            "zhHant": "早上起來看到地面是濕的，你自己判斷昨天下過雨。你會怎麼說？"
+          },
+          "options": [
+            "{昨日|きのう}、{雨|あめ}が{降|ふ}ったようです。",
+            "{昨日|きのう}、{雨|あめ}が{降|ふ}ったそうです。",
+            "{雨|あめ}が{降|ふ}りそうです。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "The wet road is a sign and you work it out: 〜よう. {降|ふ}ったそうです is what you heard, {降|ふ}りそうです that it is about to rain.",
+            "zhHant": "地面濕了是線索，由自己判斷，所以用「〜よう」。「{降|ふ}ったそうです」是聽來的，「{降|ふ}りそうです」是『快要下雨了』。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "i-see-it",
+      "title": {
+        "en": "I see it: 〜そう",
+        "zhHant": "看到的：「〜そう」"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "for": "chinese",
+          "text": {
+            "en": "For 『看起來』 drop い or ます and add そう: おいしい → おいしそう, {降|ふ}ります → {降|ふ}りそう. いい becomes よさそう and ない becomes なさそう. A noun cannot take it: ✗ {学生|がくせい}そうです. For 'he looks like a student' say {学生|がくせい}のようです.",
+            "zhHant": "『看起來』要去掉「い」或「ます」再加「そう」：「おいしい」→「おいしそう」，「{降|ふ}ります」→「{降|ふ}りそう」。「いい」變成「よさそう」，「ない」變成「なさそう」。名詞後面不能加：『他好像是學生』不說 ✗「{学生|がくせい}そうです」，要說「{学生|がくせい}のようです」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{雨|あめ}が{降|ふ}りそうです。",
+              "en": "It looks like it's going to rain.",
+              "zhHant": "好像快下雨了。",
+              "note": {
+                "en": "You are looking at the sky.",
+                "zhHant": "看著天空說。"
+              }
+            },
+            {
+              "ja": "この{本|ほん}はおもしろそうですね。",
+              "en": "This book looks interesting.",
+              "zhHant": "這本書看起來很有趣。",
+              "note": {
+                "en": "You have not read it yet.",
+                "zhHant": "還沒看過內容。"
+              }
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-seems-heard-03",
+          "ask": {
+            "en": "How do you say 'That person seems to be a student'?",
+            "zhHant": "『那個人好像是學生。』怎麼說？"
+          },
+          "ja": "あの{人|ひと}は（　）。",
+          "options": [
+            "{学生|がくせい}のようです",
+            "{学生|がくせい}そうです",
+            "{学生|がくせい}なそうです"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "That person seems to be a student.",
+            "zhHant": "那個人好像是學生。"
+          },
+          "explain": {
+            "en": "そう for what you see never follows a noun. Use のようです.",
+            "zhHant": "表示『看起來』的「そう」不能接在名詞後面，要用「のようです」。"
+          }
+        },
+        {
+          "id": "n4-q-seems-heard-04",
+          "ask": {
+            "en": "You look up at the dark sky.",
+            "zhHant": "你抬頭看到天空很暗。"
+          },
+          "ja": "{雨|あめ}が（　）ですね。",
+          "options": [
+            "{降|ふ}りそう",
+            "{降|ふ}るそう",
+            "{降|ふ}ったよう"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "It looks like it's going to rain.",
+            "zhHant": "好像快下雨了。"
+          },
+          "explain": {
+            "en": "You see the dark sky: {降|ふ}ります without ます + そう. {降|ふ}るそう is what you heard.",
+            "zhHant": "看到天空很暗，所以是「{降|ふ}ります」去掉「ます」再加「そう」。「{降|ふ}るそう」是聽說的。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "i-conclude-it",
+      "title": {
+        "en": "I conclude it: 〜よう, 〜みたい",
+        "zhHant": "自己判斷：「〜よう」「〜みたい」"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "for": "chinese",
+          "text": {
+            "en": "The two mean the same. みたい is for talking with friends, よう is more formal. They join differently, and Chinese readers often drop の or な: ✗ {休|やす}みようです → {休|やす}みのようです, ✗ {静|しず}かようです → {静|しず}かなようです. みたい needs nothing: {休|やす}みみたいです.",
+            "zhHant": "兩個意思一樣，「〜みたい」多用在和朋友說話，「〜よう」比較正式。接法不同，「〜よう」前面的「の」和「な」很容易漏掉：✗「{休|やす}みようです」→「{休|やす}みのようです」，✗「{静|しず}かようです」→「{静|しず}かなようです」。「〜みたい」前面什麼都不加：「{休|やす}みみたいです」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{電気|でんき}が{消|き}えています。{今日|きょう}は{休|やす}みのようです。",
+              "en": "The lights are off. It seems they are closed today.",
+              "zhHant": "燈關著。今天好像沒開。"
+            },
+            {
+              "ja": "{田中|たなか}さんは{疲|つか}れているみたいだよ。",
+              "en": "Tanaka seems to be tired.",
+              "zhHant": "田中好像很累。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-seems-heard-05",
+          "ja": "{電気|でんき}が{消|き}えています。{今日|きょう}は（　）ようです。",
+          "options": [
+            "{休|やす}みの",
+            "{休|やす}み",
+            "{休|やす}みだ"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "The lights are off. It seems they are closed today.",
+            "zhHant": "燈關著。今天好像沒開。"
+          },
+          "explain": {
+            "en": "A noun needs の before よう.",
+            "zhHant": "名詞接「よう」時要加「の」。"
+          }
+        },
+        {
+          "id": "n4-q-seems-heard-06",
+          "ja": "{店|みせ}が{閉|し}まっているよ。{今日|きょう}は（　）みたいだね。",
+          "options": [
+            "{休|やす}み",
+            "{休|やす}みの",
+            "{休|やす}みだ"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "The shop is shut. Looks like they are closed today.",
+            "zhHant": "店沒開耶。今天好像休息。"
+          },
+          "explain": {
+            "en": "みたい follows the noun directly.",
+            "zhHant": "「みたい」直接接在名詞後面，什麼都不加。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "i-heard-it",
+      "title": {
+        "en": "I heard it: 〜そう, 〜らしい",
+        "zhHant": "聽來的：「〜そう」「〜らしい」"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "for": "chinese",
+          "text": {
+            "en": "For 『聽說』 put そう after the plain form and keep everything: おいしいそう, {降|ふ}るそう. A noun and a な-adjective take だ: {元気|げんき}だそう. Chinese puts 『聽說』 first, Japanese puts it last. If you are not quite sure of what you heard, use らしい, without だ: {元気|げんき}らしい.",
+            "zhHant": "『聽說』要把「そう」接在普通形後面，什麼都不去掉：「おいしいそう」「{降|ふ}るそう」。名詞和「な」形容詞要加「だ」：「{元気|げんき}だそう」。中文的『聽說』放在最前面，日文放在最後面。聽來的事自己也不太確定時，用「らしい」，前面不加「だ」：「{元気|げんき}らしい」。"
+          }
+        },
+        {
+          "type": "pairs",
+          "items": [
+            {
+              "a": {
+                "ja": "おいしそう",
+                "meaning": {
+                  "en": "looks delicious",
+                  "zhHant": "看起來很好吃"
+                }
+              },
+              "b": {
+                "ja": "おいしいそう",
+                "meaning": {
+                  "en": "I hear it is delicious",
+                  "zhHant": "聽說很好吃"
+                }
+              }
+            },
+            {
+              "a": {
+                "ja": "{降|ふ}りそう",
+                "meaning": {
+                  "en": "about to rain",
+                  "zhHant": "好像快下雨了"
+                }
+              },
+              "b": {
+                "ja": "{降|ふ}るそう",
+                "meaning": {
+                  "en": "I hear it will rain",
+                  "zhHant": "聽說會下雨"
+                }
+              }
+            },
+            {
+              "a": {
+                "ja": "{元気|げんき}そう",
+                "meaning": {
+                  "en": "looks well",
+                  "zhHant": "看起來很好"
+                }
+              },
+              "b": {
+                "ja": "{元気|げんき}だそう",
+                "meaning": {
+                  "en": "I hear they are well",
+                  "zhHant": "聽說過得很好"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-seems-heard-07",
+          "ask": {
+            "en": "A friend told you that a certain restaurant is expensive. You pass it on to someone else.",
+            "zhHant": "朋友告訴你那家店很貴，你把這件事告訴別人。你會怎麼說？"
+          },
+          "options": [
+            "あの{店|みせ}は{高|たか}いそうです。",
+            "あの{店|みせ}は{高|たか}そうです。",
+            "あの{店|みせ}は{高|たか}いですか。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Passing on what you heard: the whole {高|たか}い + そう. {高|たか}そう is how it looks to you.",
+            "zhHant": "轉述聽來的事，保留整個「{高|たか}い」再加「そう」。「{高|たか}そう」是自己看起來的樣子。"
+          }
+        },
+        {
+          "id": "n4-q-seems-heard-08",
+          "ask": {
+            "en": "Your older sister told you about this restaurant, and you pass it on.",
+            "zhHant": "你姊姊告訴你這家店很有名，你把這件事告訴朋友。"
+          },
+          "ja": "この{店|みせ}は（　）そうです。",
+          "options": [
+            "{有名|ゆうめい}だ",
+            "{有名|ゆうめい}な",
+            "{有名|ゆうめい}"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I hear this restaurant is famous.",
+            "zhHant": "聽說這家店很有名。"
+          },
+          "explain": {
+            "en": "For what you heard, a な-adjective takes だ before そう. Without だ it means 'looks famous'.",
+            "zhHant": "說聽來的事時，「な」形容詞和「そう」之間要加「だ」。不加「だ」就變成『看起來很有名』。"
+          }
+        }
+      ]
+    }
+  ]
+}

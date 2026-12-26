@@ -640,7 +640,7 @@ export function stepTexts(step: PathStep, d: LevelData): Text[] {
       const whole = d.topics.get(step.topic)?.levels.find((l) => l.level === d.level)
       const page = whole && { ...whole, sections: topicSections(whole.sections, d.reader ?? 'other') }
       // Terms are listed with their meaning: they are glossed wherever the page uses them.
-      const terms = (page?.sections ?? []).flatMap((s) => s.blocks.flatMap((b) => (b.type === 'terms' ? b.items.map((i) => stripFurigana(i.ja)) : [])))
+      const terms = (page?.sections ?? []).flatMap((s) => s.blocks.flatMap((b) => (b.type === 'terms' ? b.items.map((i) => stripFurigana(i.ja)) : b.type === 'pairs' ? b.items.flatMap((i) => [i.a, i.b].map((w) => stripFurigana(w.ja))) : [])))
       const termPhrases = terms.flatMap((t) => t.split(/[／/、]/)).map((t) => t.replace(/[〜~（）()]/g, '').trim()).filter((t) => t.length >= 2)
       const cells = (page?.sections ?? []).flatMap((s) =>
         s.blocks.flatMap((b) => (b.type === 'table' ? b.rows.flatMap((r) => r.filter((c): c is string => typeof c === 'string').map(stripFurigana)) : [])),

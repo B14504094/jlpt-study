@@ -32,6 +32,7 @@ import {
   type VocabItem,
 } from './schema.ts'
 import type { Reader } from '../lib/readerPath.ts'
+import { topicFits } from '../lib/topicReader.ts'
 
 /** Counts per level, bundled with the app shell so the home page needs no lesson data. */
 export const manifest = manifestJson as unknown as Manifest
@@ -148,10 +149,10 @@ export function parseTopicParam(value: string | undefined): TopicId | undefined 
   return (TOPICS as readonly string[]).includes(value ?? '') ? (value as TopicId) : undefined
 }
 
-/** Topics that have a page at this level. */
-export function topicsAt(level: Level): TopicIndex {
+/** Topics that have a page at this level, for this reader. */
+export function topicsAt(level: Level, reader: Reader): TopicIndex {
   const counts = levelInfo(level).topics
-  return topicIndex.filter((t) => (counts[t.id]?.sections ?? 0) > 0)
+  return topicIndex.filter((t) => topicFits(t, reader) && (counts[t.id]?.sections ?? 0) > 0)
 }
 
 /** One of the files of `import.meta.glob` (`./reading/n5.json`), or `fallback` when there is none. */

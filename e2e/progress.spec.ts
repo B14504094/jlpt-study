@@ -211,7 +211,7 @@ test.describe('the page', () => {
     // Finished, now, later.
     await expect(page.getByTestId('row-N5')).toHaveAttribute('data-state', 'passed')
     expect(await text(page, 'row-N5')).toMatch(/^N5 學完了，花了約 \d 個月$/)
-    expect(await text(page, 'row-N4')).toMatch(/^N4 約 2027 年 .*月學完 \d+ \/ 105 步$/)
+    expect(await text(page, 'row-N4')).toMatch(/^N4 約 2027 年 .*月學完 \d+ \/ 108 步$/)
     for (const l of ['N3', 'N2', 'N1']) expect(await text(page, `row-${l}`)).toMatch(new RegExp(`^${l} 約 .*學完$`))
     expect(await text(page, 'exam-plan')).toBe('考試前應該可以學完 N4。')
     expect(await text(page, 'speed')).toMatch(/每週約 \d+ 步 最近 28 天，休息的日子也算在內 2026 年 \d+ 月 \d+ 日開始，已學完 \d+ 步。$/)
@@ -306,7 +306,7 @@ test.describe('the page', () => {
     const { cards } = withResults(savedOn(TODAY, 'chinese', ['N5'], life), 'chinese')
     await start(page, { progress: { ...old, cards } })
     await page.goto('./#/progress')
-    expect(await text(page, 'row-N5')).toMatch(/ 57 \/ 115 步$/)
+    expect(await text(page, 'row-N5')).toMatch(/ 57 \/ 117 步$/)
     expect(await text(page, 'row-N3')).toBe('N3 約 2027 年 4–7 月學完')
     expect(await text(page, 'exam-plan')).toBe('考試前應該可以學完 N4，順利的話還有 N3。')
     expect(await text(page, 'next-exam')).not.toMatch(/N2|%|每週/)

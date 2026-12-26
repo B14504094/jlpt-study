@@ -2,14 +2,16 @@
 import { fileURLToPath } from 'node:url'
 import { describe, expect, it } from 'vitest'
 import { lessonData } from '../scripts/vite-lesson-data.ts'
-import { LEVELS, TOPICS, type Manifest, type TopicFile } from '../src/data/schema.ts'
+import { LEVELS, TOPICS, type Manifest, type PathFile, type TopicFile, type TopicIndex } from '../src/data/schema.ts'
 import { stripFurigana } from '../src/lib/furigana.ts'
 import { mulberry32 } from '../src/lib/rng.ts'
-import { quizQuestion, quizRefs } from '../src/lib/topicDrill.ts'
-import { notAsked, topicFor } from '../src/lib/topicReader.ts'
+import { readerPath } from '../src/lib/readerPath.ts'
+import { buildTopicSession, quizQuestion, quizRefs } from '../src/lib/topicDrill.ts'
+import { notAsked, topicFits, topicFor } from '../src/lib/topicReader.ts'
 import { dataFile } from './helpers.ts'
 
 const files = TOPICS.map((t) => dataFile<TopicFile>(`topics/${t}.json`))
+const topicIndex = dataFile<TopicIndex>('topics.json')
 const synonyms = files.find((f) => f.id === 'near-synonyms')!
 const sections = (f: TopicFile) => f.levels.flatMap((l) => l.sections.map((s) => s.id))
 
@@ -43,6 +45,50 @@ describe('a topic for each reader', () => {
         const want = files.flatMap((f) => f.levels.filter((l) => l.level === level).flatMap((l) => notAsked(l.sections, reader)))
         expect([...manifest.levels.find((l) => l.level === level)!.notAsked[reader]].sort(), `${level} ${reader}`).toEqual(want.sort())
       }
+  })
+
+  it('compares with Chinese only for a reader of Chinese, in the same place on the page', () => {
+    let both = 0
+    for (const f of files)
+      for (const l of f.levels)
+        for (const s of l.sections) {
+          const mine = s.blocks.flatMap((b) => (b.type === 'text' && b.for ? [b.for] : []))
+          if (!mine.length) continue
+          // Pages for everybody say it to the others in another way: they are not left with a table and nothing before it.
+          if (!topicIndex.find((t) => t.id === f.id)!.for && !s.for) expect(mine, `${f.id} ${s.id}`).toEqual(['chinese', 'other'])
+          both++
+          for (const reader of ['chinese', 'other'] as const) {
+            const shown = topicFor(f, reader).levels.find((x) => x.level === l.level)!.sections.find((x) => x.id === s.id)
+            for (const b of shown?.blocks ?? []) if (b.type === 'text' && b.for) expect(b.for, `${f.id} ${s.id}`).toBe(reader)
+          }
+        }
+    expect(both).toBeGreaterThan(12)
+    // English comes up in the opening of the pitch page for the others only.
+    const opening = (reader: 'chinese' | 'other') => topicFor(files.find((f) => f.id === 'pitch-accent')!, reader).levels[0].sections.find((s) => s.id === 'pitch-accent')!.blocks[0]
+    expect(JSON.stringify(opening('chinese'))).not.toMatch(/English|英語/)
+    expect(JSON.stringify(opening('other'))).toMatch(/English/)
+  })
+
+  it('leaves out a whole page made for the other reader, on the path and in the lists', () => {
+    const mine = topicIndex.filter((t) => t.for).map((t) => t.id)
+    expect(mine).toEqual(['if-forms', 'seems-heard', 'be-let-make'])
+    for (const t of topicIndex) expect([topicFits(t, 'chinese'), topicFits(t, 'other')], t.id).toEqual([true, !t.for])
+    for (const level of LEVELS)
+      for (const reader of ['chinese', 'other'] as const) {
+        const path = readerPath(dataFile<PathFile>(`path/${level.toLowerCase()}.json`), reader)
+        const on = path.stages.flatMap((s) => s.steps).flatMap((s) => (s.kind === 'topic' ? [s.topic] : []))
+        for (const id of on) expect(topicFits(topicIndex.find((t) => t.id === id)!, reader), `${level} ${reader} ${id}`).toBe(true)
+      }
+  })
+
+  it('asks what is heard only where there is a Japanese voice', () => {
+    const file = topicFor(files.find((f) => f.id === 'pronunciation')!, 'chinese')
+    const [voice, none] = [true, false].map((v) => buildTopicSession(file, 'N5', mulberry32(3), v))
+    expect(voice.filter((q) => q.audio)).toHaveLength(5)
+    expect(none.filter((q) => q.audio)).toEqual([])
+    expect(none).toHaveLength(voice.length - 5)
+    // The word that is heard is one of the options, and no other question gives a sound away.
+    for (const r of quizRefs(file)) if (r.quiz.hear) expect(r.quiz.options[r.quiz.answer], r.quiz.id).toBe(r.quiz.hear)
   })
 
   it('shows no furigana over the part whose reading is asked', () => {

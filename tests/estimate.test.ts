@@ -27,7 +27,7 @@ describe('learners', () => {
   })
 
   test('3 days in: too early, however much was done', () => {
-    expect(at(savedOn(TODAY, 'other', ['N5'], plan(daysBack(2), 6, 121))).state).toBe('soon')
+    expect(at(savedOn(TODAY, 'other', ['N5'], plan(daysBack(2), 6, 123))).state).toBe('soon')
     // A week, but hardly a step.
     expect(at(savedOn(TODAY, 'other', ['N5'], plan(daysBack(9, 0, 3), 1, 4))).state).toBe('soon')
     expect(at(savedOn(TODAY, 'other', ['N5'], plan(daysBack(8, 0, 2), 1, 5))).state).toBe('ready')
@@ -37,7 +37,7 @@ describe('learners', () => {
     const e = at(savedOn(TODAY, 'other', ['N5', 'N4'], plan(daysBack(39), 1, 40)))
     expect(e).toMatchObject({ state: 'ready', current: 'N5', basis: 'recent', steps: 40, since: '2026-11-17' })
     expect(e.speed).toBeCloseTo(1)
-    expect(e.finish.N5!.days).toBeCloseTo(121 - 40)
+    expect(e.finish.N5!.days).toBeCloseTo(123 - 40)
     // The next level by its own size, not by the days of this one.
     expect(e.finish.N4!.days - e.finish.N5!.days).toBeCloseTo(119)
     expect(e.finish.N3!.days - e.finish.N4!.days).toBeCloseTo(220)
@@ -89,18 +89,18 @@ describe('learners', () => {
 
   test('N5 finished and N4 begun: the speed of N5 until 10 steps of N4, then the last 28 days', () => {
     const days = daysBack(100)
-    // Two steps a day in N5 (its checkpoint on day 60, the mock exam after it), then a slower start in N4.
-    const n5 = days.slice(0, 61).flatMap((d) => [d, d]).slice(0, 121)
+    // Two steps a day in N5 (its checkpoint on day 61, the mock exam after it), then a slower start in N4.
+    const n5 = days.slice(0, 62).flatMap((d) => [d, d]).slice(0, 123)
     const few = at(savedOn(TODAY, 'other', ['N5', 'N4'], { days, finished: [...n5, ...days.slice(-6)] }))
     expect(few).toMatchObject({ state: 'ready', current: 'N4', basis: 'levels' })
-    expect(few.speed).toBeCloseTo(121 / 61, 1)
-    expect(few.levels[0]).toMatchObject({ passed: true, took: 60 })
+    expect(few.speed).toBeCloseTo(123 / 62, 1)
+    expect(few.levels[0]).toMatchObject({ passed: true, took: 61 })
     expect(few.finish.N5).toBeUndefined()
     const more = at(savedOn(TODAY, 'other', ['N5', 'N4'], { days, finished: [...n5, ...days.slice(-20)] }))
     expect(more.basis).toBe('recent')
     expect(more.speed).toBeCloseTo(20 / 28)
     // After it: the whole way, N5 and N4.
-    expect(more.later).toBeCloseTo(141 / 101)
+    expect(more.later).toBeCloseTo(143 / 101)
   })
 
   test('placed into N3: the levels before it are neither finished nor work to do', () => {
@@ -126,8 +126,8 @@ describe('learners', () => {
     expect(e.speed).toBeCloseTo(plain.speed)
     expect(e.steps).toBe(20)
     expect(e.levels[0].done).toBe(80)
-    expect(e.finish.N5!.days).toBeCloseTo(41 / e.speed)
-    expect(plain.finish.N5!.days).toBeCloseTo(101 / e.speed)
+    expect(e.finish.N5!.days).toBeCloseTo(43 / e.speed)
+    expect(plain.finish.N5!.days).toBeCloseTo(103 / e.speed)
     // Everything skipped: the level is behind the learner, but it did not take any time.
     const all = at({ ...EMPTY_PROGRESS, days: { [TODAY]: 1 }, skipped: Object.fromEntries(stepKeys('N5', 'other').map((k) => [k, 1])) })
     expect(all.levels[0]).toMatchObject({ passed: true })
@@ -149,8 +149,8 @@ describe('learners', () => {
     for (const reader of ['chinese', 'other'] as const)
       for (const level of ['N5', 'N4', 'N3', 'N2', 'N1'] as const) expect(levelInfo(level).steps[reader], `${level} ${reader}`).toBe(stepKeys(level, reader).length)
     const life = plan(daysBack(29), 1, 30)
-    expect(at(savedOn(TODAY, 'chinese', ['N5'], life), 'chinese').finish.N5!.days).toBeCloseTo(115 - 30)
-    expect(at(savedOn(TODAY, 'other', ['N5'], life), 'other').finish.N5!.days).toBeCloseTo(121 - 30)
+    expect(at(savedOn(TODAY, 'chinese', ['N5'], life), 'chinese').finish.N5!.days).toBeCloseTo(117 - 30)
+    expect(at(savedOn(TODAY, 'other', ['N5'], life), 'other').finish.N5!.days).toBeCloseTo(123 - 30)
   })
 
   test('a learner from before the days were kept: steps by days since the first day, then real days take over', () => {
@@ -160,7 +160,7 @@ describe('learners', () => {
     const e = at(old)
     expect(e.state).toBe('ready')
     expect(e.speed).toBeCloseTo(1)
-    expect(e.finish.N5!.days).toBeCloseTo(61)
+    expect(e.finish.N5!.days).toBeCloseTo(63)
     // Two weeks later, three steps a day: half of the window is real days by then.
     const later = plus(TODAY, 14)
     const more = Object.fromEntries(stepKeys('N5', 'other').slice(60, 102).map((k, i) => [k, plus(TODAY, 1 + Math.floor(i / 3))]))
@@ -185,8 +185,8 @@ describe('learners', () => {
       stepDays: { N4: TODAY, 'N4:guide': plus(TODAY, -9), 'N4:vocab:1': '' },
     }
     const e = at(p)
-    expect(e).toMatchObject({ state: 'ready', current: 'N4', basis: 'levels', steps: 123 })
-    expect(e.speed).toBeCloseTo(121 / 90, 1)
+    expect(e).toMatchObject({ state: 'ready', current: 'N4', basis: 'levels', steps: 125 })
+    expect(e.speed).toBeCloseTo(123 / 90, 1)
     expect(e.levels[0].took).toBe(90)
     // Passing the test of N5 without studying it says nothing about speed.
     expect(at({ ...p, cards: {} })).toMatchObject({ state: 'soon', steps: 2 })
@@ -227,13 +227,14 @@ describe('by the exam', () => {
       const p = savedOn(TODAY, 'chinese', ['N5'], life)
       // On that day the site has only just begun to keep the days of steps: lessons have none.
       const e = at(withoutDays(p, TODAY), 'chinese')
-      expect(e.levels[0]).toMatchObject({ done: 57, total: 115 })
+      expect(e.levels[0]).toMatchObject({ done: 57, total: 117 })
       expect(months(e, 'N3')).toEqual({ kind: 'months', from: [2027, 4], to: [2027, 7] })
       expect(beforeExam(e, EXAM, noon(TODAY))).toEqual({ sure: 'N4', possible: 'N3' })
-      // With a day for each of them the range is narrower: N3 ends in June, so it is sure.
+      // With a day for each of them the range is narrower: a day more or less in the past decides if N3 is sure.
       const known = at(p, 'chinese')
-      expect(months(known, 'N3')).toEqual({ kind: 'months', from: [2027, 4], to: [2027, 6] })
-      expect(beforeExam(known, EXAM, noon(TODAY)).sure).toBe('N3')
+      const [from, to] = first === 20 ? [4, 6] : [4, 7]
+      expect(months(known, 'N3')).toEqual({ kind: 'months', from: [2027, from], to: [2027, to] })
+      expect(beforeExam(known, EXAM, noon(TODAY)).sure).toBe(first === 20 ? 'N3' : 'N4')
     }
   })
 

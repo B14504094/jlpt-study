@@ -27,6 +27,26 @@
           "n5-g-077",
           "n5-g-078"
         ]
+      },
+      "grown": {
+        "topic:pronunciation": "chinese"
+      }
+    },
+    "7": {
+      "steps": "kana topic:pronunciation topic:sentence-basics guide vocab:37 vocab:1 vocab:2 vocab:3 topic:pitch-accent review:1 vocab:4 vocab:5 grammar:1 kanji:1 grammar:2 topic:kosoado vocab:6 conjugation:groups conjugation:masu review:2 kanji:2 topic:kosoado-places grammar:3 topic:numbers vocab:7 grammar:4 topic:question-words vocab:8 vocab:9 review:3 topic:onyomi kanji:3 vocab:10 vocab:11 topic:counters conjugation:adj grammar:5 topic:particles grammar:6 review:4 kanji:4 conjugation:te topic:particles-place grammar:7 vocab:38 topic:loanwords vocab:39 vocab:12 vocab:13 review:5 conjugation:nai grammar:8 listening:utterance topic:transitivity vocab:14 vocab:15 vocab:16 vocab:17 kanji:5 review:6 conjugation:dict conjugation:ta grammar:9 topic:question-how vocab:18 topic:polite-plain topic:ending-particles vocab:19 grammar:10 review:7 topic:keigo vocab:20 vocab:21 vocab:22 topic:keigo-situations vocab:23 kanji:6 grammar:11 topic:conjunctions review:8 listening:quick topic:casual vocab:24 vocab:25 kanji:7 topic:onomatopoeia topic:idioms vocab:26 topic:ending-combinations review:9 vocab:27 grammar:12 reading:short reading:medium reading:cloze vocab:28 vocab:29 vocab:30 vocab:31 review:10 kanji:8 grammar:13 topic:giving-receiving topic:casual-register vocab:32 vocab:33 grammar:14 topic:particles-linking vocab:34 review:11 topic:set-phrases listening:task vocab:35 topic:proverbs vocab:36 topic:confusables listening:point reading:info topic:near-synonyms review:12 checkpoint mock",
+      "items": {
+        "grammar:9": [
+          "n5-g-049",
+          "n5-g-050",
+          "n5-g-051",
+          "n5-g-052",
+          "n5-g-053",
+          "n5-g-054",
+          "n5-g-077"
+        ]
+      },
+      "grown": {
+        "topic:pronunciation": "chinese"
       }
     }
   },
@@ -52,6 +72,9 @@
           "n4-g-111"
         ]
       }
+    },
+    "7": {
+      "steps": "guide vocab:34 vocab:1 conjugation:potential grammar:1 vocab:35 kanji:1 vocab:2 topic:kosoado review:1 vocab:3 conjugation:volitional grammar:2 kanji:2 vocab:4 topic:numbers vocab:5 conjugation:ba grammar:3 review:2 vocab:36 kanji:3 vocab:6 vocab:7 conjugation:imperative grammar:4 kanji:4 vocab:8 topic:proverbs review:3 vocab:9 grammar:5 topic:transitivity kanji:5 vocab:10 vocab:11 grammar:6 vocab:37 kanji:6 review:4 vocab:12 topic:giving-receiving vocab:13 grammar:7 kanji:7 vocab:14 topic:onomatopoeia conjugation:passive grammar:8 review:5 vocab:15 kanji:8 vocab:16 conjugation:causative conjugation:causativePassive grammar:9 listening:utterance vocab:17 grammar:10 review:6 kanji:9 vocab:18 reading:short vocab:19 grammar:11 topic:conjunctions topic:conjunctions-contrast kanji:10 vocab:20 listening:task review:7 vocab:21 grammar:12 topic:particles kanji:11 vocab:22 topic:loanwords vocab:23 grammar:13 kanji:12 review:8 vocab:24 topic:idioms reading:cloze vocab:25 grammar:14 topic:particles-linking kanji:13 vocab:26 topic:counters reading:info review:9 vocab:27 grammar:15 kanji:14 vocab:28 topic:keigo reading:medium listening:quick listening:point review:10 vocab:29 grammar:16 topic:question-words kanji:15 vocab:30 topic:casual topic:ending-particles vocab:31 vocab:32 review:11 grammar:17 kanji:16 kanji:17 vocab:33 topic:confusables review:12 checkpoint mock"
     }
   },
   "N3": {

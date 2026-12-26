@@ -399,7 +399,8 @@ export function proseProblems(label: string, loc: Localized, sameQuotes = true, 
     }
     const bare = value.replace(RUBY_GROUP, '')
     if (/[{}|]/.test(bare)) out.push(`${label}.${lang}: malformed furigana braces`)
-    const japanese = lang === 'en' ? bare : (bare.match(/「[^」]*」/g) ?? []).join('').replace(TERM_KANJI, '')
+    // (Chinese words in an English text, for readers of Chinese, stand in 『』.)
+    const japanese = lang === 'en' ? bare.replace(/『[^『』]*』/g, '') : (bare.match(/「[^」]*」/g) ?? []).join('').replace(TERM_KANJI, '')
     if (level) {
       const above = kanjiAboveLevel(japanese, level)
       if (above.length) out.push(`${label}.${lang}: kanji above ${level} without furigana in quoted Japanese: ${above.join('')}`)
@@ -555,6 +556,14 @@ export function topicLevelProblems(file: TopicLevel): string[] {
           prose(`${label}[${j}].meaning`, it.meaning)
           if (it.note) prose(`${label}[${j}].note`, it.note)
         })
+      } else if (b.type === 'pairs') {
+        b.items.forEach((it, j) => {
+          for (const w of [it.a, it.b]) {
+            out.push(...jaProblems(`${label}[${j}].ja`, w.ja))
+            prose(`${label}[${j}].meaning`, w.meaning)
+          }
+          if (stripFurigana(it.a.ja) === stripFurigana(it.b.ja)) out.push(`${label}[${j}]: the two are the same`)
+        })
       } else if (b.type === 'dialogue') {
         b.lines.forEach((l, j) => out.push(...lineProblems(`${label}[${j}]`, l)))
       } else {
@@ -571,6 +580,7 @@ export function topicLevelProblems(file: TopicLevel): string[] {
       if (quizIds.has(q.id)) out.push(`${label}: duplicate id`)
       quizIds.add(q.id)
       if (!q.ask && !q.ja) out.push(`${label}: needs "ask" or "ja"`)
+      if (q.hear && q.options[q.answer] !== q.hear) out.push(`${label}: what is heard must be the right option`)
       if (q.ask) prose(`${label}.ask`, q.ask)
       if (q.ja) {
         out.push(...jaProblems(`${label}.ja`, q.ja))

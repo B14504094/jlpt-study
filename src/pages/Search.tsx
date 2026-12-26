@@ -4,6 +4,8 @@ import { loadKanjiLesson, loadSearchIndex, loadVocabLesson, useLoad } from '../d
 import type { Kanji, Level, TopicId, VocabItem } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { readingsOf, search, type SearchDoc, type SearchIndex, type SearchResult } from '../lib/search.ts'
+import { topicFits } from '../lib/topicReader.ts'
+import { useSettings } from '../store/settings.ts'
 import { ChevronRight, CrossIcon, SearchIcon } from '../components/icons.tsx'
 import { GrammarRow, VocabCard } from '../components/items.tsx'
 import { Loc, Name } from '../components/Loc.tsx'
@@ -111,7 +113,12 @@ function useDetails(result: SearchResult) {
 function Results({ index, query }: { index: SearchIndex; query: string }) {
   const t = useT()
   const deferred = useDeferredValue(query)
-  const result = useMemo(() => search(index, deferred, LIMIT), [index, deferred])
+  const reader = useSettings((s) => s.reader)
+  const result = useMemo(() => {
+    const found = search(index, deferred, LIMIT)
+    // (A topic about Chinese words is only for readers of Chinese.)
+    return { ...found, topics: found.topics.filter((d) => topicFits(topicTitle(topicIdOf(d)), reader)) }
+  }, [index, deferred, reader])
   const details = useDetails(result)
 
   if (!deferred.trim()) return <p className="measure mt-4 text-soft">{t('search.hint')}</p>
@@ -185,6 +192,8 @@ function IndexRow({ doc, to }: { doc: SearchDoc; to: string }) {
     </Link>
   )
 }
+
+const topicIdOf = (d: SearchDoc) => d.id.slice('topic:'.length).split('#')[0] as TopicId
 
 /** A topic page or one of its sections. */
 function TopicRow({ doc }: { doc: SearchDoc }) {

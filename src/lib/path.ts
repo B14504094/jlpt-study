@@ -162,10 +162,13 @@ export function stepProgress(step: PathStep, input: PathInput): StepProgress {
 
 /**
  * In `skipped`, instead of the time: the learner skipped nothing, but the path changed behind them (lib/movedPath.ts).
- * The step counts as done. `NEW_BEHIND`: it is new to them, and the path says so.
+ * The step counts as done. `NEW_BEHIND`: it is new to them, and the path says so. `NEW_PARTS`: they have finished the topic
+ * page, and it got new sections; until they do its practice again (store/progress.ts markDone).
  */
 export const NEW_BEHIND = 0
 export const STILL_DONE = -1
+export const NEW_PARTS = -2
+const MOVED: readonly unknown[] = [NEW_BEHIND, STILL_DONE, NEW_PARTS]
 
 export interface StepState extends StepProgress {
   /** Skipped and not finished for real: it counts as complete but was not studied. */
@@ -179,8 +182,8 @@ export function stepState(step: PathStep, input: PathInput): StepState {
   const p = stepProgress(step, input)
   const marks = skipKeys(input.level, step).map((k) => input.skipped?.[k])
   const counts = marks.every((m) => m !== undefined)
-  const moved = counts && marks.every((m) => m === NEW_BEHIND || m === STILL_DONE)
-  return { ...p, complete: p.complete || counts, skipped: !p.complete && counts && !moved, fresh: moved && marks.includes(NEW_BEHIND) }
+  const moved = counts && marks.every((m) => MOVED.includes(m))
+  return { ...p, complete: p.complete || counts, skipped: !p.complete && counts && !moved, fresh: moved && marks.some((m) => m !== STILL_DONE) }
 }
 
 /** Steps that are skipped and not yet finished for real, in path order. */
@@ -201,6 +204,7 @@ export function finishedSkips(path: PathFile, input: PathInput): string[] {
     .filter((step) => {
       const p = stepProgress(step, input)
       // (New points in a lesson behind the learner: until all of it is learned.)
+      if (input.skipped![skipKey(input.level, step)] === NEW_PARTS) return false
       return p.complete && (p.done === p.total || !stepState(step, input).fresh)
     })
     .flatMap((step) => skipKeys(input.level, step).filter((k) => k in input.skipped!))

@@ -8,7 +8,7 @@ import { LEVELS, type Level } from '../src/data/schema.ts'
 import { buildExport, parseExport } from '../src/lib/backup.ts'
 import { decodeQuiz, encodeQuiz, type QuizConfig } from '../src/lib/customQuiz.ts'
 import { sameOrder, settlePath } from '../src/lib/movedPath.ts'
-import { NEW_BEHIND, STILL_DONE, finishedSkips, nextStep, pathInput, pathStepKey, pathTotals, skipKey, skippedSteps, stepState } from '../src/lib/path.ts'
+import { NEW_BEHIND, NEW_PARTS, STILL_DONE, finishedSkips, nextStep, pathInput, pathStepKey, pathTotals, skipKey, skippedSteps, stepState } from '../src/lib/path.ts'
 import { type Reader } from '../src/lib/readerPath.ts'
 import { newStepDays } from '../src/lib/stepDays.ts'
 import { migrateQuizzes } from '../src/store/quizzes.ts'
@@ -17,23 +17,24 @@ import { card, finish, newPath, nothing, oldSteps, outlines, upTo, type Saved } 
 
 const READERS: Reader[] = ['chinese', 'other']
 /** The save after the update, once the level was opened. */
-const updated = (saved: Saved, level: Level, reader: Reader): Saved => {
-  const migrated = migrateProgress(structuredClone(saved), 6)
+const updated = (saved: Saved, level: Level, reader: Reader, version = 6): Saved => {
+  const migrated = migrateProgress(structuredClone(saved), version)
   return { ...migrated, ...settlePath(outlines[level], reader, migrated, 5) }
 }
 const inputOf = (s: Saved, level: Level) => pathInput(outlines[level], { ...s, passed: s.checkpoints[level]?.passed ?? false })
 const stepsOf = (level: Level, reader: Reader) => newPath(level, reader).stages.flatMap((s) => s.steps)
 
 describe('a learner keeps their place when chapters move', () => {
-  it.each(LEVELS.flatMap((l) => READERS.map((r) => [l, r] as const)))('%s, %s: from every place of the old path', (level, reader) => {
-    const old = oldSteps(level, reader)
+  const OLD = [...LEVELS.map((l) => [l, 6] as const), ['N5', 7] as const, ['N4', 7] as const]
+  it.each(OLD.flatMap(([l, v]) => READERS.map((r) => [l, r, v] as const)))('%s, %s: from every place of the path of version %i', (level, reader, version) => {
+    const old = oldSteps(level, reader, version)
     const steps = stepsOf(level, reader)
     const path = newPath(level, reader)
     const at = new Map(steps.map((s, i) => [pathStepKey(s), i]))
     const every = old.length > 150 ? 3 : 1
     for (let n = 1; n <= old.length; n += n + every > old.length && n < old.length ? old.length - n : every) {
       const name = `${n} of ${old.length}`
-      const s = updated(upTo(level, reader, n), level, reader)
+      const s = updated(upTo(level, reader, n, [], version), level, reader, version)
       const input = inputOf(s, level)
       const next = nextStep(path, input)
       if (n === old.length) {
@@ -68,8 +69,8 @@ describe('a learner keeps their place when chapters move', () => {
     const steps = stepsOf('N5', 'chinese')
     expect(pathStepKey(old[57])).toBe('conjugation:ta')
     expect(pathStepKey(steps[nextStep(path, input)!.index])).toBe('conjugation:ta')
-    // Loanwords came from stage 8 to stage 5, and lesson 4 teaches one more point now: they are there to open.
-    expect(steps.filter((x) => stepState(x, input).fresh).map(pathStepKey)).toEqual(['grammar:4', 'topic:loanwords'])
+    // Loanwords came from stage 8 to stage 5, lesson 4 teaches one more point now and the page on sounds has new parts: they are there to open.
+    expect(steps.filter((x) => stepState(x, input).fresh).map(pathStepKey)).toEqual(['topic:pronunciation', 'grammar:4', 'topic:loanwords'])
   })
 
   it('steps left out before their place, and skipped ones, stay as they were', () => {
@@ -97,6 +98,76 @@ describe('a learner keeps their place when chapters move', () => {
     const s = updated(saved, 'N3', 'chinese')
     expect(s.skipped).toEqual({})
     expect(nextStep(newPath('N3', 'chinese'), inputOf(s, 'N3'))).toMatchObject({ index: 0 })
+  })
+})
+
+describe('the chapters for readers of Chinese came later (version 7)', () => {
+  const topic = (t: string) => ({ kind: 'topic', topic: t }) as never
+  const newOnes = ['noun-clauses', 'done-and-change', 'if-forms', 'seems-heard', 'be-let-make']
+
+  it('at 57 of the 115 N5 steps the next step stays the same, and the new chapters are ahead', () => {
+    const old = oldSteps('N5', 'chinese', 7)
+    expect(old).toHaveLength(115)
+    const s = updated(upTo('N5', 'chinese', 57, [], 7), 'N5', 'chinese', 7)
+    const [path, input] = [newPath('N5', 'chinese'), inputOf(s, 'N5')]
+    const steps = stepsOf('N5', 'chinese')
+    expect(pathStepKey(steps[nextStep(path, input)!.index])).toBe(pathStepKey(old[57]))
+    expect(pathTotals(path, input)).toEqual({ done: 57, total: 117 })
+    // Only the page on sounds has something new behind them.
+    expect(steps.filter((x) => stepState(x, input).fresh).map(pathStepKey)).toEqual(['topic:pronunciation'])
+    for (const t of ['noun-clauses', 'done-and-change']) expect(stepState(topic(t), input)).toMatchObject({ complete: false })
+  })
+
+  it('a chapter behind the learner counts as done, with 「新」, until they do it', () => {
+    for (const [level, reader, at] of [['N5', 'chinese', ['noun-clauses', 'done-and-change']], ['N5', 'other', ['noun-clauses', 'done-and-change']], ['N4', 'chinese', ['if-forms', 'seems-heard', 'be-let-make']]] as const) {
+      const n = oldSteps(level, reader, 7).length - 1
+      const s = updated(upTo(level, reader, n, [], 7), level, reader, 7)
+      for (const t of at) expect(stepState(topic(t), inputOf(s, level)), t).toMatchObject({ complete: true, skipped: false, fresh: true })
+      expect(pathStepKey(stepsOf(level, reader)[nextStep(newPath(level, reader), inputOf(s, level))!.index])).toBe('mock')
+      s.done[`topic:${at[0]}:${level}`] = { at: 2, score: 90 }
+      expect(finishedSkips(newPath(level, reader), inputOf(s, level))).toEqual([`${level}:topic:${at[0]}`])
+    }
+    // The three of N4 are for readers of Chinese: nobody else has them, or a mark for them.
+    const s = updated(upTo('N4', 'other', oldSteps('N4', 'other', 7).length - 1, [], 7), 'N4', 'other', 7)
+    expect(stepsOf('N4', 'other').some((x) => x.kind === 'topic' && newOnes.includes(x.topic))).toBe(false)
+    expect(Object.keys(s.skipped)).toEqual([])
+  })
+
+  it('lesson 9 has one more point: finished stays finished, with 「新」 until it is learned', () => {
+    for (const version of [6, 7]) {
+      const old = oldSteps('N5', 'other', version)
+      const s = updated(upTo('N5', 'other', old.findIndex((x) => pathStepKey(x) === 'grammar:9') + 2, [], version), 'N5', 'other', version)
+      const lesson = { kind: 'grammar', lesson: 9 } as const
+      expect(stepState(lesson, inputOf(s, 'N5')), `${version}`).toMatchObject({ complete: true, fresh: true })
+      s.cards['n5-g-085'] = card
+      if (version === 6) s.cards['n5-g-077'] = card
+      expect(finishedSkips(newPath('N5', 'other'), inputOf(s, 'N5'))).toContain('N5:grammar:9')
+    }
+  })
+
+  it('the page on sounds stays done and shows 「新」 to readers of Chinese only, until its questions are passed again', () => {
+    const step = topic('pronunciation')
+    for (const version of [6, 7]) {
+      const s = updated(upTo('N5', 'chinese', 30, [], version), 'N5', 'chinese', version)
+      expect(s.skipped['N5:topic:pronunciation']).toBe(NEW_PARTS)
+      expect(stepState(step, inputOf(s, 'N5'))).toMatchObject({ complete: true, skipped: false, fresh: true })
+      // Its questions were passed before the new sections came: that alone does not take the mark away.
+      expect(finishedSkips(newPath('N5', 'chinese'), inputOf(s, 'N5'))).not.toContain('N5:topic:pronunciation')
+      const other = updated(upTo('N5', 'other', 30, [], version), 'N5', 'other', version)
+      expect(stepState(step, inputOf(other, 'N5'))).toMatchObject({ complete: true, fresh: false })
+    }
+    // Not finished before: it is a page like any other.
+    const s = updated(upTo('N5', 'chinese', 30, [oldSteps('N5', 'chinese', 7).findIndex((x) => pathStepKey(x) === 'topic:pronunciation')], 7), 'N5', 'chinese', 7)
+    expect(stepState(step, inputOf(s, 'N5'))).toMatchObject({ complete: false })
+  })
+
+  it('a save that still waits to be carried over from version 6 keeps its older marker', () => {
+    const waiting = migrateProgress(upTo('N5', 'chinese', 57), 6)
+    expect(movedMarker(waiting.done, 'N5')).toMatchObject({ version: 6 })
+    expect(movedMarker(migrateProgress(structuredClone(waiting), 7).done, 'N5')).toMatchObject({ version: 6 })
+    expect(movedMarker(migrateProgress(upTo('N5', 'chinese', 57, [], 7), 7).done, 'N5')).toMatchObject({ version: 7 })
+    // N3 to N1 have no new chapter: nothing waits there.
+    expect(Object.keys(migrateProgress({ cards: { 'n3-v-0001': card }, done: {}, skipped: {} }, 7).done)).toEqual([])
   })
 })
 
@@ -166,7 +237,7 @@ describe('older saves and backups', () => {
     expect((s.done as Record<string, unknown>)[MOVED_PATH_KEY(6, 'N5')]).toEqual({ at: 0 })
     expect(migrateProgress({ cards: {}, done: {}, skipped: {} }, 6).done).toEqual({})
     // Once is enough: a save of this version is left alone.
-    expect(migrateProgress(s, 7)).toBe(s)
+    expect(migrateProgress(s, 8)).toBe(s)
   })
 
   it('reviews from before there were any are carried over on the old path, then moved', () => {
@@ -190,7 +261,7 @@ describe('older saves and backups', () => {
     const settled = { ...saved, ...updated(upTo('N4', 'chinese', 60), 'N4', 'chinese') }
     expect(Object.values(settled.skipped)).toContain(NEW_BEHIND)
     const again = parseExport(JSON.stringify(buildExport(settled as never, DEFAULT_SETTINGS)))!
-    expect(again.version).toBe(7)
+    expect(again.version).toBe(8)
     expect(again.progress.skipped).toEqual(settled.skipped)
     expect(movedMarker(again.progress.done, 'N4')).toBeUndefined()
   })
@@ -229,7 +300,7 @@ describe('the store', () => {
     const s = useProgress.getState()
     expect(movedMarker(s.done, 'N5')).toBeUndefined()
     expect(s.skipped['N5:topic:loanwords']).toBe(NEW_BEHIND)
-    expect(JSON.parse(kept.get('jlpt.progress.v1')!)).toMatchObject({ version: 7, state: { skipped: { 'N5:topic:loanwords': 0 } } })
+    expect(JSON.parse(kept.get('jlpt.progress.v1')!)).toMatchObject({ version: 8, state: { skipped: { 'N5:topic:loanwords': 0 } } })
     await settleMoved(outlines.N5 as never)
     expect(useProgress.getState()).toBe(s)
   })

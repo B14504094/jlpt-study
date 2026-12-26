@@ -188,6 +188,8 @@ export function McView({
         {q.clip && <ListeningPlayer clip={q.clip} options={spokenTexts} transcript={transcript} />}
         {q.ask && <Loc text={q.ask} block className="mb-3 text-lg font-semibold leading-relaxed" />}
         {q.audio && <SpeakButton text={q.audio} size="lg" />}
+        {/* (Two words told apart by ear, met again among the mistakes on a device without a voice: written.) */}
+        {q.audio && q.variant === 'topic' && !hasVoice && <Ja block text={q.audio} className="q-text" />}
         {prompt &&
           (prompt.t === 'loc' ? (
             <Loc text={prompt.text} block className={ONE_CHAR.has(q.variant) ? 'text-5xl font-semibold' : 'text-title font-semibold'} />

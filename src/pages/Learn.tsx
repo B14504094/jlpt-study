@@ -3,7 +3,9 @@ import { availableLevels, levelInfo, topicIndex } from '../data/index.ts'
 import { LEVELS, type TopicGroup } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { doneKey } from '../lib/path.ts'
+import { topicFits } from '../lib/topicReader.ts'
 import { useProgress } from '../store/progress.ts'
+import { useSettings } from '../store/settings.ts'
 import { Ja } from '../components/Ja.tsx'
 import { Loc, Name } from '../components/Loc.tsx'
 import { DoneMark, ListRow, PageHeader, Part } from '../components/ui.tsx'
@@ -13,9 +15,10 @@ import { ListLinks } from './ListLinks.tsx'
 export function LearnPage() {
   const t = useT()
   const done = useProgress((s) => s.done)
+  const reader = useSettings((s) => s.reader)
   const topicRows = (group: TopicGroup) =>
     topicIndex
-      .filter((x) => x.group === group)
+      .filter((x) => x.group === group && topicFits(x, reader))
       .map((x) => {
         // Levels with nothing on this topic yet are left out.
         const have = LEVELS.filter((l) => (levelInfo(l).topics[x.id]?.sections ?? 0) > 0)

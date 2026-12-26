@@ -135,6 +135,11 @@
           "n": 2
         },
         {
+          "kind": "topic",
+          "topic": "if-forms",
+          "reader": "chinese"
+        },
+        {
           "kind": "vocab",
           "lesson": 36
         },
@@ -287,6 +292,11 @@
           "lesson": 7
         },
         {
+          "kind": "topic",
+          "topic": "seems-heard",
+          "reader": "chinese"
+        },
+        {
           "kind": "kanji",
           "lesson": 7
         },
@@ -349,8 +359,17 @@
           "lesson": 9
         },
         {
+          "kind": "topic",
+          "topic": "be-let-make",
+          "reader": "chinese"
+        },
+        {
           "kind": "listening",
           "format": "utterance"
+        },
+        {
+          "kind": "review",
+          "n": 6
         }
       ]
     },
@@ -373,10 +392,6 @@
         {
           "kind": "grammar",
           "lesson": 10
-        },
-        {
-          "kind": "review",
-          "n": 6
         },
         {
           "kind": "kanji",
@@ -421,6 +436,10 @@
           "topic": "conjunctions-contrast"
         },
         {
+          "kind": "review",
+          "n": 7
+        },
+        {
           "kind": "kanji",
           "lesson": 10
         },
@@ -431,10 +450,6 @@
         {
           "kind": "listening",
           "format": "task"
-        },
-        {
-          "kind": "review",
-          "n": 7
         }
       ]
     },
@@ -473,6 +488,10 @@
         {
           "kind": "topic",
           "topic": "loanwords"
+        },
+        {
+          "kind": "review",
+          "n": 8
         }
       ]
     },
@@ -499,10 +518,6 @@
         {
           "kind": "kanji",
           "lesson": 12
-        },
-        {
-          "kind": "review",
-          "n": 8
         },
         {
           "kind": "vocab",
@@ -543,6 +558,10 @@
           "topic": "particles-linking"
         },
         {
+          "kind": "review",
+          "n": 9
+        },
+        {
           "kind": "kanji",
           "lesson": 13
         },
@@ -557,10 +576,6 @@
         {
           "kind": "reading",
           "format": "info"
-        },
-        {
-          "kind": "review",
-          "n": 9
         }
       ]
     },
@@ -597,6 +612,10 @@
           "topic": "keigo"
         },
         {
+          "kind": "review",
+          "n": 10
+        },
+        {
           "kind": "reading",
           "format": "medium"
         },
@@ -607,10 +626,6 @@
         {
           "kind": "listening",
           "format": "point"
-        },
-        {
-          "kind": "review",
-          "n": 10
         }
       ]
     },
@@ -653,6 +668,10 @@
         {
           "kind": "topic",
           "topic": "ending-particles"
+        },
+        {
+          "kind": "review",
+          "n": 11
         }
       ]
     },
@@ -675,10 +694,6 @@
         {
           "kind": "vocab",
           "lesson": 32
-        },
-        {
-          "kind": "review",
-          "n": 11
         },
         {
           "kind": "grammar",

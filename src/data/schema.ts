@@ -428,6 +428,11 @@ export const TOPICS = [
   'loanwords',
   'confusables',
   'near-synonyms',
+  'noun-clauses',
+  'done-and-change',
+  'if-forms',
+  'seems-heard',
+  'be-let-make',
 ] as const
 export type TopicId = (typeof TOPICS)[number]
 export const TopicIdSchema = z.enum(TOPICS)
@@ -435,9 +440,16 @@ export const TopicIdSchema = z.enum(TOPICS)
 /** A table cell: a string is Japanese (furigana markup), an object is text in both languages. */
 const cell = z.union([text, LocalizedSchema])
 
+const PairWordSchema = z.strictObject({ ja: text, meaning: LocalizedSchema })
+
 export const TopicBlockSchema = z.discriminatedUnion('type', [
   /** A paragraph of explanation. */
-  z.strictObject({ type: z.literal('text'), text: LocalizedSchema }),
+  z.strictObject({
+    type: z.literal('text'),
+    /** Written for one kind of reader only: the comparison with Chinese (lib/topicReader.ts). */
+    for: z.enum(['chinese', 'other']).optional(),
+    text: LocalizedSchema,
+  }),
   /** Example sentences. */
   z.strictObject({
     type: z.literal('examples'),
@@ -453,6 +465,11 @@ export const TopicBlockSchema = z.discriminatedUnion('type', [
   z.strictObject({
     type: z.literal('terms'),
     items: z.array(z.strictObject({ ja: text, meaning: LocalizedSchema, note: LocalizedSchema.optional() })).min(1),
+  }),
+  /** Two words or forms that are easily taken for each other, side by side, each with its sound. */
+  z.strictObject({
+    type: z.literal('pairs'),
+    items: z.array(z.strictObject({ a: PairWordSchema, b: PairWordSchema })).min(1),
   }),
   z.strictObject({
     type: z.literal('dialogue'),
@@ -472,6 +489,8 @@ export const TopicQuizSchema = z.strictObject({
   id: z.string().regex(/^n[1-5]-q-[a-z-]+-\d{2}$/),
   /** The question in the learner's language. At least one of `ask` and `ja` is needed. */
   ask: LocalizedSchema.optional(),
+  /** A word that is heard (kana, one of the options): only asked in the chapter's own practice, with a Japanese voice. */
+  hear: text.optional(),
   /** A Japanese sentence; it may contain one blank （　）. */
   ja: text.optional(),
   /** Two to four choices: all Japanese (strings) or all in both languages (objects). */
@@ -607,6 +626,8 @@ export const TopicIndexSchema = z
       ja: text,
       title: LocalizedSchema,
       summary: LocalizedSchema,
+      /** Only for readers of Chinese: the lists of the other profile leave it out (lib/topicReader.ts). */
+      for: z.literal('chinese').optional(),
       /** Levels at which the topic must have content. */
       levels: z.array(LevelSchema).min(1),
     }),
@@ -892,7 +913,15 @@ export type PathFile = z.infer<typeof PathFileSchema>
  */
 export const FormerPathsSchema = z.partialRecord(
   LevelSchema,
-  z.record(z.string().regex(/^\d+$/), z.strictObject({ steps: text, items: z.record(z.string(), z.array(z.string()).min(1)).optional() })),
+  z.record(
+    z.string().regex(/^\d+$/),
+    z.strictObject({
+      steps: text,
+      items: z.record(z.string(), z.array(z.string()).min(1)).optional(),
+      /** Topic pages that have new sections since, for one kind of reader or for all. */
+      grown: z.record(z.string(), z.enum(['chinese', 'other', 'all'])).optional(),
+    }),
+  ),
 )
 export type FormerPaths = z.infer<typeof FormerPathsSchema>
 
