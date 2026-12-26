@@ -99,8 +99,8 @@ describe('mock exams', () => {
 describe('texts that only exams show', () => {
   const mock = (level: Level, seed: number, texts: TextMap) => textsOf(buildMock(contentOf(level), guide.levels.find((x) => x.level === level)!, mulberry32(seed), seenTexts(texts, {})))
 
-  it('there are two exams of them at N5 and N4', () => {
-    expect(Object.fromEntries(EXAMS)).toMatchObject({ N5: 2, N4: 2 })
+  it('there are two exams of them at N5 and N4, one at N3, N2 and N1', () => {
+    expect(Object.fromEntries(EXAMS)).toEqual({ N5: 2, N4: 2, N3: 1, N2: 1, N1: 1 })
   })
 
   for (const [level, exams] of EXAMS)
