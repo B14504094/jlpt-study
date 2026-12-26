@@ -4,7 +4,10 @@
   "sections": [
     {
       "id": "tsu-counter",
-      "title": { "en": "The native counter 〜つ", "zhHant": "固有數詞「〜つ」" },
+      "title": {
+        "en": "The native counter 〜つ",
+        "zhHant": "固有數詞「〜つ」"
+      },
       "blocks": [
         {
           "type": "text",
@@ -16,21 +19,93 @@
         {
           "type": "table",
           "head": [
-            { "en": "Number", "zhHant": "數字" },
-            { "en": "〜つ", "zhHant": "「〜つ」" }
+            {
+              "en": "Number",
+              "zhHant": "數字"
+            },
+            {
+              "en": "〜つ",
+              "zhHant": "「〜つ」"
+            }
           ],
           "rows": [
-            [{ "en": "1", "zhHant": "1" }, "{一|ひと}つ"],
-            [{ "en": "2", "zhHant": "2" }, "{二|ふた}つ"],
-            [{ "en": "3", "zhHant": "3" }, "{三|みっ}つ"],
-            [{ "en": "4", "zhHant": "4" }, "{四|よっ}つ"],
-            [{ "en": "5", "zhHant": "5" }, "{五|いつ}つ"],
-            [{ "en": "6", "zhHant": "6" }, "{六|むっ}つ"],
-            [{ "en": "7", "zhHant": "7" }, "{七|なな}つ"],
-            [{ "en": "8", "zhHant": "8" }, "{八|やっ}つ"],
-            [{ "en": "9", "zhHant": "9" }, "{九|ここの}つ"],
-            [{ "en": "10", "zhHant": "10" }, "{十|とお}"],
-            [{ "en": "how many?", "zhHant": "幾個？" }, "いくつ"]
+            [
+              {
+                "en": "1",
+                "zhHant": "1"
+              },
+              "{一|ひと}つ"
+            ],
+            [
+              {
+                "en": "2",
+                "zhHant": "2"
+              },
+              "{二|ふた}つ"
+            ],
+            [
+              {
+                "en": "3",
+                "zhHant": "3"
+              },
+              "{三|みっ}つ"
+            ],
+            [
+              {
+                "en": "4",
+                "zhHant": "4"
+              },
+              "{四|よっ}つ"
+            ],
+            [
+              {
+                "en": "5",
+                "zhHant": "5"
+              },
+              "{五|いつ}つ"
+            ],
+            [
+              {
+                "en": "6",
+                "zhHant": "6"
+              },
+              "{六|むっ}つ"
+            ],
+            [
+              {
+                "en": "7",
+                "zhHant": "7"
+              },
+              "{七|なな}つ"
+            ],
+            [
+              {
+                "en": "8",
+                "zhHant": "8"
+              },
+              "{八|やっ}つ"
+            ],
+            [
+              {
+                "en": "9",
+                "zhHant": "9"
+              },
+              "{九|ここの}つ"
+            ],
+            [
+              {
+                "en": "10",
+                "zhHant": "10"
+              },
+              "{十|とお}"
+            ],
+            [
+              {
+                "en": "how many?",
+                "zhHant": "幾個？"
+              },
+              "いくつ"
+            ]
           ]
         },
         {
@@ -43,17 +118,37 @@
         {
           "type": "examples",
           "items": [
-            { "ja": "コーヒーを{二|ふた}つください。", "en": "Two coffees, please.", "zhHant": "請給我兩杯咖啡。" },
-            { "ja": "{箱|はこ}がいくつありますか。", "en": "How many boxes are there?", "zhHant": "有幾個箱子？" },
-            { "ja": "{質問|しつもん}が{一|ひと}つあります。", "en": "I have one question.", "zhHant": "我有一個問題。" }
+            {
+              "ja": "コーヒーを{二|ふた}つください。",
+              "en": "Two coffees, please.",
+              "zhHant": "請給我兩杯咖啡。"
+            },
+            {
+              "ja": "{箱|はこ}がいくつありますか。",
+              "en": "How many boxes are there?",
+              "zhHant": "有幾個箱子？"
+            },
+            {
+              "ja": "{質問|しつもん}が{一|ひと}つあります。",
+              "en": "I have one question.",
+              "zhHant": "我有一個問題。"
+            }
           ]
         }
       ],
       "quiz": [
         {
           "id": "n5-q-counters-01",
-          "ask": { "en": "How do you count three things with 〜つ?", "zhHant": "用「〜つ」數三個東西怎麼說？" },
-          "options": ["みっつ", "さんつ", "みつ", "よっつ"],
+          "ask": {
+            "en": "How do you count three things with 〜つ?",
+            "zhHant": "用「〜つ」數三個東西怎麼說？"
+          },
+          "options": [
+            "みっつ",
+            "さんつ",
+            "みつ",
+            "よっつ"
+          ],
           "answer": 0,
           "explain": {
             "en": "The native word for three is みっつ, with a small っ. さんつ mixes the two number systems, and よっつ is four.",
@@ -62,20 +157,72 @@
         },
         {
           "id": "n5-q-counters-02",
-          "ask": { "en": "Counting up to ten with the native numbers, what comes last?", "zhHant": "用固有數詞數到十，最後一個是什麼？" },
+          "ask": {
+            "en": "Counting up to ten with the native numbers, what comes last?",
+            "zhHant": "用固有數詞數到十，最後一個是什麼？"
+          },
           "ja": "ひとつ、ふたつ、みっつ…ここのつ、（　）。",
-          "options": ["とお", "とおつ", "じゅうつ", "じゅっこ"],
+          "options": [
+            "とお",
+            "とおつ",
+            "じゅうつ",
+            "じゅっこ"
+          ],
           "answer": 0,
           "explain": {
             "en": "Ten in the native set is just とお, with no つ. じゅっこ is ten with the counter 〜{個|こ}, which belongs to the ordinary numbers.",
             "zhHant": "固有數詞的十就是「とお」，後面不加「つ」。「じゅっこ」是一般數字加量詞「〜{個|こ}」，不屬於這一套。"
+          }
+        },
+        {
+          "id": "n5-q-counters-17",
+          "ask": {
+            "en": "How do you say 'five' with the native numbers?",
+            "zhHant": "用「〜つ」數五個東西怎麼說？"
+          },
+          "options": [
+            "いつつ",
+            "ごつ",
+            "いっつ",
+            "むっつ"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "One to ten: ひとつ、ふたつ、みっつ、よっつ、いつつ …",
+            "zhHant": "一到十：「ひとつ、ふたつ、みっつ、よっつ、いつつ……」"
+          }
+        },
+        {
+          "id": "n5-q-counters-18",
+          "ask": {
+            "en": "You order two coffees.",
+            "zhHant": "你點兩杯咖啡。"
+          },
+          "ja": "コーヒーを（　）ください。",
+          "options": [
+            "{二|ふた}つ",
+            "{二人|ふたり}",
+            "{二枚|にまい}",
+            "{二台|にだい}"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Two coffees, please.",
+            "zhHant": "請給我兩杯咖啡。"
+          },
+          "explain": {
+            "en": "When you order, 〜つ is always fine.",
+            "zhHant": "點東西時，用「〜つ」一定沒問題。"
           }
         }
       ]
     },
     {
       "id": "people",
-      "title": { "en": "Counting people: 〜{人|にん}", "zhHant": "數人數：「〜{人|にん}」" },
+      "title": {
+        "en": "Counting people: 〜{人|にん}",
+        "zhHant": "數人數：「〜{人|にん}」"
+      },
       "blocks": [
         {
           "type": "text",
@@ -87,21 +234,93 @@
         {
           "type": "table",
           "head": [
-            { "en": "Number", "zhHant": "數字" },
-            { "en": "〜{人|にん}", "zhHant": "「〜{人|にん}」" }
+            {
+              "en": "Number",
+              "zhHant": "數字"
+            },
+            {
+              "en": "〜{人|にん}",
+              "zhHant": "「〜{人|にん}」"
+            }
           ],
           "rows": [
-            [{ "en": "1", "zhHant": "1" }, "{一人|ひとり}"],
-            [{ "en": "2", "zhHant": "2" }, "{二人|ふたり}"],
-            [{ "en": "3", "zhHant": "3" }, "{三人|さんにん}"],
-            [{ "en": "4", "zhHant": "4" }, "{四人|よにん}"],
-            [{ "en": "5", "zhHant": "5" }, "{五人|ごにん}"],
-            [{ "en": "6", "zhHant": "6" }, "{六人|ろくにん}"],
-            [{ "en": "7", "zhHant": "7" }, "{七人|しちにん}"],
-            [{ "en": "8", "zhHant": "8" }, "{八人|はちにん}"],
-            [{ "en": "9", "zhHant": "9" }, "{九人|きゅうにん}"],
-            [{ "en": "10", "zhHant": "10" }, "{十人|じゅうにん}"],
-            [{ "en": "how many?", "zhHant": "幾個人？" }, "{何人|なんにん}"]
+            [
+              {
+                "en": "1",
+                "zhHant": "1"
+              },
+              "{一人|ひとり}"
+            ],
+            [
+              {
+                "en": "2",
+                "zhHant": "2"
+              },
+              "{二人|ふたり}"
+            ],
+            [
+              {
+                "en": "3",
+                "zhHant": "3"
+              },
+              "{三人|さんにん}"
+            ],
+            [
+              {
+                "en": "4",
+                "zhHant": "4"
+              },
+              "{四人|よにん}"
+            ],
+            [
+              {
+                "en": "5",
+                "zhHant": "5"
+              },
+              "{五人|ごにん}"
+            ],
+            [
+              {
+                "en": "6",
+                "zhHant": "6"
+              },
+              "{六人|ろくにん}"
+            ],
+            [
+              {
+                "en": "7",
+                "zhHant": "7"
+              },
+              "{七人|しちにん}"
+            ],
+            [
+              {
+                "en": "8",
+                "zhHant": "8"
+              },
+              "{八人|はちにん}"
+            ],
+            [
+              {
+                "en": "9",
+                "zhHant": "9"
+              },
+              "{九人|きゅうにん}"
+            ],
+            [
+              {
+                "en": "10",
+                "zhHant": "10"
+              },
+              "{十人|じゅうにん}"
+            ],
+            [
+              {
+                "en": "how many?",
+                "zhHant": "幾個人？"
+              },
+              "{何人|なんにん}"
+            ]
           ]
         },
         {
@@ -114,20 +333,43 @@
         {
           "type": "examples",
           "items": [
-            { "ja": "うちは{五人|ごにん}{家族|かぞく}です。", "en": "There are five of us in my family.", "zhHant": "我家有五個人。" },
-            { "ja": "{教室|きょうしつ}に{学生|がくせい}が{何人|なんにん}いますか。", "en": "How many students are in the classroom?", "zhHant": "教室裡有幾個學生？" },
-            { "ja": "{日曜日|にちようび}は{一人|ひとり}で{映画|えいが}を{見|み}ました。", "en": "On Sunday I watched a film by myself.", "zhHant": "星期天我一個人去看了電影。" }
+            {
+              "ja": "うちは{五人|ごにん}{家族|かぞく}です。",
+              "en": "There are five of us in my family.",
+              "zhHant": "我家有五個人。"
+            },
+            {
+              "ja": "{教室|きょうしつ}に{学生|がくせい}が{何人|なんにん}いますか。",
+              "en": "How many students are in the classroom?",
+              "zhHant": "教室裡有幾個學生？"
+            },
+            {
+              "ja": "{日曜日|にちようび}は{一人|ひとり}で{映画|えいが}を{見|み}ました。",
+              "en": "On Sunday I watched a film by myself.",
+              "zhHant": "星期天我一個人去看了電影。"
+            }
           ]
         }
       ],
       "quiz": [
         {
           "id": "n5-q-counters-03",
-          "ask": { "en": "There are four people in your family. Which fits the blank?", "zhHant": "你家有四個人。空格要填哪一個？" },
+          "ask": {
+            "en": "There are four people in your family. Which fits the blank?",
+            "zhHant": "你家有四個人。空格要填哪一個？"
+          },
           "ja": "{私|わたし}の{家族|かぞく}は（　）です。",
-          "options": ["よにん", "よっつ", "しにん", "よったり"],
+          "options": [
+            "よにん",
+            "よっつ",
+            "しにん",
+            "よったり"
+          ],
           "answer": 0,
-          "translation": { "en": "There are four people in my family.", "zhHant": "我家有四個人。" },
+          "translation": {
+            "en": "There are four people in my family.",
+            "zhHant": "我家有四個人。"
+          },
           "explain": {
             "en": "Four people is よにん; しにん is not used, and よっつ counts things, not people. Only one and two people (ひとり, ふたり) use the native numbers, so よったり is wrong too.",
             "zhHant": "四個人是「よにん」，不說「しにん」；「よっつ」用來數東西，不數人。只有一個人、兩個人（「ひとり」「ふたり」）用固有數詞，所以「よったり」也不對。"
@@ -135,21 +377,53 @@
         },
         {
           "id": "n5-q-counters-04",
-          "ask": { "en": "Choose the natural reply.", "zhHant": "選出自然的回答。" },
+          "ask": {
+            "en": "Choose the natural reply.",
+            "zhHant": "選出自然的回答。"
+          },
           "ja": "{旅行|りょこう}は{何人|なんにん}で{行|い}きましたか。",
-          "options": ["{四人|よにん}で{行|い}きました。", "{日本人|にほんじん}で{行|い}きました。", "{四|よっ}つで{行|い}きました。", "{四時|よじ}で{行|い}きました。"],
+          "options": [
+            "{四人|よにん}で{行|い}きました。",
+            "{日本人|にほんじん}で{行|い}きました。",
+            "{四|よっ}つで{行|い}きました。",
+            "{四時|よじ}で{行|い}きました。"
+          ],
           "answer": 0,
-          "translation": { "en": "How many of you went on the trip?", "zhHant": "那次旅行你們是幾個人去的？" },
+          "translation": {
+            "en": "How many of you went on the trip?",
+            "zhHant": "那次旅行你們是幾個人去的？"
+          },
           "explain": {
             "en": "{何人|なんにん} asks how many people, so the answer is a number with 〜{人|にん}. {何人|なにじん}, written the same way, would ask about nationality, and 〜つ is not used for people.",
             "zhHant": "「{何人|なんにん}」問的是人數，所以要用「〜{人|にん}」回答。寫法相同的「{何人|なにじん}」才是問國籍；「〜つ」不能用來數人。"
+          }
+        },
+        {
+          "id": "n5-q-counters-19",
+          "ask": {
+            "en": "How do you say 'one person'?",
+            "zhHant": "『一個人』怎麼說？"
+          },
+          "options": [
+            "ひとり",
+            "いちにん",
+            "ひとつ",
+            "いちじん"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "One and two people are special: ひとり, ふたり.",
+            "zhHant": "一個人和兩個人是特別的說法：「ひとり」「ふたり」。"
           }
         }
       ]
     },
     {
       "id": "choosing-counters",
-      "title": { "en": "Which counter? 〜{枚|まい} and 〜{台|だい}", "zhHant": "該用哪個量詞？「〜{枚|まい}」和「〜{台|だい}」" },
+      "title": {
+        "en": "Which counter? 〜{枚|まい} and 〜{台|だい}",
+        "zhHant": "該用哪個量詞？「〜{枚|まい}」和「〜{台|だい}」"
+      },
       "blocks": [
         {
           "type": "text",
@@ -160,23 +434,105 @@
         },
         {
           "type": "table",
-          "caption": { "en": "What each counter counts", "zhHant": "各個量詞數什麼" },
+          "caption": {
+            "en": "What each counter counts",
+            "zhHant": "各個量詞數什麼"
+          },
           "head": [
-            { "en": "Counter", "zhHant": "量詞" },
-            { "en": "Counts", "zhHant": "數什麼" },
-            { "en": "Examples", "zhHant": "例子" }
+            {
+              "en": "Counter",
+              "zhHant": "量詞"
+            },
+            {
+              "en": "Counts",
+              "zhHant": "數什麼"
+            },
+            {
+              "en": "Examples",
+              "zhHant": "例子"
+            }
           ],
           "rows": [
-            ["〜{本|ほん}", { "en": "long, thin things", "zhHant": "細長的東西" }, "ペン、{傘|かさ}、{木|き}"],
-            ["〜{枚|まい}", { "en": "thin, flat things", "zhHant": "薄而平的東西" }, "{紙|かみ}、{切手|きって}、シャツ"],
-            ["〜{匹|ひき}", { "en": "small animals, fish, insects", "zhHant": "小動物、魚、昆蟲" }, "{猫|ねこ}、{犬|いぬ}、{魚|さかな}"],
-            ["〜{冊|さつ}", { "en": "books, notebooks, magazines", "zhHant": "書、筆記本、雜誌" }, "{本|ほん}、ノート、{辞書|じしょ}"],
-            ["〜{台|だい}", { "en": "machines and vehicles", "zhHant": "機器和車輛" }, "{車|くるま}、{自転車|じてんしゃ}、テレビ"],
-            ["〜{個|こ}", { "en": "small, solid objects", "zhHant": "小而成塊的東西" }, "{卵|たまご}、{箱|はこ}"],
-            ["〜{杯|はい}", { "en": "cupfuls, glassfuls, bowlfuls", "zhHant": "一杯、一碗的份量" }, "コーヒー、{水|みず}、ご{飯|はん}"],
-            ["〜{回|かい}", { "en": "times (how often)", "zhHant": "次數" }, "1{日|にち}に3{回|かい}"],
-            ["〜{階|かい}", { "en": "floors of a building", "zhHant": "樓層" }, "デパートの5{階|かい}"],
-            ["〜{歳|さい}", { "en": "age", "zhHant": "年齡" }, "3{歳|さい}の{子供|こども}"]
+            [
+              "〜{本|ほん}",
+              {
+                "en": "long, thin things",
+                "zhHant": "細長的東西"
+              },
+              "ペン、{傘|かさ}、{木|き}"
+            ],
+            [
+              "〜{枚|まい}",
+              {
+                "en": "thin, flat things",
+                "zhHant": "薄而平的東西"
+              },
+              "{紙|かみ}、{切手|きって}、シャツ"
+            ],
+            [
+              "〜{匹|ひき}",
+              {
+                "en": "small animals, fish, insects",
+                "zhHant": "小動物、魚、昆蟲"
+              },
+              "{猫|ねこ}、{犬|いぬ}、{魚|さかな}"
+            ],
+            [
+              "〜{冊|さつ}",
+              {
+                "en": "books, notebooks, magazines",
+                "zhHant": "書、筆記本、雜誌"
+              },
+              "{本|ほん}、ノート、{辞書|じしょ}"
+            ],
+            [
+              "〜{台|だい}",
+              {
+                "en": "machines and vehicles",
+                "zhHant": "機器和車輛"
+              },
+              "{車|くるま}、{自転車|じてんしゃ}、テレビ"
+            ],
+            [
+              "〜{個|こ}",
+              {
+                "en": "small, solid objects",
+                "zhHant": "小而成塊的東西"
+              },
+              "{卵|たまご}、{箱|はこ}"
+            ],
+            [
+              "〜{杯|はい}",
+              {
+                "en": "cupfuls, glassfuls, bowlfuls",
+                "zhHant": "一杯、一碗的份量"
+              },
+              "コーヒー、{水|みず}、ご{飯|はん}"
+            ],
+            [
+              "〜{回|かい}",
+              {
+                "en": "times (how often)",
+                "zhHant": "次數"
+              },
+              "1{日|にち}に3{回|かい}"
+            ],
+            [
+              "〜{階|かい}",
+              {
+                "en": "floors of a building",
+                "zhHant": "樓層"
+              },
+              "デパートの5{階|かい}"
+            ],
+            [
+              "〜{歳|さい}",
+              {
+                "en": "age",
+                "zhHant": "年齡"
+              },
+              "3{歳|さい}の{子供|こども}"
+            ]
           ]
         },
         {
@@ -189,40 +545,145 @@
         {
           "type": "table",
           "head": [
-            { "en": "Number", "zhHant": "數字" },
-            { "en": "〜{枚|まい} (flat things)", "zhHant": "「〜{枚|まい}」（薄平的東西）" },
-            { "en": "〜{台|だい} (machines)", "zhHant": "「〜{台|だい}」（機器）" }
+            {
+              "en": "Number",
+              "zhHant": "數字"
+            },
+            {
+              "en": "〜{枚|まい} (flat things)",
+              "zhHant": "「〜{枚|まい}」（薄平的東西）"
+            },
+            {
+              "en": "〜{台|だい} (machines)",
+              "zhHant": "「〜{台|だい}」（機器）"
+            }
           ],
           "rows": [
-            [{ "en": "1", "zhHant": "1" }, "{一枚|いちまい}", "{一台|いちだい}"],
-            [{ "en": "2", "zhHant": "2" }, "{二枚|にまい}", "{二台|にだい}"],
-            [{ "en": "3", "zhHant": "3" }, "{三枚|さんまい}", "{三台|さんだい}"],
-            [{ "en": "4", "zhHant": "4" }, "{四枚|よんまい}", "{四台|よんだい}"],
-            [{ "en": "5", "zhHant": "5" }, "{五枚|ごまい}", "{五台|ごだい}"],
-            [{ "en": "6", "zhHant": "6" }, "{六枚|ろくまい}", "{六台|ろくだい}"],
-            [{ "en": "7", "zhHant": "7" }, "{七枚|ななまい}", "{七台|ななだい}"],
-            [{ "en": "8", "zhHant": "8" }, "{八枚|はちまい}", "{八台|はちだい}"],
-            [{ "en": "9", "zhHant": "9" }, "{九枚|きゅうまい}", "{九台|きゅうだい}"],
-            [{ "en": "10", "zhHant": "10" }, "{十枚|じゅうまい}", "{十台|じゅうだい}"],
-            [{ "en": "how many?", "zhHant": "幾個？" }, "{何枚|なんまい}", "{何台|なんだい}"]
+            [
+              {
+                "en": "1",
+                "zhHant": "1"
+              },
+              "{一枚|いちまい}",
+              "{一台|いちだい}"
+            ],
+            [
+              {
+                "en": "2",
+                "zhHant": "2"
+              },
+              "{二枚|にまい}",
+              "{二台|にだい}"
+            ],
+            [
+              {
+                "en": "3",
+                "zhHant": "3"
+              },
+              "{三枚|さんまい}",
+              "{三台|さんだい}"
+            ],
+            [
+              {
+                "en": "4",
+                "zhHant": "4"
+              },
+              "{四枚|よんまい}",
+              "{四台|よんだい}"
+            ],
+            [
+              {
+                "en": "5",
+                "zhHant": "5"
+              },
+              "{五枚|ごまい}",
+              "{五台|ごだい}"
+            ],
+            [
+              {
+                "en": "6",
+                "zhHant": "6"
+              },
+              "{六枚|ろくまい}",
+              "{六台|ろくだい}"
+            ],
+            [
+              {
+                "en": "7",
+                "zhHant": "7"
+              },
+              "{七枚|ななまい}",
+              "{七台|ななだい}"
+            ],
+            [
+              {
+                "en": "8",
+                "zhHant": "8"
+              },
+              "{八枚|はちまい}",
+              "{八台|はちだい}"
+            ],
+            [
+              {
+                "en": "9",
+                "zhHant": "9"
+              },
+              "{九枚|きゅうまい}",
+              "{九台|きゅうだい}"
+            ],
+            [
+              {
+                "en": "10",
+                "zhHant": "10"
+              },
+              "{十枚|じゅうまい}",
+              "{十台|じゅうだい}"
+            ],
+            [
+              {
+                "en": "how many?",
+                "zhHant": "幾個？"
+              },
+              "{何枚|なんまい}",
+              "{何台|なんだい}"
+            ]
           ]
         },
         {
           "type": "examples",
           "items": [
-            { "ja": "シャツを{二枚|にまい}{買|か}いました。", "en": "I bought two shirts.", "zhHant": "我買了兩件襯衫。" },
-            { "ja": "{自転車|じてんしゃ}を{一台|いちだい}{買|か}いました。", "en": "I bought a bicycle.", "zhHant": "我買了一輛腳踏車。" }
+            {
+              "ja": "シャツを{二枚|にまい}{買|か}いました。",
+              "en": "I bought two shirts.",
+              "zhHant": "我買了兩件襯衫。"
+            },
+            {
+              "ja": "{自転車|じてんしゃ}を{一台|いちだい}{買|か}いました。",
+              "en": "I bought a bicycle.",
+              "zhHant": "我買了一輛腳踏車。"
+            }
           ]
         }
       ],
       "quiz": [
         {
           "id": "n5-q-counters-05",
-          "ask": { "en": "You bought three shirts. Which fits the blank?", "zhHant": "你買了三件襯衫。空格要填哪一個？" },
+          "ask": {
+            "en": "You bought three shirts. Which fits the blank?",
+            "zhHant": "你買了三件襯衫。空格要填哪一個？"
+          },
           "ja": "シャツを（　）{買|か}いました。",
-          "options": ["3{枚|まい}", "3{本|ぼん}", "3{冊|さつ}", "3{台|だい}"],
+          "options": [
+            "3{枚|まい}",
+            "3{本|ぼん}",
+            "3{冊|さつ}",
+            "3{台|だい}"
+          ],
           "answer": 0,
-          "translation": { "en": "I bought three shirts.", "zhHant": "我買了三件襯衫。" },
+          "translation": {
+            "en": "I bought three shirts.",
+            "zhHant": "我買了三件襯衫。"
+          },
           "explain": {
             "en": "Shirts are thin and flat, so they take 〜{枚|まい}. Chinese uses a different measure word for clothes, so this one is worth remembering.",
             "zhHant": "襯衫是又薄又平的東西，所以用「〜{枚|まい}」。中文的衣服用『件』來數，這一點要特別記住。"
@@ -231,19 +692,49 @@
         {
           "id": "n5-q-counters-06",
           "ja": "うちには{車|くるま}が（　）あります。",
-          "options": ["{二台|にだい}", "{二枚|にまい}", "{二本|にほん}", "{二匹|にひき}"],
+          "options": [
+            "{二台|にだい}",
+            "{二枚|にまい}",
+            "{二本|にほん}",
+            "{二匹|にひき}"
+          ],
           "answer": 0,
-          "translation": { "en": "We have two cars.", "zhHant": "我家有兩輛車。" },
+          "translation": {
+            "en": "We have two cars.",
+            "zhHant": "我家有兩輛車。"
+          },
           "explain": {
             "en": "Machines and vehicles (cars, bicycles, TVs, computers) are counted with 〜{台|だい}.",
             "zhHant": "機器和車輛（汽車、腳踏車、電視、電腦）用「〜{台|だい}」來數。"
+          }
+        },
+        {
+          "id": "n5-q-counters-20",
+          "ja": "この{紙|かみ}を（　）ください。",
+          "options": [
+            "{二枚|にまい}",
+            "{二本|にほん}",
+            "{二冊|にさつ}",
+            "{二台|にだい}"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Two sheets of this paper, please.",
+            "zhHant": "請給我兩張這種紙。"
+          },
+          "explain": {
+            "en": "〜{枚|まい} counts thin, flat things.",
+            "zhHant": "又薄又平的東西用「〜{枚|まい}」。"
           }
         }
       ]
     },
     {
       "id": "counters-h",
-      "title": { "en": "〜{本|ほん}, 〜{匹|ひき}, 〜{杯|はい}: h turns into p or b", "zhHant": "「〜{本|ほん}」「〜{匹|ひき}」「〜{杯|はい}」：h 變成 p 或 b" },
+      "title": {
+        "en": "〜{本|ほん}, 〜{匹|ひき}, 〜{杯|はい}: h turns into p or b",
+        "zhHant": "「〜{本|ほん}」「〜{匹|ひき}」「〜{杯|はい}」：h 變成 p 或 b"
+      },
       "blocks": [
         {
           "type": "text",
@@ -255,23 +746,123 @@
         {
           "type": "table",
           "head": [
-            { "en": "Number", "zhHant": "數字" },
-            { "en": "〜{本|ほん} (long, thin things)", "zhHant": "「〜{本|ほん}」（細長的東西）" },
-            { "en": "〜{匹|ひき} (small animals)", "zhHant": "「〜{匹|ひき}」（小動物）" },
-            { "en": "〜{杯|はい} (cupfuls)", "zhHant": "「〜{杯|はい}」（杯、碗）" }
+            {
+              "en": "Number",
+              "zhHant": "數字"
+            },
+            {
+              "en": "〜{本|ほん} (long, thin things)",
+              "zhHant": "「〜{本|ほん}」（細長的東西）"
+            },
+            {
+              "en": "〜{匹|ひき} (small animals)",
+              "zhHant": "「〜{匹|ひき}」（小動物）"
+            },
+            {
+              "en": "〜{杯|はい} (cupfuls)",
+              "zhHant": "「〜{杯|はい}」（杯、碗）"
+            }
           ],
           "rows": [
-            [{ "en": "1", "zhHant": "1" }, "{一本|いっぽん}", "{一匹|いっぴき}", "{一杯|いっぱい}"],
-            [{ "en": "2", "zhHant": "2" }, "{二本|にほん}", "{二匹|にひき}", "{二杯|にはい}"],
-            [{ "en": "3", "zhHant": "3" }, "{三本|さんぼん}", "{三匹|さんびき}", "{三杯|さんばい}"],
-            [{ "en": "4", "zhHant": "4" }, "{四本|よんほん}", "{四匹|よんひき}", "{四杯|よんはい}"],
-            [{ "en": "5", "zhHant": "5" }, "{五本|ごほん}", "{五匹|ごひき}", "{五杯|ごはい}"],
-            [{ "en": "6", "zhHant": "6" }, "{六本|ろっぽん}", "{六匹|ろっぴき}", "{六杯|ろっぱい}"],
-            [{ "en": "7", "zhHant": "7" }, "{七本|ななほん}", "{七匹|ななひき}", "{七杯|ななはい}"],
-            [{ "en": "8", "zhHant": "8" }, "{八本|はっぽん}", "{八匹|はっぴき}", "{八杯|はっぱい}"],
-            [{ "en": "9", "zhHant": "9" }, "{九本|きゅうほん}", "{九匹|きゅうひき}", "{九杯|きゅうはい}"],
-            [{ "en": "10", "zhHant": "10" }, "{十本|じゅっぽん}", "{十匹|じゅっぴき}", "{十杯|じゅっぱい}"],
-            [{ "en": "how many?", "zhHant": "幾個？" }, "{何本|なんぼん}", "{何匹|なんびき}", "{何杯|なんばい}"]
+            [
+              {
+                "en": "1",
+                "zhHant": "1"
+              },
+              "{一本|いっぽん}",
+              "{一匹|いっぴき}",
+              "{一杯|いっぱい}"
+            ],
+            [
+              {
+                "en": "2",
+                "zhHant": "2"
+              },
+              "{二本|にほん}",
+              "{二匹|にひき}",
+              "{二杯|にはい}"
+            ],
+            [
+              {
+                "en": "3",
+                "zhHant": "3"
+              },
+              "{三本|さんぼん}",
+              "{三匹|さんびき}",
+              "{三杯|さんばい}"
+            ],
+            [
+              {
+                "en": "4",
+                "zhHant": "4"
+              },
+              "{四本|よんほん}",
+              "{四匹|よんひき}",
+              "{四杯|よんはい}"
+            ],
+            [
+              {
+                "en": "5",
+                "zhHant": "5"
+              },
+              "{五本|ごほん}",
+              "{五匹|ごひき}",
+              "{五杯|ごはい}"
+            ],
+            [
+              {
+                "en": "6",
+                "zhHant": "6"
+              },
+              "{六本|ろっぽん}",
+              "{六匹|ろっぴき}",
+              "{六杯|ろっぱい}"
+            ],
+            [
+              {
+                "en": "7",
+                "zhHant": "7"
+              },
+              "{七本|ななほん}",
+              "{七匹|ななひき}",
+              "{七杯|ななはい}"
+            ],
+            [
+              {
+                "en": "8",
+                "zhHant": "8"
+              },
+              "{八本|はっぽん}",
+              "{八匹|はっぴき}",
+              "{八杯|はっぱい}"
+            ],
+            [
+              {
+                "en": "9",
+                "zhHant": "9"
+              },
+              "{九本|きゅうほん}",
+              "{九匹|きゅうひき}",
+              "{九杯|きゅうはい}"
+            ],
+            [
+              {
+                "en": "10",
+                "zhHant": "10"
+              },
+              "{十本|じゅっぽん}",
+              "{十匹|じゅっぴき}",
+              "{十杯|じゅっぱい}"
+            ],
+            [
+              {
+                "en": "how many?",
+                "zhHant": "幾個？"
+              },
+              "{何本|なんぼん}",
+              "{何匹|なんびき}",
+              "{何杯|なんばい}"
+            ]
           ]
         },
         {
@@ -284,17 +875,37 @@
         {
           "type": "examples",
           "items": [
-            { "ja": "ペンが{何本|なんぼん}ありますか。", "en": "How many pens are there?", "zhHant": "有幾支筆？" },
-            { "ja": "うちに{猫|ねこ}が{三匹|さんびき}います。", "en": "We have three cats at home.", "zhHant": "我家有三隻貓。" },
-            { "ja": "{毎朝|まいあさ}コーヒーを{一杯|いっぱい}{飲|の}みます。", "en": "I drink a cup of coffee every morning.", "zhHant": "我每天早上喝一杯咖啡。" }
+            {
+              "ja": "ペンが{何本|なんぼん}ありますか。",
+              "en": "How many pens are there?",
+              "zhHant": "有幾支筆？"
+            },
+            {
+              "ja": "うちに{猫|ねこ}が{三匹|さんびき}います。",
+              "en": "We have three cats at home.",
+              "zhHant": "我家有三隻貓。"
+            },
+            {
+              "ja": "{毎朝|まいあさ}コーヒーを{一杯|いっぱい}{飲|の}みます。",
+              "en": "I drink a cup of coffee every morning.",
+              "zhHant": "我每天早上喝一杯咖啡。"
+            }
           ]
         }
       ],
       "quiz": [
         {
           "id": "n5-q-counters-07",
-          "ask": { "en": "How do you say \"three\" with 〜{本|ほん}?", "zhHant": "「〜{本|ほん}」的 3 怎麼唸？" },
-          "options": ["さんぼん", "さんほん", "さんぽん", "みっぽん"],
+          "ask": {
+            "en": "How do you say \"three\" with 〜{本|ほん}?",
+            "zhHant": "「〜{本|ほん}」的 3 怎麼唸？"
+          },
+          "options": [
+            "さんぼん",
+            "さんほん",
+            "さんぽん",
+            "みっぽん"
+          ],
           "answer": 0,
           "explain": {
             "en": "After 3 (and after {何|なん}), h becomes b: さんぼん, なんぼん. The p sound comes after 1, 6, 8 and 10.",
@@ -303,11 +914,22 @@
         },
         {
           "id": "n5-q-counters-08",
-          "ask": { "en": "There were six cats. Which fits the blank?", "zhHant": "有六隻貓。空格要填哪一個？" },
+          "ask": {
+            "en": "There were six cats. Which fits the blank?",
+            "zhHant": "有六隻貓。空格要填哪一個？"
+          },
           "ja": "うちに{猫|ねこ}が（　）いました。",
-          "options": ["ろっぴき", "ろくひき", "ろっひき", "ろくぴき"],
+          "options": [
+            "ろっぴき",
+            "ろくひき",
+            "ろっひき",
+            "ろくぴき"
+          ],
           "answer": 0,
-          "translation": { "en": "There were six cats at home.", "zhHant": "家裡有六隻貓。" },
+          "translation": {
+            "en": "There were six cats at home.",
+            "zhHant": "家裡有六隻貓。"
+          },
           "explain": {
             "en": "After 6, ろく shortens to ろっ and h becomes p: ろっぴき. The two changes always come together.",
             "zhHant": "接在 6 後面，「ろく」縮成「ろっ」，h 變成 p：「ろっぴき」。這兩個變化一定同時出現。"
@@ -316,19 +938,67 @@
         {
           "id": "n5-q-counters-09",
           "ja": "ご{飯|はん}をもう（　）ください。",
-          "options": ["{一杯|いっぱい}", "{一本|いっぽん}", "{一枚|いちまい}", "{一台|いちだい}"],
+          "options": [
+            "{一杯|いっぱい}",
+            "{一本|いっぽん}",
+            "{一枚|いちまい}",
+            "{一台|いちだい}"
+          ],
           "answer": 0,
-          "translation": { "en": "Another bowl of rice, please.", "zhHant": "請再給我一碗飯。" },
+          "translation": {
+            "en": "Another bowl of rice, please.",
+            "zhHant": "請再給我一碗飯。"
+          },
           "explain": {
             "en": "A cup or bowl of something is counted with 〜{杯|はい}; after 1 it becomes いっぱい. 〜{本|ほん}, 〜{枚|まい} and 〜{台|だい} count long things, flat things and machines.",
             "zhHant": "一杯、一碗的份量用「〜{杯|はい}」來數，接在 1 後面變成「いっぱい」。「〜{本|ほん}」「〜{枚|まい}」「〜{台|だい}」分別數細長的東西、薄平的東西和機器。"
+          }
+        },
+        {
+          "id": "n5-q-counters-21",
+          "ja": "うちにビールが（　）あります。",
+          "options": [
+            "{二本|にほん}",
+            "{二枚|にまい}",
+            "{二冊|にさつ}",
+            "{二匹|にひき}"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "There are two bottles of beer at home.",
+            "zhHant": "家裡有兩瓶啤酒。"
+          },
+          "explain": {
+            "en": "〜{本|ほん} counts long things, bottles too.",
+            "zhHant": "細長的東西用「〜{本|ほん}」，瓶子也是。"
+          }
+        },
+        {
+          "id": "n5-q-counters-22",
+          "ask": {
+            "en": "How is {一杯|いっぱい} read?",
+            "zhHant": "「{一杯|いっぱい}」怎麼唸？"
+          },
+          "options": [
+            "いっぱい",
+            "いちはい",
+            "いっばい",
+            "ひとはい"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "〜{杯|はい} changes after {一|いち}: いっぱい.",
+            "zhHant": "「〜{杯|はい}」接在「{一|いち}」後面時，唸「いっぱい」。"
           }
         }
       ]
     },
     {
       "id": "counters-k-s",
-      "title": { "en": "〜{個|こ}, 〜{回|かい}, 〜{階|かい}, 〜{冊|さつ}: a small っ before k and s", "zhHant": "「〜{個|こ}」「〜{回|かい}」「〜{階|かい}」「〜{冊|さつ}」：k、s 前面的促音" },
+      "title": {
+        "en": "〜{個|こ}, 〜{回|かい}, 〜{階|かい}, 〜{冊|さつ}: a small っ before k and s",
+        "zhHant": "「〜{個|こ}」「〜{回|かい}」「〜{階|かい}」「〜{冊|さつ}」：k、s 前面的促音"
+      },
       "blocks": [
         {
           "type": "text",
@@ -340,24 +1010,138 @@
         {
           "type": "table",
           "head": [
-            { "en": "Number", "zhHant": "數字" },
-            { "en": "〜{個|こ} (small objects)", "zhHant": "「〜{個|こ}」（小東西）" },
-            { "en": "〜{回|かい} (times)", "zhHant": "「〜{回|かい}」（次數）" },
-            { "en": "〜{階|かい} (floors)", "zhHant": "「〜{階|かい}」（樓層）" },
-            { "en": "〜{冊|さつ} (books)", "zhHant": "「〜{冊|さつ}」（書）" }
+            {
+              "en": "Number",
+              "zhHant": "數字"
+            },
+            {
+              "en": "〜{個|こ} (small objects)",
+              "zhHant": "「〜{個|こ}」（小東西）"
+            },
+            {
+              "en": "〜{回|かい} (times)",
+              "zhHant": "「〜{回|かい}」（次數）"
+            },
+            {
+              "en": "〜{階|かい} (floors)",
+              "zhHant": "「〜{階|かい}」（樓層）"
+            },
+            {
+              "en": "〜{冊|さつ} (books)",
+              "zhHant": "「〜{冊|さつ}」（書）"
+            }
           ],
           "rows": [
-            [{ "en": "1", "zhHant": "1" }, "{一個|いっこ}", "{一回|いっかい}", "{一階|いっかい}", "{一冊|いっさつ}"],
-            [{ "en": "2", "zhHant": "2" }, "{二個|にこ}", "{二回|にかい}", "{二階|にかい}", "{二冊|にさつ}"],
-            [{ "en": "3", "zhHant": "3" }, "{三個|さんこ}", "{三回|さんかい}", "{三階|さんがい}", "{三冊|さんさつ}"],
-            [{ "en": "4", "zhHant": "4" }, "{四個|よんこ}", "{四回|よんかい}", "{四階|よんかい}", "{四冊|よんさつ}"],
-            [{ "en": "5", "zhHant": "5" }, "{五個|ごこ}", "{五回|ごかい}", "{五階|ごかい}", "{五冊|ごさつ}"],
-            [{ "en": "6", "zhHant": "6" }, "{六個|ろっこ}", "{六回|ろっかい}", "{六階|ろっかい}", "{六冊|ろくさつ}"],
-            [{ "en": "7", "zhHant": "7" }, "{七個|ななこ}", "{七回|ななかい}", "{七階|ななかい}", "{七冊|ななさつ}"],
-            [{ "en": "8", "zhHant": "8" }, "{八個|はっこ}", "{八回|はっかい}", "{八階|はっかい}", "{八冊|はっさつ}"],
-            [{ "en": "9", "zhHant": "9" }, "{九個|きゅうこ}", "{九回|きゅうかい}", "{九階|きゅうかい}", "{九冊|きゅうさつ}"],
-            [{ "en": "10", "zhHant": "10" }, "{十個|じゅっこ}", "{十回|じゅっかい}", "{十階|じゅっかい}", "{十冊|じゅっさつ}"],
-            [{ "en": "how many?", "zhHant": "幾個？" }, "{何個|なんこ}", "{何回|なんかい}", "{何階|なんがい}", "{何冊|なんさつ}"]
+            [
+              {
+                "en": "1",
+                "zhHant": "1"
+              },
+              "{一個|いっこ}",
+              "{一回|いっかい}",
+              "{一階|いっかい}",
+              "{一冊|いっさつ}"
+            ],
+            [
+              {
+                "en": "2",
+                "zhHant": "2"
+              },
+              "{二個|にこ}",
+              "{二回|にかい}",
+              "{二階|にかい}",
+              "{二冊|にさつ}"
+            ],
+            [
+              {
+                "en": "3",
+                "zhHant": "3"
+              },
+              "{三個|さんこ}",
+              "{三回|さんかい}",
+              "{三階|さんがい}",
+              "{三冊|さんさつ}"
+            ],
+            [
+              {
+                "en": "4",
+                "zhHant": "4"
+              },
+              "{四個|よんこ}",
+              "{四回|よんかい}",
+              "{四階|よんかい}",
+              "{四冊|よんさつ}"
+            ],
+            [
+              {
+                "en": "5",
+                "zhHant": "5"
+              },
+              "{五個|ごこ}",
+              "{五回|ごかい}",
+              "{五階|ごかい}",
+              "{五冊|ごさつ}"
+            ],
+            [
+              {
+                "en": "6",
+                "zhHant": "6"
+              },
+              "{六個|ろっこ}",
+              "{六回|ろっかい}",
+              "{六階|ろっかい}",
+              "{六冊|ろくさつ}"
+            ],
+            [
+              {
+                "en": "7",
+                "zhHant": "7"
+              },
+              "{七個|ななこ}",
+              "{七回|ななかい}",
+              "{七階|ななかい}",
+              "{七冊|ななさつ}"
+            ],
+            [
+              {
+                "en": "8",
+                "zhHant": "8"
+              },
+              "{八個|はっこ}",
+              "{八回|はっかい}",
+              "{八階|はっかい}",
+              "{八冊|はっさつ}"
+            ],
+            [
+              {
+                "en": "9",
+                "zhHant": "9"
+              },
+              "{九個|きゅうこ}",
+              "{九回|きゅうかい}",
+              "{九階|きゅうかい}",
+              "{九冊|きゅうさつ}"
+            ],
+            [
+              {
+                "en": "10",
+                "zhHant": "10"
+              },
+              "{十個|じゅっこ}",
+              "{十回|じゅっかい}",
+              "{十階|じゅっかい}",
+              "{十冊|じゅっさつ}"
+            ],
+            [
+              {
+                "en": "how many?",
+                "zhHant": "幾個？"
+              },
+              "{何個|なんこ}",
+              "{何回|なんかい}",
+              "{何階|なんがい}",
+              "{何冊|なんさつ}"
+            ]
           ]
         },
         {
@@ -370,18 +1154,42 @@
         {
           "type": "examples",
           "items": [
-            { "ja": "{雑誌|ざっし}を{二冊|にさつ}{買|か}いました。", "en": "I bought two magazines.", "zhHant": "我買了兩本雜誌。" },
-            { "ja": "トイレは{三階|さんがい}にあります。", "en": "The toilets are on the third floor.", "zhHant": "廁所在三樓。" },
-            { "ja": "この{薬|くすり}は1{日|にち}に3{回|かい}{飲|の}んでください。", "en": "Take this medicine three times a day.", "zhHant": "這個藥請一天吃三次。" },
-            { "ja": "{卵|たまご}を{六個|ろっこ}{買|か}いました。", "en": "I bought six eggs.", "zhHant": "我買了六顆蛋。" }
+            {
+              "ja": "{雑誌|ざっし}を{二冊|にさつ}{買|か}いました。",
+              "en": "I bought two magazines.",
+              "zhHant": "我買了兩本雜誌。"
+            },
+            {
+              "ja": "トイレは{三階|さんがい}にあります。",
+              "en": "The toilets are on the third floor.",
+              "zhHant": "廁所在三樓。"
+            },
+            {
+              "ja": "この{薬|くすり}は1{日|にち}に3{回|かい}{飲|の}んでください。",
+              "en": "Take this medicine three times a day.",
+              "zhHant": "這個藥請一天吃三次。"
+            },
+            {
+              "ja": "{卵|たまご}を{六個|ろっこ}{買|か}いました。",
+              "en": "I bought six eggs.",
+              "zhHant": "我買了六顆蛋。"
+            }
           ]
         }
       ],
       "quiz": [
         {
           "id": "n5-q-counters-10",
-          "ask": { "en": "How do you say \"the sixth floor\"?", "zhHant": "『六樓』怎麼說？" },
-          "options": ["ろっかい", "ろくかい", "ろっがい", "ろくがい"],
+          "ask": {
+            "en": "How do you say \"the sixth floor\"?",
+            "zhHant": "『六樓』怎麼說？"
+          },
+          "options": [
+            "ろっかい",
+            "ろくかい",
+            "ろっがい",
+            "ろくがい"
+          ],
           "answer": 0,
           "explain": {
             "en": "Before a k sound, 6 becomes ろっ: ろっかい. がい appears only after 3 and {何|なん} (さんがい, なんがい).",
@@ -390,12 +1198,23 @@
         },
         {
           "id": "n5-q-counters-11",
-          "ask": { "en": "Choose the natural reply.", "zhHant": "選出自然的回答。" },
+          "ask": {
+            "en": "Choose the natural reply.",
+            "zhHant": "選出自然的回答。"
+          },
           "ja": "{今年|ことし}は{何回|なんかい}{旅行|りょこう}しましたか。",
-          "options": ["{二回|にかい}です。", "{二冊|にさつ}です。", "{二台|にだい}です。", "{二個|にこ}です。"],
+          "options": [
+            "{二回|にかい}です。",
+            "{二冊|にさつ}です。",
+            "{二台|にだい}です。",
+            "{二個|にこ}です。"
+          ],
           "answer": 0,
           "free": true,
-          "translation": { "en": "How many times did you travel this year?", "zhHant": "你今年旅行了幾次？" },
+          "translation": {
+            "en": "How many times did you travel this year?",
+            "zhHant": "你今年旅行了幾次？"
+          },
           "explain": {
             "en": "{何回|なんかい} asks how many times, so the answer uses 〜{回|かい}. 〜{冊|さつ} counts books, 〜{台|だい} machines and 〜{個|こ} small objects.",
             "zhHant": "「{何回|なんかい}」問的是次數，所以要用「〜{回|かい}」回答。「〜{冊|さつ}」數書，「〜{台|だい}」數機器，「〜{個|こ}」數小東西。"
@@ -403,21 +1222,54 @@
         },
         {
           "id": "n5-q-counters-12",
-          "ask": { "en": "You bought three books. Which fits the blank?", "zhHant": "你買了三本書。空格要填哪一個？" },
+          "ask": {
+            "en": "You bought three books. Which fits the blank?",
+            "zhHant": "你買了三本書。空格要填哪一個？"
+          },
           "ja": "デパートで{本|ほん}を（　）{買|か}いました。",
-          "options": ["3{冊|さつ}", "3{本|ぼん}", "3{枚|まい}", "3{個|こ}"],
+          "options": [
+            "3{冊|さつ}",
+            "3{本|ぼん}",
+            "3{枚|まい}",
+            "3{個|こ}"
+          ],
           "answer": 0,
-          "translation": { "en": "I bought three books at the department store.", "zhHant": "我在百貨公司買了三本書。" },
+          "translation": {
+            "en": "I bought three books at the department store.",
+            "zhHant": "我在百貨公司買了三本書。"
+          },
           "explain": {
             "en": "Books are counted with 〜{冊|さつ}. 〜{本|ほん} looks like the Chinese measure word for books, but in Japanese it counts long, thin things.",
             "zhHant": "書要用「〜{冊|さつ}」來數。「〜{本|ほん}」看起來像中文數書的量詞，但在日語裡是用來數細長的東西。"
+          }
+        },
+        {
+          "id": "n5-q-counters-23",
+          "ja": "この{映画|えいが}は、もう（　）{見|み}ました。",
+          "options": [
+            "{三回|さんかい}",
+            "{三階|さんがい}",
+            "{三個|さんこ}",
+            "{三冊|さんさつ}"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I have already seen this movie three times.",
+            "zhHant": "這部電影我已經看過三次了。"
+          },
+          "explain": {
+            "en": "〜{回|かい} counts how many times.",
+            "zhHant": "次數用「〜{回|かい}」。"
           }
         }
       ]
     },
     {
       "id": "ages",
-      "title": { "en": "Ages: 〜{歳|さい}", "zhHant": "年齡：「〜{歳|さい}」" },
+      "title": {
+        "en": "Ages: 〜{歳|さい}",
+        "zhHant": "年齡：「〜{歳|さい}」"
+      },
       "blocks": [
         {
           "type": "text",
@@ -429,37 +1281,131 @@
         {
           "type": "table",
           "head": [
-            { "en": "Age", "zhHant": "年齡" },
-            { "en": "〜{歳|さい}", "zhHant": "「〜{歳|さい}」" }
+            {
+              "en": "Age",
+              "zhHant": "年齡"
+            },
+            {
+              "en": "〜{歳|さい}",
+              "zhHant": "「〜{歳|さい}」"
+            }
           ],
           "rows": [
-            [{ "en": "1", "zhHant": "1" }, "{一歳|いっさい}"],
-            [{ "en": "2", "zhHant": "2" }, "{二歳|にさい}"],
-            [{ "en": "3", "zhHant": "3" }, "{三歳|さんさい}"],
-            [{ "en": "4", "zhHant": "4" }, "{四歳|よんさい}"],
-            [{ "en": "5", "zhHant": "5" }, "{五歳|ごさい}"],
-            [{ "en": "6", "zhHant": "6" }, "{六歳|ろくさい}"],
-            [{ "en": "7", "zhHant": "7" }, "{七歳|ななさい}"],
-            [{ "en": "8", "zhHant": "8" }, "{八歳|はっさい}"],
-            [{ "en": "9", "zhHant": "9" }, "{九歳|きゅうさい}"],
-            [{ "en": "10", "zhHant": "10" }, "{十歳|じゅっさい}"],
-            [{ "en": "20", "zhHant": "20" }, "{二十歳|はたち}"],
-            [{ "en": "how old?", "zhHant": "幾歲？" }, "{何歳|なんさい}"]
+            [
+              {
+                "en": "1",
+                "zhHant": "1"
+              },
+              "{一歳|いっさい}"
+            ],
+            [
+              {
+                "en": "2",
+                "zhHant": "2"
+              },
+              "{二歳|にさい}"
+            ],
+            [
+              {
+                "en": "3",
+                "zhHant": "3"
+              },
+              "{三歳|さんさい}"
+            ],
+            [
+              {
+                "en": "4",
+                "zhHant": "4"
+              },
+              "{四歳|よんさい}"
+            ],
+            [
+              {
+                "en": "5",
+                "zhHant": "5"
+              },
+              "{五歳|ごさい}"
+            ],
+            [
+              {
+                "en": "6",
+                "zhHant": "6"
+              },
+              "{六歳|ろくさい}"
+            ],
+            [
+              {
+                "en": "7",
+                "zhHant": "7"
+              },
+              "{七歳|ななさい}"
+            ],
+            [
+              {
+                "en": "8",
+                "zhHant": "8"
+              },
+              "{八歳|はっさい}"
+            ],
+            [
+              {
+                "en": "9",
+                "zhHant": "9"
+              },
+              "{九歳|きゅうさい}"
+            ],
+            [
+              {
+                "en": "10",
+                "zhHant": "10"
+              },
+              "{十歳|じゅっさい}"
+            ],
+            [
+              {
+                "en": "20",
+                "zhHant": "20"
+              },
+              "{二十歳|はたち}"
+            ],
+            [
+              {
+                "en": "how old?",
+                "zhHant": "幾歲？"
+              },
+              "{何歳|なんさい}"
+            ]
           ]
         },
         {
           "type": "examples",
           "items": [
-            { "ja": "{弟|おとうと}は{八歳|はっさい}です。", "en": "My younger brother is eight.", "zhHant": "我弟弟八歲。" },
-            { "ja": "おばあさんはおいくつですか。", "en": "How old is your grandmother?", "zhHant": "您奶奶幾歲了？" }
+            {
+              "ja": "{弟|おとうと}は{八歳|はっさい}です。",
+              "en": "My younger brother is eight.",
+              "zhHant": "我弟弟八歲。"
+            },
+            {
+              "ja": "おばあさんはおいくつですか。",
+              "en": "How old is your grandmother?",
+              "zhHant": "您奶奶幾歲了？"
+            }
           ]
         }
       ],
       "quiz": [
         {
           "id": "n5-q-counters-13",
-          "ask": { "en": "Which is the special word for \"20 years old\"?", "zhHant": "『20 歲』的專用說法是哪一個？" },
-          "options": ["はたち", "はつか", "ふたとお", "にじゅうか"],
+          "ask": {
+            "en": "Which is the special word for \"20 years old\"?",
+            "zhHant": "『20 歲』的專用說法是哪一個？"
+          },
+          "options": [
+            "はたち",
+            "はつか",
+            "ふたとお",
+            "にじゅうか"
+          ],
           "answer": 0,
           "explain": {
             "en": "{二十歳|はたち} means 20 years old. はつか ({二十日|はつか}) is the 20th day of the month.",
@@ -468,16 +1414,30 @@
         },
         {
           "id": "n5-q-counters-14",
-          "ask": { "en": "How do you say \"eight years old\"?", "zhHant": "『8 歲』怎麼說？" },
-          "options": ["はっさい", "はっざい", "はちざい", "やっさい"],
+          "ask": {
+            "en": "How do you say \"eight years old\"?",
+            "zhHant": "『8 歲』怎麼說？"
+          },
+          "options": [
+            "はっさい",
+            "はっざい",
+            "はちざい",
+            "やっさい"
+          ],
           "answer": 0,
-          "explain": { "en": "8 + {歳|さい} takes a small っ: はっさい. The s of さい never turns into ざ.", "zhHant": "8 加「{歳|さい}」時變成促音：「はっさい」。「さい」的 s 音不會變成濁音「ざい」。" }
+          "explain": {
+            "en": "8 + {歳|さい} takes a small っ: はっさい. The s of さい never turns into ざ.",
+            "zhHant": "8 加「{歳|さい}」時變成促音：「はっさい」。「さい」的 s 音不會變成濁音「ざい」。"
+          }
         }
       ]
     },
     {
       "id": "counter-word-order",
-      "title": { "en": "Where the number goes", "zhHant": "數量詞放在哪裡" },
+      "title": {
+        "en": "Where the number goes",
+        "zhHant": "數量詞放在哪裡"
+      },
       "blocks": [
         {
           "type": "text",
@@ -489,30 +1449,70 @@
         {
           "type": "table",
           "head": [
-            { "en": "Noun + particle", "zhHant": "名詞＋助詞" },
-            { "en": "Number + counter", "zhHant": "數字＋量詞" },
-            { "en": "Verb", "zhHant": "動詞" }
+            {
+              "en": "Noun + particle",
+              "zhHant": "名詞＋助詞"
+            },
+            {
+              "en": "Number + counter",
+              "zhHant": "數字＋量詞"
+            },
+            {
+              "en": "Verb",
+              "zhHant": "動詞"
+            }
           ],
           "rows": [
-            ["りんごを", "{三|みっ}つ", "{買|か}いました。"],
-            ["{友達|ともだち}が", "{二人|ふたり}", "{来|き}ました。"],
-            ["{切手|きって}を", "{五枚|ごまい}", "ください。"],
-            ["{傘|かさ}が", "{何本|なんぼん}", "ありますか。"]
+            [
+              "りんごを",
+              "{三|みっ}つ",
+              "{買|か}いました。"
+            ],
+            [
+              "{友達|ともだち}が",
+              "{二人|ふたり}",
+              "{来|き}ました。"
+            ],
+            [
+              "{切手|きって}を",
+              "{五枚|ごまい}",
+              "ください。"
+            ],
+            [
+              "{傘|かさ}が",
+              "{何本|なんぼん}",
+              "ありますか。"
+            ]
           ]
         },
         {
           "type": "examples",
           "items": [
-            { "ja": "{辞書|じしょ}を{一冊|いっさつ}{買|か}いました。", "en": "I bought one dictionary.", "zhHant": "我買了一本字典。" },
-            { "ja": "{公園|こうえん}に{子供|こども}が{五人|ごにん}います。", "en": "There are five children in the park.", "zhHant": "公園裡有五個小孩。" },
-            { "ja": "コーヒーを{三杯|さんばい}{飲|の}みました。", "en": "I drank three cups of coffee.", "zhHant": "我喝了三杯咖啡。" }
+            {
+              "ja": "{辞書|じしょ}を{一冊|いっさつ}{買|か}いました。",
+              "en": "I bought one dictionary.",
+              "zhHant": "我買了一本字典。"
+            },
+            {
+              "ja": "{公園|こうえん}に{子供|こども}が{五人|ごにん}います。",
+              "en": "There are five children in the park.",
+              "zhHant": "公園裡有五個小孩。"
+            },
+            {
+              "ja": "コーヒーを{三杯|さんばい}{飲|の}みました。",
+              "en": "I drank three cups of coffee.",
+              "zhHant": "我喝了三杯咖啡。"
+            }
           ]
         }
       ],
       "quiz": [
         {
           "id": "n5-q-counters-15",
-          "ask": { "en": "Which sentence is correct?", "zhHant": "哪一個句子正確？" },
+          "ask": {
+            "en": "Which sentence is correct?",
+            "zhHant": "哪一個句子正確？"
+          },
           "options": [
             "ペンを{二本|にほん}{買|か}いました。",
             "{二本|にほん}をペン{買|か}いました。",
@@ -527,14 +1527,42 @@
         },
         {
           "id": "n5-q-counters-16",
-          "ask": { "en": "There are three children. Which fits the blank?", "zhHant": "有三個小孩。空格要填哪一個？" },
+          "ask": {
+            "en": "There are three children. Which fits the blank?",
+            "zhHant": "有三個小孩。空格要填哪一個？"
+          },
           "ja": "{学校|がっこう}に{子供|こども}が（　）います。",
-          "options": ["{三人|さんにん}", "{三人|さんにん}を", "{三|みっ}つ", "{三匹|さんびき}"],
+          "options": [
+            "{三人|さんにん}",
+            "{三人|さんにん}を",
+            "{三|みっ}つ",
+            "{三匹|さんびき}"
+          ],
           "answer": 0,
-          "translation": { "en": "There are three children at school.", "zhHant": "學校裡有三個小孩。" },
+          "translation": {
+            "en": "There are three children at school.",
+            "zhHant": "學校裡有三個小孩。"
+          },
           "explain": {
             "en": "People are counted with 〜{人|にん}, and the number goes straight before the verb with no particle. 〜{匹|ひき} is for animals, and 〜つ is not used for people.",
             "zhHant": "人用「〜{人|にん}」來數，數量詞直接放在動詞前面，不加助詞。「〜{匹|ひき}」是數動物的，「〜つ」不能用來數人。"
+          }
+        },
+        {
+          "id": "n5-q-counters-24",
+          "ask": {
+            "en": "Which sentence is right?",
+            "zhHant": "哪一個句子正確？"
+          },
+          "options": [
+            "{切手|きって}を{三枚|さんまい}ください。",
+            "{三枚|さんまい}を{切手|きって}ください。",
+            "{切手|きって}{三枚|さんまい}をくださいを。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "The number stands after the thing and its を.",
+            "zhHant": "數量放在東西和「を」的後面。"
           }
         }
       ]

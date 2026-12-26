@@ -4,7 +4,10 @@
   "sections": [
     {
       "id": "three-kinds",
-      "title": { "en": "Three kinds of polite language", "zhHant": "三種敬語" },
+      "title": {
+        "en": "Three kinds of polite language",
+        "zhHant": "三種敬語"
+      },
       "blocks": [
         {
           "type": "text",
@@ -16,14 +19,44 @@
         {
           "type": "table",
           "head": [
-            { "en": "Kind", "zhHant": "種類" },
-            { "en": "What it does", "zhHant": "作用" },
-            { "en": "Example", "zhHant": "例子" }
+            {
+              "en": "Kind",
+              "zhHant": "種類"
+            },
+            {
+              "en": "What it does",
+              "zhHant": "作用"
+            },
+            {
+              "en": "Example",
+              "zhHant": "例子"
+            }
           ],
           "rows": [
-            ["{丁寧語|ていねいご}", { "en": "polite to the listener (N5)", "zhHant": "對聽話者有禮貌（N5）" }, "{学校|がっこう}に{行|い}きます。"],
-            ["{尊敬語|そんけいご}", { "en": "raises the other person's actions (N4 and later)", "zhHant": "抬高對方的動作（N4 以後）" }, "{先生|せんせい}がいらっしゃいます。"],
-            ["{謙譲語|けんじょうご}", { "en": "lowers your own actions (N4 and later)", "zhHant": "把自己的動作說得謙虛（N4 以後）" }, "{林|りん}と{申|もう}します。"]
+            [
+              "{丁寧語|ていねいご}",
+              {
+                "en": "polite to the listener (N5)",
+                "zhHant": "對聽話者有禮貌（N5）"
+              },
+              "{学校|がっこう}に{行|い}きます。"
+            ],
+            [
+              "{尊敬語|そんけいご}",
+              {
+                "en": "raises the other person's actions (N4 and later)",
+                "zhHant": "抬高對方的動作（N4 以後）"
+              },
+              "{先生|せんせい}がいらっしゃいます。"
+            ],
+            [
+              "{謙譲語|けんじょうご}",
+              {
+                "en": "lowers your own actions (N4 and later)",
+                "zhHant": "把自己的動作說得謙虛（N4 以後）"
+              },
+              "{林|りん}と{申|もう}します。"
+            ]
           ]
         },
         {
@@ -37,19 +70,89 @@
       "quiz": [
         {
           "id": "n5-q-keigo-01",
-          "ask": { "en": "です and ます belong to which kind of polite language?", "zhHant": "「です」和「ます」屬於哪一種敬語？" },
-          "options": ["{丁寧語|ていねいご}", "{尊敬語|そんけいご}", "{謙譲語|けんじょうご}"],
+          "ask": {
+            "en": "です and ます belong to which kind of polite language?",
+            "zhHant": "「です」和「ます」屬於哪一種敬語？"
+          },
+          "options": [
+            "{丁寧語|ていねいご}",
+            "{尊敬語|そんけいご}",
+            "{謙譲語|けんじょうご}"
+          ],
           "answer": 0,
           "explain": {
             "en": "です and ます are {丁寧語|ていねいご}, politeness towards the listener. {尊敬語|そんけいご} and {謙譲語|けんじょうご} use special words for actions and start at N4.",
             "zhHant": "「です」「ます」是丁寧語，是對聽話者的禮貌。尊敬語和謙讓語要用特別的動作說法，從 N4 開始學。"
+          }
+        },
+        {
+          "id": "n5-q-keigo-17",
+          "ask": {
+            "en": "Which sentence is polite to the person you talk to?",
+            "zhHant": "哪一句對聽話的人比較有禮貌？"
+          },
+          "options": [
+            "{明日|あした}、{行|い}きます。",
+            "{明日|あした}、{行|い}く。",
+            "{明日|あした}、{行|い}くよ。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "ます makes it polite.",
+            "zhHant": "用「ます」就是有禮貌的說法。"
+          }
+        },
+        {
+          "id": "n5-q-keigo-18",
+          "ask": {
+            "en": "Your teacher asks whether you are coming tomorrow. Which answer is best?",
+            "zhHant": "老師問你明天來不來。哪一個回答最恰當？"
+          },
+          "options": [
+            "はい、{来|き}ます。",
+            "うん、{来|く}る。",
+            "うん、{来|く}るよ。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "With a teacher you use です and ます, and はい, not うん.",
+            "zhHant": "和老師說話用「です」「ます」，也用「はい」，不用「うん」。"
+          }
+        },
+        {
+          "id": "n5-q-keigo-19",
+          "ask": {
+            "en": "What do です and ます show?",
+            "zhHant": "「です」「ます」表示什麼？"
+          },
+          "options": [
+            {
+              "en": "respect for the person you talk to",
+              "zhHant": "對聽話的人有禮貌"
+            },
+            {
+              "en": "that something is over",
+              "zhHant": "事情已經做完了"
+            },
+            {
+              "en": "that you are asking something",
+              "zhHant": "你在問問題"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "They are polite to the listener, whatever the sentence is about.",
+            "zhHant": "不管說的是什麼事，都是對聽話的人有禮貌。"
           }
         }
       ]
     },
     {
       "id": "o-and-go",
-      "title": { "en": "お and ご before nouns", "zhHant": "名詞前面的「お」和「ご」" },
+      "title": {
+        "en": "お and ご before nouns",
+        "zhHant": "名詞前面的「お」和「ご」"
+      },
       "blocks": [
         {
           "type": "text",
@@ -68,25 +171,106 @@
         {
           "type": "table",
           "head": [
-            { "en": "Word", "zhHant": "詞" },
-            { "en": "Meaning", "zhHant": "意思" },
-            { "en": "Note", "zhHant": "說明" }
+            {
+              "en": "Word",
+              "zhHant": "詞"
+            },
+            {
+              "en": "Meaning",
+              "zhHant": "意思"
+            },
+            {
+              "en": "Note",
+              "zhHant": "說明"
+            }
           ],
           "rows": [
-            ["お{茶|ちゃ}", { "en": "tea", "zhHant": "茶" }, { "en": "nearly always with お", "zhHant": "幾乎一定加「お」" }],
-            ["ご{飯|はん}", { "en": "rice; a meal", "zhHant": "飯；一餐" }, { "en": "nearly always with ご", "zhHant": "幾乎一定加「ご」" }],
-            ["お{名前|なまえ}", { "en": "(your) name", "zhHant": "（您的）名字" }, { "en": "only for someone else's name", "zhHant": "只用在別人的名字" }],
-            ["ご{家族|かぞく}", { "en": "(your) family", "zhHant": "（您的）家人" }, { "en": "only for someone else's family", "zhHant": "只用在別人的家人" }],
-            ["お{仕事|しごと}", { "en": "(your) work", "zhHant": "（您的）工作" }, { "en": "only for someone else's work", "zhHant": "只用在別人的工作" }],
-            ["お{元気|げんき}", { "en": "well, in good health", "zhHant": "健康、有精神" }, { "en": "お{元気|げんき}ですか: How are you?", "zhHant": "「お{元気|げんき}ですか」：您好嗎？" }]
+            [
+              "お{茶|ちゃ}",
+              {
+                "en": "tea",
+                "zhHant": "茶"
+              },
+              {
+                "en": "nearly always with お",
+                "zhHant": "幾乎一定加「お」"
+              }
+            ],
+            [
+              "ご{飯|はん}",
+              {
+                "en": "rice; a meal",
+                "zhHant": "飯；一餐"
+              },
+              {
+                "en": "nearly always with ご",
+                "zhHant": "幾乎一定加「ご」"
+              }
+            ],
+            [
+              "お{名前|なまえ}",
+              {
+                "en": "(your) name",
+                "zhHant": "（您的）名字"
+              },
+              {
+                "en": "only for someone else's name",
+                "zhHant": "只用在別人的名字"
+              }
+            ],
+            [
+              "ご{家族|かぞく}",
+              {
+                "en": "(your) family",
+                "zhHant": "（您的）家人"
+              },
+              {
+                "en": "only for someone else's family",
+                "zhHant": "只用在別人的家人"
+              }
+            ],
+            [
+              "お{仕事|しごと}",
+              {
+                "en": "(your) work",
+                "zhHant": "（您的）工作"
+              },
+              {
+                "en": "only for someone else's work",
+                "zhHant": "只用在別人的工作"
+              }
+            ],
+            [
+              "お{元気|げんき}",
+              {
+                "en": "well, in good health",
+                "zhHant": "健康、有精神"
+              },
+              {
+                "en": "お{元気|げんき}ですか: How are you?",
+                "zhHant": "「お{元気|げんき}ですか」：您好嗎？"
+              }
+            ]
           ]
         },
         {
           "type": "examples",
           "items": [
-            { "ja": "お{名前|なまえ}は{何|なん}ですか。", "en": "What is your name?", "zhHant": "請問您叫什麼名字？" },
-            { "ja": "ご{家族|かぞく}はお{元気|げんき}ですか。", "en": "Is your family well?", "zhHant": "您的家人都好嗎？" },
-            { "ja": "お{茶|ちゃ}をどうぞ。", "en": "Please have some tea.", "zhHant": "請喝茶。" }
+            {
+              "ja": "お{名前|なまえ}は{何|なん}ですか。",
+              "en": "What is your name?",
+              "zhHant": "請問您叫什麼名字？"
+            },
+            {
+              "ja": "ご{家族|かぞく}はお{元気|げんき}ですか。",
+              "en": "Is your family well?",
+              "zhHant": "您的家人都好嗎？"
+            },
+            {
+              "ja": "お{茶|ちゃ}をどうぞ。",
+              "en": "Please have some tea.",
+              "zhHant": "請喝茶。"
+            }
           ]
         }
       ],
@@ -94,9 +278,17 @@
         {
           "id": "n5-q-keigo-02",
           "ja": "{先生|せんせい}、ご（　）はお{元気|げんき}ですか。",
-          "options": ["{家族|かぞく}", "{名前|なまえ}", "{茶|ちゃ}", "{金|かね}"],
+          "options": [
+            "{家族|かぞく}",
+            "{名前|なまえ}",
+            "{茶|ちゃ}",
+            "{金|かね}"
+          ],
           "answer": 0,
-          "translation": { "en": "Sensei, is your family well?", "zhHant": "老師，您的家人都好嗎？" },
+          "translation": {
+            "en": "Sensei, is your family well?",
+            "zhHant": "老師，您的家人都好嗎？"
+          },
           "explain": {
             "en": "{家族|かぞく} is a word with Chinese readings and takes ご: ご{家族|かぞく}. {名前|なまえ}, {茶|ちゃ} and {金|かね} take お, not ご.",
             "zhHant": "「{家族|かぞく}」是音讀的詞，要加「ご」：「ご{家族|かぞく}」。「{名前|なまえ}」「{茶|ちゃ}」「{金|かね}」加的是「お」，不是「ご」。"
@@ -104,8 +296,11 @@
         },
         {
           "id": "n5-q-keigo-03",
-          "ask": { "en": "Which sentence is natural?", "zhHant": "哪一句自然？" },
-                    "options": [
+          "ask": {
+            "en": "Which sentence is natural?",
+            "zhHant": "哪一句自然？"
+          },
+          "options": [
             "わたしの{名前|なまえ}は{田中|たなか}です。",
             "わたしのお{名前|なまえ}は{田中|たなか}です。",
             "わたしのご{名前|なまえ}は{田中|たなか}です。"
@@ -118,19 +313,134 @@
         },
         {
           "id": "n5-q-keigo-15",
-          "ask": { "en": "Which word normally takes neither お nor ご?", "zhHant": "哪一個詞通常不加「お」也不加「ご」？" },
-          "options": ["コーヒー", "{茶|ちゃ}", "{金|かね}", "{飯|はん}"],
+          "ask": {
+            "en": "Which word normally takes neither お nor ご?",
+            "zhHant": "哪一個詞通常不加「お」也不加「ご」？"
+          },
+          "options": [
+            "コーヒー",
+            "{茶|ちゃ}",
+            "{金|かね}",
+            "{飯|はん}"
+          ],
           "answer": 0,
           "explain": {
             "en": "Loanwords such as コーヒー normally take neither. The others are nearly always お{茶|ちゃ}, お{金|かね} and ご{飯|はん}.",
             "zhHant": "「コーヒー」這類外來語通常都不加。其他三個幾乎總是說「お{茶|ちゃ}」「お{金|かね}」「ご{飯|はん}」。"
+          }
+        },
+        {
+          "id": "n5-q-keigo-20",
+          "ask": {
+            "en": "You ask a guest for their name.",
+            "zhHant": "你問客人的名字。"
+          },
+          "ja": "すみません、（　）は？",
+          "options": [
+            "お{名前|なまえ}",
+            "{名前|なまえ}だ",
+            "お{名前|なまえ}さん"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Excuse me, may I have your name?",
+            "zhHant": "不好意思，請問您的名字是？"
+          },
+          "explain": {
+            "en": "お before {名前|なまえ}, because it is the other person's.",
+            "zhHant": "說的是別人的名字，所以加「お」。"
+          }
+        },
+        {
+          "id": "n5-q-keigo-21",
+          "ask": {
+            "en": "Which one is right?",
+            "zhHant": "哪一個說法正確？"
+          },
+          "options": [
+            "ご{家族|かぞく}",
+            "お{家族|かぞく}",
+            "さん{家族|かぞく}"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{家族|かぞく} takes ご.",
+            "zhHant": "「{家族|かぞく}」前面加「ご」。"
+          }
+        },
+        {
+          "id": "n5-q-keigo-22",
+          "ask": {
+            "en": "You tell someone about your own work. Which one is right?",
+            "zhHant": "你在說自己的工作。哪一句正確？"
+          },
+          "options": [
+            "{私|わたし}の{仕事|しごと}は{医者|いしゃ}です。",
+            "{私|わたし}のお{仕事|しごと}は{医者|いしゃ}です。",
+            "{私|わたし}のご{仕事|しごと}は{医者|いしゃ}です。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "No お for what is your own.",
+            "zhHant": "說自己的事，不加「お」。"
+          }
+        },
+        {
+          "id": "n5-q-keigo-23",
+          "ask": {
+            "en": "What does the question mean?",
+            "zhHant": "這個問句是什麼意思？"
+          },
+          "ja": "お{元気|げんき}ですか。",
+          "options": [
+            {
+              "en": "How are you?",
+              "zhHant": "您好嗎？"
+            },
+            {
+              "en": "Is it lively here?",
+              "zhHant": "這裡熱鬧嗎？"
+            },
+            {
+              "en": "Are you hungry?",
+              "zhHant": "你餓了嗎？"
+            }
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "How are you?",
+            "zhHant": "您好嗎？"
+          },
+          "explain": {
+            "en": "お{元気|げんき}ですか asks how somebody is.",
+            "zhHant": "「お{元気|げんき}ですか」是問候對方身體好不好。"
+          }
+        },
+        {
+          "id": "n5-q-keigo-24",
+          "ask": {
+            "en": "Which one is used for the other person's job?",
+            "zhHant": "問對方的工作時，用哪一個？"
+          },
+          "options": [
+            "お{仕事|しごと}",
+            "ご{仕事|しごと}",
+            "{仕事|しごと}さん"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{仕事|しごと} takes お.",
+            "zhHant": "「{仕事|しごと}」前面加「お」。"
           }
         }
       ]
     },
     {
       "id": "polite-words",
-      "title": { "en": "Polite versions of everyday words", "zhHant": "日常用語的禮貌說法" },
+      "title": {
+        "en": "Polite versions of everyday words",
+        "zhHant": "日常用語的禮貌說法"
+      },
       "blocks": [
         {
           "type": "text",
@@ -142,26 +452,94 @@
         {
           "type": "table",
           "head": [
-            { "en": "Everyday", "zhHant": "一般說法" },
-            { "en": "Polite", "zhHant": "禮貌說法" },
-            { "en": "Meaning", "zhHant": "意思" },
-            { "en": "Example", "zhHant": "例句" }
+            {
+              "en": "Everyday",
+              "zhHant": "一般說法"
+            },
+            {
+              "en": "Polite",
+              "zhHant": "禮貌說法"
+            },
+            {
+              "en": "Meaning",
+              "zhHant": "意思"
+            },
+            {
+              "en": "Example",
+              "zhHant": "例句"
+            }
           ],
           "rows": [
-            ["だれ", "どなた", { "en": "who", "zhHant": "誰" }, "どなたですか。"],
-            ["ここ", "こちら", { "en": "here; this way; this person", "zhHant": "這裡；這邊；這一位" }, "こちらは{山田|やまだ}さんです。"],
-            ["どこ", "どちら", { "en": "where; which way", "zhHant": "哪裡；哪邊" }, "お{手洗|てあら}いはどちらですか。"],
-            ["どう", "いかが", { "en": "how; how about", "zhHant": "如何；要不要" }, "コーヒーはいかがですか。"],
-            ["いい", "よろしい", { "en": "good, all right", "zhHant": "好、可以" }, "これでよろしいですか。"],
-            ["ちょっと", "{少々|しょうしょう}", { "en": "a little; a moment", "zhHant": "一點；稍微" }, "{少々|しょうしょう}お{待|ま}ちください。"]
+            [
+              "だれ",
+              "どなた",
+              {
+                "en": "who",
+                "zhHant": "誰"
+              },
+              "どなたですか。"
+            ],
+            [
+              "ここ",
+              "こちら",
+              {
+                "en": "here; this way; this person",
+                "zhHant": "這裡；這邊；這一位"
+              },
+              "こちらは{山田|やまだ}さんです。"
+            ],
+            [
+              "どこ",
+              "どちら",
+              {
+                "en": "where; which way",
+                "zhHant": "哪裡；哪邊"
+              },
+              "お{手洗|てあら}いはどちらですか。"
+            ],
+            [
+              "どう",
+              "いかが",
+              {
+                "en": "how; how about",
+                "zhHant": "如何；要不要"
+              },
+              "コーヒーはいかがですか。"
+            ],
+            [
+              "いい",
+              "よろしい",
+              {
+                "en": "good, all right",
+                "zhHant": "好、可以"
+              },
+              "これでよろしいですか。"
+            ],
+            [
+              "ちょっと",
+              "{少々|しょうしょう}",
+              {
+                "en": "a little; a moment",
+                "zhHant": "一點；稍微"
+              },
+              "{少々|しょうしょう}お{待|ま}ちください。"
+            ]
           ]
         }
       ],
       "quiz": [
         {
           "id": "n5-q-keigo-09",
-          "ask": { "en": "Which is the polite word for どこ?", "zhHant": "「どこ」的禮貌說法是哪一個？" },
-          "options": ["どちら", "どなた", "いかが", "こちら"],
+          "ask": {
+            "en": "Which is the polite word for どこ?",
+            "zhHant": "「どこ」的禮貌說法是哪一個？"
+          },
+          "options": [
+            "どちら",
+            "どなた",
+            "いかが",
+            "こちら"
+          ],
           "answer": 0,
           "explain": {
             "en": "どちら is the polite どこ: お{手洗|てあら}いはどちらですか. どなた is the polite だれ, いかが the polite どう, and こちら the polite ここ.",
@@ -170,8 +548,16 @@
         },
         {
           "id": "n5-q-keigo-10",
-          "ask": { "en": "You want to offer a guest some tea. Which is natural?", "zhHant": "你想請客人喝茶。哪一句最自然？" },
-          "options": ["お{茶|ちゃ}はいかがですか。", "お{茶|ちゃ}はどなたですか。", "お{茶|ちゃ}はどうでしたか。", "お{茶|ちゃ}をください。"],
+          "ask": {
+            "en": "You want to offer a guest some tea. Which is natural?",
+            "zhHant": "你想請客人喝茶。哪一句最自然？"
+          },
+          "options": [
+            "お{茶|ちゃ}はいかがですか。",
+            "お{茶|ちゃ}はどなたですか。",
+            "お{茶|ちゃ}はどうでしたか。",
+            "お{茶|ちゃ}をください。"
+          ],
           "answer": 0,
           "explain": {
             "en": "〜はいかがですか is the polite way to offer something. どなた means \"who\", どうでしたか asks how something was, and お{茶|ちゃ}をください asks for tea for yourself.",
@@ -185,9 +571,18 @@
             "zhHant": "老師說：「こちらは{山田|やまだ}さんです。」這裡的「こちら」是什麼意思？"
           },
           "options": [
-            { "en": "this person", "zhHant": "這一位" },
-            { "en": "over there", "zhHant": "那邊" },
-            { "en": "which way", "zhHant": "哪邊" }
+            {
+              "en": "this person",
+              "zhHant": "這一位"
+            },
+            {
+              "en": "over there",
+              "zhHant": "那邊"
+            },
+            {
+              "en": "which way",
+              "zhHant": "哪邊"
+            }
           ],
           "answer": 0,
           "explain": {
@@ -197,12 +592,132 @@
         },
         {
           "id": "n5-q-keigo-16",
-          "ask": { "en": "Which is the polite word for だれ?", "zhHant": "「だれ」的禮貌說法是哪一個？" },
-          "options": ["どなた", "いかが", "どこ", "いくら"],
+          "ask": {
+            "en": "Which is the polite word for だれ?",
+            "zhHant": "「だれ」的禮貌說法是哪一個？"
+          },
+          "options": [
+            "どなた",
+            "いかが",
+            "どこ",
+            "いくら"
+          ],
           "answer": 0,
           "explain": {
             "en": "どなた is the polite だれ: どなたですか。 いかが is the polite どう, どこ asks where and いくら asks the price.",
             "zhHant": "「どなた」是「だれ」的禮貌說法：「どなたですか」。「いかが」是「どう」的禮貌說法，「どこ」問地點，「いくら」問價錢。"
+          }
+        },
+        {
+          "id": "n5-q-keigo-25",
+          "ask": {
+            "en": "Which word is the polite one for どう?",
+            "zhHant": "「どう」的禮貌說法是哪一個？"
+          },
+          "options": [
+            "いかが",
+            "どなた",
+            "どちら",
+            "よろしい"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "どう → いかが.",
+            "zhHant": "「どう」→「いかが」。"
+          }
+        },
+        {
+          "id": "n5-q-keigo-26",
+          "ask": {
+            "en": "What is the shop assistant asking?",
+            "zhHant": "店員在問什麼？"
+          },
+          "ja": "こちらはいかがですか。",
+          "options": [
+            {
+              "en": "whether you would like this one",
+              "zhHant": "你想不想要這個"
+            },
+            {
+              "en": "who this is",
+              "zhHant": "這是誰"
+            },
+            {
+              "en": "where this is",
+              "zhHant": "這是哪裡"
+            }
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "How about this one?",
+            "zhHant": "這個怎麼樣？"
+          },
+          "explain": {
+            "en": "いかがですか is the polite どうですか.",
+            "zhHant": "「いかがですか」是「どうですか」的禮貌說法。"
+          }
+        },
+        {
+          "id": "n5-q-keigo-27",
+          "ask": {
+            "en": "You ask politely who that person is.",
+            "zhHant": "你想有禮貌地問那個人是誰。"
+          },
+          "ja": "あの{方|かた}は（　）ですか。",
+          "options": [
+            "どなた",
+            "どちら",
+            "いかが",
+            "いくら"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Who is that person over there?",
+            "zhHant": "那一位是誰？"
+          },
+          "explain": {
+            "en": "だれ → どなた.",
+            "zhHant": "「だれ」→「どなた」。"
+          }
+        },
+        {
+          "id": "n5-q-keigo-28",
+          "ask": {
+            "en": "You ask at a shop where the toilet is. Which one is the most polite?",
+            "zhHant": "你在店裡問洗手間在哪裡。哪一句最有禮貌？"
+          },
+          "options": [
+            "トイレはどちらですか。",
+            "トイレはどこ？",
+            "トイレはどなたですか。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "どこ → どちら. どなた asks who somebody is.",
+            "zhHant": "「どこ」→「どちら」。「どなた」是問『哪一位』。"
+          }
+        },
+        {
+          "id": "n5-q-keigo-29",
+          "ask": {
+            "en": "You introduce Yamada to your teacher.",
+            "zhHant": "你向老師介紹山田。"
+          },
+          "ja": "{先生|せんせい}、（　）は{山田|やまだ}さんです。",
+          "options": [
+            "こちら",
+            "どちら",
+            "いかが",
+            "どなた"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "This is Yamada.",
+            "zhHant": "老師，這位是山田。"
+          },
+          "explain": {
+            "en": "For a person you introduce, the polite word is こちら.",
+            "zhHant": "介紹別人時，禮貌的說法是「こちら」。"
           }
         }
       ]

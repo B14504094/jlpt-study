@@ -1,6 +1,8 @@
 /** Drills for the topic pages (particles, counters, keigo …): the authored quiz questions. */
 import type { Level, Localized, TopicFile, TopicId, TopicQuiz, TopicSection } from '../data/schema.ts'
+import { freshness, type Memory } from './asked.ts'
 import { stripFurigana } from './furigana.ts'
+import { signature } from './practiceMix.ts'
 import { shuffle, type Rng } from './rng.ts'
 import { ja, loc, type McQuestion } from './types.ts'
 
@@ -44,6 +46,29 @@ export function quizQuestion(ref: QuizRef, rng: Rng): McQuestion {
   if (quiz.translation) q.translation = quiz.translation
   if (quiz.gloss) q.gloss = quiz.gloss
   return q
+}
+
+/** So many questions are one round of a chapter. */
+export const TOPIC_ROUND = 10
+
+/**
+ * One round of a chapter: questions never asked first, then missed ones, then those asked longest ago. Among equals the
+ * sections take turns, so that the first round has something of each. What is heard needs a Japanese voice.
+ */
+export function topicRound(file: TopicFile, level: Level, memory: Memory, rng: Rng, voice = true, n = TOPIC_ROUND): McQuestion[] {
+  const turns = new Map<string, number>()
+  return shuffle(quizRefs(file, level).filter((r) => voice || !r.quiz.hear), rng)
+    .map((ref) => {
+      const q = quizQuestion(ref, rng)
+      const age = freshness(signature(q), memory)
+      const key = `${age} ${ref.section.id}`
+      const turn = turns.get(key) ?? 0
+      turns.set(key, turn + 1)
+      return { q, age, turn }
+    })
+    .sort((a, b) => a.age - b.age || a.turn - b.turn)
+    .slice(0, n)
+    .map((x) => x.q)
 }
 
 /** Every quiz question of a topic at one level, in random order; what is heard needs a Japanese voice. */

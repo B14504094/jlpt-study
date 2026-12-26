@@ -4,7 +4,10 @@
   "sections": [
     {
       "id": "wa-topic",
-      "title": { "en": "は: the topic", "zhHant": "「は」：主題" },
+      "title": {
+        "en": "は: the topic",
+        "zhHant": "「は」：主題"
+      },
       "blocks": [
         {
           "type": "text",
@@ -23,9 +26,21 @@
         {
           "type": "examples",
           "items": [
-            { "ja": "{兄|あに}は{医者|いしゃ}です。", "en": "My older brother is a doctor.", "zhHant": "我哥哥是醫生。" },
-            { "ja": "{日曜日|にちようび}は{家|いえ}で{休|やす}みます。", "en": "On Sundays I rest at home.", "zhHant": "星期天我在家休息。" },
-            { "ja": "このかばんは{高|たか}いです。", "en": "This bag is expensive.", "zhHant": "這個包包很貴。" },
+            {
+              "ja": "{兄|あに}は{医者|いしゃ}です。",
+              "en": "My older brother is a doctor.",
+              "zhHant": "我哥哥是醫生。"
+            },
+            {
+              "ja": "{日曜日|にちようび}は{家|いえ}で{休|やす}みます。",
+              "en": "On Sundays I rest at home.",
+              "zhHant": "星期天我在家休息。"
+            },
+            {
+              "ja": "このかばんは{高|たか}いです。",
+              "en": "This bag is expensive.",
+              "zhHant": "這個包包很貴。"
+            },
             {
               "ja": "{猫|ねこ}は{好|す}きですが、{犬|いぬ}は{好|す}きじゃありません。",
               "en": "I like cats, but I don't like dogs.",
@@ -42,9 +57,17 @@
         {
           "id": "n5-q-particles-01",
           "ja": "{今日|きょう}（　）{天気|てんき}がいいですね。",
-          "options": ["は", "を", "に", "で"],
+          "options": [
+            "は",
+            "を",
+            "に",
+            "で"
+          ],
           "answer": 0,
-          "translation": { "en": "The weather is nice today, isn't it?", "zhHant": "今天天氣真好啊。" },
+          "translation": {
+            "en": "The weather is nice today, isn't it?",
+            "zhHant": "今天天氣真好啊。"
+          },
           "explain": {
             "en": "{今日|きょう} is the topic and {天気|てんき}がいい is the comment. Words such as {今日|きょう}, {明日|あした} and {毎日|まいにち} never take に, and を or で make no sense here.",
             "zhHant": "「{今日|きょう}」是主題，「{天気|てんき}がいい」是說明。「{今日|きょう}」「{明日|あした}」「{毎日|まいにち}」這類詞後面不加「に」；「を」和「で」在這裡也說不通。"
@@ -52,25 +75,116 @@
         },
         {
           "id": "n5-q-particles-02",
-          "ask": { "en": "What does this sentence mean?", "zhHant": "這句話是什麼意思？" },
+          "ask": {
+            "en": "What does this sentence mean?",
+            "zhHant": "這句話是什麼意思？"
+          },
           "ja": "コーヒーは{飲|の}みません。",
           "options": [
-            { "en": "I don't drink coffee (other drinks may be fine).", "zhHant": "我不喝咖啡（其他飲料也許可以）。" },
-            { "en": "I drink only coffee.", "zhHant": "我只喝咖啡。" },
-            { "en": "I didn't drink coffee yesterday.", "zhHant": "我昨天沒有喝咖啡。" },
-            { "en": "Do you drink coffee?", "zhHant": "你喝咖啡嗎？" }
+            {
+              "en": "I don't drink coffee (other drinks may be fine).",
+              "zhHant": "我不喝咖啡（其他飲料也許可以）。"
+            },
+            {
+              "en": "I drink only coffee.",
+              "zhHant": "我只喝咖啡。"
+            },
+            {
+              "en": "I didn't drink coffee yesterday.",
+              "zhHant": "我昨天沒有喝咖啡。"
+            },
+            {
+              "en": "Do you drink coffee?",
+              "zhHant": "你喝咖啡嗎？"
+            }
           ],
           "answer": 0,
           "explain": {
             "en": "は makes coffee the topic and often hints at a contrast with other things. 〜ません is negative and not past, and there is no か, so it is not a question.",
             "zhHant": "「は」把咖啡當作主題，常常暗示和其他東西做對比。「〜ません」是否定但不是過去式；句尾沒有「か」，所以也不是疑問句。"
           }
+        },
+        {
+          "id": "n5-q-particles-22",
+          "ja": "{土曜日|どようび}は{働|はたら}きます。{日曜日|にちようび}（　）{休|やす}みます。",
+          "options": [
+            "は",
+            "を",
+            "へ",
+            "で"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I work on Saturdays. On Sundays I rest.",
+            "zhHant": "我星期六上班，星期天休息。"
+          },
+          "explain": {
+            "en": "Two days are set against each other, so both take は.",
+            "zhHant": "兩天放在一起對比，兩邊都用「は」。"
+          }
+        },
+        {
+          "id": "n5-q-particles-23",
+          "ask": {
+            "en": "What does the sentence talk about?",
+            "zhHant": "這句話在談論什麼？"
+          },
+          "ja": "この{本|ほん}は、{父|ちち}が{日本|にほん}で{買|か}いました。",
+          "options": [
+            {
+              "en": "this book",
+              "zhHant": "這本書"
+            },
+            {
+              "en": "Father",
+              "zhHant": "爸爸"
+            },
+            {
+              "en": "Japan",
+              "zhHant": "日本"
+            }
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "My father bought this book in Japan.",
+            "zhHant": "這本書是我爸爸在日本買的。"
+          },
+          "explain": {
+            "en": "は marks the topic: この{本|ほん}は. The one who bought it takes が.",
+            "zhHant": "「は」標示主題：「この{本|ほん}は」。買書的人用「が」。"
+          }
+        },
+        {
+          "id": "n5-q-particles-24",
+          "ask": {
+            "en": "You eat meat, but not fish.",
+            "zhHant": "你吃肉，但是不吃魚。"
+          },
+          "ja": "{肉|にく}は{食|た}べます。{魚|さかな}（　）{食|た}べません。",
+          "options": [
+            "は",
+            "が",
+            "も",
+            "に"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I eat meat, but I don't eat fish.",
+            "zhHant": "我吃肉，但不吃魚。"
+          },
+          "explain": {
+            "en": "A contrast: は on both sides. も would be 'also'.",
+            "zhHant": "兩邊對比，都用「は」。「も」是『也』。"
+          }
         }
       ]
     },
     {
       "id": "ga-subject",
-      "title": { "en": "が: the subject", "zhHant": "「が」：主語" },
+      "title": {
+        "en": "が: the subject",
+        "zhHant": "「が」：主語"
+      },
       "blocks": [
         {
           "type": "text",
@@ -89,17 +203,86 @@
         {
           "type": "table",
           "head": [
-            { "en": "Use", "zhHant": "用法" },
-            { "en": "Example", "zhHant": "例句" },
-            { "en": "Meaning", "zhHant": "意思" }
+            {
+              "en": "Use",
+              "zhHant": "用法"
+            },
+            {
+              "en": "Example",
+              "zhHant": "例句"
+            },
+            {
+              "en": "Meaning",
+              "zhHant": "意思"
+            }
           ],
           "rows": [
-            [{ "en": "Someone or something that is there", "zhHant": "存在的人或東西" }, "{公園|こうえん}に{子供|こども}がいます。", { "en": "There are children in the park.", "zhHant": "公園裡有小孩。" }],
-            [{ "en": "A question word as subject", "zhHant": "疑問詞當主語" }, "だれが{窓|まど}を{開|あ}けましたか。", { "en": "Who opened the window?", "zhHant": "誰開了窗戶？" }],
-            [{ "en": "Likes and skills", "zhHant": "喜好和擅長的事" }, "{妹|いもうと}は{歌|うた}が{上手|じょうず}です。", { "en": "My younger sister is good at singing.", "zhHant": "我妹妹很會唱歌。" }],
-            [{ "en": "Something wanted", "zhHant": "想要的東西" }, "{新|あたら}しい{靴|くつ}がほしいです。", { "en": "I want new shoes.", "zhHant": "我想要新鞋子。" }],
-            [{ "en": "Something understood", "zhHant": "懂的東西" }, "{日本語|にほんご}が{少|すこ}しわかります。", { "en": "I understand a little Japanese.", "zhHant": "我懂一點日語。" }],
-            [{ "en": "The part that is described", "zhHant": "被描述的部分" }, "この{部屋|へや}は{窓|まど}が{大|おお}きいです。", { "en": "This room has big windows.", "zhHant": "這個房間的窗戶很大。" }]
+            [
+              {
+                "en": "Someone or something that is there",
+                "zhHant": "存在的人或東西"
+              },
+              "{公園|こうえん}に{子供|こども}がいます。",
+              {
+                "en": "There are children in the park.",
+                "zhHant": "公園裡有小孩。"
+              }
+            ],
+            [
+              {
+                "en": "A question word as subject",
+                "zhHant": "疑問詞當主語"
+              },
+              "だれが{窓|まど}を{開|あ}けましたか。",
+              {
+                "en": "Who opened the window?",
+                "zhHant": "誰開了窗戶？"
+              }
+            ],
+            [
+              {
+                "en": "Likes and skills",
+                "zhHant": "喜好和擅長的事"
+              },
+              "{妹|いもうと}は{歌|うた}が{上手|じょうず}です。",
+              {
+                "en": "My younger sister is good at singing.",
+                "zhHant": "我妹妹很會唱歌。"
+              }
+            ],
+            [
+              {
+                "en": "Something wanted",
+                "zhHant": "想要的東西"
+              },
+              "{新|あたら}しい{靴|くつ}がほしいです。",
+              {
+                "en": "I want new shoes.",
+                "zhHant": "我想要新鞋子。"
+              }
+            ],
+            [
+              {
+                "en": "Something understood",
+                "zhHant": "懂的東西"
+              },
+              "{日本語|にほんご}が{少|すこ}しわかります。",
+              {
+                "en": "I understand a little Japanese.",
+                "zhHant": "我懂一點日語。"
+              }
+            ],
+            [
+              {
+                "en": "The part that is described",
+                "zhHant": "被描述的部分"
+              },
+              "この{部屋|へや}は{窓|まど}が{大|おお}きいです。",
+              {
+                "en": "This room has big windows.",
+                "zhHant": "這個房間的窗戶很大。"
+              }
+            ]
           ]
         }
       ],
@@ -107,9 +290,17 @@
         {
           "id": "n5-q-particles-03",
           "ja": "{父|ちち}は{料理|りょうり}（　）{上手|じょうず}です。",
-          "options": ["が", "を", "に", "で"],
+          "options": [
+            "が",
+            "を",
+            "に",
+            "で"
+          ],
           "answer": 0,
-          "translation": { "en": "My father is good at cooking.", "zhHant": "我爸爸很會做菜。" },
+          "translation": {
+            "en": "My father is good at cooking.",
+            "zhHant": "我爸爸很會做菜。"
+          },
           "explain": {
             "en": "{上手|じょうず} takes が for the skill: {料理|りょうり}が{上手|じょうず}です. {上手|じょうず} is not a verb, so it cannot take を, even though cooking feels like an object.",
             "zhHant": "「{上手|じょうず}」擅長的事用「が」表示：「{料理|りょうり}が{上手|じょうず}です」。「{上手|じょうず}」不是動詞，所以不能用「を」，即使『做菜』感覺像是受詞。"
@@ -117,7 +308,10 @@
         },
         {
           "id": "n5-q-particles-04",
-          "ask": { "en": "Which sentence is correct?", "zhHant": "哪一句正確？" },
+          "ask": {
+            "en": "Which sentence is correct?",
+            "zhHant": "哪一句正確？"
+          },
           "options": [
             "あそこに{猫|ねこ}がいます。",
             "あそこに{猫|ねこ}をいます。",
@@ -125,17 +319,80 @@
             "あそこに{猫|ねこ}があります。"
           ],
           "answer": 0,
-          "translation": { "en": "There is a cat over there.", "zhHant": "那裡有一隻貓。" },
+          "translation": {
+            "en": "There is a cat over there.",
+            "zhHant": "那裡有一隻貓。"
+          },
           "explain": {
             "en": "Something that is there takes が, the place where it is takes に, and an animal uses います. で marks where an action happens, and あります is for things that are not alive.",
             "zhHant": "存在的東西用「が」，存在的地點用「に」，動物要用「います」。「で」表示動作發生的地點；「あります」用於沒有生命的東西。"
+          }
+        },
+        {
+          "id": "n5-q-particles-25",
+          "ja": "{私|わたし}は{日本|にほん}の{映画|えいが}（　）{好|す}きです。",
+          "options": [
+            "が",
+            "を",
+            "に",
+            "で"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I like Japanese movies.",
+            "zhHant": "我喜歡日本電影。"
+          },
+          "explain": {
+            "en": "What you like takes が before {好|す}き.",
+            "zhHant": "「{好|す}き」喜歡的東西用「が」。"
+          }
+        },
+        {
+          "id": "n5-q-particles-26",
+          "ja": "だれ（　）この{水|みず}を{飲|の}みましたか。",
+          "options": [
+            "が",
+            "は",
+            "を",
+            "に"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Who drank this water?",
+            "zhHant": "誰喝了這杯水？"
+          },
+          "explain": {
+            "en": "A question word that is the subject takes が, never は.",
+            "zhHant": "疑問詞當主語時用「が」，絕對不用「は」。"
+          }
+        },
+        {
+          "id": "n5-q-particles-27",
+          "ja": "{部屋|へや}に、{新|あたら}しいテレビ（　）あります。",
+          "options": [
+            "が",
+            "を",
+            "で",
+            "へ"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "There is a new TV in the room.",
+            "zhHant": "房間裡有一台新的電視。"
+          },
+          "explain": {
+            "en": "What is there, mentioned for the first time, takes が.",
+            "zhHant": "第一次提到的、存在的東西用「が」。"
           }
         }
       ]
     },
     {
       "id": "wa-vs-ga",
-      "title": { "en": "は or が?", "zhHant": "用「は」還是「が」？" },
+      "title": {
+        "en": "は or が?",
+        "zhHant": "用「は」還是「が」？"
+      },
       "blocks": [
         {
           "type": "text",
@@ -147,8 +404,18 @@
         {
           "type": "dialogue",
           "lines": [
-            { "speaker": "A", "ja": "あ、あそこに{犬|いぬ}がいますね。", "en": "Oh, there's a dog over there.", "zhHant": "啊，那裡有一隻狗耶。" },
-            { "speaker": "B", "ja": "あの{犬|いぬ}は{隣|となり}の{家|いえ}の{犬|いぬ}ですよ。", "en": "That dog belongs to the house next door.", "zhHant": "那隻狗是隔壁家的。" }
+            {
+              "speaker": "A",
+              "ja": "あ、あそこに{犬|いぬ}がいますね。",
+              "en": "Oh, there's a dog over there.",
+              "zhHant": "啊，那裡有一隻狗耶。"
+            },
+            {
+              "speaker": "B",
+              "ja": "あの{犬|いぬ}は{隣|となり}の{家|いえ}の{犬|いぬ}ですよ。",
+              "en": "That dog belongs to the house next door.",
+              "zhHant": "那隻狗是隔壁家的。"
+            }
           ]
         },
         {
@@ -161,14 +428,44 @@
         {
           "type": "table",
           "head": [
-            { "en": "Question", "zhHant": "問句" },
-            { "en": "Answer", "zhHant": "回答" },
-            { "en": "Why", "zhHant": "原因" }
+            {
+              "en": "Question",
+              "zhHant": "問句"
+            },
+            {
+              "en": "Answer",
+              "zhHant": "回答"
+            },
+            {
+              "en": "Why",
+              "zhHant": "原因"
+            }
           ],
           "rows": [
-            ["だれが{来|き}ましたか。", "{田中|たなか}さんが{来|き}ました。", { "en": "The question word is the subject, so the answer uses が too.", "zhHant": "疑問詞是主語，所以回答也用「が」。" }],
-            ["どれが{山田|やまだ}さんの{傘|かさ}ですか。", "これが{山田|やまだ}さんの{傘|かさ}です。", { "en": "どれ is the subject; は can never follow a question word.", "zhHant": "「どれ」是主語；疑問詞後面不能接「は」。" }],
-            ["{田中|たなか}さんはいつ{来|き}ましたか。", "{田中|たなか}さんは{昨日|きのう}{来|き}ました。", { "en": "Tanaka-san is already the topic; the new information is the time.", "zhHant": "田中先生已經是主題，新資訊是時間。" }]
+            [
+              "だれが{来|き}ましたか。",
+              "{田中|たなか}さんが{来|き}ました。",
+              {
+                "en": "The question word is the subject, so the answer uses が too.",
+                "zhHant": "疑問詞是主語，所以回答也用「が」。"
+              }
+            ],
+            [
+              "どれが{山田|やまだ}さんの{傘|かさ}ですか。",
+              "これが{山田|やまだ}さんの{傘|かさ}です。",
+              {
+                "en": "どれ is the subject; は can never follow a question word.",
+                "zhHant": "「どれ」是主語；疑問詞後面不能接「は」。"
+              }
+            ],
+            [
+              "{田中|たなか}さんはいつ{来|き}ましたか。",
+              "{田中|たなか}さんは{昨日|きのう}{来|き}ました。",
+              {
+                "en": "Tanaka-san is already the topic; the new information is the time.",
+                "zhHant": "田中先生已經是主題，新資訊是時間。"
+              }
+            ]
           ]
         }
       ],
@@ -176,9 +473,17 @@
         {
           "id": "n5-q-particles-05",
           "ja": "どれ（　）{田中|たなか}さんの{辞書|じしょ}ですか。",
-          "options": ["が", "は", "を", "の"],
+          "options": [
+            "が",
+            "は",
+            "を",
+            "の"
+          ],
           "answer": 0,
-          "translation": { "en": "Which one is Tanaka-san's dictionary?", "zhHant": "哪一本是田中先生的辭典？" },
+          "translation": {
+            "en": "Which one is Tanaka-san's dictionary?",
+            "zhHant": "哪一本是田中先生的辭典？"
+          },
           "explain": {
             "en": "どれ is a question word and the subject, so it takes が. A question word is never followed by は.",
             "zhHant": "「どれ」是疑問詞，又是主語，所以用「が」。疑問詞後面不能接「は」。"
@@ -186,7 +491,10 @@
         },
         {
           "id": "n5-q-particles-06",
-          "ask": { "en": "Choose the most natural reply.", "zhHant": "請選出最自然的回答。" },
+          "ask": {
+            "en": "Choose the most natural reply.",
+            "zhHant": "請選出最自然的回答。"
+          },
           "ja": "だれがこの{料理|りょうり}を{作|つく}りましたか。",
           "options": [
             "{母|はは}が{作|つく}りました。",
@@ -195,17 +503,86 @@
             "{母|はは}に{作|つく}りました。"
           ],
           "answer": 0,
-          "translation": { "en": "Who made this dish?", "zhHant": "這道菜是誰做的？" },
+          "translation": {
+            "en": "Who made this dish?",
+            "zhHant": "這道菜是誰做的？"
+          },
           "explain": {
             "en": "The question asks who, so the answer to だれが also takes が. を, に and で cannot mark the person who does the cooking.",
             "zhHant": "問句問的是『誰』，所以回答「だれが」的時候也用「が」。「を」「に」「で」都不能表示做菜的人。"
+          }
+        },
+        {
+          "id": "n5-q-particles-28",
+          "ask": {
+            "en": "Pick the natural answer.",
+            "zhHant": "請選出最自然的回答。"
+          },
+          "ja": "どの{人|ひと}が{山田|やまだ}さんですか。",
+          "options": [
+            "あの{人|ひと}が{山田|やまだ}さんです。",
+            "あの{人|ひと}を{山田|やまだ}さんです。",
+            "あの{人|ひと}に{山田|やまだ}さんです。"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Which person is Yamada?",
+            "zhHant": "哪一位是山田？"
+          },
+          "explain": {
+            "en": "The question has が after its question word, and the answer keeps it.",
+            "zhHant": "問句的疑問詞後面用「が」，回答也用「が」。"
+          }
+        },
+        {
+          "id": "n5-q-particles-29",
+          "ja": "「あそこに{犬|いぬ}がいますね。」「ああ、あの{犬|いぬ}（　）、{毎日|まいにち}{来|き}ますよ。」",
+          "options": [
+            "は",
+            "を",
+            "に",
+            "で"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "\"There's a dog over there.\" \"Oh, that dog comes every day.\"",
+            "zhHant": "『那裡有一隻狗呢。』『喔，那隻狗每天都來喔。』"
+          },
+          "explain": {
+            "en": "Both know the dog by now, so it becomes the topic: は.",
+            "zhHant": "那隻狗已經提過了，所以變成主題，用「は」。"
+          }
+        },
+        {
+          "id": "n5-q-particles-30",
+          "ask": {
+            "en": "Pick the natural answer.",
+            "zhHant": "請選出最自然的回答。"
+          },
+          "ja": "{部屋|へや}にだれがいますか。",
+          "options": [
+            "{先生|せんせい}がいます。",
+            "{先生|せんせい}をいます。",
+            "{先生|せんせい}でいます。"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Who is in the room?",
+            "zhHant": "誰在房間裡？"
+          },
+          "explain": {
+            "en": "The answer to だれが keeps が.",
+            "zhHant": "用「だれが」問，也用「が」回答。"
           }
         }
       ]
     },
     {
       "id": "wo-object",
-      "title": { "en": "を: the object, and the place you move through or leave", "zhHant": "「を」：受詞，以及經過或離開的地方" },
+      "title": {
+        "en": "を: the object, and the place you move through or leave",
+        "zhHant": "「を」：受詞，以及經過或離開的地方"
+      },
       "blocks": [
         {
           "type": "text",
@@ -224,10 +601,26 @@
         {
           "type": "examples",
           "items": [
-            { "ja": "{毎朝|まいあさ}{新聞|しんぶん}を{読|よ}みます。", "en": "I read the newspaper every morning.", "zhHant": "我每天早上看報紙。" },
-            { "ja": "この{道|みち}をまっすぐ{歩|ある}いてください。", "en": "Please walk straight along this road.", "zhHant": "請沿著這條路直走。" },
-            { "ja": "{次|つぎ}の{駅|えき}で{電車|でんしゃ}を{降|お}ります。", "en": "I get off the train at the next station.", "zhHant": "我在下一站下電車。" },
-            { "ja": "{七時|しちじ}に{家|いえ}を{出|で}ました。", "en": "I left home at seven.", "zhHant": "我七點出門。" }
+            {
+              "ja": "{毎朝|まいあさ}{新聞|しんぶん}を{読|よ}みます。",
+              "en": "I read the newspaper every morning.",
+              "zhHant": "我每天早上看報紙。"
+            },
+            {
+              "ja": "この{道|みち}をまっすぐ{歩|ある}いてください。",
+              "en": "Please walk straight along this road.",
+              "zhHant": "請沿著這條路直走。"
+            },
+            {
+              "ja": "{次|つぎ}の{駅|えき}で{電車|でんしゃ}を{降|お}ります。",
+              "en": "I get off the train at the next station.",
+              "zhHant": "我在下一站下電車。"
+            },
+            {
+              "ja": "{七時|しちじ}に{家|いえ}を{出|で}ました。",
+              "en": "I left home at seven.",
+              "zhHant": "我七點出門。"
+            }
           ]
         }
       ],
@@ -235,9 +628,17 @@
         {
           "id": "n5-q-particles-07",
           "ja": "{毎朝|まいあさ}、{七時|しちじ}に{家|いえ}（　）{出|で}ます。",
-          "options": ["を", "に", "が", "へ"],
+          "options": [
+            "を",
+            "に",
+            "が",
+            "へ"
+          ],
           "answer": 0,
-          "translation": { "en": "Every morning I leave home at seven.", "zhHant": "我每天早上七點出門。" },
+          "translation": {
+            "en": "Every morning I leave home at seven.",
+            "zhHant": "我每天早上七點出門。"
+          },
           "explain": {
             "en": "{出|で}ます takes を for the place you leave. に and へ mark where you are going, and が would make {家|いえ} the subject.",
             "zhHant": "「{出|で}ます」用「を」表示離開的地方。「に」和「へ」表示前往的目的地，「が」則會讓「{家|いえ}」變成主語。"
@@ -246,19 +647,87 @@
         {
           "id": "n5-q-particles-08",
           "ja": "{駅|えき}で{電車|でんしゃ}（　）{乗|の}りました。",
-          "options": ["に", "を", "で", "が"],
+          "options": [
+            "に",
+            "を",
+            "で",
+            "が"
+          ],
           "answer": 0,
-          "translation": { "en": "I got on the train at the station.", "zhHant": "我在車站上了電車。" },
+          "translation": {
+            "en": "I got on the train at the station.",
+            "zhHant": "我在車站上了電車。"
+          },
           "explain": {
             "en": "{乗|の}ります takes に for the vehicle you get on. を is for a place you leave or pass through, such as {家|いえ}を{出|で}ます.",
             "zhHant": "「{乗|の}ります」用「に」表示搭乘的交通工具。「を」用在離開或經過的地方，例如「{家|いえ}を{出|で}ます」。"
+          }
+        },
+        {
+          "id": "n5-q-particles-31",
+          "ask": {
+            "en": "You are not going to work tomorrow.",
+            "zhHant": "你明天不去公司。"
+          },
+          "ja": "{明日|あした}、{会社|かいしゃ}（　）{休|やす}みます。",
+          "options": [
+            "を",
+            "に",
+            "へ"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I am taking the day off tomorrow.",
+            "zhHant": "我明天向公司請假。"
+          },
+          "explain": {
+            "en": "What you stay away from takes を before {休|やす}む: {会社|かいしゃ}を{休|やす}む, {学校|がっこう}を{休|やす}む.",
+            "zhHant": "「{休|やす}む」請假不去的地方用「を」：「{会社|かいしゃ}を{休|やす}む」「{学校|がっこう}を{休|やす}む」。"
+          }
+        },
+        {
+          "id": "n5-q-particles-32",
+          "ask": {
+            "en": "You leave the room. Which one is right?",
+            "zhHant": "你離開房間。哪一句正確？"
+          },
+          "options": [
+            "{部屋|へや}を{出|で}ます。",
+            "{部屋|へや}が{出|で}ます。",
+            "{部屋|へや}で{出|で}ます。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "The place you leave takes を.",
+            "zhHant": "離開的地方用「を」。"
+          }
+        },
+        {
+          "id": "n5-q-particles-33",
+          "ask": {
+            "en": "Which one is right?",
+            "zhHant": "哪一句正確？"
+          },
+          "options": [
+            "{日本語|にほんご}を{話|はな}します。",
+            "{日本語|にほんご}に{話|はな}します。",
+            "{日本語|にほんご}が{話|はな}します。",
+            "{日本語|にほんご}へ{話|はな}します。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "The language you speak is the object: を.",
+            "zhHant": "說的語言是受詞，用「を」。"
           }
         }
       ]
     },
     {
       "id": "no-linking",
-      "title": { "en": "の: joining two nouns", "zhHant": "「の」：連接兩個名詞" },
+      "title": {
+        "en": "の: joining two nouns",
+        "zhHant": "「の」：連接兩個名詞"
+      },
       "blocks": [
         {
           "type": "text",
@@ -277,21 +746,97 @@
         {
           "type": "examples",
           "items": [
-            { "ja": "これは{母|はは}の{傘|かさ}です。", "en": "This is my mother's umbrella.", "zhHant": "這是我媽媽的雨傘。" },
-            { "ja": "{駅|えき}の{前|まえ}の{店|みせ}で{会|あ}いましょう。", "en": "Let's meet at the shop in front of the station.", "zhHant": "我們在車站前面的店碰面吧。" },
-            { "ja": "その{赤|あか}いかばんは{姉|あね}のです。", "en": "That red bag is my older sister's.", "zhHant": "那個紅色的包包是我姊姊的。" }
+            {
+              "ja": "これは{母|はは}の{傘|かさ}です。",
+              "en": "This is my mother's umbrella.",
+              "zhHant": "這是我媽媽的雨傘。"
+            },
+            {
+              "ja": "{駅|えき}の{前|まえ}の{店|みせ}で{会|あ}いましょう。",
+              "en": "Let's meet at the shop in front of the station.",
+              "zhHant": "我們在車站前面的店碰面吧。"
+            },
+            {
+              "ja": "その{赤|あか}いかばんは{姉|あね}のです。",
+              "en": "That red bag is my older sister's.",
+              "zhHant": "那個紅色的包包是我姊姊的。"
+            }
           ]
         }
       ],
       "quiz": [
         {
           "id": "n5-q-particles-21",
-          "ask": { "en": "Which phrase is correct?", "zhHant": "哪一個說法正確？" },
-          "options": ["{新|あたら}しい{車|くるま}", "{新|あたら}しいの{車|くるま}", "{車|くるま}の{新|あたら}しい", "{新|あたら}しいな{車|くるま}"],
+          "ask": {
+            "en": "Which phrase is correct?",
+            "zhHant": "哪一個說法正確？"
+          },
+          "options": [
+            "{新|あたら}しい{車|くるま}",
+            "{新|あたら}しいの{車|くるま}",
+            "{車|くるま}の{新|あたら}しい",
+            "{新|あたら}しいな{車|くるま}"
+          ],
           "answer": 0,
           "explain": {
             "en": "An い-adjective goes straight before the noun. の joins two nouns, な belongs to な-adjectives, and the noun being described must come last.",
             "zhHant": "「い」形容詞直接放在名詞前面。「の」用來連接兩個名詞，「な」只用於「な」形容詞，而且被修飾的名詞要放在最後。"
+          }
+        },
+        {
+          "id": "n5-q-particles-34",
+          "ja": "これは、{日本語|にほんご}（　）{辞書|じしょ}です。",
+          "options": [
+            "の",
+            "が",
+            "を",
+            "に"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "This is a Japanese dictionary.",
+            "zhHant": "這是日文字典。"
+          },
+          "explain": {
+            "en": "Two nouns are joined with の.",
+            "zhHant": "兩個名詞之間用「の」。"
+          }
+        },
+        {
+          "id": "n5-q-particles-35",
+          "ask": {
+            "en": "How do you say 'my teacher's car'?",
+            "zhHant": "『我老師的車』怎麼說？"
+          },
+          "options": [
+            "{私|わたし}の{先生|せんせい}の{車|くるま}",
+            "{私|わたし}の{先生|せんせい}{車|くるま}",
+            "{私|わたし}{先生|せんせい}の{車|くるま}",
+            "{車|くるま}の{先生|せんせい}の{私|わたし}"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "の stands between each two nouns, and the thing itself comes last.",
+            "zhHant": "每兩個名詞之間都要用「の」，而且要說的東西放在最後。"
+          }
+        },
+        {
+          "id": "n5-q-particles-36",
+          "ja": "「これはだれの{傘|かさ}ですか。」「それは{私|わたし}（　）です。」",
+          "options": [
+            "の",
+            "が",
+            "は",
+            "を"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "\"Whose umbrella is this?\" \"It is mine.\"",
+            "zhHant": "『這是誰的雨傘？』『那是我的。』"
+          },
+          "explain": {
+            "en": "{私|わたし}の is 'mine': the noun {傘|かさ} can be left out.",
+            "zhHant": "「{私|わたし}の」就是『我的』，後面的「{傘|かさ}」可以省略。"
           }
         }
       ]

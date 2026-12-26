@@ -112,6 +112,94 @@
             "en": "ある tells a state, so 〜ば can stand before a request. と cannot.",
             "zhHant": "「ある」說的是狀態，所以「〜ば」後面可以接請求。「〜と」不行。"
           }
+        },
+        {
+          "id": "n4-q-if-forms-09",
+          "ask": {
+            "en": "You ask a colleague to call you after the meeting.",
+            "zhHant": "你請同事在會議結束以後叫你。"
+          },
+          "ja": "{会議|かいぎ}が（　）、{呼|よ}んでください。",
+          "options": [
+            "{終|お}わったら",
+            "{終|お}わると",
+            "{終|お}わるなら"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Please call me when the meeting is over.",
+            "zhHant": "會議結束以後請叫我。"
+          },
+          "explain": {
+            "en": "A request follows, so 〜たら. 〜と cannot stand before a request.",
+            "zhHant": "後面是請求，所以用「〜たら」。「〜と」後面不能接請求。"
+          }
+        },
+        {
+          "id": "n4-q-if-forms-10",
+          "ask": {
+            "en": "You explain a machine: it is the same every time.",
+            "zhHant": "你在說明機器，每次都會這樣。"
+          },
+          "ja": "このボタンを（　）、ドアが{開|あ}きます。",
+          "options": [
+            "{押|お}すと",
+            "{押|お}すなら",
+            "{押|お}しても"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "When you press this button, the door opens.",
+            "zhHant": "按這個按鈕，門就會開。"
+          },
+          "explain": {
+            "en": "The same thing happens every time: 〜と. {押|お}しても would mean 'even if you press it'.",
+            "zhHant": "每次都會這樣，用「〜と」。「{押|お}しても」是『就算按了』。"
+          }
+        },
+        {
+          "id": "n4-q-if-forms-11",
+          "ask": {
+            "en": "You invite a friend to the sea.",
+            "zhHant": "你約朋友去海邊。"
+          },
+          "ja": "{明日|あした}、{天気|てんき}が（　）、{海|うみ}へ{行|い}きませんか。",
+          "options": [
+            "よかったら",
+            "いいと",
+            "よくても"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "If the weather is good tomorrow, shall we go to the sea?",
+            "zhHant": "明天天氣好的話，要不要去海邊？"
+          },
+          "explain": {
+            "en": "An invitation follows, so 〜たら, not 〜と.",
+            "zhHant": "後面是邀請，用「〜たら」，不能用「〜と」。"
+          }
+        },
+        {
+          "id": "n4-q-if-forms-12",
+          "ask": {
+            "en": "You give a friend some advice: that is all it takes.",
+            "zhHant": "你告訴朋友，只要這樣做就會有好結果。"
+          },
+          "ja": "この{薬|くすり}を（　）、すぐによくなりますよ。",
+          "options": [
+            "{飲|の}めば",
+            "{飲|の}まないと",
+            "{飲|の}むのに"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "If you take this medicine, you will soon get better.",
+            "zhHant": "只要吃這個藥，很快就會好喔。"
+          },
+          "explain": {
+            "en": "〜ば names what is needed for the good result.",
+            "zhHant": "「〜ば」說的是：只要做到這件事，就會有好結果。"
+          }
         }
       ]
     },
@@ -188,6 +276,89 @@
           "explain": {
             "en": "You opened it and then you saw it: 〜たら、〜た.",
             "zhHant": "打開以後才看到，用「〜たら、〜た」。"
+          }
+        },
+        {
+          "id": "n4-q-if-forms-13",
+          "ask": {
+            "en": "It is the same every year.",
+            "zhHant": "每年都是這樣。"
+          },
+          "ja": "{夏|なつ}に（　）、この{町|まち}は{人|ひと}が{多|おお}くなります。",
+          "options": [
+            "なると",
+            "なるなら",
+            "なるのに"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "When summer comes, this town fills with people.",
+            "zhHant": "一到夏天，這個城市的人就會變多。"
+          },
+          "explain": {
+            "en": "Every time the same: 〜と.",
+            "zhHant": "每次都一樣，用「〜と」。"
+          }
+        },
+        {
+          "id": "n4-q-if-forms-14",
+          "ask": {
+            "en": "It happened once, and you did not expect it.",
+            "zhHant": "只發生過一次，而且你沒想到。"
+          },
+          "ja": "{箱|はこ}を（　）、{古|ふる}い{手紙|てがみ}が{入|はい}っていました。",
+          "options": [
+            "{開|あ}けたら",
+            "{開|あ}けるなら",
+            "{開|あ}ければ"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "When I opened the box, there was an old letter in it.",
+            "zhHant": "我打開箱子，發現裡面有一封舊的信。"
+          },
+          "explain": {
+            "en": "What you found that one time: 〜たら、〜た.",
+            "zhHant": "那一次發現的事，用「〜たら、〜た」。"
+          }
+        },
+        {
+          "id": "n4-q-if-forms-15",
+          "ask": {
+            "en": "How do you say 'When I finish university, I want to live abroad'?",
+            "zhHant": "『大學畢業以後，我想住在國外。』怎麼說？"
+          },
+          "options": [
+            "{大学|だいがく}を{出|で}たら、{外国|がいこく}に{住|す}みたいです。",
+            "{大学|だいがく}を{出|で}ると、{外国|がいこく}に{住|す}みたいです。",
+            "{大学|だいがく}を{出|で}るなら、{外国|がいこく}に{住|す}みたいです。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "〜たい is a wish, so 〜たら. 〜と cannot stand before a wish.",
+            "zhHant": "「〜たい」是願望，前面用「〜たら」，不能用「〜と」。"
+          }
+        },
+        {
+          "id": "n4-q-if-forms-16",
+          "ask": {
+            "en": "You tell someone the way.",
+            "zhHant": "你在告訴別人怎麼走。"
+          },
+          "ja": "この{道|みち}をまっすぐ（　）、{右|みぎ}に{銀行|ぎんこう}があります。",
+          "options": [
+            "{行|い}くと",
+            "{行|い}くなら",
+            "{行|い}くのに"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "If you go straight along this road, there is a bank on the right.",
+            "zhHant": "沿著這條路直走，右邊就有銀行。"
+          },
+          "explain": {
+            "en": "Whoever goes there finds the bank: every time the same, so 〜と.",
+            "zhHant": "不管誰走，都會看到銀行，每次都一樣，所以用「〜と」。"
           }
         }
       ]
@@ -274,6 +445,94 @@
           "explain": {
             "en": "You give advice on what your friend just said, and it comes before the buying: なら.",
             "zhHant": "針對朋友剛說的話給意見，而且是買之前的事，所以用「〜なら」。"
+          }
+        },
+        {
+          "id": "n4-q-if-forms-17",
+          "ask": {
+            "en": "A friend says: 'I'm going to the supermarket.' You ask for some milk.",
+            "zhHant": "朋友說：『我去一下超市。』你請他順便買牛奶。"
+          },
+          "ja": "スーパーへ（　）、{牛乳|ぎゅうにゅう}を{買|か}ってきてください。",
+          "options": [
+            "{行|い}くなら",
+            "{行|い}くと",
+            "{行|い}けば"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "If you are going to the supermarket, please buy some milk.",
+            "zhHant": "你要去超市的話，請順便買牛奶。"
+          },
+          "explain": {
+            "en": "You take up what the friend said: 〜なら. 〜と and {行|い}けば cannot stand before a request.",
+            "zhHant": "接著朋友說的話，用「〜なら」。「〜と」和「{行|い}けば」後面都不能接請求。"
+          }
+        },
+        {
+          "id": "n4-q-if-forms-18",
+          "ask": {
+            "en": "A friend says that their head hurts.",
+            "zhHant": "朋友說頭很痛。"
+          },
+          "ja": "{頭|あたま}が（　）、{今日|きょう}は{休|やす}んでください。",
+          "options": [
+            "{痛|いた}いなら",
+            "{痛|いた}いと",
+            "{痛|いた}いのに"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "If your head hurts, please take today off.",
+            "zhHant": "頭痛的話，今天請好好休息。"
+          },
+          "explain": {
+            "en": "You take up what you have just heard: 〜なら. A request cannot follow 〜と.",
+            "zhHant": "接著剛聽到的事說，用「〜なら」。「〜と」後面不能接請求。"
+          }
+        },
+        {
+          "id": "n4-q-if-forms-19",
+          "ask": {
+            "en": "Someone is looking for Tanaka. You have just seen him.",
+            "zhHant": "有人在找田中，你剛才看到他了。"
+          },
+          "ja": "{田中|たなか}さん（　）、{食堂|しょくどう}にいますよ。",
+          "options": [
+            "なら",
+            "たら",
+            "ば"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "If you are looking for Tanaka, he is in the dining hall.",
+            "zhHant": "你找田中的話，他在食堂喔。"
+          },
+          "explain": {
+            "en": "After a noun that has just come up: なら. たら and ば cannot follow a noun.",
+            "zhHant": "接著對方提到的人，名詞後面直接用「なら」。「たら」和「ば」不能接在名詞後面。"
+          }
+        },
+        {
+          "id": "n4-q-if-forms-20",
+          "ask": {
+            "en": "Your friend will drive home later.",
+            "zhHant": "朋友等一下要開車回家。"
+          },
+          "ja": "{車|くるま}を（　）、お{酒|さけ}を{飲|の}んではいけません。",
+          "options": [
+            "{運転|うんてん}するなら",
+            "{運転|うんてん}したら",
+            "{運転|うんてん}すると"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "If you are going to drive, you must not drink.",
+            "zhHant": "要開車的話，就不能喝酒。"
+          },
+          "explain": {
+            "en": "Not drinking comes before the driving, so only 〜なら fits. {運転|うんてん}したら would be 'after you have driven'.",
+            "zhHant": "『不喝酒』要在開車之前，只能用「〜なら」。「{運転|うんてん}したら」是開了車以後。"
           }
         }
       ]
@@ -381,6 +640,89 @@
           "explain": {
             "en": "It is like this every time, so と. The other two ask somebody else to eat there.",
             "zhHant": "每次都這樣，所以用「〜と」。另外兩句是請別人去那家店吃。"
+          }
+        },
+        {
+          "id": "n4-q-if-forms-21",
+          "ask": {
+            "en": "How do you say 'When I drink coffee, I can't sleep' (it is always so)?",
+            "zhHant": "『我一喝咖啡就睡不著。』（每次都這樣）怎麼說？"
+          },
+          "options": [
+            "コーヒーを{飲|の}むと、{眠|ねむ}れません。",
+            "コーヒーを{飲|の}むなら、{眠|ねむ}れません。",
+            "コーヒーを{飲|の}んでも、{眠|ねむ}れません。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Always so: 〜と. {飲|の}んでも is 'even if I drink it'.",
+            "zhHant": "每次都這樣，用「〜と」。「{飲|の}んでも」是『就算喝了也』。"
+          }
+        },
+        {
+          "id": "n4-q-if-forms-22",
+          "ask": {
+            "en": "A friend says: 'I want to learn to cook.' You offer to teach them.",
+            "zhHant": "朋友說：『我想學做菜。』你說你可以教他。"
+          },
+          "ja": "{料理|りょうり}を（　）、{私|わたし}が{教|おし}えますよ。",
+          "options": [
+            "{習|なら}うなら",
+            "{習|なら}うと",
+            "{習|なら}っても"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "If you want to learn to cook, I'll teach you.",
+            "zhHant": "你想學做菜的話，我教你。"
+          },
+          "explain": {
+            "en": "You take up what the friend said: 〜なら.",
+            "zhHant": "接著朋友說的話，用「〜なら」。"
+          }
+        },
+        {
+          "id": "n4-q-if-forms-23",
+          "ask": {
+            "en": "You are thinking about whether to buy a bag.",
+            "zhHant": "你在想要不要買這個包包。"
+          },
+          "ja": "（　）、{買|か}います。",
+          "options": [
+            "{安|やす}ければ",
+            "{安|やす}いと",
+            "{安|やす}いのに"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "If it is cheap, I'll buy it.",
+            "zhHant": "便宜的話我就買。"
+          },
+          "explain": {
+            "en": "{安|やす}ければ names the condition. What you decide to do cannot follow 〜と.",
+            "zhHant": "「{安|やす}ければ」說的是條件。自己的決定不能接在「〜と」後面。"
+          }
+        },
+        {
+          "id": "n4-q-if-forms-24",
+          "ask": {
+            "en": "You may be too busy to come. You tell a friend what you will do then.",
+            "zhHant": "你可能會忙到不能去，先告訴朋友到時候會怎麼做。"
+          },
+          "ja": "{時間|じかん}が（　）、{電話|でんわ}します。",
+          "options": [
+            "なかったら",
+            "ないと",
+            "ないのに"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "If I don't have time, I'll call you.",
+            "zhHant": "沒有時間的話，我會打電話。"
+          },
+          "explain": {
+            "en": "What you intend to do follows, so 〜たら, not 〜と.",
+            "zhHant": "後面是自己的打算，用「〜たら」，不能用「〜と」。"
           }
         }
       ]

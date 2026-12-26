@@ -115,6 +115,84 @@
             "en": "You sang although you didn't want to: 〜させられる. In the other two the teacher sings.",
             "zhHant": "不想唱卻不得不唱，用「〜させられる」。另外兩句唱歌的都是老師。"
           }
+        },
+        {
+          "id": "n4-q-be-let-make-09",
+          "ask": {
+            "en": "Your little brother hates vegetables. How do you say 'Mother made him eat vegetables'?",
+            "zhHant": "弟弟討厭青菜。『媽媽讓弟弟吃青菜。』怎麼說？"
+          },
+          "options": [
+            "{母|はは}は{弟|おとうと}に{野菜|やさい}を{食|た}べさせました。",
+            "{母|はは}は{弟|おとうと}に{野菜|やさい}を{食|た}べられました。",
+            "{母|はは}は{弟|おとうと}に{野菜|やさい}を{食|た}べてあげました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Mother wanted it, and he had to: 〜させる.",
+            "zhHant": "是媽媽要他吃，他不得不吃，用「〜させる」。"
+          }
+        },
+        {
+          "id": "n4-q-be-let-make-10",
+          "ask": {
+            "en": "Your own computer was broken, and a friend was kind. How do you say 'My friend let me use their computer'?",
+            "zhHant": "你的電腦壞了，朋友好心幫你。『朋友讓我用他的電腦。』怎麼說？"
+          },
+          "options": [
+            "{友達|ともだち}がパソコンを{使|つか}わせてくれました。",
+            "{友達|ともだち}にパソコンを{使|つか}わされました。",
+            "{友達|ともだち}にパソコンを{使|つか}われました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "The friend did you a kindness: 〜させてくれる. {使|つか}わされました would mean that you had to, against your will.",
+            "zhHant": "朋友是好意，用「〜させてくれる」。「{使|つか}わされました」是你不想用卻被迫用。"
+          }
+        },
+        {
+          "id": "n4-q-be-let-make-11",
+          "ask": {
+            "en": "An older student wanted you to sing, and you did not want to.",
+            "zhHant": "學長要你唱歌，可是你不想唱。"
+          },
+          "ja": "{先輩|せんぱい}に{歌|うた}を（　）。",
+          "options": [
+            "{歌|うた}わされました",
+            "{歌|うた}ってもらいました",
+            "{歌|うた}ってくれました"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I was made to sing by an older student.",
+            "zhHant": "我被學長逼著唱歌。"
+          },
+          "explain": {
+            "en": "You had to do it although you did not want to: 〜される, short for 〜せられる.",
+            "zhHant": "自己不想做卻不得不做，用「{歌|うた}わされる」。"
+          }
+        },
+        {
+          "id": "n4-q-be-let-make-12",
+          "ask": {
+            "en": "You asked your older sister for help with your homework, and you are grateful.",
+            "zhHant": "你拜託姊姊教你功課，心裡很感謝。"
+          },
+          "ja": "{姉|あね}に{宿題|しゅくだい}を（　）。",
+          "options": [
+            "{教|おし}えてもらいました",
+            "{教|おし}えさせました",
+            "{教|おし}えさせられました"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I had my older sister help me with my homework.",
+            "zhHant": "我請姊姊教了我功課。"
+          },
+          "explain": {
+            "en": "You asked for it, and it helped you: 〜てもらう.",
+            "zhHant": "是你拜託的，而且對你有幫助，用「〜てもらう」。"
+          }
         }
       ]
     },
@@ -192,6 +270,79 @@
             "en": "A kindness that you received: 〜てもらう.",
             "zhHant": "得到別人的好意，用「〜てもらう」。"
           }
+        },
+        {
+          "id": "n4-q-be-let-make-13",
+          "ask": {
+            "en": "A dog bit you in the hand.",
+            "zhHant": "你的手被狗咬了。"
+          },
+          "ja": "{犬|いぬ}に{手|て}を（　）。",
+          "options": [
+            "かまれました",
+            "かませました",
+            "かんでもらいました"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I was bitten in the hand by a dog.",
+            "zhHant": "我的手被狗咬了。"
+          },
+          "explain": {
+            "en": "It happened to you, and it was bad: the passive かまれる.",
+            "zhHant": "這是你遇到的壞事，用被動形「かまれる」。"
+          }
+        },
+        {
+          "id": "n4-q-be-let-make-14",
+          "ask": {
+            "en": "Somebody has taken your bag. How do you say 'My bag was taken'?",
+            "zhHant": "你的包包被人拿走了。怎麼說？"
+          },
+          "options": [
+            "かばんを{取|と}られました。",
+            "かばんが{取|と}りました。",
+            "かばんを{取|と}ってもらいました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{取|と}られる is 'to have something taken'. The bag takes を.",
+            "zhHant": "用被動形「{取|と}られる」，被拿走的東西用「を」。"
+          }
+        },
+        {
+          "id": "n4-q-be-let-make-15",
+          "ask": {
+            "en": "Mother threw away your old books without asking, and you are upset. What do you say?",
+            "zhHant": "媽媽沒問你就丟掉了你的舊書，你很生氣。你會怎麼說？"
+          },
+          "options": [
+            "{母|はは}に{古|ふる}い{本|ほん}を{捨|す}てられました。",
+            "{母|はは}に{古|ふる}い{本|ほん}を{捨|す}ててもらいました。",
+            "{母|はは}が{古|ふる}い{本|ほん}を{捨|す}ててくれました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "You suffered from it: 〜られる. The other two say that she did you a favour.",
+            "zhHant": "你覺得受害，用「〜られる」。另外兩句是說媽媽幫了你的忙。"
+          }
+        },
+        {
+          "id": "n4-q-be-let-make-16",
+          "ask": {
+            "en": "How do you say 'This school was built a hundred years ago'?",
+            "zhHant": "『這所學校是一百年前建的。』怎麼說？"
+          },
+          "options": [
+            "この{学校|がっこう}は{百年|ひゃくねん}{前|まえ}に{建|た}てられました。",
+            "この{学校|がっこう}は{百年|ひゃくねん}{前|まえ}に{建|た}てさせました。",
+            "この{学校|がっこう}は{百年|ひゃくねん}{前|まえ}に{建|た}ててくれました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "The school did not build anything itself: the passive {建|た}てられる.",
+            "zhHant": "學校是『被建造』的，用被動形「{建|た}てられる」。"
+          }
         }
       ]
     },
@@ -234,7 +385,13 @@
             "zhHant": "『我請醫生幫我看過了。』怎麼說？"
           },
           "gloss": [
-            { "ja": "{診|み}る", "meaning": { "en": "to examine a patient", "zhHant": "（醫生）看病人" } }
+            {
+              "ja": "{診|み}る",
+              "meaning": {
+                "en": "to examine a patient",
+                "zhHant": "（醫生）看病人"
+              }
+            }
           ],
           "options": [
             "{医者|いしゃ}に{診|み}てもらいました。",
@@ -267,6 +424,89 @@
           "explain": {
             "en": "Mom gives the order, brother does the work: 〜させる.",
             "zhHant": "媽媽下命令，弟弟做事，用「〜させる」。"
+          }
+        },
+        {
+          "id": "n4-q-be-let-make-17",
+          "ask": {
+            "en": "The department manager gave Kimura an order.",
+            "zhHant": "部長對木村下了命令。"
+          },
+          "ja": "{部長|ぶちょう}は{木村|きむら}さんを{東京|とうきょう}へ（　）。",
+          "options": [
+            "{行|い}かせました",
+            "{行|い}かれました",
+            "{行|い}ってくれました"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "The department manager sent Kimura to Tokyo.",
+            "zhHant": "部長叫木村去東京。"
+          },
+          "explain": {
+            "en": "A superior makes someone go: 〜させる, and that person takes を.",
+            "zhHant": "上司叫下屬去，用「〜させる」，被叫去的人用「を」。"
+          }
+        },
+        {
+          "id": "n4-q-be-let-make-18",
+          "ask": {
+            "en": "How do you say 'I asked my teacher to correct my composition, and they did'?",
+            "zhHant": "『我請老師幫我改了作文。』怎麼說？"
+          },
+          "options": [
+            "{先生|せんせい}に{作文|さくぶん}を{直|なお}してもらいました。",
+            "{先生|せんせい}に{作文|さくぶん}を{直|なお}させました。",
+            "{先生|せんせい}に{作文|さくぶん}を{直|なお}させられました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "You cannot order your teacher about, so 〜てもらう.",
+            "zhHant": "對老師不能用命令的「〜させる」，要用「〜てもらう」。"
+          }
+        },
+        {
+          "id": "n4-q-be-let-make-19",
+          "ask": {
+            "en": "Father told your little sister to turn off the TV, and she did.",
+            "zhHant": "爸爸要妹妹關電視，妹妹照做了。"
+          },
+          "ja": "{父|ちち}は{妹|いもうと}にテレビを（　）。",
+          "options": [
+            "{消|け}させました",
+            "{消|き}えました",
+            "{消|け}してあげました"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Father made my little sister turn off the TV.",
+            "zhHant": "爸爸叫妹妹關了電視。"
+          },
+          "explain": {
+            "en": "A parent tells a child to do it: 〜させる.",
+            "zhHant": "父母叫孩子做，用「〜させる」。"
+          }
+        },
+        {
+          "id": "n4-q-be-let-make-20",
+          "ask": {
+            "en": "You bought something big, and asked the shop to send it to your home.",
+            "zhHant": "你買了很大的東西，請店家幫你寄回家。"
+          },
+          "ja": "{店|みせ}の{人|ひと}に{荷物|にもつ}を（　）。",
+          "options": [
+            "{送|おく}ってもらいました",
+            "{送|おく}らせました",
+            "{送|おく}られました"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I had the shop send my things for me.",
+            "zhHant": "我請店員幫我把東西寄回家。"
+          },
+          "explain": {
+            "en": "You asked politely, and it was done for you: 〜てもらう.",
+            "zhHant": "是有禮貌地拜託，對方為你做的，用「〜てもらう」。"
           }
         }
       ]
@@ -340,6 +580,84 @@
           "explain": {
             "en": "{母|はは} is the subject and does it for you: 〜てくれる.",
             "zhHant": "主語是「{母|はは}」，是她為你做的，所以用「〜てくれる」。"
+          }
+        },
+        {
+          "id": "n4-q-be-let-make-21",
+          "ask": {
+            "en": "Your friend kindly waited for you, and you are glad.",
+            "zhHant": "朋友好心等你，你很高興。"
+          },
+          "ja": "{友達|ともだち}が{私|わたし}を（　）。",
+          "options": [
+            "{待|ま}ってくれました",
+            "{待|ま}たせました",
+            "{待|ま}たれました"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "My friend waited for me.",
+            "zhHant": "朋友等了我。"
+          },
+          "explain": {
+            "en": "The friend did it for you: 〜てくれる. {待|ま}たせました would mean that they kept you waiting.",
+            "zhHant": "朋友為你做的，用「〜てくれる」。「{待|ま}たせました」是害你等。"
+          }
+        },
+        {
+          "id": "n4-q-be-let-make-22",
+          "ask": {
+            "en": "You did not want to go out in the rain, but Mother sent you to the shops. What do you say?",
+            "zhHant": "下雨天你不想出門，媽媽卻要你去買東西。你會怎麼說？"
+          },
+          "options": [
+            "{母|はは}に{買|か}い{物|もの}に{行|い}かされました。",
+            "{母|はは}が{買|か}い{物|もの}に{行|い}ってくれました。",
+            "{母|はは}に{買|か}い{物|もの}に{行|い}ってもらいました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "You had to go although you did not want to. In the other two it was Mother who went.",
+            "zhHant": "自己不想去卻不得不去，用「{行|い}かされる」。另外兩句去買東西的人是媽媽。"
+          }
+        },
+        {
+          "id": "n4-q-be-let-make-23",
+          "ask": {
+            "en": "How do you say 'My father bought me new shoes'?",
+            "zhHant": "『爸爸買了新鞋子給我。』怎麼說？"
+          },
+          "options": [
+            "{父|ちち}が{新|あたら}しい{靴|くつ}を{買|か}ってくれました。",
+            "{父|ちち}に{新|あたら}しい{靴|くつ}を{買|か}わされました。",
+            "{父|ちち}が{新|あたら}しい{靴|くつ}を{買|か}ってもらいました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Father did it for you, and he is the subject: 〜てくれる.",
+            "zhHant": "爸爸為你做的，主語是爸爸，用「〜てくれる」。"
+          }
+        },
+        {
+          "id": "n4-q-be-let-make-24",
+          "ask": {
+            "en": "As a child you had to study English every day, and you hated it.",
+            "zhHant": "你小時候每天都得讀英文，你很討厭。"
+          },
+          "ja": "{毎日|まいにち}、{母|はは}に{英語|えいご}を（　）。",
+          "options": [
+            "{勉強|べんきょう}させられました",
+            "{勉強|べんきょう}してもらいました",
+            "{勉強|べんきょう}してくれました"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "My mother made me study English every day.",
+            "zhHant": "媽媽每天逼我讀英文。"
+          },
+          "explain": {
+            "en": "You had to do it against your will: 〜させられる.",
+            "zhHant": "自己不想做卻被要求做，用「〜させられる」。"
           }
         }
       ]

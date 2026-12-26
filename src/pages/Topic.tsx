@@ -6,9 +6,9 @@ import { movedSection } from '../data/topicSplits.ts'
 import { useLang, useT } from '../i18n/index.ts'
 import { readingOf, stripFurigana } from '../lib/furigana.ts'
 import { PASS_SHARE, doneKey } from '../lib/path.ts'
-import { memoryOf, oldestFirst } from '../lib/asked.ts'
+import { memoryOf } from '../lib/asked.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
-import { buildTopicSession, quizRefs } from '../lib/topicDrill.ts'
+import { TOPIC_ROUND, quizRefs, topicRound } from '../lib/topicDrill.ts'
 import { topicFor } from '../lib/topicReader.ts'
 import { numberQuestions } from '../lib/practiceSession.ts'
 import { mixTypes, typeAllowed, type PracticeType } from '../lib/practiceTypes.ts'
@@ -28,6 +28,8 @@ import { Loaded, NotFound } from './common.tsx'
 import { StepNav } from './StepNav.tsx'
 
 const EMPTY = new Map()
+/** Numbers by ear in a round of the numbers page. */
+const HEARD_NUMBERS = 4
 
 export function topicTitle(id: TopicId) {
   return topicIndex.find((t) => t.id === id)!
@@ -122,7 +124,7 @@ function TopicBody({ file }: { file: TopicFile }) {
         about={
           quizCount > 0 && (
             <>
-              <p>{t('topic.drillAbout', { n: quizCount, pct: Math.round(PASS_SHARE * 100) })}</p>
+              <p>{t('topic.drillAbout', { n: Math.min(quizCount, TOPIC_ROUND), pct: Math.round(PASS_SHARE * 100) })}</p>
               {done && <p className="mt-1 font-semibold text-act">{done.score !== undefined ? t('topic.best', { n: done.score }) : t('topic.done')}</p>}
             </>
           )
@@ -160,11 +162,10 @@ function TopicDrill({ whole, level }: { whole: TopicFile; level: Level }) {
   voiceNow.current = voice
   const questions = useMemo(() => {
     const rng = mulberry32(seed)
-    // A drill asks all of them: new ones and missed ones first, then those from longest ago.
-    const base: Question[] = oldestFirst(buildTopicSession(file, level, rng, voiceNow.current), memoryOf(useAsked.getState().map))
     // The numbers page also asks numbers, times, dates and prices by ear (with a Japanese voice).
-    if (file.id !== 'numbers' || !typeAllowed('numbers', { off: new Set(useSettings.getState().offTypes as PracticeType[]), voice: voiceNow.current })) return base
-    return mixTypes([...base, ...numberQuestions(level, 4, rng)], rng)
+    const heard = file.id === 'numbers' && typeAllowed('numbers', { off: new Set(useSettings.getState().offTypes as PracticeType[]), voice: voiceNow.current }) ? numberQuestions(level, HEARD_NUMBERS, rng) : []
+    const base: Question[] = topicRound(file, level, memoryOf(useAsked.getState().map), rng, voiceNow.current, TOPIC_ROUND - heard.length)
+    return heard.length ? mixTypes([...base, ...heard], rng) : base
   }, [file, level, seed])
   const refs = useMemo(() => new Map(quizRefs(file, level).map((r) => [r.quiz.id, r])), [file, level])
   const info = topicTitle(file.id)

@@ -140,6 +140,84 @@
             "en": "It is over and done, so 〜ました.",
             "zhHant": "是昨天發生、已經結束的事，用「〜ました」。"
           }
+        },
+        {
+          "id": "n5-q-done-and-change-09",
+          "ask": {
+            "en": "You have finished reading this book.",
+            "zhHant": "這本書你已經看完了。"
+          },
+          "ja": "この{本|ほん}は、もう（　）。",
+          "options": [
+            "{読|よ}みました",
+            "{読|よ}みます",
+            "{読|よ}みません"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I have already read this book.",
+            "zhHant": "這本書我已經看完了。"
+          },
+          "explain": {
+            "en": "It is done, so the past form, with もう (already).",
+            "zhHant": "已經做完了，所以用過去形「〜ました」，再加「もう」。"
+          }
+        },
+        {
+          "id": "n5-q-done-and-change-10",
+          "ask": {
+            "en": "You want to know whether the others are still there.",
+            "zhHant": "你想知道大家是不是已經走了。"
+          },
+          "ja": "みんな、もう（　）か。",
+          "options": [
+            "{帰|かえ}りました",
+            "{帰|かえ}ります",
+            "{帰|かえ}りません"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Has everybody gone home already?",
+            "zhHant": "大家都已經回去了嗎？"
+          },
+          "explain": {
+            "en": "Going home is over or not: もう{帰|かえ}りましたか. {帰|かえ}りますか asks about something that is still to come.",
+            "zhHant": "問的是做完了沒有：「もう{帰|かえ}りましたか」。「{帰|かえ}りますか」問的是接下來的事。"
+          }
+        },
+        {
+          "id": "n5-q-done-and-change-11",
+          "ask": {
+            "en": "How do you ask 'Where did you go yesterday?'",
+            "zhHant": "『你昨天去哪裡了？』怎麼說？"
+          },
+          "options": [
+            "{昨日|きのう}、どこへ{行|い}きましたか。",
+            "{昨日|きのう}、どこへ{行|い}きますか。",
+            "{昨日|きのう}、どこへ{行|い}きたいですか。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{昨日|きのう} (yesterday) is over, so {行|い}きました.",
+            "zhHant": "「{昨日|きのう}」是過去的事，所以用「{行|い}きました」。"
+          }
+        },
+        {
+          "id": "n5-q-done-and-change-12",
+          "ask": {
+            "en": "You look at the price of a bag and say 'This is too expensive!' What do you say?",
+            "zhHant": "你看到包包的價錢，想說『太貴了！』。怎麼說？"
+          },
+          "options": [
+            "これは{高|たか}いですね。",
+            "これは{高|たか}かったですね。",
+            "これは{高|たか}くなりましたね。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "It is expensive now, and nothing has changed: plain {高|たか}いです. {高|たか}かった was expensive before, and {高|たか}くなりました says that the price went up.",
+            "zhHant": "『太貴了』的『了』不是過去，也不是變化，只是說現在很貴：「{高|たか}いです」。「{高|たか}かった」是以前貴，「{高|たか}くなりました」是變貴了。"
+          }
         }
       ]
     },
@@ -207,6 +285,80 @@
           "explain": {
             "en": "It has not started so far, so まだ〜ていません. もう{始|はじ}まりました means that it has already started.",
             "zhHant": "到現在還沒開始，所以用「まだ〜ていません」。「もう{始|はじ}まりました」是『已經開始了』。"
+          }
+        },
+        {
+          "id": "n5-q-done-and-change-13",
+          "ja": "「もうバスは{来|き}ましたか。」「いいえ、まだ（　）。」",
+          "options": [
+            "{来|き}ていません",
+            "{来|き}ませんでした",
+            "{来|き}ました"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "\"Has the bus come yet?\" \"No, not yet.\"",
+            "zhHant": "『公車來了嗎？』『還沒來。』"
+          },
+          "explain": {
+            "en": "It has not come up to now, but it will: まだ{来|き}ていません. {来|き}ませんでした says that it did not come then.",
+            "zhHant": "到現在還沒來，等一下才會來，用「まだ{来|き}ていません」。「{来|き}ませんでした」是『那時候沒來』。"
+          }
+        },
+        {
+          "id": "n5-q-done-and-change-14",
+          "ask": {
+            "en": "How do you say 'I haven't seen that movie yet'?",
+            "zhHant": "『我還沒看那部電影。』怎麼說？"
+          },
+          "options": [
+            "{私|わたし}はまだその{映画|えいが}を{見|み}ていません。",
+            "{私|わたし}はまだその{映画|えいが}を{見|み}ませんでした。",
+            "{私|わたし}はもうその{映画|えいが}を{見|み}ました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "まだ〜ていません for what is not done yet. もう{見|み}ました says the opposite.",
+            "zhHant": "到現在還沒做的事用「まだ〜ていません」。「もう{見|み}ました」意思相反，是已經看了。"
+          }
+        },
+        {
+          "id": "n5-q-done-and-change-15",
+          "ask": {
+            "en": "A friend asks 'Have you had lunch?' You only want to say 'Not yet.' What do you say?",
+            "zhHant": "朋友問你吃午飯了沒有。你只想回答『還沒』。怎麼說？"
+          },
+          "options": [
+            "まだです。",
+            "もうです。",
+            "まだでした。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "まだです on its own is 'not yet'.",
+            "zhHant": "只回答『還沒』，說「まだです」就可以了。"
+          }
+        },
+        {
+          "id": "n5-q-done-and-change-16",
+          "ask": {
+            "en": "It is evening, and Tanaka is still at the office.",
+            "zhHant": "已經是晚上了，田中還在公司。"
+          },
+          "ja": "{田中|たなか}さんは、まだ{家|いえ}に{帰|かえ}って（　）。",
+          "options": [
+            "いません",
+            "いました",
+            "ありません"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Tanaka hasn't come home yet.",
+            "zhHant": "田中還沒回家。"
+          },
+          "explain": {
+            "en": "まだ{帰|かえ}っていません: not home up to now. After the て-form comes いる, not ある.",
+            "zhHant": "到現在還沒回家：「まだ{帰|かえ}っていません」。「て」形後面接的是「いる」，不是「ある」。"
           }
         }
       ]
@@ -289,6 +441,79 @@
             "en": "Being married now is 〜ています. {結婚|けっこん}します says that he is going to marry.",
             "zhHant": "現在是已婚的狀態，用「〜ています」。「{結婚|けっこん}します」是『之後要結婚』。"
           }
+        },
+        {
+          "id": "n5-q-done-and-change-17",
+          "ask": {
+            "en": "It is eleven at night, and your little brother is not asleep.",
+            "zhHant": "晚上十一點了，你弟弟還沒睡。"
+          },
+          "ja": "{弟|おとうと}は、まだ（　）。",
+          "options": [
+            "{起|お}きています",
+            "{起|お}きました",
+            "{起|お}きます"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "My little brother is still up.",
+            "zhHant": "弟弟還沒睡。"
+          },
+          "explain": {
+            "en": "{起|お}きています says how he is now: awake. {起|お}きました only says that he got up.",
+            "zhHant": "「{起|お}きています」說的是現在的狀態：醒著。「{起|お}きました」只說他起床了。"
+          }
+        },
+        {
+          "id": "n5-q-done-and-change-18",
+          "ask": {
+            "en": "You come into the room and see that the window is open. What do you say?",
+            "zhHant": "你走進房間，看到窗戶開著。你會怎麼說？"
+          },
+          "options": [
+            "{窓|まど}が{開|あ}いています。",
+            "{窓|まど}が{開|あ}きました。",
+            "{窓|まど}を{開|あ}けます。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "How it is now takes 〜ています. {開|あ}きました says that it opened just now.",
+            "zhHant": "現在的狀態用「〜ています」。「{開|あ}きました」是『窗戶剛剛打開了』。"
+          }
+        },
+        {
+          "id": "n5-q-done-and-change-19",
+          "ask": {
+            "en": "'Do you know Tanaka's phone number?' You know it. What do you answer?",
+            "zhHant": "有人問你知不知道田中的電話號碼。你知道，怎麼回答？"
+          },
+          "options": [
+            "はい、{知|し}っています。",
+            "はい、{知|し}ります。",
+            "はい、{知|し}りました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "To know something is a state in Japanese: {知|し}っています.",
+            "zhHant": "『知道』在日文是狀態，要說「{知|し}っています」。"
+          }
+        },
+        {
+          "id": "n5-q-done-and-change-20",
+          "ask": {
+            "en": "Someone asks for Yamada at the office. Yamada is in Tokyo now. What do you say?",
+            "zhHant": "有人來公司找山田，但是山田現在人在東京。你會怎麼說？"
+          },
+          "options": [
+            "{山田|やまだ}さんは{東京|とうきょう}へ{行|い}っています。",
+            "{山田|やまだ}さんは{東京|とうきょう}へ{行|い}きます。",
+            "{山田|やまだ}さんは{東京|とうきょう}へ{行|い}きたいです。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{行|い}っています: went there and is there now. {行|い}きます says that the trip is still to come.",
+            "zhHant": "「{行|い}っています」是去了、現在人在那裡。「{行|い}きます」是接下來才要去。"
+          }
         }
       ]
     },
@@ -369,6 +594,79 @@
           "explain": {
             "en": "Only the plan has changed and tomorrow is still to come, so it is not the past.",
             "zhHant": "只是改變了決定，而且明天還沒到，所以不用過去形。"
+          }
+        },
+        {
+          "id": "n5-q-done-and-change-21",
+          "ask": {
+            "en": "How do you say 'It has got cold'?",
+            "zhHant": "『天氣變冷了。』怎麼說？"
+          },
+          "options": [
+            "{寒|さむ}くなりました。",
+            "{寒|さむ}かったです。",
+            "{寒|さむ}いになりました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "A change: い becomes く before なりました. {寒|さむ}かったです only says that it was cold.",
+            "zhHant": "說變化時，「い」變成「く」再加「なりました」。「{寒|さむ}かったです」只是說『那時候很冷』。"
+          }
+        },
+        {
+          "id": "n5-q-done-and-change-22",
+          "ask": {
+            "en": "How do you say 'My little brother became a doctor'?",
+            "zhHant": "『弟弟當上醫生了。』怎麼說？"
+          },
+          "options": [
+            "{弟|おとうと}は{医者|いしゃ}になりました。",
+            "{弟|おとうと}は{医者|いしゃ}でした。",
+            "{弟|おとうと}は{医者|いしゃ}くなりました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "A noun takes に before なりました. {医者|いしゃ}でした says that he used to be a doctor.",
+            "zhHant": "名詞後面用「に」再加「なりました」。「{医者|いしゃ}でした」是『以前是醫生』。"
+          }
+        },
+        {
+          "id": "n5-q-done-and-change-23",
+          "ask": {
+            "en": "You have had enough, and somebody offers you one more beer. How do you say 'I'm not drinking any more'?",
+            "zhHant": "你喝夠了，別人又請你喝啤酒。『我不喝了』怎麼說？"
+          },
+          "options": [
+            "もう{飲|の}みません。",
+            "もう{飲|の}みませんでした。",
+            "まだ{飲|の}んでいません。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Nothing has happened, you only stop here: もう and the plain present negative. まだ{飲|の}んでいません is 'I haven't drunk it yet'.",
+            "zhHant": "沒有發生什麼事，只是從現在起不喝了，所以用「もう{飲|の}みません」。「まだ{飲|の}んでいません」是『我還沒喝』。"
+          }
+        },
+        {
+          "id": "n5-q-done-and-change-24",
+          "ask": {
+            "en": "The room was dirty. You cleaned it.",
+            "zhHant": "房間本來很髒，你打掃過了。"
+          },
+          "ja": "{部屋|へや}が（　）。",
+          "options": [
+            "きれいになりました",
+            "きれくなりました",
+            "きれいでした"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "The room is clean now.",
+            "zhHant": "房間變乾淨了。"
+          },
+          "explain": {
+            "en": "きれい is a な-adjective, so it takes に: きれいになりました.",
+            "zhHant": "「きれい」是「な」形容詞，所以用「に」：「きれいになりました」。"
           }
         }
       ]

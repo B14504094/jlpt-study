@@ -26,22 +26,78 @@
         {
           "type": "table",
           "head": [
-            { "en": "Number", "zhHant": "數字" },
-            { "en": "〜{軒|けん} (houses, shops)", "zhHant": "「〜{軒|けん}」（房子、店）" },
-            { "en": "〜{足|そく} (pairs of shoes, socks)", "zhHant": "「〜{足|そく}」（鞋、襪）" }
+            {
+              "en": "Number",
+              "zhHant": "數字"
+            },
+            {
+              "en": "〜{軒|けん} (houses, shops)",
+              "zhHant": "「〜{軒|けん}」（房子、店）"
+            },
+            {
+              "en": "〜{足|そく} (pairs of shoes, socks)",
+              "zhHant": "「〜{足|そく}」（鞋、襪）"
+            }
           ],
           "rows": [
-            ["1", "{一軒|いっけん}", "{一足|いっそく}"],
-            ["2", "{二軒|にけん}", "{二足|にそく}"],
-            ["3", "{三軒|さんげん}", "{三足|さんぞく}"],
-            ["4", "{四軒|よんけん}", "{四足|よんそく}"],
-            ["5", "{五軒|ごけん}", "{五足|ごそく}"],
-            ["6", "{六軒|ろっけん}", "{六足|ろくそく}"],
-            ["7", "{七軒|ななけん}", "{七足|ななそく}"],
-            ["8", "{八軒|はっけん}", "{八足|はっそく}"],
-            ["9", "{九軒|きゅうけん}", "{九足|きゅうそく}"],
-            ["10", "{十軒|じゅっけん}", "{十足|じゅっそく}"],
-            [{ "en": "how many?", "zhHant": "多少？" }, "{何軒|なんげん}", "{何足|なんぞく}"]
+            [
+              "1",
+              "{一軒|いっけん}",
+              "{一足|いっそく}"
+            ],
+            [
+              "2",
+              "{二軒|にけん}",
+              "{二足|にそく}"
+            ],
+            [
+              "3",
+              "{三軒|さんげん}",
+              "{三足|さんぞく}"
+            ],
+            [
+              "4",
+              "{四軒|よんけん}",
+              "{四足|よんそく}"
+            ],
+            [
+              "5",
+              "{五軒|ごけん}",
+              "{五足|ごそく}"
+            ],
+            [
+              "6",
+              "{六軒|ろっけん}",
+              "{六足|ろくそく}"
+            ],
+            [
+              "7",
+              "{七軒|ななけん}",
+              "{七足|ななそく}"
+            ],
+            [
+              "8",
+              "{八軒|はっけん}",
+              "{八足|はっそく}"
+            ],
+            [
+              "9",
+              "{九軒|きゅうけん}",
+              "{九足|きゅうそく}"
+            ],
+            [
+              "10",
+              "{十軒|じゅっけん}",
+              "{十足|じゅっそく}"
+            ],
+            [
+              {
+                "en": "how many?",
+                "zhHant": "多少？"
+              },
+              "{何軒|なんげん}",
+              "{何足|なんぞく}"
+            ]
           ]
         },
         {
@@ -54,23 +110,93 @@
         {
           "type": "table",
           "head": [
-            { "en": "Number", "zhHant": "數字" },
-            { "en": "〜{着|ちゃく} (suits, coats)", "zhHant": "「〜{着|ちゃく}」（西裝、外套）" },
-            { "en": "〜{頭|とう} (large animals)", "zhHant": "「〜{頭|とう}」（大型動物）" },
-            { "en": "〜{点|てん} (points)", "zhHant": "「〜{点|てん}」（分數）" }
+            {
+              "en": "Number",
+              "zhHant": "數字"
+            },
+            {
+              "en": "〜{着|ちゃく} (suits, coats)",
+              "zhHant": "「〜{着|ちゃく}」（西裝、外套）"
+            },
+            {
+              "en": "〜{頭|とう} (large animals)",
+              "zhHant": "「〜{頭|とう}」（大型動物）"
+            },
+            {
+              "en": "〜{点|てん} (points)",
+              "zhHant": "「〜{点|てん}」（分數）"
+            }
           ],
           "rows": [
-            ["1", "{一着|いっちゃく}", "{一頭|いっとう}", "{一点|いってん}"],
-            ["2", "{二着|にちゃく}", "{二頭|にとう}", "{二点|にてん}"],
-            ["3", "{三着|さんちゃく}", "{三頭|さんとう}", "{三点|さんてん}"],
-            ["4", "{四着|よんちゃく}", "{四頭|よんとう}", "{四点|よんてん}"],
-            ["5", "{五着|ごちゃく}", "{五頭|ごとう}", "{五点|ごてん}"],
-            ["6", "{六着|ろくちゃく}", "{六頭|ろくとう}", "{六点|ろくてん}"],
-            ["7", "{七着|ななちゃく}", "{七頭|ななとう}", "{七点|ななてん}"],
-            ["8", "{八着|はっちゃく}", "{八頭|はっとう}", "{八点|はってん}"],
-            ["9", "{九着|きゅうちゃく}", "{九頭|きゅうとう}", "{九点|きゅうてん}"],
-            ["10", "{十着|じゅっちゃく}", "{十頭|じゅっとう}", "{十点|じゅってん}"],
-            [{ "en": "how many?", "zhHant": "多少？" }, "{何着|なんちゃく}", "{何頭|なんとう}", "{何点|なんてん}"]
+            [
+              "1",
+              "{一着|いっちゃく}",
+              "{一頭|いっとう}",
+              "{一点|いってん}"
+            ],
+            [
+              "2",
+              "{二着|にちゃく}",
+              "{二頭|にとう}",
+              "{二点|にてん}"
+            ],
+            [
+              "3",
+              "{三着|さんちゃく}",
+              "{三頭|さんとう}",
+              "{三点|さんてん}"
+            ],
+            [
+              "4",
+              "{四着|よんちゃく}",
+              "{四頭|よんとう}",
+              "{四点|よんてん}"
+            ],
+            [
+              "5",
+              "{五着|ごちゃく}",
+              "{五頭|ごとう}",
+              "{五点|ごてん}"
+            ],
+            [
+              "6",
+              "{六着|ろくちゃく}",
+              "{六頭|ろくとう}",
+              "{六点|ろくてん}"
+            ],
+            [
+              "7",
+              "{七着|ななちゃく}",
+              "{七頭|ななとう}",
+              "{七点|ななてん}"
+            ],
+            [
+              "8",
+              "{八着|はっちゃく}",
+              "{八頭|はっとう}",
+              "{八点|はってん}"
+            ],
+            [
+              "9",
+              "{九着|きゅうちゃく}",
+              "{九頭|きゅうとう}",
+              "{九点|きゅうてん}"
+            ],
+            [
+              "10",
+              "{十着|じゅっちゃく}",
+              "{十頭|じゅっとう}",
+              "{十点|じゅってん}"
+            ],
+            [
+              {
+                "en": "how many?",
+                "zhHant": "多少？"
+              },
+              "{何着|なんちゃく}",
+              "{何頭|なんとう}",
+              "{何点|なんてん}"
+            ]
           ]
         },
         {
@@ -83,15 +209,34 @@
         {
           "type": "examples",
           "items": [
-            { "ja": "この{通|とお}りにはパン{屋|や}が{三軒|さんげん}あります。", "en": "There are three bakeries on this street.", "zhHant": "這條街上有三家麵包店。" },
-            { "ja": "{新|あたら}しい{靴|くつ}を{二足|にそく}{買|か}いました。", "en": "I bought two new pairs of shoes.", "zhHant": "我買了兩雙新鞋。" },
-            { "ja": "{仕事|しごと}で{着|き}るスーツを{一着|いっちゃく}{買|か}いました。", "en": "I bought a suit to wear for work.", "zhHant": "我買了一套上班穿的西裝。" },
-            { "ja": "{祖父|そふ}の{家|いえ}には{牛|うし}が{六頭|ろくとう}います。", "en": "There are six cows at my grandfather's place.", "zhHant": "爺爺家養了六頭牛。" },
+            {
+              "ja": "この{通|とお}りにはパン{屋|や}が{三軒|さんげん}あります。",
+              "en": "There are three bakeries on this street.",
+              "zhHant": "這條街上有三家麵包店。"
+            },
+            {
+              "ja": "{新|あたら}しい{靴|くつ}を{二足|にそく}{買|か}いました。",
+              "en": "I bought two new pairs of shoes.",
+              "zhHant": "我買了兩雙新鞋。"
+            },
+            {
+              "ja": "{仕事|しごと}で{着|き}るスーツを{一着|いっちゃく}{買|か}いました。",
+              "en": "I bought a suit to wear for work.",
+              "zhHant": "我買了一套上班穿的西裝。"
+            },
+            {
+              "ja": "{祖父|そふ}の{家|いえ}には{牛|うし}が{六頭|ろくとう}います。",
+              "en": "There are six cows at my grandfather's place.",
+              "zhHant": "爺爺家養了六頭牛。"
+            },
             {
               "ja": "{昨日|きのう}の{試験|しけん}は85{点|てん}でした。",
               "en": "I got 85 points in yesterday's exam.",
               "zhHant": "昨天的考試我考了八十五分。",
-              "note": { "en": "85{点|てん} is はちじゅうごてん.", "zhHant": "「85{点|てん}」讀作「はちじゅうごてん」。" }
+              "note": {
+                "en": "85{点|てん} is はちじゅうごてん.",
+                "zhHant": "「85{点|てん}」讀作「はちじゅうごてん」。"
+              }
             }
           ]
         }
@@ -99,8 +244,16 @@
       "quiz": [
         {
           "id": "n4-q-counters-01",
-          "ask": { "en": "How do you say \"three houses\"?", "zhHant": "『三間房子』的量詞怎麼說？" },
-          "options": ["さんげん", "さんけん", "さんがい", "さんぜん"],
+          "ask": {
+            "en": "How do you say \"three houses\"?",
+            "zhHant": "『三間房子』的量詞怎麼說？"
+          },
+          "options": [
+            "さんげん",
+            "さんけん",
+            "さんがい",
+            "さんぜん"
+          ],
           "answer": 0,
           "explain": {
             "en": "〜{軒|けん} is one of the few k counters that become voiced after 3: さんげん. さんけん is a common mistake, さんがい is the third floor, and さんぜん is 3,000.",
@@ -110,10 +263,18 @@
         {
           "id": "n4-q-counters-02",
           "ja": "{仕事|しごと}で{着|き}るスーツを（　）{買|か}いました。",
-          "options": ["{一着|いっちゃく}", "{一足|いっそく}", "{一頭|いっとう}", "{一軒|いっけん}"],
+          "options": [
+            "{一着|いっちゃく}",
+            "{一足|いっそく}",
+            "{一頭|いっとう}",
+            "{一軒|いっけん}"
+          ],
           "answer": 0,
           "free": true,
-          "translation": { "en": "I bought a suit to wear for work.", "zhHant": "我買了一套上班穿的西裝。" },
+          "translation": {
+            "en": "I bought a suit to wear for work.",
+            "zhHant": "我買了一套上班穿的西裝。"
+          },
           "explain": {
             "en": "Suits, coats and dresses are counted with 〜{着|ちゃく}. 〜{足|そく} is for pairs of shoes and socks, 〜{頭|とう} for large animals, and 〜{軒|けん} for houses and shops.",
             "zhHant": "西裝、外套、洋裝用「〜{着|ちゃく}」來數。「〜{足|そく}」是鞋襪，「〜{頭|とう}」是大型動物，「〜{軒|けん}」是房子和店家。"
@@ -125,7 +286,12 @@
             "en": "There are six cows on a farm. How do you say \"six\" with 〜{頭|とう}?",
             "zhHant": "農場裡有六頭牛。「〜{頭|とう}」的『六頭』怎麼說？"
           },
-          "options": ["ろくとう", "ろくひき", "ろくどう", "むっとう"],
+          "options": [
+            "ろくとう",
+            "ろくひき",
+            "ろくどう",
+            "むっとう"
+          ],
           "answer": 0,
           "explain": {
             "en": "〜{頭|とう} begins with t and follows the s rule: 6 stays ろく, so it is ろくとう. 〜ひき is for small animals. Only 1, 8 and 10 take a small っ (いっとう, はっとう, じゅっとう), and t never becomes d after a number.",
@@ -134,19 +300,137 @@
         },
         {
           "id": "n4-q-counters-09",
-          "ask": { "en": "How is the underlined part read?", "zhHant": "畫線的部分怎麼唸？" },
+          "ask": {
+            "en": "How is the underlined part read?",
+            "zhHant": "畫線的部分怎麼唸？"
+          },
           "ja": "{新|あたら}しいスーツを{一着|いっちゃく}{買|か}いました。",
           "read": "一着",
-          "options": ["いっちゃく", "いっつく", "いっきゃく", "ひとき"],
+          "options": [
+            "いっちゃく",
+            "いっつく",
+            "いっきゃく",
+            "ひとき"
+          ],
           "answer": 0,
-          "translation": { "en": "I bought a new suit.", "zhHant": "我買了一套新西裝。" },
-          "explain": { "en": "Suits, coats and dresses are counted with {着|ちゃく}: いっちゃく.", "zhHant": "西裝、大衣、洋裝用「{着|ちゃく}」數：「いっちゃく」。" }
+          "translation": {
+            "en": "I bought a new suit.",
+            "zhHant": "我買了一套新西裝。"
+          },
+          "explain": {
+            "en": "Suits, coats and dresses are counted with {着|ちゃく}: いっちゃく.",
+            "zhHant": "西裝、大衣、洋裝用「{着|ちゃく}」數：「いっちゃく」。"
+          }
+        },
+        {
+          "id": "n4-q-counters-10",
+          "ja": "この{町|まち}には、{銀行|ぎんこう}が（　）あります。",
+          "options": [
+            "{三軒|さんげん}",
+            "{三|さん}{足|そく}",
+            "{三|さん}{着|ちゃく}",
+            "{三|さん}{頭|とう}"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "There are three banks in this town.",
+            "zhHant": "這個城市有三家銀行。"
+          },
+          "explain": {
+            "en": "〜{軒|のき} counts houses and shops.",
+            "zhHant": "房子、店家用「〜{軒|のき}」。"
+          }
+        },
+        {
+          "id": "n4-q-counters-11",
+          "ja": "{靴下|くつした}を（　）{買|か}いました。",
+          "options": [
+            "{二|に}{足|そく}",
+            "{二|に}{着|ちゃく}",
+            "{二|に}{軒|けん}",
+            "{二|に}{頭|とう}"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I bought two pairs of socks.",
+            "zhHant": "我買了兩雙襪子。"
+          },
+          "explain": {
+            "en": "〜{足|あし} counts shoes and socks in pairs.",
+            "zhHant": "鞋子、襪子一雙一雙數，用「〜{足|あし}」。"
+          }
+        },
+        {
+          "id": "n4-q-counters-12",
+          "ja": "{動物|どうぶつ}{園|えん}で、とても{大|おお}きい{動物|どうぶつ}を（　）{見|み}ました。",
+          "options": [
+            "{二|に}{頭|とう}",
+            "{二|に}{足|そく}",
+            "{二|に}{軒|けん}",
+            "{二|に}{着|ちゃく}"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I saw two very big animals at the zoo.",
+            "zhHant": "我在動物園看到兩頭很大的動物。"
+          },
+          "explain": {
+            "en": "〜{頭|あたま} counts big animals.",
+            "zhHant": "大型動物用「〜{頭|あたま}」。"
+          }
+        },
+        {
+          "id": "n4-q-counters-13",
+          "ask": {
+            "en": "How do you say 'three pairs of shoes'?",
+            "zhHant": "『三雙鞋子』的量詞怎麼說？"
+          },
+          "options": [
+            "さんぞく",
+            "さんそく",
+            "さんぞっく",
+            "みっそく"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "〜{足|あし} becomes ぞく after {三|さん}.",
+            "zhHant": "「〜{足|あし}」接在「{三|さん}」後面時，唸「ぞく」。"
+          }
+        },
+        {
+          "id": "n4-q-counters-14",
+          "ask": {
+            "en": "You want to buy clothes. What does 〜{着|ちゃく} count?",
+            "zhHant": "「〜{着|ちゃく}」用來數什麼？"
+          },
+          "options": [
+            {
+              "en": "suits and coats",
+              "zhHant": "西裝、大衣"
+            },
+            {
+              "en": "shoes",
+              "zhHant": "鞋子"
+            },
+            {
+              "en": "houses",
+              "zhHant": "房子"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "〜{着|ちゃく} counts clothes.",
+            "zhHant": "「〜{着|ちゃく}」用來數衣服。"
+          }
         }
       ]
     },
     {
       "id": "ordinal-me",
-      "title": { "en": "〜{目|め}: the first, the second, the third", "zhHant": "「〜{目|め}」：第一、第二、第三" },
+      "title": {
+        "en": "〜{目|め}: the first, the second, the third",
+        "zhHant": "「〜{目|め}」：第一、第二、第三"
+      },
       "blocks": [
         {
           "type": "text",
@@ -158,18 +442,76 @@
         {
           "type": "table",
           "head": [
-            { "en": "Counter", "zhHant": "量詞" },
-            { "en": "With 〜{目|め}", "zhHant": "加上「〜{目|め}」" },
-            { "en": "Meaning", "zhHant": "意思" }
+            {
+              "en": "Counter",
+              "zhHant": "量詞"
+            },
+            {
+              "en": "With 〜{目|め}",
+              "zhHant": "加上「〜{目|め}」"
+            },
+            {
+              "en": "Meaning",
+              "zhHant": "意思"
+            }
           ],
           "rows": [
-            ["〜つ", "{一|ひと}つ{目|め}、{二|ふた}つ{目|め}", { "en": "the first one, the second one", "zhHant": "第一個、第二個" }],
-            ["〜{人|にん}", "{一人|ひとり}{目|め}、{三人|さんにん}{目|め}", { "en": "the first person, the third person", "zhHant": "第一個人、第三個人" }],
-            ["〜{回|かい}", "{一回|いっかい}{目|め}、{二回|にかい}{目|め}", { "en": "the first time, the second time", "zhHant": "第一次、第二次" }],
-            ["〜{日|にち}", "{一日|いちにち}{目|め}、{三日|みっか}{目|め}", { "en": "day one, day three", "zhHant": "第一天、第三天" }],
-            ["〜{年|ねん}", "{一年|いちねん}{目|め}、{二年|にねん}{目|め}", { "en": "the first year, the second year", "zhHant": "第一年、第二年" }],
-            ["〜{杯|はい}", "{一杯|いっぱい}{目|め}、{二杯|にはい}{目|め}", { "en": "the first cup, the second cup", "zhHant": "第一杯、第二杯" }],
-            ["〜{番|ばん}", "{一番|いちばん}{目|め}、{二番|にばん}{目|め}", { "en": "first, second (in a row or a list)", "zhHant": "第一、第二（排列的順序）" }]
+            [
+              "〜つ",
+              "{一|ひと}つ{目|め}、{二|ふた}つ{目|め}",
+              {
+                "en": "the first one, the second one",
+                "zhHant": "第一個、第二個"
+              }
+            ],
+            [
+              "〜{人|にん}",
+              "{一人|ひとり}{目|め}、{三人|さんにん}{目|め}",
+              {
+                "en": "the first person, the third person",
+                "zhHant": "第一個人、第三個人"
+              }
+            ],
+            [
+              "〜{回|かい}",
+              "{一回|いっかい}{目|め}、{二回|にかい}{目|め}",
+              {
+                "en": "the first time, the second time",
+                "zhHant": "第一次、第二次"
+              }
+            ],
+            [
+              "〜{日|にち}",
+              "{一日|いちにち}{目|め}、{三日|みっか}{目|め}",
+              {
+                "en": "day one, day three",
+                "zhHant": "第一天、第三天"
+              }
+            ],
+            [
+              "〜{年|ねん}",
+              "{一年|いちねん}{目|め}、{二年|にねん}{目|め}",
+              {
+                "en": "the first year, the second year",
+                "zhHant": "第一年、第二年"
+              }
+            ],
+            [
+              "〜{杯|はい}",
+              "{一杯|いっぱい}{目|め}、{二杯|にはい}{目|め}",
+              {
+                "en": "the first cup, the second cup",
+                "zhHant": "第一杯、第二杯"
+              }
+            ],
+            [
+              "〜{番|ばん}",
+              "{一番|いちばん}{目|め}、{二番|にばん}{目|め}",
+              {
+                "en": "first, second (in a row or a list)",
+                "zhHant": "第一、第二（排列的順序）"
+              }
+            ]
           ]
         },
         {
@@ -182,10 +524,26 @@
         {
           "type": "examples",
           "items": [
-            { "ja": "{二|ふた}つ{目|め}の{駅|えき}で{降|お}りてください。", "en": "Please get off at the second station.", "zhHant": "請在第二站下車。" },
-            { "ja": "{日本|にほん}に{来|き}たのは{三回|さんかい}{目|め}です。", "en": "This is my third time in Japan.", "zhHant": "這是我第三次來日本。" },
-            { "ja": "{旅行|りょこう}の{二日|ふつか}{目|め}は{雨|あめ}でした。", "en": "It rained on the second day of the trip.", "zhHant": "旅行的第二天下雨了。" },
-            { "ja": "{写真|しゃしん}の{右|みぎ}から{三番|さんばん}{目|め}が{兄|あに}です。", "en": "Third from the right in the photo is my older brother.", "zhHant": "照片中從右邊數來第三個是我哥哥。" }
+            {
+              "ja": "{二|ふた}つ{目|め}の{駅|えき}で{降|お}りてください。",
+              "en": "Please get off at the second station.",
+              "zhHant": "請在第二站下車。"
+            },
+            {
+              "ja": "{日本|にほん}に{来|き}たのは{三回|さんかい}{目|め}です。",
+              "en": "This is my third time in Japan.",
+              "zhHant": "這是我第三次來日本。"
+            },
+            {
+              "ja": "{旅行|りょこう}の{二日|ふつか}{目|め}は{雨|あめ}でした。",
+              "en": "It rained on the second day of the trip.",
+              "zhHant": "旅行的第二天下雨了。"
+            },
+            {
+              "ja": "{写真|しゃしん}の{右|みぎ}から{三番|さんばん}{目|め}が{兄|あに}です。",
+              "en": "Third from the right in the photo is my older brother.",
+              "zhHant": "照片中從右邊數來第三個是我哥哥。"
+            }
           ]
         }
       ],
@@ -193,9 +551,17 @@
         {
           "id": "n4-q-counters-04",
           "ja": "{写真|しゃしん}の{左|ひだり}から（　）の{人|ひと}が{田中|たなか}さんです。",
-          "options": ["{三番|さんばん}{目|め}", "{三番|さんばん}", "{三回|さんかい}{目|め}", "{三|みっ}つずつ"],
+          "options": [
+            "{三番|さんばん}{目|め}",
+            "{三番|さんばん}",
+            "{三回|さんかい}{目|め}",
+            "{三|みっ}つずつ"
+          ],
           "answer": 0,
-          "translation": { "en": "The third person from the left in the photo is Tanaka-san.", "zhHant": "照片中從左邊數來第三個人是田中先生。" },
+          "translation": {
+            "en": "The third person from the left in the photo is Tanaka-san.",
+            "zhHant": "照片中從左邊數來第三個人是田中先生。"
+          },
           "explain": {
             "en": "A position in a row is 〜{番|ばん}{目|め}. {三番|さんばん} alone is a number, like a seat or a player's number, not a position counted from the left. {三回|さんかい}{目|め} is \"the third time\", and ずつ means \"each\".",
             "zhHant": "排在第幾個要用「〜{番|ばん}{目|め}」。只說「{三番|さんばん}」是號碼（例如座位號碼），不是從左邊數來的位置。「{三回|さんかい}{目|め}」是『第三次』，「ずつ」是『各……』。"
@@ -209,22 +575,125 @@
           },
           "ja": "いいえ、{二回|にかい}{目|め}です。",
           "options": [
-            { "en": "No, this is my second time.", "zhHant": "不是，這是第二次。" },
-            { "en": "No, I have been here twice before.", "zhHant": "不是，我之前來過兩次。" },
-            { "en": "No, I'm staying for two months.", "zhHant": "不是，我要待兩個月。" },
-            { "en": "No, I came two years ago.", "zhHant": "不是，我兩年前來過。" }
+            {
+              "en": "No, this is my second time.",
+              "zhHant": "不是，這是第二次。"
+            },
+            {
+              "en": "No, I have been here twice before.",
+              "zhHant": "不是，我之前來過兩次。"
+            },
+            {
+              "en": "No, I'm staying for two months.",
+              "zhHant": "不是，我要待兩個月。"
+            },
+            {
+              "en": "No, I came two years ago.",
+              "zhHant": "不是，我兩年前來過。"
+            }
           ],
           "answer": 0,
           "explain": {
             "en": "{二回|にかい}{目|め} is \"the second time\", so this visit is the second one. If they had been twice before, this visit would be the {三回|さんかい}{目|め}. Months and years would need 〜か{月|げつ} or 〜{年|ねん}.",
             "zhHant": "「{二回|にかい}{目|め}」是『第二次』，所以這次是第二次來。如果之前來過兩次，這次就是「{三回|さんかい}{目|め}」。月份和年要用「〜か{月|げつ}」或「〜{年|ねん}」。"
           }
+        },
+        {
+          "id": "n4-q-counters-15",
+          "ja": "この{道|みち}の（　）の{角|かど}を{右|みぎ}に{曲|ま}がってください。",
+          "options": [
+            "{二|ふた}つ{目|め}",
+            "{二|ふた}つ",
+            "{二|ふた}つずつ",
+            "{二回|にかい}{目|め}"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Turn right at the second corner of this road.",
+            "zhHant": "請在這條路的第二個轉角右轉。"
+          },
+          "explain": {
+            "en": "Which one in the row: {二|ふた}つ{目|め}. {二|ふた}つ would be 'two corners'.",
+            "zhHant": "說順序『第二個』用「{二|ふた}つ{目|め}」。「{二|ふた}つ」是『兩個』。"
+          }
+        },
+        {
+          "id": "n4-q-counters-16",
+          "ja": "{日本|にほん}に{来|き}て、{今年|ことし}で（　）です。",
+          "options": [
+            "{三年|さんねん}{目|め}",
+            "{三年|さんねん}ずつ",
+            "{三年|さんねん}{前|まえ}",
+            "{三番|さんばん}"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "This is my third year in Japan.",
+            "zhHant": "我來日本今年是第三年。"
+          },
+          "explain": {
+            "en": "〜{年|とし}{目|め}: which year it is.",
+            "zhHant": "「〜{年|とし}{目|め}」說的是第幾年。"
+          }
+        },
+        {
+          "id": "n4-q-counters-17",
+          "ask": {
+            "en": "What does the sentence mean?",
+            "zhHant": "這句話是什麼意思？"
+          },
+          "ja": "{前|まえ}から{五番目|ごばんめ}の{車|くるま}に{乗|の}ってください。",
+          "options": [
+            {
+              "en": "Take the fifth car.",
+              "zhHant": "搭第五節車廂。"
+            },
+            {
+              "en": "Take one of the first five cars.",
+              "zhHant": "搭前面五節的其中一節。"
+            },
+            {
+              "en": "Take five cars.",
+              "zhHant": "搭五節車廂。"
+            }
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Please get on the fifth car from the front.",
+            "zhHant": "請搭從前面數來第五節車廂。"
+          },
+          "explain": {
+            "en": "〜{番目|ばんめ} says which one in the row.",
+            "zhHant": "「〜{番目|ばんめ}」說的是排在第幾個。"
+          }
+        },
+        {
+          "id": "n4-q-counters-18",
+          "ja": "これは（　）のコーヒーです。{朝|あさ}も{飲|の}みました。",
+          "options": [
+            "{二杯|にはい}{目|め}",
+            "{二杯|にはい}ずつ",
+            "{二杯|にはい}",
+            "{二番|にばん}"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "This is my second cup of coffee. I had one in the morning, too.",
+            "zhHant": "這是我的第二杯咖啡，早上也喝了。"
+          },
+          "explain": {
+            "en": "Counting on: the second cup is {二杯|にはい}{目|め}.",
+            "zhHant": "接著數下去，第二杯是「{二杯|にはい}{目|め}」。"
+          }
         }
       ]
     },
     {
       "id": "zutsu-oki",
-      "title": { "en": "〜ずつ and 〜おきに: each, and at intervals", "zhHant": "「〜ずつ」和「〜おきに」：各、每隔" },
+      "title": {
+        "en": "〜ずつ and 〜おきに: each, and at intervals",
+        "zhHant": "「〜ずつ」和「〜おきに」：各、每隔"
+      },
       "blocks": [
         {
           "type": "text",
@@ -236,9 +705,21 @@
         {
           "type": "examples",
           "items": [
-            { "ja": "みんなにお{菓子|かし}を{二|ふた}つずつあげました。", "en": "I gave everyone two sweets each.", "zhHant": "我給了大家每人兩個點心。" },
-            { "ja": "{毎日|まいにち}、{漢字|かんじ}を{五|いつ}つずつ{覚|おぼ}えています。", "en": "I'm learning five kanji a day.", "zhHant": "我每天記五個漢字。" },
-            { "ja": "{日本語|にほんご}が{少|すこ}しずつ{上手|じょうず}になってきました。", "en": "My Japanese is gradually getting better.", "zhHant": "我的日語一點一點地進步了。" }
+            {
+              "ja": "みんなにお{菓子|かし}を{二|ふた}つずつあげました。",
+              "en": "I gave everyone two sweets each.",
+              "zhHant": "我給了大家每人兩個點心。"
+            },
+            {
+              "ja": "{毎日|まいにち}、{漢字|かんじ}を{五|いつ}つずつ{覚|おぼ}えています。",
+              "en": "I'm learning five kanji a day.",
+              "zhHant": "我每天記五個漢字。"
+            },
+            {
+              "ja": "{日本語|にほんご}が{少|すこ}しずつ{上手|じょうず}になってきました。",
+              "en": "My Japanese is gradually getting better.",
+              "zhHant": "我的日語一點一點地進步了。"
+            }
           ]
         },
         {
@@ -251,23 +732,71 @@
         {
           "type": "table",
           "head": [
-            { "en": "Expression", "zhHant": "說法" },
-            { "en": "Meaning", "zhHant": "意思" }
+            {
+              "en": "Expression",
+              "zhHant": "說法"
+            },
+            {
+              "en": "Meaning",
+              "zhHant": "意思"
+            }
           ],
           "rows": [
-            ["{一日|いちにち}おきに", { "en": "every other day (Mon, Wed, Fri …)", "zhHant": "隔一天（一、三、五……）" }],
-            ["{一週間|いっしゅうかん}おきに", { "en": "every other week", "zhHant": "隔一週" }],
-            ["{一|ひと}つおきに", { "en": "every other one (seats, lines)", "zhHant": "隔一個（座位、行）" }],
-            ["10{分|ぷん}おきに", { "en": "every ten minutes", "zhHant": "每十分鐘" }],
-            ["2{時間|じかん}おきに", { "en": "every two hours", "zhHant": "每兩小時" }]
+            [
+              "{一日|いちにち}おきに",
+              {
+                "en": "every other day (Mon, Wed, Fri …)",
+                "zhHant": "隔一天（一、三、五……）"
+              }
+            ],
+            [
+              "{一週間|いっしゅうかん}おきに",
+              {
+                "en": "every other week",
+                "zhHant": "隔一週"
+              }
+            ],
+            [
+              "{一|ひと}つおきに",
+              {
+                "en": "every other one (seats, lines)",
+                "zhHant": "隔一個（座位、行）"
+              }
+            ],
+            [
+              "10{分|ぷん}おきに",
+              {
+                "en": "every ten minutes",
+                "zhHant": "每十分鐘"
+              }
+            ],
+            [
+              "2{時間|じかん}おきに",
+              {
+                "en": "every two hours",
+                "zhHant": "每兩小時"
+              }
+            ]
           ]
         },
         {
           "type": "examples",
           "items": [
-            { "ja": "バスは15{分|ふん}おきに{来|き}ます。", "en": "The bus comes every fifteen minutes.", "zhHant": "公車每十五分鐘來一班。" },
-            { "ja": "{一日|いちにち}おきにプールで{泳|およ}いでいます。", "en": "I swim in the pool every other day.", "zhHant": "我每隔一天去游泳池游泳。" },
-            { "ja": "{席|せき}は{一|ひと}つおきに{座|すわ}ってください。", "en": "Please leave an empty seat between you.", "zhHant": "請隔一個位子坐。" }
+            {
+              "ja": "バスは15{分|ふん}おきに{来|き}ます。",
+              "en": "The bus comes every fifteen minutes.",
+              "zhHant": "公車每十五分鐘來一班。"
+            },
+            {
+              "ja": "{一日|いちにち}おきにプールで{泳|およ}いでいます。",
+              "en": "I swim in the pool every other day.",
+              "zhHant": "我每隔一天去游泳池游泳。"
+            },
+            {
+              "ja": "{席|せき}は{一|ひと}つおきに{座|すわ}ってください。",
+              "en": "Please leave an empty seat between you.",
+              "zhHant": "請隔一個位子坐。"
+            }
           ]
         }
       ],
@@ -275,9 +804,17 @@
         {
           "id": "n4-q-counters-06",
           "ja": "パンが6{枚|まい}あります。3{人|にん}で2{枚|まい}（　）{食|た}べましょう。",
-          "options": ["ずつ", "おきに", "{目|め}", "しか"],
+          "options": [
+            "ずつ",
+            "おきに",
+            "{目|め}",
+            "しか"
+          ],
           "answer": 0,
-          "translation": { "en": "There are six slices of bread. Let's have two each, the three of us.", "zhHant": "有六片麵包。我們三個人每人吃兩片吧。" },
+          "translation": {
+            "en": "There are six slices of bread. Let's have two each, the three of us.",
+            "zhHant": "有六片麵包。我們三個人每人吃兩片吧。"
+          },
           "explain": {
             "en": "ずつ gives the same amount to each person. 2{枚|まい}おきに would mean skipping slices, 2{枚|まい}{目|め} is \"the second one\", and しか needs a negative verb (2{枚|まい}しか{食|た}べません).",
             "zhHant": "「ずつ」表示每個人分到一樣的數量。「2{枚|まい}おきに」是『每隔兩片』，「2{枚|まい}{目|め}」是『第二片』，「しか」後面要接否定（「2{枚|まい}しか{食|た}べません」）。"
@@ -285,13 +822,28 @@
         },
         {
           "id": "n4-q-counters-07",
-          "ask": { "en": "What does this mean?", "zhHant": "這句話是什麼意思？" },
+          "ask": {
+            "en": "What does this mean?",
+            "zhHant": "這句話是什麼意思？"
+          },
           "ja": "{一日|いちにち}おきに{部屋|へや}を{掃除|そうじ}します。",
           "options": [
-            { "en": "I clean my room every other day.", "zhHant": "我每隔一天打掃房間。" },
-            { "en": "I clean my room once a day.", "zhHant": "我每天打掃一次房間。" },
-            { "en": "I spend a whole day cleaning my room.", "zhHant": "我花一整天打掃房間。" },
-            { "en": "I clean my room only one day a week.", "zhHant": "我一週只打掃一天房間。" }
+            {
+              "en": "I clean my room every other day.",
+              "zhHant": "我每隔一天打掃房間。"
+            },
+            {
+              "en": "I clean my room once a day.",
+              "zhHant": "我每天打掃一次房間。"
+            },
+            {
+              "en": "I spend a whole day cleaning my room.",
+              "zhHant": "我花一整天打掃房間。"
+            },
+            {
+              "en": "I clean my room only one day a week.",
+              "zhHant": "我一週只打掃一天房間。"
+            }
           ],
           "answer": 0,
           "explain": {
@@ -302,12 +854,112 @@
         {
           "id": "n4-q-counters-08",
           "ja": "{電車|でんしゃ}は5{分|ふん}（　）{来|き}ますから、{急|いそ}がなくても{大丈夫|だいじょうぶ}です。",
-          "options": ["おきに", "ずつ", "{目|め}", "{前|まえ}"],
+          "options": [
+            "おきに",
+            "ずつ",
+            "{目|め}",
+            "{前|まえ}"
+          ],
           "answer": 0,
-          "translation": { "en": "Trains come every five minutes, so you don't need to hurry.", "zhHant": "電車每五分鐘來一班，所以不用急。" },
+          "translation": {
+            "en": "Trains come every five minutes, so you don't need to hurry.",
+            "zhHant": "電車每五分鐘來一班，所以不用急。"
+          },
           "explain": {
             "en": "With minutes, おきに means \"every\": 5{分|ふん}おきに, every five minutes. ずつ is for amounts shared out, 5{分|ふん}{目|め} would be \"the fifth minute\", and 5{分|ふん}{前|まえ} is \"five minutes ago\", which does not fit with {来|き}ます.",
             "zhHant": "用在分鐘時，「おきに」就是『每……』：「5{分|ふん}おきに」是每五分鐘。「ずつ」用在分配數量，「5{分|ふん}{目|め}」是『第五分鐘』，「5{分|ふん}{前|まえ}」是『五分鐘前』，都不能和「{来|き}ます」搭配。"
+          }
+        },
+        {
+          "id": "n4-q-counters-19",
+          "ja": "{子供|こども}たちに、りんごを{一|ひと}つ（　）あげました。",
+          "options": [
+            "ずつ",
+            "おきに",
+            "{目|め}",
+            "までに"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I gave the children one apple each.",
+            "zhHant": "我給了每個小孩一顆蘋果。"
+          },
+          "explain": {
+            "en": "The same number to each: ずつ.",
+            "zhHant": "每個人同樣的數量，用「ずつ」。"
+          }
+        },
+        {
+          "id": "n4-q-counters-20",
+          "ask": {
+            "en": "You water the flowers on Monday, Wednesday, Friday ...",
+            "zhHant": "你星期一、三、五……澆花。"
+          },
+          "ja": "{一日|いちにち}（　）{花|はな}に{水|みず}をやります。",
+          "options": [
+            "おきに",
+            "ずつ",
+            "{目|め}に",
+            "までに"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I water the flowers every other day.",
+            "zhHant": "我每隔一天澆一次花。"
+          },
+          "explain": {
+            "en": "One day in between each time: {一日|いちにち}おきに.",
+            "zhHant": "每次中間隔一天，用「{一日|いちにち}おきに」。"
+          }
+        },
+        {
+          "id": "n4-q-counters-21",
+          "ja": "{毎日|まいにち}、{漢字|かんじ}を{五|いつ}つ（　）{覚|おぼ}えています。",
+          "options": [
+            "ずつ",
+            "おきに",
+            "{目|め}",
+            "しか"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I'm learning kanji, five every day.",
+            "zhHant": "我每天背五個漢字。"
+          },
+          "explain": {
+            "en": "The same number each day: ずつ.",
+            "zhHant": "每天同樣的數量，用「ずつ」。"
+          }
+        },
+        {
+          "id": "n4-q-counters-22",
+          "ask": {
+            "en": "What does the sentence mean?",
+            "zhHant": "這句話是什麼意思？"
+          },
+          "ja": "{子供|こども}たちは{一人|ひとり}ずつ{部屋|へや}に{入|はい}りました。",
+          "options": [
+            {
+              "en": "They went in one after another.",
+              "zhHant": "一個接一個進去。"
+            },
+            {
+              "en": "Only one child went in.",
+              "zhHant": "只有一個人進去。"
+            },
+            {
+              "en": "They all went in together.",
+              "zhHant": "大家一起進去。"
+            }
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "The children went into the room one by one.",
+            "zhHant": "孩子們一個一個進了房間。"
+          },
+          "explain": {
+            "en": "{一人|ひとり}ずつ is 'one at a time'.",
+            "zhHant": "「{一人|ひとり}ずつ」是『一次一個人』。"
           }
         }
       ]

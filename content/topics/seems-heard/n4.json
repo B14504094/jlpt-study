@@ -115,6 +115,84 @@
             "en": "The wet road is a sign and you work it out: 〜よう. {降|ふ}ったそうです is what you heard, {降|ふ}りそうです that it is about to rain.",
             "zhHant": "地面濕了是線索，由自己判斷，所以用「〜よう」。「{降|ふ}ったそうです」是聽來的，「{降|ふ}りそうです」是『快要下雨了』。"
           }
+        },
+        {
+          "id": "n4-q-seems-heard-09",
+          "ask": {
+            "en": "You heard the weather report and tell your family. What do you say?",
+            "zhHant": "你聽了天氣預報，把內容告訴家人。你會怎麼說？"
+          },
+          "options": [
+            "{明日|あした}は{雪|ゆき}が{降|ふ}るそうです。",
+            "{明日|あした}は{雪|ゆき}が{降|ふ}りそうです。",
+            "{明日|あした}は{雪|ゆき}が{降|ふ}ったようです。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "You pass on what you heard: the plain form and そう.",
+            "zhHant": "照樣說出聽到的事：普通形加「そう」。"
+          }
+        },
+        {
+          "id": "n4-q-seems-heard-10",
+          "ask": {
+            "en": "The cake is gone, and there is only an empty plate. You draw your own conclusion.",
+            "zhHant": "蛋糕不見了，只剩下空的盤子。你自己判斷。"
+          },
+          "ja": "だれかがケーキを（　）。",
+          "options": [
+            "{食|た}べたようです",
+            "{食|た}べるそうです",
+            "{食|た}べそうです"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Someone seems to have eaten the cake.",
+            "zhHant": "好像有人把蛋糕吃掉了。"
+          },
+          "explain": {
+            "en": "You conclude it from the empty plate: 〜ようです, with the past.",
+            "zhHant": "看到空盤子，自己判斷，用「〜ようです」，而且是過去的事。"
+          }
+        },
+        {
+          "id": "n4-q-seems-heard-11",
+          "ask": {
+            "en": "You look at a big suitcase that you have not lifted yet. What do you say?",
+            "zhHant": "你看著一個大行李箱，還沒有拿過。你會怎麼說？"
+          },
+          "options": [
+            "{重|おも}そうですね。",
+            "{重|おも}いそうですね。",
+            "{重|おも}いらしいですね。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "From its look alone: {重|おも}そう, without い. The other two pass on what someone said.",
+            "zhHant": "只看樣子就這樣說，去掉「い」：「{重|おも}そう」。另外兩句是聽別人說的。"
+          }
+        },
+        {
+          "id": "n4-q-seems-heard-12",
+          "ask": {
+            "en": "You read in the newspaper that a shop is closing. You tell a friend.",
+            "zhHant": "你在報紙上看到，那家店要關了。你告訴朋友。"
+          },
+          "ja": "あの{店|みせ}は、{来月|らいげつ}（　）。",
+          "options": [
+            "{閉|し}まるそうです",
+            "{閉|し}まりそうです",
+            "{閉|し}まったようです"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "They say that shop is closing next month.",
+            "zhHant": "聽說那家店下個月要關了。"
+          },
+          "explain": {
+            "en": "You read it somewhere, so you pass it on: {閉|し}まるそうです.",
+            "zhHant": "是從報紙上知道的，照樣說出來：「{閉|し}まるそうです」。"
+          }
         }
       ]
     },
@@ -201,6 +279,89 @@
             "en": "You see the dark sky: {降|ふ}ります without ます + そう. {降|ふ}るそう is what you heard.",
             "zhHant": "看到天空很暗，所以是「{降|ふ}ります」去掉「ます」再加「そう」。「{降|ふ}るそう」是聽說的。"
           }
+        },
+        {
+          "id": "n4-q-seems-heard-13",
+          "ask": {
+            "en": "Your friend shows you a photo of a dish.",
+            "zhHant": "朋友給你看一張菜的照片。"
+          },
+          "ja": "（　）{料理|りょうり}ですね。",
+          "options": [
+            "おいしそうな",
+            "おいしいそうな",
+            "おいしそうの"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "That dish looks delicious.",
+            "zhHant": "這道菜看起來很好吃呢。"
+          },
+          "explain": {
+            "en": "おいしい loses its い: おいしそう. Before a noun it takes な.",
+            "zhHant": "「おいしい」去掉「い」變成「おいしそう」，後面接名詞時加「な」。"
+          }
+        },
+        {
+          "id": "n4-q-seems-heard-14",
+          "ask": {
+            "en": "You see a bag in a shop window and like it.",
+            "zhHant": "你看到店裡的一個包包，覺得看起來不錯。"
+          },
+          "ja": "あのかばんは（　）そうですね。",
+          "options": [
+            "よさ",
+            "いい",
+            "よ"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "That bag looks good.",
+            "zhHant": "那個包包看起來不錯呢。"
+          },
+          "explain": {
+            "en": "いい becomes よさそう. いいそうです would mean that someone told you so.",
+            "zhHant": "「いい」要變成「よさそう」。「いいそうです」是聽別人說的。"
+          }
+        },
+        {
+          "id": "n4-q-seems-heard-15",
+          "ask": {
+            "en": "You watch Yamada, who keeps running from one job to the next.",
+            "zhHant": "你看到山田一直忙來忙去。"
+          },
+          "ja": "{山田|やまだ}さんは、{時間|じかん}が（　）そうですね。",
+          "options": [
+            "なさ",
+            "ない",
+            "なく"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Yamada doesn't seem to have any time.",
+            "zhHant": "山田看起來沒有時間呢。"
+          },
+          "explain": {
+            "en": "ない becomes なさそう. ないそうです would mean that someone told you so.",
+            "zhHant": "「ない」要變成「なさそう」。「ないそうです」是聽別人說的。"
+          }
+        },
+        {
+          "id": "n4-q-seems-heard-16",
+          "ask": {
+            "en": "A cup stands right at the edge of the table. What do you say?",
+            "zhHant": "杯子放在桌子的最邊邊。你會怎麼說？"
+          },
+          "options": [
+            "コップが{落|お}ちそうですよ。",
+            "コップが{落|お}ちるそうですよ。",
+            "コップが{落|お}ちたようですよ。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "You see that it is about to fall: {落|お}ち + そう.",
+            "zhHant": "看起來快要掉下來了：「{落|お}ち」加「そう」。"
+          }
         }
       ]
     },
@@ -270,6 +431,89 @@
           "explain": {
             "en": "みたい follows the noun directly.",
             "zhHant": "「みたい」直接接在名詞後面，什麼都不加。"
+          }
+        },
+        {
+          "id": "n4-q-seems-heard-17",
+          "ask": {
+            "en": "No sound comes from the room. You draw your own conclusion.",
+            "zhHant": "房間裡沒有聲音，你自己判斷。"
+          },
+          "ja": "{部屋|へや}の{中|なか}は（　）ようです。",
+          "options": [
+            "{静|しず}かな",
+            "{静|しず}か",
+            "{静|しず}かだ"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "It seems to be quiet in the room.",
+            "zhHant": "房間裡好像很安靜。"
+          },
+          "explain": {
+            "en": "A な-adjective takes な before ようです.",
+            "zhHant": "「な」形容詞在「ようです」前面要加「な」。"
+          }
+        },
+        {
+          "id": "n4-q-seems-heard-18",
+          "ask": {
+            "en": "You are talking to a friend.",
+            "zhHant": "你在和朋友說話。"
+          },
+          "ja": "あの{人|ひと}は、この{学校|がっこう}の（　）みたいだね。",
+          "options": [
+            "{先生|せんせい}",
+            "{先生|せんせい}の",
+            "{先生|せんせい}だ"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "That person seems to be a teacher at this school.",
+            "zhHant": "那個人好像是這所學校的老師。"
+          },
+          "explain": {
+            "en": "Nothing stands between a noun and みたい.",
+            "zhHant": "名詞後面直接接「みたい」，什麼都不加。"
+          }
+        },
+        {
+          "id": "n4-q-seems-heard-19",
+          "ask": {
+            "en": "Your friend is coughing and has a red face. What do you say?",
+            "zhHant": "朋友一直咳嗽，臉也很紅。你會怎麼說？"
+          },
+          "options": [
+            "{風邪|かぜ}をひいたようですね。",
+            "{風邪|かぜ}をひきそうですね。",
+            "{風邪|かぜ}をひくそうですね。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "You conclude it from what you see: they already have a cold. ひきそう would be 'about to catch one'.",
+            "zhHant": "根據看到的樣子判斷，已經感冒了，用「ひいたようです」。「ひきそう」是『快要感冒了』。"
+          }
+        },
+        {
+          "id": "n4-q-seems-heard-20",
+          "ask": {
+            "en": "You cannot find your key anywhere.",
+            "zhHant": "你到處都找不到鑰匙。"
+          },
+          "ja": "{鍵|かぎ}を{会社|かいしゃ}に（　）ようです。",
+          "options": [
+            "{忘|わす}れた",
+            "{忘|わす}れて",
+            "{忘|わす}れ"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I seem to have left my key at the office.",
+            "zhHant": "我好像把鑰匙忘在公司了。"
+          },
+          "explain": {
+            "en": "The plain form stands before ようです; it is over, so {忘|わす}れた.",
+            "zhHant": "「ようです」前面用普通形，事情已經發生了，所以是「{忘|わす}れた」。"
           }
         }
       ]
@@ -381,6 +625,80 @@
           "explain": {
             "en": "For what you heard, a な-adjective takes だ before そう. Without だ it means 'looks famous'.",
             "zhHant": "說聽來的事時，「な」形容詞和「そう」之間要加「だ」。不加「だ」就變成『看起來很有名』。"
+          }
+        },
+        {
+          "id": "n4-q-seems-heard-21",
+          "ja": "テレビで{見|み}ました。{明日|あした}は（　）そうです。",
+          "options": [
+            "{雨|あめ}だ",
+            "{雨|あめ}の",
+            "{雨|あめ}な"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I saw it on TV. They say it will rain tomorrow.",
+            "zhHant": "我看電視說，明天會下雨。"
+          },
+          "explain": {
+            "en": "'I hear that' takes だ after a noun: {雨|あめ}だそうです.",
+            "zhHant": "『聽說』的「そう」前面，名詞要加「だ」。"
+          }
+        },
+        {
+          "id": "n4-q-seems-heard-22",
+          "ask": {
+            "en": "A friend has seen the movie. You pass on what they said.",
+            "zhHant": "朋友看過那部電影，你把他說的話告訴別人。"
+          },
+          "ja": "あの{映画|えいが}は（　）そうです。",
+          "options": [
+            "おもしろくない",
+            "おもしろくなさ",
+            "おもしろくなくて"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I hear that movie isn't interesting.",
+            "zhHant": "聽說那部電影不好看。"
+          },
+          "explain": {
+            "en": "What you heard: the plain form おもしろくない and そう. おもしろくなさそう would be how it looks to you.",
+            "zhHant": "聽來的事用普通形「おもしろくない」加「そう」。「おもしろくなさそう」是自己看起來的感覺。"
+          }
+        },
+        {
+          "id": "n4-q-seems-heard-23",
+          "ask": {
+            "en": "A neighbour told you something, but you are not quite sure. What do you say?",
+            "zhHant": "鄰居跟你說了一件事，但你不太確定。你會怎麼說？"
+          },
+          "options": [
+            "{駅前|えきまえ}に{新|あたら}しいスーパーができるらしいです。",
+            "{駅前|えきまえ}に{新|あたら}しいスーパーができそうにします。",
+            "{駅前|えきまえ}に{新|あたら}しいスーパーができたいです。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "らしい is for what you heard and are not sure about.",
+            "zhHant": "聽來的、自己也不太確定的事，用「らしい」。"
+          }
+        },
+        {
+          "id": "n4-q-seems-heard-24",
+          "ask": {
+            "en": "How do you say 'I hear that Tanaka used to be a teacher'?",
+            "zhHant": "『聽說田中以前是老師。』怎麼說？"
+          },
+          "options": [
+            "{田中|たなか}さんは{昔|むかし}、{先生|せんせい}だったそうです。",
+            "{田中|たなか}さんは{昔|むかし}、{先生|せんせい}だそうでした。",
+            "{田中|たなか}さんは{昔|むかし}、{先生|せんせい}そうです。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "The past goes before そう: {先生|せんせい}だった. そうです itself does not change.",
+            "zhHant": "過去要放在「そう」前面：「{先生|せんせい}だった」。「そうです」本身不變成過去。"
           }
         }
       ]

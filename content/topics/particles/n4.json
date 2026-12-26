@@ -4,7 +4,10 @@
   "sections": [
     {
       "id": "ni-de-more-verbs",
-      "title": { "en": "に or で: where the result of an action stays", "zhHant": "「に」還是「で」：動作的結果留在哪裡" },
+      "title": {
+        "en": "に or で: where the result of an action stays",
+        "zhHant": "「に」還是「で」：動作的結果留在哪裡"
+      },
       "blocks": [
         {
           "type": "text",
@@ -23,19 +26,87 @@
         {
           "type": "table",
           "head": [
-            { "en": "Verb", "zhHant": "動詞" },
-            { "en": "Place takes", "zhHant": "地點用" },
-            { "en": "Example", "zhHant": "例句" },
-            { "en": "Meaning", "zhHant": "意思" }
+            {
+              "en": "Verb",
+              "zhHant": "動詞"
+            },
+            {
+              "en": "Place takes",
+              "zhHant": "地點用"
+            },
+            {
+              "en": "Example",
+              "zhHant": "例句"
+            },
+            {
+              "en": "Meaning",
+              "zhHant": "意思"
+            }
           ],
           "rows": [
-            ["{座|すわ}る", "に", "あそこのいすに{座|すわ}りましょう。", { "en": "Let's sit on that chair over there.", "zhHant": "我們坐那邊的椅子吧。" }],
-            ["{置|お}く", "に", "{鍵|かぎ}は{机|つくえ}の{上|うえ}に{置|お}きました。", { "en": "I put the key on the desk.", "zhHant": "鑰匙我放在桌上了。" }],
-            ["{止|と}める", "に", "{車|くるま}は{駐車場|ちゅうしゃじょう}に{止|と}めてください。", { "en": "Please park your car in the car park.", "zhHant": "車子請停在停車場。" }],
-            ["{泊|と}まる", "に", "{京都|きょうと}では{旅館|りょかん}に{泊|と}まりました。", { "en": "In Kyoto we stayed at a Japanese inn.", "zhHant": "在京都我們住在日式旅館。" }],
-            ["{着|つ}く", "に", "{飛行機|ひこうき}は{三時|さんじ}に{空港|くうこう}に{着|つ}きます。", { "en": "The plane arrives at the airport at three.", "zhHant": "飛機三點抵達機場。" }],
-            ["{勤|つと}める", "に", "{父|ちち}は{銀行|ぎんこう}に{勤|つと}めています。", { "en": "My father works for a bank.", "zhHant": "我爸爸在銀行任職。" }],
-            ["{働|はたら}く", "で", "{父|ちち}は{銀行|ぎんこう}で{働|はたら}いています。", { "en": "My father works at a bank.", "zhHant": "我爸爸在銀行工作。" }]
+            [
+              "{座|すわ}る",
+              "に",
+              "あそこのいすに{座|すわ}りましょう。",
+              {
+                "en": "Let's sit on that chair over there.",
+                "zhHant": "我們坐那邊的椅子吧。"
+              }
+            ],
+            [
+              "{置|お}く",
+              "に",
+              "{鍵|かぎ}は{机|つくえ}の{上|うえ}に{置|お}きました。",
+              {
+                "en": "I put the key on the desk.",
+                "zhHant": "鑰匙我放在桌上了。"
+              }
+            ],
+            [
+              "{止|と}める",
+              "に",
+              "{車|くるま}は{駐車場|ちゅうしゃじょう}に{止|と}めてください。",
+              {
+                "en": "Please park your car in the car park.",
+                "zhHant": "車子請停在停車場。"
+              }
+            ],
+            [
+              "{泊|と}まる",
+              "に",
+              "{京都|きょうと}では{旅館|りょかん}に{泊|と}まりました。",
+              {
+                "en": "In Kyoto we stayed at a Japanese inn.",
+                "zhHant": "在京都我們住在日式旅館。"
+              }
+            ],
+            [
+              "{着|つ}く",
+              "に",
+              "{飛行機|ひこうき}は{三時|さんじ}に{空港|くうこう}に{着|つ}きます。",
+              {
+                "en": "The plane arrives at the airport at three.",
+                "zhHant": "飛機三點抵達機場。"
+              }
+            ],
+            [
+              "{勤|つと}める",
+              "に",
+              "{父|ちち}は{銀行|ぎんこう}に{勤|つと}めています。",
+              {
+                "en": "My father works for a bank.",
+                "zhHant": "我爸爸在銀行任職。"
+              }
+            ],
+            [
+              "{働|はたら}く",
+              "で",
+              "{父|ちち}は{銀行|ぎんこう}で{働|はたら}いています。",
+              {
+                "en": "My father works at a bank.",
+                "zhHant": "我爸爸在銀行工作。"
+              }
+            ]
           ]
         },
         {
@@ -50,9 +121,17 @@
         {
           "id": "n4-q-particles-01",
           "ja": "{疲|つか}れましたね。あのいす（　）{座|すわ}りませんか。",
-          "options": ["に", "で", "を", "へ"],
+          "options": [
+            "に",
+            "で",
+            "を",
+            "へ"
+          ],
           "answer": 0,
-          "translation": { "en": "I'm tired, aren't you? Shall we sit on that chair?", "zhHant": "好累喔。要不要坐那張椅子？" },
+          "translation": {
+            "en": "I'm tired, aren't you? Shall we sit on that chair?",
+            "zhHant": "好累喔。要不要坐那張椅子？"
+          },
           "explain": {
             "en": "Sitting down leaves you on the chair, so the place takes に. で would mark a place where an action just goes on, を a place you move through, and へ a direction.",
             "zhHant": "坐下之後人會留在椅子上，所以地點用「に」。「で」表示動作進行的場所，「を」表示經過的地方，「へ」表示方向。"
@@ -60,7 +139,10 @@
         },
         {
           "id": "n4-q-particles-02",
-          "ask": { "en": "Which sentence is correct?", "zhHant": "哪一句正確？" },
+          "ask": {
+            "en": "Which sentence is correct?",
+            "zhHant": "哪一句正確？"
+          },
           "options": [
             "{兄|あに}は{銀行|ぎんこう}に{勤|つと}めています。",
             "{兄|あに}は{銀行|ぎんこう}に{働|はたら}いています。",
@@ -76,16 +158,123 @@
         {
           "id": "n4-q-particles-15",
           "ja": "{鍵|かぎ}は{机|つくえ}の{上|うえ}（　）{置|お}いてください。",
-          "options": ["に", "で", "を", "が"],
+          "options": [
+            "に",
+            "で",
+            "を",
+            "が"
+          ],
           "answer": 0,
-          "translation": { "en": "Please put the key on the desk.", "zhHant": "請把鑰匙放在桌上。" },
-          "explain": { "en": "After {置|お}く the key stays on the desk, so the place takes に.", "zhHant": "「{置|お}く」之後鑰匙會留在桌上，所以地點用「に」。" }
+          "translation": {
+            "en": "Please put the key on the desk.",
+            "zhHant": "請把鑰匙放在桌上。"
+          },
+          "explain": {
+            "en": "After {置|お}く the key stays on the desk, so the place takes に.",
+            "zhHant": "「{置|お}く」之後鑰匙會留在桌上，所以地點用「に」。"
+          }
+        },
+        {
+          "id": "n4-q-particles-16",
+          "ja": "ここ（　）{車|くるま}を{止|と}めないでください。",
+          "options": [
+            "に",
+            "を",
+            "が",
+            "へ"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Please don't park here.",
+            "zhHant": "請不要在這裡停車。"
+          },
+          "explain": {
+            "en": "The car stays there afterwards, so the place takes に.",
+            "zhHant": "車會留在那裡，所以地點用「に」。"
+          }
+        },
+        {
+          "id": "n4-q-particles-17",
+          "ja": "この{工場|こうじょう}（　）{働|はたら}いている{人|ひと}は、{三百人|さんびゃくにん}ぐらいです。",
+          "options": [
+            "で",
+            "に",
+            "を",
+            "へ"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "About three hundred people work in this factory.",
+            "zhHant": "在這間工廠工作的人大約有三百個。"
+          },
+          "explain": {
+            "en": "{働|はたら}く is something you do in a place: で. {勤|つと}める would take に.",
+            "zhHant": "「{働|はたら}く」是動作，地點用「で」。如果是「{勤|つと}める」就用「に」。"
+          }
+        },
+        {
+          "id": "n4-q-particles-18",
+          "ask": {
+            "en": "Which sentence is right?",
+            "zhHant": "哪一句正確？"
+          },
+          "options": [
+            "{壁|かべ}に{絵|え}をかけました。",
+            "{壁|かべ}で{絵|え}をかけました。",
+            "{壁|かべ}を{絵|え}にかけました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "The picture stays on the wall: に.",
+            "zhHant": "畫會留在牆上，用「に」。"
+          }
+        },
+        {
+          "id": "n4-q-particles-19",
+          "ja": "{昨日|きのう}は、{友達|ともだち}の{家|いえ}（　）{泊|と}まりました。",
+          "options": [
+            "に",
+            "を",
+            "が",
+            "まで"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I stayed at a friend's house yesterday.",
+            "zhHant": "我昨天住在朋友家。"
+          },
+          "explain": {
+            "en": "{泊|と}まる takes に for the place where you stay.",
+            "zhHant": "「{泊|と}まる」過夜的地方用「に」。"
+          }
+        },
+        {
+          "id": "n4-q-particles-20",
+          "ja": "{電車|でんしゃ}の{中|なか}（　）、さいふを{落|お}としました。",
+          "options": [
+            "で",
+            "に",
+            "を",
+            "へ"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I dropped my wallet on the train.",
+            "zhHant": "我在電車裡掉了錢包。"
+          },
+          "explain": {
+            "en": "で says where it happened.",
+            "zhHant": "事情發生的地點用「で」。"
+          }
         }
       ]
     },
     {
       "id": "made-madeni",
-      "title": { "en": "まで and までに: until and by", "zhHant": "「まで」和「までに」：一直到、在……之前" },
+      "title": {
+        "en": "まで and までに: until and by",
+        "zhHant": "「まで」和「までに」：一直到、在……之前"
+      },
       "blocks": [
         {
           "type": "text",
@@ -104,15 +293,60 @@
         {
           "type": "table",
           "head": [
-            { "en": "まで: goes on until", "zhHant": "「まで」：持續到" },
-            { "en": "Meaning", "zhHant": "意思" },
-            { "en": "までに: done by", "zhHant": "「までに」：在期限前完成" },
-            { "en": "Meaning", "zhHant": "意思" }
+            {
+              "en": "まで: goes on until",
+              "zhHant": "「まで」：持續到"
+            },
+            {
+              "en": "Meaning",
+              "zhHant": "意思"
+            },
+            {
+              "en": "までに: done by",
+              "zhHant": "「までに」：在期限前完成"
+            },
+            {
+              "en": "Meaning",
+              "zhHant": "意思"
+            }
           ],
           "rows": [
-            ["{十時|じゅうじ}まで{寝|ね}ていました。", { "en": "I slept until ten.", "zhHant": "我一直睡到十點。" }, "{十時|じゅうじ}までに{起|お}きてください。", { "en": "Please get up by ten.", "zhHant": "請在十點以前起床。" }],
-            ["{金曜日|きんようび}まで{休|やす}みます。", { "en": "I'm off until Friday.", "zhHant": "我休假到星期五。" }, "{金曜日|きんようび}までにレポートを{出|だ}してください。", { "en": "Please hand in the report by Friday.", "zhHant": "請在星期五以前交報告。" }],
-            ["{八時|はちじ}まで{図書館|としょかん}にいます。", { "en": "I'll be in the library until eight.", "zhHant": "我會待在圖書館到八點。" }, "{八時|はちじ}までに{本|ほん}を{返|かえ}します。", { "en": "I'll return the book by eight.", "zhHant": "我會在八點以前還書。" }]
+            [
+              "{十時|じゅうじ}まで{寝|ね}ていました。",
+              {
+                "en": "I slept until ten.",
+                "zhHant": "我一直睡到十點。"
+              },
+              "{十時|じゅうじ}までに{起|お}きてください。",
+              {
+                "en": "Please get up by ten.",
+                "zhHant": "請在十點以前起床。"
+              }
+            ],
+            [
+              "{金曜日|きんようび}まで{休|やす}みます。",
+              {
+                "en": "I'm off until Friday.",
+                "zhHant": "我休假到星期五。"
+              },
+              "{金曜日|きんようび}までにレポートを{出|だ}してください。",
+              {
+                "en": "Please hand in the report by Friday.",
+                "zhHant": "請在星期五以前交報告。"
+              }
+            ],
+            [
+              "{八時|はちじ}まで{図書館|としょかん}にいます。",
+              {
+                "en": "I'll be in the library until eight.",
+                "zhHant": "我會待在圖書館到八點。"
+              },
+              "{八時|はちじ}までに{本|ほん}を{返|かえ}します。",
+              {
+                "en": "I'll return the book by eight.",
+                "zhHant": "我會在八點以前還書。"
+              }
+            ]
           ]
         }
       ],
@@ -120,9 +354,17 @@
         {
           "id": "n4-q-particles-03",
           "ja": "この{本|ほん}は{来週|らいしゅう}の{月曜日|げつようび}（　）{返|かえ}してください。",
-          "options": ["までに", "まで", "しか", "ずつ"],
+          "options": [
+            "までに",
+            "まで",
+            "しか",
+            "ずつ"
+          ],
           "answer": 0,
-          "translation": { "en": "Please return this book by next Monday.", "zhHant": "這本書請在下星期一以前歸還。" },
+          "translation": {
+            "en": "Please return this book by next Monday.",
+            "zhHant": "這本書請在下星期一以前歸還。"
+          },
           "explain": {
             "en": "Returning a book happens once, so the deadline takes までに. まで would mean you keep returning it the whole time until Monday. しか needs a negative verb, and ずつ (each) does not go with a day.",
             "zhHant": "還書是一次完成的動作，所以期限用「までに」。用「まで」的話，意思會變成一直還書還到星期一。「しか」後面要接否定，「ずつ」（各、每）也不能接在日期後面。"
@@ -131,19 +373,141 @@
         {
           "id": "n4-q-particles-04",
           "ja": "{雨|あめ}がやむ（　）、この{喫茶店|きっさてん}で{待|ま}ちましょう。",
-          "options": ["まで", "までに", "ほど", "しか"],
+          "options": [
+            "まで",
+            "までに",
+            "ほど",
+            "しか"
+          ],
           "answer": 0,
-          "translation": { "en": "Let's wait in this café until the rain stops.", "zhHant": "我們在這家咖啡廳等到雨停吧。" },
+          "translation": {
+            "en": "Let's wait in this café until the rain stops.",
+            "zhHant": "我們在這家咖啡廳等到雨停吧。"
+          },
           "explain": {
             "en": "Waiting goes on up to the moment the rain stops, so まで. までに sets a deadline for something done once, and ほど and しか make no sense after やむ here.",
             "zhHant": "等待會一直持續到雨停為止，所以用「まで」。「までに」是一次完成的動作的期限；「ほど」和「しか」接在「やむ」後面都說不通。"
+          }
+        },
+        {
+          "id": "n4-q-particles-21",
+          "ja": "レポートは、{金曜日|きんようび}（　）{出|だ}さなければなりません。",
+          "options": [
+            "までに",
+            "まで",
+            "から",
+            "ほど"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "The report has to be handed in by Friday.",
+            "zhHant": "報告必須在星期五以前交。"
+          },
+          "explain": {
+            "en": "It is done once, before the time is over: までに.",
+            "zhHant": "在期限以前做完一次就好，用「までに」。"
+          }
+        },
+        {
+          "id": "n4-q-particles-22",
+          "ja": "{昨日|きのう}の{夜|よる}は、{一時|いちじ}（　）{勉強|べんきょう}していました。",
+          "options": [
+            "まで",
+            "までに",
+            "しか",
+            "でも"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Last night I was studying until one o'clock.",
+            "zhHant": "我昨天晚上念書念到一點。"
+          },
+          "explain": {
+            "en": "The studying went on until then: まで.",
+            "zhHant": "念書一直持續到那時候，用「まで」。"
+          }
+        },
+        {
+          "id": "n4-q-particles-23",
+          "ask": {
+            "en": "You must be back at five at the latest.",
+            "zhHant": "你最晚五點要回來。"
+          },
+          "ja": "{五時|ごじ}（　）{帰|かえ}ってきます。",
+          "options": [
+            "までに",
+            "まで",
+            "ずつ",
+            "しか"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I'll be back by five.",
+            "zhHant": "我五點以前會回來。"
+          },
+          "explain": {
+            "en": "Coming back happens once, at five at the latest: までに.",
+            "zhHant": "回來是一次的動作，最晚五點，用「までに」。"
+          }
+        },
+        {
+          "id": "n4-q-particles-24",
+          "ask": {
+            "en": "What does the sentence mean?",
+            "zhHant": "這句話是什麼意思？"
+          },
+          "ja": "{私|わたし}が{帰|かえ}るまで、ここにいてください。",
+          "options": [
+            {
+              "en": "Stay here the whole time until I am back.",
+              "zhHant": "一直待在這裡，等我回來。"
+            },
+            {
+              "en": "Come here once before I go home.",
+              "zhHant": "在我回家以前來這裡一次。"
+            },
+            {
+              "en": "Go home before I do.",
+              "zhHant": "比我先回家。"
+            }
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Please stay here until I come back.",
+            "zhHant": "在我回來之前，請一直待在這裡。"
+          },
+          "explain": {
+            "en": "まで: it goes on the whole time up to that point.",
+            "zhHant": "「まで」表示一直持續到那時候。"
+          }
+        },
+        {
+          "id": "n4-q-particles-25",
+          "ja": "{十時|じゅうじ}（　）は、この{部屋|へや}を{使|つか}ってもいいです。",
+          "options": [
+            "まで",
+            "までに",
+            "しか",
+            "ずつ"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "You may use this room until ten.",
+            "zhHant": "到十點為止，你都可以用這個房間。"
+          },
+          "explain": {
+            "en": "Using the room goes on until ten: まで.",
+            "zhHant": "使用房間會持續到十點，用「まで」。"
           }
         }
       ]
     },
     {
       "id": "about-according",
-      "title": { "en": "について, によると, によって", "zhHant": "「について」「によると」「によって」" },
+      "title": {
+        "en": "について, によると, によって",
+        "zhHant": "「について」「によると」「によって」"
+      },
       "blocks": [
         {
           "type": "text",
@@ -155,15 +519,52 @@
         {
           "type": "table",
           "head": [
-            { "en": "Particle", "zhHant": "助詞" },
-            { "en": "Example", "zhHant": "例句" },
-            { "en": "Meaning", "zhHant": "意思" }
+            {
+              "en": "Particle",
+              "zhHant": "助詞"
+            },
+            {
+              "en": "Example",
+              "zhHant": "例句"
+            },
+            {
+              "en": "Meaning",
+              "zhHant": "意思"
+            }
           ],
           "rows": [
-            ["について", "{日本|にほん}の{歴史|れきし}について{調|しら}べています。", { "en": "I'm looking into Japanese history.", "zhHant": "我在查關於日本歷史的資料。" }],
-            ["についての", "これは{台湾|たいわん}の{料理|りょうり}についての{本|ほん}です。", { "en": "This is a book about Taiwanese food. (before a noun: についての)", "zhHant": "這是一本關於台灣料理的書。（接名詞時用「についての」）" }],
-            ["によると", "{天気予報|てんきよほう}によると、{明日|あした}は{雪|ゆき}だそうです。", { "en": "According to the weather forecast, it will snow tomorrow.", "zhHant": "根據氣象預報，明天會下雪。" }],
-            ["によって", "この{家|いえ}は{祖父|そふ}によって{建|た}てられました。", { "en": "This house was built by my grandfather.", "zhHant": "這棟房子是我祖父蓋的。" }]
+            [
+              "について",
+              "{日本|にほん}の{歴史|れきし}について{調|しら}べています。",
+              {
+                "en": "I'm looking into Japanese history.",
+                "zhHant": "我在查關於日本歷史的資料。"
+              }
+            ],
+            [
+              "についての",
+              "これは{台湾|たいわん}の{料理|りょうり}についての{本|ほん}です。",
+              {
+                "en": "This is a book about Taiwanese food. (before a noun: についての)",
+                "zhHant": "這是一本關於台灣料理的書。（接名詞時用「についての」）"
+              }
+            ],
+            [
+              "によると",
+              "{天気予報|てんきよほう}によると、{明日|あした}は{雪|ゆき}だそうです。",
+              {
+                "en": "According to the weather forecast, it will snow tomorrow.",
+                "zhHant": "根據氣象預報，明天會下雪。"
+              }
+            ],
+            [
+              "によって",
+              "この{家|いえ}は{祖父|そふ}によって{建|た}てられました。",
+              {
+                "en": "This house was built by my grandfather.",
+                "zhHant": "這棟房子是我祖父蓋的。"
+              }
+            ]
           ]
         },
         {
@@ -178,9 +579,16 @@
         {
           "id": "n4-q-particles-12",
           "ja": "{日本|にほん}の{料理|りょうり}（　）{作文|さくぶん}を{書|か}きました。",
-          "options": ["によると", "について", "によって"],
+          "options": [
+            "によると",
+            "について",
+            "によって"
+          ],
           "answer": 1,
-          "translation": { "en": "I wrote an essay about Japanese food.", "zhHant": "我寫了一篇關於日本料理的作文。" },
+          "translation": {
+            "en": "I wrote an essay about Japanese food.",
+            "zhHant": "我寫了一篇關於日本料理的作文。"
+          },
           "explain": {
             "en": "Japanese food is what the essay is about, so について. によると names where information comes from, and によって marks who made something in a passive sentence.",
             "zhHant": "日本料理是作文的主題，所以用「について」。「によると」說明消息的來源；「によって」是被動句中表示做出某物的人。"
@@ -189,9 +597,17 @@
         {
           "id": "n4-q-particles-13",
           "ja": "{明日|あした}の{授業|じゅぎょう}では、{夏休|なつやす}みの{旅行|りょこう}（　）{話|はな}します。",
-          "options": ["について", "によると", "によって", "までに"],
+          "options": [
+            "について",
+            "によると",
+            "によって",
+            "までに"
+          ],
           "answer": 0,
-          "translation": { "en": "In tomorrow's class we'll talk about our summer vacation trip.", "zhHant": "明天的課要談暑假的旅行。" },
+          "translation": {
+            "en": "In tomorrow's class we'll talk about our summer vacation trip.",
+            "zhHant": "明天的課要談暑假的旅行。"
+          },
           "explain": {
             "en": "The trip is what you will talk about, so について. によると names a source of information, によって the maker in a passive sentence, and までに a deadline.",
             "zhHant": "暑假旅行是要談的內容，所以用「について」。「によると」表示消息來源，「によって」表示被動句中做出某物的人，「までに」表示期限。"
@@ -200,12 +616,127 @@
         {
           "id": "n4-q-particles-14",
           "ja": "ニュース（　）、{昨日|きのう}の{雪|ゆき}で{電車|でんしゃ}が{止|と}まりました。",
-          "options": ["によって", "について", "によると", "ずつ"],
+          "options": [
+            "によって",
+            "について",
+            "によると",
+            "ずつ"
+          ],
           "answer": 2,
-          "translation": { "en": "According to the news, the trains stopped because of yesterday's snow.", "zhHant": "根據新聞報導，昨天下雪讓電車停駛了。" },
+          "translation": {
+            "en": "According to the news, the trains stopped because of yesterday's snow.",
+            "zhHant": "根據新聞報導，昨天下雪讓電車停駛了。"
+          },
           "explain": {
             "en": "The news is where the information comes from, so によると. について means \"about\", によって marks who made something in a passive sentence, and ずつ means \"each\".",
             "zhHant": "新聞是消息的來源，所以用「によると」。「について」是『關於』，「によって」是被動句中表示做出某物的人，「ずつ」是『各、每』。"
+          }
+        },
+        {
+          "id": "n4-q-particles-26",
+          "ja": "この{橋|はし}は、{百年|ひゃくねん}{前|まえ}に{外国|がいこく}の{会社|かいしゃ}（　）{作|つく}られました。",
+          "options": [
+            "によって",
+            "によると",
+            "について",
+            "までに"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "This bridge was built a hundred years ago by a foreign company.",
+            "zhHant": "這座橋是一百年前由外國公司建造的。"
+          },
+          "explain": {
+            "en": "Who made it, in a passive sentence: によって.",
+            "zhHant": "被動句裡，建造的人用「によって」。"
+          }
+        },
+        {
+          "id": "n4-q-particles-27",
+          "ja": "{新聞|しんぶん}（　）、{今年|ことし}の{夏|なつ}はとても{暑|あつ}くなるそうです。",
+          "options": [
+            "によると",
+            "によって",
+            "について",
+            "までに"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "According to the newspaper, this summer will be very hot.",
+            "zhHant": "根據報紙，今年夏天會非常熱。"
+          },
+          "explain": {
+            "en": "Where you know it from takes によると, and そうです stands at the end.",
+            "zhHant": "消息的來源用「によると」，句尾配合「そうです」。"
+          }
+        },
+        {
+          "id": "n4-q-particles-28",
+          "ja": "{日本|にほん}の{習慣|しゅうかん}（　）{調|しら}べています。",
+          "options": [
+            "について",
+            "によると",
+            "によって",
+            "までに"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I'm looking into Japanese customs.",
+            "zhHant": "我在查有關日本習慣的事。"
+          },
+          "explain": {
+            "en": "What it is about: について.",
+            "zhHant": "查的內容、主題用「について」。"
+          }
+        },
+        {
+          "id": "n4-q-particles-29",
+          "ask": {
+            "en": "What does the sentence mean?",
+            "zhHant": "這句話是什麼意思？"
+          },
+          "ja": "{先生|せんせい}の{話|はなし}によると、{来週|らいしゅう}テストがあるそうです。",
+          "options": [
+            {
+              "en": "The teacher said that there will be a test.",
+              "zhHant": "老師說會有考試。"
+            },
+            {
+              "en": "The test is about the teacher.",
+              "zhHant": "考試的內容是老師。"
+            },
+            {
+              "en": "The teacher took the test.",
+              "zhHant": "老師去考試了。"
+            }
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "According to the teacher, there will be a test next week.",
+            "zhHant": "聽老師說，下星期有考試。"
+          },
+          "explain": {
+            "en": "によると names the one who said so.",
+            "zhHant": "「によると」說的是消息從誰那裡來。"
+          }
+        },
+        {
+          "id": "n4-q-particles-30",
+          "ja": "{習慣|しゅうかん}は、{国|くに}（　）{違|ちが}います。",
+          "options": [
+            "によって",
+            "によると",
+            "について",
+            "までに"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Customs differ from country to country.",
+            "zhHant": "習慣依國家而不同。"
+          },
+          "explain": {
+            "en": "'It depends on the country' is {国|くに}によって{違|ちが}います.",
+            "zhHant": "『依…而不同』說「〜によって{違|ちが}います」。"
           }
         }
       ]

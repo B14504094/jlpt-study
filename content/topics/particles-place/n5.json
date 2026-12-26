@@ -4,7 +4,10 @@
   "sections": [
     {
       "id": "ni-uses",
-      "title": { "en": "に: a point in time, a destination, a place of existence", "zhHant": "「に」：時間點、目的地、存在的地方" },
+      "title": {
+        "en": "に: a point in time, a destination, a place of existence",
+        "zhHant": "「に」：時間點、目的地、存在的地方"
+      },
       "blocks": [
         {
           "type": "text",
@@ -16,19 +19,108 @@
         {
           "type": "table",
           "head": [
-            { "en": "Use", "zhHant": "用法" },
-            { "en": "Example", "zhHant": "例句" },
-            { "en": "Meaning", "zhHant": "意思" }
+            {
+              "en": "Use",
+              "zhHant": "用法"
+            },
+            {
+              "en": "Example",
+              "zhHant": "例句"
+            },
+            {
+              "en": "Meaning",
+              "zhHant": "意思"
+            }
           ],
           "rows": [
-            [{ "en": "Point in time", "zhHant": "時間點" }, "{毎朝|まいあさ}{六時|ろくじ}に{起|お}きます。", { "en": "I get up at six every morning.", "zhHant": "我每天早上六點起床。" }],
-            [{ "en": "Destination", "zhHant": "目的地" }, "{来月|らいげつ}{京都|きょうと}に{行|い}きます。", { "en": "I'm going to Kyoto next month.", "zhHant": "我下個月要去京都。" }],
-            [{ "en": "Place where something is", "zhHant": "存在的地方" }, "{駅|えき}の{前|まえ}に{銀行|ぎんこう}があります。", { "en": "There is a bank in front of the station.", "zhHant": "車站前面有一家銀行。" }],
-            [{ "en": "Person who receives", "zhHant": "接受動作的對象" }, "{友達|ともだち}に{電話|でんわ}をかけます。", { "en": "I'll call my friend.", "zhHant": "我要打電話給朋友。" }],
-            [{ "en": "Purpose of going", "zhHant": "去的目的" }, "デパートに{買|か}い{物|もの}に{行|い}きます。", { "en": "I'm going to the department store to do some shopping.", "zhHant": "我要去百貨公司買東西。" }],
-            [{ "en": "Getting into or onto", "zhHant": "進入、搭乘" }, "{駅|えき}の{前|まえ}でバスに{乗|の}ります。", { "en": "I get on the bus in front of the station.", "zhHant": "我在車站前面搭公車。" }],
-            [{ "en": "How often", "zhHant": "頻率" }, "{週|しゅう}に{三回|さんかい}{泳|およ}ぎます。", { "en": "I swim three times a week.", "zhHant": "我一個星期游三次泳。" }],
-            [{ "en": "Result of なります", "zhHant": "「なります」的結果" }, "{兄|あに}は{医者|いしゃ}になりました。", { "en": "My older brother became a doctor.", "zhHant": "我哥哥當上了醫生。" }]
+            [
+              {
+                "en": "Point in time",
+                "zhHant": "時間點"
+              },
+              "{毎朝|まいあさ}{六時|ろくじ}に{起|お}きます。",
+              {
+                "en": "I get up at six every morning.",
+                "zhHant": "我每天早上六點起床。"
+              }
+            ],
+            [
+              {
+                "en": "Destination",
+                "zhHant": "目的地"
+              },
+              "{来月|らいげつ}{京都|きょうと}に{行|い}きます。",
+              {
+                "en": "I'm going to Kyoto next month.",
+                "zhHant": "我下個月要去京都。"
+              }
+            ],
+            [
+              {
+                "en": "Place where something is",
+                "zhHant": "存在的地方"
+              },
+              "{駅|えき}の{前|まえ}に{銀行|ぎんこう}があります。",
+              {
+                "en": "There is a bank in front of the station.",
+                "zhHant": "車站前面有一家銀行。"
+              }
+            ],
+            [
+              {
+                "en": "Person who receives",
+                "zhHant": "接受動作的對象"
+              },
+              "{友達|ともだち}に{電話|でんわ}をかけます。",
+              {
+                "en": "I'll call my friend.",
+                "zhHant": "我要打電話給朋友。"
+              }
+            ],
+            [
+              {
+                "en": "Purpose of going",
+                "zhHant": "去的目的"
+              },
+              "デパートに{買|か}い{物|もの}に{行|い}きます。",
+              {
+                "en": "I'm going to the department store to do some shopping.",
+                "zhHant": "我要去百貨公司買東西。"
+              }
+            ],
+            [
+              {
+                "en": "Getting into or onto",
+                "zhHant": "進入、搭乘"
+              },
+              "{駅|えき}の{前|まえ}でバスに{乗|の}ります。",
+              {
+                "en": "I get on the bus in front of the station.",
+                "zhHant": "我在車站前面搭公車。"
+              }
+            ],
+            [
+              {
+                "en": "How often",
+                "zhHant": "頻率"
+              },
+              "{週|しゅう}に{三回|さんかい}{泳|およ}ぎます。",
+              {
+                "en": "I swim three times a week.",
+                "zhHant": "我一個星期游三次泳。"
+              }
+            ],
+            [
+              {
+                "en": "Result of なります",
+                "zhHant": "「なります」的結果"
+              },
+              "{兄|あに}は{医者|いしゃ}になりました。",
+              {
+                "en": "My older brother became a doctor.",
+                "zhHant": "我哥哥當上了醫生。"
+              }
+            ]
           ]
         },
         {
@@ -43,9 +135,17 @@
         {
           "id": "n5-q-particles-place-01",
           "ja": "{明日|あした}の{朝|あさ}、{九時|くじ}（　）{来|き}ます。",
-          "options": ["に", "で", "を", "が"],
+          "options": [
+            "に",
+            "で",
+            "を",
+            "が"
+          ],
           "answer": 0,
-          "translation": { "en": "I'll come at nine tomorrow morning.", "zhHant": "我明天早上九點來。" },
+          "translation": {
+            "en": "I'll come at nine tomorrow morning.",
+            "zhHant": "我明天早上九點來。"
+          },
           "explain": {
             "en": "{九時|くじ} is a fixed point in time, so it takes に. {明日|あした}の{朝|あさ} counts from today and needs no particle.",
             "zhHant": "「{九時|くじ}」是固定的時間點，所以加「に」。「{明日|あした}の{朝|あさ}」是以今天為基準的說法，不需要助詞。"
@@ -54,19 +154,87 @@
         {
           "id": "n5-q-particles-place-02",
           "ja": "{私|わたし}は{友達|ともだち}（　）{電話|でんわ}をしました。",
-          "options": ["に", "を", "で", "が"],
+          "options": [
+            "に",
+            "を",
+            "で",
+            "が"
+          ],
           "answer": 0,
-          "translation": { "en": "I called my friend.", "zhHant": "我打了電話給朋友。" },
+          "translation": {
+            "en": "I called my friend.",
+            "zhHant": "我打了電話給朋友。"
+          },
           "explain": {
             "en": "The person who receives the call takes に. を is already used for {電話|でんわ}, and the subject is {私|わたし}は, so が does not fit.",
             "zhHant": "接電話的人用「に」表示。「を」已經用在「{電話|でんわ}」上，主語又是「{私|わたし}は」，所以也不能用「が」。"
+          }
+        },
+        {
+          "id": "n5-q-particles-place-10",
+          "ja": "{私|わたし}は{毎日|まいにち}、{十一時|じゅういちじ}（　）{寝|ね}ます。",
+          "options": [
+            "に",
+            "で",
+            "を",
+            "へ"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I go to bed at eleven every day.",
+            "zhHant": "我每天十一點睡覺。"
+          },
+          "explain": {
+            "en": "A point in time that you can read off the clock takes に.",
+            "zhHant": "幾點鐘這種時間點用「に」。"
+          }
+        },
+        {
+          "id": "n5-q-particles-place-11",
+          "ja": "{母|はは}は、{今|いま}、{部屋|へや}（　）います。",
+          "options": [
+            "に",
+            "で",
+            "を",
+            "へ"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "My mother is in her room now.",
+            "zhHant": "媽媽現在在房間裡。"
+          },
+          "explain": {
+            "en": "Where someone is takes に with います.",
+            "zhHant": "「います」表示存在的地方，用「に」。"
+          }
+        },
+        {
+          "id": "n5-q-particles-place-12",
+          "ja": "ここ（　）{名前|なまえ}を{書|か}きます。",
+          "options": [
+            "に",
+            "を",
+            "が",
+            "へ"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "You write your name here.",
+            "zhHant": "名字寫在這裡。"
+          },
+          "explain": {
+            "en": "The place where the writing ends up takes に.",
+            "zhHant": "字寫上去的地方用「に」。"
           }
         }
       ]
     },
     {
       "id": "he-direction",
-      "title": { "en": "へ, and に or へ", "zhHant": "「へ」，以及「に」和「へ」的差別" },
+      "title": {
+        "en": "へ, and に or へ",
+        "zhHant": "「へ」，以及「に」和「へ」的差別"
+      },
       "blocks": [
         {
           "type": "text",
@@ -85,23 +253,70 @@
         {
           "type": "table",
           "head": [
-            { "en": "With に", "zhHant": "用「に」" },
-            { "en": "With へ", "zhHant": "用「へ」" },
-            { "en": "Use", "zhHant": "用法" }
+            {
+              "en": "With に",
+              "zhHant": "用「に」"
+            },
+            {
+              "en": "With へ",
+              "zhHant": "用「へ」"
+            },
+            {
+              "en": "Use",
+              "zhHant": "用法"
+            }
           ],
           "rows": [
-            ["{家|いえ}に{帰|かえ}ります", "{家|いえ}へ{帰|かえ}ります", { "en": "destination: both correct", "zhHant": "目的地：兩個都對" }],
-            ["{日本|にほん}に{来|き}ました", "{日本|にほん}へ{来|き}ました", { "en": "destination: both correct", "zhHant": "目的地：兩個都對" }],
-            ["{三時|さんじ}に{会|あ}います", "✗", { "en": "time: に only", "zhHant": "時間：只能用「に」" }],
-            ["{部屋|へや}に{猫|ねこ}がいます", "✗", { "en": "place where something is: に only", "zhHant": "存在的地方：只能用「に」" }],
-            ["{先生|せんせい}に{聞|き}きます", "✗", { "en": "person: に only", "zhHant": "對象：只能用「に」" }]
+            [
+              "{家|いえ}に{帰|かえ}ります",
+              "{家|いえ}へ{帰|かえ}ります",
+              {
+                "en": "destination: both correct",
+                "zhHant": "目的地：兩個都對"
+              }
+            ],
+            [
+              "{日本|にほん}に{来|き}ました",
+              "{日本|にほん}へ{来|き}ました",
+              {
+                "en": "destination: both correct",
+                "zhHant": "目的地：兩個都對"
+              }
+            ],
+            [
+              "{三時|さんじ}に{会|あ}います",
+              "✗",
+              {
+                "en": "time: に only",
+                "zhHant": "時間：只能用「に」"
+              }
+            ],
+            [
+              "{部屋|へや}に{猫|ねこ}がいます",
+              "✗",
+              {
+                "en": "place where something is: に only",
+                "zhHant": "存在的地方：只能用「に」"
+              }
+            ],
+            [
+              "{先生|せんせい}に{聞|き}きます",
+              "✗",
+              {
+                "en": "person: に only",
+                "zhHant": "對象：只能用「に」"
+              }
+            ]
           ]
         }
       ],
       "quiz": [
         {
           "id": "n5-q-particles-place-03",
-          "ask": { "en": "In which sentence can に be replaced with へ?", "zhHant": "哪一句的「に」可以換成「へ」？" },
+          "ask": {
+            "en": "In which sentence can に be replaced with へ?",
+            "zhHant": "哪一句的「に」可以換成「へ」？"
+          },
           "options": [
             "{来年|らいねん}、{外国|がいこく}に{行|い}きます。",
             "{家|いえ}の{中|なか}に{猫|ねこ}がいます。",
@@ -113,12 +328,56 @@
             "en": "Only a destination with a verb of movement such as {行|い}きます can take へ. The other sentences use に for a place where something is, a clock time and a day.",
             "zhHant": "只有和「{行|い}きます」這類移動動詞一起用、表示目的地的「に」，才能換成「へ」。其他句子的「に」分別表示存在的地方、時刻和星期幾。"
           }
+        },
+        {
+          "id": "n5-q-particles-place-13",
+          "ja": "{来年|らいねん}、{日本|にほん}の{大学|だいがく}（　）{行|い}きます。",
+          "options": [
+            "へ",
+            "を",
+            "で",
+            "が"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Next year I am going to a university in Japan.",
+            "zhHant": "我明年要去日本的大學。"
+          },
+          "explain": {
+            "en": "へ shows where you are going. に would be right too.",
+            "zhHant": "「へ」表示去哪裡，用「に」也可以。"
+          }
+        },
+        {
+          "id": "n5-q-particles-place-14",
+          "ask": {
+            "en": "How is the particle へ read?",
+            "zhHant": "助詞「へ」怎麼唸？"
+          },
+          "ja": "{日本|にほん}へ{行|い}きます。",
+          "options": [
+            "え",
+            "へ",
+            "ね"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I'm going to Japan.",
+            "zhHant": "我要去日本。"
+          },
+          "explain": {
+            "en": "As a particle it is written へ and read え.",
+            "zhHant": "當助詞用時寫成「へ」，唸作「え」。"
+          }
         }
       ]
     },
     {
       "id": "de-uses",
-      "title": { "en": "で: where an action happens, and how", "zhHant": "「で」：動作的地點與方法" },
+      "title": {
+        "en": "で: where an action happens, and how",
+        "zhHant": "「で」：動作的地點與方法"
+      },
       "blocks": [
         {
           "type": "text",
@@ -137,17 +396,86 @@
         {
           "type": "table",
           "head": [
-            { "en": "Use", "zhHant": "用法" },
-            { "en": "Example", "zhHant": "例句" },
-            { "en": "Meaning", "zhHant": "意思" }
+            {
+              "en": "Use",
+              "zhHant": "用法"
+            },
+            {
+              "en": "Example",
+              "zhHant": "例句"
+            },
+            {
+              "en": "Meaning",
+              "zhHant": "意思"
+            }
           ],
           "rows": [
-            [{ "en": "Place of an action", "zhHant": "動作的地點" }, "{駅|えき}の{前|まえ}で{友達|ともだち}を{待|ま}ちます。", { "en": "I'll wait for my friend in front of the station.", "zhHant": "我在車站前面等朋友。" }],
-            [{ "en": "Tool", "zhHant": "工具" }, "ボールペンで{名前|なまえ}を{書|か}いてください。", { "en": "Please write your name with a ballpoint pen.", "zhHant": "請用原子筆寫名字。" }],
-            [{ "en": "Vehicle", "zhHant": "交通工具" }, "{毎日|まいにち}{自転車|じてんしゃ}で{学校|がっこう}に{行|い}きます。", { "en": "I go to school by bicycle every day.", "zhHant": "我每天騎腳踏車上學。" }],
-            [{ "en": "Language", "zhHant": "語言" }, "{英語|えいご}で{手紙|てがみ}を{書|か}きました。", { "en": "I wrote a letter in English.", "zhHant": "我用英文寫了一封信。" }],
-            [{ "en": "Total", "zhHant": "總數" }, "{全部|ぜんぶ}でいくらですか。", { "en": "How much is it altogether?", "zhHant": "全部多少錢？" }],
-            [{ "en": "Group or area", "zhHant": "範圍" }, "{日本|にほん}で{一番|いちばん}{高|たか}い{山|やま}は{富士山|ふじさん}です。", { "en": "The highest mountain in Japan is Mount Fuji.", "zhHant": "日本最高的山是富士山。" }]
+            [
+              {
+                "en": "Place of an action",
+                "zhHant": "動作的地點"
+              },
+              "{駅|えき}の{前|まえ}で{友達|ともだち}を{待|ま}ちます。",
+              {
+                "en": "I'll wait for my friend in front of the station.",
+                "zhHant": "我在車站前面等朋友。"
+              }
+            ],
+            [
+              {
+                "en": "Tool",
+                "zhHant": "工具"
+              },
+              "ボールペンで{名前|なまえ}を{書|か}いてください。",
+              {
+                "en": "Please write your name with a ballpoint pen.",
+                "zhHant": "請用原子筆寫名字。"
+              }
+            ],
+            [
+              {
+                "en": "Vehicle",
+                "zhHant": "交通工具"
+              },
+              "{毎日|まいにち}{自転車|じてんしゃ}で{学校|がっこう}に{行|い}きます。",
+              {
+                "en": "I go to school by bicycle every day.",
+                "zhHant": "我每天騎腳踏車上學。"
+              }
+            ],
+            [
+              {
+                "en": "Language",
+                "zhHant": "語言"
+              },
+              "{英語|えいご}で{手紙|てがみ}を{書|か}きました。",
+              {
+                "en": "I wrote a letter in English.",
+                "zhHant": "我用英文寫了一封信。"
+              }
+            ],
+            [
+              {
+                "en": "Total",
+                "zhHant": "總數"
+              },
+              "{全部|ぜんぶ}でいくらですか。",
+              {
+                "en": "How much is it altogether?",
+                "zhHant": "全部多少錢？"
+              }
+            ],
+            [
+              {
+                "en": "Group or area",
+                "zhHant": "範圍"
+              },
+              "{日本|にほん}で{一番|いちばん}{高|たか}い{山|やま}は{富士山|ふじさん}です。",
+              {
+                "en": "The highest mountain in Japan is Mount Fuji.",
+                "zhHant": "日本最高的山是富士山。"
+              }
+            ]
           ]
         }
       ],
@@ -155,9 +483,17 @@
         {
           "id": "n5-q-particles-place-04",
           "ja": "{毎朝|まいあさ}、{電車|でんしゃ}（　）{会社|かいしゃ}に{行|い}きます。",
-          "options": ["で", "に", "を", "と"],
+          "options": [
+            "で",
+            "に",
+            "を",
+            "と"
+          ],
           "answer": 0,
-          "translation": { "en": "Every morning I go to work by train.", "zhHant": "我每天早上搭電車去公司。" },
+          "translation": {
+            "en": "Every morning I go to work by train.",
+            "zhHant": "我每天早上搭電車去公司。"
+          },
           "explain": {
             "en": "The way you travel takes で. に is already marking the destination, {会社|かいしゃ}に.",
             "zhHant": "搭乘的交通工具用「で」表示。目的地已經用「{会社|かいしゃ}に」表示了。"
@@ -165,25 +501,112 @@
         },
         {
           "id": "n5-q-particles-place-05",
-          "ask": { "en": "What does this sentence mean?", "zhHant": "這句話是什麼意思？" },
+          "ask": {
+            "en": "What does this sentence mean?",
+            "zhHant": "這句話是什麼意思？"
+          },
           "ja": "{二人|ふたり}で{二千円|にせんえん}です。",
           "options": [
-            { "en": "It's 2,000 yen for the two of us together.", "zhHant": "兩個人一共兩千日圓。" },
-            { "en": "Each person pays 2,000 yen.", "zhHant": "每個人各付兩千日圓。" },
-            { "en": "It's 2,000 yen at the restaurant.", "zhHant": "在餐廳是兩千日圓。" },
-            { "en": "Only one of them pays 2,000 yen.", "zhHant": "只有其中一個人付兩千日圓。" }
+            {
+              "en": "It's 2,000 yen for the two of us together.",
+              "zhHant": "兩個人一共兩千日圓。"
+            },
+            {
+              "en": "Each person pays 2,000 yen.",
+              "zhHant": "每個人各付兩千日圓。"
+            },
+            {
+              "en": "It's 2,000 yen at the restaurant.",
+              "zhHant": "在餐廳是兩千日圓。"
+            },
+            {
+              "en": "Only one of them pays 2,000 yen.",
+              "zhHant": "只有其中一個人付兩千日圓。"
+            }
           ],
           "answer": 0,
           "explain": {
             "en": "{二人|ふたり}で adds the people up into one total. \"2,000 yen each\" would be {一人|ひとり}{二千円|にせんえん}です.",
             "zhHant": "「{二人|ふたり}で」是把人數加起來算總數。『每個人』要說「{一人|ひとり}{二千円|にせんえん}です」。"
           }
+        },
+        {
+          "id": "n5-q-particles-place-15",
+          "ja": "{手|て}（　）パンを{食|た}べます。",
+          "options": [
+            "で",
+            "を",
+            "に",
+            "が"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I eat bread with my hands.",
+            "zhHant": "我用手吃麵包。"
+          },
+          "explain": {
+            "en": "What you do it with takes で.",
+            "zhHant": "用什麼來做，用「で」。"
+          }
+        },
+        {
+          "id": "n5-q-particles-place-16",
+          "ja": "{日本語|にほんご}（　）{名前|なまえ}を{書|か}きます。",
+          "options": [
+            "で",
+            "を",
+            "が",
+            "へ"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I write my name in Japanese.",
+            "zhHant": "我用日文寫名字。"
+          },
+          "explain": {
+            "en": "The language you use takes で.",
+            "zhHant": "使用的語言用「で」。"
+          }
+        },
+        {
+          "id": "n5-q-particles-place-17",
+          "ask": {
+            "en": "What does the sentence mean?",
+            "zhHant": "這句話是什麼意思？"
+          },
+          "ja": "{三|みっ}つで{五百円|ごひゃくえん}です。",
+          "options": [
+            {
+              "en": "Three together cost 500 yen.",
+              "zhHant": "三個加起來五百日圓。"
+            },
+            {
+              "en": "Each one costs 500 yen.",
+              "zhHant": "一個五百日圓。"
+            },
+            {
+              "en": "It costs 500 yen at three o'clock.",
+              "zhHant": "三點的時候五百日圓。"
+            }
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "They are 500 yen for three.",
+            "zhHant": "三個五百日圓。"
+          },
+          "explain": {
+            "en": "で after a number: all of them together.",
+            "zhHant": "數量後面的「で」表示合計。"
+          }
         }
       ]
     },
     {
       "id": "ni-vs-de",
-      "title": { "en": "に or で: where something is, where something happens", "zhHant": "「に」和「で」：存在的地方與動作的地點" },
+      "title": {
+        "en": "に or で: where something is, where something happens",
+        "zhHant": "「に」和「で」：存在的地方與動作的地點"
+      },
       "blocks": [
         {
           "type": "text",
@@ -195,15 +618,60 @@
         {
           "type": "table",
           "head": [
-            { "en": "に: being there", "zhHant": "「に」：存在" },
-            { "en": "Meaning", "zhHant": "意思" },
-            { "en": "で: doing something there", "zhHant": "「で」：做動作" },
-            { "en": "Meaning", "zhHant": "意思" }
+            {
+              "en": "に: being there",
+              "zhHant": "「に」：存在"
+            },
+            {
+              "en": "Meaning",
+              "zhHant": "意思"
+            },
+            {
+              "en": "で: doing something there",
+              "zhHant": "「で」：做動作"
+            },
+            {
+              "en": "Meaning",
+              "zhHant": "意思"
+            }
           ],
           "rows": [
-            ["{図書館|としょかん}に{本|ほん}がたくさんあります", { "en": "There are lots of books in the library.", "zhHant": "圖書館裡有很多書。" }, "{図書館|としょかん}で{本|ほん}を{読|よ}みます", { "en": "I read books in the library.", "zhHant": "我在圖書館看書。" }],
-            ["{公園|こうえん}に{子供|こども}がいます", { "en": "There are children in the park.", "zhHant": "公園裡有小孩。" }, "{公園|こうえん}で{子供|こども}が{遊|あそ}んでいます", { "en": "Children are playing in the park.", "zhHant": "小孩在公園裡玩。" }],
-            ["{東京|とうきょう}に{住|す}んでいます", { "en": "I live in Tokyo.", "zhHant": "我住在東京。" }, "{東京|とうきょう}で{働|はたら}いています", { "en": "I work in Tokyo.", "zhHant": "我在東京工作。" }]
+            [
+              "{図書館|としょかん}に{本|ほん}がたくさんあります",
+              {
+                "en": "There are lots of books in the library.",
+                "zhHant": "圖書館裡有很多書。"
+              },
+              "{図書館|としょかん}で{本|ほん}を{読|よ}みます",
+              {
+                "en": "I read books in the library.",
+                "zhHant": "我在圖書館看書。"
+              }
+            ],
+            [
+              "{公園|こうえん}に{子供|こども}がいます",
+              {
+                "en": "There are children in the park.",
+                "zhHant": "公園裡有小孩。"
+              },
+              "{公園|こうえん}で{子供|こども}が{遊|あそ}んでいます",
+              {
+                "en": "Children are playing in the park.",
+                "zhHant": "小孩在公園裡玩。"
+              }
+            ],
+            [
+              "{東京|とうきょう}に{住|す}んでいます",
+              {
+                "en": "I live in Tokyo.",
+                "zhHant": "我住在東京。"
+              },
+              "{東京|とうきょう}で{働|はたら}いています",
+              {
+                "en": "I work in Tokyo.",
+                "zhHant": "我在東京工作。"
+              }
+            ]
           ]
         },
         {
@@ -218,9 +686,17 @@
         {
           "id": "n5-q-particles-place-06",
           "ja": "{駅|えき}の{近|ちか}く（　）{大|おお}きいデパートがあります。",
-          "options": ["に", "で", "を", "へ"],
+          "options": [
+            "に",
+            "で",
+            "を",
+            "へ"
+          ],
           "answer": 0,
-          "translation": { "en": "There is a big department store near the station.", "zhHant": "車站附近有一家很大的百貨公司。" },
+          "translation": {
+            "en": "There is a big department store near the station.",
+            "zhHant": "車站附近有一家很大的百貨公司。"
+          },
           "explain": {
             "en": "あります says where something is, so the place takes に. で would need an action, or an event such as a party.",
             "zhHant": "「あります」表示東西存在的地方，所以用「に」。「で」要配合動作，或是派對之類的活動。"
@@ -229,9 +705,17 @@
         {
           "id": "n5-q-particles-place-07",
           "ja": "いつもあの{店|みせ}（　）コーヒーを{飲|の}みます。",
-          "options": ["で", "に", "を", "が"],
+          "options": [
+            "で",
+            "に",
+            "を",
+            "が"
+          ],
           "answer": 0,
-          "translation": { "en": "I always have coffee at that shop.", "zhHant": "我總是在那家店喝咖啡。" },
+          "translation": {
+            "en": "I always have coffee at that shop.",
+            "zhHant": "我總是在那家店喝咖啡。"
+          },
           "explain": {
             "en": "Drinking is an action, so the place where it happens takes で. に would only fit a verb of being there or of going there.",
             "zhHant": "喝咖啡是動作，所以動作的地點用「で」。「に」只能配合表示存在或前往的動詞。"
@@ -239,7 +723,10 @@
         },
         {
           "id": "n5-q-particles-place-08",
-          "ask": { "en": "Which sentence is correct?", "zhHant": "哪一句正確？" },
+          "ask": {
+            "en": "Which sentence is correct?",
+            "zhHant": "哪一句正確？"
+          },
           "options": [
             "{私|わたし}は{学校|がっこう}で{勉強|べんきょう}します。",
             "{私|わたし}は{学校|がっこう}に{勉強|べんきょう}します。",
@@ -251,12 +738,70 @@
             "en": "Studying is an action, so {学校|がっこう}で. Watching TV is an action too, so the room takes で, not に, and so does the place where you do homework.",
             "zhHant": "念書是動作，所以說「{学校|がっこう}で」。看電視也是動作，房間後面要用「で」，不是「に」；寫作業的地方也要用「で」。"
           }
+        },
+        {
+          "id": "n5-q-particles-place-18",
+          "ja": "{駅|えき}（　）{新|あたら}しい{本|ほん}を{買|か}いました。",
+          "options": [
+            "で",
+            "に",
+            "を",
+            "が"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I bought a new book at the station.",
+            "zhHant": "我在車站買了新書。"
+          },
+          "explain": {
+            "en": "Buying is something you do, so the place takes で.",
+            "zhHant": "買書是動作，動作的地點用「で」。"
+          }
+        },
+        {
+          "id": "n5-q-particles-place-19",
+          "ja": "{学校|がっこう}の{前|まえ}（　）、{大|おお}きい{木|き}があります。",
+          "options": [
+            "に",
+            "で",
+            "を",
+            "へ"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "There is a big tree in front of the school.",
+            "zhHant": "學校前面有一棵大樹。"
+          },
+          "explain": {
+            "en": "Where something is takes に with あります.",
+            "zhHant": "「あります」表示存在的地方，用「に」。"
+          }
+        },
+        {
+          "id": "n5-q-particles-place-20",
+          "ask": {
+            "en": "Which sentence is right?",
+            "zhHant": "哪一句正確？"
+          },
+          "options": [
+            "{父|ちち}は{会社|かいしゃ}にいます。",
+            "{父|ちち}は{会社|かいしゃ}でいます。",
+            "{父|ちち}は{会社|かいしゃ}をいます。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "います says where someone is, so the place takes に.",
+            "zhHant": "「います」說的是人在哪裡，地點用「に」。"
+          }
         }
       ]
     },
     {
       "id": "kara-made",
-      "title": { "en": "から and まで: from and until", "zhHant": "「から」和「まで」：從……到……" },
+      "title": {
+        "en": "から and まで: from and until",
+        "zhHant": "「から」和「まで」：從……到……"
+      },
       "blocks": [
         {
           "type": "text",
@@ -268,10 +813,26 @@
         {
           "type": "examples",
           "items": [
-            { "ja": "{銀行|ぎんこう}は{三時|さんじ}までです。", "en": "The bank is open until three.", "zhHant": "銀行營業到三點。" },
-            { "ja": "{授業|じゅぎょう}は{月曜日|げつようび}から{金曜日|きんようび}までです。", "en": "Classes are from Monday to Friday.", "zhHant": "課程是從星期一到星期五。" },
-            { "ja": "{東京|とうきょう}から{京都|きょうと}まで{電車|でんしゃ}で{行|い}きました。", "en": "I went from Tokyo to Kyoto by train.", "zhHant": "我從東京搭電車到京都。" },
-            { "ja": "{国|くに}の{母|はは}から{荷物|にもつ}が{来|き}ました。", "en": "A parcel came from my mother back home.", "zhHant": "家鄉的媽媽寄來了包裹。" }
+            {
+              "ja": "{銀行|ぎんこう}は{三時|さんじ}までです。",
+              "en": "The bank is open until three.",
+              "zhHant": "銀行營業到三點。"
+            },
+            {
+              "ja": "{授業|じゅぎょう}は{月曜日|げつようび}から{金曜日|きんようび}までです。",
+              "en": "Classes are from Monday to Friday.",
+              "zhHant": "課程是從星期一到星期五。"
+            },
+            {
+              "ja": "{東京|とうきょう}から{京都|きょうと}まで{電車|でんしゃ}で{行|い}きました。",
+              "en": "I went from Tokyo to Kyoto by train.",
+              "zhHant": "我從東京搭電車到京都。"
+            },
+            {
+              "ja": "{国|くに}の{母|はは}から{荷物|にもつ}が{来|き}ました。",
+              "en": "A parcel came from my mother back home.",
+              "zhHant": "家鄉的媽媽寄來了包裹。"
+            }
           ]
         }
       ],
@@ -279,12 +840,58 @@
         {
           "id": "n5-q-particles-place-09",
           "ja": "{仕事|しごと}は{月曜日|げつようび}から{金曜日|きんようび}（　）です。",
-          "options": ["まで", "から", "に", "で"],
+          "options": [
+            "まで",
+            "から",
+            "に",
+            "で"
+          ],
           "answer": 0,
-          "translation": { "en": "Work is from Monday to Friday.", "zhHant": "工作是從星期一到星期五。" },
+          "translation": {
+            "en": "Work is from Monday to Friday.",
+            "zhHant": "工作是從星期一到星期五。"
+          },
           "explain": {
             "en": "から gives the start and まで the end. まで can be followed directly by です; に and で cannot.",
             "zhHant": "「から」表示開始，「まで」表示結束。「まで」後面可以直接接「です」，「に」和「で」不行。"
+          }
+        },
+        {
+          "id": "n5-q-particles-place-21",
+          "ja": "この{店|みせ}は、{九時|くじ}（　）{五時|ごじ}までです。",
+          "options": [
+            "から",
+            "まで",
+            "に",
+            "で"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "This shop is open from nine to five.",
+            "zhHant": "這家店從九點開到五點。"
+          },
+          "explain": {
+            "en": "から is the beginning, まで the end.",
+            "zhHant": "「から」是開始，「まで」是結束。"
+          }
+        },
+        {
+          "id": "n5-q-particles-place-22",
+          "ja": "うちから{駅|えき}（　）、{車|くるま}で{十分|じゅっぷん}です。",
+          "options": [
+            "まで",
+            "から",
+            "で",
+            "を"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "It is ten minutes by car from my home to the station.",
+            "zhHant": "從我家到車站，開車要十分鐘。"
+          },
+          "explain": {
+            "en": "The end of the way takes まで.",
+            "zhHant": "路程的終點用「まで」。"
           }
         }
       ]

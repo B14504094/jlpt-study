@@ -636,7 +636,9 @@ console.table(rows)
 
 if (problems.length) {
   console.error(`\n✗ ${problems.length} problem(s):`)
-  for (const p of problems.slice(0, 80)) console.error(`  - ${p}`)
+  // What only waits for the judges comes last.
+  const waits = (p: string) => Number(p.startsWith('judged: '))
+  for (const p of [...problems].sort((a, b) => waits(a) - waits(b)).slice(0, 80)) console.error(`  - ${p}`)
   if (problems.length > 80) console.error(`  … and ${problems.length - 80} more`)
   process.exit(1)
 }
