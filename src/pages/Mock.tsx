@@ -12,6 +12,8 @@ import { allowNextLeave, useLeaveGuard } from '../components/leaveGuard.ts'
 import { useForgetRoute, useResumable } from '../lib/resume.ts'
 import { useJapaneseVoice } from '../lib/speech.ts'
 import type { ChoiceQuestion } from '../lib/types.ts'
+import { seenTexts } from '../lib/seenTexts.ts'
+import { useAsked } from '../store/asked.ts'
 import { useProgress } from '../store/progress.ts'
 import { CheckIcon } from '../components/icons.tsx'
 import { LangText } from '../components/Loc.tsx'
@@ -68,7 +70,7 @@ function MockBody({ data, guide }: { data: LevelData; guide: Guide }) {
   const { start, busy, error } = useStart(async () => {
     const seed = randomSeed()
     await loadOptions([...data.vocab, ...data.grammar])
-    const sections = buildMock(data, info, mulberry32(seed)).filter((s) => s.parts.length > 0)
+    const sections = buildMock(data, info, mulberry32(seed), seenTexts(useAsked.getState().texts, useProgress.getState().done)).filter((s) => s.parts.length > 0)
     setRun({ seed, sections, at: 0, answers: new Map(), pause: false })
     window.scrollTo(0, 0)
   })

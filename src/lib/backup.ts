@@ -8,6 +8,7 @@ import type { ProgressState } from '../store/progress.ts'
 import type { SettingsState } from '../store/settings.ts'
 import type { AskedMap } from './asked.ts'
 import { CITIES } from './exams.ts'
+import type { TextMap } from './seenTexts.ts'
 import { MIN_EASE, dayNumber } from './srs.ts'
 
 const levelSchema = z.enum(LEVELS)
@@ -64,6 +65,8 @@ export const ExportSchema = z.object({
     .optional(),
   // Which questions were asked, when and how it went (lib/asked.ts); older exports do not have it.
   asked: z.record(z.string(), z.number()).optional(),
+  // Which reading texts and recordings were met, and when (lib/seenTexts.ts); older exports do not have it.
+  texts: z.record(z.string(), z.number()).optional(),
   progress: z.object({
     cards: z.record(z.string(), cardSchema),
     // `t` (the kind of question it was missed in) was added with the mixed question types.
@@ -90,7 +93,7 @@ export const ExportSchema = z.object({
 })
 export type ExportFile = z.infer<typeof ExportSchema>
 
-export function buildExport(progress: ProgressState, settings: SettingsState, now = new Date(), drill?: DrillSettings, asked?: AskedMap): ExportFile {
+export function buildExport(progress: ProgressState, settings: SettingsState, now = new Date(), drill?: DrillSettings, asked?: AskedMap, texts?: TextMap): ExportFile {
   return {
     app: 'jlpt-study',
     version: 8,
@@ -98,6 +101,7 @@ export function buildExport(progress: ProgressState, settings: SettingsState, no
     settings: { ...settings },
     ...(drill ? { drill: { ...drill } } : {}),
     ...(asked && Object.keys(asked).length ? { asked: { ...asked } } : {}),
+    ...(texts && Object.keys(texts).length ? { texts: { ...texts } } : {}),
     progress: {
       cards: progress.cards,
       mistakes: progress.mistakes,
@@ -129,7 +133,7 @@ export function parseExport(textIn: string): ExportFile | undefined {
 
 /** Save the progress and settings as a JSON file download. */
 export function downloadExport(progress: ProgressState, settings: SettingsState, fileDay: string) {
-  downloadJson(buildExport(progress, settings, new Date(), cleanDrill(useDrill.getState()), useAsked.getState().map), `jlpt-study-progress-${fileDay}.json`)
+  downloadJson(buildExport(progress, settings, new Date(), cleanDrill(useDrill.getState()), useAsked.getState().map, useAsked.getState().texts), `jlpt-study-progress-${fileDay}.json`)
 }
 
 /** Save some data as a JSON file download. */

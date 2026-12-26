@@ -13,6 +13,7 @@ import { ReportButton } from '../components/report.tsx'
 import { listeningQuestion, passageQuestions, passageView, clozeQuestions } from '../lib/reading.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import type { McQuestion, PassageView } from '../lib/types.ts'
+import { useSeen } from '../store/asked.ts'
 import { useProgress } from '../store/progress.ts'
 import { Ja } from '../components/Ja.tsx'
 import { LangText, Loc, Name } from '../components/Loc.tsx'
@@ -151,6 +152,7 @@ function ReadingRun({ data, id }: { data: SkillData; id: string }) {
   const touchDay = useProgress((s) => s.touchDay)
   const passage = data.reading?.passages.find((p) => p.id === id)
   const cloze = data.reading?.cloze.find((c) => c.id === id)
+  useSeen((passage ?? cloze)?.id)
   const format: ManifestReading | undefined = passage ? passage.format : cloze ? 'cloze' : undefined
   // The options are shuffled; the seed stays the same while one run is open and changes when the learner practises again.
   const [seed, setSeed] = useState(randomSeed)
@@ -279,6 +281,7 @@ function ListeningRun({ data, id }: { data: SkillData; id: string }) {
   const touchDay = useProgress((s) => s.touchDay)
   const lang = useLang()
   const item = data.listening.find((i) => i.id === id)
+  useSeen(item?.id)
   const q = useMemo(() => (item ? listeningQuestion(item) : undefined), [item])
   const [selected, setSelected] = useState<number | null>(null)
   if (!item || !q) return <NotFound />

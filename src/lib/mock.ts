@@ -32,6 +32,7 @@ import {
 import { grammarFillQuestion, grammarOrderQuestion } from './questions.ts'
 import { clozeQuestions, listeningQuestion, passageQuestions } from './reading.ts'
 import { sample, shuffle, type Rng } from './rng.ts'
+import { NEVER_SEEN, unseenFirst, type SeenAt } from './seenTexts.ts'
 import type { ChoiceQuestion } from './types.ts'
 
 export type GuideLevel = Guide['levels'][number]
@@ -146,8 +147,11 @@ export interface MockSection {
   parts: MockPart[]
 }
 
-/** Build one mock exam. Item types without enough content get fewer questions. */
-export function buildMock(content: MockContent, guide: GuideLevel, rng: Rng): MockSection[] {
+/**
+ * Build one mock exam. Item types without enough content get fewer questions. The texts and recordings are those the
+ * learner has never met, then those met longest ago.
+ */
+export function buildMock(content: MockContent, guide: GuideLevel, rng: Rng, seenAt: SeenAt = NEVER_SEEN): MockSection[] {
   const { level, vocab, grammar, checkpoint, reading, listening } = content
   const usedWords = new Set<string>()
   const usedPoints = new Set<string>()
@@ -177,6 +181,7 @@ export function buildMock(content: MockContent, guide: GuideLevel, rng: Rng): Mo
     }
     return out
   }
+  const texts = <T extends { id: string }>(list: readonly T[], n: number) => unseenFirst(list, seenAt, rng).slice(0, n)
   const pick = <T>(list: readonly T[]) => list[Math.floor(rng() * list.length)]
 
   const make = (t: ItemType, n: number): ChoiceQuestion[] => {
@@ -206,12 +211,12 @@ export function buildMock(content: MockContent, guide: GuideLevel, rng: Rng): Mo
         return sample(checkpoint?.wordFormation ?? [], n, rng).map((w) => wordFormationQuestion(w, rng))
       default: {
         const passage = PASSAGE_FORMAT[t]
-        if (passage === 'cloze') return sample(reading?.cloze ?? [], n, rng).flatMap((c) => clozeQuestions(c, rng))
+        if (passage === 'cloze') return texts(reading?.cloze ?? [], n).flatMap((c) => clozeQuestions(c, rng))
         if (passage) {
-          return sample(reading?.passages.filter((p) => p.format === passage) ?? [], n, rng).flatMap((p) => passageQuestions(p, rng))
+          return texts(reading?.passages.filter((p) => p.format === passage) ?? [], n).flatMap((p) => passageQuestions(p, rng))
         }
         const format = LISTENING_FORMAT[t]
-        return sample(listening.filter((i) => i.format === format), n, rng).map(listeningQuestion)
+        return texts(listening.filter((i) => i.format === format), n).map(listeningQuestion)
       }
     }
   }

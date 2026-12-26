@@ -2,6 +2,68 @@
 
 Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with every module** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study): foundations (kana, pronunciation, sentence basics), kanji, vocabulary, grammar, conjugation, the core and expression topics, reading, listening, the JLPT guide, a timed mock exam (N4 adds 用法 usage items, N2 adds 語形成 word formation) and the study path. All five levels are done; what is left is native review (see "For native review" under each phase).
 
+## FEWER REPEATS IN READING, LISTENING AND MOCKS (received 2026-12-27, night; the user is asleep)
+
+Four parts in order, each live before the next one starts, without asking. Branch `content-questions`. At most 2 subagents, on Sonnet.
+
+- [ ] Part 1: mocks take unseen texts and recordings first. Tag `before-fresh-mocks`
+- [ ] Part 2: N5 and N4: exam-only sets for two mocks, twice the practice
+- [ ] Part 3: short lessons, and topic chapters with 10 of up to 24 questions
+- [ ] Part 4: N3, N2, N1: exam-only sets for one mock, then twice the practice
+
+**Where to continue:** the first part above without a tick; what is done of it is written below.
+
+### Part 1, as built
+
+- `src/lib/seenTexts.ts`: which reading texts, cloze texts and recordings were met, id and minute, in `jlpt.asked.v1` beside the asked questions (`texts`; older saves have none, the export file has it as an optional field). A text counts as met once it is on the screen: its own page, a quiz, a mock. Finished steps from before count at the time they were finished, so nobody starts from zero.
+- `buildMock(..., seenAt)` sorts the texts of each kind: never met, then met longest ago. Only what was on the screen is remembered: a mock left before its listening section keeps those recordings new.
+- Words and grammar in a mock are drawn as before (thousands of questions). No message anywhere.
+- Tests: `tests/seen-texts.test.ts` (six mocks in a row at every level), `e2e/fresh-mocks.spec.ts`.
+
+The request, word for word:
+
+> Reading, listening and the mock tests repeat too much. I am asleep, so do not stop to ask me anything. Do the four parts in order, put each one live, then start the next without waiting. If something is unclear, choose the safer way and write it in the report. At most 2 subagents, on Sonnet.
+>
+> THE PROBLEM
+> mock.ts takes reading and listening from the same files as the practice pages. N5 has 9 passages, 2 cloze texts and 29 listening items; one mock uses 4, 1 and 24 of them. So a second mock is mostly the same, and the learner has already practised the same texts.
+>
+> PART 1: MOCKS TAKE UNSEEN ITEMS FIRST (no new content)
+> 1. Remember which reading and listening items a learner has seen, in practice and in mocks. A mock takes unseen ones first, then the ones seen longest ago.
+> 2. Do not show any message about questions they have done before.
+> 3. Old results and saved progress stay as they are.
+>
+> PART 2: N5 AND N4, NEW TEXTS
+> 1. Exam-only sets: enough new reading, cloze and listening for 2 full mocks per level, with the numbers in guide.json. For N5 that is 8 passages, 2 cloze texts and 48 listening items; for N4 10, 2 and 56. They never appear in practice. The first two mocks use one set each; later ones mix, longest ago first.
+> 2. Practice: write as many new passages, cloze texts and listening items as there are now, so the supply doubles. The path steps keep the items they have, so nobody loses a finished step. The new ones come as 「再練一組」 on the reading and listening pages, unseen first.
+>
+> PART 3: SHORT LESSONS AND TOPIC CHAPTERS
+> 1. Bring these lessons to at least 75 different questions each: N4 grammar 8 (35 now) and 9 (39), N5 grammar 13 (55), N4 words 34 (58), N3 words 106 (35).
+> 2. Topic chapters ask all their 8 to 20 questions every time. For these chapters, write up to 24 questions per level: 的, 了, 如果, 好像, 被／讓, particles, transitivity, giving-receiving, counters, keigo, polite-plain (N5 and N4 only). Ask 10 per round, unseen first, and use the asked-question memory for all topic chapters. A chapter that is finished stays finished.
+>
+> PART 4: N3, N2, N1
+> The same as Part 2, with exam-only sets for 1 full mock per level first. Then double the practice supply, if there are tokens left.
+>
+> QUALITY
+> - Everything new goes through the two judges with planted bad items. Exactly one right answer, and it must follow from the text, not from general knowledge.
+> - Only words and grammar of that level or below; anything else gets a gloss. Lengths and question styles like the official samples, but all original: never copy or rewrite real JLPT questions or published books.
+> - Different situations each time (shop, station, school, work, weather, family, notices, messages). Not the same story with other names. No sensitive or controversial topics.
+> - Natural Japanese and natural Taiwan Chinese. Right answers spread evenly over the positions, and not always the longest option.
+> - Listening must work by ear alone with the device voice: no two speakers who sound the same without names, no homophones that decide the answer.
+> - Read every new item yourself once as a learner. Drop weak ones instead of keeping the number.
+>
+> TESTS
+> - A learner who has done all practice and takes two N5 mocks: 0 reading or listening items seen before in either one. The same for N4, and for one mock in N3 to N1 after Part 4.
+> - Exam-only items never show up in practice, reviews, search or custom quizzes.
+> - npx tsx scripts/repeat-rate.ts: no lesson in N5 or N4 below 5 rounds of different questions. Add topic chapters, reading, listening and mocks to that script.
+> - Keep the limits on files per page. Offline works. No split words, no sideways scroll at 360 px.
+>
+> RULES
+> - Tag before each part. All tests pass, deploy, run the live smoke suite once per part, roll back if it fails. Never force-push.
+> - Commit often and update PROGRESS.md as you go. If tokens run out, nothing half-finished may be live, and PROGRESS.md must say exactly where to continue.
+> - If a part fails twice, roll it back, note why, and go on with the next one.
+> - Keep all ids and everyone's saved progress working.
+> - Final report: short, plain words, with a table of the numbers before and after, and anything you left out.
+
 ## THREE SMALL FIXES: MARKS, 診る, N5 STAGES (received 2026-12-26, afternoon)
 
 - [x] 1. ✗ and ○ stay with the start of their sentence (`opening` in `src/components/Loc.tsx`, for every explanation in both languages): the mark and the 「 are one piece that does not wrap; in English the space after the mark does not break. A sentence still wraps after its first part. `e2e/line-breaks.spec.ts` (25 pages at 320, 360 and 390 px in the newest Chrome, an older one and Safari's engine; all six tests fail on the version before). Looked at once besides: all 184 pages with such marks, 1,899 marks, none alone, nothing scrolls sideways.

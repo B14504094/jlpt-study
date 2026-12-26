@@ -59,7 +59,7 @@ export function SettingsPage() {
       useProgress.getState().replace({ ...parsed.progress, unlocked: [...new Set(['N5' as const, ...parsed.progress.unlocked])] })
       // Display preferences travel with the file; the language in use on this device stays.
       if (parsed.settings) s.set({ ...parsed.settings, lang: s.lang })
-      useAsked.getState().replace(parsed.asked)
+      useAsked.getState().replace(parsed.asked, parsed.texts)
       forgetSeen()
       if (parsed.drill) useDrill.getState().set(cleanDrill(parsed.drill as Partial<DrillSettings>))
       // The store saves synchronously; a refused write (storage full) leaves the import in memory only.

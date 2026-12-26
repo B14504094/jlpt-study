@@ -11,7 +11,8 @@ import { practiceType } from '../lib/practiceTypes.ts'
 import { readResume, useForgetOnUnmount, useForgetRoute, useRouteKey, writeResume } from '../lib/resume.ts'
 import { gradeFromAnswer, type Grade } from '../lib/srs.ts'
 import type { Question } from '../lib/types.ts'
-import { beginRound, useAsked } from '../store/asked.ts'
+import { beginRound, useAsked, useSeen } from '../store/asked.ts'
+import { textOf } from '../lib/seenTexts.ts'
 import { useProgress } from '../store/progress.ts'
 import { ConjItemRow } from './conj.tsx'
 import { Feedback, type Outcome } from './Feedback.tsx'
@@ -135,6 +136,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
   const total = deck ? deck.total : questions.length
   const done = stopped || index >= total
   const q = (deck ? deck.at(index) : questions[index])!
+  useSeen(done ? undefined : textOf(q))
   const latestDeck = useRef(deck)
   latestDeck.current = deck
   useLeaveGuard(!deck && !done && results.length > 0, t('practice.leaveConfirm'))

@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router'
 import { num, useLang, useT, type Key } from '../i18n/index.ts'
+import { useSeen } from '../store/asked.ts'
 import { useProgress } from '../store/progress.ts'
+import { textOf } from '../lib/seenTexts.ts'
 import { secondsLeft } from '../lib/clock.ts'
 import { chosenText, reportable } from '../lib/reports.ts'
 import { ReportButton } from './report.tsx'
@@ -184,6 +186,7 @@ export function Test<A extends TestAnswer = number | null>({ questions, deck, mi
   }, [])
 
   const q = at(index)
+  useSeen(textOf(q))
   const select = (i: TestAnswer) => setAnswers((a) => (a[index] === i ? a : a.map((x, k) => (k === index ? i : x))))
   // Typed text, or tiles in order: an empty answer is no answer.
   const keep = (s: string) => select(s.trim() ? s : null)
