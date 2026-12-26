@@ -10,8 +10,8 @@ Rollback tag: `before-no-countdown` on `b3fa85c`. Branch `content-questions`. It
 - [x] 2. The line with the steps a week needed is gone, with its code and tests
 - [x] 3. `beforeExam` in `src/lib/estimate.ts` says which level is sure and which is possible
 - [x] 4. The city switch stays where it was pressed: "Expected" made the date longer and moved it to another row on an English phone screen (`.exam-date` keeps the room)
-- [ ] Full check
-- [ ] Live
+- [x] 1,310 unit tests and 487 browser tests pass; tagged
+- [x] LIVE since 2026-12-26 12:05 as `b2a007b`; live smoke suite once, 57 of 57
 
 Decided on the way:
 
