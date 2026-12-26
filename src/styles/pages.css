@@ -322,6 +322,13 @@
     font-weight: 400;
     font-variant-numeric: tabular-nums;
   }
+  /* A chapter that came after the learner had passed its place. */
+  .step-new {
+    flex: none;
+    color: var(--color-act);
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
   .stage-about {
     margin-top: 0.5rem;
     color: var(--color-soft);

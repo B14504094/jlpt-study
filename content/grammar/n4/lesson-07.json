@@ -133,12 +133,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "ニュースによると、昨日大阪で大きい地震が（　）そうです。",
-        "furigana": "ニュースによると、{昨日|きのう}{大阪|おおさか}で{大|おお}きい{地震|じしん}が（　）そうです。",
+        "ja": "ニュースを見ましたが、昨日大阪で大きい地震が（　）そうです。",
+        "furigana": "ニュースを{見|み}ましたが、{昨日|きのう}{大阪|おおさか}で{大|おお}きい{地震|じしん}が（　）そうです。",
         "options": ["あり", "あった", "あって", "ありそう"],
         "answer": 1,
-        "en": "According to the news, there was a big earthquake in Osaka yesterday.",
-        "zhHant": "根據新聞報導，昨天大阪發生了大地震。"
+        "en": "I saw the news, and they say there was a big earthquake in Osaka yesterday.",
+        "zhHant": "我看了新聞，聽說昨天大阪發生了大地震。"
       },
       {
         "kind": "form",
@@ -161,11 +161,11 @@
     ],
     "order": [
       {
-        "prefix": "{天気予報|てんきよほう}に",
-        "pieces": ["よると", "{明日|あした}は", "{寒|さむ}く", "なる"],
-        "suffix": "そうです。",
-        "en": "According to the weather forecast, it will get cold tomorrow.",
-        "zhHant": "根據氣象預報，明天會變冷。"
+        "prefix": "{天気予報|てんきよほう}を{見|み}ました。",
+        "pieces": ["{明日|あした}は", "{寒|さむ}く", "なる", "そう"],
+        "suffix": "です。",
+        "en": "I saw the weather forecast. They say it will get cold tomorrow.",
+        "zhHant": "我看了氣象預報，聽說明天會變冷。"
       }
     ]
   },
@@ -184,8 +184,8 @@
       "zhHant": "在普通形後面加上「らしいです」，表示根據外來的資訊（聽到的、讀到的，或周遭的跡象）推測某件事好像是真的：「山田さんは会社をやめるらしいです」（山田先生好像要辭職了）。名詞和「な」形容詞直接接，不加「だ」：「休みらしい」「簡単らしい」。口語說「らしい」，禮貌的說法是「らしいです」；過去或否定放在前面的普通形裡（「やめたらしい」）。"
     },
     "notes": {
-      "en": "らしい keeps some distance: the speaker passes on what they gathered without taking full responsibility, so it is common in gossip and second-hand news. Compared with hearsay そうだ, which simply reports what you were told, らしい adds 'and it seems so to me'; compared with ようだ, your own judgement from what you observe, らしい leans on outside information. Don't confuse it with N + らしい 'typical of' (男らしい 'manly'), which comes in lesson 16.",
-      "zhHant": "「らしい」帶有一點距離感，說話者只是轉述自己得到的消息，不負完全的責任，所以常用在八卦或間接聽來的消息。和傳聞的「そうだ」相比，「そうだ」只是單純轉述聽到的內容，「らしい」則加上『我也覺得好像是這樣』的推測；和「ようだ」相比，「ようだ」是根據自己觀察做出的判斷，「らしい」比較依賴外來的資訊。另外不要和表示『典型的、有…的樣子』的「名詞＋らしい」（「男らしい」）混淆，那個用法在第16課學。"
+      "en": "らしい keeps some distance: the speaker passes on what they gathered without taking full responsibility, so it is common in gossip and second-hand news. Compared with hearsay そうだ, which simply reports what you were told, らしい adds 'and it seems so to me'; compared with ようだ, your own judgement from what you observe, らしい leans on outside information. Don't confuse it with N + らしい 'typical of' (男らしい 'manly'), which comes in lesson 17.",
+      "zhHant": "「らしい」帶有一點距離感，說話者只是轉述自己得到的消息，不負完全的責任，所以常用在八卦或間接聽來的消息。和傳聞的「そうだ」相比，「そうだ」只是單純轉述聽到的內容，「らしい」則加上『我也覺得好像是這樣』的推測；和「ようだ」相比，「ようだ」是根據自己觀察做出的判斷，「らしい」比較依賴外來的資訊。另外不要和表示『典型的、有…的樣子』的「名詞＋らしい」（「男らしい」）混淆，那個用法在第17課學。"
     },
     "keys": ["らしい"],
     "examples": [
@@ -270,7 +270,7 @@
     },
     "notes": {
       "en": "ようだ rests on your own observation or feeling: ちょっとかぜをひいたようです works because you feel it in your own body, which らしい cannot express. Appearance そうだ is a quick impression of how something looks (降りそう 'looks like it will rain'), while ようだ is a conclusion from evidence (降ったようです 'it seems to have rained', e.g. because the road is wet).",
-      "zhHant": "「ようだ」根據的是自己的觀察或感覺，像「ちょっとかぜをひいたようです」是自己身體感覺到的，這時不能用「らしい」。樣態的「そうだ」是看到外表的直覺印象（「降りそう」：看起來快下雨），「ようだ」則是根據跡象做出的推論（「降ったようです」：例如看到地面濕了，判斷好像下過雨）。中文的『好像』可以涵蓋這幾種說法，所以要想一想自己的資訊從哪裡來；「ようだ」還有『像…一樣』的比喻用法（「夢のようです」），會在第16課學到。"
+      "zhHant": "「ようだ」根據的是自己的觀察或感覺，像「ちょっとかぜをひいたようです」是自己身體感覺到的，這時不能用「らしい」。樣態的「そうだ」是看到外表的直覺印象（「降りそう」：看起來快下雨），「ようだ」則是根據跡象做出的推論（「降ったようです」：例如看到地面濕了，判斷好像下過雨）。中文的『好像』可以涵蓋這幾種說法，所以要想一想自己的資訊從哪裡來；「ようだ」還有『像…一樣』的比喻用法（「夢のようです」），會在第17課學到。"
     },
     "keys": ["よう(です|だ)"],
     "examples": [
@@ -586,11 +586,11 @@
     ],
     "order": [
       {
-        "prefix": "{地図|ちず}によると、この{辺|へん}に",
+        "prefix": "{地図|ちず}では、この{辺|へん}に",
         "pieces": ["{古|ふる}い", "{図書館|としょかん}が", "ある", "はず"],
         "suffix": "です。",
-        "en": "According to the map, there should be an old library around here.",
-        "zhHant": "根據地圖，這附近應該有一間舊圖書館。"
+        "en": "On the map, there should be an old library around here.",
+        "zhHant": "從地圖上看，這附近應該有一間舊圖書館。"
       }
     ]
   }

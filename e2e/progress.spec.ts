@@ -211,7 +211,7 @@ test.describe('the page', () => {
     // Finished, now, later.
     await expect(page.getByTestId('row-N5')).toHaveAttribute('data-state', 'passed')
     expect(await text(page, 'row-N5')).toMatch(/^N5 學完了，花了約 \d 個月$/)
-    expect(await text(page, 'row-N4')).toMatch(/^N4 約 2027 年 .*月學完 \d+ \/ 104 步$/)
+    expect(await text(page, 'row-N4')).toMatch(/^N4 約 2027 年 .*月學完 \d+ \/ 105 步$/)
     for (const l of ['N3', 'N2', 'N1']) expect(await text(page, `row-${l}`)).toMatch(new RegExp(`^${l} 約 .*學完$`))
     expect(await text(page, 'exam-plan')).toBe('考試前應該可以學完 N4。')
     expect(await text(page, 'speed')).toMatch(/每週約 \d+ 步 最近 28 天，休息的日子也算在內 2026 年 \d+ 月 \d+ 日開始，已學完 \d+ 步。$/)

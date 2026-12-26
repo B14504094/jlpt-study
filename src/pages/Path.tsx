@@ -1,19 +1,17 @@
 import { useEffect, useId, useMemo, useState, type ReactNode } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router'
-import { levelInfo, parseLevelParam, topicIndex, useOutline, type LevelOutline } from '../data/index.ts'
+import { levelInfo, parseLevelParam, topicIndex, type LevelOutline } from '../data/index.ts'
 import type { Level, PathFile, PathStep } from '../data/schema.ts'
 import { labelled, useLang, useT, type Key } from '../i18n/index.ts'
 import { conjReference } from '../data/conjugation.ts'
-import { CARRY_REVIEWS_KEY } from '../data/movedIds.ts'
+import { movedMarker } from '../data/movedIds.ts'
 import {
-  doneKey,
   finishedSkips,
   nextStep,
   pathInput,
   pathStepKey,
   pathTotals,
   reviewCovers,
-  reviewsToCarry,
   skipKeys,
   skippedSteps,
   stepLink,
@@ -23,6 +21,7 @@ import {
 import { sheetLines } from '../lib/sheet.ts'
 import { isLearned } from '../lib/srs.ts'
 import { readerPath, stepCounts } from '../lib/readerPath.ts'
+import { settleMoved, usePlace } from '../store/movedPath.ts'
 import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
 import { watchSteps } from '../store/watchSteps.ts'
@@ -49,26 +48,14 @@ export function usePathInput(data: LevelOutline): PathInput {
   const passed = useProgress((s) => s.checkpoints[data.level]?.passed ?? false)
   const skipped = useProgress((s) => s.skipped)
   const input = useMemo(() => pathInput(data, { cards, done, passed, skipped }), [data, cards, done, passed, skipped])
-  useCarryReviews(data, input)
-  // After the reviews are carried: their effect runs first.
+  // The path changed since this level was last looked at: usePlace carried the learner's place over before the page was
+  // drawn. A save that came while it is open (from another tab) is carried over here.
+  const moved = !!movedMarker(done, data.level)
+  useEffect(() => {
+    if (moved) settleMoved(data).catch(() => {})
+  }, [moved, data])
   useEffect(() => watchSteps(data), [data])
   return input
-}
-
-/**
- * Saves made before the review steps existed (data/movedIds.ts) carry a marker per level: the first time that
- * level's path is shown, the reviews before the learner's furthest step count as done, and the marker goes.
- */
-function useCarryReviews(data: LevelOutline, input: PathInput) {
-  const pending = useProgress((s) => CARRY_REVIEWS_KEY(data.level) in s.done)
-  const settle = useProgress((s) => s.settleSteps)
-  useEffect(() => {
-    if (!pending || !data.path) return
-    settle(
-      reviewsToCarry(data.path, input).map((n) => doneKey.review(data.level, n)),
-      [CARRY_REVIEWS_KEY(data.level)],
-    )
-  }, [pending, data, input, settle])
 }
 
 /** A skipped step the learner has since finished for real loses its skip (and its "Skipped" label for good). */
@@ -161,7 +148,15 @@ function StepRow({ step, data, input, place }: { step: PathStep; data: LevelOutl
         </span>
         {/* Said once: what the mark shows, or where the learner is. */}
         {state === 'done' ? (
-          <span className="sr-only">{t('common.done')}</span>
+          <>
+            <span className="sr-only">{t('common.done')}</span>
+            {/* It came after the learner had passed this place: they may open it, and need not. */}
+            {p.fresh && (
+              <span className="step-new" data-testid="new-label">
+                {t('path.new')}
+              </span>
+            )}
+          </>
         ) : state === 'skipped' ? (
           <span className="step-note" data-testid="skipped-label">
             {t('path.skipped')}
@@ -243,7 +238,7 @@ function SkippedList({ data, steps }: { data: LevelOutline; steps: PathStep[] })
 export function PathPage() {
   const t = useT()
   const level = parseLevelParam(useParams().level)
-  const state = useOutline(level)
+  const state = usePlace(level)
   if (!level) return <NotFound />
   return (
     <div>
@@ -445,6 +440,7 @@ function StageView({
   const id = useId()
   const done = stage.steps.filter((s) => stepState(s, input).complete).length
   const finished = done === stage.steps.length
+  const fresh = stage.steps.some((s) => stepState(s, input).fresh)
   const [open, setOpen] = useState(current || focus)
   useEffect(() => {
     if (current || focus) setOpen(true)
@@ -460,6 +456,8 @@ function StageView({
             <span className="sr-only">{t('path.stage', { n })}: </span>
             <Name text={stage.title} />
           </span>
+          {/* Open, the step itself says it. */}
+          {fresh && !open && <span className="step-new">{t('path.new')}</span>}
           <span className="stage-count">
             {done} / {stage.steps.length}
           </span>
@@ -485,7 +483,7 @@ function StageView({
 
 /** The way back to the study path, for the level page: the step to do now, and the path itself. */
 export function NextStepCard({ level }: { level: Level }) {
-  const state = useOutline(level)
+  const state = usePlace(level)
   // While the outline loads the card's space is kept, so the page below does not jump.
   if (state.status === 'loading') return <div aria-hidden="true" className="min-h-28" />
   if (state.status !== 'ready' || !state.data.path) return null

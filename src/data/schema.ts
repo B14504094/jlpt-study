@@ -886,6 +886,16 @@ export const PathFileSchema = z.strictObject({
 })
 export type PathFile = z.infer<typeof PathFileSchema>
 
+/**
+ * content/path/before.json: the paths as former versions of the saved progress knew them, where they were others: the keys
+ * of the steps in order, and what the lessons held where that changed (lib/movedPath.ts).
+ */
+export const FormerPathsSchema = z.partialRecord(
+  LevelSchema,
+  z.record(z.string().regex(/^\d+$/), z.strictObject({ steps: text, items: z.record(z.string(), z.array(z.string()).min(1)).optional() })),
+)
+export type FormerPaths = z.infer<typeof FormerPathsSchema>
+
 // ---------- notes on grammar a sentence uses before the path teaches it ----------
 
 /**

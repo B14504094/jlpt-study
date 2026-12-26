@@ -69,7 +69,8 @@ test('N4: the conjugation lessons come before the grammar that uses them, and re
   expect(at('conjugation:passive')).toBeLessThan(at('grammar:8'))
   expect(at('conjugation:passive')).toBeGreaterThan(at('grammar:7'))
   expect(at('reading:short')).toBeGreaterThan(at('grammar:6'))
-  expect(at('listening:utterance')).toBeGreaterThan(at('grammar:8'))
+  expect(at('conjugation:causativePassive')).toBeLessThan(at('grammar:9'))
+  expect(at('listening:utterance')).toBeGreaterThan(at('grammar:9'))
   expect(at('listening:quick')).toBeGreaterThan(at('reading:medium'))
 })
 

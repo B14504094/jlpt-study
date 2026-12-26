@@ -121,7 +121,7 @@ const LEVEL_IDS = ['N5', 'N4', 'N3', 'N2', 'N1'] as const
 
 /**
  * Markers for the levels whose reviews before the learner's furthest step are still to be carried over
- * (Path.tsx useCarryReviews); a save with nothing done or skipped has nothing to carry.
+ * (lib/movedPath.ts); a save with nothing done or skipped has nothing to carry.
  */
 function pendingReviews(state: StepKeyed): Record<string, { at: number }> {
   const active = [state.done, state.skipped].some((m) => isRecord(m) && Object.keys(m).length > 0)
@@ -198,6 +198,53 @@ function withLastLevel<T extends StepKeyed>(state: T): T {
   return last ? { ...state, last } : state
 }
 
+/**
+ * Version 7: topic pages, lessons and reviews changed their places on every level's path. The learner's place at a level is
+ * carried over when the level is looked at next (lib/movedPath.ts); until then this marker says which path they were on.
+ */
+export const MOVED_PATH_KEY = (version: number, level: string) => `moved-path:${version}:${level}`
+
+/** The marker of a level that is still to be carried over. */
+export function movedMarker(done: Readonly<Record<string, unknown>>, level: string): { key: string; version: number } | undefined {
+  const key = Object.keys(done).find((k) => k.startsWith('moved-path:') && k.endsWith(`:${level}`))
+  return key ? { key, version: Number(key.split(':')[1]) } : undefined
+}
+
+/** Marks every level with something studied, unless it still waits to be carried over from an older path. */
+function markMovedPath(state: Record<string, unknown>, done: Record<string, unknown>, version: number): Record<string, { at: number }> {
+  const keys = [state.cards, done, state.skipped, state.checkpoints].flatMap((m) => (isRecord(m) ? Object.keys(m) : []))
+  const studied = (l: string) => keys.some((k) => k === l || k.startsWith(`${l.toLowerCase()}-`) || k.startsWith(`${l}:`) || k.includes(`:${l}`) || (l === 'N5' && k === 'kana'))
+  return Object.fromEntries(LEVEL_IDS.filter((l) => studied(l) && !movedMarker(done, l)).map((l) => [MOVED_PATH_KEY(version, l), { at: 0 }]))
+}
+
+/**
+ * Grammar lesson 8 of N4 (passive, causative and more) was divided: it is the passive, the new lesson 9 is the causative,
+ * and the lessons after it moved up by one (〜がる and 〜やすい went to the last one).
+ */
+export const newGrammarLessons = (level: string, old: number): number[] => (level !== 'N4' || old < 8 ? [old] : old === 8 ? [8, 9] : [old + 1])
+
+/** Run once on saves and backups made before version 7. */
+export function migrateMovedPath<T extends StepKeyed>(state: T): T {
+  if (!isRecord(state)) return state
+  const renumber = (from: unknown, all: boolean): unknown =>
+    !isRecord(from)
+      ? from
+      : Object.fromEntries(
+          Object.entries(from).flatMap(([k, v]) => {
+            const m = /^(N4):grammar:(\d+)$/.exec(k)
+            return m ? newGrammarLessons(m[1], Number(m[2])).slice(0, all ? undefined : 1).map((n) => [`N4:grammar:${n}`, v]) : [[k, v]]
+          }),
+        )
+  const out: Record<string, unknown> = { ...state }
+  // Who skipped lesson 8 skipped both; the day it was finished stays with its first half (the other's is found by its cards).
+  if ('skipped' in state) out.skipped = renumber(state.skipped, true)
+  if ('stepDays' in state) out.stepDays = renumber(state.stepDays, false)
+  const done = isRecord(state.done) ? state.done : {}
+  const marks = markMovedPath(state, done, 6)
+  if (Object.keys(marks).length) out.done = { ...done, ...marks }
+  return out as T
+}
+
 /** Every migration a save or backup of `version` still needs, in order. */
 export function migrateProgress<T extends StepKeyed>(state: T, version: number): T {
   let out = state
@@ -206,5 +253,6 @@ export function migrateProgress<T extends StepKeyed>(state: T, version: number):
   if (version < 4) out = migrateTopicSplits(out)
   if (version < 5) out = migrateKanjiLessons(out)
   if (version < 6) out = withLastLevel(out)
+  if (version < 7) out = migrateMovedPath(out)
   return out
 }

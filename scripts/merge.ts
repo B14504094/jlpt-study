@@ -11,6 +11,7 @@
  * content/reading/<level>/{passages,cloze}-*.json    → src/data/reading/<level>.json
  * content/listening/<level>/*.json                   → src/data/listening/<level>.json
  * content/path/<level>.json                          → src/data/path/<level>.json
+ * content/path/before.json                           → src/data/formerPaths.json (src/lib/movedPath.ts)
  * and, for all levels: content/topics → src/data/topics/<topic>.json + topics.json,
  * content/guide/guide.json → src/data/guide.json, content/foundations/kana.json →
  * src/data/kana.json, content/ahead.json → src/data/ahead.json, and src/data/manifest.json.
@@ -57,6 +58,7 @@ import {
   type TopicIndex,
   type TopicLevel,
   type VocabItem,
+  FormerPathsSchema,
 } from '../src/data/schema.ts'
 
 const level = parseLevel(process.argv[2])
@@ -358,6 +360,9 @@ if (existsSync(pathFile)) {
   incomplete = true
   console.warn('path: content/path file not written yet')
 }
+
+// The paths as former versions of the saved progress knew them.
+writeJson(join(DATA, 'formerPaths.json'), FormerPathsSchema.parse(readJson(join(CONTENT, 'path', 'before.json'))), false)
 
 // ---------- topics (all levels) ----------
 const topicIndex = readJson<TopicIndex>(join(CONTENT, 'topics', 'index.json'))

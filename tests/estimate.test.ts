@@ -39,7 +39,7 @@ describe('learners', () => {
     expect(e.speed).toBeCloseTo(1)
     expect(e.finish.N5!.days).toBeCloseTo(121 - 40)
     // The next level by its own size, not by the days of this one.
-    expect(e.finish.N4!.days - e.finish.N5!.days).toBeCloseTo(118)
+    expect(e.finish.N4!.days - e.finish.N5!.days).toBeCloseTo(119)
     expect(e.finish.N3!.days - e.finish.N4!.days).toBeCloseTo(220)
     expect(months(e, 'N5')).toEqual({ kind: 'months', from: [2027, 3], to: [2027, 4] })
   })

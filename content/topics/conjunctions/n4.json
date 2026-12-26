@@ -36,13 +36,13 @@
       "quiz": [
         {
           "id": "n4-q-conjunctions-01",
-          "ja": "この{辞書|じしょ}は{軽|かる}いです。（　）、{説明|せつめい}もわかりやすいです。",
+          "ja": "この{辞書|じしょ}は{軽|かる}いです。（　）、{値段|ねだん}も{安|やす}いです。",
           "options": ["それに", "でも", "それで", "すると"],
           "answer": 0,
-          "translation": { "en": "This dictionary is light. And besides, the explanations are easy to understand.", "zhHant": "這本辭典很輕，而且說明也很好懂。" },
+          "translation": { "en": "This dictionary is light. And besides, it is cheap.", "zhHant": "這本辭典很輕，而且價錢也很便宜。" },
           "explain": {
-            "en": "Both points are good things about the dictionary, so the second is added with それに. でも would set up a contrast, それで would make the clear explanations a result of the light weight, and すると introduces what happened next.",
-            "zhHant": "兩點都是這本辭典的優點，所以用「それに」補充第二點。「でも」表示轉折；「それで」會變成因為很輕所以說明好懂；「すると」則是帶出接著發生的事。"
+            "en": "Both points are good things about the dictionary, so the second is added with それに. でも would set up a contrast, それで would make the low price a result of the light weight, and すると introduces what happened next.",
+            "zhHant": "兩點都是這本辭典的優點，所以用「それに」補充第二點。「でも」表示轉折；「それで」會變成因為很輕所以便宜；「すると」則是帶出接著發生的事。"
           }
         },
         {

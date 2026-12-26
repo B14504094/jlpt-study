@@ -26,6 +26,7 @@
   { "id": "n5-g-022", "lesson": 4, "pattern": "〜に（相手）", "brief": "particle に marking the person who receives an action (友だちに電話する, 先生に聞く)" },
   { "id": "n5-g-023", "lesson": 4, "pattern": "〜が", "brief": "subject particle: new information, question-word subjects, and with わかる・ある etc." },
   { "id": "n5-g-024", "lesson": 4, "pattern": "〜ね／〜よ", "brief": "sentence-final particles: ね seeks agreement, よ gives new information" },
+  { "id": "n5-g-076", "lesson": 4, "pattern": "疑問詞（何・だれ・いつ・どこ・どうして）", "brief": "question words and where they go in the sentence; no は after a question word subject" },
 
   { "id": "n5-g-025", "lesson": 5, "pattern": "い形容詞（〜いです／〜くないです）", "brief": "i-adjectives, present affirmative and negative" },
   { "id": "n5-g-026", "lesson": 5, "pattern": "な形容詞（〜です／〜じゃありません）", "brief": "na-adjectives, present affirmative and negative" },
@@ -61,6 +62,7 @@
   { "id": "n5-g-052", "lesson": 9, "pattern": "〜たり〜たりする", "brief": "do things such as A and B" },
   { "id": "n5-g-053", "lesson": 9, "pattern": "〜たあとで", "brief": "after doing (Vた + あとで, N の あとで)" },
   { "id": "n5-g-054", "lesson": 9, "pattern": "〜まえに", "brief": "before doing (V dictionary form + まえに, N の まえに)" },
+  { "id": "n5-g-077", "lesson": 9, "pattern": "何か／だれか・何も／だれも", "brief": "question word + か = some-; question word + も + negative = no- / not any" },
 
   { "id": "n5-g-055", "lesson": 10, "pattern": "〜ことができる", "brief": "can / be able to (V dictionary form + ことができる, N が できる)" },
   { "id": "n5-g-056", "lesson": 10, "pattern": "〜のが好き／〜のが上手", "brief": "の turns a verb into a noun: like doing, be good at doing" },
@@ -86,8 +88,6 @@
   { "id": "n5-g-073", "lesson": 13, "pattern": "〜くなる／〜になる", "brief": "become (i-adj くなる, na-adj / noun になる)" },
   { "id": "n5-g-074", "lesson": 13, "pattern": "〜をください", "brief": "please give me ... (asking for things, with quantities)" },
   { "id": "n5-g-075", "lesson": 13, "pattern": "あげる／もらう／くれる", "brief": "giving and receiving things: who gives to whom, particles に and から" },
-  { "id": "n5-g-076", "lesson": 13, "pattern": "疑問詞（何・だれ・いつ・どこ・どうして）", "brief": "question words and where they go in the sentence; no は after a question word subject" },
-  { "id": "n5-g-077", "lesson": 13, "pattern": "何か／だれか・何も／だれも", "brief": "question word + か = some-; question word + も + negative = no- / not any" },
   { "id": "n5-g-078", "lesson": 13, "pattern": "数量＋助数詞", "brief": "numbers with counters (〜つ, 〜人, 〜枚, 〜本, 〜冊) and their position: りんごを 三つ 買いました" },
 
   { "id": "n5-g-079", "lesson": 14, "pattern": "もう／まだ", "brief": "already / not yet / still (もう〜ました, まだ〜ていません, まだ〜です)" },

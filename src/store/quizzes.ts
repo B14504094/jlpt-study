@@ -2,7 +2,7 @@ import { create } from 'zustand'
 import { createJSONStorage, persist } from 'zustand/middleware'
 import { z } from 'zod'
 import { MAX_COUNT, MAX_MINUTES, MAX_SECONDS, PERSONAL, QTYPES, isPick, asCount, encodeQuiz, type QuizConfig } from '../lib/customQuiz.ts'
-import { movedId, newKanjiLessons } from '../data/movedIds.ts'
+import { movedId, newGrammarLessons, newKanjiLessons } from '../data/movedIds.ts'
 import { splitParts } from '../data/topicSplits.ts'
 import { safeStorage, syncAcrossTabs } from './safeStorage.ts'
 
@@ -70,15 +70,17 @@ export function cleanQuizzes(saved: unknown): QuizzesState {
 /**
  * Version 2: the long topics were split. A saved quiz on an old topic asks every part of it, as it did before.
  * Version 3: N2 and N1 kanji lessons were renumbered; a quiz on an old one asks the lessons its kanji are in now.
+ * Version 4: the same for the N4 grammar lessons from 8.
  */
 export function migrateQuizzes(saved: unknown, version: number): QuizzesState {
   const s = cleanQuizzes(saved)
-  if (version >= 3) return s
+  if (version >= 4) return s
   const config = (c: QuizConfig): QuizConfig => ({
     ...c,
     sources: [...new Set(c.sources.flatMap((key) => {
       const [kind, level, topic] = key.split(':')
-      if (kind === 'kanji') return newKanjiLessons(level, Number(topic)).map((n) => `kanji:${level}:${n}`)
+      if (kind === 'grammar') return newGrammarLessons(level, Number(topic)).map((n) => `grammar:${level}:${n}`)
+      if (kind === 'kanji' && version < 3) return newKanjiLessons(level, Number(topic)).map((n) => `kanji:${level}:${n}`)
       return kind === 'topic' && version < 2 ? [key, ...splitParts(topic, level).map((t) => `topic:${level}:${t}`)] : [key]
     }))],
     ...(c.lists && { lists: Object.fromEntries(Object.entries(c.lists).map(([k, ids]) => [k, ids.map(movedId)])) }),
@@ -127,7 +129,7 @@ export const useQuizzes = create<QuizzesState & QuizzesActions>()(
     }),
     {
       name: QUIZZES_KEY,
-      version: 3,
+      version: 4,
       migrate: migrateQuizzes,
       storage: createJSONStorage(() => safeStorage),
       merge: (saved, current) => ({ ...current, ...cleanQuizzes(saved) }),

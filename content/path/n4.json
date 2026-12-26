@@ -25,8 +25,8 @@
         "zhHant": "能力與目的"
       },
       "about": {
-        "en": "Grammar lesson 1 (Ability and purpose) after the potential form, with the extra everyday words, vocabulary lessons 1–2, kanji lesson 1 and the topic page on particles.",
-        "zhHant": "先學可能形，再學文法第 1 課（能力與目的），搭配補充常用單字、單字第 1–2 課，漢字第 1 課，主題頁：助詞。"
+        "en": "Grammar lesson 1 (Ability and purpose) after the potential form, with the extra everyday words, vocabulary lessons 1–2, kanji lesson 1 and the topic page on こそあど words.",
+        "zhHant": "先學可能形，再學文法第 1 課（能力與目的），搭配補充常用單字、單字第 1–2 課，漢字第 1 課，主題頁：「こそあど」指示詞。"
       },
       "sheet": "{去年|きょねん}の{秋|あき}、{初|はじ}めて{日本|にほん}へ{行|い}きました。",
       "steps": [
@@ -60,7 +60,7 @@
         },
         {
           "kind": "topic",
-          "topic": "particles"
+          "topic": "kosoado"
         },
         {
           "kind": "review",
@@ -113,8 +113,8 @@
         "zhHant": "條件句"
       },
       "about": {
-        "en": "Grammar lesson 3 (Conditions) after the ば-form, with vocabulary lessons 5–6, kanji lesson 3 and the topic page on こそあど words.",
-        "zhHant": "先學「ば」形，再學文法第 3 課（條件句），搭配單字第 5–6 課，漢字第 3 課，主題頁：「こそあど」指示詞。"
+        "en": "Grammar lesson 3 (Conditions) after the ば-form, with vocabulary lessons 5–6 and kanji lesson 3.",
+        "zhHant": "先學「ば」形，再學文法第 3 課（條件句），搭配單字第 5–6 課，漢字第 3 課。"
       },
       "sheet": "バスを{降|お}りたら、{道|みち}が{分|わ}からなくなってしまいました。",
       "steps": [
@@ -145,10 +145,6 @@
         {
           "kind": "vocab",
           "lesson": 6
-        },
-        {
-          "kind": "topic",
-          "topic": "kosoado"
         }
       ]
     },
@@ -159,8 +155,8 @@
         "zhHant": "建議、命令與禁止"
       },
       "about": {
-        "en": "Grammar lesson 4 (Advice, orders and prohibition) after the imperative and prohibitive forms, with vocabulary lessons 7–8 and kanji lesson 4.",
-        "zhHant": "先學命令形與禁止形，再學文法第 4 課（建議、命令與禁止），搭配單字第 7–8 課，漢字第 4 課。"
+        "en": "Grammar lesson 4 (Advice, orders and prohibition) after the imperative and prohibitive forms, with vocabulary lessons 7–8, kanji lesson 4 and the topic page on proverbs.",
+        "zhHant": "先學命令形與禁止形，再學文法第 4 課（建議、命令與禁止），搭配單字第 7–8 課，漢字第 4 課，主題頁：諺語。"
       },
       "sheet": "{地図|ちず}を{見|み}ても、どこにいるか{分|わ}かりませんでした。",
       "steps": [
@@ -186,7 +182,7 @@
         },
         {
           "kind": "topic",
-          "topic": "particles-linking"
+          "topic": "proverbs"
         },
         {
           "kind": "review",
@@ -201,8 +197,8 @@
         "zhHant": "「て」形補助動詞"
       },
       "about": {
-        "en": "Grammar lesson 5 (Actions with て-form helpers), with vocabulary lessons 9–10 and kanji lesson 5.",
-        "zhHant": "文法第 5 課（「て」形補助動詞），搭配單字第 9–10 課，漢字第 5 課。"
+        "en": "Grammar lesson 5 (Actions with て-form helpers), with vocabulary lessons 9–10, kanji lesson 5 and the topic page on transitive and intransitive verbs.",
+        "zhHant": "文法第 5 課（「て」形補助動詞），搭配單字第 9–10 課，漢字第 5 課，主題頁：自動詞與他動詞。"
       },
       "sheet": "{困|こま}っていると、{犬|いぬ}を{連|つ}れたおばあさんが、{声|こえ}をかけてくれました。",
       "steps": [
@@ -215,16 +211,16 @@
           "lesson": 5
         },
         {
+          "kind": "topic",
+          "topic": "transitivity"
+        },
+        {
           "kind": "kanji",
           "lesson": 5
         },
         {
           "kind": "vocab",
           "lesson": 10
-        },
-        {
-          "kind": "topic",
-          "topic": "counters"
         }
       ]
     },
@@ -235,8 +231,8 @@
         "zhHant": "授受動作"
       },
       "about": {
-        "en": "Grammar lesson 6 (Giving and receiving actions), with vocabulary lessons 11–12, kanji lesson 6 and the topic page on giving and receiving, and practice in reading (Short passages).",
-        "zhHant": "文法第 6 課（授受動作），搭配單字第 11–12 課，漢字第 6 課，主題頁：授受表現（給與收），以及閱讀（內容理解（短篇））練習。"
+        "en": "Grammar lesson 6 (Giving and receiving actions), with vocabulary lessons 11–12, kanji lesson 6 and the topic page on giving and receiving.",
+        "zhHant": "文法第 6 課（授受動作），搭配單字第 11–12 課，漢字第 6 課，主題頁：授受表現（給與收）。"
       },
       "sheet": "おばあさんは、ホテルまで{一緒|いっしょ}に{歩|ある}いてくれました。",
       "steps": [
@@ -267,10 +263,6 @@
         {
           "kind": "topic",
           "topic": "giving-receiving"
-        },
-        {
-          "kind": "reading",
-          "format": "short"
         }
       ]
     },
@@ -281,8 +273,8 @@
         "zhHant": "推測與傳聞"
       },
       "about": {
-        "en": "Grammar lesson 7 (Guessing and hearsay), with vocabulary lessons 13–14, kanji lesson 7 and the topic page on sentence-ending particles.",
-        "zhHant": "文法第 7 課（推測與傳聞），搭配單字第 13–14 課，漢字第 7 課，主題頁：終助詞（句尾語氣詞）。"
+        "en": "Grammar lesson 7 (Guessing and hearsay), with vocabulary lessons 13–14, kanji lesson 7 and the topic page on onomatopoeia.",
+        "zhHant": "文法第 7 課（推測與傳聞），搭配單字第 13–14 課，漢字第 7 課，主題頁：擬聲語、擬態語。"
       },
       "sheet": "その{親切|しんせつ}がうれしくて、{泣|な}きそうになりました。",
       "steps": [
@@ -304,33 +296,45 @@
         },
         {
           "kind": "topic",
-          "topic": "ending-particles"
-        },
-        {
-          "kind": "review",
-          "n": 5
+          "topic": "onomatopoeia"
         }
       ]
     },
     {
       "id": "lesson-8",
       "title": {
-        "en": "Passive, causative, 〜がる and 〜やすい",
-        "zhHant": "被動、使役、「〜がる」與「〜やすい」"
+        "en": "Passive and causative",
+        "zhHant": "被動與使役"
       },
       "about": {
-        "en": "The passive, causative and causative-passive forms, then grammar lesson 8 (Passive, causative, 〜がる and 〜やすい), with vocabulary lessons 15–16, kanji lesson 8 and practice in listening (Verbal expressions).",
-        "zhHant": "先學被動形、使役形和使役被動形，再學文法第 8 課（被動、使役、「〜がる」與「〜やすい」），搭配單字第 15–16 課、漢字第 8 課，以及聽力（發話表現）練習。"
+        "en": "The passive form with grammar lesson 8 (The passive), then the causative and causative-passive forms with grammar lesson 9 (The causative and the causative-passive), with vocabulary lessons 15–16, kanji lesson 8 and practice in listening (Verbal expressions).",
+        "zhHant": "先學被動形和文法第 8 課（被動形），再學使役形、使役被動形和文法第 9 課（使役形與使役被動形），搭配單字第 15–16 課、漢字第 8 課，以及聽力（發話表現）練習。"
       },
       "sheet": "ホテルの{部屋|へや}は{狭|せま}かったですが、{窓|まど}から{海|うみ}が{見|み}えました。",
       "steps": [
+        {
+          "kind": "conjugation",
+          "lesson": "passive"
+        },
+        {
+          "kind": "grammar",
+          "lesson": 8
+        },
+        {
+          "kind": "review",
+          "n": 5
+        },
         {
           "kind": "vocab",
           "lesson": 15
         },
         {
-          "kind": "conjugation",
-          "lesson": "passive"
+          "kind": "kanji",
+          "lesson": 8
+        },
+        {
+          "kind": "vocab",
+          "lesson": 16
         },
         {
           "kind": "conjugation",
@@ -342,23 +346,11 @@
         },
         {
           "kind": "grammar",
-          "lesson": 8
-        },
-        {
-          "kind": "kanji",
-          "lesson": 8
-        },
-        {
-          "kind": "vocab",
-          "lesson": 16
+          "lesson": 9
         },
         {
           "kind": "listening",
           "format": "utterance"
-        },
-        {
-          "kind": "review",
-          "n": 6
         }
       ]
     },
@@ -369,8 +361,8 @@
         "zhHant": "時間與先後"
       },
       "about": {
-        "en": "Grammar lesson 9 (Time and sequence), with vocabulary lessons 17–18, kanji lesson 9 and the topic page on transitive and intransitive verbs, and practice in reading (Information retrieval).",
-        "zhHant": "文法第 9 課（時間與先後），搭配單字第 17–18 課，漢字第 9 課，主題頁：自動詞與他動詞，以及閱讀（資訊檢索）練習。"
+        "en": "Grammar lesson 10 (Time and sequence), with vocabulary lessons 17–18 and kanji lesson 9, and practice in reading (Short passages).",
+        "zhHant": "文法第 10 課（時間與先後），搭配單字第 17–18 課，漢字第 9 課，以及閱讀（內容理解（短篇））練習。"
       },
       "sheet": "{次|つぎ}の{日|ひ}は、{電車|でんしゃ}で{京都|きょうと}のお{寺|てら}を{見|み}に{行|い}きました。",
       "steps": [
@@ -380,7 +372,11 @@
         },
         {
           "kind": "grammar",
-          "lesson": 9
+          "lesson": 10
+        },
+        {
+          "kind": "review",
+          "n": 6
         },
         {
           "kind": "kanji",
@@ -391,12 +387,8 @@
           "lesson": 18
         },
         {
-          "kind": "topic",
-          "topic": "transitivity"
-        },
-        {
           "kind": "reading",
-          "format": "info"
+          "format": "short"
         }
       ]
     },
@@ -407,8 +399,8 @@
         "zhHant": "理由與轉折"
       },
       "about": {
-        "en": "Grammar lesson 10 (Reasons and contrast), with vocabulary lessons 19–20, kanji lesson 10 and the topic pages on conjunctions and proverbs, and practice in listening (Task comprehension).",
-        "zhHant": "文法第 10 課（理由與轉折），搭配單字第 19–20 課，漢字第 10 課，主題頁：接續詞、諺語，以及聽力（課題理解）練習。"
+        "en": "Grammar lesson 11 (Reasons and contrast), with vocabulary lessons 19–20, kanji lesson 10 and the topic pages on conjunctions and words for contrast, and practice in listening (Task comprehension).",
+        "zhHant": "文法第 11 課（理由與轉折），搭配單字第 19–20 課，漢字第 10 課，主題頁：接續詞、轉折與因果的接續詞，以及聽力（課題理解）練習。"
       },
       "sheet": "{庭|にわ}が{静|しず}かできれいだったので、{長|なが}い{間|あいだ}{座|すわ}っていました。",
       "steps": [
@@ -418,15 +410,15 @@
         },
         {
           "kind": "grammar",
-          "lesson": 10
+          "lesson": 11
         },
         {
           "kind": "topic",
           "topic": "conjunctions"
         },
         {
-          "kind": "review",
-          "n": 7
+          "kind": "topic",
+          "topic": "conjunctions-contrast"
         },
         {
           "kind": "kanji",
@@ -437,12 +429,12 @@
           "lesson": 20
         },
         {
-          "kind": "topic",
-          "topic": "proverbs"
-        },
-        {
           "kind": "listening",
           "format": "task"
+        },
+        {
+          "kind": "review",
+          "n": 7
         }
       ]
     },
@@ -453,8 +445,8 @@
         "zhHant": "間接疑問與引用"
       },
       "about": {
-        "en": "Grammar lesson 11 (Embedded questions and quoting), with vocabulary lessons 21–22, kanji lesson 11 and the topic pages on question words and loanwords that changed meaning.",
-        "zhHant": "文法第 11 課（間接疑問與引用），搭配單字第 21–22 課，漢字第 11 課，主題頁：疑問詞、意思改變的外來語。"
+        "en": "Grammar lesson 12 (Embedded questions and quoting), with vocabulary lessons 21–22, kanji lesson 11 and the topic pages on particles and loanwords that changed meaning.",
+        "zhHant": "文法第 12 課（間接疑問與引用），搭配單字第 21–22 課，漢字第 11 課，主題頁：助詞、意思改變的外來語。"
       },
       "sheet": "{夕方|ゆうがた}、{小|ちい}さな{店|みせ}で、そばを{食|た}べてみました。",
       "steps": [
@@ -464,11 +456,11 @@
         },
         {
           "kind": "grammar",
-          "lesson": 11
+          "lesson": 12
         },
         {
           "kind": "topic",
-          "topic": "question-words"
+          "topic": "particles"
         },
         {
           "kind": "kanji",
@@ -481,10 +473,6 @@
         {
           "kind": "topic",
           "topic": "loanwords"
-        },
-        {
-          "kind": "review",
-          "n": 8
         }
       ]
     },
@@ -495,8 +483,8 @@
         "zhHant": "名詞化與狀態"
       },
       "about": {
-        "en": "Grammar lesson 12 (Turning words into nouns), with vocabulary lessons 23–24, kanji lesson 12 and the topic page on onomatopoeia, and practice in reading (Text grammar).",
-        "zhHant": "文法第 12 課（名詞化與狀態），搭配單字第 23–24 課，漢字第 12 課，主題頁：擬聲語、擬態語，以及閱讀（文章文法）練習。"
+        "en": "Grammar lesson 13 (Turning words into nouns), with vocabulary lessons 23–24, kanji lesson 12 and the topic page on idioms, and practice in reading (Text grammar).",
+        "zhHant": "文法第 13 課（名詞化與狀態），搭配單字第 23–24 課，漢字第 12 課，主題頁：慣用句，以及閱讀（文章文法）練習。"
       },
       "sheet": "{店|みせ}の{人|ひと}に、{日本語|にほんご}が{上手|じょうず}だとほめられました。",
       "steps": [
@@ -506,11 +494,15 @@
         },
         {
           "kind": "grammar",
-          "lesson": 12
+          "lesson": 13
         },
         {
           "kind": "kanji",
           "lesson": 12
+        },
+        {
+          "kind": "review",
+          "n": 8
         },
         {
           "kind": "vocab",
@@ -518,7 +510,7 @@
         },
         {
           "kind": "topic",
-          "topic": "onomatopoeia"
+          "topic": "idioms"
         },
         {
           "kind": "reading",
@@ -533,8 +525,8 @@
         "zhHant": "數量與程度"
       },
       "about": {
-        "en": "Grammar lesson 13 (Amount and degree), with vocabulary lessons 25–26, kanji lesson 13 and the topic page on idioms and set phrases.",
-        "zhHant": "文法第 13 課（數量與程度），搭配單字第 25–26 課，漢字第 13 課，主題頁：慣用句與固定搭配。"
+        "en": "Grammar lesson 14 (Amount and degree), with vocabulary lessons 25–26, kanji lesson 13 and the topic pages on linking particles and counters, and practice in reading (Information retrieval).",
+        "zhHant": "文法第 14 課（數量與程度），搭配單字第 25–26 課，漢字第 13 課，主題頁：連接與限定的助詞、量詞，以及閱讀（資訊檢索）練習。"
       },
       "sheet": "{国|くに}へ{帰|かえ}る{前|まえ}に、あのおばあさんにお{礼|れい}を{言|い}いたいと{思|おも}いました。",
       "steps": [
@@ -543,16 +535,12 @@
           "lesson": 25
         },
         {
-          "kind": "topic",
-          "topic": "conjunctions-contrast"
-        },
-        {
           "kind": "grammar",
-          "lesson": 13
+          "lesson": 14
         },
         {
-          "kind": "review",
-          "n": 9
+          "kind": "topic",
+          "topic": "particles-linking"
         },
         {
           "kind": "kanji",
@@ -564,7 +552,15 @@
         },
         {
           "kind": "topic",
-          "topic": "idioms"
+          "topic": "counters"
+        },
+        {
+          "kind": "reading",
+          "format": "info"
+        },
+        {
+          "kind": "review",
+          "n": 9
         }
       ]
     },
@@ -575,8 +571,8 @@
         "zhHant": "敬語"
       },
       "about": {
-        "en": "Grammar lesson 14 (Keigo), with vocabulary lessons 27–28, kanji lesson 14 and the topic page on keigo (honorific language), and practice in reading (Mid-size passages) and listening (Quick response, Key points).",
-        "zhHant": "文法第 14 課（敬語），搭配單字第 27–28 課，漢字第 14 課，主題頁：敬語，以及閱讀（內容理解（中篇））和聽力（即時應答、重點理解）練習。"
+        "en": "Grammar lesson 15 (Keigo), with vocabulary lessons 27–28, kanji lesson 14 and the topic page on keigo (honorific language), and practice in reading (Mid-size passages) and listening (Quick response, Key points).",
+        "zhHant": "文法第 15 課（敬語），搭配單字第 27–28 課，漢字第 14 課，主題頁：敬語，以及閱讀（內容理解（中篇））和聽力（即時應答、重點理解）練習。"
       },
       "sheet": "でも、{名前|なまえ}も{住所|じゅうしょ}も{聞|き}いていなかったことに{気|き}がつきました。",
       "steps": [
@@ -586,7 +582,7 @@
         },
         {
           "kind": "grammar",
-          "lesson": 14
+          "lesson": 15
         },
         {
           "kind": "kanji",
@@ -605,16 +601,16 @@
           "format": "medium"
         },
         {
-          "kind": "review",
-          "n": 10
-        },
-        {
           "kind": "listening",
           "format": "quick"
         },
         {
           "kind": "listening",
           "format": "point"
+        },
+        {
+          "kind": "review",
+          "n": 10
         }
       ]
     },
@@ -625,8 +621,8 @@
         "zhHant": "願望、請託與口語"
       },
       "about": {
-        "en": "Grammar lesson 15 (Wishes, requests and casual speech), with vocabulary lessons 29–30, kanji lesson 15 and the topic page on casual speech.",
-        "zhHant": "文法第 15 課（願望、請託與口語），搭配單字第 29–30 課，漢字第 15 課，主題頁：口語與縮約形。"
+        "en": "Grammar lesson 16 (Wishes, requests and casual speech), with vocabulary lessons 29–30, kanji lesson 15 and the topic pages on question words, casual speech and sentence-ending particles.",
+        "zhHant": "文法第 16 課（願望、請託與口語），搭配單字第 29–30 課，漢字第 15 課，主題頁：疑問詞、口語與縮約形、終助詞（句尾語氣詞）。"
       },
       "sheet": "だから、いつかまた、あの{町|まち}へ{行|い}こうと{決|き}めました。",
       "steps": [
@@ -636,7 +632,11 @@
         },
         {
           "kind": "grammar",
-          "lesson": 15
+          "lesson": 16
+        },
+        {
+          "kind": "topic",
+          "topic": "question-words"
         },
         {
           "kind": "kanji",
@@ -649,18 +649,22 @@
         {
           "kind": "topic",
           "topic": "casual"
+        },
+        {
+          "kind": "topic",
+          "topic": "ending-particles"
         }
       ]
     },
     {
       "id": "lesson-16",
       "title": {
-        "en": "Situations and comparisons",
-        "zhHant": "情況與比喻"
+        "en": "Situations, comparisons and ease",
+        "zhHant": "情況、比喻與難易"
       },
       "about": {
-        "en": "Grammar lesson 16 (Situations and comparisons), with vocabulary lessons 31–33, kanji lessons 16–17 and the topic page on easily confused words.",
-        "zhHant": "文法第 16 課（情況與比喻），搭配單字第 31–33 課，漢字第 16–17 課，主題頁：容易混淆的詞。"
+        "en": "Grammar lesson 17 (Situations, comparisons, 〜がる and 〜やすい), with vocabulary lessons 31–33, kanji lessons 16–17 and the topic page on easily confused words.",
+        "zhHant": "文法第 17 課（情況、比喻、「〜がる」與「〜やすい」），搭配單字第 31–33 課，漢字第 16–17 課，主題頁：容易混淆的詞。"
       },
       "sheet": "{次|つぎ}に{行|い}くときは、もっと{上手|じょうず}に{話|はな}せるようになっていたいです。",
       "steps": [
@@ -678,7 +682,7 @@
         },
         {
           "kind": "grammar",
-          "lesson": 16
+          "lesson": 17
         },
         {
           "kind": "kanji",

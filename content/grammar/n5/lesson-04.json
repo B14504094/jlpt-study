@@ -543,5 +543,94 @@
         "zhHant": "老師現在在學校裡喔。"
       }
     ]
+  },
+  {
+    "id": "n5-g-076",
+    "level": "N5",
+    "lesson": 4,
+    "pattern": "疑問詞（何・だれ・いつ・どこ・どうして）",
+    "formation": "何／だれ／どこ + 助詞（が・を・に・で・へ など）… か／いつ・どうして … か",
+    "meaning": { "en": "question words: what, who, when, where, why", "zhHant": "疑問詞：什麼、誰、什麼時候、哪裡、為什麼" },
+    "explanation": {
+      "en": "To ask for a piece of information, keep the normal word order, put a question word where the unknown part would be, and end the sentence with か: パンを食べます → 何を食べますか. 何 (what), だれ (who) and どこ (where) take the same particle the answer would take, while いつ (when) and どうして (why) usually stand alone. The answer reuses the particle: だれが来ますか — 田中さんが来ます.",
+      "zhHant": "日文的疑問句不必改變語順，只要把不知道的部分換成疑問詞，句尾加上「か」就可以了，例如「パンを食べます」→「何を食べますか」。「何」（什麼）、「だれ」（誰）、「どこ」（哪裡）後面要接和答案相同的助詞，「いつ」（什麼時候）和「どうして」（為什麼）通常單獨使用。回答時沿用同一個助詞：「だれが来ますか」→「田中さんが来ます」。"
+    },
+    "notes": {
+      "en": "A question word used as the subject takes が, never は: だれが来ますか, not だれは来ますか (it can follow a は-topic, though: これは何ですか). English speakers tend to move the question word to the front, but in Japanese it stays where the answer would go. 何 is read なん before です, の and counters (何ですか, 何時) and なに before を, が and も. Answer a どうして question with 〜から.",
+      "zhHant": "疑問詞當主語時要用「が」，不能用「は」：要說「だれが来ますか」，不能說「だれは来ますか」（但疑問詞可以出現在「は」的後面，如「これは何ですか」）。中文的疑問詞同樣留在原位，所以語順不難，要注意的是別漏掉助詞，例如『你去哪裡？』要說「どこへ行きますか」。「何」在「です」「の」和助數詞前面讀「なん」（「何ですか」「何時」），在「を」「が」「も」前面讀「なに」。用「どうして」問的問題，要用「〜から」回答。"
+    },
+    "keys": ["何|だれ|いつ|どこ|どうして"],
+    "examples": [
+      {
+        "ja": "日曜日に何をしますか。",
+        "furigana": "{日曜日|にちようび}に{何|なに}をしますか。",
+        "en": "What are you going to do on Sunday?",
+        "zhHant": "你星期天要做什麼？"
+      },
+      {
+        "ja": "だれがこの料理を作りましたか。",
+        "furigana": "だれがこの{料理|りょうり}を{作|つく}りましたか。",
+        "en": "Who made this dish?",
+        "zhHant": "這道菜是誰做的？"
+      },
+      {
+        "ja": "いつ、どこで会いますか。",
+        "furigana": "いつ、どこで{会|あ}いますか。",
+        "en": "When and where shall we meet?",
+        "zhHant": "我們什麼時候、在哪裡見面？"
+      },
+      {
+        "ja": "どうして日本語を勉強していますか。",
+        "furigana": "どうして{日本語|にほんご}を{勉強|べんきょう}していますか。",
+        "en": "Why are you studying Japanese?",
+        "zhHant": "你為什麼在學日文？"
+      }
+    ],
+    "similar": ["n5-g-077", "n5-g-023", "n5-g-003"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "あした、だれ（　）来ますか。",
+        "furigana": "あした、だれ（　）{来|き}ますか。",
+        "options": ["は", "が", "を", "で"],
+        "answer": 1,
+        "en": "Who is coming tomorrow?",
+        "zhHant": "明天誰會來？"
+      },
+      {
+        "kind": "form",
+        "ja": "「（　）日本へ来ましたか。」「去年の四月に来ました。」",
+        "furigana": "「（　）{日本|にほん}へ{来|き}ましたか。」「{去年|きょねん}の{四月|しがつ}に{来|き}ました。」",
+        "options": ["いつ", "どこで", "だれが", "{何|なに}を"],
+        "answer": 0,
+        "en": "When did you come to Japan? — I came in April last year.",
+        "zhHant": "你是什麼時候來日本的？——去年四月來的。"
+      },
+      {
+        "kind": "form",
+        "ja": "きのう、レストランで（　）食べましたか。",
+        "furigana": "きのう、レストランで（　）{食|た}べましたか。",
+        "options": ["{何|なに}は", "{何|なに}も", "{何|なに}へ", "{何|なに}を"],
+        "answer": 3,
+        "en": "What did you eat at the restaurant yesterday?",
+        "zhHant": "你昨天在餐廳吃了什麼？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "きのうはどうして",
+        "pieces": ["{私|わたし}の", "うち", "へ", "{来|き}ませんでした"],
+        "suffix": "か。",
+        "en": "Why didn’t you come to my house yesterday?",
+        "zhHant": "你昨天為什麼沒來我家？"
+      },
+      {
+        "prefix": "この",
+        "pieces": ["{部屋|へや}", "に", "{何|なに}が", "あります"],
+        "suffix": "か。",
+        "en": "What is there in this room?",
+        "zhHant": "這個房間裡有什麼？"
+      }
+    ]
   }
 ]

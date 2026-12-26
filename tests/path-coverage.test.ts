@@ -135,7 +135,7 @@ describe('conjugation lessons', () => {
     const n4 = PathFileSchema.parse(read('path/n4.json'))
     const k4 = n4.stages.flatMap((s) => s.steps).map(pathStepKey)
     expect(k4.filter((k) => k.startsWith('conjugation'))).toEqual(lessonsAt('N4').map((l) => `conjugation:${l}`))
-    for (const [lesson, g] of [['potential', 1], ['volitional', 2], ['ba', 3], ['imperative', 4], ['causativePassive', 8]] as const) {
+    for (const [lesson, g] of [['potential', 1], ['volitional', 2], ['ba', 3], ['imperative', 4], ['passive', 8], ['causative', 9], ['causativePassive', 9]] as const) {
       expect(k4.indexOf(`conjugation:${lesson}`), lesson).toBeLessThan(k4.indexOf(`grammar:${g}`))
     }
     expect(coverageProblems(pathCoverage(n4, pathNeeds('N4')), 'N4')).toEqual([])
@@ -290,7 +290,7 @@ describe('saved progress across the version-3 path', () => {
     for (const l of lessonsAt('N4')) expect(out.skipped[skipKey('N4', { kind: 'conjugation', lesson: l })]).toBe(7)
     expect(out.done[CARRY_REVIEWS_KEY('N5')]).toBeDefined()
     // A save already on the newest version is left alone; an empty one has nothing to carry over.
-    expect(migrateProgress(old, 6)).toBe(old)
+    expect(migrateProgress(old, 7)).toBe(old)
     expect(migrateProgress({ done: {}, skipped: {} }, 2).done).toEqual({})
   })
 

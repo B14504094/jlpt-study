@@ -56,6 +56,7 @@ import {
 import { WORD_BASELINE_FILE, wordAudit, wordProblems, type WordBaseline } from './lib/taughtWords.ts'
 import { judgedProblems, readChecked } from './judge/stored.ts'
 import { freeMarks, freeQuestions, storeMarks } from './lib/freeMarks.ts'
+import { topicOrderProblems } from './lib/topicOrder.ts'
 import { coverageProblems } from './lib/pool.ts'
 import { levelFiles } from '../tests/helpers.ts'
 import { wordClassProblems, type Classified } from '../src/lib/wordClass.ts'
@@ -91,6 +92,7 @@ import {
   type TopicFile,
   type TopicIndex,
   type VocabItem,
+  FormerPathsSchema,
 } from '../src/data/schema.ts'
 
 const problems: string[] = []
@@ -525,6 +527,19 @@ else if (JSON.stringify(readJson(PARTICLES_FILE)) !== JSON.stringify(computePart
       ...wordProblems(wordAudit(zh, tokenizer as unknown as FullTokenizer), baseline),
     ]
     problems.push(...more.filter((p) => !seen.has(same(p))).map((p) => `(path of readers of Chinese) ${p}`))
+    // Topic pages after the grammar their titles name, and not too many in a row (scripts/lib/topicOrder.ts), for both.
+    // The paths as they were (content/path/before.json) name steps and points of today: else a learner's place is lost.
+    const former = FormerPathsSchema.parse(readJson(join('content', 'path', 'before.json')))
+    if (JSON.stringify(former) !== JSON.stringify(readJson(join(DATA, 'formerPaths.json')))) problems.push('formerPaths.json is stale (run npm run data:merge)')
+    for (const d of taughtLevels)
+      for (const [version, was] of Object.entries(former[d.level] ?? {})) {
+        const now = new Set(readJson<PathFile>(join(DATA, 'path', `${d.level.toLowerCase()}.json`)).stages.flatMap((s) => s.steps).map(pathStepKey))
+        const points = new Set(d.grammar.points.map((g) => g.id))
+        const gone = [...was.steps.split(' ').filter((k) => !k.startsWith('review:') && !now.has(k)), ...Object.values(was.items ?? {}).flat().filter((id) => !points.has(id))]
+        if (gone.length > 0) problems.push(`path ${d.level}: its version ${version} in content/path/before.json has ${gone.join(', ')}, which is not on the path`)
+      }
+    const order = (levels: LevelData[]) => levels.flatMap((d) => (d.path ? topicOrderProblems(d.path, topicFiles.values(), grammar).map((p) => `path ${d.level}: ${p}`) : []))
+    problems.push(...new Set([...order(taughtLevels), ...order(zh)]))
   }
   const aheadFile = join(DATA, 'ahead.json')
   if (!existsSync(aheadFile)) problems.push('ahead.json is missing (run npm run data:merge)')

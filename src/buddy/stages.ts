@@ -1,9 +1,10 @@
 /** Which stages of the path are finished, by the progress that is saved anyway: for the sticker book and for a small celebration. */
-import { loadOutline, loadPathSteps } from '../data/index.ts'
+import { loadPathSteps } from '../data/index.ts'
 import type { Level, Localized, PathFile } from '../data/schema.ts'
 import { pathInput, stepState } from '../lib/path.ts'
 import { readerPath } from '../lib/readerPath.ts'
 import { useBuddy } from '../store/buddy.ts'
+import { loadPlace } from '../store/movedPath.ts'
 import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
 
@@ -24,7 +25,7 @@ function touched(level: Level): boolean {
 export async function stagesOf(level: Level): Promise<StageState[]> {
   const state = (stage: PathFile['stages'][number], done: boolean): StageState => ({ id: stage.id, title: stage.title, done })
   if (!touched(level)) return ((await loadPathSteps(level)).path?.stages ?? []).map((s) => state(s, false))
-  const data = await loadOutline(level)
+  const data = await loadPlace(level)
   if (!data.path) return []
   const saved = useProgress.getState()
   const input = pathInput(data, { ...saved, passed: saved.checkpoints[level]?.passed ?? false })

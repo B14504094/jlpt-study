@@ -5,7 +5,7 @@
  */
 import type { LevelOutline } from '../data/index.ts'
 import type { Level } from '../data/schema.ts'
-import { CARRY_REVIEWS_KEY } from '../data/movedIds.ts'
+import { movedMarker } from '../data/movedIds.ts'
 import { pathInput } from '../lib/path.ts'
 import { readerPath } from '../lib/readerPath.ts'
 import { newStepDays } from '../lib/stepDays.ts'
@@ -17,8 +17,8 @@ let timer: ReturnType<typeof setTimeout> | undefined
 
 function found(outline: LevelOutline) {
   const s = useProgress.getState()
-  // Reviews that came after the learner had passed them are settled first (pages/Path.tsx).
-  if (!outline.path || CARRY_REVIEWS_KEY(outline.level) in s.done) return undefined
+  // A path that changed is settled first (pages/Path.tsx usePathInput).
+  if (!outline.path || movedMarker(s.done, outline.level)) return undefined
   const checkpoint = s.checkpoints[outline.level]
   const input = pathInput(outline, { ...s, passed: checkpoint?.passed ?? false })
   return newStepDays(readerPath(outline.path, useSettings.getState().reader), input, s.stepDays, { days: s.days, checkpointAt: checkpoint?.at })

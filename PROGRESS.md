@@ -6,9 +6,20 @@ Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with ever
 
 Three parts, each live before the next one starts. Branch `content-questions`.
 
-- [ ] Part 1: order. Tag `before-order`
+- [x] Part 1: order (what moved: "Part 1, as built" below). Tag `before-order`
 - [ ] Part 2: seven new chapters. Tag `before-chinese-chapters`
 - [ ] Part 3: notes. Tag `before-chinese-notes`
+
+### Part 1, as built
+
+- N5 has 11 stages. 完成 N5 的學習 (25 steps) became 變化與授受 (9), 時間與日常表達 (8) and 完成 N5 的學習 (8). 疑問詞 is the last point of grammar 4, right before the question word page, and 何か／何も the last of grammar 9, right before どう・なぜ・いくつ.
+- N4 has 17 grammar lessons (was 16). Lesson 8 is the passive (3 points), then two word lessons, two kanji lessons and a review, and lesson 9 the causative and the causative-passive (3 points). The old lessons 9 to 16 are 10 to 17. 〜がる and 〜やすい／〜にくい are in lesson 17.
+- Topic pages moved in all five levels (`content/path/n*.json`). `npm run validate` now fails when a topic page stands before the grammar lesson of a pattern in its section titles, or when more than 3 topic pages follow each other (`scripts/lib/topicOrder.ts`; exceptions with a reason in `TOPIC_BEFORE_GRAMMAR`).
+- 15 questions and examples were reworded, because their page now stands earlier than the words they used. Two judges, nothing left open.
+- Saved progress is version 7: a save of version 6 gets a marker per level, and the first time a level is opened the place on the old path is carried over (`src/lib/movedPath.ts`, `src/store/movedPath.ts`; old paths in `content/path/before.json`, built into `src/data/formerPaths.json`). What is new behind that place counts as done and shows 「新」. Nobody is sent back; `tests/moved-path.test.ts` tries every place of every old path for both readers.
+- **When a path changes again:** add the path as it is now to `content/path/before.json` under the version of the saved progress that knows it, raise that version, and set the marker in the migration (never over an older marker).
+- Notes that name a lesson by its number are checked in `tests/topic-order.test.ts`.
+- `Skills.tsx` and `Checkpoint.tsx` load when they are opened, which keeps the start file under its limit.
 
 The request, word for word:
 

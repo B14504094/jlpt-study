@@ -114,10 +114,10 @@
       "quiz": [
         {
           "id": "n5-q-transitivity-03",
-          "ja": "{暑|あつ}いですから、ドアを（　）。",
+          "ja": "{暑|あつ}いですね。ドアを（　）。",
           "options": ["あけましょう", "あきましょう", "しまりましょう", "はじまりましょう"],
           "answer": 0,
-          "translation": { "en": "It's hot, so let's open the door.", "zhHant": "很熱，我們把門打開吧。" },
+          "translation": { "en": "It's hot, isn't it? Let's open the door.", "zhHant": "好熱喔。我們把門打開吧。" },
           "explain": {
             "en": "ドアを has を, so the verb must be transitive: {開|あ}ける. {開|あ}く and {閉|し}まる are intransitive and cannot take を.",
             "zhHant": "「ドアを」用了「を」，所以動詞必須是他動詞「{開|あ}ける」。「{開|あ}く」和「{閉|し}まる」是自動詞，不能接「を」。"

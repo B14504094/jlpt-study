@@ -151,12 +151,12 @@
       },
       {
         "kind": "form",
-        "ja": "明日までに、この本を読ん（　）よ。",
-        "furigana": "{明日|あした}までに、この{本|ほん}を{読|よ}ん（　）よ。",
+        "ja": "授業の前に、この本を読ん（　）よ。",
+        "furigana": "{授業|じゅぎょう}の{前|まえ}に、この{本|ほん}を{読|よ}ん（　）よ。",
         "options": ["とく", "だく", "どく", "どっく"],
         "answer": 2,
-        "en": "I'll have this book read by tomorrow.",
-        "zhHant": "明天之前，我會先把這本書看完。"
+        "en": "I'll read this book before class.",
+        "zhHant": "上課之前，我會先把這本書看完。"
       }
     ],
     "order": [

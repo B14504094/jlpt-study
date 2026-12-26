@@ -105,10 +105,10 @@
         },
         {
           "id": "n5-q-loanwords-02",
-          "ja": "{寒|さむ}いですね。（　）をつけましょう。",
+          "ja": "{部屋|へや}が{寒|さむ}いですね。（　）を{買|か}いましょう。",
           "options": ["ストーブ", "クーラー", "コンセント", "レジ"],
           "answer": 0,
-          "translation": { "en": "It's cold, isn't it? Let's turn on the heater.", "zhHant": "好冷喔。我們開暖爐吧。" },
+          "translation": { "en": "The room is cold, isn't it? Let's buy a heater.", "zhHant": "房間好冷喔。我們買一台暖爐吧。" },
           "explain": {
             "en": "ストーブ is a heater, which is what you want when it is cold. クーラー only cools, so it is the opposite of what you need.",
             "zhHant": "「ストーブ」是暖爐，天冷時正需要它。「クーラー」只能吹冷氣，剛好相反。"

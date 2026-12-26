@@ -1,12 +1,13 @@
 import { useMemo } from 'react'
 import { Link } from 'react-router'
-import { loadOutline, useLoad, type LevelOutline } from '../data/index.ts'
+import { useLoad, type LevelOutline } from '../data/index.ts'
 import { LEVELS, type Level } from '../data/schema.ts'
 import { useLang, useT, type T } from '../i18n/index.ts'
 import { beforeExam, type Estimate, type LevelWork } from '../lib/estimate.ts'
 import { CITIES, ORGANISER, nextExam, type City } from '../lib/exams.ts'
 import { homeLevel } from '../lib/homeLevel.ts'
 import { useProgress, type ProgressState } from '../store/progress.ts'
+import { loadPlace } from '../store/movedPath.ts'
 import { useSettings } from '../store/settings.ts'
 import { dateText, finishText, useCity, useEstimate } from '../components/Estimate.tsx'
 import { CheckIcon } from '../components/icons.tsx'
@@ -25,7 +26,7 @@ export function ProgressPage() {
   const t = useT()
   const levels = useProgress((s) => used(s).join())
   // A file that does not load (no connection) is left out: the saved days say nearly the same.
-  const state = useLoad(levels, () => Promise.allSettled(levels.split(',').map((l) => loadOutline(l as Level))))
+  const state = useLoad(levels, () => Promise.allSettled(levels.split(',').map((l) => loadPlace(l as Level))))
   const outlines = useMemo(() => (state.status === 'ready' ? state.data.flatMap((r) => (r.status === 'fulfilled' ? [r.value] : [])) : []), [state])
   const e = useEstimate(outlines)
   return (

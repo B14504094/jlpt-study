@@ -160,16 +160,27 @@ export function stepProgress(step: PathStep, input: PathInput): StepProgress {
   }
 }
 
+/**
+ * In `skipped`, instead of the time: the learner skipped nothing, but the path changed behind them (lib/movedPath.ts).
+ * The step counts as done. `NEW_BEHIND`: it is new to them, and the path says so.
+ */
+export const NEW_BEHIND = 0
+export const STILL_DONE = -1
+
 export interface StepState extends StepProgress {
   /** Skipped and not finished for real: it counts as complete but was not studied. */
   skipped: boolean
+  /** It counts as complete, and it is (or has something) new that came after the learner had passed it. */
+  fresh: boolean
 }
 
 /** A step's progress as the path counts it: a skipped step is complete. */
 export function stepState(step: PathStep, input: PathInput): StepState {
   const p = stepProgress(step, input)
-  const skipped = !p.complete && !!input.skipped && skipKeys(input.level, step).every((k) => k in input.skipped!)
-  return { ...p, complete: p.complete || skipped, skipped }
+  const marks = skipKeys(input.level, step).map((k) => input.skipped?.[k])
+  const counts = marks.every((m) => m !== undefined)
+  const moved = counts && marks.every((m) => m === NEW_BEHIND || m === STILL_DONE)
+  return { ...p, complete: p.complete || counts, skipped: !p.complete && counts && !moved, fresh: moved && marks.includes(NEW_BEHIND) }
 }
 
 /** Steps that are skipped and not yet finished for real, in path order. */
@@ -187,7 +198,11 @@ export function finishedSkips(path: PathFile, input: PathInput): string[] {
   return path.stages
     .flatMap((s) => s.steps)
     .flatMap((step): PathStep[] => (step.kind === 'kanji' ? kanjiLessons(step).map((lesson) => ({ kind: 'kanji', lesson })) : [step]))
-    .filter((step) => stepProgress(step, input).complete)
+    .filter((step) => {
+      const p = stepProgress(step, input)
+      // (New points in a lesson behind the learner: until all of it is learned.)
+      return p.complete && (p.done === p.total || !stepState(step, input).fresh)
+    })
     .flatMap((step) => skipKeys(input.level, step).filter((k) => k in input.skipped!))
 }
 

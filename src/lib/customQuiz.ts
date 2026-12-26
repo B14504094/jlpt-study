@@ -13,6 +13,7 @@
  * reading, listening) are checked for this by `npm run validate`.
  */
 import type { Cloze, ConjLessonId, Drill, GrammarPoint, Kanji, Level, ListeningItem, PathFile, PathStep, ReadingFile, StrokeFile, TopicFile, TopicId, VocabItem } from '../data/schema.ts'
+import { newGrammarLessons } from '../data/movedIds.ts'
 import { DRILL_KINDS, LEVELS, TOPICS } from '../data/schema.ts'
 import { VERB_FORMS, isVerbGroup, type AdjForm, type VerbForm } from './conjugate.ts'
 import {
@@ -939,10 +940,18 @@ export function unpackSources(entries: readonly string[]): string[] {
   })
 }
 
+/** An N4 grammar lesson whose number changed. */
+const isMovedGrammar = (key: string): boolean => {
+  const s = parseSource(key)
+  return s?.kind === 'grammar' && s.level === 'N4' && Number(s.id) >= 8
+}
+
 /** The query string of a quiz link (`src=…&types=…&n=20&order=mixed&mode=test&min=10&v=3&seed=…&fp=…`). */
 export function encodeQuiz({ config, seed, fingerprint, vs }: SharedQuiz): string {
   const p = new URLSearchParams()
   p.set('src', packSources(canonicalSources(config.sources)).join(','))
+  // The N4 grammar lessons as they are numbered now (data/movedIds.ts newGrammarLessons).
+  if (config.sources.some(isMovedGrammar)) p.set('g', '2')
   for (const list of PERSONAL) if (config.sources.includes(list) && config.lists?.[list]?.length) p.set(list, config.lists[list]!.join(','))
   p.set('types', QTYPES.filter((t) => config.types.includes(t)).join(','))
   p.set('n', String(config.count))
@@ -969,7 +978,9 @@ const clampInt = (s: string | null, lo: number, hi: number): number | undefined 
 /** Read a quiz link; undefined when it is not one we can run. Unknown sources and types are dropped. */
 export function decodeQuiz(search: string | URLSearchParams): SharedQuiz | undefined {
   const p = typeof search === 'string' ? new URLSearchParams(search) : search
-  const sources = canonicalSources(unpackSources((p.get('src') ?? '').split(',').filter(Boolean)))
+  const listed = unpackSources((p.get('src') ?? '').split(',').filter(Boolean))
+  // A link from before the lessons after N4 grammar 8 moved up asks the lessons that hold those points now.
+  const sources = canonicalSources(p.get('g') === '2' ? listed : listed.flatMap((k) => (isMovedGrammar(k) ? newGrammarLessons('N4', Number(parseSource(k)!.id)).map((id) => sourceKey({ ...parseSource(k)!, id: String(id) })) : [k])))
   const types = (p.get('types') ?? '').split(',').filter((t): t is QType => (QTYPES as readonly string[]).includes(t))
   const n = asCount(p.get('n'))
   // (v=2 or 3: a quiz of any size.)

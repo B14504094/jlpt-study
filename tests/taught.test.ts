@@ -123,15 +123,17 @@ describe('notes and problems', () => {
   })
 
   it('buildAhead links forms to their lesson or topic and grammar points to their page', () => {
-    const topics: TopicIndex = [{ id: 'particles-linking', title: { en: 'Particles', zhHant: '助詞' }, summary: { en: '', zhHant: '' }, levels: [] }] as never
+    const topics: TopicIndex = [{ id: 'sentence-basics', title: { en: 'Sentence basics', zhHant: '句子的基本' }, summary: { en: '', zhHant: '' }, levels: [] }] as never
     const built = buildAhead(
       { N5: { 'お金がないから。': [['ないから', 'kara'], ['ない', 'naiForm']] }, N4: { 'もう召し上がりましたか。': [['召し上がりました', 'g:n4-g-093']] } },
       grammarPoints(),
       topics,
     )
     const [kara, nai] = built.N5!['お金がないから。']
-    expect(kara).toMatchObject({ at: 'ないから', to: '/topic/particles-linking?level=N5', where: { en: 'N5 topic: Particles', zhHant: 'N5 主題：助詞' } })
+    expect(kara).toMatchObject({ at: 'ないから', to: '/level/N5/grammar/11', where: { en: 'N5 grammar lesson 11', zhHant: 'N5 文法第 11 課' } })
     expect(nai).toMatchObject({ to: '/level/N5/grammar/8', where: { en: 'N5 grammar lesson 8', zhHant: 'N5 文法第 8 課' } })
     expect(built.N4!['もう召し上がりましたか。'][0].to).toBe('/grammar/n4-g-093')
+    // A form that a topic page teaches: to the page.
+    expect(buildAhead({ N5: { '行きます。': [['行きます', 'polite']] } }, grammarPoints(), topics).N5!['行きます。'][0]).toMatchObject({ to: '/topic/sentence-basics?level=N5', where: { zhHant: 'N5 主題：句子的基本' } })
   })
 })

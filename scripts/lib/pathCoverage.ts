@@ -25,7 +25,7 @@ export const REVIEW_GAP = { max: 10, min: 3 }
 /**
  * The grammar lesson each conjugation lesson must come before: the first one that uses its forms
  * (ます / ません at N5 grammar 3, adjective + です at 5, 〜てください at 7, 〜ないでください at 8, plain forms at 9;
- * at N4 potential at 1, volitional at 2, 〜ば at 3, commands at 4, passive and causative at 8).
+ * at N4 potential at 1, volitional at 2, 〜ば at 3, commands at 4, the passive at 8, the causative at 9).
  */
 export const LESSON_BEFORE_GRAMMAR: Partial<Record<ConjLessonId, number>> = {
   groups: 3,
@@ -40,8 +40,8 @@ export const LESSON_BEFORE_GRAMMAR: Partial<Record<ConjLessonId, number>> = {
   ba: 3,
   imperative: 4,
   passive: 8,
-  causative: 8,
-  causativePassive: 8,
+  causative: 9,
+  causativePassive: 9,
 }
 
 const range = (n: number, kind: string) => Array.from({ length: n }, (_, i) => `${kind}:${i + 1}`)

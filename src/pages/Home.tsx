@@ -1,6 +1,6 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
-import { hasContent, goneIds, useOutline, type Loadable, type LevelOutline } from '../data/index.ts'
+import { hasContent, goneIds, type Loadable, type LevelOutline } from '../data/index.ts'
 import { LEVELS, type Level, type PathFile, type PathStep } from '../data/schema.ts'
 import { useT, type Key } from '../i18n/index.ts'
 import { homeLevel } from '../lib/homeLevel.ts'
@@ -10,6 +10,7 @@ import { stageInks } from '../lib/sheet.ts'
 import { dayNumber, dueIds, isLearned } from '../lib/srs.ts'
 import { currentStreak } from '../lib/streak.ts'
 import { useProgress } from '../store/progress.ts'
+import { usePlace } from '../store/movedPath.ts'
 import { useSettings } from '../store/settings.ts'
 import { useQuizRuns } from '../store/quizRuns.ts'
 import { CheckIcon, ChevronRight, LockIcon } from '../components/icons.tsx'
@@ -35,7 +36,7 @@ export function HomePage() {
   const resume = useQuizRuns((s) => s.runs.length > 0)
   const level = useProgress(homeLevel)
   const estimate = useSettings((s) => s.estimate)
-  const outline = useOutline(level)
+  const outline = usePlace(level)
   const waiting = useWaiting(!!level && outline.status === 'loading')
   return (
     <div className="home" data-waiting={waiting || undefined}>

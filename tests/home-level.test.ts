@@ -131,10 +131,12 @@ describe('a save from before: worked out from what is in it', () => {
   it('is done once, for saves and for backups, and nothing else in them changes', async () => {
     const progress = { cards: { ...lesson('n5', 1, 9), ...lesson('n3', 1, 2) }, mistakes: {}, days: { '2026-12-20': 3 }, checkpoints: {}, unlocked: ['N5'], conj: {}, done: done('kana', 12), skipped: { 'N5:vocab:3': 5 }, speed: {} }
     const back = parseExport(JSON.stringify({ app: 'jlpt-study', version: 5, exportedAt: 'x', progress }))!
-    expect(back.progress).toEqual({ ...progress, last: 'N3' })
+    // (The two levels also wait for the places of their chapters: tests/moved-path.test.ts.)
+    const moved = { ...progress, done: { ...progress.done, 'moved-path:6:N5': { at: 0 }, 'moved-path:6:N3': { at: 0 } } }
+    expect(back.progress).toEqual({ ...moved, last: 'N3' })
     // One without it is a learner who has studied nothing yet: a quiz since then must not be taken for a lesson.
     const now = parseExport(JSON.stringify({ app: 'jlpt-study', version: 6, exportedAt: 'x', progress }))!
-    expect(now.progress).toEqual(progress)
+    expect(now.progress).toEqual(moved)
     expect(now.progress.last).toBeUndefined()
   })
 

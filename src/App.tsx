@@ -2,7 +2,6 @@ import { useRef, type ComponentType } from 'react'
 import { createHashRouter, createRoutesFromElements, Route, RouterProvider } from 'react-router'
 import { Layout } from './components/Layout.tsx'
 import { BuddyPage } from './pages/BuddyPage.tsx'
-import { CheckpointPage } from './pages/Checkpoint.tsx'
 import { useLoad } from './data/index.ts'
 import { importFile } from './lib/loadFile.ts'
 import { Loaded, NotFound } from './pages/common.tsx'
@@ -10,7 +9,6 @@ import { GrammarLessonPage, GrammarPointPage } from './pages/Grammar.tsx'
 import { KanjiLessonPage, KanjiPage } from './pages/Kanji.tsx'
 import { LearnPage } from './pages/Learn.tsx'
 import { PathPage } from './pages/Path.tsx'
-import { ListeningPage, ReadingPage, SkillListPage } from './pages/Skills.tsx'
 import { TopicDrillPage, TopicPage } from './pages/Topic.tsx'
 import { HomePage } from './pages/Home.tsx'
 import { LevelPage } from './pages/Level.tsx'
@@ -57,16 +55,16 @@ const router = createHashRouter(
       <Route path="level/:level/old" lazy={page(() => import('./pages/OldWords.tsx'), 'OldWordsPage')} />
       <Route path="level/:level/grammar/:lesson" element={<GrammarLessonPage />} />
       <Route path="level/:level/kanji/:lesson" element={<KanjiLessonPage />} />
-      <Route path="level/:level/reading/:format" element={<SkillListPage skill="reading" />} />
-      <Route path="level/:level/listening/:format" element={<SkillListPage skill="listening" />} />
+      <Route path="level/:level/reading/:format" lazy={page(() => import('./pages/Skills.tsx'), 'ReadingListPage')} />
+      <Route path="level/:level/listening/:format" lazy={page(() => import('./pages/Skills.tsx'), 'ListeningListPage')} />
       <Route path="level/:level/conjugation/:lesson" lazy={page(() => import('./pages/ConjLesson.tsx'), 'ConjLessonPage')} />
       <Route path="level/:level/conjugation/:lesson/drill" lazy={page(() => import('./pages/ConjLesson.tsx'), 'ConjLessonDrillPage')} />
       <Route path="level/:level/review/:n" lazy={page(() => import('./pages/PathReview.tsx'), 'PathReviewPage')} />
       <Route path="level/:level/review/:n/:seed" lazy={page(() => import('./pages/PathReview.tsx'), 'PathReviewPage')} />
       <Route path="grammar/:id" element={<GrammarPointPage />} />
       <Route path="kanji/:id" element={<KanjiPage />} />
-      <Route path="reading/:id" element={<ReadingPage />} />
-      <Route path="listening/:id" element={<ListeningPage />} />
+      <Route path="reading/:id" lazy={page(() => import('./pages/Skills.tsx'), 'ReadingPage')} />
+      <Route path="listening/:id" lazy={page(() => import('./pages/Skills.tsx'), 'ListeningPage')} />
       <Route path="learn" element={<LearnPage />} />
       <Route path="list/:kind" lazy={page(() => import('./pages/WordList.tsx'), 'WordListPage')} />
       <Route path="kana" lazy={page(() => import('./pages/Kana.tsx'), 'KanaPage')} />
@@ -88,7 +86,7 @@ const router = createHashRouter(
       <Route path="review" element={<ReviewPage />} />
       <Route path="mistakes" element={<MistakesPage />} />
       <Route path="mistakes/practice" element={<MistakesPracticePage />} />
-      <Route path="checkpoint/:level" element={<CheckpointPage />} />
+      <Route path="checkpoint/:level" lazy={page(() => import('./pages/Checkpoint.tsx'), 'CheckpointPage')} />
       <Route path="placement" lazy={page(() => import('./pages/Placement.tsx'), 'PlacementPage')} />
       <Route path="search" element={<SearchPage />} />
       <Route path="progress" lazy={page(() => import('./pages/Progress.tsx'), 'ProgressPage')} />

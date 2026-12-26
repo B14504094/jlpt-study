@@ -1,6 +1,6 @@
 import { useEffect, useMemo } from 'react'
 import { Navigate, useLocation, useNavigate, useParams } from 'react-router'
-import { parseLevelParam, useOutline, type LevelOutline } from '../data/index.ts'
+import { parseLevelParam, type LevelOutline } from '../data/index.ts'
 import { useQuizContent } from '../data/quizContent.ts'
 import type { Level } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
@@ -10,6 +10,7 @@ import { effectiveOff } from '../lib/practiceTypes.ts'
 import { PASS_SHARE, doneKey, reviewCovers } from '../lib/path.ts'
 import { randomSeed } from '../lib/rng.ts'
 import { useAsked } from '../store/asked.ts'
+import { usePlace } from '../store/movedPath.ts'
 import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
 import { PageHeader } from '../components/ui.tsx'
@@ -32,7 +33,7 @@ export function PathReviewPage() {
   const params = useParams()
   const level = parseLevelParam(params.level)
   const n = Number(params.n)
-  const state = useOutline(level)
+  const state = usePlace(level)
   if (!level || !Number.isInteger(n) || n < 1) return <NotFound />
   if (!params.seed) return <Navigate to={reviewPath(level, n, randomSeed())} state={{ fresh: true }} replace />
   const seed = Number(params.seed)

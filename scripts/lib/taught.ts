@@ -88,9 +88,9 @@ export const FEATURES = {
   deshou: f('N5', 'grammar:10', '〜でしょう / 〜だろう', '〜でしょう／〜だろう'),
   kotoGaDekiru: f('N5', 'grammar:10', '〜ことができる', '〜ことができる'),
   tsumori: f('N5', 'grammar:10', '〜つもり', '〜つもり'),
-  kara: f('N5', 'topic:particles-linking', '〜から (because)', '〜から（因為）'),
+  kara: f('N5', 'grammar:11', '〜から (because)', '〜から（因為）'),
   node: f('N5', 'grammar:11', '〜ので (because)', '〜ので（因為）'),
-  but: f('N5', 'topic:conjunctions', '〜が / 〜けど (but)', '〜が／〜けど（但是）'),
+  but: f('N5', 'grammar:11', '〜が / 〜けど (but)', '〜が／〜けど（但是）'),
   sugiru: f('N5', 'grammar:12', '〜すぎる', '〜すぎる'),
   naru: f('N5', 'grammar:13', '〜くなる / 〜になる', '〜くなる／〜になる'),
   nDesu: f('N5', 'grammar:14', '〜んです', '〜んです'),
@@ -104,9 +104,9 @@ export const FEATURES = {
   teGive: f('N4', 'grammar:6', '〜てあげる / 〜てくれる / 〜てもらう', '〜てあげる／〜てくれる／〜てもらう'),
   hearsay: f('N4', 'grammar:7', '〜そうだ / 〜らしい / 〜ようだ / 〜みたいだ', '〜そうだ／〜らしい／〜ようだ／〜みたいだ'),
   passive: f('N4', 'grammar:8', 'passive form', '被動形'),
-  causative: f('N4', 'grammar:8', 'causative form', '使役形'),
-  nagara: f('N4', 'grammar:9', '〜ながら', '〜ながら'),
-  noniShi: f('N4', 'grammar:10', '〜のに / 〜し', '〜のに／〜し'),
+  causative: f('N4', 'grammar:9', 'causative form', '使役形'),
+  nagara: f('N4', 'grammar:10', '〜ながら', '〜ながら'),
+  noniShi: f('N4', 'grammar:11', '〜のに / 〜し', '〜のに／〜し'),
 } as const satisfies Record<string, Feature>
 export type FormId = keyof typeof FEATURES
 /** A form, or a grammar point `g:<id>` found by its keys (GRAMMAR_KEYS). */
@@ -727,38 +727,20 @@ export function stepTexts(step: PathStep, d: LevelData): Text[] {
  */
 export const ALSO_TAUGHT: Partial<Record<Level, Record<string, FeatureId[]>>> = {
   N4: {
-    // § made-madeni, about-according
-    'topic:particles': ['g:n4-g-060', 'g:n4-g-077', 'g:n4-g-078'],
-    // § shika-bakari, amount-degree
-    'topic:particles-linking': ['g:n4-g-086', 'g:n4-g-087', 'g:n4-g-088', 'g:n4-g-089'],
-    // § zutsu-oki
-    'topic:counters': ['g:n4-g-089', 'g:n4-g-090'],
     // 〜ことにする, 〜ことになる, 〜（よ）うとする
     'grammar:2': ['g:n3-g-071', 'g:n3-g-072', 'g:n3-g-076'],
     // 〜てもらう, 〜ていただけませんか
     'grammar:6': ['g:n3-g-078'],
     // the causative with 〜てもらう / 〜ていただく
-    'grammar:8': ['g:n3-g-079'],
+    'grammar:9': ['g:n3-g-079'],
     // 〜かな after a negative
-    'grammar:15': ['g:n3-g-114'],
+    'grammar:16': ['g:n3-g-114'],
   },
   N3: {
-    // § choosing-compound
-    'topic:particles': ['g:n3-g-043', 'g:n3-g-044', 'g:n3-g-045', 'g:n3-g-046'],
-    // § nado-nanka-nante, kurai-hodo-degree
-    'topic:particles-linking': ['g:n3-g-054', 'g:n3-g-015'],
-    // § buri-dai-rank
-    'topic:counters': ['g:n3-g-097'],
-    // § request-ladder, sasete-morau
-    'topic:giving-receiving': ['g:n3-g-078', 'g:n3-g-079', 'g:n3-g-080', 'g:n3-g-083'],
     // 〜さえ〜ば
     'grammar:3': ['g:n3-g-060'],
     // 〜からといって〜わけではない
     'grammar:4': ['g:n3-g-030'],
-  },
-  N1: {
-    // § literary-lists, even-not-even
-    'topic:particles-linking': ['g:n1-g-044', 'g:n1-g-076', 'g:n1-g-077', 'g:n1-g-019', 'g:n1-g-020'],
   },
 }
 

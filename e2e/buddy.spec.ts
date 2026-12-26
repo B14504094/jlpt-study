@@ -617,7 +617,7 @@ test('the sticker book: a square for each stage, stickers for stages finished be
   await page.goto('./#/')
   await page.getByTestId('stickers-link').click()
   const n5 = page.getByTestId('stickers-N5').locator('li')
-  await expect(n5).toHaveCount(9)
+  await expect(n5).toHaveCount(11)
   await expect(n5.first()).toHaveAttribute('data-done', 'true')
   await expect(page.locator('.sticker-sheet li[data-done]')).toHaveCount(1)
   await expect(page.locator('.sticker-sheet img')).toHaveCount(1)

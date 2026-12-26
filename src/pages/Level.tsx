@@ -1,9 +1,10 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router'
-import { hasContent, levelInfo, parseLevelParam, topicsAt, useOutline, vocabLessonOrder, type LevelOutline } from '../data/index.ts'
+import { hasContent, levelInfo, parseLevelParam, topicsAt, vocabLessonOrder, type LevelOutline } from '../data/index.ts'
 import { LEVELS, type Level } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { useProgress } from '../store/progress.ts'
+import { usePlace } from '../store/movedPath.ts'
 import { JaWords } from '../components/Ja.tsx'
 import { Name } from '../components/Loc.tsx'
 import { Button, DoneMark, EmptyState, ListRow, PageHeader, Part, Segmented, btn } from '../components/ui.tsx'
@@ -25,7 +26,7 @@ export function LevelPage() {
   const [openAnyway, setOpenAnyway] = useState(false)
   const ready = level !== undefined && hasContent(level)
   // Lesson lists need ids and headwords only: the outline, not the whole level.
-  const state = useOutline(ready ? level : undefined)
+  const state = usePlace(ready ? level : undefined)
   if (!level) return <NotFound />
 
   const header = <PageHeader title={t('level.title', { level })} back="/" />

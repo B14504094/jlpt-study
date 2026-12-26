@@ -110,8 +110,8 @@
         "zhHant": "起點與同時進行"
       },
       "about": {
-        "en": "Grammar lesson 2 (Starting points and side activities), with vocabulary lessons 8–15 and kanji lessons 8–14.",
-        "zhHant": "文法第 2 課（起點與同時進行），搭配單字第 8–15 課，漢字第 8–14 課。"
+        "en": "Grammar lesson 2 (Starting points and side activities), with vocabulary lessons 8–15, kanji lessons 8–14 and the topic page on conjunctions.",
+        "zhHant": "文法第 2 課（起點與同時進行），搭配單字第 8–15 課，漢字第 8–14 課，主題頁：接續詞。"
       },
       "sheet": "「{懐|なつ}かしい」という、ごくありふれた{形容詞|けいようし}である。",
       "steps": [
@@ -173,7 +173,7 @@
         },
         {
           "kind": "topic",
-          "topic": "particles-linking"
+          "topic": "conjunctions"
         }
       ]
     },
@@ -184,8 +184,8 @@
         "zhHant": "更不用說、連…都"
       },
       "about": {
-        "en": "Grammar lesson 3 (Not to mention, not even), with vocabulary lessons 16–23, kanji lessons 15–21 and the topic page on conjunctions, and practice in reading (Short passages).",
-        "zhHant": "文法第 3 課（更不用說、連…都），搭配單字第 16–23 課，漢字第 15–21 課，主題頁：接續詞，以及閱讀（內容理解（短篇））練習。"
+        "en": "Grammar lesson 3 (Not to mention, not even), with vocabulary lessons 16–23 and kanji lessons 15–21, and practice in reading (Short passages).",
+        "zhHant": "文法第 3 課（更不用說、連…都），搭配單字第 16–23 課，漢字第 15–21 課，以及閱讀（內容理解（短篇））練習。"
       },
       "sheet": "{辞書|じしょ}を{引|ひ}くまでもなく、{意味|いみ}ならとうに{知|し}っている。",
       "steps": [
@@ -246,16 +246,12 @@
           "lesson": 23
         },
         {
-          "kind": "review",
-          "n": 5
-        },
-        {
-          "kind": "topic",
-          "topic": "conjunctions"
-        },
-        {
           "kind": "reading",
           "format": "short"
+        },
+        {
+          "kind": "review",
+          "n": 5
         }
       ]
     },
@@ -300,16 +296,16 @@
           "lesson": 14
         },
         {
-          "kind": "review",
-          "n": 6
-        },
-        {
           "kind": "kanji",
           "lesson": 15
         },
         {
           "kind": "kanji",
           "lesson": 16
+        },
+        {
+          "kind": "review",
+          "n": 6
         },
         {
           "kind": "kanji",
@@ -338,10 +334,6 @@
         {
           "kind": "listening",
           "format": "quick"
-        },
-        {
-          "kind": "review",
-          "n": 7
         }
       ]
     },
@@ -364,6 +356,10 @@
         {
           "kind": "vocab",
           "lesson": 33
+        },
+        {
+          "kind": "review",
+          "n": 7
         },
         {
           "kind": "vocab",
@@ -394,16 +390,16 @@
           "lesson": 22
         },
         {
-          "kind": "review",
-          "n": 8
-        },
-        {
           "kind": "vocab",
           "lesson": 36
         },
         {
           "kind": "vocab",
           "lesson": 37
+        },
+        {
+          "kind": "review",
+          "n": 8
         },
         {
           "kind": "vocab",
@@ -430,8 +426,8 @@
         "zhHant": "讓步"
       },
       "about": {
-        "en": "Grammar lesson 6 (Concession), with vocabulary lessons 40–47 and kanji lessons 37–43, and practice in listening (Task comprehension).",
-        "zhHant": "文法第 6 課（讓步），搭配單字第 40–47 課，漢字第 37–43 課，以及聽力（課題理解）練習。"
+        "en": "Grammar lesson 6 (Concession), with vocabulary lessons 40–47, kanji lessons 37–43 and the topic page on idioms, and practice in listening (Task comprehension).",
+        "zhHant": "文法第 6 課（讓步），搭配單字第 40–47 課，漢字第 37–43 課，主題頁：慣用句，以及聽力（課題理解）練習。"
       },
       "sheet": "どちらか{一方|いっぽう}を{選|えら}べば、もう{一方|いっぽう}が{失|うしな}われてしまう。",
       "steps": [
@@ -448,16 +444,16 @@
           "lesson": 42
         },
         {
-          "kind": "review",
-          "n": 9
-        },
-        {
           "kind": "vocab",
           "lesson": 43
         },
         {
           "kind": "grammar",
           "lesson": 6
+        },
+        {
+          "kind": "review",
+          "n": 9
         },
         {
           "kind": "kanji",
@@ -488,10 +484,6 @@
           "lesson": 45
         },
         {
-          "kind": "review",
-          "n": 10
-        },
-        {
           "kind": "vocab",
           "lesson": 46
         },
@@ -500,8 +492,12 @@
           "lesson": 47
         },
         {
+          "kind": "review",
+          "n": 10
+        },
+        {
           "kind": "topic",
-          "topic": "conjunctions-contrast"
+          "topic": "idioms"
         },
         {
           "kind": "listening",
@@ -516,8 +512,8 @@
         "zhHant": "原因與理由"
       },
       "about": {
-        "en": "Grammar lesson 7 (Cause and reason), with vocabulary lessons 48–55, kanji lessons 44–50 and the topic page on four-character idioms, and practice in reading (Long passages).",
-        "zhHant": "文法第 7 課（原因與理由），搭配單字第 48–55 課，漢字第 44–50 課，主題頁：四字熟語，以及閱讀（內容理解（長篇））練習。"
+        "en": "Grammar lesson 7 (Cause and reason), with vocabulary lessons 48–55, kanji lessons 44–50 and the topic pages on words for contrast and four-character idioms, and practice in reading (Long passages).",
+        "zhHant": "文法第 7 課（原因與理由），搭配單字第 48–55 課，漢字第 44–50 課，主題頁：轉折與因果的接續詞、四字熟語，以及閱讀（內容理解（長篇））練習。"
       },
       "sheet": "{若|わか}いころの{私|わたし}なら、それを{自分|じぶん}の{力不足|ちからぶそく}のせいにしたに{違|ちが}いない。",
       "steps": [
@@ -542,10 +538,6 @@
           "lesson": 7
         },
         {
-          "kind": "review",
-          "n": 11
-        },
-        {
           "kind": "kanji",
           "lesson": 28
         },
@@ -554,12 +546,20 @@
           "lesson": 29
         },
         {
+          "kind": "review",
+          "n": 11
+        },
+        {
           "kind": "kanji",
           "lesson": 30
         },
         {
           "kind": "kanji",
           "lesson": 31
+        },
+        {
+          "kind": "topic",
+          "topic": "conjunctions-contrast"
         },
         {
           "kind": "vocab",
@@ -672,8 +672,8 @@
         "zhHant": "依據與依存"
       },
       "about": {
-        "en": "Grammar lesson 9 (Basis and dependence), with vocabulary lessons 64–70, kanji lessons 58–65 and the topic page on idioms and set phrases, and practice in reading (Integrated comprehension).",
-        "zhHant": "文法第 9 課（依據與依存），搭配單字第 64–70 課，漢字第 58–65 課，主題頁：慣用句與固定搭配，以及閱讀（綜合理解）練習。"
+        "en": "Grammar lesson 9 (Basis and dependence), with vocabulary lessons 64–70 and kanji lessons 58–65, and practice in reading (Integrated comprehension).",
+        "zhHant": "文法第 9 課（依據與依存），搭配單字第 64–70 課，漢字第 58–65 課，以及閱讀（綜合理解）練習。"
       },
       "sheet": "{先日|せんじつ}、{久|ひさ}しぶりに、{学生時代|がくせいじだい}を{過|す}ごした{町|まち}を{訪|おとず}れた。",
       "steps": [
@@ -742,10 +742,6 @@
           "lesson": 70
         },
         {
-          "kind": "topic",
-          "topic": "idioms"
-        },
-        {
           "kind": "reading",
           "format": "integrated"
         }
@@ -758,8 +754,8 @@
         "zhHant": "不顧與對比"
       },
       "about": {
-        "en": "Grammar lesson 10 (Disregard and contrast), with vocabulary lessons 71–78 and kanji lessons 66–72, and practice in listening (General outline).",
-        "zhHant": "文法第 10 課（不顧與對比），搭配單字第 71–78 課，漢字第 66–72 課，以及聽力（概要理解）練習。"
+        "en": "Grammar lesson 10 (Disregard and contrast), with vocabulary lessons 71–78, kanji lessons 66–72 and the topic page on linking particles, and practice in listening (General outline).",
+        "zhHant": "文法第 10 課（不顧與對比），搭配單字第 71–78 課，漢字第 66–72 課，主題頁：連接與限定的助詞，以及聽力（概要理解）練習。"
       },
       "sheet": "{花屋|はなや}はすでになく、{跡地|あとち}には{新|あたら}しいビルが{建|た}っていた。",
       "steps": [
@@ -788,12 +784,12 @@
           "lesson": 41
         },
         {
-          "kind": "review",
-          "n": 16
-        },
-        {
           "kind": "kanji",
           "lesson": 42
+        },
+        {
+          "kind": "review",
+          "n": 16
         },
         {
           "kind": "kanji",
@@ -818,6 +814,10 @@
         {
           "kind": "vocab",
           "lesson": 78
+        },
+        {
+          "kind": "topic",
+          "topic": "particles-linking"
         },
         {
           "kind": "listening",

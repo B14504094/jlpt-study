@@ -1,569 +1,542 @@
 [
   {
-    "id": "n4-g-093",
+    "id": "n4-g-086",
     "level": "N4",
     "lesson": 14,
-    "pattern": "尊敬語（特別な動詞）",
-    "formation": "いる・行く・来る → いらっしゃる／食べる・飲む → 召し上がる／言う → おっしゃる／する → なさる／見る → ご覧になる／知っている → ご存じだ",
+    "pattern": "〜しか〜ない",
+    "formation": "N／数量（＋助詞）+ しか + 否定形（〜ない／〜ません）",
     "meaning": {
-      "en": "special honorific verbs: they raise the person who does the action",
-      "zhHant": "特殊的尊敬語動詞：抬高做這個動作的人"
+      "en": "only; nothing but (with a negative verb)",
+      "zhHant": "只…；只有…（後面接否定）"
     },
     "explanation": {
-      "en": "尊敬語 (honorific language) shows respect by raising the person who does the action, such as a teacher, a customer or your boss. A handful of very common verbs have their own special honorific forms: いらっしゃる (be / go / come), 召し上がる (eat / drink), おっしゃる (say), なさる (do), ご覧になる (look at) and ご存じだ (know). Use them only for other people's actions, never for your own.",
-      "zhHant": "「尊敬語」是藉由抬高做動作的人（老師、客人、上司等）來表示敬意。有幾個非常常用的動詞有自己特別的尊敬語形式：「いらっしゃる」（在、去、來）、「召し上がる」（吃、喝）、「おっしゃる」（說）、「なさる」（做）、「ご覧になる」（看）、「ご存じだ」（知道）。這些只能用在別人的動作上，絕對不能用在自己身上。"
+      "en": "しか picks out the one thing that is left once everything else has been excluded, and the verb after it is always negative: 千円しかありません ('I only have 1,000 yen'). It follows a noun or an amount, and it can also come after particles such as に, で and から (土曜日にしか開いていません, 'open only on Saturdays'). が and を drop out before it: 水しか飲みません, not ✗ 水をしか.",
+      "zhHant": "「しか」表示把其他一切都排除之後，只剩下這一樣，後面的動詞一定要用否定形，例如「千円しかありません」（只有一千日圓）。前面接名詞或數量，也可以接在「に」「で」「から」等助詞後面（「土曜日にしか開いていません」：只有星期六營業）。「が」和「を」遇到「しか」要拿掉，說「水しか飲みません」，不說「水をしか」。"
     },
     "notes": {
-      "en": "Always ask whose action it is: if the person you respect does it, use 尊敬語 (先生がいらっしゃいました); if you or your side does it, use 謙譲語 (私が参ります). いらっしゃる, おっしゃる and なさる have irregular ます-forms ending in 〜います: いらっしゃいます, not ✗ いらっしゃります. English adds 'sir' or 'madam', but Japanese changes the verb itself.",
-      "zhHant": "最重要的是先判斷『這是誰的動作』：受尊敬的人做的動作用「尊敬語」（「先生がいらっしゃいました」），自己或自己這一方做的動作用『謙讓語』（「私が参ります」）。「いらっしゃる」「おっしゃる」「なさる」的「ます」形是特殊的「〜います」，要說「いらっしゃいます」，不能說「いらっしゃります」。中文只要把『你』換成『您』就能表示尊敬，日文卻要換掉動詞本身。"
+      "en": "Because 'only' is positive in English, learners often write ✗ 千円しかあります; the verb must be negative even though the meaning is not. Compared with neutral だけ (千円だけあります), しか〜ない stresses that the amount is small or less than you wanted. Don't translate the negative literally: 三時間しか寝なかった means 'I slept only three hours', not 'I didn't sleep'.",
+      "zhHant": "中文的『只有』後面接肯定，所以很多人會說成「千円しかあります」，這是錯的：「しか」後面的動詞一定是否定形，但整句的意思並不是否定。和中性的「だけ」（「千円だけあります」）相比，「しか〜ない」帶有『太少、不夠、比預期少』的語感。翻譯時也不要把否定直接譯出來：「三時間しか寝なかった」是『只睡了三個小時』，不是『沒睡』。"
     },
-    "keys": ["いらっしゃ", "召し上が", "おっしゃ", "なさ", "ご覧", "ご存じ"],
+    "keys": ["しか"],
     "examples": [
       {
-        "ja": "社長は今、会議室にいらっしゃいます。",
-        "furigana": "{社長|しゃちょう}は{今|いま}、{会議室|かいぎしつ}にいらっしゃいます。",
-        "en": "The company president is in the meeting room now.",
-        "zhHant": "社長現在在會議室。"
+        "ja": "財布に千円しかありません。",
+        "furigana": "{財布|さいふ}に{千円|せんえん}しかありません。",
+        "en": "I only have 1,000 yen in my wallet.",
+        "zhHant": "我的錢包裡只有一千日圓。"
       },
       {
-        "ja": "先生、何を召し上がりますか。",
-        "furigana": "{先生|せんせい}、{何|なに}を{召|め}し{上|あ}がりますか。",
-        "en": "What would you like to eat, Professor?",
-        "zhHant": "老師，您要吃什麼呢？"
+        "ja": "朝はいつもコーヒーしか飲みません。",
+        "furigana": "{朝|あさ}はいつもコーヒーしか{飲|の}みません。",
+        "en": "In the morning I only ever drink coffee.",
+        "zhHant": "我早上都只喝咖啡。"
       },
       {
-        "ja": "部長が「明日の会議は十時からです」とおっしゃいました。",
-        "furigana": "{部長|ぶちょう}が「{明日|あした}の{会議|かいぎ}は{十時|じゅうじ}からです」とおっしゃいました。",
-        "en": "The manager said, \"Tomorrow's meeting starts at ten.\"",
-        "zhHant": "部長說：『明天的會議十點開始。』"
+        "ja": "この店は土曜日にしか開いていません。",
+        "furigana": "この{店|みせ}は{土曜日|どようび}にしか{開|あ}いていません。",
+        "en": "This shop is open only on Saturdays.",
+        "zhHant": "這家店只有星期六營業。"
       },
       {
-        "ja": "日曜日はいつも何をなさいますか。",
-        "furigana": "{日曜日|にちようび}はいつも{何|なに}をなさいますか。",
-        "en": "What do you usually do on Sundays?",
-        "zhHant": "您星期天通常都做些什麼？"
+        "ja": "昨日は三時間しか寝なかったんですか。",
+        "furigana": "{昨日|きのう}は{三時間|さんじかん}しか{寝|ね}なかったんですか。",
+        "en": "You only slept three hours last night?",
+        "zhHant": "你昨天只睡了三個小時嗎？"
       }
     ],
-    "similar": ["n4-g-097", "n4-g-094", "n4-g-040"],
+    "similar": ["n5-g-072", "n4-g-087"],
     "fill": [
       {
         "kind": "form",
-        "ja": "先生、コーヒーを（　）か。",
-        "furigana": "{先生|せんせい}、コーヒーを（　）か。",
-        "options": ["いただきます", "{申|もう}します", "{召|め}し{上|あ}がります", "{参|まい}ります"],
+        "ja": "冷蔵庫に卵が一つしか（　）。",
+        "furigana": "{冷蔵庫|れいぞうこ}に{卵|たまご}が{一|ひと}つしか（　）。",
+        "options": ["あります", "ありました", "ありません", "あるでしょう"],
         "answer": 2,
-        "en": "Would you like some coffee, Sensei?",
-        "zhHant": "老師，您要喝咖啡嗎？"
+        "en": "There's only one egg in the fridge.",
+        "zhHant": "冰箱裡只剩一顆蛋。"
       },
       {
-        "kind": "form",
-        "ja": "先生は明日、大阪へ（　）。",
-        "furigana": "{先生|せんせい}は{明日|あした}、{大阪|おおさか}へ（　）。",
-        "options": ["{参|まい}ります", "いらっしゃいます", "いらっしゃります", "おります"],
+        "kind": "particle",
+        "ja": "私は日本語の本を一冊（　）持っていません。",
+        "furigana": "{私|わたし}は{日本語|にほんご}の{本|ほん}を{一冊|いっさつ}（　）{持|も}っていません。",
+        "options": ["を", "しか", "が", "に"],
         "answer": 1,
-        "en": "The teacher is going to Osaka tomorrow.",
-        "zhHant": "老師明天要去大阪。"
+        "en": "I have only one Japanese book.",
+        "zhHant": "我只有一本日文書。"
       },
       {
-        "kind": "form",
-        "ja": "社長、この話を（　）か。",
-        "furigana": "{社長|しゃちょう}、この{話|はなし}を（　）か。",
-        "options": ["{参|まい}ります", "おります", "いただきます", "ご{存|ぞん}じです"],
+        "kind": "particle",
+        "ja": "このバスは朝（　）走っていません。",
+        "furigana": "このバスは{朝|あさ}（　）{走|はし}っていません。",
+        "options": ["しかに", "をしか", "がしか", "にしか"],
         "answer": 3,
-        "en": "Do you know about this, sir?",
-        "zhHant": "社長，您知道這件事嗎？"
+        "en": "This bus runs only in the morning.",
+        "zhHant": "這班公車只有早上才有。"
       }
     ],
     "order": [
       {
-        "prefix": "{部長|ぶちょう}が",
-        "pieces": ["おっしゃった", "ことを", "{忘|わす}れない", "ように"],
-        "suffix": "します。",
-        "en": "I'll make sure not to forget what the manager said.",
-        "zhHant": "我會注意不要忘記部長說的話。"
-      }
-    ]
-  },
-  {
-    "id": "n4-g-094",
-    "level": "N4",
-    "lesson": 14,
-    "pattern": "お〜になる",
-    "formation": "お + Vます形 + になる（漢語の名詞は ご + N + になる）",
-    "meaning": {
-      "en": "(someone you respect) does …",
-      "zhHant": "（尊敬的對象）做…；您…"
-    },
-    "explanation": {
-      "en": "This is the regular way to make an honorific verb for the action of someone you respect: put お before the ます-stem and になる after it. 帰る → お帰りになる, 待つ → お待ちになる, 読む → お読みになる. Verbs made from Sino-Japanese (kango) nouns usually take ご instead (ご利用になる, 'use'). なる then conjugates as usual: お帰りになりました, お待ちになっています.",
-      "zhHant": "這是替尊敬對象的動作做出尊敬語最基本的規則：在動詞「ます」形的語幹前面加「お」，後面加「になる」。「帰る」→「お帰りになる」、「待つ」→「お待ちになる」、「読む」→「お読みになる」。由漢語名詞構成的動詞通常改用「ご」（「ご利用になる」：使用）。「なる」照常變化，例如「お帰りになりました」「お待ちになっています」。"
-    },
-    "notes": {
-      "en": "Verbs with a special honorific use it instead: 召し上がる rather than お食べになる, いらっしゃる instead of ✗ お行きになる, and ご覧になる, never ✗ お見になる. One-syllable stems such as 見 and 寝 can't take this pattern. Don't confuse it with the humble お〜する: お持ちになる is what the customer does, お持ちする is what you do for the customer.",
-      "zhHant": "有特殊尊敬語的動詞要優先用特殊形：『吃』用「召し上がる」而不是「お食べになる」，『去』用「いらっしゃる」，不說「お行きになる」，『看』用「ご覧になる」，不說「お見になる」。像「見」「寝」這種只有一個音節的語幹不能套這個句型。也不要和謙讓語的「お〜する」搞混：「お持ちになる」是客人自己拿，「お持ちする」是我替客人拿。"
-    },
-    "keys": ["お.{1,3}にな", "ご.{1,3}にな"],
-    "examples": [
-      {
-        "ja": "社長はもうお帰りになりました。",
-        "furigana": "{社長|しゃちょう}はもうお{帰|かえ}りになりました。",
-        "en": "The president has already gone home.",
-        "zhHant": "社長已經回去了。"
-      },
-      {
-        "ja": "先生はこの本をお読みになりましたか。",
-        "furigana": "{先生|せんせい}はこの{本|ほん}をお{読|よ}みになりましたか。",
-        "en": "Professor, have you read this book?",
-        "zhHant": "老師，您讀過這本書了嗎？"
-      },
-      {
-        "ja": "お客様が受付でお待ちになっています。",
-        "furigana": "お{客様|きゃくさま}が{受付|うけつけ}でお{待|ま}ちになっています。",
-        "en": "A customer is waiting at the reception desk.",
-        "zhHant": "有一位客人在櫃檯等候。"
-      },
-      {
-        "ja": "部長は来週、京都へお出かけになるそうです。",
-        "furigana": "{部長|ぶちょう}は{来週|らいしゅう}、{京都|きょうと}へお{出|で}かけになるそうです。",
-        "en": "I hear the manager is going to Kyoto next week.",
-        "zhHant": "聽說部長下星期要去京都。"
-      }
-    ],
-    "similar": ["n4-g-093", "n4-g-096", "n4-g-098"],
-    "fill": [
-      {
-        "kind": "form",
-        "ja": "この手紙は、どなたが（　）になりましたか。",
-        "furigana": "この{手紙|てがみ}は、どなたが（　）になりましたか。",
-        "options": ["お{書|か}く", "お{書|か}き", "ご{書|か}き", "{書|か}き"],
-        "answer": 1,
-        "en": "Who wrote this letter?",
-        "zhHant": "這封信是哪一位寫的？"
-      },
-      {
-        "kind": "form",
-        "ja": "社長は今、お部屋でお休みに（　）。",
-        "furigana": "{社長|しゃちょう}は{今|いま}、お{部屋|へや}でお{休|やす}みに（　）。",
-        "options": ["しています", "なっています", "いたします", "ください"],
-        "answer": 1,
-        "en": "The president is resting in his room now.",
-        "zhHant": "社長現在正在房間裡休息。"
-      }
-    ],
-    "order": [
-      {
-        "prefix": "{部長|ぶちょう}",
-        "pieces": ["は", "{何時|なんじ}ごろ", "お{帰|かえ}りに", "なります"],
-        "suffix": "か。",
-        "en": "Around what time will the manager go home?",
-        "zhHant": "部長大概幾點回家呢？"
-      }
-    ]
-  },
-  {
-    "id": "n4-g-095",
-    "level": "N4",
-    "lesson": 14,
-    "pattern": "お〜ください",
-    "formation": "お + Vます形 + ください（漢語の名詞は ご + N + ください）",
-    "meaning": {
-      "en": "please … (a respectful request)",
-      "zhHant": "請您…（尊敬的請求）"
-    },
-    "explanation": {
-      "en": "お + ます-stem + ください is a more respectful version of 〜てください: お待ちください ('please wait'), お入りください ('please come in'). With Sino-Japanese (kango) nouns it becomes ご〜ください: ご注意ください ('please be careful'), ご連絡ください ('please contact us'). You hear it all the time in shops, stations and announcements, where staff speak to customers.",
-      "zhHant": "「お＋Vます形＋ください」是比「〜てください」更尊敬的請求：「お待ちください」（請稍候）、「お入りください」（請進）。漢語名詞則用「ご〜ください」：「ご注意ください」（請小心）、「ご連絡ください」（請與我們聯絡）。在商店、車站和廣播中，工作人員對客人說話時經常使用。"
-    },
-    "notes": {
-      "en": "Don't blend it with 〜てください: ✗ お待ってください → お待ちください, and ✗ ご連絡してください → ご連絡ください. Verbs with a special honorific use that form instead: ご覧ください ('please look'), never ✗ お見ください, and 召し上がってください for food and drink. It is a polite instruction from the side that serves; when you ask a superior for a favour, 〜ていただけませんか sounds softer.",
-      "zhHant": "不要和「〜てください」混在一起：要說「お待ちください」，不說「お待ってください」；要說「ご連絡ください」，不說「ご連絡してください」。有特殊尊敬語的動詞要用特殊形：『請看』是「ご覧ください」，不說「お見ください」；請人吃喝則說「召し上がってください」。這是服務的一方對客人的客氣指示；如果是自己要拜託上司幫忙，用「〜ていただけませんか」比較委婉。"
-    },
-    "keys": ["お.{1,3}ください", "ご.{1,3}ください"],
-    "examples": [
-      {
-        "ja": "もう少しお待ちください。",
-        "furigana": "もう{少|すこ}しお{待|ま}ちください。",
-        "en": "Please wait a little longer.",
-        "zhHant": "請再稍等一下。"
-      },
-      {
-        "ja": "どうぞ、中へお入りください。",
-        "furigana": "どうぞ、{中|なか}へお{入|はい}りください。",
-        "en": "Please come inside.",
-        "zhHant": "請進，裡面請。"
-      },
-      {
-        "ja": "雨の日は、運転にご注意ください。",
-        "furigana": "{雨|あめ}の{日|ひ}は、{運転|うんてん}にご{注意|ちゅうい}ください。",
-        "en": "On rainy days, please take care when driving.",
-        "zhHant": "下雨天開車請小心。"
-      },
-      {
-        "ja": "お名前とご住所をこちらにお書きください。",
-        "furigana": "お{名前|なまえ}とご{住所|じゅうしょ}をこちらにお{書|か}きください。",
-        "en": "Please write your name and address here.",
-        "zhHant": "請在這裡填寫您的姓名和地址。"
-      }
-    ],
-    "similar": ["n5-g-038", "n4-g-094", "n4-g-039"],
-    "fill": [
-      {
-        "kind": "form",
-        "ja": "このお菓子は、ご自由にお（　）ください。",
-        "furigana": "このお{菓子|かし}は、ご{自由|じゆう}にお（　）ください。",
-        "options": ["{取|と}って", "{取|と}る", "{取|と}り", "{取|と}った"],
-        "answer": 2,
-        "en": "Please help yourself to these sweets.",
-        "zhHant": "這些點心請自由取用。"
-      },
-      {
-        "kind": "form",
-        "ja": "何かあったら、ご（　）ください。",
-        "furigana": "{何|なに}かあったら、ご（　）ください。",
-        "options": ["{連絡|れんらく}", "{連絡|れんらく}して", "{連絡|れんらく}する", "{連絡|れんらく}し"],
-        "answer": 0,
-        "en": "If anything comes up, please get in touch.",
-        "zhHant": "如果有什麼事，請跟我們聯絡。"
-      },
-      {
-        "kind": "form",
-        "ja": "どうぞ、こちらに（　）ください。",
-        "furigana": "どうぞ、こちらに（　）ください。",
-        "options": ["お{座|すわ}って", "{座|すわ}り", "お{座|すわ}り", "お{座|すわ}る"],
-        "answer": 2,
-        "en": "Please have a seat here.",
-        "zhHant": "請坐這邊。"
-      }
-    ],
-    "order": [
-      {
-        "prefix": "どうぞ、",
-        "pieces": ["こちらの", "{傘|かさ}", "を", "お{使|つか}いください"],
+        "prefix": "{弟|おとうと}は",
+        "pieces": ["{野菜|やさい}が", "{嫌|きら}いで", "{肉|にく}しか", "{食|た}べません"],
         "suffix": "。",
-        "en": "Please, use this umbrella.",
-        "zhHant": "請用這把傘吧。"
+        "en": "My younger brother hates vegetables and eats nothing but meat.",
+        "zhHant": "弟弟討厭蔬菜，只吃肉。"
       }
     ]
   },
   {
-    "id": "n4-g-096",
+    "id": "n4-g-087",
     "level": "N4",
     "lesson": 14,
-    "pattern": "〜られる（尊敬）",
-    "formation": "V受身形と同じ形（書く → 書かれる・始める → 始められる・する → される・来る → 来られる）",
+    "pattern": "〜ばかり",
+    "formation": "N + ばかり／Vて形 + ばかりいる",
     "meaning": {
-      "en": "(someone you respect) does … (a lighter honorific)",
-      "zhHant": "（尊敬的對象）做…（敬意較輕的尊敬語）"
+      "en": "nothing but …; always (doing) …",
+      "zhHant": "光是…；淨是…；老是在…"
     },
     "explanation": {
-      "en": "The passive form can also work as an honorific: 先生が書かれた本 means 'the book the professor wrote', with nothing passive about it. It is formed exactly like the passive (書く → 書かれる, 帰る → 帰られる, 始める → 始められる, する → される, 来る → 来られる), so it is easy to make from almost any verb. It is a little lighter than お〜になる and is common at work, in the news and when talking about teachers or bosses.",
-      "zhHant": "被動形也可以當作尊敬語：「先生が書かれた本」是『老師寫的書』，一點被動的意思也沒有。變法和被動形完全一樣（「書く」→「書かれる」、「帰る」→「帰られる」、「始める」→「始められる」、「する」→「される」、「来る」→「来られる」），幾乎所有動詞都能輕鬆做出來。敬意比「お〜になる」稍微輕一點，常見於職場、新聞，以及談論老師或上司的時候。"
+      "en": "ばかり says that one thing shows up far more than it should, as if it pushes everything else out. After a noun it means 'nothing but' (お菓子ばかり食べる, 'eat nothing but sweets'), and as て-form + ばかりいる it describes someone who keeps doing the same thing (寝てばかりいる, 'do nothing but sleep'). The verb stays positive, and が and を drop out before ばかり.",
+      "zhHant": "「ばかり」表示某一樣東西或某個動作多到不正常，好像其他的都被擠掉了。接在名詞後面是『光是…、淨是…』（「お菓子ばかり食べる」：光吃零食）；用「Vて形＋ばかりいる」則表示一個人老是在做同一件事（「寝てばかりいる」：整天只會睡覺）。動詞用肯定形，「が」和「を」遇到「ばかり」要拿掉。"
     },
     "notes": {
-      "en": "The form is the same as the passive, and for Group 2 verbs and 来る also the same as the potential (来られる can mean 'can come'), so work out the meaning from the sentence: if the respected person is the subject and simply does the action, it is honorific. Never use it for your own actions (✗ 私が書かれました). For the highest respect, special verbs such as いらっしゃる or the お〜になる pattern are preferred.",
-      "zhHant": "這個形式和被動形一模一樣，第Ⅱ類動詞和「来る」還跟可能形相同（「来られる」也可能是『能來』），所以要從句子判斷：受尊敬的人當主語、單純做這個動作，就是尊敬語。它絕對不能用在自己的動作上（不能說「私が書かれました」）。想表達更高的敬意時，則用「いらっしゃる」等特殊動詞或「お〜になる」。"
+      "en": "ばかり usually sounds critical, so it is natural for bad habits and complaints, not as a neutral 'only'. Keep the three apart: だけ is a neutral limit, しか〜ない needs a negative verb and means 'no more than', and ばかり means 'too much of one thing'. Don't confuse it with 〜たばかり ('have just done'), which follows the た-form.",
+      "zhHant": "「ばかり」通常帶有批評或抱怨的語氣，常用來說壞習慣或令人不滿的事，不是中性的『只』。三者要分清楚：「だけ」是中性的限定；「しか〜ない」後面接否定，表示『只有這麼一點』；「ばかり」則是『同一樣東西太多』。另外，接在「た」形後面的「〜たばかり」是『剛剛…』的意思，不要混淆。"
     },
-    "keys": ["[かがさたなばまらわ]れ(る|ます|ました|た|て|ません)"],
+    "keys": ["ばかり"],
     "examples": [
       {
-        "ja": "これは山田先生が書かれた本です。",
-        "furigana": "これは{山田|やまだ}{先生|せんせい}が{書|か}かれた{本|ほん}です。",
-        "en": "This is a book that Professor Yamada wrote.",
-        "zhHant": "這是山田老師寫的書。"
+        "ja": "弟は漫画ばかり読んでいます。",
+        "furigana": "{弟|おとうと}は{漫画|まんが}ばかり{読|よ}んでいます。",
+        "en": "My younger brother reads nothing but manga.",
+        "zhHant": "弟弟老是在看漫畫。"
       },
       {
-        "ja": "社長は明日、アメリカへ行かれます。",
-        "furigana": "{社長|しゃちょう}は{明日|あした}、アメリカへ{行|い}かれます。",
-        "en": "The president is going to America tomorrow.",
-        "zhHant": "社長明天要去美國。"
+        "ja": "父は日曜日、寝てばかりいます。",
+        "furigana": "{父|ちち}は{日曜日|にちようび}、{寝|ね}てばかりいます。",
+        "en": "On Sundays my father does nothing but sleep.",
+        "zhHant": "爸爸星期天老是在睡覺。"
       },
       {
-        "ja": "部長はもう帰られましたか。",
-        "furigana": "{部長|ぶちょう}はもう{帰|かえ}られましたか。",
-        "en": "Has the manager gone home already?",
-        "zhHant": "部長已經回去了嗎？"
+        "ja": "甘い物ばかり食べると、太りますよ。",
+        "furigana": "{甘|あま}い{物|もの}ばかり{食|た}べると、{太|ふと}りますよ。",
+        "en": "If you eat nothing but sweet things, you'll put on weight.",
+        "zhHant": "光吃甜食的話，會變胖喔。"
       },
       {
-        "ja": "先生は毎朝、公園を散歩されるそうです。",
-        "furigana": "{先生|せんせい}は{毎朝|まいあさ}、{公園|こうえん}を{散歩|さんぽ}されるそうです。",
-        "en": "I hear the teacher takes a walk in the park every morning.",
-        "zhHant": "聽說老師每天早上都會在公園散步。"
+        "ja": "遊んでばかりいないで、少しは勉強しなさい。",
+        "furigana": "{遊|あそ}んでばかりいないで、{少|すこ}しは{勉強|べんきょう}しなさい。",
+        "en": "Stop playing all the time and do some studying.",
+        "zhHant": "不要整天只顧著玩，多少也念點書吧。"
       }
     ],
-    "similar": ["n4-g-050", "n4-g-001", "n4-g-094"],
+    "similar": ["n4-g-086", "n5-g-072", "n4-g-059"],
     "fill": [
       {
         "kind": "form",
-        "ja": "先生は毎朝、新聞を（　）。",
-        "furigana": "{先生|せんせい}は{毎朝|まいあさ}、{新聞|しんぶん}を（　）。",
-        "options": ["{読|よ}められます", "{読|よ}みられます", "{読|よ}まれます", "{読|よ}むられます"],
+        "ja": "妹はテレビを（　）ばかりいます。",
+        "furigana": "{妹|いもうと}はテレビを（　）ばかりいます。",
+        "options": ["{見|み}る", "{見|み}た", "{見|み}て", "{見|み}に"],
         "answer": 2,
-        "en": "The teacher reads the newspaper every morning.",
-        "zhHant": "老師每天早上都會看報紙。"
+        "en": "My younger sister does nothing but watch TV.",
+        "zhHant": "妹妹老是在看電視。"
       },
       {
-        "kind": "form",
-        "ja": "社長は毎日、運動（　）そうです。",
-        "furigana": "{社長|しゃちょう}は{毎日|まいにち}、{運動|うんどう}（　）そうです。",
-        "options": ["しられる", "される", "すられる", "されれる"],
-        "answer": 1,
-        "en": "I hear the president exercises every day.",
-        "zhHant": "聽說社長每天都會運動。"
-      }
-    ],
-    "order": [
-      {
-        "prefix": "これは{田中|たなか}{先生|せんせい}",
-        "pieces": ["が", "{撮|と}られた", "{写真|しゃしん}", "です"],
-        "suffix": "か。",
-        "en": "Is this a photo that Professor Tanaka took?",
-        "zhHant": "這是田中老師拍的照片嗎？"
-      }
-    ]
-  },
-  {
-    "id": "n4-g-097",
-    "level": "N4",
-    "lesson": 14,
-    "pattern": "謙譲語（特別な動詞）",
-    "formation": "行く・来る → 参る／言う → 申す／する → いたす／見る → 拝見する／いる → おる／訪ねる・聞く → 伺う／食べる・飲む・もらう → いただく",
-    "meaning": {
-      "en": "special humble verbs: you lower your own action to show respect",
-      "zhHant": "特殊的謙讓語動詞：降低自己的動作來表示敬意"
-    },
-    "explanation": {
-      "en": "謙譲語 (humble language) shows respect the other way round: you lower your own actions, or those of your family or company, so that the listener ends up higher. Common verbs have special humble forms: 参る (go / come), 申す (say; be called), いたす (do), 拝見する (look at), おる (be), 伺う (visit; ask) and いただく (eat; receive). They describe what I or my side does, for example when you introduce yourself (木村と申します) or speak to a customer.",
-      "zhHant": "『謙讓語』是用相反的方向表示敬意：降低自己（或自己的家人、公司）的動作，讓對方相對地變高。常用動詞有特別的謙讓形式：「参る」（去、來）、「申す」（說、叫做）、「いたす」（做）、「拝見する」（看）、「おる」（在）、「伺う」（拜訪、請教）、「いただく」（吃、收下）。用在自己或自己這一方的動作上，例如自我介紹時說「木村と申します」，或是對客人說話的時候。"
-    },
-    "notes": {
-      "en": "Never use them for the listener's actions: asking a teacher ✗ 何と申しましたか lowers the teacher; say 何とおっしゃいましたか. Learn them in pairs: おっしゃる／申す, いらっしゃる／参る・おる, 召し上がる／いただく, ご覧になる／拝見する. When you speak to outsiders, your own family counts as your side, so you say 母は今、出かけております, not いらっしゃいます.",
-      "zhHant": "絕對不能用在對方的動作上：問老師「何と申しましたか」等於把老師降低，非常失禮，要說「何とおっしゃいましたか」。最好成對記住：「おっしゃる／申す」、「いらっしゃる／参る・おる」、「召し上がる／いただく」、「ご覧になる／拝見する」。和外人說話時，自己的家人屬於『自己這一方』，所以要說「母は今、出かけております」，不能用「いらっしゃいます」。"
-    },
-    "keys": ["参(り|る)", "申(し|す)", "いたし", "拝見", "伺", "おり(ます|ました|ません)"],
-    "examples": [
-      {
-        "ja": "はじめまして。木村と申します。",
-        "furigana": "はじめまして。{木村|きむら}と{申|もう}します。",
-        "en": "Nice to meet you. My name is Kimura.",
-        "zhHant": "初次見面，我叫木村。"
-      },
-      {
-        "ja": "明日の三時にそちらへ参ります。",
-        "furigana": "{明日|あした}の{三時|さんじ}にそちらへ{参|まい}ります。",
-        "en": "I'll come to your office at three tomorrow.",
-        "zhHant": "我明天三點會到您那邊。"
-      },
-      {
-        "ja": "お手紙、拝見しました。",
-        "furigana": "お{手紙|てがみ}、{拝見|はいけん}しました。",
-        "en": "I've read your letter.",
-        "zhHant": "您的來信我已經拜讀了。"
-      },
-      {
-        "ja": "父は今、家におりません。",
-        "furigana": "{父|ちち}は{今|いま}、{家|いえ}におりません。",
-        "en": "My father isn't at home right now.",
-        "zhHant": "我父親現在不在家。"
-      }
-    ],
-    "similar": ["n4-g-093", "n4-g-098", "n4-g-040"],
-    "fill": [
-      {
-        "kind": "form",
-        "ja": "その仕事は私が（　）。",
-        "furigana": "その{仕事|しごと}は{私|わたし}が（　）。",
-        "options": ["なさいます", "いたします", "いらっしゃいます", "おっしゃいます"],
-        "answer": 1,
-        "en": "I'll do that job.",
-        "zhHant": "那份工作由我來做。"
-      },
-      {
-        "kind": "form",
-        "ja": "「お茶をどうぞ。」「ありがとうございます。（　）。」",
-        "furigana": "「お{茶|ちゃ}をどうぞ。」「ありがとうございます。（　）。」",
-        "options": ["{召|め}し{上|あ}がります", "くださいます", "いらっしゃいます", "いただきます"],
+        "kind": "particle",
+        "ja": "この店のお客さんは学生（　）です。",
+        "furigana": "この{店|みせ}のお{客|きゃく}さんは{学生|がくせい}（　）です。",
+        "options": ["しか", "ほど", "ずつ", "ばかり"],
         "answer": 3,
-        "en": "\"Please have some tea.\" \"Thank you. I'll have some.\"",
-        "zhHant": "『請喝茶。』『謝謝，那我就不客氣了。』"
-      },
-      {
-        "kind": "form",
-        "ja": "明日の午後、先生の研究室に（　）もいいですか。",
-        "furigana": "{明日|あした}の{午後|ごご}、{先生|せんせい}の{研究室|けんきゅうしつ}に（　）もいいですか。",
-        "options": ["{伺|うかが}って", "いらっしゃって", "{召|め}し{上|あ}がって", "おっしゃって"],
-        "answer": 0,
-        "en": "Professor, may I come to your office tomorrow afternoon?",
-        "zhHant": "老師，我明天下午可以去您的研究室拜訪嗎？"
+        "en": "The customers at this shop are all students.",
+        "zhHant": "這家店的客人清一色都是學生。"
       }
     ],
     "order": [
       {
-        "prefix": "はじめまして。{台湾|たいわん}から",
-        "pieces": ["{来|き}た", "{林|りん}", "と", "{申|もう}します"],
+        "prefix": "{兄|あに}は{休|やす}みの{日|ひ}、",
+        "pieces": ["{音楽|おんがく}を", "{聞|き}いて", "ばかり", "います"],
         "suffix": "。",
-        "en": "Nice to meet you. I'm Lin, and I've come from Taiwan.",
-        "zhHant": "初次見面，我姓林，從台灣來。"
+        "en": "On his days off, my older brother does nothing but listen to music.",
+        "zhHant": "哥哥放假的時候老是在聽音樂。"
       }
     ]
   },
   {
-    "id": "n4-g-098",
+    "id": "n4-g-088",
     "level": "N4",
     "lesson": 14,
-    "pattern": "お〜する／ご〜する",
-    "formation": "お + Vます形 + する（いたす）／ご + 漢語の名詞 + する（いたす）",
+    "pattern": "〜ほど〜ない",
+    "formation": "A は B（N／V普通形）+ ほど + 否定形（〜くない／〜じゃない／Vない）",
     "meaning": {
-      "en": "I (humbly) do … for you",
-      "zhHant": "（我）為您做…（謙讓）"
+      "en": "A is not as … as B",
+      "zhHant": "A沒有B那麼…"
     },
     "explanation": {
-      "en": "お + ます-stem + する is the regular humble pattern for something you do for, or towards, a person you respect: お持ちします ('I'll carry it for you'), お貸しします ('I'll lend it to you'). Replacing する with いたす (ご連絡いたします) makes it even more polite.",
-      "zhHant": "「お＋Vます形＋する」是一般的謙讓句型，用在自己為受尊敬的人做的事，或是對著對方做的動作上：「お持ちします」（我來幫您拿）、「お貸しします」（借給您）。漢語名詞則用「ご」：「ご案内します」（我來為您帶路）、「ご連絡します」（我會與您聯絡）。把「する」換成「いたす」（「ご連絡いたします」），會更加客氣。"
+      "en": "A は B ほど〜ない says that A does not reach the level of B: 今年の冬は去年ほど寒くない ('This winter isn't as cold as last year'). ほど follows B, the standard you compare with, and the adjective or verb at the end is negative. B can also be a plain-form verb, as in 思ったほど難しくなかった ('it wasn't as hard as I thought').",
+      "zhHant": "「AはBほど〜ない」表示A沒有達到B的程度，例如「今年の冬は去年ほど寒くない」（今年冬天沒有去年那麼冷）。「ほど」接在當作比較標準的B後面，句尾的形容詞或動詞要用否定形。B也可以是動詞普通形，例如「思ったほど難しくなかった」（沒有想像中那麼難）。"
     },
     "notes": {
-      "en": "The action has to involve the other person, so verbs like 寝る or 起きる can't take it. Don't use it for the listener's action: a waiting customer お待ちになっています, while お待ちしています means 'we are waiting for you'. And don't put ください after it: ✗ ご連絡してください is a common slip for ご連絡ください.",
-      "zhHant": "這個句型的動作一定要和對方有關，所以「寝る」「起きる」這種只關係到自己的動作不能套用。它也不能用在對方的動作上：客人在等，要說「お待ちになっています」；「お待ちしています」則是『我們在等您』。另外不要在後面加「ください」：「ご連絡してください」是常見的錯誤，正確說法是「ご連絡ください」。"
+      "en": "ほど works only with a negative ending; for 'A is taller than B' use より (兄は私より背が高い), never ✗ 兄は私ほど背が高い. Put the negative on the quality itself: い-adjectives become 〜くない, な-adjectives and nouns 〜じゃない. Saying 'A isn't as good as B' is softer than 'B is better', so this pattern is a tactful way to compare.",
+      "zhHant": "中文的『A沒有B那麼…』和日文的語序幾乎一樣，但日文的否定要放在句尾的形容詞或動詞上：「い」形容詞變成「〜くない」，「な」形容詞和名詞變成「〜じゃない」。「ほど」只能和否定搭配；要說A比B更…，要用「より」（「兄は私より背が高い」），不能說「兄は私ほど背が高い」。用這個句型比較，比直接說誰比較好來得委婉。"
     },
-    "keys": ["お.{1,3}(いたし|し)", "ご.{1,3}(いたし|し)"],
+    "keys": ["ほど"],
     "examples": [
       {
-        "ja": "雨ですね。傘をお貸ししましょうか。",
-        "furigana": "{雨|あめ}ですね。{傘|かさ}をお{貸|か}ししましょうか。",
-        "en": "It's raining, isn't it? Shall I lend you an umbrella?",
-        "zhHant": "下雨了呢。要借您一把傘嗎？"
+        "ja": "今年の冬は去年ほど寒くないです。",
+        "furigana": "{今年|ことし}の{冬|ふゆ}は{去年|きょねん}ほど{寒|さむ}くないです。",
+        "en": "This winter isn't as cold as last year.",
+        "zhHant": "今年冬天沒有去年那麼冷。"
       },
       {
-        "ja": "会議室までご案内します。",
-        "furigana": "{会議室|かいぎしつ}までご{案内|あんない}します。",
-        "en": "I'll show you to the meeting room.",
-        "zhHant": "我帶您到會議室。"
+        "ja": "私の部屋は姉の部屋ほど広くありません。",
+        "furigana": "{私|わたし}の{部屋|へや}は{姉|あね}の{部屋|へや}ほど{広|ひろ}くありません。",
+        "en": "My room isn't as big as my older sister's.",
+        "zhHant": "我的房間沒有姊姊的房間那麼大。"
       },
       {
-        "ja": "わかりましたら、すぐにご連絡いたします。",
-        "furigana": "わかりましたら、すぐにご{連絡|れんらく}いたします。",
-        "en": "I'll get in touch with you as soon as I find out.",
-        "zhHant": "一有消息，我會馬上跟您聯絡。"
+        "ja": "日本語のテストは思ったほど難しくなかったです。",
+        "furigana": "{日本語|にほんご}のテストは{思|おも}ったほど{難|むずか}しくなかったです。",
+        "en": "The Japanese test wasn't as hard as I thought it would be.",
+        "zhHant": "日語考試沒有我想像的那麼難。"
       },
       {
-        "ja": "先週お借りした本をお返しします。",
-        "furigana": "{先週|せんしゅう}お{借|か}りした{本|ほん}をお{返|かえ}しします。",
-        "en": "I'm returning the book I borrowed from you last week.",
-        "zhHant": "我來還上星期向您借的書。"
+        "ja": "父は母ほど料理をしません。",
+        "furigana": "{父|ちち}は{母|はは}ほど{料理|りょうり}をしません。",
+        "en": "My father doesn't cook as much as my mother.",
+        "zhHant": "爸爸沒有媽媽那麼常做菜。"
       }
     ],
-    "similar": ["n4-g-094", "n4-g-097", "n4-g-095"],
+    "similar": ["n5-g-067", "n5-g-071"],
     "fill": [
       {
         "kind": "form",
-        "ja": "では、写真をお（　）します。",
-        "furigana": "では、{写真|しゃしん}をお（　）します。",
-        "options": ["{見|み}せて", "{見|み}せ", "{見|み}せる", "{見|み}せた"],
+        "ja": "このかばんは、あのかばんほど（　）。",
+        "furigana": "このかばんは、あのかばんほど（　）。",
+        "options": ["{重|おも}いです", "{重|おも}くないです", "{重|おも}かったです", "{重|おも}いでしょう"],
         "answer": 1,
-        "en": "Well then, let me show you the photos.",
-        "zhHant": "那麼，我來給您看照片。"
+        "en": "This bag isn't as heavy as that one.",
+        "zhHant": "這個包包沒有那個包包那麼重。"
       },
       {
-        "kind": "form",
-        "ja": "では、来週の予定を私がご（　）。",
-        "furigana": "では、{来週|らいしゅう}の{予定|よてい}を{私|わたし}がご（　）。",
-        "options": ["{説明|せつめい}になります", "{説明|せつめい}ください", "{説明|せつめい}します", "{説明|せつめい}なさいます"],
+        "kind": "particle",
+        "ja": "私は兄（　）背が高くありません。",
+        "furigana": "{私|わたし}は{兄|あに}（　）{背|せ}が{高|たか}くありません。",
+        "options": ["しか", "ずつ", "ほど", "ばかり"],
         "answer": 2,
-        "en": "Well then, let me explain next week's schedule.",
-        "zhHant": "那麼，由我來為您說明下週的行程。"
-      },
-      {
-        "kind": "form",
-        "ja": "では、明日私からお電話（　）。",
-        "furigana": "では、{明日|あした}{私|わたし}からお{電話|でんわ}（　）。",
-        "options": ["いたします", "なさいます", "いらっしゃいます", "になります"],
-        "answer": 0,
-        "en": "Then I'll call you tomorrow.",
-        "zhHant": "那麼，明天由我打電話給您。"
+        "en": "I'm not as tall as my older brother.",
+        "zhHant": "我沒有哥哥那麼高。"
       }
     ],
     "order": [
       {
-        "prefix": "{重|おも}そうですね。その",
-        "pieces": ["{荷物|にもつ}", "を", "お{持|も}ち", "しましょう"],
-        "suffix": "か。",
-        "en": "That looks heavy. Shall I carry your luggage for you?",
-        "zhHant": "看起來很重呢。我幫您拿行李吧？"
+        "prefix": "{私|わたし}の{町|まち}は",
+        "pieces": ["{東京|とうきょう}", "ほど", "にぎやか", "じゃ"],
+        "suffix": "ないです。",
+        "en": "My town isn't as lively as Tokyo.",
+        "zhHant": "我住的城鎮沒有東京那麼熱鬧。"
       }
     ]
   },
   {
-    "id": "n4-g-099",
+    "id": "n4-g-089",
     "level": "N4",
     "lesson": 14,
-    "pattern": "〜でございます／ございます",
-    "formation": "N／な形容詞 + でございます（＝です）／N + が + ございます（＝あります）",
+    "pattern": "〜ずつ",
+    "formation": "数量（数＋助数詞）／少し + ずつ",
     "meaning": {
-      "en": "very polite です / あります",
-      "zhHant": "非常客氣的「です」／「あります」（是…／有…）"
+      "en": "… each; … at a time; little by little",
+      "zhHant": "每…各…；每次…；一點一點地"
     },
     "explanation": {
-      "en": "ございます is the very polite form of あります, and でございます is the very polite form of です. You hear them from shop staff, hotel receptionists and in announcements: お手洗いは二階でございます ('The restroom is on the second floor'), 青いのもございます ('We have blue ones too'). The negative is ございません, as in the set phrase 申し訳ございません ('I'm terribly sorry').",
-      "zhHant": "「ございます」是「あります」非常客氣的說法，「でございます」則是「です」非常客氣的說法。常聽到店員、飯店櫃檯人員或廣播使用：「お手洗いは二階でございます」（洗手間在二樓）、「青いのもございます」（也有藍色的）。否定形是「ございません」，例如固定說法「申し訳ございません」（非常抱歉）。"
+      "en": "ずつ follows an amount to show that the same amount goes to each person or thing, or that something is done in equal portions: 一人に三枚ずつ ('three sheets each'), 毎日五つずつ覚える ('learn five a day'). 一人ずつ means 'one person at a time', and 少しずつ, 'little by little', is the everyday way to describe slow, steady change.",
+      "zhHant": "「ずつ」接在數量後面，表示分給每個人或每樣東西的量都一樣，或是每次以相同的量進行：「一人に三枚ずつ」（每人各三張）、「毎日五つずつ覚える」（每天記五個）。「一人ずつ」是『一個一個地』，「少しずつ」是『一點一點地』，常用來描述慢慢的、持續的變化。"
     },
     "notes": {
-      "en": "でございます is used for things, places and yourself, never to raise another person: ask a customer 山田様でいらっしゃいますか, not ✗ 山田様でございますか. For a person being somewhere, use おります (yourself) or いらっしゃいます (others), not ございます. In everyday conversation it sounds very stiff, so at N4 the main goal is to understand it in shops, hotels and stations.",
-      "zhHant": "「でございます」用在事物、地點或自己身上，不能用來抬高對方：確認客人身分時要說「山田様でいらっしゃいますか」，不能說「山田様でございますか」。表示人『在』某處時，也不用「ございます」，而是用「おります」（自己）或「いらっしゃいます」（別人）。日常對話中用起來非常生硬，N4階段主要是在商店、飯店、車站聽得懂就好。"
+      "en": "In English the unit comes first ('three each'), but in Japanese ずつ comes after the amount each one gets: 一人に三枚ずつ. ずつ follows numbers and words of amount (少し, 半分, いくつ), not ordinary nouns, so ✗ 学生ずつ is wrong. Don't mix it up with おきに, which gives the gap between times, not the amount per time.",
+      "zhHant": "中文的『每』放在單位前面（每人三張），日文的「ずつ」則放在每人分到的數量後面：「一人に三枚ずつ」。「ずつ」只能接數量詞或「少し」「半分」「いくつ」這類表示量的詞，不能接一般名詞，「学生ずつ」是錯的。也不要和「おきに」混淆：「おきに」說的是間隔，「ずつ」說的是每次的量。"
     },
-    "keys": ["ございま"],
+    "keys": ["ずつ"],
     "examples": [
       {
-        "ja": "お手洗いは二階でございます。",
-        "furigana": "お{手洗|てあら}いは{二階|にかい}でございます。",
-        "en": "The restroom is on the second floor.",
-        "zhHant": "洗手間在二樓。"
+        "ja": "紙を一人に三枚ずつ渡しました。",
+        "furigana": "{紙|かみ}を{一人|ひとり}に{三枚|さんまい}ずつ{渡|わた}しました。",
+        "en": "I handed out three sheets of paper to each person.",
+        "zhHant": "我發給每個人各三張紙。"
       },
       {
-        "ja": "こちらがお部屋の鍵でございます。",
-        "furigana": "こちらがお{部屋|へや}の{鍵|かぎ}でございます。",
-        "en": "Here is your room key.",
-        "zhHant": "這是您房間的鑰匙。"
+        "ja": "毎日、漢字を五つずつ覚えています。",
+        "furigana": "{毎日|まいにち}、{漢字|かんじ}を{五|いつ}つずつ{覚|おぼ}えています。",
+        "en": "I'm learning five kanji a day.",
+        "zhHant": "我每天記五個漢字。"
       },
       {
-        "ja": "「もう少し大きいのはありますか。」「はい、ございます。」",
-        "furigana": "「もう{少|すこ}し{大|おお}きいのはありますか。」「はい、ございます。」",
-        "en": "\"Do you have a slightly bigger one?\" \"Yes, we do.\"",
-        "zhHant": "『有再大一點的嗎？』『有的。』"
+        "ja": "名前を呼ばれたら、一人ずつ部屋に入ってください。",
+        "furigana": "{名前|なまえ}を{呼|よ}ばれたら、{一人|ひとり}ずつ{部屋|へや}に{入|はい}ってください。",
+        "en": "When your name is called, please come into the room one at a time.",
+        "zhHant": "叫到名字的人，請一個一個進房間。"
       },
       {
-        "ja": "お客様、お忘れ物はございませんか。",
-        "furigana": "お{客様|きゃくさま}、お{忘|わす}れ{物|もの}はございませんか。",
-        "en": "Have you left anything behind?",
-        "zhHant": "這位客人，您沒有忘了拿的東西吧？"
+        "ja": "このお菓子は一人いくつずつですか。",
+        "furigana": "このお{菓子|かし}は{一人|ひとり}いくつずつですか。",
+        "en": "How many of these sweets does each person get?",
+        "zhHant": "這些點心每個人分幾個？"
       }
     ],
-    "similar": ["n5-g-001", "n5-g-009", "n4-g-097"],
+    "similar": ["n5-g-078", "n4-g-090"],
     "fill": [
       {
-        "kind": "form",
-        "ja": "エレベーターはあちら（　）。",
-        "furigana": "エレベーターはあちら（　）。",
-        "options": ["がございます", "ございます", "でございます", "でおります"],
-        "answer": 2,
-        "en": "The elevator is over there.",
-        "zhHant": "電梯在那邊。"
+        "kind": "particle",
+        "ja": "子どもたちにお菓子を二つ（　）あげました。",
+        "furigana": "{子|こ}どもたちにお{菓子|かし}を{二|ふた}つ（　）あげました。",
+        "options": ["しか", "ずつ", "{目|め}", "より"],
+        "answer": 1,
+        "en": "I gave the children two sweets each.",
+        "zhHant": "我給孩子們每人兩個點心。"
       },
       {
         "kind": "form",
-        "ja": "「すみません、傘はありますか。」「はい、あちらに（　）。」",
-        "furigana": "「すみません、{傘|かさ}はありますか。」「はい、あちらに（　）。」",
-        "options": ["でございます", "ございます", "いらっしゃいます", "おります"],
-        "answer": 1,
-        "en": "\"Excuse me, do you have umbrellas?\" \"Yes, they're over there.\"",
-        "zhHant": "『請問有賣傘嗎？』『有的，在那邊。』"
+        "ja": "毎日（　）ずつ練習すれば、上手になりますよ。",
+        "furigana": "{毎日|まいにち}（　）ずつ{練習|れんしゅう}すれば、{上手|じょうず}になりますよ。",
+        "options": ["{少|すこ}しも", "{少|すく}ない", "{少|すこ}し", "{少|すく}なく"],
+        "answer": 2,
+        "en": "If you practise a little every day, you'll get good at it.",
+        "zhHant": "每天練習一點點，就會越來越厲害喔。"
       }
     ],
     "order": [
       {
-        "prefix": "はい、",
-        "pieces": ["{青|あお}い", "の", "も", "ございます"],
+        "prefix": "{日本|にほん}の{生活|せいかつ}に",
+        "pieces": ["{少|すこ}し", "ずつ", "{慣|な}れて", "きました"],
         "suffix": "。",
-        "en": "Yes, we have blue ones too.",
-        "zhHant": "有的，也有藍色的。"
+        "en": "I've been getting used to life in Japan little by little.",
+        "zhHant": "我漸漸習慣了日本的生活。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-090",
+    "level": "N4",
+    "lesson": 14,
+    "pattern": "〜おきに",
+    "formation": "数量（時間・距離など）+ おきに",
+    "meaning": {
+      "en": "every other …; at intervals of …",
+      "zhHant": "每隔…"
+    },
+    "explanation": {
+      "en": "おきに follows a number with a counter to say how often something happens or how far apart things are. With days, 一日おきに means 'every other day': one day is skipped between each time. With minutes, hours or metres it simply means 'every …': 十五分おきに ('every fifteen minutes'), 十メートルおきに ('every ten metres').",
+      "zhHant": "「おきに」接在『數字＋量詞』後面，表示事情發生的間隔，或東西排列的距離。用在『天』的時候，「一日おきに」是『每隔一天』，也就是中間空一天，做一天、休一天。用在分鐘、小時、公尺等單位時，通常就是『每…』的意思：「十五分おきに」（每十五分鐘）、「十メートルおきに」（每十公尺）。"
+    },
+    "notes": {
+      "en": "一日おき is not 'every day' (that is 毎日) and not 'once a day' (一日に一回): Monday, Wednesday, Friday is 一日おき. Be careful with larger numbers of days: 二日おき leaves two days out, so it means every third day; to say 'once every two days' clearly, use 二日に一回. Don't confuse it with ずつ, which gives the amount each time.",
+      "zhHant": "「一日おき」不是『每天』（每天是「毎日」），也不是『一天一次』（「一日に一回」），而是隔一天：星期一、三、五做，就是「一日おき」。天數變大時要小心：「二日おき」是中間空兩天，也就是每三天一次；想清楚表達『兩天一次』，用「二日に一回」比較不會誤會。另外不要和「ずつ」混淆，「ずつ」說的是每次的量。"
+    },
+    "keys": ["おきに"],
+    "examples": [
+      {
+        "ja": "このバスは十五分おきに来ます。",
+        "furigana": "このバスは{十五分|じゅうごふん}おきに{来|き}ます。",
+        "en": "This bus comes every fifteen minutes.",
+        "zhHant": "這班公車每十五分鐘來一班。"
+      },
+      {
+        "ja": "一日おきにプールで泳いでいます。",
+        "furigana": "{一日|いちにち}おきにプールで{泳|およ}いでいます。",
+        "en": "I swim at the pool every other day.",
+        "zhHant": "我每隔一天去游泳池游泳。"
+      },
+      {
+        "ja": "この道には十メートルおきに木が植えてあります。",
+        "furigana": "この{道|みち}には{十|じゅう}メートルおきに{木|き}が{植|う}えてあります。",
+        "en": "Trees have been planted every ten metres along this road.",
+        "zhHant": "這條路每隔十公尺就種了一棵樹。"
+      },
+      {
+        "ja": "この薬は何時間おきに飲めばいいですか。",
+        "furigana": "この{薬|くすり}は{何時間|なんじかん}おきに{飲|の}めばいいですか。",
+        "en": "How many hours apart should I take this medicine?",
+        "zhHant": "這個藥要每隔幾個小時吃一次？"
+      }
+    ],
+    "similar": ["n4-g-089", "n5-g-081"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "電車は五分（　）に来ます。",
+        "furigana": "{電車|でんしゃ}は{五分|ごふん}（　）に{来|き}ます。",
+        "options": ["ずつ", "しか", "おき", "{目|め}"],
+        "answer": 2,
+        "en": "The trains come every five minutes.",
+        "zhHant": "電車每五分鐘來一班。"
+      },
+      {
+        "kind": "form",
+        "ja": "月曜日、水曜日、金曜日と、（　）公園を走っています。",
+        "furigana": "{月曜日|げつようび}、{水曜日|すいようび}、{金曜日|きんようび}と、（　）{公園|こうえん}を{走|はし}っています。",
+        "options": ["{毎日|まいにち}", "{一日|いちにち}ずつ", "{一日目|いちにちめ}に", "{一日|いちにち}おきに"],
+        "answer": 3,
+        "en": "I run in the park every other day: Monday, Wednesday and Friday.",
+        "zhHant": "我每隔一天就去公園跑步，星期一、三、五都去。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{駅|えき}までのバスは",
+        "pieces": ["{二十分|にじゅっぷん}", "おきに", "{出|で}て", "います"],
+        "suffix": "。",
+        "en": "The buses to the station leave every twenty minutes.",
+        "zhHant": "開往車站的公車每二十分鐘一班。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-091",
+    "level": "N4",
+    "lesson": 14,
+    "pattern": "〜目",
+    "formation": "数 + 助数詞 + 目（め）",
+    "meaning": {
+      "en": "-th (ordinal: the first, the second, the third …)",
+      "zhHant": "第…（表示順序）"
+    },
+    "explanation": {
+      "en": "Add 目 (め) to a number with its counter to turn an amount into a position in order: 三つ目 ('the third one'), 三回目 ('the third time'), 二日目 ('the second day'), 二人目 ('the second person'). Without 目, 二日 means 'two days' or 'the 2nd of the month'; with 目 it means 'day two', counted from some starting point such as the start of a trip.",
+      "zhHant": "在『數字＋量詞』後面加上「目」（唸作「め」），就能把數量變成順序：「三つ目」（第三個）、「三回目」（第三次）、「二日目」（第二天）、「二人目」（第二個人）。不加「目」時，「二日」是『兩天』或『二號』；加上「目」以後，是從某個起點（例如旅行開始那天）算起的『第二天』。"
+    },
+    "notes": {
+      "en": "Use 何 for 'which one': 何回目, 何番目. Note that 二年目 is 'the second year' of a job or a stay, while a second-year student is 二年生.",
+      "zhHant": "中文的『第』放在數字前面，日文的「目」則放在量詞後面，而且量詞不能省略：不說「二目」，要說「二つ目」「二回目」「二人目」。問『第幾』時用「何」：「何回目」「何番目」。另外，「二年目」是工作或住在某地的第二年，二年級的學生則說「二年生」。"
+    },
+    "keys": ["[つ回日人年番本度杯枚階]目"],
+    "examples": [
+      {
+        "ja": "右から三つ目の部屋が私の部屋です。",
+        "furigana": "{右|みぎ}から{三|みっ}つ{目|め}の{部屋|へや}が{私|わたし}の{部屋|へや}です。",
+        "en": "The third room from the right is mine.",
+        "zhHant": "從右邊數來第三間是我的房間。"
+      },
+      {
+        "ja": "日本に来るのは、これで三回目です。",
+        "furigana": "{日本|にほん}に{来|く}るのは、これで{三回目|さんかいめ}です。",
+        "en": "This is my third time coming to Japan.",
+        "zhHant": "這是我第三次來日本。"
+      },
+      {
+        "ja": "旅行の二日目は雨でした。",
+        "furigana": "{旅行|りょこう}の{二日目|ふつかめ}は{雨|あめ}でした。",
+        "en": "It rained on the second day of the trip.",
+        "zhHant": "旅行的第二天下雨了。"
+      },
+      {
+        "ja": "前から何番目の席ですか。",
+        "furigana": "{前|まえ}から{何番目|なんばんめ}の{席|せき}ですか。",
+        "en": "How many seats from the front is it?",
+        "zhHant": "是從前面數來第幾個座位？"
+      }
+    ],
+    "similar": ["n5-g-078"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この映画を見るのは、今日で（　）です。",
+        "furigana": "この{映画|えいが}を{見|み}るのは、{今日|きょう}で（　）です。",
+        "options": ["{二回|にかい}ずつ", "{二回目|にかいめ}", "{二回|にかい}おき", "{二目|にめ}"],
+        "answer": 1,
+        "en": "Today is the second time I've seen this film.",
+        "zhHant": "今天是我第二次看這部電影。"
+      },
+      {
+        "kind": "form",
+        "ja": "左から（　）の人が私の兄です。",
+        "furigana": "{左|ひだり}から（　）の{人|ひと}が{私|わたし}の{兄|あに}です。",
+        "options": ["{二人|ふたり}ずつ", "{二人|ふたり}おき", "{二人目|ふたりめ}", "{二人|ふたり}しか"],
+        "answer": 2,
+        "en": "The second person from the left is my older brother.",
+        "zhHant": "從左邊數來第二個人是我哥哥。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{今年|ことし}は、{日本|にほん}に",
+        "pieces": ["{来|き}て", "から", "{三年目|さんねんめ}", "です"],
+        "suffix": "。",
+        "en": "This is my third year since I came to Japan.",
+        "zhHant": "今年是我來日本的第三年。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-092",
+    "level": "N4",
+    "lesson": 14,
+    "pattern": "〜でも（例示）",
+    "formation": "N（＋助詞）+ でも",
+    "meaning": {
+      "en": "… or something (a soft suggestion)",
+      "zhHant": "…什麼的；…之類的（委婉的提議）"
+    },
+    "explanation": {
+      "en": "でも after a noun offers it as one possible choice among others, which keeps a suggestion or invitation light: お茶でも飲みませんか ('Shall we have some tea or something?'). The speaker isn't really asking the listener to pick something else; でも just avoids pressing one fixed choice on them. It goes with invitations (〜ませんか, 〜ましょう, 〜ようか) and with wishes (〜たい).",
+      "zhHant": "「でも」接在名詞後面，把它當作好幾個可能的選項之一提出來，讓提議或邀約聽起來比較輕鬆：「お茶でも飲みませんか」（要不要喝個茶什麼的？）。說話的人並不是真的要對方選別的，只是不想把一個選項硬塞給對方。常和邀約（「〜ませんか」「〜ましょう」「〜ようか」）或願望（「〜たい」）一起用。"
+    },
+    "notes": {
+      "en": "が and を drop out before this でも (✗ お茶をでも), while other particles stay in front of it (公園にでも行こう). Don't mix it up with でも 'but' at the start of a sentence, でも 'even' (子どもでもわかる) or question word + でも 'any …' (何でも). English 'or something' can sound vague, but in Japanese でも is simply the polite, light way to suggest.",
+      "zhHant": "「が」「を」遇到這個「でも」要拿掉（不說「お茶をでも」），其他助詞則放在「でも」前面（「公園にでも行こう」）。要和句首表示『可是』的「でも」、表示『連…都』的「でも」（「子どもでもわかる」），以及「何でも」這種『疑問詞＋「でも」』分清楚。這裡的「でも」相當於中文的『…什麼的』『…之類的』，作用是讓語氣緩和，而不是限定範圍。"
+    },
+    "keys": ["でも"],
+    "examples": [
+      {
+        "ja": "疲れましたね。お茶でも飲みませんか。",
+        "furigana": "{疲|つか}れましたね。お{茶|ちゃ}でも{飲|の}みませんか。",
+        "en": "We're tired, aren't we? Shall we have some tea or something?",
+        "zhHant": "好累喔。要不要喝個茶什麼的？"
+      },
+      {
+        "ja": "日曜日、映画でも見に行きましょう。",
+        "furigana": "{日曜日|にちようび}、{映画|えいが}でも{見|み}に{行|い}きましょう。",
+        "en": "Let's go and see a movie or something on Sunday.",
+        "zhHant": "星期天我們去看個電影什麼的吧。"
+      },
+      {
+        "ja": "暇なら、公園にでも行こうか。",
+        "furigana": "{暇|ひま}なら、{公園|こうえん}にでも{行|い}こうか。",
+        "en": "If you're free, shall we go to the park or something?",
+        "zhHant": "有空的話，要不要去公園走走？"
+      },
+      {
+        "ja": "今度の休みは、家で本でも読みたいです。",
+        "furigana": "{今度|こんど}の{休|やす}みは、{家|いえ}で{本|ほん}でも{読|よ}みたいです。",
+        "en": "On my next day off, I'd like to stay home and read a book or something.",
+        "zhHant": "下次放假，我想在家看看書什麼的。"
+      }
+    ],
+    "similar": ["n4-g-020", "n4-g-106", "n5-g-031"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "少し休みましょう。コーヒー（　）飲みませんか。",
+        "furigana": "{少|すこ}し{休|やす}みましょう。コーヒー（　）{飲|の}みませんか。",
+        "options": ["ほど", "でも", "ずつ", "へ"],
+        "answer": 1,
+        "en": "Let's take a short break. How about a coffee or something?",
+        "zhHant": "休息一下吧。要不要喝杯咖啡什麼的？"
+      },
+      {
+        "kind": "particle",
+        "ja": "暑いですね。海（　）行きませんか。",
+        "furigana": "{暑|あつ}いですね。{海|うみ}（　）{行|い}きませんか。",
+        "options": ["でもに", "をでも", "にでも", "でもを"],
+        "answer": 2,
+        "en": "It's hot, isn't it? Shall we go to the beach or something?",
+        "zhHant": "好熱喔。要不要去海邊走走？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{雨|あめ}が{止|や}むまで、{駅前|えきまえ}の",
+        "pieces": ["{喫茶店|きっさてん}", "に", "でも", "{入|はい}りませんか"],
+        "suffix": "。",
+        "en": "Until the rain stops, shall we pop into the café by the station or something?",
+        "zhHant": "在雨停之前，要不要先去車站前的咖啡廳坐坐？"
       }
     ]
   }

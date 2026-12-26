@@ -328,10 +328,10 @@
         "kind": "form",
         "ja": "田中さんは、明日は（　）と言いました。",
         "furigana": "{田中|たなか}さんは、{明日|あした}は（　）と{言|い}いました。",
-        "options": ["{暇|ひま}な", "{暇|ひま}に", "{暇|ひま}の", "{暇|ひま}だ"],
+        "options": ["{休|やす}みな", "{休|やす}みに", "{休|やす}みの", "{休|やす}みだ"],
         "answer": 3,
-        "en": "Mr. Tanaka said that he is free tomorrow.",
-        "zhHant": "田中先生說他明天有空。"
+        "en": "Tanaka said that tomorrow is a day off.",
+        "zhHant": "田中說明天休假。"
       },
       {
         "kind": "form",

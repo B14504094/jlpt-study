@@ -37,6 +37,7 @@ export interface ProgressState {
   /**
    * Study-path steps the learner skipped, keyed `<level>:<step key>` (lib/path.ts skipKey), with the time.
    * A skipped step counts as complete until the learner unskips it; finishing it for real removes the entry.
+   * 0 or -1 instead of a time: the path changed behind the learner (lib/path.ts NEW_BEHIND).
    */
   skipped: Record<string, number>
   /** Best speed-round score per lesson, keyed `<level>:<vocab|kanji>:<lesson>` (lib/speedRound.ts speedKey). */
@@ -92,8 +93,6 @@ interface ProgressActions {
   /** Keeps a speed-round score when it beats the lesson's best. */
   recordSpeed: (key: string, score: number) => void
   unskipStep: (...keys: string[]) => void
-  /** Mark several steps done (without a score) and forget some keys of `done`, in one change. */
-  settleSteps: (finish: string[], forget: string[]) => void
   /** Keep the days of steps finished for real. A day that is there stays: it is the first one. */
   keepStepDays: (found: StepDays) => void
   replace: (state: ProgressState) => void
@@ -236,13 +235,6 @@ export const useProgress = create<ProgressState & ProgressActions>()(
           for (const k of keys) delete skipped[k]
           return { skipped }
         }),
-      settleSteps: (finish, forget) =>
-        set((s) => {
-          const done = { ...s.done }
-          for (const k of finish) done[k] ??= { at: Date.now() }
-          for (const k of forget) delete done[k]
-          return { done }
-        }),
       keepStepDays: (found) => set((s) => ({ stepDays: { ...found, ...s.stepDays } })),
       replace: (state) => set({ ...EMPTY_PROGRESS, ...state }),
       reset: () => set({ ...EMPTY_PROGRESS }),
@@ -251,8 +243,9 @@ export const useProgress = create<ProgressState & ProgressActions>()(
       name: PROGRESS_KEY,
       // Version 2: the N5 Sentence basics topic was split; version 3: the conjugation lessons and the review
       // steps; version 4: the long topics were split; version 5: the kanji no word uses left the numbered lessons
-      // (data/movedIds.ts); version 6: the level studied last. A later bump must convert here as well instead of dropping the save.
-      version: 6,
+      // (data/movedIds.ts); version 6: the level studied last; version 7: chapters changed their places on the path.
+      // A later bump must convert here as well instead of dropping the save.
+      version: 7,
       storage: createJSONStorage(() => guardedStorage),
       migrate: (state, version) => migrateProgress((state ?? {}) as ProgressState, version) as ProgressState,
       // Ids of items that moved to another level are renamed on load (data/movedIds.ts).

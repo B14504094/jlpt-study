@@ -100,7 +100,10 @@ export function SkillFormats({ data, skill }: { data: SkillLists; skill: 'readin
   )
 }
 
-export function SkillListPage({ skill }: { skill: 'reading' | 'listening' }) {
+export const ReadingListPage = () => <SkillListPage skill="reading" />
+export const ListeningListPage = () => <SkillListPage skill="listening" />
+
+function SkillListPage({ skill }: { skill: 'reading' | 'listening' }) {
   const t = useT()
   const params = useParams()
   const level = parseLevelParam(params.level)

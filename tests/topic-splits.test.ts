@@ -83,7 +83,7 @@ describe('saved progress across the split', () => {
 
   it('a save made after the split is left alone', () => {
     const s = state()
-    expect(migrateProgress(s as never, 6)).toBe(s)
+    expect(migrateProgress(s as never, 7)).toBe(s)
   })
 
   it('mistakes and review cards keep their question under its new id', () => {

@@ -42,7 +42,9 @@ export function mergeBuddy(saved: unknown, current: BuddyState): BuddyState {
 export const useBuddy = create<BuddyState>()(
   persist(() => START, {
     name: BUDDY_KEY,
-    version: 1,
+    // Version 2: the stages of the paths changed. What is finished on the new ones is no news (as after switching it on).
+    version: 2,
+    migrate: (saved) => ({ ...(saved as BuddyState), seen: {} }),
     merge: mergeBuddy,
     storage: createJSONStorage(() => safeStorage),
   }),

@@ -515,5 +515,94 @@
         "zhHant": "每天早上去公司之前喝咖啡。"
       }
     ]
+  },
+  {
+    "id": "n5-g-077",
+    "level": "N5",
+    "lesson": 9,
+    "pattern": "何か／だれか・何も／だれも",
+    "formation": "何／だれ／どこ + か（何か・だれか・どこか）／何／だれ／どこ（＋へ・に）+ も + 否定（〜ません）",
+    "meaning": { "en": "something, someone / nothing, no one (not … anything)", "zhHant": "某個東西、某個人／什麼都不…、誰都不…" },
+    "explanation": {
+      "en": "A question word + か means \"some-\": 何か (something), だれか (someone), どこか (somewhere). A question word + も with a negative verb means \"no-\" or \"not any\": 何も食べません (I don't eat anything), だれもいません (nobody is there). The particles が and を are usually dropped after 何か and だれか and are never used with 何も and だれも; other particles go before も: どこへも, だれにも.",
+      "zhHant": "疑問詞加「か」表示不確定的某個對象：「何か」（某個東西）、「だれか」（某個人）、「どこか」（某個地方）。疑問詞加「も」再搭配否定，表示全部否定：「何も食べません」（什麼都不吃）、「だれもいません」（一個人也沒有）。「何か」「だれか」後面的「が」「を」通常省略，「何も」「だれも」則一定不加「が」「を」；其他助詞要放在「も」的前面，如「どこへも」「だれにも」。"
+    },
+    "notes": {
+      "en": "何も and だれも must end in a negative: English \"nothing\" and \"nobody\" are already negative, so learners forget it and say だれもいます instead of だれもいません (for \"everything\" or \"everyone\" use ぜんぶ or みんな). 何か食べましたか is a yes/no question — \"Did you eat anything?\" — so answer はい or いいえ first; 何を食べましたか asks what you ate.",
+      "zhHant": "「何も」「だれも」後面一定要接否定，不能說「何も食べました」；肯定句的『全部』『大家』要用「ぜんぶ」「みんな」。「何か食べましたか」問的是有沒有吃東西，要先回答「はい」或「いいえ」；「何を食べましたか」才是問吃了什麼。中文的『什麼』既是疑問詞，也能表示不確定的東西（如『要不要喝點什麼』），日文則要分清楚：不確定的時候要用「何か」，不能只說「何」。"
+    },
+    "keys": ["何か|だれか|どこか", "何も|だれも|どこ(へ|に)も"],
+    "examples": [
+      {
+        "ja": "ちょっと休んで、何か飲みませんか。",
+        "furigana": "ちょっと{休|やす}んで、{何|なに}か{飲|の}みませんか。",
+        "en": "Shall we take a short break and have something to drink?",
+        "zhHant": "要不要休息一下，喝點什麼？"
+      },
+      {
+        "ja": "教室にだれかいますか。",
+        "furigana": "{教室|きょうしつ}にだれかいますか。",
+        "en": "Is there anyone in the classroom?",
+        "zhHant": "教室裡有人嗎？"
+      },
+      {
+        "ja": "けさは何も食べませんでした。",
+        "furigana": "けさは{何|なに}も{食|た}べませんでした。",
+        "en": "I didn't eat anything this morning.",
+        "zhHant": "我今天早上什麼都沒吃。"
+      },
+      {
+        "ja": "部屋にはだれもいませんでした。",
+        "furigana": "{部屋|へや}にはだれもいませんでした。",
+        "en": "There was nobody in the room.",
+        "zhHant": "房間裡一個人也沒有。"
+      }
+    ],
+    "similar": ["n5-g-076", "n5-g-004"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "きのうはどこ（　）行きませんでした。",
+        "furigana": "きのうはどこ（　）{行|い}きませんでした。",
+        "options": ["へも", "もへ", "へが", "もを"],
+        "answer": 0,
+        "en": "I didn't go anywhere yesterday.",
+        "zhHant": "我昨天哪裡都沒去。"
+      },
+      {
+        "kind": "form",
+        "ja": "かばんの中に（　）ありません。",
+        "furigana": "かばんの{中|なか}に（　）ありません。",
+        "options": ["{何|なに}か", "だれも", "{何|なに}も", "{何|なに}を"],
+        "answer": 2,
+        "en": "There is nothing in the bag.",
+        "zhHant": "包包裡什麼都沒有。"
+      },
+      {
+        "kind": "form",
+        "ja": "あ、外に（　）いますよ。",
+        "furigana": "あ、{外|そと}に（　）いますよ。",
+        "options": ["だれも", "だれか", "だれが", "だれを"],
+        "answer": 1,
+        "en": "Oh, there's someone outside.",
+        "zhHant": "啊，外面有人喔。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "かばんの",
+        "pieces": ["{中|なか}に", "は", "{何|なに}も", "ありません"],
+        "suffix": "。",
+        "en": "There is nothing in the bag.",
+        "zhHant": "包包裡什麼都沒有。"
+      },
+      {
+        "prefix": "{兄|あに}は{駅|えき}で",
+        "pieces": ["だれ", "か", "を", "{待|ま}って"],
+        "suffix": "います。",
+        "en": "My older brother is waiting for someone at the station.",
+        "zhHant": "我哥哥在車站等人。"
+      }
+    ]
   }
 ]

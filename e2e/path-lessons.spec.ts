@@ -189,7 +189,7 @@ test('N4: each verb form has its lesson right before the grammar that uses it, a
   // The whole path is on the page before it is read.
   await expect(page.getByTestId('step-mock')).toBeVisible()
   const keys = await page.locator('[data-testid^="step-"][data-complete]').evaluateAll((els) => els.map((e) => e.getAttribute('data-testid')!.slice(5)))
-  for (const [lesson, g] of [['potential', 1], ['volitional', 2], ['ba', 3], ['imperative', 4], ['causativePassive', 8]] as const) {
+  for (const [lesson, g] of [['potential', 1], ['volitional', 2], ['ba', 3], ['imperative', 4], ['passive', 8], ['causative', 9], ['causativePassive', 9]] as const) {
     const at = keys.indexOf(`conjugation:${lesson}`)
     expect(at, lesson).toBeGreaterThan(-1)
     expect(at, lesson).toBeLessThan(keys.indexOf(`grammar:${g}`))
