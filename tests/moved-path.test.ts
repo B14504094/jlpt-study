@@ -171,6 +171,38 @@ describe('the chapters for readers of Chinese came later (version 7)', () => {
   })
 })
 
+describe('N5: stages 6 and 7 were cut in two each', () => {
+  const NEW = ['plain-forms', 'people', 'reasons', 'natural']
+  it('the steps are the same ones in the same order, 8 to 12 in a stage', () => {
+    for (const r of READERS) for (const id of NEW) {
+      const stage = newPath('N5', r).stages.find((s) => s.id === id)!
+      expect(stage.steps.length, `${r} ${id}`).toBeGreaterThanOrEqual(8)
+      expect(stage.steps.length, `${r} ${id}`).toBeLessThanOrEqual(r === 'chinese' ? 11 : 12)
+    }
+    const stages = newPath('N5', 'other').stages
+    expect(stages.map((s) => s.id).slice(4, 10)).toEqual(['linking', ...NEW, 'change'])
+    // As they stood in the two long stages.
+    expect(stages.slice(5, 9).flatMap((s) => s.steps).map(pathStepKey).join(' ')).toBe(
+      'vocab:15 vocab:16 vocab:17 kanji:5 review:6 conjugation:dict conjugation:ta grammar:9 topic:question-how topic:noun-clauses vocab:18 topic:polite-plain topic:ending-particles vocab:19 review:7 grammar:10 topic:keigo vocab:20 ' +
+        'vocab:21 vocab:22 topic:keigo-situations vocab:23 kanji:6 grammar:11 review:8 topic:conjunctions listening:quick topic:casual vocab:24 vocab:25 kanji:7 topic:onomatopoeia topic:idioms vocab:26 review:9 topic:ending-combinations vocab:27 grammar:12 reading:short reading:medium reading:cloze',
+    )
+  })
+
+  it('a reader of Chinese half through N5 has the same next step and the same number done', () => {
+    const steps = stepsOf('N5', 'chinese')
+    const saved = nothing()
+    steps.slice(0, 58).forEach((s) => finish(saved, 'N5', s, 8))
+    const s = migrateProgress(structuredClone(saved), 8)
+    expect(s).toEqual(saved)
+    expect(settlePath(outlines.N5, 'chinese', s)).toBeUndefined()
+    const [path, input] = [newPath('N5', 'chinese'), inputOf(s, 'N5')]
+    const next = nextStep(path, input)!
+    expect(pathStepKey(steps[next.index])).toBe('topic:question-how')
+    expect(pathTotals(path, input)).toEqual({ done: 58, total: 117 })
+    expect(path.stages[next.stage].id).toBe('plain-forms')
+  })
+})
+
 describe('what was saved with the steps', () => {
   it('N4 grammar 8 was divided: skips and days go to the lessons that hold the points now', () => {
     expect([7, 8, 9, 16].map((n) => newGrammarLessons('N4', n))).toEqual([[7], [8, 9], [10], [17]])

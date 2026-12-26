@@ -291,14 +291,14 @@
       ]
     },
     {
-      "id": "people",
+      "id": "plain-forms",
       "title": {
-        "en": "People and politeness",
-        "zhHant": "人際與禮貌"
+        "en": "Plain verb forms",
+        "zhHant": "動詞的普通形"
       },
       "about": {
-        "en": "The dictionary form, the た-form and the plain style, sentences before a noun, when to use the polite or the plain style, the sentence-ending particles of everyday speech, and polite language.",
-        "zhHant": "學習辭書形、「た」形和普通體，用句子說明名詞（『昨天買的書』），了解禮貌體與普通體的使用時機、日常說話的句尾助詞，以及禮貌的說法。"
+        "en": "The dictionary form, the た-form and the plain style, what you have done before, more question words, and sentences before a noun.",
+        "zhHant": "學習辭書形、「た」形和普通體，說出曾經做過的事，認識更多疑問詞，並用句子說明名詞（『昨天買的書』）。"
       },
       "sheet": "{昼|ひる}は、{学校|がっこう}の{食堂|しょくどう}で、{友達|ともだち}と{日本語|にほんご}を{話|はな}します。",
       "steps": [
@@ -341,7 +341,21 @@
         {
           "kind": "topic",
           "topic": "noun-clauses"
-        },
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "title": {
+        "en": "People and politeness",
+        "zhHant": "人際與禮貌"
+      },
+      "about": {
+        "en": "When to use the polite or the plain style, the sentence-ending particles of everyday speech, saying what you can do, like or think, and polite language.",
+        "zhHant": "了解禮貌體與普通體的使用時機、日常說話的句尾助詞，學會說能力、喜好和想法，以及禮貌的說法。"
+      },
+      "sheet": "{午後|ごご}は、{図書館|としょかん}で{宿題|しゅくだい}をします。",
+      "steps": [
         {
           "kind": "vocab",
           "lesson": 18
@@ -377,16 +391,16 @@
       ]
     },
     {
-      "id": "natural",
+      "id": "reasons",
       "title": {
-        "en": "Sounding natural",
-        "zhHant": "說得更自然"
+        "en": "Reasons and everyday talk",
+        "zhHant": "理由與日常對話"
       },
       "about": {
-        "en": "Reasons and contrast, conjunctions, how friends talk, sound words and idioms, and choosing the right grammar in a whole text.",
-        "zhHant": "學習原因與轉折的說法、接續詞、朋友之間的說法、擬聲擬態語和慣用句，並練習在整篇文章裡選出正確的文法。"
+        "en": "Giving reasons and contrast, conjunctions, choosing the right polite phrase for a situation, quick replies, and how friends talk.",
+        "zhHant": "學習原因與轉折的說法、接續詞，依情境選擇禮貌的說法，練習即時回答，並認識朋友之間的說法。"
       },
-      "sheet": "{雨|あめ}の{日|ひ}は、うちで{音楽|おんがく}を{聞|き}いたり、{手紙|てがみ}を{書|か}いたりします。",
+      "sheet": "{天気|てんき}がいい{日|ひ}は、{公園|こうえん}を{散歩|さんぽ}します。",
       "steps": [
         {
           "kind": "vocab",
@@ -431,7 +445,21 @@
         {
           "kind": "vocab",
           "lesson": 24
-        },
+        }
+      ]
+    },
+    {
+      "id": "natural",
+      "title": {
+        "en": "Sounding natural",
+        "zhHant": "說得更自然"
+      },
+      "about": {
+        "en": "Sound words and idioms, combined sentence endings, comparing things, and first practice in reading, with choosing the right grammar in a whole text.",
+        "zhHant": "學習擬聲擬態語、慣用句、句尾的組合和比較的說法，並開始練習閱讀，在整篇文章裡選出正確的文法。"
+      },
+      "sheet": "{雨|あめ}の{日|ひ}は、うちで{音楽|おんがく}を{聞|き}いたり、{手紙|てがみ}を{書|か}いたりします。",
+      "steps": [
         {
           "kind": "vocab",
           "lesson": 25

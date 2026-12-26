@@ -230,18 +230,21 @@
         {
           "id": "n4-q-be-let-make-05",
           "ask": {
-            "en": "How do you say 'I had a doctor look at it'?",
-            "zhHant": "『我請醫生看過了。』怎麼說？"
+            "en": "How do you say 'I had a doctor examine me'?",
+            "zhHant": "『我請醫生幫我看過了。』怎麼說？"
           },
+          "gloss": [
+            { "ja": "{診|み}る", "meaning": { "en": "to examine a patient", "zhHant": "（醫生）看病人" } }
+          ],
           "options": [
-            "{医者|いしゃ}に{見|み}てもらいました。",
-            "{医者|いしゃ}に{見|み}させました。",
-            "{医者|いしゃ}に{見|み}られました。"
+            "{医者|いしゃ}に{診|み}てもらいました。",
+            "{医者|いしゃ}に{診|み}させました。",
+            "{医者|いしゃ}に{診|み}られました。"
           ],
           "answer": 0,
           "explain": {
-            "en": "You don't give a doctor orders. Asking someone to do something for you is 〜てもらう.",
-            "zhHant": "不能命令醫生。請別人為自己做事，用「〜てもらう」。"
+            "en": "You don't give a doctor orders. Asking someone to do something for you is 〜てもらう. For a doctor examining someone, みる is written {診|み}る.",
+            "zhHant": "不能命令醫生。請別人為自己做事，用「〜てもらう」。醫生看病人的『看』寫成「{診|み}る」。"
           }
         },
         {

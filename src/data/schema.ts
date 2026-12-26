@@ -498,7 +498,7 @@ export const TopicQuizSchema = z.strictObject({
   answer: z.number().int().min(0).max(3),
   /** Translation of the complete Japanese sentence. */
   translation: LocalizedSchema.optional(),
-  /** Words not taught yet, shown with their meaning under the question: kana only, for the first steps. */
+  /** Words not taught yet, shown with their meaning under the question: kana only, for the first steps (and 診る, scripts/lib/checks.ts). */
   gloss: z.array(z.strictObject({ ja: text, meaning: LocalizedSchema })).min(1).optional(),
   /** The part of `ja` whose reading is asked: it is underlined, without furigana. */
   read: text.optional(),

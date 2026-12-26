@@ -8,7 +8,7 @@
  * - a grammar lesson at or before the step: the words of its patterns (あげる／もらう／くれる, 何・だれ…);
  * - a topic page at or before the step: the words it lists (terms, short table cells);
  * - the question itself: a reading passage's glossary, or the `gloss` of a topic question (kana words only,
- *   shown with their meaning).
+ *   and those of KANJI_GLOSSES in checks.ts; shown with their meaning).
  * A kanji is taught by a kanji lesson (for readers of Chinese perhaps in a vocabulary lesson), or as part of a taught word's spelling. A word written in kana is
  * taught when its reading is; a known word written with other kanji needs those kanji to be taught.
  *

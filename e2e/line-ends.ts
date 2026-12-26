@@ -75,6 +75,47 @@ export const looseReadings = (page: Page) =>
     return { loose, seen }
   })
 
+/**
+ * The marks ✗ and ○ before a sentence: `alone` are those at the end of a line whose sentence starts on the next one;
+ * `seen`: how many were looked at, `wrapped`: how many of their sentences go on in another line.
+ */
+export const markStarts = (page: Page) =>
+  page.evaluate(() => {
+    const alone: string[] = []
+    let [seen, wrapped] = [0, 0]
+    const range = document.createRange()
+    for (const el of document.querySelectorAll<HTMLElement>('main p, main div, main li, main td, main dd')) {
+      // (Blocks that hold the text themselves, not what is around them.)
+      if (!el.checkVisibility() || el.closest('.sheet, .sr-only') || el.querySelector('p, div, li, td, dd, table, ul') || !/[✗✕○]/.test(el.textContent!)) continue
+      const chars: { ch: string; r: DOMRect }[] = []
+      const walk = document.createTreeWalker(el, NodeFilter.SHOW_TEXT)
+      for (let n = walk.nextNode() as Text | null; n; n = walk.nextNode() as Text | null) {
+        if (n.parentElement!.closest('rt, .sr-only')) continue
+        for (let i = 0; i < n.data.length; i++) {
+          if (/\s/.test(n.data[i])) continue
+          range.setStart(n, i)
+          range.setEnd(n, i + 1)
+          chars.push({ ch: n.data[i], r: range.getBoundingClientRect() })
+        }
+      }
+      const lower = (a: DOMRect, b: DOMRect) => b.left <= a.left && b.bottom - a.bottom > 8
+      chars.forEach(({ ch }, i) => {
+        if (!/[✗✕○]/.test(ch)) return
+        const first = chars.findIndex((c, k) => k > i && !/[「『（(]/.test(c.ch))
+        if (first < 0 || !/[〜\p{sc=Han}\p{sc=Hiragana}\p{sc=Katakana}]/u.test(chars[first].ch)) return
+        seen++
+        const text = chars.slice(i, first + 6).map((c) => c.ch).join('')
+        if (chars.slice(i + 1, first + 1).some((c, k) => lower(chars[i + k].r, c.r))) alone.push(text)
+        for (let k = first; k + 1 < chars.length && /[〜ー々、（）\p{sc=Han}\p{sc=Hiragana}\p{sc=Katakana}]/u.test(chars[k + 1].ch); k++)
+          if (lower(chars[k].r, chars[k + 1].r)) {
+            wrapped++
+            break
+          }
+      })
+    }
+    return { alone, seen, wrapped }
+  })
+
 /** Readings that are written on two lines (Safari cut ゆうびんき|ょく when a rule let them wrap). */
 export const cutReadings = (page: Page) =>
   page.evaluate(() => {

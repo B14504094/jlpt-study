@@ -1,6 +1,6 @@
 import { existsSync, readdirSync } from 'node:fs'
 import { chromium, webkit, type Browser } from '@playwright/test'
-import { cutReadings, lineEnds, looseReadings, openFresh } from './line-ends.ts'
+import { cutReadings, lineEnds, looseReadings, markStarts, openFresh } from './line-ends.ts'
 import { expect, test, type Page } from './test.ts'
 
 // A line of Japanese ends only where lib/squares.ts allows it (<wbr>) or after a mark such as 「、」, also inside a
@@ -123,4 +123,46 @@ for (const [name, launch, here] of ENGINES)
       expect(wrong).toEqual([])
       expect(ends).toBeGreaterThan(500)
       if (name.startsWith('Chrome')) expect(readings).toBeGreaterThan(30)
+    })
+
+/** Explanations with a wrong sentence and the right one: chapters and grammar notes of every level, in both languages. */
+const MARKED: Record<string, string[]> = {
+  Chinese: [
+    ...['noun-clauses?level=N5', 'done-and-change?level=N5', 'if-forms?level=N4', 'seems-heard?level=N4', 'be-let-make?level=N4', 'particles?level=N1'].map((t) => `topic/${t}`),
+    ...['N5/grammar/8', 'N5/grammar/9', 'N5/grammar/10', 'N4/grammar/4', 'N4/grammar/16', 'N3/grammar/1', 'N3/grammar/14', 'N2/grammar/1', 'N2/grammar/15', 'N1/grammar/4', 'N1/grammar/10'].map((l) => `level/${l}`),
+  ],
+  English: [
+    ...['noun-clauses?level=N5', 'done-and-change?level=N5', 'keigo?level=N1'].map((t) => `topic/${t}`),
+    ...['N5/grammar/1', 'N5/grammar/5', 'N5/grammar/9', 'N4/grammar/1', 'N4/grammar/11', 'N3/grammar/7', 'N2/grammar/1', 'N1/grammar/10'].map((l) => `level/${l}`),
+  ],
+}
+
+for (const [name, launch, here] of ENGINES)
+  for (const [lang, routes] of Object.entries(MARKED))
+    test(`at 320, 360 and 390 px ✗ and ○ stay with the start of their sentence: ${lang} in ${name}`, async ({ baseURL }, info) => {
+      test.skip(!/^chromium(-375)?$/.test(info.project.name), 'read in the first project')
+      test.skip(!here(), 'this browser is not installed')
+      const browser = await launch()
+      const page = await browser.newPage({ viewport: { width: 360, height: 740 }, baseURL, locale: 'zh-TW', serviceWorkers: 'block' })
+      await start(page, lang === 'English' ? 'en' : undefined)
+      const wrong: string[] = []
+      let [seen, wrapped] = [0, 0]
+      for (const route of routes) {
+        await openFresh(page, `./#/${route}`)
+        for (const width of [320, 360, 390]) {
+          await page.setViewportSize({ width, height: 740 })
+          await page.evaluate(() => new Promise((ok) => requestAnimationFrame(() => requestAnimationFrame(ok))))
+          const marks = await markStarts(page)
+          expect(marks.seen, route).toBeGreaterThan(0)
+          seen += marks.seen
+          wrapped += marks.wrapped
+          wrong.push(...marks.alone.map((x) => `${route}, ${width} px: ${x}`), ...(await cutOff(page)).map((x) => `${route}, ${width} px, cut off: ${x}`))
+        }
+      }
+      info.annotations.push({ type: 'marks', description: `${browser.version()}: ${seen} looked at, ${wrong.length} wrong` })
+      await browser.close()
+      expect(wrong).toEqual([])
+      expect(seen).toBeGreaterThan(150)
+      // A long sentence still goes on in the next line, after its first part.
+      expect(wrapped).toBeGreaterThan(20)
     })

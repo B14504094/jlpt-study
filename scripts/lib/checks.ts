@@ -521,6 +521,12 @@ function lineProblems(label: string, line: { ja: string; en: string; zhHant: str
 /** A topic needs at least this many quiz questions at each level it is taught. */
 export const MIN_TOPIC_QUIZ = 8
 
+/**
+ * Verbs with a kanji that a question may explain itself, with the reading, before a lesson teaches them. Each has a reason:
+ * - 診る (an N3 word): a doctor examining someone. 見る, which is taught, would be the wrong kanji there.
+ */
+const KANJI_GLOSSES: Readonly<Record<string, string>> = { 診る: '{診|み}る' }
+
 export function topicLevelProblems(file: TopicLevel): string[] {
   const out: string[] = []
   const prefix = `${file.level.toLowerCase()}-q-${file.topic}-`
@@ -603,7 +609,10 @@ export function topicLevelProblems(file: TopicLevel): string[] {
       const filled = (q.ja ?? '').replace(BLANK, japanese[q.answer] ?? '')
       const asked = [filled, ...japanese, q.ask?.en ?? ''].join('')
       q.gloss?.forEach((g, j) => {
-        if (!/^[ぁ-ゖァ-ヺー]+$/.test(g.ja)) out.push(`${label}.gloss[${j}]: 「${g.ja}」 must be a kana word (a word written with kanji has to be taught first)`)
+        const kanji = stripFurigana(g.ja)
+        if (KANJI_GLOSSES[kanji] === g.ja) {
+          if (!stripFurigana(asked).includes(kanji.slice(0, -1))) out.push(`${label}.gloss[${j}]: 「${g.ja}」 is not used in the question`)
+        } else if (!/^[ぁ-ゖァ-ヺー]+$/.test(g.ja)) out.push(`${label}.gloss[${j}]: 「${g.ja}」 must be a kana word (a word written with kanji has to be taught first)`)
         else if (!asked.includes(g.ja)) out.push(`${label}.gloss[${j}]: 「${g.ja}」 is not used in the question`)
         out.push(...localizedProblems(`${label}.gloss[${j}].meaning`, g.meaning))
       })

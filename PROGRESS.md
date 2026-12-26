@@ -2,6 +2,29 @@
 
 Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with every module** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study): foundations (kana, pronunciation, sentence basics), kanji, vocabulary, grammar, conjugation, the core and expression topics, reading, listening, the JLPT guide, a timed mock exam (N4 adds 用法 usage items, N2 adds 語形成 word formation) and the study path. All five levels are done; what is left is native review (see "For native review" under each phase).
 
+## THREE SMALL FIXES: MARKS, 診る, N5 STAGES (received 2026-12-26, afternoon)
+
+- [x] 1. ✗ and ○ stay with the start of their sentence (`opening` in `src/components/Loc.tsx`, for every explanation in both languages): the mark and the 「 are one piece that does not wrap; in English the space after the mark does not break. A sentence still wraps after its first part. `e2e/line-breaks.spec.ts` (25 pages at 320, 360 and 390 px in the newest Chrome, an older one and Safari's engine; all six tests fail on the version before). Looked at once besides: all 184 pages with such marks, 1,899 marks, none alone, nothing scrolls sideways.
+- [x] 2. 医者に診てもらいました in `n4-q-be-let-make-05`, with 診る, its reading and its meaning under the question (it is an N3 word: `KANJI_GLOSSES` in `scripts/lib/checks.ts` is the list of such exceptions). The same mistake stood in two more places: `n3-s-0038` (it now waits for the lesson of 診る, N3 vocab 28) and `n2-d-0349`. `tests/regress-content.test.ts` looks for it in all data. The three questions were read again by the main model, without two judges, as asked: only the kanji of one verb changed (and the English question of the first).
+- [x] 3. N5 has 13 stages: 人際與禮貌 became 動詞的普通形 (9 steps for readers of Chinese, 10 for others) and 人際與禮貌 (8); 說得更自然 became 理由與日常對話 (10, 11) and 說得更自然 (11, 12). The steps are the same in the same order, so no path version was needed. Compared at every place of the path, for both readers, also with a step left out (484 cases): same next step, same number done, same finish estimate. The study buddy forgets once which N5 stages it knew (`src/store/buddy.ts`, version 3), so that it does not celebrate an old stage under a new name.
+- [ ] Tests, deploy, live
+
+The request, word for word:
+
+> Three small fixes. No subagents needed.
+>
+> 1. The ✗ and ○ marks must stay on the same line as the start of the sentence they belong to. At 360 px the ✗ is often left at the end of a line, and the wrong sentence starts on the next line without a mark (noun-clauses, done-and-change, if-forms). Fix it with one rule where explanations are drawn, for topics and grammar notes in all levels. A long sentence may still wrap after its first part. Add a browser test at 320, 360 and 390 px that fails before the fix.
+>
+> 2. N4 be-let-make: a doctor examining someone is 診る, not 見る. Change 医者に見てもらいました, 見させました and 見られました to 診て…, 診させ… and 診られ…, in the question, the options and the explanation. If 診 has not been taught by then, show its reading. Check the rest of the site for the same mistake. 先生に作文を見てもらう is correct and stays.
+>
+> 3. N5 stages 6 (17 steps) and 7 (21 steps) are too long. Split each into two, with their own names, about 8 to 11 steps each. Keep the order of the steps exactly as it is, so nobody's place, reviews or finished steps change. Only the stage titles, the stage numbers and the counts on Home and the path page change.
+>
+> RULES
+> - Tag first. All tests pass, deploy, run the live smoke suite once, roll back if it fails. Never force-push.
+> - Keep all ids and everyone's saved progress working. Test with a Chinese reader half through N5: same next step, same number done.
+> - Update PROGRESS.md.
+> - Final report: short, plain words, with a phone screenshot of one ✗ sentence and the new N5 stage list.
+
 ## TEACHING FOR CHINESE READERS, AND THE ORDER OF CHAPTERS (received 2026-12-26, noon)
 
 Three parts, each live before the next one starts. Branch `content-questions`.

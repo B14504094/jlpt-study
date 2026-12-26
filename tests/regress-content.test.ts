@@ -319,3 +319,16 @@ describe('grammar outline matches the lesson files', () => {
     })
   }
 })
+
+describe('a doctor who examines someone: 診る, not 見る', () => {
+  it('nowhere on the site does a doctor or a hospital 見る a patient', () => {
+    const wrong = /(?:医者|医師|病院|医院|内科|外科|眼科|歯科|皮膚科|クリニック)(?:さん)?[にで](?:見て(?!い)|見させ|見られ)/
+    // (What someone shows the doctor, 医者に見せる, and a teacher who reads a composition stay 見.)
+    for (const ok of ['痛い足を医者に見せました。', '先生に作文を見てもらいました。', '医者に診てもらいました。']) expect(ok).not.toMatch(wrong)
+    expect('医者に見てもらいました。').toMatch(wrong)
+    const files = (dir: string): string[] => readdirSync(dir).flatMap((f) => (statSync(join(dir, f)).isDirectory() ? files(join(dir, f)) : f.endsWith('.json') ? [join(dir, f)] : []))
+    const all = files(dataDir)
+    expect(all.length).toBeGreaterThan(50)
+    expect(all.flatMap((f) => [...stripFurigana(readFileSync(f, 'utf8')).matchAll(new RegExp(`.{0,12}${wrong.source}.{0,8}`, 'g'))].map((m) => `${f.slice(dataDir.length)}: ${m[0]}`))).toEqual([])
+  })
+})

@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it } from 'vitest'
 import type { Moment } from '../src/components/Buddy.tsx'
 import { nextRounds, PAUSE, sceneOf } from '../src/buddy/scene.ts'
-import { stagesOf } from '../src/buddy/stages.ts'
+import { newStage, stagesOf } from '../src/buddy/stages.ts'
 import { loadOutline } from '../src/data/index.ts'
 import { pathInput, skipKeys, stepState } from '../src/lib/path.ts'
 import { mergeBuddy, useBuddy } from '../src/store/buddy.ts'
@@ -76,6 +76,21 @@ describe('what the buddy shows', () => {
     expect((await look({ at: 'answer', outcome: 'skipped' }))[0]).toBe('study')
     expect(await look({ at: 'empty' })).toEqual(['sleep', undefined])
   })
+})
+
+it('stages that were cut in two are no news: what the buddy knew of N5 is forgotten once, the other levels stay', async () => {
+  const { migrate, version, merge } = useBuddy.persist.getOptions()
+  expect(version).toBe(3)
+  const saved = { on: true, lively: true, pictures: 2, seen: { N5: ['start', 'people'], N4: ['start'] }, rounds: { n: 1, at: 5 } }
+  const now = merge!(await migrate!(saved, 2), useBuddy.getState())
+  expect(now).toMatchObject({ on: true, lively: true, pictures: 2, seen: { N4: ['start'] }, rounds: { n: 1, at: 5 } })
+  expect(now.seen.N5).toBeUndefined()
+  expect(merge!(await migrate!(saved, 1), useBuddy.getState()).seen).toEqual({})
+  // The first look finds the finished stages and says nothing.
+  useProgress.setState({ done: STAGE })
+  useBuddy.setState(now)
+  expect((await newStage('N5')).is).toBe(false)
+  expect(useBuddy.getState().seen.N5).toEqual(['start'])
 })
 
 describe('the stages of the sticker book', () => {

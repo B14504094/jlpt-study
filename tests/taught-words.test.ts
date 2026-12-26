@@ -118,6 +118,18 @@ describe('a question uses only words earlier steps taught', () => {
     expect(out).toEqual([expect.stringMatching(/must be a kana word/), expect.stringMatching(/is not used in the question/)])
   })
 
+  it('診る may be explained by the question, but only with its reading and when it is used', () => {
+    const gloss = (ja: string, option: string) => {
+      const page = structuredClone(basics(levels.find((x) => x.level === 'N5')!)) as TopicLevel
+      page.sections[0].quiz[1].options = [option, '{食|た}べました。']
+      page.sections[0].quiz[1].gloss = [{ ja, meaning: { en: 'to examine a patient', zhHant: '（醫生）看病人' } }]
+      return topicLevelProblems(page).filter((p) => p.includes('gloss'))
+    }
+    expect(gloss('{診|み}る', '{診|み}てもらいました。')).toEqual([])
+    expect(gloss('診る', '{診|み}てもらいました。')).toEqual([expect.stringMatching(/must be a kana word/)])
+    expect(gloss('{診|み}る', '{見|み}てもらいました。')).toEqual([expect.stringMatching(/is not used in the question/)])
+  })
+
   it('N5 has no question with a word it has not taught', () => {
     const words = wordAudit(levels, tok).filter((f) => f.level === 'N5')
     expect(words.map((f) => `${f.where}: ${f.text} (${f.word})`)).toEqual([])

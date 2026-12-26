@@ -62,8 +62,8 @@ describe('the stages of N5 and N4', () => {
   it('the last N5 lessons are three stages of 8 to 12 steps, for both readers', () => {
     for (const r of ['chinese', 'other'] as const) {
       const stages = readerPath(pathOf('N5'), r).stages
-      expect(stages.slice(7, 10).map((s) => s.id)).toEqual(['change', 'habits', 'wrap-up'])
-      for (const s of stages.slice(7, 10)) {
+      expect(stages.slice(9, 12).map((s) => s.id)).toEqual(['change', 'habits', 'wrap-up'])
+      for (const s of stages.slice(9, 12)) {
         expect(s.steps.length, `${r} ${s.id}`).toBeGreaterThanOrEqual(8)
         expect(s.steps.length, `${r} ${s.id}`).toBeLessThanOrEqual(12)
       }

@@ -15,27 +15,43 @@ function japanese(textIn: string, key: number, narrow?: boolean): ReactNode {
   return textIn.includes('{') ? <Ja key={key} text={textIn} narrow={narrow} /> : <JaText key={key} text={textIn} narrow={narrow && 'quote'} />
 }
 
+const NBSP = '\u00a0'
+
+/** ✗ (wrong) or ○ (right) before a sentence, with the bracket it may stand in. */
+const MARK = /[（(]?[✗✕○] ?$/
+
+/**
+ * The text before a sentence, with the 「 that opens it in Chinese. A mark at its end stays on the line on which the sentence
+ * starts: it is one piece with the 「, or in English with a space that does not break, and no line ends after either of
+ * them. The sentence itself wraps as everywhere (Ja.tsx).
+ */
+function opening(text: string, quote: '「' | ''): ReactNode {
+  const mark = MARK.exec(text)
+  if (!mark) return text + quote
+  return (
+    <>
+      {text.slice(0, mark.index)}
+      <span className="whitespace-nowrap">{mark[0].trimEnd() + (quote || NBSP)}</span>
+    </>
+  )
+}
+
 /** Wrap Japanese that appears inside English or Chinese text in `lang="ja"`. */
 function withJapanese(textIn: string, lang: 'en' | 'zh-Hant', narrow?: boolean): ReactNode {
-  if (lang === 'zh-Hant') {
-    // In Chinese text, Japanese is always written inside 「 」.
-    const parts = textIn.split(/(「[^」]*」)/)
-    return parts.map((p, i) =>
-      p.startsWith('「') && p.endsWith('」') ? (
-        <Fragment key={i}>「{japanese(p.slice(1, -1), i, narrow)}」</Fragment>
-      ) : (
-        <Fragment key={i}>{p}</Fragment>
-      ),
-    )
-  }
-  const parts = textIn.split(JA_RUN)
+  // Every second part is Japanese. In Chinese text it is always written inside 「 」.
+  const zh = lang === 'zh-Hant'
+  const parts = textIn.split(zh ? /「([^」]*)」/ : JA_RUN)
   return parts.map((p, i) => {
     if (i % 2 === 1) return japanese(p, i, narrow)
-    // (Safari does not break between a mark and the Japanese after it: it cut the word instead.)
+    // (A mark before other words, ✗ Not natural, keeps to them too.)
+    const text = (zh && i > 0 ? '」' : '') + p.replace(/([✗✕○]) (?=\S)/g, `$1${NBSP}`)
+    // (A ○ between two pieces of Japanese is a part of the sentence: 項目に○をつける.)
+    const plain = i === parts.length - 1 || (!zh && i > 0 && p === '○')
     return (
       <Fragment key={i}>
-        {p}
-        {/[、。！？]$/.test(p) && <wbr />}
+        {plain ? text : opening(text, zh ? '「' : '')}
+        {/* (Safari does not break between a mark and the Japanese after it: it cut the word instead.) */}
+        {!zh && /[、。！？]$/.test(p) && <wbr />}
       </Fragment>
     )
   })
