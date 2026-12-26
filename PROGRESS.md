@@ -6,7 +6,7 @@ Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with ever
 
 Three parts, each live before the next one starts. Branch `content-questions`.
 
-- [x] Part 1: order (what moved: "Part 1, as built" below). Tag `before-order`
+- [x] Part 1: order (what moved: "Part 1, as built" below). Tag `before-order`. Live 2026-12-26 as `1e1dfcc`, 57 of 57 live tests pass
 - [ ] Part 2: seven new chapters. Tag `before-chinese-chapters`
 - [ ] Part 3: notes. Tag `before-chinese-notes`
 
