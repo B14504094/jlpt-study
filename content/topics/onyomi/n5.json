@@ -229,8 +229,8 @@
         {
           "type": "text",
           "text": {
-            "en": "Some syllables of old Chinese ended in -k, -t or -p (the \"entering tone\"). Mandarin dropped these endings, but Japanese kept them as an extra beat: -k became く or き, -t became つ or ち. So a kanji with a short, one-syllable Mandarin sound often has a two-beat on reading. In Taiwanese the endings are still there: {学|がく} is ha̍k, {国|こく} kok and {日|にち} ji̍t.",
-            "zhHant": "古代中文有些字以 -k、-t、-p 結尾，也就是『入聲』。國語失去了這些結尾，日文卻把它保留成多出來的一拍：-k 變成「く」或「き」，-t 變成「つ」或「ち」。所以國語唸起來短短一個音的字，音讀常常有兩拍。台語到現在還保留這些結尾：「{学|がく}」台語唸 ha̍k、「{国|こく}」唸 kok、「{日|にち}」唸 ji̍t。"
+            "en": "Some syllables of old Chinese ended in -k, -t or -p (the \"entering tone\"). Mandarin dropped these endings, but Japanese kept them as an extra beat: -k became く or き, -t became つ or ち. So a kanji with a short, one-syllable Mandarin sound often has a two-beat on reading. In Taiwanese the endings are still there: {学|がく} is ha̍k, {国|こく} kok and {日|にち} ji̍t. Cantonese keeps them too; the tables write it in Jyutping, where the number is the tone.",
+            "zhHant": "古代中文有些字以 -k、-t、-p 結尾，也就是『入聲』。國語失去了這些結尾，日文卻把它保留成多出來的一拍：-k 變成「く」或「き」，-t 變成「つ」或「ち」。所以國語唸起來短短一個音的字，音讀常常有兩拍。台語到現在還保留這些結尾：「{学|がく}」台語唸 ha̍k、「{国|こく}」唸 kok、「{日|にち}」唸 ji̍t。粵語也保留了：表裡的粵語用粵拼標音，後面的數字是聲調。"
           }
         },
         {
@@ -249,6 +249,10 @@
               "zhHant": "國語"
             },
             {
+              "en": "Cantonese",
+              "zhHant": "粵語"
+            },
+            {
               "en": "On reading",
               "zhHant": "音讀"
             }
@@ -260,6 +264,10 @@
                 "en": "xué",
                 "zhHant": "xué"
               },
+              {
+                "en": "hok6",
+                "zhHant": "hok6"
+              },
               "がく"
             ],
             [
@@ -267,6 +275,10 @@
               {
                 "en": "guó",
                 "zhHant": "guó"
+              },
+              {
+                "en": "gwok3",
+                "zhHant": "gwok3"
               },
               "こく"
             ],
@@ -276,6 +288,10 @@
                 "en": "liù",
                 "zhHant": "liù"
               },
+              {
+                "en": "luk6",
+                "zhHant": "luk6"
+              },
               "ろく"
             ],
             [
@@ -283,6 +299,10 @@
               {
                 "en": "mù",
                 "zhHant": "mù"
+              },
+              {
+                "en": "muk6",
+                "zhHant": "muk6"
               },
               "もく"
             ]
@@ -304,6 +324,10 @@
               "zhHant": "國語"
             },
             {
+              "en": "Cantonese",
+              "zhHant": "粵語"
+            },
+            {
               "en": "On reading",
               "zhHant": "音讀"
             }
@@ -315,6 +339,10 @@
                 "en": "rì",
                 "zhHant": "rì"
               },
+              {
+                "en": "jat6",
+                "zhHant": "jat6"
+              },
               "にち・じつ"
             ],
             [
@@ -322,6 +350,10 @@
               {
                 "en": "yī",
                 "zhHant": "yī"
+              },
+              {
+                "en": "jat1",
+                "zhHant": "jat1"
               },
               "いち"
             ],
@@ -331,6 +363,10 @@
                 "en": "bā",
                 "zhHant": "bā"
               },
+              {
+                "en": "baat3",
+                "zhHant": "baat3"
+              },
               "はち"
             ],
             [
@@ -338,6 +374,10 @@
               {
                 "en": "chū",
                 "zhHant": "chū"
+              },
+              {
+                "en": "ceot1",
+                "zhHant": "ceot1"
               },
               "しゅつ"
             ]

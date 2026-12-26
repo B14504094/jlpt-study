@@ -167,7 +167,7 @@
     },
     "notes": {
       "en": "N3 によって simply says that things differ depending on A; に応じて adds the idea of adapting B so that it suits A, which is why it is so common in service and business language. It needs an A that can take different values, so it sounds odd with something fixed (✗ 私の名前に応じて). Compare 次第だ／次第で ('depends on'), which says that A decides the outcome. Neutral to formal.",
-      "zhHant": "N3的「によって」只表示隨A不同而不同；「に応じて」則多了『配合A來調整B』的意思，所以在服務業和商務場合特別常用。A必須是會變動的東西，用在固定不變的事物上會很奇怪（✗「私の名前に応じて」）。請和表示『取決於』的「次第だ／次第で」比較，後者強調A決定了結果。語氣中性到正式；英文的 according to、中文的『依照』『因應』都很貼切。"
+      "zhHant": "N3的「によって」只表示隨A不同而不同；「に応じて」則多了『配合A來調整B』的意思，所以在服務業和商務場合特別常用。A必須是會變動的東西，用在固定不變的事物上會很奇怪（✗「私の名前に応じて」）。請和表示『取決於』的「次第だ／次第で」比較，後者強調A決定了結果。語氣中性到正式；中文的『依照』『因應』都很貼切，但『根據新聞報導』的『根據』不能用它，要說「によると」。"
     },
     "keys": ["に応じ(て|た)?"],
     "examples": [
@@ -395,7 +395,7 @@
     },
     "notes": {
       "en": "N5 から〜まで marks an exact start and end, so business hours and timetables need まで (9時から5時まで, ✗ 9時から5時にかけて). から〜にかけて is vaguer: 'somewhere around that period or area'. Compared with にわたって, which stresses that something covers the whole span, にかけて just locates it. Neutral; it is also used for parts of the body (首から肩にかけて痛い).",
-      "zhHant": "N5的「から〜まで」標出明確的起點和終點，所以營業時間、時刻表要用「まで」（「9時から5時まで」，✗「9時から5時にかけて」）。「から〜にかけて」比較模糊，表示『大約在那段期間或那一帶』。和強調遍及整個範圍的「にわたって」相比，「にかけて」只是說明時間或位置。語氣中性；也能用在身體部位（「首から肩にかけて痛い」）。"
+      "zhHant": "N5的「から〜まで」標出明確的起點和終點，所以營業時間、時刻表要用「まで」（「9時から5時まで」，✗「9時から5時にかけて」）。「から〜にかけて」比較模糊，表示『大約在那段期間或那一帶』。和強調遍及整個範圍的「にわたって」相比，「にかけて」只是說明時間或位置。語氣中性；也能用在身體部位（「首から肩にかけて痛い」）。中文兩種都說『從…到…』，所以要先想清楚：是明確的起點和終點，還是大概的範圍。"
     },
     "keys": ["から[^、。]{1,10}にかけて", "にかけて"],
     "examples": [

@@ -15,7 +15,7 @@
     },
     "notes": {
       "en": "For する verbs, 勉強すればするほど is the usual form. The second part describes a gradual change or a degree, not a single action; the pattern works in both speech and writing. Don't confuse it with N4 〜ほど〜ない 'not as … as'.",
-      "zhHant": "中文的『越A越B』和英文的 the more … 都很好理解，但別忘了同一個詞要重複：✗「練習すればほど」。「する」動詞一般說成「勉強すればするほど」。後半句描述的是逐漸的變化或程度，不是只發生一次的動作；口語和書面語都能用。不要和N4的「〜ほど〜ない」（不如…）搞混。"
+      "zhHant": "意思和中文的『越A越B』一樣，但A這個詞要說兩次（「飲めば飲むほど」），不能說 ✗「練習すればほど」。「する」動詞一般說成「勉強すればするほど」。後半句描述的是逐漸的變化或程度，不是只發生一次的動作；口語和書面語都能用。不要和N4的「〜ほど〜ない」（不如…）搞混。"
     },
     "keys": ["ば[^、。]{1,8}?ほど", "なら[^、。]{1,8}?ほど"],
     "examples": [
@@ -261,7 +261,7 @@
     },
     "notes": {
       "en": "Don't write ✗ 時間がさえ: が and を drop out, though particles like に and で stay (日本にさえ行けば). On its own, さえ means 'even' (lesson 9); with ば it marks the one condition that is enough. Common in speech and writing.",
-      "zhHant": "意思和中文的『只要…就…』、英文的 as long as 很接近。不要說「時間がさえ」：「が」和「を」要拿掉，但「に」「で」等助詞會留下來（「日本にさえ行けば」）。單獨的「さえ」是『連…都』的意思（第9課）；和「ば」一起用時，則表示唯一且足夠的條件。口語和書面語都常用。"
+      "zhHant": "意思和中文的『只要…就…』很接近，但『只要』放在最前面，「さえ」放在那個詞的後面：『只要有時間』是「時間さえあれば」。不要說「時間がさえ」：「が」和「を」要拿掉，但「に」「で」等助詞會留下來（「日本にさえ行けば」）。單獨的「さえ」是『連…都』的意思（第9課）；和「ば」一起用時，則表示唯一且足夠的條件。口語和書面語都常用。"
     },
     "keys": ["さえ"],
     "examples": [
@@ -422,7 +422,7 @@
     },
     "notes": {
       "en": "It is close to N4 いくら〜ても and 何度〜ても, but repeating the verb sounds more emotional and more spoken. Since the point is that nothing changes, a happy result sounds odd (✗ 練習しても練習しても上手になった).",
-      "zhHant": "意思接近N4的「いくら〜ても」「何度〜ても」，但重複動詞更帶感情，也更口語。可以聯想中文的『怎麼…都…』和英文的 no matter how much I …。因為重點是『結果沒有改變』，所以後面接順利的結果會很奇怪（✗「練習しても練習しても上手になった」）。"
+      "zhHant": "意思接近N4的「いくら〜ても」「何度〜ても」，但重複動詞更帶感情，也更口語。可以聯想中文的『怎麼…都…』。因為重點是『結果沒有改變』，所以後面接順利的結果會很奇怪（✗「練習しても練習しても上手になった」）。"
     },
     "keys": ["[^、。]{2}[てで]も[^、。]{1,8}?[てで]も"],
     "examples": [

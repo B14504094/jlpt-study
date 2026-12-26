@@ -41,6 +41,23 @@ Three parts, each live before the next one starts. Branch `content-questions`.
 - Two judges read 68 questions and about 220 texts in three rounds and found every planted mistake. What they found and is fixed: a question where なら was also possible, "never" where "usually not" is right, English in the present for a Japanese past.
 - Checked before the deploy: 1,355 unit tests and 497 browser tests pass. Tests: `tests/moved-path.test.ts` (from every place of the old paths), `tests/topic-reader.test.ts`, `e2e/chinese-chapters.spec.ts`.
 
+### Part 3, as built
+
+- **English out of the Chinese notes:** 43 notes of grammar points and 7 texts on topic pages explained through English. Now they compare with Chinese, or the comparison is cut. The English version is as it was, but for one mistake (`n1-g-084`: に or には does not tell the two uses of 及ばない apart).
+- **Where Chinese misleads:** 28 of the 208 points without a comparison got one or two sentences. In brackets the Chinese that misleads:
+
+| Level | Points |
+| --- | --- |
+| N4 | 〜なら（『去北海道的話，要買大衣』）、〜てある（『窗戶開著』）、〜てほしい（『我想去』）、〜らしい（推量）（『好像』）、〜のに（逆接）（『雖然』）、〜なくて（理由）（『沒…』）、〜ばかり（『一直睡』） |
+| N3 | 〜ばかりだ（変化）（『一直』）、〜こそ（『才』）、〜といい（願望）（『要是…就好了』）、〜っぱなし（『開著』）、〜がち（『容易』）、〜をもとに（『根據』） |
+| N2 | 〜かと思うと／〜かと思ったら（『剛…就…』）、〜から〜にかけて（『從…到…』）、〜てこそ（『…才…』）、〜ところだった（『差點沒摔倒』）、〜がたい（『難以…』）、〜ようがない／〜ようもない（『沒辦法』）、〜たて（『剛…』）、〜まみれ（『滿…都是』）、〜において／〜における（『在』）、〜よりむしろ（『與其…不如…』） |
+| N1 | 〜かたわら（『一邊…一邊…』）、〜をものともせず（に）（『不顧』）、〜には及ばない（『不必』）、〜てやまない（『疼痛不已』）、〜ぶる（『裝』） |
+
+  The other points were left alone: Chinese helps there, or the note already warns in other words (at N1 most differ in style, not in meaning).
+- **On readings:** Cantonese in Jyutping next to Mandarin in the -k and -t tables: 学 hok6, 国 gwok3, 六 luk6, 木 muk6, 日 jat6, 一 jat1, 八 baat3, 出 ceot1. Each one checked in Wiktionary and in the dictionary of readings of the Chinese University of Hong Kong.
+- Two judges read all of it with planted mistakes (7 and 3; both found every one). 16 wordings were changed after the first round, 2 after the second. One old example had only one cause (円安と相まって), corrected too.
+- Test: `tests/chinese-notes.test.ts` fails when a Chinese note explains through English again.
+
 The request, word for word:
 
 > Improve how the site teaches Chinese readers, and fix the order of some chapters. Three parts; put each one live before starting the next, so I can stop after any part. At most 2 subagents, on Sonnet.
