@@ -20,6 +20,15 @@ Four parts in order, each live before the next one starts, without asking. Branc
 - Words and grammar in a mock are drawn as before (thousands of questions). No message anywhere.
 - Tests: `tests/seen-texts.test.ts` (six mocks in a row at every level), `e2e/fresh-mocks.spec.ts`.
 
+### Part 2, as built
+
+- **Drafts** `content/texts/{n5,n4}-{mock-1,mock-2,more-1,more-2}.txt` (a plain text form, described at the top of `scripts/texts.ts`; furigana are added by `scripts/lib/furi.ts`, whose `AROUND` table holds the readings that depend on the words next to them). `npx tsx scripts/texts.ts check n5` checks a level: words and grammar of the level, lengths, places of the right answers, share of longest right options, numbers of an exam. `npx tsx scripts/merge.ts n5` builds `src/data/mock/n5.json` (two exam sets) and `src/data/more/n5.json` (extra practice).
+- **Exam sets**: N5 2 × (4 passages, 1 cloze text, 24 recordings), N4 2 × (5, 1, 28). Ids `n5-xr-…`, `n5-xc-…`, `n5-xl-…`. Only `src/pages/Mock.tsx` loads them (`loadLevelData(level, { exams: true })`): no practice page, review, search or custom quiz knows them. The first mock takes one set, the second the other, later ones everything, longest ago first (`src/lib/mock.ts`).
+- **Extra practice**: N5 9 passages, 2 cloze texts, 29 recordings; N4 10, 2, 32: as many of each kind as the path has. Ids from 101 on (`n5-rd-101`). They are not part of the path steps. 「再練一組」 on each kind of the reading and listening pages (`#/level/N5/reading/short/more`): two texts, or five short recordings, never met first (`moreSet` in `src/lib/seenTexts.ts`), a score at the end, then the next set. Once every extra one was met, texts of the path that were met longest ago come too.
+- **Offline**: the new files are saved with their level like the others. Without a connection before that, a mock is made of the practice texts as before.
+- **Judging**: question type `text` (`scripts/judge/PROMPT-TEXT.md`, 14 planted faulty ones in `textControls.ts`). 224 questions, three rounds; about 45 texts were changed for it. What it found most: explanations that counted the options (now an error in `textChecks.ts`), readings of 方, 間, 後, unnatural lines, loose Chinese.
+- **Tests**: `tests/seen-texts.test.ts` (after all practice, the first two mocks of N5 and N4 show no text met before; ids of exams appear in no other file), `e2e/more-practice.spec.ts`, `e2e/fresh-mocks.spec.ts`, `e2e/side-columns.spec.ts`.
+
 The request, word for word:
 
 > Reading, listening and the mock tests repeat too much. I am asleep, so do not stop to ask me anything. Do the four parts in order, put each one live, then start the next without waiting. If something is unclear, choose the safer way and write it in the report. At most 2 subagents, on Sonnet.
