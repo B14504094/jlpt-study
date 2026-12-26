@@ -2,6 +2,64 @@
 
 Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with every module** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study): foundations (kana, pronunciation, sentence basics), kanji, vocabulary, grammar, conjugation, the core and expression topics, reading, listening, the JLPT guide, a timed mock exam (N4 adds 用法 usage items, N2 adds 語形成 word formation) and the study path. All five levels are done; what is left is native review (see "For native review" under each phase).
 
+## TEACHING FOR CHINESE READERS, AND THE ORDER OF CHAPTERS (received 2026-12-26, noon)
+
+Three parts, each live before the next one starts. Branch `content-questions`.
+
+- [ ] Part 1: order. Tag `before-order`
+- [ ] Part 2: seven new chapters. Tag `before-chinese-chapters`
+- [ ] Part 3: notes. Tag `before-chinese-notes`
+
+The request, word for word:
+
+> Improve how the site teaches Chinese readers, and fix the order of some chapters. Three parts; put each one live before starting the next, so I can stop after any part. At most 2 subagents, on Sonnet.
+>
+> PART 1: ORDER (no new teaching text)
+>
+> 1. A chapter that compares or uses patterns must come after the lessons that teach them. Move:
+>    - N3 particles (について／に対して／にとって／として): from stage 2 to after grammar 7 in stage 8.
+>    - N3 giving-receiving (〜させてもらう): from stage 8 to after grammar 12 in stage 13.
+>    - N3 particles-linking (なんて, くらい, ほど): from stage 7 to after grammar 9 in stage 10.
+>    - N4 particles (によると, について, によって): from stage 2 to after grammar 11 in stage 12.
+>    - N4 particles-linking and counters (しか, ばかり, ずつ, おきに): from stages 5 and 6 to stage 14, 數量與程度.
+>    - N4 transitivity (〜てある): from stage 10 to right after grammar 5 in stage 6.
+>    - N4 conjunctions-contrast: from stage 14 to stage 11, 理由與轉折.
+>    Then check every other topic in all five levels the same way, and fill the gaps with chapters that need nothing later.
+> 2. N5 stage 8 (完成 N5 的學習) has 25 steps. Split it into two or three stages with their own names, 8 to 12 steps each. Never more than 3 topic chapters in a row, here or anywhere else.
+> 3. N5: 疑問詞 and 何か／何も are in grammar 13 (stage 8), but the question word chapters are in stages 3 and 6. Teach these two points next to those chapters.
+> 4. N4 stage 9 has passive, causative, causative-passive and grammar 8 (8 points) in a row. Split it: passive form with its 3 points; word lessons and a review; then causative and causative-passive with their 3 points. Move 〜がる and 〜やすい／〜にくい to a lighter lesson.
+> 5. Add a check to npm run validate: a topic may not come before the grammar lesson of a pattern in its section titles. Exceptions go in a short list, each with a reason.
+>
+> PART 2: NEW CHAPTERS FOR CHINESE READERS
+>
+> Write them the way the grammar notes are written: start from the Chinese sentence, show the typical wrong Japanese, then the right one and why. Short: at most 4 sections each, one table, one small quiz per section. No long texts. Use only words and grammar taught by then. Chapters 1, 2 and 5 to 7 are only for the Chinese-reader version; chapters 3 and 4 are for everyone, with the Chinese comparison only for Chinese readers.
+>
+> 1. N5 sounds, as new sections in the pronunciation chapter: か／が, た／だ, ぱ／ば are voiceless and voiced, not ㄎ／ㄍ; why わたし can sound like わだし; つ, す and ちゅ; ら行 is not ㄌ or ㄖ; ふ is not ㄈ; う without round lips; え and お without a glide at the end. With listening pairs.
+> 2. N5 pitch: rewrite the opening. Now it compares with English stress. Compare with 聲調: in Chinese every syllable has its own tone, in Japanese the whole word has one pattern with at most one drop. Do not give each kana a tone.
+> 3. N5 「的」: a verb or sentence before a noun (昨日買った本, 母が作ったケーキ, 帽子をかぶっている人). Same order as Chinese, plain form, no の, and が instead of は inside. After grammar 9. It is not taught anywhere now, but N5 sentences already use it. Add it to the practice and to the sentence order questions.
+> 4. N5 「了」: 〜ました, もう〜ました, まだ〜ていません, 〜ています (結婚了), 〜くなりました (變貴了), and 我不去了. After grammar 14.
+> 5. N4 「如果、…的話、一…就…」: と, ば, たら, なら. One small decision table (request or plan after it? always happens? the other person just said it?) and one situation said in all four ways. Right after grammar 3.
+> 6. N4 「好像、看起來、聽說」: 〜そう (two kinds), 〜よう, 〜みたい, 〜らしい, sorted by where the information comes from: I see it, I conclude it, I heard it. Right after grammar 7.
+> 7. N4 「被、讓、叫、給」: 〜られる, 〜させる, 〜させられる, 〜てもらう, 〜てくれる. One Chinese sentence with 讓 can need four different forms. After the causative lesson.
+>
+> PART 3: NOTES
+>
+> 1. About 30 Chinese grammar notes explain through English (英語母語者常說成…, 英文的 as long as…). Rewrite them with a Chinese comparison, or cut them. Keep English only where the word itself comes from English. Leave the English version as it is.
+> 2. Grammar points without any Chinese comparison: N4 32, N3 48, N2 47, N1 81. List the ones where Chinese really misleads people (same kanji with another meaning, one Chinese word for two patterns, wrong particle) and add one or two sentences to those only. Do not force it on the rest.
+> 3. N5 onyomi: add Cantonese (Jyutping) next to Mandarin in the -k and -t tables: 學 hok6, 國 gwok3, 日 jat6, 一 jat1. Check every reading in a dictionary.
+>
+> CHECKS
+> - All new and changed text and every new question goes through the two judges with planted bad items. No question may have two right answers. Read everything yourself once as a Chinese reader who only knows the lessons before it.
+> - Natural Taiwan Chinese, also clear for Hong Kong readers. Chinese quotes stay in 『』, Japanese in 「」.
+> - Nobody is sent back. A new chapter behind someone's place counts as done on the path, with a small 「新」 so they can open it if they want. Test with a Chinese reader at 57 of 115 N5 steps: the next step stays the same or is one of the new chapters ahead.
+> - Saved progress, step dates, skips and all ids keep working when lessons move or split. The step counts in the manifest and the finish estimate are updated.
+> - Pages stay light: 360x640, 820x1100 and 1452x900, light and dark, Chinese and English, no split words, no sideways scroll.
+>
+> RULES
+> - Tag before each part. All tests pass, deploy, run the live smoke suite once per part, roll back if it fails. Never force-push.
+> - Update PROGRESS.md after each part.
+> - Final report: short, plain words. Give the new stage list for N5 and N4, what moved, and anything you left out. Include phone screenshots of the 「的」, 「了」 and 「如果」 chapters.
+
 ## NO COUNTDOWN TO THE EXAM (received 2026-12-26)
 
 Rollback tag: `before-no-countdown` on `b3fa85c`. Branch `content-questions`. It replaces what the request below says about the days left, 「今天」, the per cent and the steps a week.
