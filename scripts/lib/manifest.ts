@@ -61,6 +61,7 @@ export function levelCounts(level: Level): LevelCounts {
   const kanji = optional<KanjiFile>(join(DATA, 'kanji', `${code}.json`))
   const reading = optional<ReadingFile>(join(DATA, 'reading', `${code}.json`))
   const listen = optional<ListeningFile>(join(DATA, 'listening', `${code}.json`))
+  const more = optional<MoreTexts>(join(DATA, 'more', `${code}.json`))
   const path = optional<PathFile>(join(DATA, 'path', `${code}.json`))
   const topics: LevelCounts['topics'] = {}
   const skipped: LevelCounts['notAsked'] = { chinese: [], other: [] }
@@ -88,6 +89,12 @@ export function levelCounts(level: Level): LevelCounts {
       ...(reading?.cloze.map(() => 'cloze' as const) ?? []),
     ]),
     listening: tally(listen?.items.map((i) => i.format) ?? []),
+    ...(more && {
+      more: {
+        reading: tally<ManifestReading>([...more.passages.map((p) => p.format), ...more.cloze.map(() => 'cloze' as const)]),
+        listening: tally(more.items.map((i) => i.format)),
+      },
+    }),
     topics,
     steps: path ? stepCounts(path) : { other: 0, chinese: 0 },
     path: path?.stages.reduce((n, s) => n + s.steps.length, 0) ?? 0,

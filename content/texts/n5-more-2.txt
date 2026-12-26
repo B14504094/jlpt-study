@@ -1,0 +1,272 @@
+=task #101 Sending a parcel | 寄包裹
+who F=Post office clerk|郵局人員 M=Man|男
+s 郵便局で男の人と女の人が話しています。 | At a post office, a man and a woman are talking. | 郵局裡，男人和女人正在說話。
+q 男の人は、このあとすぐ何をしますか。 | What does the man do right after this? | 男人接下來馬上要做什麼？
+M すみません。この荷物を国へ出したいんですが。 | Excuse me. I'd like to send this parcel to my country. | 不好意思，我想把這個包裹寄回國。
+F はい。中に何がありますか。 | Yes. What is in it? | 好的，裡面是什麼？
+M 本とセーターです。もう箱に入れました。 | Books and a sweater. I've already put them in the box. | 書和毛衣，已經裝進箱子裡了。
+F わかりました。じゃ、この紙に、箱の中のものを書いてください。お金はそのあとでいいです。 | All right. Then please write on this paper what is in the box. You can pay after that. | 知道了。那請在這張紙上寫下箱子裡的東西，錢等寫完再付就好。
+M はい。ペンを借りてもいいですか。 | Yes. May I borrow a pen? | 好。可以借一支筆嗎？
+F ええ、どうぞ。 | Yes, here you are. | 可以，請用。
+o + 箱の中のものを紙に書きます / お金を払います / 荷物を箱に入れます / ペンを買います
+! この紙に、箱の中のものを書いてください: he writes that list first, and the money comes after it. The things are already in the box, and he borrows the pen. | 「この紙に、箱の中のものを書いてください」，先寫箱子裡的東西，之後才付錢。東西已經裝箱了，筆是用借的。
+
+=task #102 Meeting on the right floor | 會議在幾樓
+who F=Receptionist|接待人員 M=Man|男
+s 会社の入口で、女の人と男の人が話しています。 | At the entrance of a company, a woman and a man are talking. | 公司門口，女人和男人正在說話。
+q 男の人は何階へ行きますか。 | Which floor does the man go to? | 男人要去幾樓？
+M おはようございます。ニコニコ銀行の田中です。十時に中村さんに会います。 | Good morning. I'm Tanaka from Nikoniko Bank. I'm meeting Mr or Ms Nakamura at ten. | 早安，我是微笑銀行的田中。我十點和中村先生有約。
+F おはようございます。中村は今、四階の部屋にいます。 | Good morning. Nakamura is now in a room on the fourth floor. | 早安。中村現在在四樓的房間。
+M 四階ですね。 | The fourth floor, right? | 四樓對吧？
+F あ、でも、会うところは三階です。三階の右の部屋で待っていてください。中村もすぐに行きます。 | Ah, but the place for the meeting is on the third floor. Please wait in the room on the right on the third floor. Nakamura will come soon. | 啊，不過見面的地方在三樓。請在三樓右邊的房間等，中村馬上過去。
+M わかりました。ありがとうございます。 | I see. Thank you. | 知道了，謝謝。
+keep
+o 一階 / 二階 / + 三階 / 四階
+! 会うところは三階です: he waits on the third floor. The fourth is only where Nakamura is now. | 「会うところは三階です」，他要在三樓等。四樓是中村現在所在的地方。
+
+=task #103 What to bring to the picnic | 野餐要帶什麼
+s 大学で男の学生と女の学生が話しています。 | At a university, two students are talking. | 大學裡，男學生和女學生正在說話。
+q 女の学生は明日、何を持っていきますか。 | What will the female student bring tomorrow? | 女學生明天要帶什麼？
+F 明日、公園でみんなで昼ご飯を食べるでしょう。私はおにぎりを作りましょうか。 | We're all having lunch in the park tomorrow, aren't we? Shall I make rice balls? | 明天大家要在公園吃午餐對吧，我來捏飯糰好嗎？
+M 食べ物は山田さんと私が作ります。果物も山田さんが買いましたよ。 | Yamada and I are making the food. Yamada has bought fruit too. | 吃的我和山田會做，水果山田也買了喔。
+F じゃ、飲み物を買いましょうか。 | Then shall I buy drinks? | 那我買飲料好嗎？
+M 飲み物は重いですから、私が車で持っていきます。カメラがありますか。みんなの写真を撮りたいんです。 | Drinks are heavy, so I'll bring them by car. Do you have a camera? I want to take photos of everyone. | 飲料很重，我開車載過去。你有相機嗎？我想拍大家的照片。
+F ありますよ。じゃ、それを持っていきますね。 | Yes, I have one. Then I'll bring that. | 有啊，那我帶那個去。
+o + カメラ / おにぎり / 果物 / 飲み物
+! それを持っていきますね: それ is the camera. The food and the fruit are Yamada's and the man's part, and he brings the drinks by car. | 「それを持っていきますね」的「それ」是相機。吃的和水果由山田他們準備，飲料男學生開車載。
+
+=task #104 At the dentist's | 牙醫預約
+who F=Receptionist|櫃檯人員 M=Man|男
+s 病院で女の人と男の人が話しています。 | At a clinic, a woman and a man are talking. | 診所裡，女人和男人正在說話。
+q 男の人は次、いつ病院へ来ますか。 | When does the man come to the clinic next? | 男人下次什麼時候來診所？
+F 次は来週の水曜日に来てください。 | Please come next Wednesday. | 下次請下星期三來。
+M すみません、水曜日は仕事が遅くまであります。木曜日はどうですか。 | I'm sorry, on Wednesday I work until late. How about Thursday? | 不好意思，星期三工作到很晚。星期四可以嗎？
+F 木曜日は休みです。金曜日の夕方か、土曜日の午前はどうですか。 | We are closed on Thursday. How about Friday evening or Saturday morning? | 星期四休診。星期五傍晚或星期六上午怎麼樣？
+M 土曜日は子供と出かけますから、金曜日にします。 | On Saturday I'm going out with my children, so I'll take Friday. | 星期六要和孩子出門，我選星期五。
+F はい。じゃ、六時に来てください。 | All right. Then please come at six. | 好的，那請六點來。
+keep
+o 水曜日 / 木曜日 / + 金曜日 / 土曜日
+! 金曜日にします. On Wednesday he works late, on Thursday the clinic is closed, and on Saturday he is out with his children. | 他說「金曜日にします」。星期三工作到很晚，星期四休診，星期六要和孩子出門。
+
+=task #105 Which shirt | 穿哪一件襯衫
+s うちで男の人と女の人が話しています。 | At home, a man and a woman are talking. | 家裡，男人和女人正在說話。
+q 男の人はどのシャツを着ますか。 | Which shirt does the man wear? | 男人要穿哪一件襯衫？
+M 今日、友達の誕生日パーティーに行くんだけど、この黒いシャツで大丈夫？ | I'm going to a friend's birthday party today. Is this black shirt all right? | 今天要去朋友的生日派對，這件黑色襯衫可以嗎？
+F 黒いのは少し暗いよ。青いのはどう？ | The black one is a bit dark. How about the blue one? | 黑色的有點暗耶。藍色的呢？
+M 青いのは、昨日着たから洗濯しているよ。 | I wore the blue one yesterday, so it's in the wash. | 藍色的昨天穿過，正在洗。
+F じゃ、この白いシャツは？ | Then this white shirt? | 那這件白襯衫呢？
+M それは仕事のシャツだよ。あ、この赤いのはどう？ | That's my work shirt. Oh, how about this red one? | 那是上班穿的啦。啊，這件紅色的怎麼樣？
+F いいね。明るくて、パーティーにいいと思うよ。 | Nice. It's bright, just right for a party, I think. | 不錯喔，顏色明亮，很適合派對。
+o + 赤いシャツ / 黒いシャツ / 青いシャツ / 白いシャツ
+! The woman likes the red one for a party. The black one is too dark, the blue one is in the wash, and the white one is for work. | 女人說紅色的很適合派對。黑色的太暗，藍色的正在洗，白色的是上班穿的。
+
+=task #106 The first thing at the hotel | 到飯店以後
+s ホテルで女の人と男の人が話しています。 | At a hotel, a woman and a man are talking. | 飯店裡，女人和男人正在說話。
+q 二人は初めに何をしますか。 | What do the two do first? | 兩個人先做什麼？
+F 着きましたね。おなかがすきました。すぐ晩ご飯を食べましょうか。 | Here we are. I'm hungry. Shall we have dinner right away? | 到了呢。肚子好餓，馬上去吃晚餐好嗎？
+M レストランは六時からですよ。まだ五時です。 | The restaurant opens at six. It's still five. | 餐廳六點才開始喔，現在才五點。
+F じゃ、先にお風呂に入りましょうか。 | Then shall we have a bath first? | 那先去泡澡吧？
+M お風呂は食べたあとでゆっくり入りたいです。海の近くを散歩しませんか。まだ明るいですよ。 | I'd like to take my time in the bath after eating. Why don't we take a walk by the sea? It's still light. | 泡澡我想吃完以後慢慢泡。要不要去海邊散步？天還亮著喔。
+F いいですね。じゃ、行きましょう。 | Good idea. Let's go, then. | 好啊，那走吧。
+o + 散歩をします / 晩ご飯を食べます / お風呂に入ります / 海で泳ぎます
+! 海の近くを散歩しませんか — いいですね. Dinner starts at six, the man wants his bath after eating, and nobody talks about swimming. | 男人提議「海の近くを散歩しませんか」，女人說「いいですね」。晚餐六點開始，泡澡要等吃完以後，沒有人說要游泳。
+
+=task #107 How many tickets | 買幾張票
+s 駅で男の人と女の人が話しています。 | At a station, a man and a woman are talking. | 車站裡，男人和女人正在說話。
+q 男の人は切符を何枚買いますか。 | How many tickets does the man buy? | 男人要買幾張票？
+F 切符は一人八百円ですね。 | The tickets are 800 yen each. | 票一個人八百日圓呢。
+M ええ、私がみんなの切符を買ってきます。全部で四枚ですね。 | Yes, I'll go and buy everybody's tickets. Four in all, right? | 對，我去買大家的票。總共四張對吧？
+F 弟はもう切符を持っていますよ。だから、あなたと私と母の切符をお願いします。 | My brother already has a ticket. So yours, mine and my mother's, please. | 我弟弟已經有票了喔。所以請買你、我和我媽媽的。
+M わかりました。じゃ、ここで待っていてください。 | OK. Then please wait here. | 知道了，那請在這裡等我。
+keep
+o 一枚 / 二枚 / + 三枚 / 四枚
+! The brother has his ticket already, so it is one each for the man, the woman and her mother: three. | 弟弟已經有票了，所以買男人、女人和她媽媽的，一共三張。
+
+=task #108 Making a salad | 做沙拉
+s 台所で女の人と男の人が話しています。 | In a kitchen, a woman and a man are talking. | 廚房裡，女人和男人正在說話。
+q 男の人は何を切りますか。 | What does the man cut? | 男人要切什麼？
+M 何かしましょうか。 | Shall I do something? | 要不要我做點什麼？
+F ありがとう。じゃ、野菜を洗ってください。 | Thank you. Then please wash the vegetables. | 謝謝。那請你洗蔬菜。
+M はい。洗いました。これ、全部切りますか。 | Yes. I've washed them. Shall I cut them all? | 好。洗好了。這些全部都要切嗎？
+F 大きい野菜は、私が切ります。あなたは、そこの卵とりんごを切ってください。 | I'll cut the big vegetables. You cut the eggs and the apple there, please. | 大的蔬菜我來切。請你切那邊的蛋和蘋果。
+M わかりました。肉はどうしますか。 | All right. What about the meat? | 知道了。肉呢？
+F 肉は、今日は使いません。 | We're not using the meat today. | 肉今天不用。
+o + 卵とりんご / 野菜とりんご / 卵と肉 / 野菜と肉
+! そこの卵とりんごを切ってください. He only washed the vegetables, the woman cuts them, and the meat is not used today. | 「そこの卵とりんごを切ってください」。蔬菜他只負責洗，由女人切；肉今天不用。
+
+=point #109 Why he moved | 為什麼搬家
+s 会社で女の人と男の人が話しています。 | At a company, a woman and a man are talking. | 公司裡，女人和男人正在說話。
+q 男の人はどうして新しいうちに住んでいますか。 | Why is the man living in a new place? | 男人為什麼住到新的地方？
+F 新しいうちに住んでいるんですね。前のうちは会社から遠かったですか。 | So you live in a new place. Was the old one far from the office? | 你換地方住了呢。以前的家離公司遠嗎？
+M いいえ、前のほうが近かったです。部屋もきれいでした。 | No, the old one was nearer. The rooms were nice too. | 沒有，以前比較近，房間也很漂亮。
+F じゃ、どうしてですか。 | Then why? | 那為什麼呢？
+M 去年、子供が生まれたんです。前のうちは、三人には狭かったんです。 | Last year our child was born. The old place was too small for three. | 去年孩子出生了。以前的家三個人住太擠了。
+F ああ、そうですか。 | Ah, I see. | 啊，這樣啊。
+o + 前のうちが狭かったから / 前のうちが会社から遠かったから / 前のうちがきれいじゃなかったから / 前のうちが高かったから
+! A child was born, and the old place was too small for three. It was near the office and nice, and nobody talks about the rent. | 孩子出生了，以前的家三個人住太擠。以前的家離公司近，房間也漂亮，沒有人提到房租。
+
+=point #110 Her Sunday | 她的星期天
+s 学校で男の学生と女の学生が話しています。 | At a school, two students are talking. | 學校裡，男學生和女學生正在說話。
+q 女の学生は日曜日に何をしましたか。 | What did the female student do on Sunday? | 女學生星期天做了什麼？
+M 日曜日はいい天気でしたね。どこかへ行きましたか。 | The weather was good on Sunday, wasn't it? Did you go anywhere? | 星期天天氣很好呢，有去哪裡嗎？
+F 友達と山へ行きたかったんですけど、友達が風邪をひいたんです。 | I wanted to go to the mountains with a friend, but my friend caught a cold. | 本來想和朋友去爬山，可是朋友感冒了。
+M じゃ、うちにいましたか。 | So you stayed at home? | 那你待在家裡嗎？
+F いいえ、姉と動物園へ行きました。小さい動物がとてもかわいかったですよ。 | No, I went to the zoo with my sister. The little animals were so cute. | 沒有，我和姊姊去了動物園，小動物非常可愛喔。
+M いいですね。私は一日中、宿題をしていました。 | Nice. I was doing homework all day. | 真好。我一整天都在寫作業。
+o + 動物園へ行きました / 山へ行きました / うちで休みました / 宿題をしました
+! 姉と動物園へ行きました. The trip to the mountains fell through because her friend had a cold, and the homework was the man's Sunday. | 「姉と動物園へ行きました」。因為朋友感冒，沒去成山上；寫作業的是男學生。
+
+=point #111 How he gets to work | 怎麼上班
+s 女の人と男の人が話しています。 | A woman and a man are talking. | 女人和男人正在說話。
+q 男の人は今日、何で会社へ来ましたか。 | How did the man come to the office today? | 男人今天怎麼來公司的？
+F おはようございます。今日も自転車ですか。 | Good morning. By bicycle again today? | 早安，今天也是騎腳踏車嗎？
+M いいえ、朝、雨が降っていましたから、自転車は乗りませんでした。 | No, it was raining this morning, so I didn't take the bicycle. | 沒有，早上在下雨，所以沒騎車。
+F じゃ、バスですか。 | By bus, then? | 那是坐公車？
+M バスを待っていましたけど、なかなか来ませんでした。それで、父の車で来ました。 | I waited for the bus, but it just didn't come. So I came in my father's car. | 我等了公車，可是一直不來。所以坐我爸爸的車來的。
+F そうですか。よかったですね。 | I see. That was lucky. | 這樣啊，太好了。
+o + 車 / 自転車 / バス / 電車
+! 父の車で来ました. The bicycle is for dry days, the bus did not come, and nobody speaks of a train. | 「父の車で来ました」。因為下雨沒騎腳踏車，公車一直不來，沒有人提到電車。
+
+=point #112 What she forgot | 忘了什麼
+s 電車の中で女の人と男の人が話しています。 | On a train, a woman and a man are talking. | 電車上，女人和男人正在說話。
+q 女の人は何をうちに忘れましたか。 | What did the woman leave at home? | 女人把什麼忘在家裡了？
+F あ、どうしましょう。ありません。 | Oh dear, what shall I do? It's not here. | 啊，怎麼辦，不見了。
+M どうしたんですか。財布ですか。 | What's wrong? Your wallet? | 怎麼了？錢包嗎？
+F いいえ、財布と鍵はここにあります。眼鏡がないんです。朝、テーブルの上に置いて、出てきました。 | No, my wallet and keys are here. My glasses aren't. I put them on the table this morning and left. | 不是，錢包和鑰匙在這裡。眼鏡不見了，早上放在桌上就出門了。
+M じゃ、映画を見ることができませんね。 | Then you can't watch the film. | 那就不能看電影了。
+F ええ。帰って、取ってきます。先に行っていてください。 | No. I'll go back and get them. Please go ahead. | 是啊。我回去拿，請你先去。
+o + 眼鏡 / 財布 / 鍵 / 映画の切符
+! 眼鏡がないんです: she left her glasses on the table. The wallet and the keys are with her, and nobody says that a ticket is missing. | 「眼鏡がないんです」，她把眼鏡放在桌上忘了帶。錢包和鑰匙都在身上，沒有人提到票。
+
+=point #113 His sister's job | 姊姊的工作
+s 男の人と女の人が話しています。 | A man and a woman are talking. | 男人和女人正在說話。
+q 男の人のお姉さんの仕事は何ですか。 | What is the job of the man's elder sister? | 男人的姊姊做什麼工作？
+F これはお姉さんの写真ですか。きれいな人ですね。学校の先生ですか。 | Is this a photo of your sister? She's beautiful. Is she a schoolteacher? | 這是你姊姊的照片嗎？好漂亮。她是學校的老師嗎？
+M いいえ、先生は母です。姉は病院で働いています。 | No, my mother is the teacher. My sister works in a hospital. | 不是，當老師的是我媽媽。姊姊在醫院工作。
+F お医者さんですか。 | Is she a doctor? | 是醫生嗎？
+M いいえ、病院の中の店で、花やお菓子を売っています。 | No, she sells flowers and sweets in the shop inside the hospital. | 不是，她在醫院裡的商店賣花和點心。
+F そうですか。 | I see. | 這樣啊。
+o + 店の人 / 学校の先生 / 医者 / 料理を作る人
+! She sells flowers and sweets in a shop inside the hospital. The teacher is their mother, and to "doctor" he says いいえ. | 她在醫院裡的商店賣花和點心。當老師的是媽媽，問到是不是醫生時他回答「いいえ」。
+
+=point #114 The time of the film | 電影幾點開始
+who F=Woman|女 M=Man|男
+s 女の人が男の人に電話をかけています。 | A woman is calling a man. | 女人正在打電話給男人。
+q 二人は明日、何時に会いますか。 | At what time do the two meet tomorrow? | 兩個人明天幾點見面？
+F もしもし、明日の映画は四時からですね。何時に会いましょうか。 | Hello, tomorrow's film starts at four, doesn't it? What time shall we meet? | 喂，明天的電影是四點開始吧？我們幾點見面？
+M 三時半に映画館の前はどうですか。 | How about half past three in front of the cinema? | 三點半在電影院前面怎麼樣？
+F 映画のまえに、少しコーヒーを飲みたいです。 | I'd like to have a coffee before the film. | 看電影以前，我想先喝杯咖啡。
+M じゃ、三時に駅の喫茶店で会いましょう。 | Then let's meet at three at the café in the station. | 那三點在車站的咖啡店見吧。
+F はい。じゃ、また明日。 | Yes. See you tomorrow. | 好，明天見。
+keep
+o 二時半 / + 三時 / 三時半 / 四時
+! She wants a coffee before the film, so they meet at three at the café. Half past three was his first idea, and at four the film starts. | 她想在電影前喝咖啡，所以三點在咖啡店見面。三點半是男人一開始的提議，四點是電影開始的時間。
+
+=point #115 Who made the cake | 誰做的點心
+who F=Woman|女 M=Man|男
+s 会社で男の人と女の人が話しています。 | At a company, a man and a woman are talking. | 公司裡，男人和女人正在說話。
+q このお菓子はだれが作りましたか。 | Who made these sweets? | 這些點心是誰做的？
+M このお菓子、おいしいですね。佐藤さんが作ったんですか。 | These sweets are good. Did you make them, Sato? | 這個點心真好吃，是佐藤你做的嗎？
+F いいえ、私は料理が下手なんです。これは昨日、弟が作りました。 | No, I'm bad at cooking. My younger brother made them yesterday. | 不是，我不會做菜。這是昨天我弟弟做的。
+M 弟さんは料理の仕事をしているんですか。 | Does your brother cook for a living? | 你弟弟是做料理工作的嗎？
+F いいえ、まだ学生です。母に習って、よく作っていますよ。 | No, he's still a student. He learnt it from our mother and often makes them. | 不是，還是學生。他跟媽媽學的，常常做喔。
+o + 女の人の弟 / 女の人の母 / 女の人 / 店の人
+! 弟が作りました. The woman is bad at cooking, their mother only taught him, and he is a student, not a professional. | 「弟が作りました」。女人不會做菜；媽媽只是教他，做的人是弟弟。
+
+=utterance #116 A hot room | 房間很熱
+s 教室はとても暑いです。窓を開けたいです。先生に何と言いますか。 | The classroom is very hot. You want to open the window. What do you say to the teacher? | 教室非常熱，你想開窗戶。要對老師說什麼？
++ 窓を開けてもいいですか。 | May I open the window? | 可以開窗戶嗎？
+- 窓を閉めてもいいですか。 | May I close the window? | 可以關窗戶嗎？
+- 窓が開いていますか。 | Is the window open? | 窗戶是開著的嗎？
+! You want to open it yourself, so you ask 開けてもいいですか. 閉める is to close, and 開いていますか only asks whether it is open. | 想自己去開，要問「開けてもいいですか」。「閉める」是關；「開いていますか」只是問窗戶有沒有開。
+
+=utterance #117 Flowers for a friend | 送花給朋友
+s 友達に花をあげます。友達に何と言いますか。 | You are giving flowers to a friend. What do you say? | 你要送花給朋友。要對朋友說什麼？
++ これ、どうぞ。庭の花です。 | These are for you. They're from my garden. | 這個給你，是院子裡的花。
+- これ、ありがとう。いい花ですね。 | Thank you for these. What nice flowers. | 謝謝你送我這個，花很漂亮呢。
+- これ、だれにあげますか。 | Who are you giving this to? | 這個要送給誰？
+! どうぞ goes with something you give. ありがとう is what the one who gets it says, and だれにあげますか asks about somebody else's present. | 送東西時說「どうぞ」。「ありがとう」是收到的人說的；「だれにあげますか」是問別人的東西要給誰。
+
+=utterance #118 A photo of a painting | 可不可以拍照
+s 大学に有名な絵があります。写真を撮りたいです。大学の人に何と言いますか。 | There is a famous picture at the university. You want to take a photo of it. What do you say to someone from the university? | 大學裡有一幅有名的畫，你想拍照。要對大學的人說什麼？
++ この絵の写真を撮ってもいいですか。 | May I take a photo of this picture? | 可以拍這幅畫嗎？
+- この絵の写真を撮ってください。 | Please take a photo of this picture. | 請拍這幅畫。
+- この絵の写真を撮りませんか。 | Won't you take a photo of this picture? | 要不要拍這幅畫呢？
+! You ask whether you may do it: 〜てもいいですか. 撮ってください asks the other person to take the photo, and 撮りませんか invites them to. | 問自己可不可以做，用「〜てもいいですか」。「撮ってください」是請對方拍；「撮りませんか」是邀對方拍。
+
+=utterance #119 Buying two | 要買兩個
+s パン屋にいます。このパンを二つ買いたいです。店の人に何と言いますか。 | You are in a bakery. You want two of these rolls. What do you say to the shop assistant? | 你在麵包店，想買兩個這種麵包。要對店員說什麼？
++ すみません、これを二つください。 | Excuse me, two of these, please. | 不好意思，這個請給我兩個。
+- すみません、これは二つありますか。 | Excuse me, are there two of these? | 不好意思，這個有兩個嗎？
+- すみません、これを二つ売ってもいいですか。 | Excuse me, may I sell two of these? | 不好意思，這個我可以賣兩個嗎？
+! 〜を二つください is how you buy two. ありますか only asks whether there are two, and 売る is what the shop does. | 買兩個說「〜を二つください」。「ありますか」只是問有沒有兩個；「売る」是店家做的事。
+
+=utterance #120 Going home before the others | 比別人早回家
+s 友達のうちで遊びました。もう九時ですから、帰ります。友達に何と言いますか。 | You have spent some time at a friend's home. It is nine now, so you are going home. What do you say to your friend? | 你在朋友家玩，已經九點了，要回家。要對朋友說什麼？
++ もう遅いから、帰ります。今日は楽しかったです。 | It's late, so I'm going home. I had a good time today. | 已經很晚了，我要回去了。今天很開心。
+- まだ早いから、もう少しいてください。 | It's still early, so please stay a little longer. | 還早，請再待一會兒。
+- 遅くなって、すみません。今、着きました。 | Sorry I'm late. I've just arrived. | 抱歉來晚了，我剛到。
+! You are the one who leaves. もう少しいてください is what the friend may say, and 今、着きました is for the moment you arrive. | 要離開的是你自己。「もう少しいてください」是朋友留客人時說的；「今、着きました」是剛到時說的。
+
+=utterance #121 Heavy bags | 東西很重
+s おじいさんが重い荷物を持って、階段の前にいます。おじいさんに何と言いますか。 | An old man with heavy bags is standing in front of the stairs. What do you say to him? | 一位老爺爺提著很重的行李，站在樓梯前面。你要對老爺爺說什麼？
++ その荷物、持ちましょうか。 | Shall I carry that for you? | 那個行李，我幫你提好嗎？
+- その荷物、持っていますか。 | Do you have that bag? | 那個行李，你有嗎？
+- その荷物、持ってください。 | Please carry that bag. | 那個行李，請你拿著。
+! 〜ましょうか offers help. 持っていますか asks whether he has one, and 持ってください tells the old man to carry it himself. | 「〜ましょうか」是主動要幫忙。「持っていますか」是問有沒有；「持ってください」是叫老爺爺自己拿。
+
+=quick #122 How was the test | 考試考得怎麼樣
+F 昨日のテストはどうでしたか。 | How was yesterday's test? | 昨天的考試怎麼樣？
++ 少し難しかったです。 | It was a bit difficult. | 有一點難。
+- 九時に始まりました。 | It began at nine. | 九點開始的。
+- 教室でしました。 | We had it in the classroom. | 在教室考的。
+! どうでしたか asks what it was like. The time and the place answer other questions. | 「どうでしたか」問的是感覺怎麼樣。時間和地點回答的是別的問題。
+
+=quick #123 Whose bag | 誰的包包
+M あそこのかばんは、だれのですか。 | Whose is that bag over there? | 那邊的包包是誰的？
++ 山田さんのです。 | It's Yamada's. | 是山田的。
+- 椅子の上にあります。 | It's on the chair. | 在椅子上。
+- 山田さんが来ます。 | Yamada is coming. | 山田要來。
+! だれの asks who it belongs to: 山田さんの. The others tell where it is and who is coming. | 「だれの」問的是屬於誰，所以回答「山田さんの」。另外兩句說的是東西在哪裡、誰要來。
+
+=quick #124 Shall we rest | 要不要休息
+F 疲れましたね。少し休みませんか。 | I'm tired. Shall we have a little rest? | 好累喔，要不要休息一下？
++ ええ、そうしましょう。 | Yes, let's do that. | 好啊，就這樣吧。
+- ええ、昨日は休みでした。 | Yes, yesterday was a day off. | 對，昨天放假。
+- いいえ、休みませんでした。 | No, I didn't take a rest. | 沒有，我沒休息。
+! 休みませんか is an invitation, so you say yes with そうしましょう. The others speak of a day or a rest in the past. | 「休みませんか」是邀約，答應時說「そうしましょう」。另外兩句說的都是過去的事。
+
+=quick #125 How many brothers and sisters | 有幾個兄弟姊妹
+M ご兄弟は何人ですか。 | How many brothers and sisters do you have? | 你有幾個兄弟姊妹？
++ 妹が一人います。 | I have one younger sister. | 我有一個妹妹。
+- 五人家族です。 | We are a family of five. | 我們家有五個人。
+- 二十歳になりました。 | I have turned twenty. | 我滿二十歲了。
+! 兄弟 are brothers and sisters. 五人家族 counts the parents and yourself too, and 二十歳 is an age. | 「兄弟」問的是兄弟姊妹。「五人家族」連父母和自己都算在內；「二十歳」說的是年齡。
+
+=quick #126 The library card | 還書期限
+F この本は、いつまで借りることができますか。 | Until when can I borrow this book? | 這本書可以借到什麼時候？
++ 来週の金曜日までです。 | Until next Friday. | 到下星期五。
+- 一度に五冊までです。 | Up to five at a time. | 一次最多五本。
+- 先週の金曜日からです。 | Since last Friday. | 從上星期五開始。
+! いつまで asks for the last day. 五冊まで is a number of books, and から gives a beginning, not an end. | 「いつまで」問的是最後期限。「五冊まで」說的是本數；「から」說的是開始，不是結束。
+
+=quick #127 A walk in the rain | 外面在下雨嗎
+M 外はまだ雨が降っていますか。 | Is it still raining outside? | 外面還在下雨嗎？
++ いいえ、もう降っていません。 | No, not any more. | 沒有，已經沒下了。
+- いいえ、まだ降っています。 | No, it's still raining. | 沒有，還在下。
+- はい、傘を持っていません。 | Yes, I don't have an umbrella. | 對，我沒帶傘。
+! いいえ goes with もう降っていません (not any more). まだ降っています needs はい, and an umbrella does not answer whether it is raining. | 「いいえ」後面要說「もう降っていません」（已經沒下了）。「まだ降っています」前面應該是「はい」；有沒有帶傘不能回答有沒有下雨。
+
+=quick #128 The way to the toilet | 洗手間在哪裡
+F すみません、お手洗いはどちらですか。 | Excuse me, where is the toilet? | 不好意思，請問洗手間在哪裡？
++ あの階段の横です。 | It's beside those stairs. | 在那個樓梯旁邊。
+- はい、手を洗いました。 | Yes, I've washed my hands. | 對，我洗手了。
+- 白いほうが好きです。 | I like the white one better. | 我比較喜歡白色的。
+! どちら here asks politely where. 手を洗いました speaks of your hands, and 白いほう answers どちら when it means which one. | 這裡的「どちら」是客氣地問在哪裡。「手を洗いました」說的是洗手；「白いほう」回答的是問哪一個的「どちら」。
+
+=quick #129 Working on Saturday | 星期六也上班嗎
+M 土曜日も働いていますか。 | Do you work on Saturdays too? | 你星期六也上班嗎？
++ いいえ、休みは土曜日と日曜日です。 | No, I'm off on Saturdays and Sundays. | 沒有，我星期六和星期天休息。
+- いいえ、銀行で働いています。 | No, I work at a bank. | 沒有，我在銀行工作。
+- はい、日曜日は忙しくないです。 | Yes, I'm not busy on Sundays. | 對，我星期天不忙。
+! The question is about Saturdays: no, that is a day off. 銀行で tells where, and the last one speaks of Sundays. | 問的是星期六，回答不是，星期六是休息日。「銀行で」說的是在哪裡工作；最後一句說的是星期天。

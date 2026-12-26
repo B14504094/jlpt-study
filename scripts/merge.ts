@@ -10,6 +10,7 @@
  * content/kanji/<level>/{base,notes}.json            → src/data/kanji/<level>.json
  * content/reading/<level>/{passages,cloze}-*.json    → src/data/reading/<level>.json
  * content/listening/<level>/*.json                   → src/data/listening/<level>.json
+ * content/texts/<level>-{mock,more}-*.txt            → src/data/{mock,more}/<level>.json (exam-only sets, extra practice)
  * content/path/<level>.json                          → src/data/path/<level>.json
  * content/path/before.json                           → src/data/formerPaths.json (src/lib/movedPath.ts)
  * and, for all levels: content/topics → src/data/topics/<topic>.json + topics.json,
@@ -24,6 +25,8 @@ import type { AuthoredVocab, KanjiNotes } from './lib/checks.ts'
 import { computeManifest, readPinned } from './lib/manifest.ts'
 import { drillsText } from './lib/drills.ts'
 import { extraText } from './lib/extra.ts'
+import { loadTokenizer } from './lib/particles.ts'
+import { draftFiles, mockTexts, moreTexts } from './lib/texts.ts'
 import { readOldWords } from './lib/oldWords.ts'
 import { AHEAD_FILE, buildAhead, grammarPoints, type AheadContent } from './lib/taught.ts'
 import { hasKanji } from '../src/lib/furigana.ts'
@@ -331,6 +334,16 @@ if (listening.length) {
 } else {
   incomplete = true
   console.warn('listening: no items written yet')
+}
+
+// ---------- texts for mock exams only, and extra practice ----------
+if (draftFiles(level, 'mock').length + draftFiles(level, 'more').length) {
+  const tokenizer = await loadTokenizer()
+  const mock = mockTexts(level, tokenizer)
+  const more = moreTexts(level, tokenizer)
+  if (mock) writeJson(join(DATA, 'mock', `${lv}.json`), mock, false)
+  if (more) writeJson(join(DATA, 'more', `${lv}.json`), more, false)
+  console.log(`mock exams: ${mock?.sets.length ?? 0} sets; more practice: ${(more?.passages.length ?? 0) + (more?.cloze.length ?? 0)} texts, ${more?.items.length ?? 0} recordings`)
 }
 
 // ---------- written questions of the lessons ----------

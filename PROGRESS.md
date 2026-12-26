@@ -6,8 +6,8 @@ Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with ever
 
 Four parts in order, each live before the next one starts, without asking. Branch `content-questions`. At most 2 subagents, on Sonnet.
 
-- [ ] Part 1: mocks take unseen texts and recordings first. Tag `before-fresh-mocks`
-- [ ] Part 2: N5 and N4: exam-only sets for two mocks, twice the practice
+- [x] Part 1: mocks take unseen texts and recordings first ("Part 1, as built" below). Tag `before-fresh-mocks`. Live 2026-12-27 01:29 as `50e04c0`, 57 of 57 live tests pass
+- [ ] Part 2: N5 and N4: exam-only sets for two mocks, twice the practice. Tag `before-new-texts`
 - [ ] Part 3: short lessons, and topic chapters with 10 of up to 24 questions
 - [ ] Part 4: N3, N2, N1: exam-only sets for one mock, then twice the practice
 
