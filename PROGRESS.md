@@ -8,7 +8,7 @@ Three parts, each live before the next one starts. Branch `content-questions`.
 
 - [x] Part 1: order (what moved: "Part 1, as built" below). Tag `before-order`. Live 2026-12-26 as `1e1dfcc`, 57 of 57 live tests pass
 - [x] Part 2: seven new chapters ("Part 2, as built" below). Tag `before-chinese-chapters`. Live 2026-12-26 14:04 as `4e11ba1`, 57 of 57 live tests pass
-- [ ] Part 3: notes. Tag `before-chinese-notes`
+- [x] Part 3: notes ("Part 3, as built" below). Tag `before-chinese-notes`. Live 2026-12-26 14:20 as `6ef39b9`, 57 of 57 live tests pass
 
 ### Part 1, as built
 
