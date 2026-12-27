@@ -4,7 +4,10 @@ import { describe, expect, it } from 'vitest'
 import { packs } from 'virtual:lesson-data'
 import { LESSONS_PER_FILE, packRanges, type PackKind } from '../scripts/vite-lesson-data.ts'
 import { lessonsOf, loadLesson, packRangesOf } from '../src/data/packs.ts'
+import { loadConjVocab } from '../src/data/index.ts'
 import { LEVELS, type Level } from '../src/data/schema.ts'
+import { stripFurigana } from '../src/lib/furigana.ts'
+import { putPlainBack, withoutPlain } from '../src/lib/plainExample.ts'
 
 // Lessons come in files of several (GitHub Pages refuses a visitor who asks for hundreds of files in a few seconds).
 
@@ -44,6 +47,20 @@ describe('packs of lessons', () => {
         // (A kanji also has the words under it.)
         expect(got.map(({ words: _w, ...x }) => x), `${l} ${kind}`).toEqual(want.map(({ words: _w, ...x }) => x))
       }
+  })
+
+  it('a word file leaves out the plain text of its examples, and the loader puts it back', async () => {
+    const before = { example: { ja: '水を飲む。', furigana: '{水|みず}を{飲|の}む。', en: 'x' } }
+    const lean = withoutPlain(before)
+    expect(lean).toEqual({ example: { furigana: '{水|みず}を{飲|の}む。', en: 'x' } })
+    putPlainBack([lean])
+    expect(lean).toEqual(before)
+    // A plain text that is not the one with readings stays, and so does one from an older copy.
+    const other = { example: { ja: '別の文', furigana: '{水|みず}' } }
+    expect(withoutPlain(other)).toBe(other)
+    putPlainBack([other])
+    expect(other.example.ja).toBe('別の文')
+    for (const l of LEVELS) for (const v of await loadConjVocab(l)) expect(v.example.ja, v.id).toBe(stripFurigana(v.example.furigana))
   })
 
   it('a level is at most 45 files of lessons (the build has 11 more of other kinds)', () => {

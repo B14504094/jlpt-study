@@ -34,6 +34,7 @@ import type { Plugin } from 'vite'
 import { OLD_LESSON, type Drill, type ExtraFile, type GrammarPoint, type Kanji, type KanjiWord, type KanjiWordRest, type Level, type Localized, type PathFile, type VocabItem } from '../src/data/schema.ts'
 import { expandGrammar, expandKanji, expandVocab, type CheckedFile, type Lookup } from '../src/lib/checked.ts'
 import type { LessonExtra } from '../src/lib/extra.ts'
+import { withoutPlain } from '../src/lib/plainExample.ts'
 import { foldKanji, vocabOrder } from '../src/lib/foldedKanji.ts'
 import { searchDocs, type TopicSource } from '../src/lib/search.ts'
 import { kanjiExtra, laterOf } from './lib/kanjiExtra.ts'
@@ -216,7 +217,7 @@ export function lessonData(root: string): Plugin {
     const one = (lesson: number): unknown => {
       switch (kind) {
         case 'vocab':
-          return (lesson === OLD_LESSON ? d.old : d.vocab).filter((v) => v.lesson === lesson)
+          return ((lesson === OLD_LESSON ? d.old : d.vocab) as unknown as VocabItem[]).filter((v) => v.lesson === lesson).map(withoutPlain)
         case 'grammar':
           return points.filter((p) => p.lesson === lesson)
         case 'kanji':
@@ -382,7 +383,7 @@ export function lessonData(root: string): Plugin {
         }
         case 'conj':
           // Words that can be conjugated: a verb group or an adjective type (the drill picks from these).
-          return json(d.vocab.filter((v) => 'verbGroup' in v || 'adjType' in v))
+          return json((d.vocab as unknown as VocabItem[]).filter((v) => 'verbGroup' in v || 'adjType' in v).map(withoutPlain))
         case 'titles':
           return json(d.grammarFile?.lessons ?? [])
         case 'outline':

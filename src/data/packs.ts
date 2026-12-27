@@ -9,7 +9,8 @@ import { packs, type Pack } from 'virtual:lesson-data'
 import { copiesOf, type DataFile } from '../lib/dataFiles.ts'
 import { fetchJson, importFile } from '../lib/loadFile.ts'
 import { LEVEL_CACHE } from '../lib/offline.ts'
-import type { Level } from './schema.ts'
+import { putPlainBack } from '../lib/plainExample.ts'
+import type { Level, VocabItem } from './schema.ts'
 
 export type PackKind = keyof typeof packs
 type Lessons = Readonly<Record<number, unknown>>
@@ -37,6 +38,11 @@ function load(kind: PackKind, level: Level, pack: Pack, optional: boolean): Prom
       typeof file === 'string'
         ? fetchJson<Lessons>(`${import.meta.env.BASE_URL}assets/${code}/${kind}-${first}-${last}-${file}.json`, { saved: () => savedBefore({ code, name: kind, lessons: [first, last] }) as Promise<Lessons | undefined>, optional })
         : (file() as Promise<Lessons>)
+    if (kind === 'vocab')
+      p = p.then((lessons) => {
+        for (const words of Object.values(lessons)) putPlainBack(words as VocabItem[])
+        return lessons
+      })
     files.set(pack, p)
     // A failed load is tried again next time.
     p.catch(() => files.delete(pack))

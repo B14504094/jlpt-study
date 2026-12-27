@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import type { FoldedKanji, FoldedLevel } from '../lib/foldedKanji.ts'
 import { importFile, needsNewPage } from '../lib/loadFile.ts'
+import { putPlainBack } from '../lib/plainExample.ts'
 import { prepareIndex, type SearchDoc, type SearchIndex } from '../lib/search.ts'
 import { lessonData } from 'virtual:lesson-data'
 import { lessonsOf, loadLesson, loadLevelFile } from './packs.ts'
@@ -349,7 +350,12 @@ export function loadSearchIndex(): Promise<LoadedSearch> {
 const conjCache = new Map<Level, Promise<VocabItem[]>>()
 /** The verbs and adjectives of a level (the conjugation drill), without the rest of the level. */
 export function loadConjVocab(level: Level): Promise<VocabItem[]> {
-  return cached(conjCache, level, () => loadLevelFile('conj', level, lessonData.conj[codeOf(level)]))
+  return cached(conjCache, level, () =>
+    loadLevelFile('conj', level, lessonData.conj[codeOf(level)]).then((words) => {
+      putPlainBack(words)
+      return words
+    }),
+  )
 }
 
 /** The verbs and adjectives of the levels, in level order. */
