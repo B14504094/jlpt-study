@@ -510,7 +510,8 @@
   "settings.unlockAll": "解鎖所有級別",
   "settings.unlockAll.desc": "不必通過關卡測驗也能開啟每個級別。",
   "settings.speech": "日語語音",
-  "settings.speech.ok": "這台裝置可以使用。",
+  "settings.speech.ok": "選一個聽起來最自然的聲音。",
+  "settings.speech.auto": "自動選擇",
   "settings.speech.none": "這台裝置找不到日語語音，因此聽力題不會出現。",
   "settings.speech.test": "測試語音",
   "report.open": "回報此題",
@@ -727,7 +728,7 @@
   "listen.speaker.N": "旁白",
   "listen.speed": "速度",
   "listen.stop": "停止",
-  "listen.ttsNote": "這是裝置的語音合成，不是真人錄音：語調和節奏不完全自然，所有說話者都是同一個聲音，只是音高不同。",
+  "listen.ttsNote": "這是裝置的語音合成，不是真人錄音，語調和節奏不完全自然。",
   "listen.device": "裝置的合成語音，不是真人錄音。",
 
   "listening.format.integrated": "綜合理解",

@@ -10,6 +10,7 @@ import { Loc } from './Loc.tsx'
 import { Pattern } from './Squares.tsx'
 import { More } from './study.tsx'
 import { PageHeader, SpeakButton, btn } from './ui.tsx'
+import { wordFurigana } from '../lib/furigana.ts'
 import { meaningText } from '../lib/meaning.ts'
 
 /** `practice`: a quiet way past the lesson, for a learner who has read it before. The main button is at the end. */
@@ -172,7 +173,7 @@ export function WordEntry({ item }: { item: VocabItem }) {
               <WordHead item={item} />
             </Link>
           </h2>
-          <SpeakButton text={item.reading} className="-mr-2" />
+          <SpeakButton text={wordFurigana(item.word, item.reading)} className="-mr-2" />
         </div>
         <Loc text={meaningText(item)} block className="entry-mean" />
         <WordNotes item={item} />

@@ -5,7 +5,7 @@ import { isJlptPractice, type TypeScope } from '../lib/jlptFormat.ts'
 import { NEEDS_VOICE, SWITCHABLE, TYPE_LABEL, switchesFor } from '../lib/practiceTypes.ts'
 import { downloadExport, downloadJson, parseExport } from '../lib/backup.ts'
 import { reportsFile, useReports } from '../lib/reports.ts'
-import { speak, useJapaneseVoice } from '../lib/speech.ts'
+import { speak, useJapaneseVoices, voiceLabel } from '../lib/speech.ts'
 import { ROUND_SIZES, dayKey, type RoundSize } from '../lib/srs.ts'
 import { useAsked } from '../store/asked.ts'
 import { cleanDrill, useDrill, type DrillSettings } from '../store/drill.ts'
@@ -30,6 +30,9 @@ export function Row({ title, desc, children }: { title: string; desc?: string; c
   )
 }
 
+/** Said by the chosen voice. */
+const VOICE_TEST = 'こんにちは。{今日|きょう}も{日本語|にほんご}を{勉強|べんきょう}しましょう。'
+
 /** Another progress: the stages finished in it are not news for the study buddy. */
 const forgetSeen = () => useBuddy.getState().on && useBuddy.setState({ seen: {} })
 
@@ -37,7 +40,7 @@ export function SettingsPage() {
   const t = useT()
   const lang = useLang()
   const s = useSettings()
-  const voice = useJapaneseVoice()
+  const voices = useJapaneseVoices()
   const fileInput = useRef<HTMLInputElement>(null)
   const persistence = usePersistence((x) => x.status)
   const reports = useReports((x) => x.reports)
@@ -130,11 +133,27 @@ export function SettingsPage() {
         <Row title={t('settings.estimate')} desc={t('settings.estimate.desc')}>
           <Toggle checked={s.estimate} onChange={(v) => s.set({ estimate: v })} label={t('settings.estimate')} />
         </Row>
-        <Row title={t('settings.speech')} desc={t(voice ? 'settings.speech.ok' : 'settings.speech.none')}>
-          {voice && (
-            <Button variant="secondary" onClick={() => speak('こんにちは。日本語の勉強を始めましょう。')}>
-              {t('settings.speech.test')}
-            </Button>
+        <Row title={t('settings.speech')} desc={t(voices.length > 0 ? 'settings.speech.ok' : 'settings.speech.none')}>
+          {voices.length > 0 && (
+            <div className="set-voice">
+              <select
+                aria-label={t('settings.speech')}
+                data-testid="voice-list"
+                className="h-11 rounded-sm border border-edge bg-sheet px-3 text-base text-ink"
+                value={voices.find((v) => v.voiceURI === s.voice)?.voiceURI ?? ''}
+                onChange={(e) => s.set({ voice: e.target.value || undefined })}
+              >
+                <option value="">{t('settings.speech.auto')}</option>
+                {voices.map((v) => (
+                  <option key={v.voiceURI} value={v.voiceURI}>
+                    {voiceLabel(v)}
+                  </option>
+                ))}
+              </select>
+              <Button variant="secondary" onClick={() => speak(VOICE_TEST)}>
+                {t('settings.speech.test')}
+              </Button>
+            </div>
           )}
         </Row>
       </Part>

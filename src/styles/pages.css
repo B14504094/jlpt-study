@@ -1332,6 +1332,19 @@
     border-bottom: 1px solid var(--color-line);
     padding-block: 0.75rem;
   }
+  /* The list of voices and its test button: one under the other where they do not fit beside each other. */
+  .set-voice {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    max-width: 100%;
+  }
+  .set-voice > select {
+    flex: 1 1 12rem;
+    min-width: 0;
+    max-width: 18rem;
+    text-overflow: ellipsis;
+  }
   .page-part > .set-row:last-child,
   .set-row:only-child {
     border-bottom: 0;

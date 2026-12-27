@@ -376,7 +376,7 @@ export function FalseFriends({ items }: { items: FalseFriend[] }) {
             <li key={i} className="border-b border-line py-3">
               <div className="flex items-center gap-1">
                 <Ja text={f.ja} className="text-xl font-semibold leading-loose" />
-                <SpeakButton text={stripFurigana(f.ja)} />
+                <SpeakButton text={f.ja} />
               </div>
               <Loc text={f.meaning} block />
               <Loc text={f.note} block className="text-soft" />

@@ -47,6 +47,8 @@ export interface SettingsState {
   examCity?: City
   /** Cards in the daily round of reviews. */
   roundSize: RoundSize
+  /** The voice of this device that reads aloud (its voiceURI; not in exports). Without it: the most natural one. */
+  voice?: string
 }
 
 export const DEFAULT_SETTINGS: SettingsState = {
@@ -84,7 +86,7 @@ export function mergeSaved<S extends SettingsState>(saved: unknown, current: S):
   const typeScope: TypeScope = s.typeScope === 'jlpt' ? 'jlpt' : 'all'
   const reader = s.reader === 'chinese' ? 'chinese' : 'other'
   const examCity = CITIES.find((c) => c === s.examCity)
-  return { ...current, ...s, lang: s.lang === 'en' || s.lang === 'zh-Hant' ? s.lang : null, offTypes: knowKinds(offTypes, typeScope, s.kinds), typeScope, kinds: 2, reader, estimate: s.estimate !== false, examCity, roundSize: ROUND_SIZES.find((n) => n === s.roundSize) ?? '20' }
+  return { ...current, ...s, lang: s.lang === 'en' || s.lang === 'zh-Hant' ? s.lang : null, offTypes: knowKinds(offTypes, typeScope, s.kinds), typeScope, kinds: 2, reader, estimate: s.estimate !== false, examCity, roundSize: ROUND_SIZES.find((n) => n === s.roundSize) ?? '20', voice: typeof s.voice === 'string' && s.voice ? s.voice : undefined }
 }
 
 export const useSettings = create<SettingsState & SettingsActions>()(

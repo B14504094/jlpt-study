@@ -166,6 +166,7 @@ export function vocabListenQuestion(item: VocabItem, rng: Rng): McQuestion | und
       variant: 'listen',
       itemIds: [item.id],
       audio: item.reading,
+      say: wordFurigana(item.word, item.reading),
       options: arranged.options.map((o) => loc(o)),
       answer: arranged.answer,
     }

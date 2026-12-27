@@ -85,6 +85,13 @@ Verbatim, from the user. **Where to continue is in "State" right below the reque
 - `npm run simulate:reviews` (`scripts/lib/memoryModel.ts`, memory of the open FSRS-5 model): 21 new cards, 3 lessons and one round a day, 90 days, 1,890 cards: **75.2 % remembered before, 81.7 % now**. Most of it comes from the cards in the lessons.
 - `scripts/vite-zod-slim.ts` leaves zod's JSON Schema output out of the build (18 kB of the main file).
 
+**Part 2A, how it works**
+
+- `src/lib/voices.ts` ranks the Japanese voices of the device (natural and online ones first, Apple's robots last) and casts them: a real man and a real woman when there are both, otherwise one voice with a pitch of 0.85 to 1.15. The voice chosen in Settings (`voice` in the settings of this device, not in exports) comes first.
+- `src/lib/spoken.ts`: every speaker button and heard question passes its text **with furigana**; `spokenText` sends a word that can be read in more than one way (a list from our own sentences and the open dictionary UniDic), numbers with counters, and every word on its own in kana. `tests/speech.test.ts` fails when a new sentence brings a word with two readings that is not in the list.
+- `src/lib/speech.ts`: an online voice that fails, or says nothing for 4 s, gives way to one on the device until the network comes back.
+- `scripts/lib/spoken.ts` lists everything the site says (23,809 texts): for the test above and for the recordings of 2B.
+
 ## NOTICE TABLES AND 十 BEFORE A COUNTER (received 2026-12-27; tag `before-notice-tables`)
 
 - [x] Live 2026-12-27 12:39 as `22ba58c`, 57 of 57 live tests pass. (The tag is the live commit before it, `3689bac`.)

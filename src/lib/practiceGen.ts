@@ -859,6 +859,7 @@ export function minimalPairQuestion(v: VocabItem, rng: Rng): McQuestion | undefi
     variant: 'minimalPair',
     itemIds: [v.id],
     audio: v.reading,
+    say: wordFurigana(v.word, v.reading),
     options: options.map((x) => ja(x)),
     answer,
     explain: both(`q.minimalPair.${why}` as Key),

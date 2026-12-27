@@ -162,7 +162,7 @@ export function ConjTable({ word, levels = true, noteAbove }: { word: Conjugable
                     <span className="text-soft">—</span>
                   )}
                 </td>
-                <td className="w-10 py-1.5 text-right">{result && <SpeakButton text={result.reading} />}</td>
+                <td className="w-10 py-1.5 text-right">{result && <SpeakButton text={wordFurigana(result.word, result.reading)} />}</td>
               </tr>
             </Fragment>
           ))}

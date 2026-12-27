@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Level, Speaker } from '../data/schema.ts'
 import { useLang, useT, type Key } from '../i18n/index.ts'
-import { stripFurigana } from '../lib/furigana.ts'
 import { speakSequence, useJapaneseVoice, type SpokenLine } from '../lib/speech.ts'
 import type { ListeningClip } from '../lib/types.ts'
 import { LISTEN_RATES, useSettings } from '../store/settings.ts'
@@ -10,9 +9,6 @@ import { PlayIcon, StopIcon } from './icons.tsx'
 import { Ja } from './Ja.tsx'
 import { LangText } from './Loc.tsx'
 import { Button, Segmented } from './ui.tsx'
-
-/** Voice pitch per speaker, so a man, a woman and the narrator sound different with one voice. */
-const PITCH: Record<Speaker, number> = { N: 1, M: 0.75, F: 1.3, M2: 0.6, F2: 1.5 }
 
 interface Line {
   speaker: Speaker
@@ -64,8 +60,8 @@ export function ListeningPlayer({
   const play = () => {
     stop.current()
     const spoken: SpokenLine[] = lines.map((l, i) => ({
-      text: stripFurigana(l.ja),
-      pitch: PITCH[l.speaker],
+      text: l.ja,
+      speaker: l.speaker,
       // A longer pause after the narrator's question and between choices.
       pause: l.speaker === 'N' ? 900 : i === lines.length - 1 ? 0 : 450,
     }))

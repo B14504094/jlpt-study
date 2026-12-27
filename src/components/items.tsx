@@ -3,7 +3,7 @@ import { Link } from 'react-router'
 import type { GrammarPoint, KanjiWord, Level, OldWord, VocabItem } from '../data/schema.ts'
 import PARTICLES from '../data/particles.json'
 import { labelled, useLang, useT, type Key } from '../i18n/index.ts'
-import { hasKanji, stripFurigana, wordFurigana } from '../lib/furigana.ts'
+import { hasKanji, wordFurigana } from '../lib/furigana.ts'
 import { romaji } from '../lib/kana.ts'
 import { meaningText } from '../lib/questions.ts'
 import { conjugableOf } from '../lib/wordClass.ts'
@@ -54,7 +54,7 @@ export function ExampleLine({
         <Loc text={translation} block className="text-sm text-soft" />
         <AheadNotes level={level} ja={furigana} className="mt-1" />
       </div>
-      <SpeakButton text={stripFurigana(furigana)} className="-mr-2" />
+      <SpeakButton text={furigana} className="-mr-2" />
     </div>
   )
 }
@@ -178,7 +178,7 @@ export function VocabCard({
         </div>
         <div className="flex shrink-0 items-center gap-1">
           {badge}
-          <SpeakButton text={item.reading} />
+          <SpeakButton text={wordFurigana(item.word, item.reading)} />
         </div>
       </div>)}
       {!headless && <Loc text={meaningText(item)} block className="mt-1 text-base font-medium" />}
@@ -215,7 +215,7 @@ export function WordRow({ item }: { item: KanjiWord }) {
           <Loc text={meaningText(item)} block className="text-soft" />
         </span>
       </Link>
-      <SpeakButton text={item.reading} className="-mr-2" />
+      <SpeakButton text={wordFurigana(item.word, item.reading)} className="-mr-2" />
     </li>
   )
 }

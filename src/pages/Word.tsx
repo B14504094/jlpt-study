@@ -87,7 +87,7 @@ function WordBody({ item }: { item: VocabItem }) {
           </span>
         }
         back={old ? `/level/${item.level}/old` : `/level/${item.level}/vocab/${item.lesson}`}
-        right={<SpeakButton text={item.reading} className="-mr-2 sm:mx-1" />}
+        right={<SpeakButton text={wordFurigana(item.word, item.reading)} className="-mr-2 sm:mx-1" />}
       />
       <div className="entry entry-own">
         <div className="entry-head">

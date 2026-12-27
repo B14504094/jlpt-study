@@ -205,7 +205,7 @@ export function TopicBlockView({ block, level }: { block: TopicBlock; level?: Le
                 {ex.note && <Loc text={ex.note} block className="mt-1 text-sm text-act" />}
                 <AheadNotes level={level} ja={ex.ja} className="mt-1" />
               </div>
-              <SpeakButton text={stripFurigana(ex.ja)} />
+              <SpeakButton text={ex.ja} />
             </li>
           ))}
         </ul>
@@ -220,7 +220,7 @@ export function TopicBlockView({ block, level }: { block: TopicBlock; level?: Le
               <dt className="flex items-center gap-1">
                 {/* (Safari makes the box of a word with a long reading too narrow, and cuts the word.) */}
                 <Ja text={it.ja} narrow className={`text-lg font-semibold leading-loose ${stripFurigana(it.ja).length <= 8 ? 'whitespace-nowrap' : ''}`} />
-                <SpeakButton text={stripFurigana(it.ja)} />
+                <SpeakButton text={it.ja} />
               </dt>
               <dd className="min-w-0 flex-1 basis-40 break-words [overflow-wrap:anywhere]">
                 <Loc text={it.meaning} narrow />
@@ -238,7 +238,7 @@ export function TopicBlockView({ block, level }: { block: TopicBlock; level?: Le
               {[it.a, it.b].map((w) => (
                 <div key={w.ja}>
                   <Ja text={w.ja} narrow className="text-lg font-semibold leading-loose" />
-                  <SpeakButton text={stripFurigana(w.ja)} />
+                  <SpeakButton text={w.ja} />
                   <Loc text={w.meaning} narrow block className="text-sm text-soft" />
                 </div>
               ))}
@@ -257,7 +257,7 @@ export function TopicBlockView({ block, level }: { block: TopicBlock; level?: Le
                 <Loc text={{ en: l.en, zhHant: l.zhHant }} block className="text-sm text-soft" />
                 <AheadNotes level={level} ja={l.ja} className="mt-1" />
               </div>
-              <SpeakButton text={stripFurigana(l.ja)} />
+              <SpeakButton text={l.ja} />
             </div>
           ))}
         </div>
@@ -270,7 +270,7 @@ export function TopicBlockView({ block, level }: { block: TopicBlock; level?: Le
               <Ja text={it.word} className="w-16 text-lg font-semibold leading-loose" />
               <PitchWord reading={it.reading} accent={it.accent} />
               <Loc text={it.meaning} className="text-sm text-soft" />
-              <SpeakButton text={stripFurigana(it.word)} />
+              <SpeakButton text={it.word} />
             </li>
           ))}
         </ul>

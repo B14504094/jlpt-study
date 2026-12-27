@@ -506,7 +506,8 @@
   "settings.unlockAll": "Unlock all levels",
   "settings.unlockAll.desc": "Open every level without passing the checkpoints.",
   "settings.speech": "Japanese voice",
-  "settings.speech.ok": "Available on this device.",
+  "settings.speech.auto": "Choose for me",
+  "settings.speech.ok": "Choose the voice that sounds most natural.",
   "settings.speech.none": "No Japanese voice was found on this device, so listening questions are hidden.",
   "settings.speech.test": "Test the voice",
   "report.open": "Report this question",
@@ -719,7 +720,7 @@
   "listen.speaker.N": "Narrator",
   "listen.speed": "Speed",
   "listen.stop": "Stop",
-  "listen.ttsNote": "The voice is your device's text-to-speech, not a real recording: the intonation and rhythm are not fully natural, and every speaker has the same voice at a different pitch.",
+  "listen.ttsNote": "The voice is your device's text-to-speech, not a real recording: the intonation and rhythm are not fully natural.",
   "listen.device": "Device voice, not a recording of a person.",
 
   "listening.format.integrated": "Integrated comprehension",

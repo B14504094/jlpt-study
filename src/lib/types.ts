@@ -128,6 +128,8 @@ export interface McQuestion extends QBase {
   audio?: string
   /** … the same text (furigana markup), shown once answered. */
   said?: string
+  /** … the same word with its kanji, for the voice (`heard` in lib/spoken.ts). */
+  say?: string
   options: Txt[]
   answer: number
   /** Translation of the sentence, shown after answering. */

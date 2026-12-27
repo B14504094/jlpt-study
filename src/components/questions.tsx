@@ -8,6 +8,7 @@ import { normalizeKana } from '../lib/kana.ts'
 import { mulberry32, shuffle } from '../lib/rng.ts'
 import { listeningView } from '../lib/reading.ts'
 import { speak, useJapaneseVoice } from '../lib/speech.ts'
+import { heard as heardText } from '../lib/spoken.ts'
 import type { Grade } from '../lib/srs.ts'
 import { ENDING_JA, type BuildQuestion, type Mark, type MatchQuestion, type McQuestion, type OrderQuestion, type PoliteEnding, type SpotQuestion, type TypeQuestion } from '../lib/types.ts'
 import { Answer, Answers, ResultMark, answerSize } from './answers.tsx'
@@ -159,7 +160,7 @@ export function McView({
   const { revealed, onSelect, locked } = choice
   useNumberKeys(numberKeys && !revealed && !locked, q.options.length, onSelect)
   useEffect(() => {
-    if (q.audio && !quiet) speak(q.audio)
+    if (q.audio && !quiet) speak(heardText(q))
   }, [q.qid, q.audio, quiet])
   const spokenTexts = useMemo(() => q.options.map((o) => (o.t === 'ja' ? o.furi : '')), [q.options])
   // Choices that are only heard in the real test are shown as numbers until the answer is revealed.
@@ -187,7 +188,7 @@ export function McView({
       <div className={q.passage && 'q-side'}>
         {q.clip && <ListeningPlayer clip={q.clip} options={spokenTexts} transcript={transcript} />}
         {q.ask && <Loc text={q.ask} block className="mb-3 text-lg font-semibold leading-relaxed" />}
-        {q.audio && <SpeakButton text={q.audio} size="lg" />}
+        {q.audio && <SpeakButton text={heardText(q)} size="lg" />}
         {/* (Two words told apart by ear, met again among the mistakes on a device without a voice: written.) */}
         {q.audio && q.variant === 'topic' && !hasVoice && <Ja block text={q.audio} className="q-text" />}
         {prompt &&
@@ -398,7 +399,7 @@ export function TypeView({
     }
   }, [q.qid, kanaInput])
   useEffect(() => {
-    if (q.audio && !quiet) speak(q.audio)
+    if (q.audio && !quiet) speak(heardText(q))
   }, [q.qid, q.audio, quiet])
   const instruction = typeInstruction(t, lang, q)
   // Heard questions keep the word hidden until the answer is checked.
@@ -429,7 +430,7 @@ export function TypeView({
       <div id={instructionId}>
         <Instruction>{instruction}</Instruction>
       </div>
-      {q.audio && <SpeakButton text={q.audio} size="lg" />}
+      {q.audio && <SpeakButton text={heardText(q)} size="lg" />}
       {q.sentence && (
         <div
           data-testid="type-sentence"
@@ -837,7 +838,7 @@ export function FlashView({
                   {vocab.reading}
                 </span>
               )}
-              <SpeakButton text={vocab.reading} className="-ml-3" />
+              <SpeakButton text={wordFurigana(vocab.word, vocab.reading)} className="-ml-3" />
             </div>
           )}
           <Loc text={vocab ? meaningText(vocab) : grammar!.meaning} block className="text-title font-semibold" />
