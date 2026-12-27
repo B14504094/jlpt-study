@@ -120,13 +120,15 @@ async function drill(page: Page, before: Quiz[] = []): Promise<Quiz[]> {
   }
 }
 
-test('the sounds: words to tell apart by ear, and without a voice they are left out', async ({ browser }) => {
+test('the sounds: words to tell apart by ear, and with neither a voice nor a connection they are left out', async ({ browser }) => {
   // (The 20 questions of the chapter come in rounds of ten, those never asked first.)
   const run = async (has: boolean) => {
     const context = await browser.newContext()
     const page = await context.newPage()
     await start(page, 'zh-Hant', 'chinese')
     await voice(page, has)
+    // (Without a voice there are still the recordings, but not without a connection.)
+    if (!has) await page.addInitScript(() => Object.defineProperty(navigator, 'onLine', { get: () => false }))
     await page.goto('./#/topic/pronunciation/drill/N5')
     const asked = await drill(page)
     expect(asked).toHaveLength(10)

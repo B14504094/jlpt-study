@@ -69,9 +69,9 @@ Verbatim, from the user. **Where to continue is in "State" right below the reque
 
 **State**
 
-- [ ] Part 1 is live (tag `before-calm-reviews`)
-- [ ] Part 2A (tag `before-device-voice`)
-- [ ] Part 2B (tag `before-recordings`)
+- [x] Part 1 (tag `before-calm-reviews`). Live 2026-12-28 as `c2c7c8f`, live smoke suite passed
+- [x] Part 2A (tag `before-device-voice`). Live 2026-12-28 as `06001fc`, 57 of 57 live tests pass
+- [ ] Part 2B (tag `before-recordings`): first the player and all N5 and N4 recordings; those of N3, N2 and N1 go live with the next parts, level after level (`npm run validate` says how many are missing)
 - [ ] Part 3 (tag `before-level-below`)
 - [ ] Part 4 (tag `before-missing-grammar`)
 - [ ] Part 5 (tag `before-small-things-2`)
@@ -91,6 +91,15 @@ Verbatim, from the user. **Where to continue is in "State" right below the reque
 - `src/lib/spoken.ts`: every speaker button and heard question passes its text **with furigana**; `spokenText` sends a word that can be read in more than one way (a list from our own sentences and the open dictionary UniDic), numbers with counters, and every word on its own in kana. `tests/speech.test.ts` fails when a new sentence brings a word with two readings that is not in the list.
 - `src/lib/speech.ts`: an online voice that fails, or says nothing for 4 s, gives way to one on the device until the network comes back.
 - `scripts/lib/spoken.ts` lists everything the site says (23,809 texts): for the test above and for the recordings of 2B.
+
+**Part 2B, how it works**
+
+- Voices: VOICEVOX Nemo (free for a public website with the credit 「VOICEVOX Nemo」; not for machine learning; https://voicevox.hiroshiba.jp/nemo/term/): narrator, words and sentences 女声4, women 女声1 and 女声3, men 男声2 and 男声1. Credit under every player, and on the About page with the links.
+- `scripts/audio/README.md` says how to run it again after new content: `npm run audio:list` (every text and its file name), `readings.py` (how the engine reads it, compared with our furigana and with the accents of UniDic; writes `content/audio/corrections.json`), `record.py` (only the missing files), `hear.py` (turns recordings back into text with faster-whisper). The programs are outside the repo in `C:\Users\jacky\voicevox`.
+- `audio/<last character>/<hash>.mp3`: 24 kHz mono 32 kbit/s. The name is a hash of the voice, the text and its reading (`src/lib/recordings.ts`), so there is no list to load: a file that is not there (404) gives way to the voice of the device. The deploy copies `audio/` into the site after the build; it is in no offline list and in no build.
+- `src/lib/player.ts`: one `<audio>` element for everything, started by the first tap (iPhone); files are kept in the cache `jlpt-audio` after they were played once (4,000 at most); the speed buttons keep the pitch. `src/lib/speech.ts` asks for the recording first, 2.5 s at most when the device has a voice, and fetches two lines of a conversation ahead.
+- Sound is there when there is a network or a Japanese voice on the device; with neither, heard questions are left out or written.
+- `e2e/recordings.spec.ts`: recording there, missing, no voice, offline after one play, slow phone, leaving the page, first tap on an iPhone, speed. In WebKit on Windows files play only from their address, not from memory, so the player has both ways.
 
 ## NOTICE TABLES AND 十 BEFORE A COUNTER (received 2026-12-27; tag `before-notice-tables`)
 
