@@ -4,7 +4,7 @@ Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with ever
 
 ## NOTICE TABLES AND 十 BEFORE A COUNTER (received 2026-12-27; tag `before-notice-tables`)
 
-- [ ] Live. (The tag is the live commit before it, `3689bac`.)
+- [x] Live 2026-12-27 12:39 as `22ba58c`, 57 of 57 live tests pass. (The tag is the live commit before it, `3689bac`.)
 - **Tables of notices** (`src/components/reading.tsx`, `.notice-table` in `src/styles/pages.css`): the cells wrap and have less padding, the text stays 18 px. `SideScroll` moved to `src/components/ui.tsx` and is shared with the topic tables: it fades out at the side with more of the table and stops at its end. At 360 px 9 of the 22 tables fit whole (`FITS` in `e2e/notice-tables.spec.ts`), the others have too many columns and slide; there, a cell with more than 12 characters is at least 9rem wide, so that rows do not get tall.
 - **Line breaks in these cells only** (`narrow="cell"`, `CELL_JOINTS` in `src/lib/squares.ts`): after the 〜 between two times, between a weekday and a time, and in a list of short words (土・日・|祝日).
 - Checkpoints have no notices (their texts are paragraphs only); practice, reviews and mocks all use this one component.
