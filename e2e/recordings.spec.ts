@@ -17,15 +17,21 @@ declare global {
   }
 }
 
-// A real recording of a third of a second, so that a conversation does not take a minute.
-const dir = 'audio/0'
-const short = readdirSync(dir)
-  .map((f) => ({ f, size: statSync(`${dir}/${f}`).size }))
-  .sort((a, b) => a.size - b.size)[0].f
-const SHORT = readFileSync(`${dir}/${short}`)
+// A real recording of a third of a second, so that a conversation does not take a minute. Read when a test needs it: the
+// live suite is checked out without the recordings.
+const shortRecording = () => {
+  const dir = 'audio/0'
+  const { f } = readdirSync(dir)
+    .map((f) => ({ f, size: statSync(`${dir}/${f}`).size }))
+    .sort((a, b) => a.size - b.size)[0]
+  return readFileSync(`${dir}/${f}`)
+}
 
 async function listenIn(page: Page, { voice = false, strict = false, quick = true, settings = {} }: { voice?: boolean; strict?: boolean; quick?: boolean; settings?: object } = {}) {
-  if (quick) await page.route('**/audio/**', (r) => r.fulfill({ body: SHORT, contentType: 'audio/mpeg' }))
+  if (quick) {
+    const body = shortRecording()
+    await page.route('**/audio/**', (r) => r.fulfill({ body, contentType: 'audio/mpeg' }))
+  }
   await page.addInitScript(
     ({ voice, strict, settings }) => {
       if (!localStorage.getItem('jlpt.settings.v1')) localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang: 'zh-Hant', unlockAll: true, ...settings }, version: 1 }))
@@ -71,7 +77,7 @@ const played = (page: Page) => page.evaluate(() => window.sound.played.length)
 const said = (page: Page) => page.evaluate(() => window.sound.said)
 const LISTEN = { name: '聆聽' }
 
-test('a word with a recording: it plays, and the voice of the device says nothing', async ({ page }) => {
+test('a word with a recording: it plays, and the voice of the device says nothing @live', async ({ page }) => {
   await listenIn(page, { voice: true, quick: false })
   const asked = files(page)
   await page.goto('./#/word/n5-v-0040')
@@ -152,7 +158,7 @@ test('a slow phone: the device speaks after a moment, and the file is there the 
     await listenIn(p, { voice, quick: false })
     await p.route('**/audio/**', async (r) => {
       await new Promise((ok) => setTimeout(ok, 3500))
-      await r.fulfill({ body: SHORT, contentType: 'audio/mpeg' })
+      await r.fulfill({ body: shortRecording(), contentType: 'audio/mpeg' })
     })
     await p.goto('./#/word/n5-v-0040')
     const button = p.getByRole('button', LISTEN).first()

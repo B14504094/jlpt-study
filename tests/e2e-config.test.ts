@@ -1,3 +1,4 @@
+import { readFileSync, readdirSync } from 'node:fs'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 
 // BUGS.md T-11: the live suite ran with the default workers (half the CPUs) and no
@@ -29,5 +30,16 @@ describe('playwright config', () => {
     const config = await loadConfig(undefined)
     expect(config.workers).toBeUndefined()
     expect(config.retries ?? 0).toBe(0)
+  })
+
+  // The deploy checks the live suite out without audio/ (300 MB). A test file that read it while it was loaded stopped the
+  // whole suite before its first test (2026-12-28).
+  it('no browser test reads the recordings while its file is loaded', () => {
+    const early = /^(const|let|export const) (?!.*=>).*audio\//
+    const lines = readdirSync('e2e')
+      .filter((f) => f.endsWith('.ts'))
+      .flatMap((f) => readFileSync(`e2e/${f}`, 'utf8').split(/\r?\n/).map((l) => ({ f, l })))
+    expect(lines.filter(({ l }) => early.test(l))).toEqual([])
+    expect("const dir = 'audio/0'").toMatch(early)
   })
 })
