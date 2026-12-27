@@ -109,6 +109,18 @@ Verbatim, from the user. **Where to continue is in "State" right below the reque
 - The level below is another file to load: a review waits 4 s for it at most (1.5 s without a network) and then starts without it.
 - Tests: `tests/level-below.test.ts`, `e2e/level-below.spec.ts` (placed into N4, N3 and N1 without history, finished N5, both readers, a review that was running before the update).
 
+**Part 4, how it works**
+
+- New points: 〜たほうがいい／〜ないほうがいい (`n5-g-086`, N5 grammar 12; `n4-g-022` stays as 〜たほうがいい（言い方の強さ）), 〜ごとに (`n3-g-117`, N3 grammar 1), 〜てごらん (`n3-g-118`, N3 grammar 12), 〜に見える (`n3-g-119`, N3 grammar 16), 〜のもとで (`n2-g-139`, N2 grammar 10), 〜だけましだ (`n2-g-140`, N2 grammar 13); どうやって in the first part of `question-how` (N5), with two questions.
+- Taught already, so nothing was added: 〜末に (`n2-g-132`), 〜てまで (in `n2-g-028` 〜まで（極端）, which got two more questions), 〜ようにも〜ない (`n1-g-114`), 〜はいざ知らず (`n1-g-039`, written いざしらず; the kanji spelling now stands in its formation).
+- A finished lesson stays finished: the save version is 9 (`migrateNewPoints` in `src/data/movedIds.ts`, the lessons before it in `content/path/before.json`). `src/data/newPoints.ts` lists the new points: 「新」 on the step and on the point until it was learned.
+- `content/grammar/checklist.json`: the common patterns of each level, each with the point or chapter that teaches it. `npm run validate` fails when one is not taught in its level or below (`scripts/lib/checklist.ts`, `tests/checklist.test.ts`). To add a pattern, write it there with the id of its point.
+- `scripts/lib/taught.ts` knows the new points, so a sentence before them may not use them. One N5 sentence with 〜ごとに was changed for that (`n5-s-0308`).
+- The offline copy is 9.3 MB (it was 9.9): the word lists of the conjugation drill repeat words of the lessons, so they are not saved twice; without a network the drill takes them from the lessons (`loadVerbs` in `src/data/packs.ts`).
+- The recordings of N3, N2 and N1 come with this part: 26,320 files, 317 MB in all.
+- Judged in five small rounds (`redop4` to `redop4e`); both judges found every planted mistake.
+- Tests: `tests/moved-path.test.ts` (every place of every path, version 8 to 9), `e2e/new-points.spec.ts`.
+
 ## NOTICE TABLES AND 十 BEFORE A COUNTER (received 2026-12-27; tag `before-notice-tables`)
 
 - [x] Live 2026-12-27 12:39 as `22ba58c`, 57 of 57 live tests pass. (The tag is the live commit before it, `3689bac`.)
