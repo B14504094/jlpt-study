@@ -78,7 +78,7 @@ test('build a quiz from Learn, take it with the keyboard, skip, see results per 
 
   // The quiz is in Recent quizzes, with its score.
   await page.goto('./#/quiz')
-  await expect(page.getByTestId('recent')).toContainText('of 10 correct')
+  await expect(page.getByTestId('recent')).toContainText('of 9 correct')
 })
 
 test('Test mode from a level page: timer, no answers until the end, wrong answers go to Mistakes', { tag: '@live' }, async ({ page }) => {

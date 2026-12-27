@@ -7,6 +7,7 @@ const start = (page: Page, lang: 'en' | 'zh-Hant', theme = 'light') =>
 
 /** A round of ten: the first `answers` get the first option, the rest is skipped. Gives how many were right. */
 async function kana(page: Page, answers: number) {
+  await page.goto('./#/kana')
   await page.goto('./#/kana/drill')
   await page.getByRole('radio', { name: '10', exact: true }).click()
   await page.getByTestId('kana-drill-start').click()
@@ -51,7 +52,7 @@ for (const [lang, theme, size] of [
 test('a quiz: the percentage and the rows leave out what was skipped, and the button says what comes again', async ({ page }) => {
   await start(page, 'zh-Hant')
   await page.setViewportSize({ width: 360, height: 640 })
-  await page.goto('./#/quiz/take/7?src=vocab:N5:2,vocab:N5:3&types=meaning&n=10&order=lesson&mode=practice&seed=7')
+  await page.goto('./#/quiz/take/7?src=vocab:N5:2,vocab:N5:3&types=meaning&n=10&order=grouped&mode=practice&v=3&rd=other&seed=7')
   await page.getByTestId('quiz-begin').click()
   let right = 0
   for (let i = 0; i < 10; i++) {
