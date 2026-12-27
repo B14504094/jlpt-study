@@ -258,6 +258,9 @@ const AFTER_COLON = [/：(?=.{4})/g]
 const NARROW_TILDE = [...BEFORE_TILDE, /[おご]〜(?=くださ|いただ)/g]
 const TILDE_PHRASE = 4
 
+/** In a cell of a notice's table: after the 〜 of two times, between a weekday and a time, and in a list of short words. */
+const CELL_JOINTS = [/(?:[時分半]|:[0-9]{2})〜(?=[午0-9一二三四五六七八九十])/g, /[月火水木金土日](?=[0-9]{1,2}:)/g, /[^・／（]・[^・／]・(?=[^・／]{2})/g]
+
 const NO_MARK = [/.(?=[／・：；])/g]
 /** The longest phrase that stays whole in a narrow column. */
 const NARROW_PHRASE = 6
@@ -268,8 +271,8 @@ const LONG_PHRASE = 9
 const LINE_PHRASE = 10
 /** And this one would fill the line. */
 const FULL_LINE = 13
-/** The text is in a narrow column, by itself or as a pattern quoted in a sentence. */
-export type Narrow = boolean | 'quote'
+/** The text is in a narrow column, by itself, as a pattern quoted in a sentence or in a cell of a notice's table. */
+export type Narrow = boolean | 'quote' | 'cell'
 const placesOf = new Map<string, ReadonlySet<number>>()
 
 /** Where a line of running text may break (positions in `text`, which may hold a blank); `narrow`: at the joints of a phrase too. */
@@ -312,6 +315,7 @@ function findBreaks(text: string, narrow: Narrow): Set<number> {
   const joints = jointsOf(text)
   if (narrow) {
     if (narrow === 'quote') split(ends(text, NARROW_TILDE), TILDE_PHRASE)
+    if (narrow === 'cell') for (const p of ends(text, CELL_JOINTS)) places.add(p)
     split(joints, NARROW_PHRASE)
     split(jointsOf(text, NARROW_JOINTS), NARROW_PHRASE)
   } else {

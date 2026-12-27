@@ -122,6 +122,18 @@ describe('the examples', () => {
     expect(cut('道を聞きたいんですけど。', true)).toBe('道を|聞きたいんです|けど。')
     expect(cut('何時までやってるの？', true)).toBe('何時まで|やってるの？')
   })
+  it('a cell of a notice: between two times, after a weekday, in a list of short words', () => {
+    const cell = (text: string) => at(text, lineBreaks(text, 'cell'))
+    expect(cell('午前十時〜午後八時')).toBe('午前十時〜|午後八時')
+    expect(cell('午後一時半〜二時')).toBe('午後一時半〜|二時')
+    expect(cell('月〜金18:00〜23:00')).toBe('月〜|金|18:00〜|23:00')
+    expect(cell('土・日・祝日')).toBe('土・日・|祝日')
+    expect(cell('7〜12歳')).toBe('7〜12歳')
+    expect(cell('〜月〜日')).not.toMatch(/〜\|/)
+    // Nowhere else.
+    expect(cut('午前十時〜午後八時', true)).toBe('午前十時〜午後八時')
+    expect(cut('土・日・祝日', true)).toBe('土・日・祝日')
+  })
   it('ません|でした only in a table', () => {
     expect(cut('朝はコーヒーしか飲みませんでした。')).toBe('朝は|コーヒーしか|飲みませんでした。')
     expect(cut('朝はコーヒーしか飲みませんでした。', true)).toBe('朝は|コーヒーしか|飲みません|でした。')

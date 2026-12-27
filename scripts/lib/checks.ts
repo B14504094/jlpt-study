@@ -46,6 +46,7 @@ import { isFreeByKanji } from './free.ts'
 import { topicSections } from '../../src/lib/topicReader.ts'
 import { ADJ_FORMS, GODAN_ENDINGS, VERB_FORMS, conjugate, formsFor, looksIchidan, type ConjGroup } from '../../src/lib/conjugate.ts'
 import { furiganaProblems, hasKanji, stripFurigana } from '../../src/lib/furigana.ts'
+import { looseTens } from '../../src/lib/ten.ts'
 import { kanjiAboveLevel } from './kanjiLevels.ts'
 import { wordClassProblems } from '../../src/lib/wordClass.ts'
 import { NOT_TRADITIONAL, hasBareKana, isChineseQuote, nonTraditionalChars, wordingProblems } from './hanzi.ts'
@@ -985,4 +986,15 @@ export function kanaNotesProblems(notes: KanaNotes): string[] {
     else if (toKana(t.keys, { IMEMode: true }) !== t.kana) out.push(`typing[${i}]: typing ${t.keys} gives ${toKana(t.keys, { IMEMode: true })}, not ${t.kana}`)
   })
   return out
+}
+
+/** 十 read じゅう before a counter (三十ページ, 十回), anywhere in the data: it is じゅっ (or じっ). Also a word and its reading. */
+export function tenProblems(data: unknown, label = ''): string[] {
+  if (typeof data === 'string') return data.includes('十') ? looseTens(data).map((where) => `${label}: 十 before a counter is read じゅっ, not じゅう: ${where}`) : []
+  if (Array.isArray(data)) return data.flatMap((x) => tenProblems(x, label))
+  if (!data || typeof data !== 'object') return []
+  const { id, word, reading } = data as { id?: unknown; word?: unknown; reading?: unknown }
+  const own = typeof id === 'string' ? id : label
+  const pair = typeof word === 'string' && typeof reading === 'string' && !word.includes('{') ? tenProblems(`{${word}|${reading}}`, own) : []
+  return [...pair, ...Object.values(data).flatMap((x) => tenProblems(x, own))]
 }

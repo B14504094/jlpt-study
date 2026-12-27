@@ -22,6 +22,7 @@ import {
   kanaNotesProblems,
   kanjiFileProblems,
   tagProblems,
+  tenProblems,
   listeningProblems,
   oldWordProblems,
   passageProblems,
@@ -32,7 +33,7 @@ import {
   vocabItemProblems,
   zodProblems,
 } from './lib/checks.ts'
-import { readFileSync } from 'node:fs'
+import { readdirSync, readFileSync } from 'node:fs'
 import { drillProblems, itemsOf, lostWords, placeTexts } from './lib/drills.ts'
 import { dialogueProblems, extraText, sentenceProblems } from './lib/extra.ts'
 import { computeManifest, levelCounts, sameCounts } from './lib/manifest.ts'
@@ -609,6 +610,8 @@ for (const [level, checked] of readChecked()) {
 problems.push(...freeQuestions(levelData).map((p) => `(readers of Chinese) ${p}`))
 // … and no word, kanji or grammar point is left with too few kinds of question.
 problems.push(...coverageProblems())
+// 三十ページ is さんじゅっページ, in every text of every file.
+for (const f of readdirSync(DATA, { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.json'))) problems.push(...tenProblems(readJson(join(DATA, f))).map((p) => `${f.replaceAll('\\', '/')} ${p}`))
 
 // ---------- report ----------
 const rows =LEVELS.map((level) => {

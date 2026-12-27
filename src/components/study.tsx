@@ -1,4 +1,4 @@
-import { useLayoutEffect, useRef, useState, type ReactNode } from 'react'
+import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import type { Kanji, Level, Localized, TopicBlock, TopicQuiz, TopicSection } from '../data/schema.ts'
 import { useLang, useT } from '../i18n/index.ts'
@@ -8,7 +8,7 @@ import { AheadNotes } from './Ahead.tsx'
 import { Ja } from './Ja.tsx'
 import { Loc, Name } from './Loc.tsx'
 import { ChevronRight } from './icons.tsx'
-import { SpeakButton } from './ui.tsx'
+import { SideScroll, SpeakButton } from './ui.tsx'
 
 // ---------- stroke order ----------
 
@@ -276,34 +276,6 @@ export function TopicBlockView({ block, level }: { block: TopicBlock; level?: Le
         </ul>
       )
   }
-}
-
-/** Something that may be wider than the screen: it scrolls sideways, and fades out at the side where there is more of it. */
-function SideScroll({ label, children }: { label: string; children: ReactNode }) {
-  const box = useRef<HTMLDivElement>(null)
-  const [more, setMore] = useState('')
-  useLayoutEffect(() => {
-    const el = box.current
-    if (!el) return
-    // (A pixel of room: the widths are rounded.)
-    const look = () => setMore([el.scrollLeft > 1 && 'before', el.scrollLeft + el.clientWidth < el.scrollWidth - 1 && 'after'].filter(Boolean).join(' '))
-    look()
-    el.addEventListener('scroll', look, { passive: true })
-    const size = typeof ResizeObserver === 'undefined' ? undefined : new ResizeObserver(look)
-    size?.observe(el)
-    if (el.firstElementChild) size?.observe(el.firstElementChild)
-    return () => {
-      el.removeEventListener('scroll', look)
-      size?.disconnect()
-    }
-  }, [])
-  return (
-    <div className="side-scroll" data-more={more}>
-      <div ref={box} className="overflow-x-auto" tabIndex={0} role="region" aria-label={label}>
-        {children}
-      </div>
-    </div>
-  )
 }
 
 /** Rows a long table shows before "Show all". */

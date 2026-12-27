@@ -1,3 +1,4 @@
+import { lineEnds } from './line-ends.ts'
 import { expect, test, type Page } from './test.ts'
 import { answerHandsOn } from './handsOn.ts'
 import en from '../src/i18n/en.json' with { type: 'json' }
@@ -73,8 +74,9 @@ test('topic tables scroll instead of squeezing at 360 px', async ({ page }) => {
   }
 })
 
-// M-070: the information-retrieval notice table was squeezed (クラス broke into クラ/ス).
-test('the notice table keeps cells on one line and scrolls at 375 px', async ({ page }) => {
+// M-070: the information-retrieval notice table was squeezed (クラス broke into クラ/ス). Its cells wrap between words
+// only; what does not fit slides (all tables: notice-tables.spec.ts).
+test('the notice table never breaks a word at 375 px', async ({ page }) => {
   await englishUi(page)
   await page.setViewportSize({ width: 375, height: 812 })
   await page.goto('./#/reading/n5-rd-008')
@@ -82,12 +84,13 @@ test('the notice table keeps cells on one line and scrolls at 375 px', async ({ 
   const res = await page.evaluate(() => {
     const cells = [...document.querySelectorAll('[data-testid="notice"] td, [data-testid="notice"] th')]
     return {
-      wrapped: cells.filter((c) => c.getBoundingClientRect().height > 2.6 * parseFloat(getComputedStyle(c).lineHeight || '24')).length,
+      cells: cells.length,
       page: document.documentElement.scrollWidth <= window.innerWidth,
     }
   })
   expect(res.page).toBe(true)
-  expect(res.wrapped).toBe(0)
+  expect(res.cells).toBeGreaterThan(8)
+  expect((await lineEnds(page)).wrong).toEqual([])
 })
 
 async function startCheckpoint(page: Page) {

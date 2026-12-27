@@ -22,6 +22,7 @@ import { checkReading, normalizeKana } from './kana.ts'
 import { pathStepKey } from './path.ts'
 import { arrange, wordTxt } from './questions.ts'
 import { shuffle, type Rng } from './rng.ts'
+import { otherTens } from './ten.ts'
 import { ja, type BuildQuestion, type McQuestion, type NumberKind, type SpotQuestion, type TypeQuestion } from './types.ts'
 import type { Conjugable } from './wordClass.ts'
 
@@ -155,8 +156,11 @@ export function checkDigits(input: string, digits: readonly number[]): boolean {
 /** Is a typed answer right, for every kind of typed question? */
 export function checkTyped(q: TypeQuestion, input: string): boolean {
   if (q.variant === 'number' && q.digits) return checkDigits(input, q.digits)
-  if (q.variant === 'dictation') return checkHeard(input, q.reading, q.accept ?? [])
-  return checkReading(input, q.reading, q.accept ?? [q.word])
+  const word = q.word.includes('{') ? q.word : `{${q.word}|${q.reading}}`
+  if (q.variant === 'dictation') return [q.reading, ...otherTens(word)].some((r) => checkHeard(input, r, q.accept ?? []))
+  // (十 has the readings ジュウ and ジュッ in its entry; ジッ is as right.)
+  const also = q.variant === 'kanjiReading' && q.word === '十' ? ['じっ'] : otherTens(word)
+  return checkReading(input, q.reading, [...(q.accept ?? [q.word]), ...also])
 }
 
 // ---------- 1. dictation ----------

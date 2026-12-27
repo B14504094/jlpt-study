@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, useSyncExternalStore, type ComponentProps, type CSSProperties, type ReactNode } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type ComponentProps, type CSSProperties, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { useT } from '../i18n/index.ts'
 import { retrying } from '../lib/loadFile.ts'
@@ -409,5 +409,33 @@ function OpenDialog({ onClose, title, heading, children, testid }: DialogProps) 
       </div>
       {children}
     </dialog>
+  )
+}
+
+/** Something that may be wider than the screen: it scrolls sideways, and fades out at the side where there is more of it. */
+export function SideScroll({ label, children }: { label: string; children: ReactNode }) {
+  const box = useRef<HTMLDivElement>(null)
+  const [more, setMore] = useState('')
+  useLayoutEffect(() => {
+    const el = box.current
+    if (!el) return
+    // (A pixel of room: the widths are rounded.)
+    const look = () => setMore([el.scrollLeft > 1 && 'before', el.scrollLeft + el.clientWidth < el.scrollWidth - 1 && 'after'].filter(Boolean).join(' '))
+    look()
+    el.addEventListener('scroll', look, { passive: true })
+    const size = typeof ResizeObserver === 'undefined' ? undefined : new ResizeObserver(look)
+    size?.observe(el)
+    if (el.firstElementChild) size?.observe(el.firstElementChild)
+    return () => {
+      el.removeEventListener('scroll', look)
+      size?.disconnect()
+    }
+  }, [])
+  return (
+    <div className="side-scroll" data-more={more}>
+      <div ref={box} className="overflow-x-auto" tabIndex={0} role="region" aria-label={label}>
+        {children}
+      </div>
+    </div>
   )
 }

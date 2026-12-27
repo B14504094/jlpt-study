@@ -2,6 +2,14 @@
 
 Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with every module** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study): foundations (kana, pronunciation, sentence basics), kanji, vocabulary, grammar, conjugation, the core and expression topics, reading, listening, the JLPT guide, a timed mock exam (N4 adds 用法 usage items, N2 adds 語形成 word formation) and the study path. All five levels are done; what is left is native review (see "For native review" under each phase).
 
+## NOTICE TABLES AND 十 BEFORE A COUNTER (received 2026-12-27; tag `before-notice-tables`)
+
+- [ ] Live. (The tag is the live commit before it, `3689bac`.)
+- **Tables of notices** (`src/components/reading.tsx`, `.notice-table` in `src/styles/pages.css`): the cells wrap and have less padding, the text stays 18 px. `SideScroll` moved to `src/components/ui.tsx` and is shared with the topic tables: it fades out at the side with more of the table and stops at its end. At 360 px 9 of the 22 tables fit whole (`FITS` in `e2e/notice-tables.spec.ts`), the others have too many columns and slide; there, a cell with more than 12 characters is at least 9rem wide, so that rows do not get tall.
+- **Line breaks in these cells only** (`narrow="cell"`, `CELL_JOINTS` in `src/lib/squares.ts`): after the 〜 between two times, between a weekday and a time, and in a list of short words (土・日・|祝日).
+- Checkpoints have no notices (their texts are paragraphs only); practice, reviews and mocks all use this one component.
+- **十 before a counter**: 三十ページ (3), 二十キロ, 二十キログラム, 三十パーセント and 十センチ are now read じゅっ. `src/lib/ten.ts` knows the counters (キロ, ページ, パーセント, センチ, 回, 個, 階, 歳, 冊, 分, 本, 杯, 匹); `tenProblems` in `npm run validate` looks for じゅう before them in every file of `src/data` (十分 as じゅうぶん, "enough", is right and allowed). Typed answers may have じゅう, じゅっ or じっ (`checkTyped`), also for the kanji 十 by itself, where じっ counted as wrong before.
+
 ## FEWER REPEATS IN READING, LISTENING AND MOCKS (received 2026-12-27, night; the user is asleep)
 
 Four parts in order, each live before the next one starts, without asking. Branch `content-questions`. At most 2 subagents, on Sonnet.
@@ -11,7 +19,7 @@ Four parts in order, each live before the next one starts, without asking. Branc
 - [x] Part 3: short lessons, and topic chapters with 10 of up to 24 questions ("Part 3, as built" below). Tag `before-topic-rounds`. Live 2026-12-27 03:14 as `0f770cb`, 57 of 57 live tests pass
 - [x] Part 4: N3, N2, N1: exam-only sets for one mock; twice the practice at N3 ("Part 4, as built" below). Tag `before-n3-n1-texts`. Live 2026-12-27 12:05 as `3689bac`, 57 of 57 live tests pass
 
-**Where to continue:** nothing is open. Later, if someone needs it: the double practice for N2 and N1 (below). An idea, not decided: a wide table in a reading notice slides sideways on a phone, but does not fade at the side as the topic tables do (`SideScroll` in `src/components/study.tsx`).
+**Where to continue:** nothing is open. Later, if someone needs it: the double practice for N2 and N1 (below).
 
 ### Part 4, as built
 
@@ -27,7 +35,7 @@ What the user decided on 2026-12-27: the exam sets for N3, N2 and N1, the N3 dou
 - Six old readings {何|なに}でも in `content/drills/n1–n3.json` are now なんでも.
 - **Size of the offline copy**: the new texts add 222 KB, which made the download of all levels 10.1 MB (the test allows less than 10). The files of words (`vocab-*.json`, `conj-*.js`) no longer hold the plain text of an example beside the one with readings: `src/lib/plainExample.ts` puts it back when they load, and copies saved by an older version still work. Now about 9.9 MB, so the next big batch of content needs another saving first.
 - **Line breaks**: のぞき込む, じゃま, つかまえる, かざる, においません and 〜たいものだ stay whole (`WHOLE` in `src/lib/squares.ts`); of all the texts on the site only the seven new places changed.
-- **Seen, not changed**: seven older example sentences read 二十キロ, 三十ページ, 三十パーセント, 十センチ with じゅう (じゅっ is the usual reading), and one 一区画 with いち (`python ../p4/badread.py` lists them).
+- Seven older example sentences read 十 before a counter as じゅう; corrected in the next round ("Notice tables and 十" below).
 
 ### Part 1, as built
 

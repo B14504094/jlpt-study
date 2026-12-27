@@ -1,8 +1,13 @@
 import { useState } from 'react'
 import { useT } from '../i18n/index.ts'
+import { stripFurigana } from '../lib/furigana.ts'
 import type { PassageView } from '../lib/types.ts'
 import { Ja, type Blanks } from './Ja.tsx'
 import { Loc, Name } from './Loc.tsx'
+import { SideScroll } from './ui.tsx'
+
+/** A cell with more characters gets some width of its own in a table that has to slide in any case. */
+const LONG_CELL = 12
 
 /** A notice, timetable or price list for information retrieval. */
 export function NoticeBlock({ notice }: { notice: NonNullable<PassageView['notice']> }) {
@@ -13,29 +18,31 @@ export function NoticeBlock({ notice }: { notice: NonNullable<PassageView['notic
         <Ja key={i} text={l} block className="leading-loose" />
       ))}
       {notice.table && (
-        <div className="mt-2 overflow-x-auto">
-          <table className="w-full border-collapse text-left">
-            <thead>
-              <tr>
-                {notice.table.head.map((h, i) => (
-                  <th key={i} className="whitespace-nowrap border border-edge bg-shade px-2 py-1 font-semibold">
-                    <Ja text={h} />
-                  </th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {notice.table.rows.map((row, i) => (
-                <tr key={i}>
-                  {row.map((c, j) => (
-                    <td key={j} className="whitespace-nowrap border border-edge px-2 py-1 align-top">
-                      <Ja text={c} />
-                    </td>
+        <div className="-mx-1 mt-2 sm:mx-0">
+          <SideScroll label={stripFurigana(notice.title)}>
+            <table className="notice-table">
+              <thead>
+                <tr>
+                  {notice.table.head.map((h, i) => (
+                    <th key={i}>
+                      <Ja text={h} narrow="cell" />
+                    </th>
                   ))}
                 </tr>
-              ))}
-            </tbody>
-          </table>
+              </thead>
+              <tbody>
+                {notice.table.rows.map((row, i) => (
+                  <tr key={i}>
+                    {row.map((c, j) => (
+                      <td key={j} className={stripFurigana(c).length > LONG_CELL ? 'is-long' : undefined}>
+                        <Ja text={c} narrow="cell" />
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </SideScroll>
         </div>
       )}
     </div>

@@ -172,7 +172,7 @@ button {
   }
 }
 /* In a table the column gets the width of its longest word instead. */
-.topic-table :lang(ja) {
+:is(.topic-table, .notice-table) :lang(ja) {
   overflow-wrap: normal;
 }
 body {

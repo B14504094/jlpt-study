@@ -17,7 +17,7 @@ interface JaProps {
   className?: string
   block?: boolean
   /** In a narrow column: a line may also break at the joints of a phrase (書いて|ください). */
-  narrow?: boolean
+  narrow?: Narrow
   /** The blanks of the text, each under what stands between its brackets: a space, or its number in a longer text. */
   blanks?: Blanks
 }
