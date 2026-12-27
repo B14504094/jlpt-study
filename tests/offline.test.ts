@@ -181,6 +181,8 @@ describe('which files wait for their level to be opened', () => {
     expect(laterLevel('assets/n5/vocab-3-abc.js')).toBeUndefined()
     expect(laterLevel('assets/n2/outline-abc.js')).toBeUndefined()
     expect(laterLevel('assets/n2/path-abc.js')).toBeUndefined()
+    // The verbs for the drill are in the files of the lessons too.
+    expect(laterLevel('assets/n2/conj-abc.js')).toBeUndefined()
     expect(laterLevel('assets/index-abc.js')).toBeUndefined()
   })
 

@@ -10,6 +10,7 @@ import { copiesOf, type DataFile } from '../lib/dataFiles.ts'
 import { fetchJson, importFile } from '../lib/loadFile.ts'
 import { LEVEL_CACHE } from '../lib/offline.ts'
 import { putPlainBack } from '../lib/plainExample.ts'
+import { conjugates } from '../lib/conjugates.ts'
 import type { Level, VocabItem } from './schema.ts'
 
 export type PackKind = keyof typeof packs
@@ -66,6 +67,20 @@ export async function loadLesson<T>(kind: PackKind, level: Level, lesson: number
  */
 export const loadLevelFile = <T>(name: string, level: Level, load: () => Promise<T>, optional = false): Promise<T> =>
   importFile(load, { saved: async () => (await savedBefore({ code: codeOf(level), name }))?.[0] as T | undefined, optional })
+
+/**
+ * The verbs and adjectives of a level. Their file only repeats words of the lessons (so that the drill need not load all of
+ * those), and is not in the copy for offline use: without a connection they come from the saved lessons.
+ */
+export const loadVerbs = (level: Level, load: () => Promise<VocabItem[]>): Promise<VocabItem[]> =>
+  importFile(load, {
+    saved: async () => {
+      const code = codeOf(level)
+      const lessons = await savedBefore({ code, name: 'vocab', lessons: [1, lessonsOf('vocab', level).length] })
+      if (lessons) return (Object.values(lessons) as VocabItem[][]).flat().filter(conjugates)
+      return (await savedBefore({ code, name: 'conj' }))?.[0] as VocabItem[] | undefined
+    },
+  })
 
 /** What an earlier version saved of this file, by lesson (0: a file without lessons); undefined unless all of it is there. */
 async function savedBefore(want: DataFile): Promise<Lessons | undefined> {

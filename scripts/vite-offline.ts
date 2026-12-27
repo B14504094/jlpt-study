@@ -13,9 +13,12 @@ import type { Plugin } from 'vite'
 /** Saved on the first visit: the app, the topic pages, N5, and every level's outline and path (Home, the level pages). */
 export const PRECACHE = ['*.{js,css,html,svg,png,json}', 'assets/*.{js,css}', 'assets/n5/*.{js,json}', 'assets/n[1-4]/{outline,path}-*.js']
 
-/** A file of a level that is not saved on the first visit; its level. */
+/**
+ * A file of a level that is not saved on the first visit; its level. (None: the verbs and adjectives for the drill, which are
+ * in the files of the lessons as well: src/data/packs.ts takes them from there when there is no connection.)
+ */
 export function laterLevel(file: string): string | undefined {
-  const m = /^assets\/(n[1-4])\/(?!(?:outline|path)-)[^/]+\.(?:js|json)$/.exec(file)
+  const m = /^assets\/(n[1-4])\/(?!(?:outline|path|conj)-)[^/]+\.(?:js|json)$/.exec(file)
   return m?.[1].toUpperCase()
 }
 
