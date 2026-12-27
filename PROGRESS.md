@@ -2,6 +2,75 @@
 
 Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with every module** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study): foundations (kana, pronunciation, sentence basics), kanji, vocabulary, grammar, conjugation, the core and expression topics, reading, listening, the JLPT guide, a timed mock exam (N4 adds 用法 usage items, N2 adds 語形成 word formation) and the study path. All five levels are done; what is left is native review (see "For native review" under each phase).
 
+## CALM REVIEWS, SOUND, LEVEL BELOW, GRAMMAR, SMALL THINGS (received 2026-12-28 01:05, night; the user is asleep)
+
+Verbatim, from the user. **Where to continue is in "State" right below the request.**
+
+> Five parts. I am asleep, so do not stop to ask me anything. Do them in order, put each one live, then start the next without waiting. If a part is already done or started, do not do it twice. If something is unclear, choose the safer way and write it in the report. At most 2 subagents, on Sonnet.
+>
+> PART 1: CALM REVIEWS
+> Now Home says 「333 個該複習了」, the review page says 「今天有 333 張卡片待複習」, and the tabs show 99+. A learner with 21 new cards a day can never clear that.
+> 1. Never show how many reviews or mistakes are waiting: not on Home, the review page, the mistakes button or the tabs. A tab shows only a small dot when there is something.
+> 2. Home says 「今日複習」 with its button. One round of 20 is enough for a day. Then: 「今天的複習完成了」, with a quiet 「再複習一輪」. Home stays quiet about reviews until tomorrow. In Settings, the size of the daily round: 20 (default), 30 or 40.
+> 3. Choose the 20 well: forgotten ones first, then those most likely to be forgotten soon (how late compared with their interval), not simply the oldest. All levels mixed.
+> 4. A right answer that comes late counts for the days that really passed, so its next interval is longer.
+> 5. Lesson practice starts with 3 due cards from earlier lessons, multiple choice only, with a small label 「複習」. They come on top of the lesson's own questions and do not change when the lesson is finished. None if nothing is due.
+> 6. Nobody loses cards, dates or mistakes.
+>
+> PART 2: NATURAL AND ACCURATE SOUND
+> A. Better device voice, first and quickly (src/lib/speech.ts):
+> 1. Rank the Japanese voices instead of taking the first offline one: natural and online voices first (names with Natural, Online, Google, Siri, Enhanced, Premium), old offline ones last. If an online voice fails or there is no network, use the offline one.
+> 2. In conversations use a real male and a real female voice when the device has both. With only one voice, change the pitch only a little (0.85 to 1.15), never 0.6 or 1.5.
+> 3. The voice must read what our furigana says. Where a kanji word can be read in more than one way (今日, 行って, 一日, 辛い, 方, 人気, 上手, 何), send that word in kana.
+> 4. Settings: a list to choose the voice, with 「測試語音」.
+> B. Recorded audio with VOICEVOX:
+> 1. You may download the VOICEVOX engine for Windows, only from the official VOICEVOX releases on GitHub, and run it on this PC, outside the repo. Nothing else gets installed without need. If it does not work here, stop B, keep A, and tell me.
+> 2. Before choosing voices, read the VOICEVOX terms and the terms of each voice on their official pages. Use only voices that allow a free public website with a credit. Choose calm, clear adult voices, not cartoon ones: one narrator, two women, two men. Put the credits and links on the About page.
+> 3. Accuracy: compare the reading the engine returns with our own furigana for every line, and correct it with its kana notation when they differ. Check the pitch accent of words with an open accent dictionary (check its licence first), above all pairs like 箸／橋 and 雨／飴. Keep the corrections in a file. Questions end with a rising tone. Normal speed for N3 to N1, a little slower for N5 and N4, never dragged.
+> 4. Order: N5 and N4 listening and mocks; N5 and N4 words; N5 and N4 example sentences; then the same for N3, N2 and N1 if there is time. One script makes only the missing or changed files, so it can run again after new content.
+> 5. Files: small mono MP3, one per line or word, with names that change only when the text changes, so each file is committed once. The whole site stays under 500 MB. Audio is not part of the 10 MB offline copy: a file loads when it is needed and is kept after it was played once. The next line of a conversation loads ahead, so there is no gap.
+> 6. With a recording the site uses it; without one it uses the device voice from A. Listening now also works on devices without a Japanese voice. The speed buttons keep the pitch natural.
+> 7. Listen check: turn at least 200 files back into text with a free offline speech recogniser, compare with our readings, and fix what differs. List for me 10 files to listen to myself, from easy to hard.
+>
+> PART 3: THE LEVEL BELOW COMES BACK
+> 1. In N4, N3, N2 and N1, about a quarter of every review step on the path asks about the level below: words, grammar and kanji mixed, due or wrong ones first. In all levels, due cards also come before other questions there. A review is not longer than before.
+> 2. Someone who started at a higher level has no history below it. Give them the most common words and grammar of the level below.
+> 3. The checkpoint of each level gets a few questions from the level below too. Its pass mark stays the same.
+> 4. Mark these questions with a small level label, for example 「N5」.
+> 5. A wrong answer goes to the mistakes list and the normal reviews. It does not reopen a finished step.
+> 6. The Chinese-reader version never gets kanji questions that it hides.
+>
+> PART 4: MISSING GRAMMAR
+> Add these points to a fitting existing lesson. Each gets the usual explanation, a comparison with Chinese where Chinese misleads, two or three examples, audio, and enough questions that the lesson still lasts at least 5 rounds.
+> - N5: 〜たほうがいい／〜ないほうがいい, basic advice only, after the た and ない forms. The N4 point stays and becomes the deeper one (when it sounds too strong, 〜たらどうですか).
+> - N5: どうやって, in the question word chapter about how and why. Now it is only in N4.
+> - N3: 〜ごとに (compare with おきに and たびに), 〜てごらん, 〜に見える.
+> - N2: 〜末に (compare with あげく), 〜のもとで, 〜だけましだ, 〜てまで.
+> - N1: 〜ようにも〜ない, 〜はいざ知らず.
+> If one is already taught under another spelling, leave it and tell me. A finished lesson stays finished; the new point shows a small 「新」. Then keep a checklist of the common grammar of each level in content/, and let npm run validate fail if a pattern on it is not taught in that level or below.
+>
+> PART 5: SMALL THINGS
+> 1. Result page: the percentage counts only answered questions. Skipped ones are shown next to it, not as wrong. If fewer than 5 were answered, show no percentage.
+> 2. Home: hide 「再學幾天就能估算」 until there is a real estimate. The JLPT date stays.
+>
+> QUALITY AND TESTS
+> - All new text and questions go through the two judges with planted bad items. Exactly one right answer. Only words and grammar taught by then: npm run audit:taught stays at zero.
+> - Simulate 90 days: 21 new cards a day, one review round and 3 lessons a day. Compare how much is remembered before and after Part 1, and put both numbers in the report. It must be clearly better.
+> - Sound tests: recording present, recording missing, no Japanese voice, offline after one play, a slow phone, leaving the page while it plays, iPhone (sound only after a tap).
+> - Test learners: brand new; half through N5 with 333 cards due; finished N5 and now in N4; placed into N4 or N3 with no history below; both reader versions; an old save in the middle of a review.
+> - The offline copy without audio stays under 10 MB (it is 9.9 now), so first save space somewhere without removing content.
+> - 360x640 and 1452x900, light and dark, Chinese and English: no split words, no sideways scroll, nothing moves on Home while it loads.
+>
+> RULES
+> - Tag before each part. All tests pass, deploy, run the live smoke suite once per part, roll back if it fails. If a part fails twice, roll it back, note why and go on. Never force-push.
+> - Keep all ids and everyone's saved progress working. Do not change the study buddy.
+> - Commit often and update PROGRESS.md as you go. If tokens run out, nothing half-finished may be live, and PROGRESS.md must say exactly where to continue.
+> - Final report: short, plain words. Give the two memory numbers, which voices were chosen and their terms, how many files were made and their size, how many readings had to be corrected, where each new grammar point went, and anything left out. Include phone screenshots of Home before and after the daily review.
+
+**State**
+
+- [ ] Part 1 (tag `before-calm-reviews`) - [ ] Part 2A (tag `before-device-voice`) - [ ] Part 2B (tag `before-recordings`) - [ ] Part 3 (tag `before-level-below`) - [ ] Part 4 (tag `before-missing-grammar`) - [ ] Part 5 (tag `before-small-things-2`)
+
 ## NOTICE TABLES AND 十 BEFORE A COUNTER (received 2026-12-27; tag `before-notice-tables`)
 
 - [x] Live 2026-12-27 12:39 as `22ba58c`, 57 of 57 live tests pass. (The tag is the live commit before it, `3689bac`.)
