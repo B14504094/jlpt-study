@@ -5,7 +5,7 @@ import { LEVELS, type Level } from '../data/schema.ts'
 import { ExportSchema } from '../lib/backup.ts'
 import { afterOpening } from '../lib/lastLevel.ts'
 import { NEW_PARTS } from '../lib/path.ts'
-import { dayKey, dayNumber, review, type Card, type Grade } from '../lib/srs.ts'
+import { dayKey, dayNumber, review, type Card, type DailyRound, type Grade } from '../lib/srs.ts'
 import type { StepDays } from '../lib/stepDays.ts'
 import { safeStorage, syncAcrossTabs, type SyncStorage } from './safeStorage.ts'
 
@@ -47,6 +47,8 @@ export interface ProgressState {
   last?: Level
   /** The day each study-path step was first finished for real (lib/stepDays.ts), for the estimate of when a level is finished. */
   stepDays?: StepDays
+  /** Today's round of reviews (or that of the last day with one). */
+  round?: DailyRound
 }
 
 export interface DoneRecord {
@@ -71,11 +73,12 @@ export const EMPTY_PROGRESS: ProgressState = {
   speed: {},
   last: undefined,
   stepDays: undefined,
+  round: undefined,
 }
 
 interface ProgressActions {
-  /** Record one answer for each item: updates SRS, the streak and the mistakes list. `level`: in a lesson of it. */
-  answer: (itemIds: string[], grade: Grade, opts?: { clearMistake?: boolean; kind?: string; level?: Level }) => void
+  /** Record one answer for each item: updates SRS, the streak and the mistakes list. `level`: in a lesson of it; `round`: in the daily round of reviews. */
+  answer: (itemIds: string[], grade: Grade, opts?: { clearMistake?: boolean; kind?: string; level?: Level; round?: boolean }) => void
   /** A lesson or path step of this level was studied (not a review or a quiz, which mix levels). */
   studied: (level: Level) => void
   /** Count a day of study without touching the cards (a test, a reading or listening item). */
@@ -96,13 +99,15 @@ interface ProgressActions {
   unskipStep: (...keys: string[]) => void
   /** Keep the days of steps finished for real. A day that is there stays: it is the first one. */
   keepStepDays: (found: StepDays) => void
+  /** The daily round of reviews was finished. */
+  finishRound: () => void
   replace: (state: ProgressState) => void
   reset: () => void
 }
 
 export const PROGRESS_KEY = 'jlpt.progress.v1'
 
-const FIELDS = ['cards', 'mistakes', 'days', 'checkpoints', 'unlocked', 'conj', 'done', 'skipped', 'speed', 'last', 'stepDays'] as const
+const FIELDS = ['cards', 'mistakes', 'days', 'checkpoints', 'unlocked', 'conj', 'done', 'skipped', 'speed', 'last', 'stepDays', 'round'] as const
 
 /** The fields of a saved state that pass the same checks as an imported file; the rest fall back to empty. */
 function validFields(saved: unknown): { good: Partial<ProgressState>; bad: boolean } {
@@ -127,6 +132,8 @@ function validFields(saved: unknown): { good: Partial<ProgressState>; bad: boole
   }
   return { good: good as Partial<ProgressState>, bad }
 }
+
+const roundOf = (r: DailyRound | undefined, day: string): DailyRound => (r?.day === day ? r : { day, n: 0 })
 
 const backedUp = new Set<string>()
 
@@ -178,7 +185,7 @@ export const useProgress = create<ProgressState & ProgressActions>()(
             if (grade < 3) mistakes[id] = { n: (mistakes[id]?.n ?? 0) + 1, at: Date.now(), ...(opts?.kind && { t: opts.kind }) }
             else if (opts?.clearMistake) delete mistakes[id]
           }
-          return { cards, mistakes, days: { ...s.days, [key]: (s.days[key] ?? 0) + 1 }, ...(opts?.level && { last: opts.level }) }
+          return { cards, mistakes, days: { ...s.days, [key]: (s.days[key] ?? 0) + 1 }, ...(opts?.level && { last: opts.level }), ...(opts?.round && { round: { ...roundOf(s.round, key), n: roundOf(s.round, key).n + 1 } }) }
         }),
       studied: (level) => {
         if (get().last !== level) set({ last: level })
@@ -243,6 +250,7 @@ export const useProgress = create<ProgressState & ProgressActions>()(
           return { skipped }
         }),
       keepStepDays: (found) => set((s) => ({ stepDays: { ...found, ...s.stepDays } })),
+      finishRound: () => set((s) => ({ round: { ...roundOf(s.round, dayKey()), done: true } })),
       replace: (state) => set({ ...EMPTY_PROGRESS, ...state }),
       reset: () => set({ ...EMPTY_PROGRESS }),
     }),
@@ -265,6 +273,6 @@ export const useProgress = create<ProgressState & ProgressActions>()(
 syncAcrossTabs(PROGRESS_KEY, () => useProgress.persist.rehydrate(), true)
 
 export function pickProgress(s: ProgressState): ProgressState {
-  const { cards, mistakes, days, checkpoints, unlocked, conj, done, skipped, speed, last, stepDays } = s
-  return { cards, mistakes, days, checkpoints, unlocked, conj: conj ?? {}, done: done ?? {}, skipped: skipped ?? {}, speed: speed ?? {}, last, stepDays }
+  const { cards, mistakes, days, checkpoints, unlocked, conj, done, skipped, speed, last, stepDays, round } = s
+  return { cards, mistakes, days, checkpoints, unlocked, conj: conj ?? {}, done: done ?? {}, skipped: skipped ?? {}, speed: speed ?? {}, last, stepDays, round }
 }

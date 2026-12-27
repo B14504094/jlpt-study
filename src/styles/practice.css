@@ -208,6 +208,18 @@
     }
   }
 
+  /* What a question is that is not of this lesson. */
+  .q-label {
+    margin-bottom: 0.5rem;
+  }
+  .q-label span {
+    border-radius: 2px;
+    background: var(--color-shade);
+    padding: 0.125rem 0.5rem;
+    color: var(--color-soft);
+    font-size: 0.8125rem;
+    font-weight: 600;
+  }
   .q-do {
     margin-bottom: 0.875rem;
     color: var(--color-soft);

@@ -109,7 +109,7 @@ test('Mistakes and Review load only the levels of their items', { tag: '@live' }
   await page.goto('./#/mistakes')
   await expect(page.getByTestId('mistakes-list')).toBeVisible()
   await page.goto('./#/review')
-  await expect(page.getByTestId('review-count')).toBeVisible()
+  await expect(page.getByTestId('review-start')).toBeVisible()
   await page.waitForLoadState('networkidle')
   const one = await measure2()
   expect(one.js, one.list).toBeLessThan(2_400_000)

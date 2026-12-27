@@ -3,6 +3,7 @@ import { createJSONStorage, persist } from 'zustand/middleware'
 import { CITIES, type City } from '../lib/exams.ts'
 import type { TypeScope } from '../lib/jlptFormat.ts'
 import type { Reader } from '../lib/readerPath.ts'
+import { ROUND_SIZES, type RoundSize } from '../lib/srs.ts'
 import { safeStorage, syncAcrossTabs } from './safeStorage.ts'
 
 /** `unlearned`: readings only over kanji not yet learned in a kanji lesson (components/knownKanji.ts). */
@@ -44,6 +45,8 @@ export interface SettingsState {
   estimate: boolean
   /** Where the learner takes the JLPT; not there until they choose (lib/exams.ts guesses). */
   examCity?: City
+  /** Cards in the daily round of reviews. */
+  roundSize: RoundSize
 }
 
 export const DEFAULT_SETTINGS: SettingsState = {
@@ -60,6 +63,7 @@ export const DEFAULT_SETTINGS: SettingsState = {
   kinds: 2,
   reader: 'other',
   estimate: true,
+  roundSize: '20',
 }
 
 /** Kinds added since a save: with only the exam's types chosen, the ones that are not the exam's are off. */
@@ -80,7 +84,7 @@ export function mergeSaved<S extends SettingsState>(saved: unknown, current: S):
   const typeScope: TypeScope = s.typeScope === 'jlpt' ? 'jlpt' : 'all'
   const reader = s.reader === 'chinese' ? 'chinese' : 'other'
   const examCity = CITIES.find((c) => c === s.examCity)
-  return { ...current, ...s, lang: s.lang === 'en' || s.lang === 'zh-Hant' ? s.lang : null, offTypes: knowKinds(offTypes, typeScope, s.kinds), typeScope, kinds: 2, reader, estimate: s.estimate !== false, examCity }
+  return { ...current, ...s, lang: s.lang === 'en' || s.lang === 'zh-Hant' ? s.lang : null, offTypes: knowKinds(offTypes, typeScope, s.kinds), typeScope, kinds: 2, reader, estimate: s.estimate !== false, examCity, roundSize: ROUND_SIZES.find((n) => n === s.roundSize) ?? '20' }
 }
 
 export const useSettings = create<SettingsState & SettingsActions>()(
@@ -96,7 +100,7 @@ export const useSettings = create<SettingsState & SettingsActions>()(
 syncAcrossTabs(SETTINGS_KEY, () => useSettings.persist.rehydrate())
 
 export function pickSettings(s: SettingsState): SettingsState {
-  const { lang, showBoth, furigana, romaji, theme, unlockAll, timer, listenRate, offTypes, typeScope, reader, estimate, examCity } = s
+  const { lang, showBoth, furigana, romaji, theme, unlockAll, timer, listenRate, offTypes, typeScope, reader, estimate, examCity, roundSize } = s
   return {
     lang,
     showBoth,
@@ -112,5 +116,6 @@ export function pickSettings(s: SettingsState): SettingsState {
     reader: reader === 'chinese' ? 'chinese' : 'other',
     estimate: estimate !== false,
     ...(examCity && { examCity }),
+    roundSize: roundSize ?? '20',
   }
 }

@@ -63,6 +63,8 @@ export interface SessionProps {
   /** Has every question of the lesson been asked? Then the end says so, and `next` leads on. */
   allAsked?: () => boolean
   next?: ReactNode
+  /** The daily round of reviews: what its end says, and whether there is another round. */
+  round?: { title: string; again?: string }
 }
 
 interface Result {
@@ -100,7 +102,7 @@ function isSavedSession(s: SavedSession | undefined): s is SavedSession {
  * Runs a practice session: one question at a time with feedback, then a summary. Any question can be skipped (the
  * button, or S): its answer is shown, and nothing is recorded in spaced repetition or the mistakes list.
  */
-export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, onRestart: restart, level, track = true, onComplete, renderMissed, summary, note, allAsked, next: nextStep }: SessionProps) {
+export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, onRestart: restart, level, track = true, onComplete, renderMissed, summary, note, allAsked, next: nextStep, round: daily }: SessionProps) {
   const t = useT()
   const lang = useLang()
   const answer = useProgress((s) => s.answer)
@@ -170,7 +172,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
     deck?.onResult(index, correct)
     remember(question, correct ? 'right' : 'wrong')
     // Untracked answers still count towards the day's streak.
-    answer(itemIds, gradeFromAnswer(correct), { clearMistake, kind: practiceType(question), level })
+    answer(itemIds, gradeFromAnswer(correct), { clearMistake, kind: practiceType(question), level, round: !!daily })
     // Conjugation questions also count towards the accuracy of their form.
     const form = conjKeyOf(question)
     if (form) recordConj(form, correct)
@@ -248,13 +250,15 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
     const correct = results.filter((r) => r.correct).length
     const skipped = results.filter((r) => r.skipped).length
     const missed = [...new Set(results.flatMap((r) => r.missedIds))]
-    // The main button goes on once enough was right, and repeats the practice until then.
-    const passed = correct >= results.length * PASS_SHARE
+    // The main button goes on once enough was right, and repeats the practice until then. (The cards of other lessons at
+    // its start do not count for that. After the daily round of reviews, it is always enough.)
+    const own = deck ? results : results.filter((_, i) => questions[i]?.label !== 'review')
+    const passed = !!daily || own.filter((r) => r.correct).length >= own.length * PASS_SHARE
     // Every question of the lesson was asked: on to the next step, or to what was wrong.
     const all = !!allAsked?.()
-    const again = (
+    const again = (!daily || daily.again) && (
       <Button variant={passed ? 'secondary' : 'primary'} onClick={onRestart}>
-        {t('practice.summary.again')}
+        {daily?.again ?? t('practice.summary.again')}
       </Button>
     )
     const leave = (all && nextStep) || (
@@ -265,7 +269,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
     return (
       <div data-testid="session-summary">
         <Result
-          title={t('practice.summary.title')}
+          title={daily?.title ?? t('practice.summary.title')}
           value={`${Math.round((correct / results.length) * 100)}%`}
           buddy={{ score: Math.round((correct / results.length) * 100), practice: true, praised: correct === results.length }}
           note={
@@ -399,6 +403,11 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
       }
     >
       <div key={q.qid} data-testid="question" data-kind={q.kind} data-type={practiceType(q)} data-items={q.itemIds.join(",")}>
+        {q.label && (
+          <p className="q-label">
+            <span data-testid="q-label">{t('q.label.review')}</span>
+          </p>
+        )}
         {q.kind === 'mc' && (
           <McView
             q={q}
@@ -498,7 +507,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
             grammar={g}
             revealed={feedback !== null}
             onGrade={(grade: Grade) => {
-              answer(q.itemIds, grade, { clearMistake, level })
+              answer(q.itemIds, grade, { clearMistake, level, round: !!daily })
               remember(q, grade >= 3 ? 'right' : 'wrong')
               setResults((r) => [...r, { correct: grade >= 3, missedIds: grade >= 3 ? [] : q.itemIds }])
               next()

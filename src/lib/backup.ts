@@ -9,7 +9,7 @@ import type { SettingsState } from '../store/settings.ts'
 import type { AskedMap } from './asked.ts'
 import { CITIES } from './exams.ts'
 import type { TextMap } from './seenTexts.ts'
-import { MIN_EASE, dayNumber } from './srs.ts'
+import { MIN_EASE, ROUND_SIZES, dayNumber } from './srs.ts'
 
 const levelSchema = z.enum(LEVELS)
 const cardSchema = z.object({
@@ -49,6 +49,8 @@ export const ExportSchema = z.object({
       // The line on Home about when a level is finished, and the city of the exam; added with the estimate.
       estimate: z.boolean(),
       examCity: z.enum(CITIES),
+      // Cards in the daily round of reviews; added with it.
+      roundSize: z.enum(ROUND_SIZES),
     })
     .partial()
     .optional(),
@@ -89,6 +91,8 @@ export const ExportSchema = z.object({
     last: levelSchema.optional(),
     // The day each study-path step was first finished (lib/stepDays.ts); older exports do not have it.
     stepDays: z.record(z.string(), z.string().regex(/^(\d{4}-\d{2}-\d{2}|-)?$/)).optional(),
+    // The daily round of reviews (lib/srs.ts); older exports do not have it.
+    round: z.object({ day: z.string().regex(/^\d{4}-\d{2}-\d{2}$/), n: z.number().int().min(0), done: z.boolean().optional() }).optional(),
   }),
 })
 export type ExportFile = z.infer<typeof ExportSchema>
@@ -114,6 +118,7 @@ export function buildExport(progress: ProgressState, settings: SettingsState, no
       speed: progress.speed ?? {},
       ...(progress.last && { last: progress.last }),
       ...(progress.stepDays && { stepDays: progress.stepDays }),
+      ...(progress.round && { round: progress.round }),
     },
   }
 }

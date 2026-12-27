@@ -69,7 +69,21 @@ Verbatim, from the user. **Where to continue is in "State" right below the reque
 
 **State**
 
-- [ ] Part 1 (tag `before-calm-reviews`) - [ ] Part 2A (tag `before-device-voice`) - [ ] Part 2B (tag `before-recordings`) - [ ] Part 3 (tag `before-level-below`) - [ ] Part 4 (tag `before-missing-grammar`) - [ ] Part 5 (tag `before-small-things-2`)
+- [ ] Part 1 is live (tag `before-calm-reviews`)
+- [ ] Part 2A (tag `before-device-voice`)
+- [ ] Part 2B (tag `before-recordings`)
+- [ ] Part 3 (tag `before-level-below`)
+- [ ] Part 4 (tag `before-missing-grammar`)
+- [ ] Part 5 (tag `before-small-things-2`)
+
+**Part 1, how it works**
+
+- `src/lib/srs.ts`: a late right answer grows from the days that really passed; `byNeed` = the order of a round (forgotten first, then lateness divided by interval + 3 days, levels mixed by chance); `DailyRound` = `progress.round` (day, answers in it, `done`), kept in the save and in exports, optional, so the save version stays 8. `useRound()` in `src/store/round.ts` is what Home, the tabs and the review page ask.
+- The round is over when its session ends or all its cards were answered. One that was left goes on with the rest. Only answers on the review page count for it. Setting `roundSize` ('20', '30', '40').
+- No page shows how many are waiting; the custom quiz does not say it beside 『我的錯題』 and 『待複習』 either.
+- `src/pages/lead.ts` + `leadQuestion` (`src/lib/practiceSession.ts`): up to three due cards of other lessons, choices only, label `q.label`, at the start of word, grammar and kanji lessons (not conjugation lessons and topics: they are passed by score). They do not count for "enough right" at the end. The lesson never waits more than 3 s for them.
+- `npm run simulate:reviews` (`scripts/lib/memoryModel.ts`, memory of the open FSRS-5 model): 21 new cards, 3 lessons and one round a day, 90 days, 1,890 cards: **75.2 % remembered before, 81.7 % now**. Most of it comes from the cards in the lessons.
+- `scripts/vite-zod-slim.ts` leaves zod's JSON Schema output out of the build (18 kB of the main file).
 
 ## NOTICE TABLES AND 十 BEFORE A COUNTER (received 2026-12-27; tag `before-notice-tables`)
 

@@ -5,6 +5,7 @@ import tailwindcss from '@tailwindcss/vite'
 import { VitePWA } from 'vite-plugin-pwa'
 import { dataChunkName, lessonData } from './scripts/vite-lesson-data.ts'
 import { BUDDY_CACHE, buddyChunkName, buddyOffline, offlineList, PRECACHE } from './scripts/vite-offline.ts'
+import { zodSlim } from './scripts/vite-zod-slim.ts'
 
 // GitHub Pages serves the site from https://<user>.github.io/jlpt-study/
 export const BASE = '/jlpt-study/'
@@ -36,6 +37,7 @@ export default defineConfig({
     // vocabulary, grammar and kanji in files of several lessons (fast content pages on a phone, and few files)
     lessonData(import.meta.dirname),
     offlineList(),
+    zodSlim(),
     VitePWA({
       // 'prompt': an update is applied only when the learner presses the Update button (src/lib/pwa.ts),
       // never by itself in the middle of a test.

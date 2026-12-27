@@ -19,6 +19,7 @@
   "nav.about": "關於",
   "nav.switchLanguage": "切換語言",
   "nav.main": "主選單",
+  "nav.dot": "（有可以練習的內容）",
 
   "common.loading": "載入中…",
   "common.retrying": "連線不穩，正在重新載入…",
@@ -76,7 +77,6 @@
   "reader.other": "看不懂",
   "reader.other.sub": "漢字從頭學：字義、筆順、書寫",
 
-  "home.dueCount": "個該複習了",
   "home.stat.streak": "連續學習 {n} 天",
   "home.stat.words": "學會 {n} 個單字",
   "home.stat.grammar": "學會 {n} 個文法",
@@ -88,7 +88,6 @@
   "home.go.guide": "看說明",
   "home.go.test": "前往測驗",
   "home.readSheet": "讀讀你寫下的文章",
-  "home.reviewNow": "立即複習",
   "home.levels": "級別",
   "home.placement.title": "不是初學者？",
   "home.placement.cta": "程度測驗",
@@ -300,15 +299,21 @@
   "practice.summary.done": "完成",
   "practice.summary.allAsked": "這一課的題目你都做過了。",
   "practice.summary.mistakes": "看我的錯題",
+  "q.label.review": "複習",
 
   "practice.results": "查看結果",
   "practice.details": "詳細說明",
 
   "review.title": "複習",
-  "review.intro": "今天有 {n} 張卡片待複習。",
+  "review.today": "今日複習",
+  "review.done": "今天的複習完成了",
+  "review.again": "再複習一輪",
+  "review.enough": "一天一輪就夠了，剩下的明天再說。",
   "review.none": "目前沒有待複習的內容。去學新的一課，或明天再來吧。",
   "review.start": "開始複習",
   "review.explain": "複習採用間隔重複：已經記住的內容，再次出現的間隔會越來越長。",
+  "settings.round": "每天複習幾張",
+  "settings.round.desc": "每天一輪，先出最需要複習的卡片。",
 
   "mistakes.title": "錯題",
   "mistakes.intro": "這裡列出你答錯的項目。在錯題練習中答對後，該項目就會從清單移除。",

@@ -457,7 +457,7 @@ test.describe('layout', () => {
       await route.continue()
     })
     await page.goto('./#/')
-    await expect(page.getByTestId('stat-due')).toBeVisible({ timeout: 5000 })
+    await expect(page.getByTestId('home-review')).toBeVisible({ timeout: 5000 })
     await expect(page.getByTestId('next-step')).toHaveCount(0)
     // The line says it from the saved days alone.
     await expect(line(page)).toContainText('N5 約 2027')

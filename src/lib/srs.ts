@@ -1,6 +1,8 @@
 /**
  * Spaced repetition (SM-2). Pure functions; time is passed in as a local day number.
  */
+import { shuffle, type Rng } from './rng.ts'
+
 export interface Card {
   /** Ease factor (>= 1.3). */
   ef: number
@@ -51,7 +53,8 @@ export function newCard(today: number): Card {
 /**
  * Apply one review.
  * - grade < 3: the card is forgotten; repetitions restart and it stays due today.
- * - grade >= 3: interval grows 1 → 6 → previous × ease.
+ * - grade >= 3: interval grows 1 → 6 → previous × ease. An answer that comes late counts for the days that really
+ *   passed: known after 20 days instead of 6, the next interval is that of 20 days.
  * The ease factor moves with every answer and never drops below 1.3.
  */
 export function review(card: Card | undefined, grade: Grade, today: number): Card {
@@ -61,11 +64,12 @@ export function review(card: Card | undefined, grade: Grade, today: number): Car
     return { ef, iv: 0, reps: 0, due: today, lapses: c.lapses + 1 }
   }
   const reps = c.reps + 1
+  const late = Math.max(0, today - c.due)
+  const grown = Math.round((c.iv + late) * (grade === 3 ? 1.2 : ef))
   let iv: number
-  if (reps === 1) iv = 1
-  else if (reps === 2) iv = 6
-  else iv = Math.max(c.iv + 1, Math.round(c.iv * ef))
-  if (grade === 3 && reps > 2) iv = Math.max(c.iv + 1, Math.round(c.iv * 1.2))
+  if (reps === 1) iv = Math.max(1, late)
+  else if (reps === 2) iv = late ? Math.max(6, grown) : 6
+  else iv = Math.max(c.iv + 1, grown)
   iv = Math.min(iv, MAX_INTERVAL)
   return { ef, iv, reps, due: today + iv, lapses: c.lapses }
 }
@@ -94,6 +98,32 @@ export function dueIds(cards: Record<string, Card>, today: number, gone?: Readon
     .filter((id) => isDue(cards[id], today))
     .sort((a, b) => cards[a].due - cards[b].due || a.localeCompare(b))
 }
+
+/**
+ * Due cards in the order they need a review: forgotten ones first, then those most likely to be forgotten soon, which is
+ * how late they are compared with their interval. (With a few days added to the interval: a card of one day that is two
+ * days late is not in more danger than one of twenty days that is thirty late.) Among equals it is chance, so that the
+ * levels mix.
+ */
+export function byNeed(cards: Record<string, Card>, ids: readonly string[], today: number, rng: Rng): string[] {
+  const need = (c: Card) => (c.reps === 0 ? 1e6 : 0) + (today - c.due) / (c.iv + 3)
+  return shuffle(ids, rng).sort((a, b) => need(cards[b]) - need(cards[a]))
+}
+
+/** The learner's daily round of reviews: how many cards were answered in it on which day, and whether it was finished. */
+export interface DailyRound {
+  day: string
+  n: number
+  done?: boolean
+}
+/** Cards in a daily round (Settings). */
+export const ROUND_SIZES = ['20', '30', '40'] as const
+export type RoundSize = (typeof ROUND_SIZES)[number]
+
+/** Has today's round been done? One round a day is enough. */
+export const roundDone = (r: DailyRound | undefined, day: string, size: number): boolean => r?.day === day && (!!r.done || r.n >= size)
+/** How many cards today's round still has: after a part of it, the rest; after all of it, another round. */
+export const roundLeft = (r: DailyRound | undefined, day: string, size: number): number => (r?.day === day && !roundDone(r, day, size) ? size - r.n : size)
 
 function round2(n: number): number {
   return Math.round(n * 100) / 100

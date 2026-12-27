@@ -53,8 +53,8 @@ test.describe('Home', () => {
   test('the next step comes first, then the reviews that are due; what is learned is counted', async ({ page }) => {
     await start(page, { lang: 'en', progress: { ...TWO_STEPS, cards: { 'n5-v-0001': card(0), 'n5-v-0002': card(-1), 'n5-v-0003': card(4) } } })
     await page.goto('./#/')
-    await expect(page.getByTestId('stat-due')).toContainText('2')
-    expect(await bottom(page, 'next-step')).toBeLessThan(await bottom(page, 'stat-due'))
+    await expect(page.getByTestId('home-review')).toHaveText(`${en['review.today']}${en['review.start']}`)
+    expect(await bottom(page, 'next-step')).toBeLessThan(await bottom(page, 'home-review'))
     expect(await mainActions(page)).toEqual([en['home.go.lesson']])
     await expect(page.getByTestId('stat-words')).toContainText('3 words')
     await expect(page.getByTestId('stat-grammar')).toHaveCount(0)

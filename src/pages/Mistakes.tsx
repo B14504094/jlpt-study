@@ -120,8 +120,6 @@ function MistakesList({ all }: { all: ItemData }) {
       <div className="actions mb-8">
         <Link to="/mistakes/practice" className={btn('primary')} data-testid="mistakes-practice">
           {t('mistakes.practice')}
-          {t('quiz.sep')}
-          {ids.length}
         </Link>
         <Button
           variant="ghost"

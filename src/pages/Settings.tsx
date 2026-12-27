@@ -6,7 +6,7 @@ import { NEEDS_VOICE, SWITCHABLE, TYPE_LABEL, switchesFor } from '../lib/practic
 import { downloadExport, downloadJson, parseExport } from '../lib/backup.ts'
 import { reportsFile, useReports } from '../lib/reports.ts'
 import { speak, useJapaneseVoice } from '../lib/speech.ts'
-import { dayKey } from '../lib/srs.ts'
+import { ROUND_SIZES, dayKey, type RoundSize } from '../lib/srs.ts'
 import { useAsked } from '../store/asked.ts'
 import { cleanDrill, useDrill, type DrillSettings } from '../store/drill.ts'
 import { pickProgress, useProgress } from '../store/progress.ts'
@@ -140,6 +140,12 @@ export function SettingsPage() {
       </Part>
 
       <BuddySettings />
+
+      <Part title={t('review.title')}>
+        <Row title={t('settings.round')} desc={t('settings.round.desc')}>
+          <Segmented<RoundSize> label={t('settings.round')} value={s.roundSize} onChange={(v) => s.set({ roundSize: v })} options={ROUND_SIZES.map((n) => ({ value: n, label: n }))} />
+        </Row>
+      </Part>
 
       <Part title={t('settings.types')}>
         <Row title={t('quiz.scope')} desc={t('settings.scope.desc')}>

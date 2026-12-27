@@ -62,10 +62,14 @@
     justify-content: space-between;
     gap: 0.5rem 1rem;
   }
-  .home-due strong {
-    font-size: 1.5rem;
-    line-height: 1;
-    font-variant-numeric: tabular-nums;
+  .home-due p {
+    font-size: 1.125rem;
+    font-weight: 700;
+  }
+  .home-due[data-done] p {
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--color-soft);
   }
   .home-list ol {
     border-top: 1px solid var(--color-line);

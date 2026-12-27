@@ -6,8 +6,9 @@ import { downloadExport } from '../lib/backup.ts'
 import { saveOpenedLevel } from '../lib/offline.ts'
 import { applyUpdate, useUpdateAvailable } from '../lib/pwa.ts'
 import { stopSpeaking } from '../lib/speech.ts'
-import { asked, dayKey, dayNumber, dueIds } from '../lib/srs.ts'
+import { asked, dayKey } from '../lib/srs.ts'
 import { pickProgress, useProgress } from '../store/progress.ts'
+import { useRound } from '../store/round.ts'
 import { useStorageStatus } from '../store/safeStorage.ts'
 import { pickSettings, useSettings } from '../store/settings.ts'
 import { levelInAddress } from '../lib/pageLevel.ts'
@@ -50,7 +51,8 @@ interface NavItem {
   to: string
   key: Key
   icon: ReactNode
-  badge?: number
+  /** There is something to do there. */
+  dot?: boolean
   end?: boolean
 }
 
@@ -60,7 +62,6 @@ export function Layout() {
   const lang = useLang()
   const chosen = useSettings((s) => s.lang)
   const setSettings = useSettings((s) => s.set)
-  const cards = useProgress((s) => s.cards)
   const mistakes = useProgress((s) => s.mistakes)
   const location = useLocation()
   const updateAvailable = useUpdateAvailable()
@@ -101,23 +102,21 @@ export function Layout() {
   }, [location.pathname, location.search])
 
   const gone = goneIds(useSettings((s) => s.reader))
-  const due = dueIds(cards, dayNumber(), gone).length
+  const round = useRound()
   const items: NavItem[] = [
     { to: '/', key: 'nav.home', icon: <HomeIcon />, end: true },
-    { to: '/review', key: 'nav.review', icon: <ReviewIcon />, badge: due },
-    { to: '/mistakes', key: 'nav.mistakes', icon: <MistakeIcon />, badge: asked(Object.keys(mistakes), gone).length },
+    { to: '/review', key: 'nav.review', icon: <ReviewIcon />, dot: round.due.length > 0 && !round.done },
+    { to: '/mistakes', key: 'nav.mistakes', icon: <MistakeIcon />, dot: asked(Object.keys(mistakes), gone).length > 0 },
     { to: '/learn', key: 'nav.learn', icon: <BookIcon /> },
     { to: '/search', key: 'nav.search', icon: <SearchIcon /> },
     { to: '/settings', key: 'nav.settings', icon: <SettingsIcon /> },
   ]
 
-  // Bottom nav: on the icon's corner. Header nav: an inline pill after the label, so it never covers the text.
-  const badge = (n?: number, inline = false) =>
-    n ? (
-      <span
-        className={`${inline ? 'ml-1 inline-block align-text-top' : 'absolute -right-2.5 -top-1.5'} min-w-4.5 rounded-full bg-act px-1 text-center text-[10px] font-bold leading-4.5 text-on-act`}
-      >
-        {n > 99 ? '99+' : n}
+  // Only that there is something, never how much: on the icon's corner below, after the label at the top.
+  const dot = (on?: boolean, inline = false) =>
+    on ? (
+      <span data-testid="nav-dot" className={`${inline ? 'ml-1 inline-block align-text-top' : 'absolute -right-1 -top-0.5'} h-2 w-2 rounded-full bg-act`}>
+        <span className="sr-only">{t('nav.dot')}</span>
       </span>
     ) : null
 
@@ -149,7 +148,7 @@ export function Layout() {
               >
                 <span>
                   {t(it.key)}
-                  {badge(it.badge, true)}
+                  {dot(it.dot, true)}
                 </span>
               </NavLink>
             ))}
@@ -258,7 +257,7 @@ export function Layout() {
             >
               <span className="relative text-lg">
                 {it.icon}
-                {badge(it.badge)}
+                {dot(it.dot)}
               </span>
               {t(it.key)}
             </NavLink>

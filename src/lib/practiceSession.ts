@@ -433,6 +433,24 @@ export function harderReview(v: VocabItem, prefs: TypePrefs | undefined, memory:
   return first === flash ? undefined : first
 }
 
+/** Due cards of other lessons at the start of a lesson's practice. */
+export const LEAD_MAX = 3
+const LEAD_KINDS: readonly VocabKind[] = ['meaning', 'listen', 'synonym', 'kanjiReading', 'context']
+
+/** One of them: a question to choose from about a word, a point, a kanji or a verb form, one not asked lately; none when it has no such question. */
+export function leadQuestion(id: string, lookup: ItemLookup, opts: Pick<PracticeOptions, 'prefs' | 'reader' | 'memory'>, rng: Rng): Question | undefined {
+  const v = lookup.vocab.get(id)
+  const p = lookup.grammar.get(id)
+  const kinds = v && falseFriend(v, opts.reader) && typeAllowed('meaning', opts.prefs) ? LEAD_KINDS.slice(0, 1) : LEAD_KINDS
+  const qs = v
+    ? kinds.map((k) => vocabQuestionOf(k, v, rng, opts.reader))
+    : p
+      ? p.fill.map((f) => grammarFillQuestion(p, f, rng))
+      : [conjQuestionForId(id, lookup.vocab, rng) ?? lookup.other?.(id, rng)]
+  const [best] = oldestFirst(shuffle(qs, rng).filter((q) => q?.kind === 'mc' && typeAllowed(practiceType(q), opts.prefs)) as Question[], opts.memory ?? NO_MEMORY)
+  return best && { ...best, label: 'review' }
+}
+
 /** Has the learner answered every question of this lesson? */
 export function lessonDone(kind: 'vocab' | 'grammar', lesson: readonly VocabItem[] | readonly GrammarPoint[], opts: PracticeOptions, memory: Memory): boolean {
   const rng = mulberry32(1)

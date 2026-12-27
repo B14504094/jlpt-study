@@ -12,6 +12,7 @@ import { buildGrammarPractice, buildVocabPractice, lessonDone, type PracticeOpti
 import { typePrefs } from '../lib/practiceTypes.ts'
 import { stepKanji } from '../lib/readerPath.ts'
 import { useSettings } from '../store/settings.ts'
+import { readResume, useForgetOnUnmount, useRouteKey, writeResume } from '../lib/resume.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { useJapaneseVoice } from '../lib/speech.ts'
 import { isLearned } from '../lib/srs.ts'
@@ -23,6 +24,7 @@ import { PageHeader, btn } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
 import { NextStep } from './StepNav.tsx'
 import { kanjiLessonTitle, kanjiStepEnd, lessonRange } from './Kanji.tsx'
+import { loadLead, type Lead } from './lead.ts'
 import { useVocabLessonLabel } from './vocabLabel.ts'
 
 /** Fewer questions than the shortest usual session. */
@@ -40,20 +42,38 @@ export function PracticePage() {
   const toParam = useSearchParams()[0].get('to')
   const to = kind === 'kanji' ? kanjiStepEnd(lesson, toParam) : undefined
   const reader = useSettings((s) => s.reader)
-  const state = useLoad(level && isKind(kind) ? `practice-${level}-${kind}-${lesson}-${to ?? ''}-${reader}` : undefined, () => loadPractice(level!, { kind: kind as Kind, lesson, to }, reader))
+  const voice = useJapaneseVoice()
+  // A practice that goes on after a reload has the cards of other lessons it began with.
+  const leadKey = useRouteKey('lead')
+  useForgetOnUnmount(leadKey)
+  const newLead = async (ids?: readonly string[]) => {
+    const lead = await loadLead(level!, { kind: kind as Kind, lesson, to }, voice, ids)
+    writeResume(leadKey, lead?.ids)
+    return lead
+  }
+  const state = useLoad(level && isKind(kind) ? `practice-${level}-${kind}-${lesson}-${to ?? ''}-${reader}` : undefined, async () => {
+    const [content, lead] = await Promise.all([loadPractice(level!, { kind: kind as Kind, lesson, to }, reader), newLead(readResume<string[]>(leadKey))])
+    return { content, lead }
+  })
   if (!level || !isKind(kind) || !Number.isInteger(lesson) || lesson < 1) return <NotFound />
   return (
     <Loaded state={state}>
-      {(content) => <PracticeRun key={`${level}-${kind}-${lesson}-${to ?? ''}`} {...content} kind={kind} lesson={lesson} to={to} />}
+      {({ content, lead }) => <PracticeRun key={`${level}-${kind}-${lesson}-${to ?? ''}`} {...content} lead={lead} newLead={newLead} kind={kind} lesson={lesson} to={to} />}
     </Loaded>
   )
 }
 
-function PracticeRun({ data, words, kanjiExtra, strokes, parts, folded, drills, extra, kind, lesson, to }: PracticeContent & PracticeStep) {
+interface RunProps extends PracticeContent, PracticeStep {
+  /** Due cards of other lessons, asked first; `newLead`: others for the next round. */
+  lead?: Lead
+  newLead: () => Promise<Lead | undefined>
+}
+
+function PracticeRun({ data, words, kanjiExtra, strokes, parts, folded, drills, extra, kind, lesson, to, lead: firstLead, newLead }: RunProps) {
   const t = useT()
   const vocabLabel = useVocabLessonLabel()
   const level = data.level
-  const [seed, setSeed] = useState(randomSeed)
+  const [{ seed, lead }, setRound] = useState(() => ({ seed: randomSeed(), lead: firstLead }))
   // Read at build time only: a voice that loads mid-session must not rebuild the questions.
   const voice = useJapaneseVoice()
   const voiceNow = useRef(voice)
@@ -86,14 +106,18 @@ function PracticeRun({ data, words, kanjiExtra, strokes, parts, folded, drills, 
   const points = kind === 'grammar' ? data.grammar.filter((p) => p.lesson === lesson) : []
   // (A step of readers of Chinese has only the kanji that differ from Chinese.)
   const lessonKanji = () => stepKanji({ lesson, to, read: to !== undefined && useSettings.getState().reader === 'chinese' ? true : undefined }, data.kanji)
-  const questions = useMemo(() => {
+  const own = useMemo(() => {
     if (kind === 'vocab') return buildVocabPractice(lessonWords, options(), mulberry32(seed))
     if (kind === 'grammar') return buildGrammarPractice(points, options(), mulberry32(seed))
     return buildKanjiPractice(lessonKanji(), words, kanjiOptions(), mulberry32(seed))
   }, [data, words, kanjiExtra, strokes, parts, folded, drills, extra, kind, lesson, to, seed]) // eslint-disable-line react-hooks/exhaustive-deps
 
+  const questions = useMemo(() => (own.length ? [...(lead?.questions ?? []), ...own] : own), [lead, own])
+  const vocab = useMemo(() => (lead ? new Map([...lead.all.vocab, ...data.vocabById]) : data.vocabById), [lead, data])
+  const grammar = useMemo(() => (lead ? new Map([...lead.all.grammar, ...data.grammarById]) : data.grammarById), [lead, data])
+
   // Only the exam's types (Settings) can leave a lesson with few questions: say so, and where to widen it.
-  const short = useMemo(() => useSettings.getState().typeScope === 'jlpt' && questions.length < MIN_SESSION, [questions])
+  const short = useMemo(() => useSettings.getState().typeScope === 'jlpt' && own.length < MIN_SESSION, [own])
 
   const exitTo = `/level/${level}/${kind}/${lesson}${to ? `?to=${to}` : ''}`
   return (
@@ -113,22 +137,22 @@ function PracticeRun({ data, words, kanjiExtra, strokes, parts, folded, drills, 
       <Session
         key={seed}
         questions={questions}
-        vocab={data.vocabById}
-        grammar={data.grammarById}
+        vocab={vocab}
+        grammar={grammar}
         mode="practice"
         level={level}
         exitTo={exitTo}
         note={
           short && (
             <p className="measure mt-2 text-sm text-soft" data-testid="scope-short">
-              {t('practice.scope.short', { n: questions.length })}{' '}
+              {t('practice.scope.short', { n: own.length })}{' '}
               <Link to="/settings" className="font-semibold text-act underline">
                 {t('nav.settings')}
               </Link>
             </p>
           )
         }
-        onRestart={() => setSeed(randomSeed())}
+        onRestart={() => void newLead().then((lead) => setRound({ seed: randomSeed(), lead }))}
         allAsked={() => {
           const memory = memoryOf(useAsked.getState().map)
           return kind === 'kanji' ? kanjiDone(lessonKanji(), words, kanjiOptions(), memory) : lessonDone(kind, kind === 'vocab' ? lessonWords : points, options(), memory)
@@ -145,7 +169,7 @@ function PracticeRun({ data, words, kanjiExtra, strokes, parts, folded, drills, 
           />
         }
         renderMissed={(id) => {
-          const k = data.kanjiById.get(id)
+          const k = data.kanjiById.get(id) ?? lead?.all.kanji.get(id)
           return k ? <KanjiRow kanji={k} /> : folded.some((f) => f.id === id) ? <MissedKanji id={id} /> : null
         }}
       />

@@ -406,7 +406,7 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
         })}
         {personal.length > 0 && (
           <ul data-testid="group-personal">
-            {personal.map((p) => row(p, labels.short(p), undefined, <span className="pick-note tabular-nums">{t('quiz.items', { n: num(lists[p].length) })}</span>))}
+            {personal.map((p) => row(p, labels.short(p)))}
           </ul>
         )}
       </div>

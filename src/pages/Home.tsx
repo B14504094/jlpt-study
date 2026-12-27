@@ -1,16 +1,17 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
-import { hasContent, goneIds, type Loadable, type LevelOutline } from '../data/index.ts'
+import { hasContent, type Loadable, type LevelOutline } from '../data/index.ts'
 import { LEVELS, type Level, type PathFile, type PathStep } from '../data/schema.ts'
 import { useT, type Key } from '../i18n/index.ts'
 import { homeLevel } from '../lib/homeLevel.ts'
 import { usePersistence } from '../lib/persist.ts'
 import { nextStep, pathStepKey, stepLink, stepState, type PathInput } from '../lib/path.ts'
 import { stageInks } from '../lib/sheet.ts'
-import { dayNumber, dueIds, isLearned } from '../lib/srs.ts'
+import { isLearned } from '../lib/srs.ts'
 import { currentStreak } from '../lib/streak.ts'
 import { useProgress } from '../store/progress.ts'
 import { usePlace } from '../store/movedPath.ts'
+import { useRound } from '../store/round.ts'
 import { useSettings } from '../store/settings.ts'
 import { useQuizRuns } from '../store/quizRuns.ts'
 import { CheckIcon, ChevronRight, LockIcon } from '../components/icons.tsx'
@@ -28,11 +29,8 @@ import { StepTitle, useForgetFinishedSkips, useLearnerPath, usePathInput } from 
 /** Home: the next step of the study path, then the reviews due, then where the learner is on the path. */
 export function HomePage() {
   const t = useT()
-  const due = dueIds(
-    useProgress((s) => s.cards),
-    dayNumber(),
-    goneIds(useSettings((s) => s.reader)),
-  ).length
+  const round = useRound()
+  const reviews = round.done || round.due.length > 0
   const resume = useQuizRuns((s) => s.runs.length > 0)
   const level = useProgress(homeLevel)
   const estimate = useSettings((s) => s.estimate)
@@ -45,16 +43,22 @@ export function HomePage() {
         <OnPath
           state={outline}
           side={
-            (due > 0 || resume) && (
+            (reviews || resume) && (
               <div className="home-side">
-                {due > 0 && (
-                  <section className="home-due" data-testid="stat-due">
-                    <p>
-                      <strong>{due}</strong> {t('home.dueCount', { n: due })}
-                    </p>
-                    <Link to="/review" className={btn('secondary')}>
-                      {t('home.reviewNow')}
-                    </Link>
+                {reviews && (
+                  <section className="home-due" data-testid="home-review" data-done={round.done || undefined}>
+                    <p>{t(round.done ? 'review.done' : 'review.today')}</p>
+                    {!round.done ? (
+                      <Link to="/review" className={btn('secondary')}>
+                        {t('review.start')}
+                      </Link>
+                    ) : (
+                      round.due.length > 0 && (
+                        <Link to="/review" className="quiet">
+                          {t('review.again')}
+                        </Link>
+                      )
+                    )}
                   </section>
                 )}
                 <ResumeQuizCard />
