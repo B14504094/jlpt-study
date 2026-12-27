@@ -44,24 +44,26 @@ for (const width of [320, 360, 390])
       const { lessons } = JSON.parse(await readFile(`src/data/grammar/${level}.json`, 'utf8')) as { lessons: { lesson: number; title: { zhHant: string } }[] }
       expect(lessons.length).toBeGreaterThan(10)
       for (const l of lessons) {
-        // As the page writes it, without the marks for Japanese.
-        const text = `文法 第 ${l.lesson} 課 ‧ ${l.title.zhHant.replace(/\{([^|{}]+)\|[^{}]*\}/g, '$1')}`
+        // (A title that quotes Japanese is more than text on the page: the pages below.)
+        if (/[ぁ-ヿ{]/.test(l.title.zhHant)) continue
+        const text = `文法 第 ${l.lesson} 課 ‧ ${l.title.zhHant}`
         await heading.evaluate((h, text) => (h.textContent = text), text)
         if ((await heading.boundingBox())!.height > 50) two++
         wrong.push(...(await cut(page, '.home-step')))
       }
     }
-    expect(two).toBeGreaterThan(width < 390 ? 20 : 3)
-    // (A quoted Japanese form is one piece on the page itself.)
-    expect(wrong.filter((x) => !/[ぁ-ヿ]\|/.test(x))).toEqual([])
+    expect(two).toBeGreaterThan(width < 390 ? 15 : 0)
+    expect(wrong).toEqual([])
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0)
   })
 
-test('the headings of pages', async ({ page }) => {
+// (Safari would cut the Japanese in a heading that quotes some, so the rule leaves those alone there: src/index.css.)
+test('the headings of pages', async ({ page, browserName }) => {
+  const headings = `main :is(h1, h2, h3)${browserName === 'webkit' ? ':not(:has([lang="ja"]))' : ''}`
   await page.setViewportSize({ width: 360, height: 640 })
   for (const route of ['topic/question-words?level=N5', 'topic/transitivity?level=N4', 'level/N4/grammar/9', 'level/N2/grammar/17', 'about', 'settings', 'progress', 'learn']) {
     await page.goto(`./#/${route}`)
     await expect(page.locator('main h1').first()).toBeVisible()
-    expect(await cut(page, 'main :is(h1, h2, h3)'), route).toEqual([])
+    expect(await cut(page, headings), route).toEqual([])
   }
 })

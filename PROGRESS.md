@@ -74,7 +74,8 @@ Verbatim, from the user. **Where to continue is in "State" right below the reque
 - [x] Part 2B (tag `before-recordings`): the player and all N5 and N4 recordings. Live 2026-12-28 as `bf09ae9`, 58 of 58 live tests pass. (`0274cd9` before it deployed too, but its live suite could not start: it looked for the recordings on disk.) Those of N3, N2 and N1 are made and go live with the next parts
 - [x] Part 3 (tag `before-level-below`). Live 2026-12-28 as `e906c8c`, 58 of 58 live tests pass; see "Part 3, how it works"
 - [x] Part 4 (tag `before-missing-grammar`), with all recordings of N3, N2 and N1. Live 2026-12-28 as `7edb92a`, 58 of 58 live tests pass; see "Part 4, how it works"
-- [x] Part 5 (tag `before-small-things-2`): 1,476 unit tests and 582 browser tests pass; goes live with this commit. See "Part 5, how it works"
+- [x] Part 5 (tag `before-small-things-2`): 1,476 unit tests and 582 browser tests pass. Live 2026-12-28 as `75af29c`, 58 of 58 live tests pass; see "Part 5, how it works"
+- [x] Afterwards: Chinese headings do not end a line inside a word (tag `before-headings`): goes live with this commit
 
 **Part 1, how it works**
 
@@ -127,7 +128,7 @@ Verbatim, from the user. **Where to continue is in "State" right below the reque
 - A step of the path is still finished by the share of **all** its questions, so nobody finishes one by skipping; the text under a review step says so. The checkpoints, the kana test and the mock exams are tests: a blank answer counts as in the exam.
 - The button after a quiz says what comes again: wrong ones, skipped ones, or both.
 - Home (`EstimateLine`): without an estimate only the date of the next JLPT; `#/progress` still says when there will be one.
-- Chinese headings (`h1` to `h3`) end a line after a mark or a space only (`src/index.css`): before, 20 lesson titles on Home were cut inside a word at 360 px (能|力、想法與打算). `e2e/chinese-headings.spec.ts`.
+- Chinese headings (`h1` to `h3`) end a line after a mark or a space only (`src/index.css`; in Safari only those without Japanese): before, 20 lesson titles on Home were cut inside a word at 360 px (能|力、想法與打算). `e2e/chinese-headings.spec.ts`.
 - Tests: `e2e/results.spec.ts`, `e2e/path-lessons.spec.ts` (five right and the rest skipped does not finish a review step), `e2e/progress.spec.ts`, `tests/custom-quiz.test.ts`.
 
 ## NOTICE TABLES AND 十 BEFORE A COUNTER (received 2026-12-27; tag `before-notice-tables`)
