@@ -615,16 +615,16 @@
     ],
     "order": [
       {
-        "prefix": "{今|いま}の{仕事|しごと}は{大変|たいへん}だが、{日曜日|にちようび}に",
+        "prefix": "{今|いま}の{仕事|しごと}は{大変|たいへん}だが、",
         "pieces": [
-          "{休|やす}みが",
-          "{取|と}れる",
-          "だけ",
-          "まし"
+          "{週|しゅう}に",
+          "{二日|ふつか}は",
+          "{休|やす}みが{取|と}れる",
+          "だけ"
         ],
-        "suffix": "だと{思|おも}っている。",
-        "en": "My job is hard, but I tell myself that at least I get Sundays off.",
-        "zhHant": "現在的工作很辛苦，但我想至少星期日還能休息。"
+        "suffix": "ましだと{思|おも}っている。",
+        "en": "My job is hard, but I tell myself that at least I get two days off a week.",
+        "zhHant": "現在的工作很辛苦，但我想至少每週還能休兩天。"
       }
     ]
   }
