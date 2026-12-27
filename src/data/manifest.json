@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26",
+  "generatedAt": "2026-12-27",
   "sources": {
     "jmdictVersion": "3.6.2",
     "jmdictDate": "2026-11-30",
@@ -481,6 +481,22 @@
         "summary": 5,
         "utterance": 6,
         "quick": 12
+      },
+      "more": {
+        "reading": {
+          "short": 6,
+          "medium": 4,
+          "long": 2,
+          "info": 2,
+          "cloze": 2
+        },
+        "listening": {
+          "task": 8,
+          "point": 8,
+          "summary": 5,
+          "utterance": 6,
+          "quick": 12
+        }
       },
       "topics": {
         "particles": {

@@ -21,7 +21,9 @@
  *   g word = English | Chinese                        a note above the options (N3 to N1)
  *   ! why
  *
- * Furigana, the numbers of spoken options and their order (right answers spread evenly) are added here.
+ * Furigana, the numbers of spoken options and their order (right answers spread evenly) are added here. The page shuffles
+ * the options of reading, not those of recordings: at N3 to N1 each place is right equally often over all recordings of
+ * an exam and over the extra practice, the ones that keep their order counted in. (N5 and N4 went live with an even spread within each kind only.)
  */
 import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
@@ -66,7 +68,9 @@ export function numbered(drafts: readonly string[], codes: Codes): string[] {
   return drafts.map((d) => d.replace(/^=([\w-]+) (?!#\d{3} )/gm, (_, kind: string) => `=${kind} #${String(++last[codeOf(kind, codes)]).padStart(3, '0')} `))
 }
 
-export function parseTexts(draft: string, level: string, codes: Codes, tok: Tokenizer): TextSet {
+/** How often each place was right so far, for each number of options and within each kind (recordings at N3 to N1). */
+type Used = Record<string, number[]>
+export function parseTexts(draft: string, level: string, codes: Codes, tok: Tokenizer, used: Used = {}): TextSet {
   const set: TextSet = { passages: [], cloze: [], items: [] }
   const F = (s: string) => furi(s, tok)
   const why = (s: string, w: string): Localized => {
@@ -76,6 +80,29 @@ export function parseTexts(draft: string, level: string, codes: Codes, tok: Toke
   const blocks = draft.replace(/\r/g, '').split(/\n(?==)/).map((b) => b.trim()).filter((b) => b.startsWith('='))
   // Right answers: a, b, c, d in turn, within each kind, starting anywhere.
   const turn: Record<string, number> = {}
+  const pattern = (options: number) => (options === 3 ? [1, 2, 0, 2, 0, 1] : [2, 0, 3, 1, 0, 2, 1, 3])
+  const even = /^N[1-3]$/.test(level)
+  const uses = (key: string, options: number) => (used[key] ??= Array<number>(options).fill(0))
+  const evenPlace = (kind: string, options: number): number => {
+    const all = uses(`${options}`, options)
+    const own = uses(kind, options)
+    const at = all.reduce((a, b) => a + b, 0) % pattern(options).length
+    const next = [...pattern(options).slice(at), ...pattern(options)]
+    const free = next.filter((p) => all[p] === Math.min(...all))
+    return free.find((p) => own[p] === Math.min(...free.map((x) => own[x])))!
+  }
+  const take = (kind: string, options: number, place: number) => {
+    uses(`${options}`, options)[place]++
+    uses(kind, options)[place]++
+  }
+  if (even)
+    for (const b of blocks.filter((x) => /^keep\s*$/m.test(x))) {
+      const kind = b.slice(1, b.indexOf(' '))
+      if (!LISTEN.includes(kind)) continue
+      const printed = /^o (.+)$/m.exec(b)?.[1].split(' / ').map((o) => o.trim()[0])
+      const marks = printed ?? b.split('\n').flatMap((l) => (/^[+-] /.test(l) ? [l[0]] : []))
+      take(kind, marks.length, marks.indexOf('+'))
+    }
   for (const b of blocks) {
     const [head, ...rest] = b.split('\n').map((l) => l.trimEnd()).filter((l) => l && !l.startsWith('//'))
     const m = /^=([\w-]+) #(\d{3}) (.*)$/.exec(head)
@@ -92,8 +119,10 @@ export function parseTexts(draft: string, level: string, codes: Codes, tok: Toke
       const right = options.findIndex((o) => o.right)
       if (options.filter((o) => o.right).length !== 1) throw new Error(`${id}: ${options.filter((o) => o.right).length} right answers`)
       if (keep) return { options: options.map((o) => o.x), answer: right }
-      const places = options.length === 3 ? [1, 2, 0, 2, 0, 1] : [2, 0, 3, 1, 0, 2, 1, 3]
-      const answer = places[(turn[kind] = (turn[kind] ?? -1) + 1) % places.length]
+      const places = pattern(options.length)
+      const spread = even && LISTEN.includes(kind)
+      const answer = spread ? evenPlace(kind, options.length) : places[(turn[kind] = (turn[kind] ?? -1) + 1) % places.length]
+      if (spread) take(kind, options.length, answer)
       const wrong = options.filter((o) => !o.right)
       wrong.splice(answer, 0, options[right])
       return { options: wrong.map((o) => o.x), answer }
@@ -126,8 +155,10 @@ export function parseTexts(draft: string, level: string, codes: Codes, tok: Toke
           else if (k === 'p2') textB.push(F(x[0]))
           else if (k === 'n') notice.title = F(x[0])
           else notice.lines.push(F(x[0]))
-        } else if (k === 'h') notice.table = { head: cells(v), rows: [] }
-        else if (k === 'r') notice.table!.rows.push(cells(v))
+        } else if (k === 'h') {
+          if (notice.table) throw new Error(`${id}: a notice has one table, the second one would take its place`)
+          notice.table = { head: cells(v), rows: [] }
+        } else if (k === 'r') notice.table!.rows.push(cells(v))
         else if (k === 'g') {
           const at = v.indexOf(' = ')
           glossary.push({ ja: F(v.slice(0, at)), meaning: two(v.slice(at + 3), id) })
@@ -210,7 +241,8 @@ export function mockTexts(level: Level, tok: Tokenizer): MockTexts | undefined {
   return sets.length ? { level, sets } : undefined
 }
 export function moreTexts(level: Level, tok: Tokenizer): MoreTexts | undefined {
-  const sets = draftFiles(level, 'more').map((f) => parseTexts(readFileSync(f, 'utf8'), level, MORE_CODES, tok))
+  const used: Used = {}
+  const sets = draftFiles(level, 'more').map((f) => parseTexts(readFileSync(f, 'utf8'), level, MORE_CODES, tok, used))
   return sets.length ? { level, passages: sets.flatMap((s) => s.passages), cloze: sets.flatMap((s) => s.cloze), items: sets.flatMap((s) => s.items) } : undefined
 }
 

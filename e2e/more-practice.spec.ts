@@ -69,9 +69,22 @@ test('a set of quick replies: five recordings one after another', async ({ page 
   expect(await done(page)).toEqual([])
 })
 
+test('N3 has more of its longer kinds, too: a long text and a recording to sum up', async ({ page }) => {
+  await start(page)
+  for (const [route, id] of [['reading/long', /^n3-rd-1\d\d$/], ['listening/summary', /^n3-ls-1\d\d$/]] as const) {
+    await page.goto(`./#/level/N3/${route}`)
+    const before = await met(page)
+    await page.getByTestId('more-set').click()
+    await expect(page.getByTestId(route.startsWith('reading') ? 'reading-page' : 'listening-page')).toBeVisible()
+    await expect.poll(async () => (await met(page)).filter((x) => !before.includes(x)).length).toBe(1)
+    expect((await met(page)).find((x) => !before.includes(x))).toMatch(id)
+  }
+  expect(await done(page)).toEqual([])
+})
+
 test('the page of a text knows no text of an exam or of the extra practice', async ({ page }) => {
   await start(page)
-  for (const route of ['reading/n5-xr-001', 'reading/n5-rd-101', 'listening/n5-xl-001', 'listening/n5-ls-101', 'reading/n5-xc-001', 'level/N5/reading/long/more']) {
+  for (const route of ['reading/n5-xr-001', 'reading/n5-rd-101', 'listening/n5-xl-001', 'listening/n5-ls-101', 'reading/n5-xc-001', 'level/N5/reading/long/more', 'reading/n3-rd-101', 'listening/n3-xl-001', 'reading/n1-xr-001', 'level/N2/reading/short/more']) {
     await page.goto(`./#/${route}`)
     await expect(page.getByRole('heading', { name: en['common.notFound'] }), route).toBeVisible()
   }

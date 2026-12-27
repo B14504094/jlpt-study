@@ -405,7 +405,7 @@ for (const x of [...storedAuthored(checked, written), ...storedDerived(checked)]
   live.add(x.key)
   const p = passed.get(x.key)
   // The text judged must be the text in the content now.
-  now(x, !!p && p.q === x.q && p.a === x.a && p.w.length === x.w.length && p.w.every((w) => x.w.includes(w)))
+  now(x, !!p && p.a === x.a && contentHash(p) === contentHash(x))
 }
 for (const l of LEVELS)
   for (const x of storedItems(l, checked.get(l)!)) {

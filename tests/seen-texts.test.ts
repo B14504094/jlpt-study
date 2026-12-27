@@ -8,6 +8,7 @@ import { cleanTexts, minuteNow, moreSet, seenTexts, textOf, unseenFirst, type Te
 import { useAsked } from '../src/store/asked.ts'
 import { EMPTY_PROGRESS } from '../src/store/progress.ts'
 import { DEFAULT_SETTINGS } from '../src/store/settings.ts'
+import { stripFurigana } from '../src/lib/furigana.ts'
 import { isKnownItem } from '../src/lib/questions.ts'
 import { lessonData } from '../scripts/vite-lesson-data.ts'
 import { fileURLToPath } from 'node:url'
@@ -156,7 +157,7 @@ describe('extra practice', () => {
     }
   })
 
-  for (const level of ['N5', 'N4'] as const)
+  for (const level of ['N5', 'N4', 'N3'] as const)
     it(`${level}: as many of every kind as on the path, so the supply is twice what it was`, () => {
       const content = contentOf(level)
       const count = (s: TextSet) => {
@@ -166,4 +167,37 @@ describe('extra practice', () => {
       }
       expect(count(content.more!)).toEqual(count({ ...content.reading, items: [...content.listening] }))
     })
+})
+
+describe('recordings', () => {
+  // The page does not shuffle their options: who always takes the same place must not do better than by chance.
+  for (const level of ['N3', 'N2', 'N1'] as const)
+    it(`${level}: in the exam and in the extra practice every place is right equally often`, () => {
+      const { exams, more } = contentOf(level)
+      for (const s of [...exams!, ...(more ? [more] : [])])
+        for (const options of [3, 4]) {
+          const mine = s.items.filter((i) => i.options.length === options)
+          const counts = Array.from({ length: options }, (_, place) => mine.filter((i) => i.answer === place).length)
+          expect(mine.length).toBeGreaterThan(options)
+          expect(Math.max(...counts) - Math.min(...counts), `${options} options: ${counts.join(', ')}`).toBeLessThanOrEqual(1)
+        }
+    })
+
+  it('no yes or no is a wrong reply to a question like 「暑くないですか」: either can be argued for', () => {
+    // A yes may agree with 「暑い」 or with 「暑くない」, and so may a no.
+    const asks = /(くない|じゃない|ではない|くありません|じゃありません|ではありません)(です)?か?[。？]$/
+    const yesNo = /^(いいえ|いえ|いや|ううん|はい|ええ|うん)/
+    const bad: string[] = []
+    let asked = 0
+    for (const level of LEVELS) {
+      const { listening, exams, more } = contentOf(level)
+      for (const i of [...listening, ...(exams ?? []).flatMap((s) => s.items), ...(more?.items ?? [])]) {
+        if (i.format !== 'quick' || !asks.test(stripFurigana(i.script.at(-1)!.ja))) continue
+        asked++
+        i.options.forEach((o, n) => n !== i.answer && yesNo.test(stripFurigana(o)) && bad.push(`${i.id} ${stripFurigana(o)}`))
+      }
+    }
+    expect(asked).toBeGreaterThan(1)
+    expect(bad).toEqual([])
+  })
 })

@@ -152,9 +152,14 @@ const AROUND: [RegExp, string][] = [
   [/(?<=[道通]り?を)行(?=っ(?:て|た))/g, '{行|い}'],
 ]
 
+/** The days of the week in short: （水）, 火・木. */
+const WEEKDAYS: Record<string, string> = { 月: 'げつ', 火: 'か', 水: 'すい', 木: 'もく', 金: 'きん', 土: 'ど', 日: 'にち' }
+const days = (text: string) =>
+  text.replace(/(?<=（)[月火水木金土日](?=）)|(?<![一-鿿{|])[月火水木金土日](?:・[月火水木金土日])+(?![一-鿿])/g, (m) => m.replace(/[^・]/g, (d) => `{${d}|${WEEKDAYS[d]}}`))
+
 export function furi(text: string, tok: Tokenizer): string {
   // What the writer has marked stays.
-  return AROUND.reduce((s, [re, to]) => s.split(/(\{[^{}]*\})/).map((p, i) => (i % 2 ? p : p.replace(re, to))).join(''), text)
+  return AROUND.reduce((s, [re, to]) => s.split(/(\{[^{}]*\})/).map((p, i) => (i % 2 ? p : p.replace(re, to))).join(''), days(text))
     .split(/(\{[^{}]*\})/)
     .map((part, i) => (i % 2 ? part : plain(part, tok)))
     .join('')

@@ -1,6 +1,6 @@
 // Regression tests: checkpoint explanations quote Japanese with furigana on every kanji above the
 // item's level (N5 to N1), and the validator flags a bare kanji that a learner has not been taught.
-import { readFileSync } from 'node:fs'
+import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { describe, expect, it } from 'vitest'
@@ -70,5 +70,24 @@ describe('the validator checks kanji against the item level', () => {
     item.explain.en += ' Compare 携える.'
     const flagged = checkpointProblems(data, known).filter((p) => p.includes('without furigana'))
     expect(flagged.some((p) => p === `${item.id}.explain.en: kanji above N5 without furigana in quoted Japanese: 携`)).toBe(true)
+  })
+})
+
+describe('readings the tokenizer once got wrong', () => {
+  const files = (dir: string): string[] => readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? files(join(dir, e.name)) : e.name.endsWith('.json') ? [join(dir, e.name)] : []))
+  const WRONG: readonly [string, RegExp][] = [
+    ['何でも is なんでも', /\{何\|なに\}でも/],
+    ['専門家 is せんもんか', /\{(?:専門|建築|音楽|政治|小説|芸術|写真)\|[^{}]*\}\{家\|(?!か\})/],
+    ['お家の方 is おうちのかた', /お\{家\|いえ\}の\{方/],
+    ['（水） is すい, 火・木 is か・もく', /（\{(?:月\|つき|火\|ひ|水\|みず|木\|き|金\|(?:かね|きむ)|土\|つち|日\|ひ)\}）|\{(?:火\|ひ|水\|みず|木\|き|金\|(?:かね|きむ)|土\|つち)\}・\{[月火水木金土日]\|/],
+    ['日によって is ひによって', /\{日\|び\}によって/],
+    ['住んでいる方 is すんでいるかた', /\{住\|す\}んでいる\{方\|ほう\}(?:だけ|は|が|も|に)/],
+  ]
+  it('are right everywhere', () => {
+    const bad = files(dataDir).flatMap((f) => {
+      const text = readFileSync(f, 'utf8')
+      return WRONG.filter(([, re]) => re.test(text)).map(([what]) => `${f.slice(dataDir.length)}: ${what}`)
+    })
+    expect(bad).toEqual([])
   })
 })

@@ -31,8 +31,11 @@ export function textSetProblems(s: TextSet, level: Level): string[] {
     const longest = all.filter(longestRight).length
     if (longest > all.length * 0.4) out.push(`${name}: the right option is the longest in ${longest} of ${all.length}`)
     const places = all[0].options.length
+    // At N3 to N1 the places of the recordings, which the page does not shuffle, are even.
+    const counts = Array.from({ length: places }, (_, i) => all.filter((q) => q.answer === i).length)
+    if (name.endsWith(' options') && /^N[1-3]$/.test(level) && Math.max(...counts) - Math.min(...counts) > 1) out.push(`${name}: the right answers are not spread evenly (${counts.join(', ')})`)
     for (let i = 0; i < places; i++) {
-      const n = all.filter((q) => q.answer === i).length
+      const n = counts[i]
       if (n < all.length / places / 2 || n > (all.length / places) * 1.6) out.push(`${name}: option ${i + 1} is right in ${n} of ${all.length}`)
     }
   }

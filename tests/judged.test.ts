@@ -152,6 +152,12 @@ describe('the validator notices a question changed without judging it again (con
     expect(contentHash({ q: 'a', a: 'b', w: ['c', 'd'] })).not.toBe(contentHash({ q: 'a', a: 'b', w: ['c\nd'] }))
   })
 
+  it('does not mind in which order the options of a recording are read out, but minds their words', () => {
+    const q = (options: string[]) => ({ q: `quick (N3): A | 甲\nF：はい\nEN Woman: Yes / ${options.map((o, i) => `${i + 1}. ${o}`).join(' / ')}\nZH 女：是\n(heard)`, a: 'a', w: ['b', 'c'] })
+    expect(contentHash(q(['No', 'Yes, at 3. 30', 'Maybe']))).toBe(contentHash(q(['Maybe', 'No', 'Yes, at 3. 30'])))
+    expect(contentHash(q(['No', 'Yes', 'Maybe']))).not.toBe(contentHash(q(['No', 'Yes', 'May be'])))
+  })
+
   it('fails as a whole when one entry is missing, outdated or left over', () => {
     const pick = (re: RegExp) => Object.keys(ledger).find((k) => re.test(k))!
     for (const key of [pick(/^fill:/), pick(/^conj:/), pick(/^group:/)]) {

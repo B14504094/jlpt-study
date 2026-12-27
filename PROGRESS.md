@@ -9,20 +9,23 @@ Four parts in order, each live before the next one starts, without asking. Branc
 - [x] Part 1: mocks take unseen texts and recordings first ("Part 1, as built" below). Tag `before-fresh-mocks`. Live 2026-12-27 01:29 as `50e04c0`, 57 of 57 live tests pass
 - [x] Part 2: N5 and N4: exam-only sets for two mocks, twice the practice. Tag `before-new-texts`. Live 2026-12-27 02:24 as `68a8a80`, 57 of 57 live tests pass
 - [x] Part 3: short lessons, and topic chapters with 10 of up to 24 questions ("Part 3, as built" below). Tag `before-topic-rounds`. Live 2026-12-27 03:14 as `0f770cb`, 57 of 57 live tests pass
-- [ ] Part 4: N3, N2, N1: exam-only sets for one mock, then twice the practice
+- [ ] Part 4: N3, N2, N1: exam-only sets for one mock; twice the practice at N3 ("Part 4, as built" below). Tag `before-n3-n1-texts`
 
 **Where to continue:** the first part above without a tick; what is done of it is written below.
 
-### Part 4, where it stands (stopped 2026-12-27 because the usage limit was reached; NOTHING of Part 4 is live)
+### Part 4, as built
 
-Live is Part 3 (`0f770cb`). Everything below is only on the local branch `content-questions` in the worktree `.judge/live-wt`, not pushed.
+What the user decided on 2026-12-27: the exam sets for N3, N2 and N1, the N3 double practice and the corrected readings go live; the double practice for N2 and N1 is not written.
 
-- **Exam sets, drafts done:** `content/texts/{n3,n2,n1}-mock-1.txt` (N3 8 passages, 1 cloze, 28 recordings; N2 11, 1, 30; N1 11, 1, 30). `npx tsx scripts/texts.ts check n3` (n2, n1) finds nothing in them.
-- **Judging, not finished:** set `redot4` in `.judge/live-wt/.judge/redot4/` (164 questions, 19 batches, prompt `scripts/judge/PROMPT-TEXT.md`). Judge A has read batches 1 to 15, judge B 5 to 19. Still missing: A 16 to 19 and B 1 to 4. The flags of A 11 to 15 and B 5 to 9 have not been looked at or repaired yet (in the others every planted question was caught). `python ../p4/flags.py redot4` lists what was flagged and planted questions that were missed.
-- **What was flagged so far is repaired in the drafts** (readings of 大喜び, 専門家, 電気釜, 八百字, 三つ, 一行; 会社に新しく入った後輩; a wrong name in the talk about the present; loose Chinese), but `src/data/mock/*.json` still holds the texts from before these repairs. One flag is open: n2-xl-027, the second wrong reply 「では、そのころにまた、お時間をお聞きします」 needs a better translation.
-- **Next steps, in this order:** finish the two judges; repair; store what passed (`scripts/judge/apply.ts redot4`, before rebuilding); `bash ../order/merge.sh n3 n2 n1`; `npx tsx scripts/judge/rows.ts redot5` and judge what was changed; add to `tests/topic-rounds.test.ts` that the first mock after all practice shows 0 texts met before at N3, N2 and N1 (`tests/seen-texts.test.ts` is changed already); `npm run validate`; the full check `bash ../check.sh`; push the tag `before-n3-n1-texts` (made locally at `0f770cb`); push main; the live smoke suite once.
-- **More practice, only begun:** N3 is drafted in `content/texts/n3-more-1.txt` and `n3-more-2.txt` (14 passages, 2 cloze texts, 39 recordings: twice the supply), with the level check nearly clean, not read through a second time, not judged. If the exam sets go live first, keep these two files out of that merge. N2 (16, 2, 38) and N1 (18, 2, 38) are not written.
-- Six old readings {何|なに}でも in `content/drills/n1–n3.json` are now なんでも (also not live yet).
+- **Later, if someone needs it:** twice the practice at N2 (16 passages, 2 cloze texts, 38 recordings) and N1 (18, 2, 38). The way to do it is the one of Part 2: drafts `content/texts/n2-more-1.txt` …, `npx tsx scripts/texts.ts check n2`, `npx tsx scripts/merge.ts n2`, two judges. The pages show 「再練一組」 by themselves as soon as `src/data/more/n2.json` is there.
+- **Exam sets** (only mock exams show them): N3 8 passages, 1 cloze text, 28 recordings; N2 11, 1, 30; N1 11, 1, 30. Drafts `content/texts/{n3,n2,n1}-mock-1.txt`.
+- **N3 practice**: 14 passages, 2 cloze texts, 39 recordings more (`n3-more-1.txt`, `n3-more-2.txt`), as many of each kind as the path has.
+- **Places of the right answers**: the page does not shuffle the options of recordings. At N3 to N1 `scripts/lib/texts.ts` spreads the right answers evenly over all recordings of an exam and over the extra practice (each place as often as the others, or one time more); `textChecks.ts` and `tests/seen-texts.test.ts` check it. The live N5 and N4 texts keep their order: there the fourth of four options is right in 15 of 88.
+- **Replies to a negative question**: 「この部屋、ちょっと暑くないですか」 (`n4-xl-050`) had 「いいえ、暑いですよ」 as a wrong reply, which can be argued for; now it is 「そうですね。電気をつけましょう」. A test keeps any yes or no out of the wrong replies to such a question, at every level.
+- **Judging**: rounds `redot4` (164 questions), `redot5` (114), `redot6` (35); every planted fault was caught by both judges in each. Found by them: a notice can hold only one table (the opening hours of the pool were lost; the script now refuses a second one), 土 read as ど, 立ちましょうか as an offer. Found by comparing with the rest of the site (`../p4/oddread.py`, `single.py`): 米, 市, 訳, 罰 and short weekdays （水）, 火・木 with a wrong reading; `furi.ts` reads the weekdays right now, and `tests/regress-furigana.test.ts` looks for these mistakes everywhere.
+- **Ledger**: the order in which the options of a recording are read out is no longer part of its hash (`contentHash` in `scripts/judge/stored.ts`), so moving them does not make a question un-judged. The 77 entries of N5 and N4 were rewritten with the new hash after checking that each still matched the old one.
+- Six old readings {何|なに}でも in `content/drills/n1–n3.json` are now なんでも.
+- **Seen, not changed**: seven older example sentences read 二十キロ, 三十ページ, 三十パーセント, 十センチ with じゅう (じゅっ is the usual reading), and one 一区画 with いち (`python ../p4/badread.py` lists them).
 
 ### Part 1, as built
 

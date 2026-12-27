@@ -28,8 +28,14 @@ export interface Stored {
 /** The questions that passed: question id → hash of its content. A question that is not listed did not pass. */
 export type Ledger = Record<string, string>
 
+/** The translated options at the end of a recording (`1. … / 2. …`), without their numbers and sorted: their order says nothing. */
+const anyOrder = (q: string) =>
+  q.replace(/^((?:EN|ZH) .*?)1\. (.+)$/gm, (all, before: string, rest: string) => {
+    const options = rest.split(/ \/ \d\. /)
+    return options.length < 3 ? all : `${before}${options.sort().join(' / ')}`
+  })
 /** The hash of a question as judged: its text, its answer and its options, in any order. */
-export const contentHash = (x: Pick<Stored, 'q' | 'a' | 'w'>) => seedOf(JSON.stringify([x.q, x.a, [...new Set(x.w)].sort()])).toString(36)
+export const contentHash = (x: Pick<Stored, 'q' | 'a' | 'w'>) => seedOf(JSON.stringify([anyOrder(x.q), x.a, [...new Set(x.w)].sort()])).toString(36)
 
 /** What is wrong with a question's place in the ledger, if anything. */
 export function ledgerProblem(x: Stored, ledger: Ledger): string | undefined {

@@ -91,8 +91,8 @@ describe('lessons', () => {
 })
 
 describe('reading, listening and mock exams', () => {
-  it('at N5 and N4 there is as much extra practice as there was, and a set of each kind that is new', () => {
-    for (const level of ['N5', 'N4'] as const) {
+  it('at N5, N4 and N3 there is as much extra practice as there was, and a set of each kind that is new', () => {
+    for (const level of ['N5', 'N4', 'N3'] as const) {
       const { path, more } = practiceTexts(level)
       expect(more.length, level).toBeGreaterThanOrEqual(path.length)
       for (const s of setsBeforeRepeat(level)) expect(s.sets, `${level} ${s.skill} ${s.format}, ${SET_SIZE[s.skill][s.format] ?? 1} a set`).toBeGreaterThanOrEqual(1)
@@ -101,5 +101,9 @@ describe('reading, listening and mock exams', () => {
 
   it('after all the practice, two mock exams at N5 and at N4 show nothing met before', () => {
     for (const level of ['N5', 'N4'] as const) expect(mocks(level, 2).map((m) => m.before), level).toEqual([0, 0])
+  })
+
+  it('and so does the first one at N3, N2 and N1', () => {
+    for (const level of ['N3', 'N2', 'N1'] as const) expect(mocks(level, 1).map((m) => m.before), level).toEqual([0])
   })
 })
