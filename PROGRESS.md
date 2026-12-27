@@ -9,9 +9,9 @@ Four parts in order, each live before the next one starts, without asking. Branc
 - [x] Part 1: mocks take unseen texts and recordings first ("Part 1, as built" below). Tag `before-fresh-mocks`. Live 2026-12-27 01:29 as `50e04c0`, 57 of 57 live tests pass
 - [x] Part 2: N5 and N4: exam-only sets for two mocks, twice the practice. Tag `before-new-texts`. Live 2026-12-27 02:24 as `68a8a80`, 57 of 57 live tests pass
 - [x] Part 3: short lessons, and topic chapters with 10 of up to 24 questions ("Part 3, as built" below). Tag `before-topic-rounds`. Live 2026-12-27 03:14 as `0f770cb`, 57 of 57 live tests pass
-- [ ] Part 4: N3, N2, N1: exam-only sets for one mock; twice the practice at N3 ("Part 4, as built" below). Tag `before-n3-n1-texts`
+- [x] Part 4: N3, N2, N1: exam-only sets for one mock; twice the practice at N3 ("Part 4, as built" below). Tag `before-n3-n1-texts`. Live 2026-12-27 12:05 as `3689bac`, 57 of 57 live tests pass
 
-**Where to continue:** the first part above without a tick; what is done of it is written below.
+**Where to continue:** nothing is open. Later, if someone needs it: the double practice for N2 and N1 (below). An idea, not decided: a wide table in a reading notice slides sideways on a phone, but does not fade at the side as the topic tables do (`SideScroll` in `src/components/study.tsx`).
 
 ### Part 4, as built
 
