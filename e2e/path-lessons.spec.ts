@@ -18,15 +18,21 @@ const fingerprint = async (page: Page) => {
 
 /**
  * Answer the session on the screen. With `known`, answer each question from it; otherwise answer the first
- * option (or a wrong word) and note the right answer from the feedback. Returns the answers.
+ * option (or a wrong word) and note the right answer from the feedback. Returns the answers. After `most` of them,
+ * the rest is skipped.
  */
-async function answerAll(page: Page, known?: Map<string, string>): Promise<Map<string, string>> {
+async function answerAll(page: Page, known?: Map<string, string>, most = Infinity): Promise<Map<string, string>> {
   const learned = new Map<string, string>()
   const end = page.getByTestId('session-summary').or(page.getByTestId('quiz-results'))
   for (let i = 0; i < 40; i++) {
     const question = page.getByTestId('question')
     await expect(question.or(end)).toBeVisible()
     if (await end.isVisible()) return learned
+    if (i >= most) {
+      await page.getByTestId('skip').click()
+      await page.getByTestId('next').click()
+      continue
+    }
     const key = await fingerprint(page)
     const right = known?.get(key)
     const kind = await question.getAttribute('data-kind')
@@ -134,7 +140,18 @@ test('a review step quizzes the steps since the last review; passing it finishes
   await expect(page.getByTestId('review-verdict')).toHaveAttribute('data-passed', 'false')
   await expect(page.locator('main :is(a, button).bg-act')).toHaveAttribute('data-testid', 'quiz-retry-wrong')
 
-  // A reload of the same address gives the same questions.
+  // A reload of the same address gives the same questions. Five right ones and the rest skipped: all of the answers were
+  // right, but nobody finishes a step by skipping.
+  await page.goto(url)
+  await page.reload()
+  await page.getByTestId('quiz-begin').click()
+  await answerAll(page, answers, 5)
+  await expect(page.getByTestId('quiz-percent')).toHaveText('100%')
+  await expect(page.getByTestId('quiz-score')).toHaveText(/^5 of 5 correct · \d+ skipped$/)
+  await expect(page.getByTestId('review-verdict')).toHaveAttribute('data-passed', 'false')
+  await expect(page.getByTestId('review-verdict')).toContainText('80% of all the questions')
+  await expect(page.getByTestId('quiz-retry-wrong')).toContainText('Answer the skipped ones')
+
   await page.goto(url)
   await page.reload()
   await page.getByTestId('quiz-begin').click()

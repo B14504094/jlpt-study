@@ -70,14 +70,19 @@ test.describe('the line on Home', () => {
     await start(page)
     await page.goto('./#/')
     await expect(line(page)).toBeVisible()
-    expect(await text(page, 'estimate-line')).toBe('再學幾天就能估算 ‧ 下次 JLPT：2027 年 7 月 4 日')
+    expect(await text(page, 'estimate-line')).toBe('下次 JLPT：2027 年 7 月 4 日')
     // A first visit leaves nothing in the saved progress.
     expect((await saved(page)).stepDays).toBeUndefined()
     const { stepDays, days, ...rest } = MID
     const put = (state: object) => page.evaluate(([k, s]) => localStorage.setItem(k, s), [PROGRESS, JSON.stringify({ state, version: 6 })])
     await put({ ...rest, days: Object.fromEntries(Object.keys(days).map((d) => [plus(d, -60), 9])), stepDays: Object.fromEntries(Object.entries(stepDays!).map(([k, d]) => [k, plus(d, -60)])) })
     await page.reload()
-    await expect(line(page)).toContainText('完成下一步後會重新估算')
+    await expect(line(page)).toBeVisible()
+    expect(await text(page, 'estimate-line')).toBe('下次 JLPT：2027 年 7 月 4 日')
+    // The page behind the line says why.
+    await line(page).click()
+    await expect(page.locator('main')).toContainText('完成下一步後會重新估算')
+    await page.goto('./#/')
     await put({ ...rest, days, last: 'N1', checkpoints: Object.fromEntries(['N5', 'N4', 'N3', 'N2', 'N1'].map((l) => [l, { best: 90, passed: true, attempts: 1, at: noon(TODAY).getTime() }])) })
     await page.reload()
     await expect(line(page)).toBeVisible()
@@ -293,7 +298,7 @@ test.describe('the page', () => {
       expect(await text(page, 'next-exam'), moment).not.toMatch(/還有|今天|\d 天/)
       await page.goto('./#/')
       await expect(line(page)).toBeVisible()
-      expect(await text(page, 'estimate-line'), moment).toBe(`再學幾天就能估算 ‧ 下次 JLPT：${date}`)
+      expect(await text(page, 'estimate-line'), moment).toBe(`下次 JLPT：${date}`)
       await page.close()
     }
   })

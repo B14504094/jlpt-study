@@ -43,6 +43,26 @@ export function pathStepKey(step: PathStep): string {
 /** Share of a lesson's items that must be learned, or of a drill that must be right, to finish a step. */
 export const PASS_SHARE = 0.8
 
+/** How many of the answered questions were right. */
+export interface Tally {
+  correct: number
+  total: number
+}
+/** A few answers say nothing in percent. */
+export const MIN_ANSWERED = 5
+export const percent = (t: Tally) => (t.total ? Math.round((t.correct / t.total) * 100) : 0)
+/** A result as it is shown: 80%, or no percentage when too few were answered. */
+export const shownPercent = (t: Tally): string | undefined => (t.total >= MIN_ANSWERED ? `${percent(t)}%` : undefined)
+/** `total`: what was answered; what was skipped counts for nothing else. */
+export interface Score extends Tally {
+  skipped: number
+}
+/** A round of practice: only what was answered counts, and what was skipped (null) stands next to it. */
+export function scoreOf(results: readonly (boolean | null)[]): Score {
+  const skipped = results.filter((r) => r === null).length
+  return { correct: results.filter((r) => r === true).length, total: results.length - skipped, skipped }
+}
+
 /** Keys of finished activities in the progress store (`done`). */
 export const doneKey = {
   kana: () => 'kana',

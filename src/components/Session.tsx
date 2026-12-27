@@ -5,7 +5,7 @@ import { num, useLang, useT } from '../i18n/index.ts'
 import { baseItemId, conjKeyOf } from '../lib/conjDrill.ts'
 import { chosenText, reportable } from '../lib/reports.ts'
 import { ReportButton } from './report.tsx'
-import { PASS_SHARE } from '../lib/path.ts'
+import { PASS_SHARE, scoreOf, percent, shownPercent } from '../lib/path.ts'
 import { buildCorrect, checkTyped } from '../lib/practiceGen.ts'
 import { practiceType } from '../lib/practiceTypes.ts'
 import { readResume, useForgetOnUnmount, useForgetRoute, useRouteKey, writeResume } from '../lib/resume.ts'
@@ -247,8 +247,8 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
   if (done && summary) return <>{summary(results.map((r) => (r.skipped ? null : r.correct)))}</>
 
   if (done) {
-    const correct = results.filter((r) => r.correct).length
-    const skipped = results.filter((r) => r.skipped).length
+    const score = scoreOf(results.map((r) => (r.skipped ? null : r.correct)))
+    const perfect = score.total > 0 && score.correct === score.total && score.skipped === 0
     const missed = [...new Set(results.flatMap((r) => r.missedIds))]
     // The main button goes on once enough was right, and repeats the practice until then. (The cards of other lessons at
     // its start do not count for that. After the daily round of reviews, it is always enough.)
@@ -270,12 +270,13 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
       <div data-testid="session-summary">
         <Result
           title={daily?.title ?? t('practice.summary.title')}
-          value={`${Math.round((correct / results.length) * 100)}%`}
-          buddy={{ score: Math.round((correct / results.length) * 100), practice: true, praised: correct === results.length }}
+          value={shownPercent(score)}
+          buddy={score.total > 0 ? { score: percent(score), practice: true, praised: perfect } : undefined}
           note={
             <>
-              {t(correct === results.length ? 'practice.summary.perfect' : 'practice.summary.score', { correct, total: results.length })}
-              {skipped > 0 && t('quiz.sep') + t('quiz.result.skipped', { n: skipped })}
+              {score.total > 0 && t(perfect ? 'practice.summary.perfect' : 'practice.summary.score', { correct: score.correct, total: score.total })}
+              {score.total > 0 && score.skipped > 0 && t('quiz.sep')}
+              {score.skipped > 0 && <span className="whitespace-nowrap">{t('quiz.result.skipped', { n: score.skipped })}</span>}
               {all && (
                 <span className="mt-2 block" data-testid="all-asked">
                   {t('practice.summary.allAsked')}

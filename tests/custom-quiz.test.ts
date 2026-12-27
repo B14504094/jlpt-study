@@ -273,14 +273,14 @@ describe('custom quiz: share links', () => {
 })
 
 describe('custom quiz: results', () => {
-  it('scores overall, per source and per type, counting skipped questions', () => {
+  it('scores what was answered, overall, per source and per type, with the skipped questions beside it', () => {
     const quiz = buildQuiz(config({ sources: ['vocab:N5:3', 'topic:N5:particles'], types: ['meaning', 'topic'], count: 6, order: 'grouped' }), content, 1)
     const score = scoreQuiz(quiz, [true, false, null, true, true, false])
-    expect(score.overall).toEqual({ correct: 3, total: 6 })
+    expect(score.overall).toEqual({ correct: 3, total: 5 })
     expect(score.skipped).toBe(1)
-    expect(score.bySource.get('vocab:N5:3')).toEqual({ correct: 1, total: 3 })
-    expect(score.bySource.get('topic:N5:particles')).toEqual({ correct: 2, total: 3 })
-    expect(score.byType.get('topic')).toEqual({ correct: 2, total: 3 })
+    expect(score.bySource.get('vocab:N5:3')).toEqual({ correct: 1, total: 2, skipped: 1 })
+    expect(score.bySource.get('topic:N5:particles')).toEqual({ correct: 2, total: 3, skipped: 0 })
+    expect(score.byType.get('topic')).toEqual({ correct: 2, total: 3, skipped: 0 })
   })
 })
 

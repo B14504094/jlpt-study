@@ -2,11 +2,11 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router'
 import { useQuizContent } from '../data/quizContent.ts'
 import { num, useT, type Key } from '../i18n/index.ts'
-import { QTYPES, canonicalSources, compareScores, decodeQuiz, percent, quizFingerprint, scoreQuiz, type QType, type QuizConfig, type QuizContent, type Tally } from '../lib/customQuiz.ts'
+import { QTYPES, canonicalSources, compareScores, decodeQuiz, quizFingerprint, scoreQuiz, type QType, type QuizConfig, type QuizContent } from '../lib/customQuiz.ts'
 import { CHUNK, allSlots, pickDeck, pickUnseen, quizDeck, resumeDeck, type QuizDeck, type Slot } from '../lib/quizDeck.ts'
 import { memoryOf } from '../lib/asked.ts'
 import { gradeAnswer, isTestable, type TestAnswer, type TestQuestion } from '../lib/testAnswers.ts'
-import { PASS_SHARE } from '../lib/path.ts'
+import { PASS_SHARE, percent, shownPercent, type Score, type Tally } from '../lib/path.ts'
 import { randomSeed } from '../lib/rng.ts'
 import { useCanListen } from '../lib/speech.ts'
 import { ja, type Question } from '../lib/types.ts'
@@ -428,20 +428,22 @@ function QuizSession({
   )
 }
 
-function TallyRow({ label, tally, testid }: { label: ReactNode; tally: Tally; testid?: string }) {
+function TallyRow({ label, tally, testid }: { label: ReactNode; tally: Score; testid?: string }) {
   const t = useT()
   return (
     <li className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-3 gap-y-1 py-2" data-testid={testid}>
       <span className="min-w-0 truncate">{label}</span>
       <span className="text-sm tabular-nums text-soft">
-        {tally.correct}/{tally.total}
-        {t('quiz.sep')}
-        {percent(tally)}%
+        {tally.total > 0 ? `${tally.correct}/${tally.total}` : t('quiz.result.skipped', { n: num(tally.skipped) })}
+        {shownPercent(tally) && t('quiz.sep') + shownPercent(tally)}
       </span>
       <ProgressBar value={tally.correct} max={tally.total} className="col-span-2 h-1.5" />
     </li>
   )
 }
+
+/** 80%, or 3/4 when that is all there is. */
+const scoreText = (tally: Tally) => shownPercent(tally) ?? `${tally.correct}/${tally.total}`
 
 /** Rows of the score by source shown at a time (a quiz on everything has hundreds of sources). */
 const SOURCES_PAGE = 25
@@ -500,14 +502,18 @@ function QuizResults({
       finishRecent(recentId, score.overall)
     }
   }, [recentId, finishRecent, score.overall])
+  // A step of the path is finished by the share of all its questions: nobody finishes it by skipping.
+  const ofAll = percent({ correct: score.overall.correct, total: results.length })
   const scored = useRef(false)
   useEffect(() => {
     if (pathReview && !run.only && !scored.current) {
       scored.current = true
-      pathReview.onScore(percent(score.overall))
+      pathReview.onScore(ofAll)
     }
-  }, [pathReview, run.only, score.overall])
-  const passed = percent(score.overall) >= PASS_SHARE * 100
+  }, [pathReview, run.only, ofAll])
+  // For a friend: only when there is one.
+  const given = score.overall.total > 0 ? score.overall : undefined
+  const passed = ofAll >= PASS_SHARE * 100
   // A passed review step: the main button goes on along the path.
   const onwards = !!pathReview && passed && !run.only
   const newQuestions = () => navigate(pathReview ? pathReview.newPath(randomSeed()) : quizPath(forNewQuestions(config, reader), randomSeed()), { state: { start: true, fresh: true } })
@@ -516,18 +522,14 @@ function QuizResults({
     <div data-testid="quiz-results">
       <Result
         title={t(run.only ? 'quiz.result.retryTitle' : 'quiz.result.title')}
-        value={`${percent(score.overall)}%`}
-        buddy={{ score: percent(score.overall), practice: true, praised: wrong.length === 0 }}
+        value={shownPercent(score.overall)}
+        buddy={score.overall.total > 0 ? { score: percent(score.overall), practice: true, praised: wrong.length === 0 } : undefined}
         valueProps={{ 'data-testid': 'quiz-percent' }}
         note={
           <>
-            {t('quiz.result.score', { correct: num(score.overall.correct), total: num(score.overall.total) })}
-            {score.skipped > 0 && (
-              <>
-                {t('quiz.sep')}
-                {t('quiz.result.skipped', { n: num(score.skipped) })}
-              </>
-            )}
+            {score.overall.total > 0 && t('quiz.result.score', { correct: num(score.overall.correct), total: num(score.overall.total) })}
+            {score.overall.total > 0 && score.skipped > 0 && t('quiz.sep')}
+            {score.skipped > 0 && <span className="whitespace-nowrap">{t('quiz.result.skipped', { n: num(score.skipped) })}</span>}
           </>
         }
         noteProps={{ 'data-testid': 'quiz-score' }}
@@ -540,7 +542,7 @@ function QuizResults({
             )}
             {wrong.length > 0 && (
               <Button variant={onwards ? 'secondary' : 'primary'} onClick={() => onRetry(wrong)} data-testid="quiz-retry-wrong">
-                {t('quiz.result.retryWrong', { n: num(wrong.length) })}
+                {t(score.skipped === 0 ? 'quiz.result.retryWrong' : score.skipped === wrong.length ? 'quiz.result.retrySkipped' : 'quiz.result.retryBoth', { n: num(wrong.length) })}
               </Button>
             )}
             {!onwards && (
@@ -567,9 +569,9 @@ function QuizResults({
         }
       >
         {wrong.length === 0 && <p className="mt-3 font-semibold">{t('practice.summary.perfect')}</p>}
-        {vs && !run.only && (
+        {vs && !run.only && score.overall.total > 0 && (
           <div className="mt-4 max-w-md border-l-2 border-act pl-4" data-testid="quiz-vs-result" data-verdict={compareScores(score.overall, vs)}>
-            <p className="tabular-nums">{t('quiz.vs.line', { theirs: percent(vs), mine: percent(score.overall) })}</p>
+            <p className="tabular-nums">{t('quiz.vs.line', { theirs: scoreText(vs), mine: scoreText(score.overall) })}</p>
             <p className="font-semibold">{t(`quiz.vs.${compareScores(score.overall, vs)}`)}</p>
           </div>
         )}
@@ -610,7 +612,7 @@ function QuizResults({
           <h3 className="text-lg font-bold">{t('quiz.result.shareTitle')}</h3>
           {showShare ? (
             <div className="mt-2">
-              <SharePanel link={quizLink(config, seed, run.deck.fingerprint(), score.overall)} score={score.overall} />
+              <SharePanel link={quizLink(config, seed, run.deck.fingerprint(), given)} score={given} />
             </div>
           ) : (
             <Button variant="secondary" className="mt-2" onClick={() => setShowShare(true)} data-testid="result-share">

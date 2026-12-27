@@ -73,10 +73,10 @@ export function EstimateLine({ outline }: { outline?: LevelOutline }) {
   const date = dateText(t, lang, exam.date)
   return (
     <Link to="/progress" className="home-when" data-testid="estimate-line">
-      {e.state !== 'done' && (
+      {/* Without an estimate, only the exam: the page behind it says when there will be one. */}
+      {e.state === 'ready' && (
         <span>
-          {e.state === 'ready' && `${e.current} `}
-          {finishText(t, lang, e, e.current!)} ‧
+          {e.current} {finishText(t, lang, e, e.current!)} ‧
         </span>
       )}
       <span className="whitespace-nowrap">{t('progress.exam.on', { date: exam.official ? date : t('progress.exam.expected', { date }) })}</span>

@@ -93,7 +93,7 @@ test('Test mode takes typed answers, keeps them when going back, and checks them
   // The third is left blank.
   page.once('dialog', (d) => d.accept())
   await page.getByTestId('finish').click()
-  await expect(page.getByTestId('quiz-score')).toContainText('0 of 3 correct')
+  await expect(page.getByTestId('quiz-score')).toContainText('0 of 2 correct')
   await page.getByText('Review every question').click()
   const items = page.getByTestId('review-item')
   await expect(items).toHaveCount(3)

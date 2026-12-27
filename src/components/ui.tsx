@@ -324,7 +324,8 @@ export function Result({
   buddy,
 }: {
   title: ReactNode
-  value: ReactNode
+  /** None when too little was answered to say (lib/path.ts). */
+  value?: ReactNode
   /** The most it can be, when it is not a percentage. */
   of?: ReactNode
   note?: ReactNode
@@ -339,10 +340,12 @@ export function Result({
     <section>
       <WithBuddy moment={buddy && { at: 'result', ...buddy }} line="under">
         <h2 className="text-title font-bold">{title}</h2>
-        <p className="mt-3 text-6xl font-bold leading-tight tabular-nums" {...valueProps}>
-          {value}
-          {of !== undefined && <span className="text-2xl font-normal text-soft"> / {of}</span>}
-        </p>
+        {value !== undefined && (
+          <p className="mt-3 text-6xl font-bold leading-tight tabular-nums" {...valueProps}>
+            {value}
+            {of !== undefined && <span className="text-2xl font-normal text-soft"> / {of}</span>}
+          </p>
+        )}
       </WithBuddy>
       {note && (
         <p className="mt-1 text-lg text-soft" {...noteProps}>

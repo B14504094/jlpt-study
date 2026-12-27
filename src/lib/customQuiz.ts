@@ -37,7 +37,7 @@ import { fnv } from './fnv.ts'
 import { KANJI_RE, hasKanji } from './furigana.ts'
 import { readingWords, type AskedWords, kanjiFillQuestion, kanjiInWordReadingQuestion, kanjiInWordWritingQuestion, kanjiMeaningQuestion, kanjiOwnReadingQuestion, kanjiTypedReadingQuestion } from './kanjiDrill.ts'
 import { kanjiWriteQuestion, partsQuestion, type KanjiParts } from './kanjiPractice.ts'
-import { pathStepKey } from './path.ts'
+import { pathStepKey, scoreOf, type Score, type Tally } from './path.ts'
 import {
   canTypeReading,
   grammarFillQuestion,
@@ -815,40 +815,30 @@ export function buildQuiz(config: QuizConfig, content: QuizContent, seed: number
 
 // ---------- results ----------
 
-export interface Tally {
-  correct: number
-  total: number
-}
-
 export interface QuizScore {
   overall: Tally
   /** Not answered (skipped, or blank when a test ended). */
   skipped: number
-  bySource: Map<string, Tally>
-  byType: Map<QType, Tally>
+  bySource: Map<string, Score>
+  byType: Map<QType, Score>
 }
 
-/** `answers[i]`: true right, false wrong, null skipped. */
+/** `answers[i]`: true right, false wrong, null skipped (which counts for nothing but `skipped`). */
 export function scoreQuiz(questions: readonly Pick<QuizQuestion, 'source' | 'type'>[], answers: readonly (boolean | null)[]): QuizScore {
-  const add = <K>(m: Map<K, Tally>, k: K, ok: boolean) => {
-    const t = m.get(k) ?? { correct: 0, total: 0 }
-    m.set(k, { correct: t.correct + (ok ? 1 : 0), total: t.total + 1 })
+  const add = <K>(m: Map<K, Score>, k: K, a: boolean | null) => {
+    const { correct, total, skipped } = m.get(k) ?? { correct: 0, total: 0, skipped: 0 }
+    m.set(k, a === null ? { correct, total, skipped: skipped + 1 } : { correct: correct + (a ? 1 : 0), total: total + 1, skipped })
   }
-  const bySource = new Map<string, Tally>()
-  const byType = new Map<QType, Tally>()
-  let correct = 0
-  let skipped = 0
+  const bySource = new Map<string, Score>()
+  const byType = new Map<QType, Score>()
+  const all = questions.map((_, i) => answers[i] ?? null)
   questions.forEach((x, i) => {
-    const a = answers[i] ?? null
-    if (a === null) skipped++
-    if (a === true) correct++
-    add(bySource, x.source, a === true)
-    add(byType, x.type, a === true)
+    add(bySource, x.source, all[i])
+    add(byType, x.type, all[i])
   })
-  return { overall: { correct, total: questions.length }, skipped, bySource, byType }
+  const { skipped, ...overall } = scoreOf(all)
+  return { overall, skipped, bySource, byType }
 }
-
-export const percent = (t: Tally) => (t.total ? Math.round((t.correct / t.total) * 100) : 0)
 
 /** How a score compares with the friend's who shared the quiz (by share right, so a shorter run compares fairly). */
 export function compareScores(mine: Tally, theirs: Tally): 'ahead' | 'tie' | 'behind' {

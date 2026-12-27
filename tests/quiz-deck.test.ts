@@ -377,8 +377,8 @@ describe('time and score of a long quiz', () => {
   it('scores 1,000 answers per source and type', () => {
     const deck = quizDeck(config({}), content, 2)
     const score = scoreQuiz(allSlots(deck), Array.from({ length: 1000 }, (_, i) => (i % 4 === 0 ? null : i % 2 === 0)))
-    expect(score.overall).toEqual({ correct: 250, total: 1000 })
+    expect(score.overall).toEqual({ correct: 250, total: 750 })
     expect(score.skipped).toBe(250)
-    expect([...score.bySource.values()].reduce((n, t) => n + t.total, 0)).toBe(1000)
+    expect([...score.bySource.values()].reduce((n, t) => n + t.total + t.skipped, 0)).toBe(1000)
   })
 })

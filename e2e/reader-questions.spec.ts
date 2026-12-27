@@ -84,5 +84,5 @@ test('a quiz left before the change goes on: its answers stay, the questions tak
   expect(items).not.toContain('n5-v-0466')
   expect(items).not.toContain('n5-v-0566')
   expect(new Set(items).size).toBe(13)
-  await expect(page.getByTestId('quiz-score')).toContainText('1 of 15 correct')
+  await expect(page.getByTestId('quiz-score')).toHaveText('1 of 2 correct · 13 skipped')
 })
