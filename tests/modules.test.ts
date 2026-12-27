@@ -213,7 +213,7 @@ describe('reading and listening', () => {
     const at = lines.findIndex((l) => l.ja === it.question)
     expect(lines.filter((l) => l.ja === it.question)).toHaveLength(1)
     expect(at).toBe((it.setup ? 1 : 0) + it.script.length)
-    expect(lines.slice(at + 1).map((l) => l.ja)).toEqual(it.options.map((o, i) => `${i + 1}. ${o}`))
+    expect(lines.slice(at + 1).map((l) => l.ja)).toEqual(it.options.map((o, i) => `${i + 1}、${o}`))
   })
 })
 
