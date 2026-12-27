@@ -127,6 +127,7 @@ Verbatim, from the user. **Where to continue is in "State" right below the reque
 - A step of the path is still finished by the share of **all** its questions, so nobody finishes one by skipping; the text under a review step says so. The checkpoints, the kana test and the mock exams are tests: a blank answer counts as in the exam.
 - The button after a quiz says what comes again: wrong ones, skipped ones, or both.
 - Home (`EstimateLine`): without an estimate only the date of the next JLPT; `#/progress` still says when there will be one.
+- Chinese headings (`h1` to `h3`) end a line after a mark or a space only (`src/index.css`): before, 20 lesson titles on Home were cut inside a word at 360 px (能|力、想法與打算). `e2e/chinese-headings.spec.ts`.
 - Tests: `e2e/results.spec.ts`, `e2e/path-lessons.spec.ts` (five right and the rest skipped does not finish a review step), `e2e/progress.spec.ts`, `tests/custom-quiz.test.ts`.
 
 ## NOTICE TABLES AND 十 BEFORE A COUNTER (received 2026-12-27; tag `before-notice-tables`)
