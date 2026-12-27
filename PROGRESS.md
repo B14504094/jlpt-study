@@ -121,6 +121,14 @@ Verbatim, from the user. **Where to continue is in "State" right below the reque
 - Judged in five small rounds (`redop4` to `redop4e`); both judges found every planted mistake.
 - Tests: `tests/moved-path.test.ts` (every place of every path, version 8 to 9), `e2e/new-points.spec.ts`.
 
+**Part 5, how it works**
+
+- `scoreOf` and `shownPercent` in `src/lib/path.ts`: a result counts what was answered, 「跳過 N 題」 stands next to it, and fewer than five answers get no percentage. The same for practice, reviews and custom quizzes (also their rows by source and type, the score in a shared link, and a timed quiz handed in early).
+- A step of the path is still finished by the share of **all** its questions, so nobody finishes one by skipping; the text under a review step says so. The checkpoints, the kana test and the mock exams are tests: a blank answer counts as in the exam.
+- The button after a quiz says what comes again: wrong ones, skipped ones, or both.
+- Home (`EstimateLine`): without an estimate only the date of the next JLPT; `#/progress` still says when there will be one.
+- Tests: `e2e/results.spec.ts`, `e2e/path-lessons.spec.ts` (five right and the rest skipped does not finish a review step), `e2e/progress.spec.ts`, `tests/custom-quiz.test.ts`.
+
 ## NOTICE TABLES AND 十 BEFORE A COUNTER (received 2026-12-27; tag `before-notice-tables`)
 
 - [x] Live 2026-12-27 12:39 as `22ba58c`, 57 of 57 live tests pass. (The tag is the live commit before it, `3689bac`.)
