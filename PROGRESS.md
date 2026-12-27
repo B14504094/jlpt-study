@@ -73,8 +73,8 @@ Verbatim, from the user. **Where to continue is in "State" right below the reque
 - [x] Part 2A (tag `before-device-voice`). Live 2026-12-28 as `06001fc`, 57 of 57 live tests pass
 - [x] Part 2B (tag `before-recordings`): the player and all N5 and N4 recordings. Live 2026-12-28 as `bf09ae9`, 58 of 58 live tests pass. (`0274cd9` before it deployed too, but its live suite could not start: it looked for the recordings on disk.) Those of N3, N2 and N1 are made and go live with the next parts
 - [x] Part 3 (tag `before-level-below`). Live 2026-12-28 as `e906c8c`, 58 of 58 live tests pass; see "Part 3, how it works"
-- [ ] Part 4 (tag `before-missing-grammar`)
-- [ ] Part 5 (tag `before-small-things-2`)
+- [x] Part 4 (tag `before-missing-grammar`), with all recordings of N3, N2 and N1. Live 2026-12-28 as `7edb92a`, 58 of 58 live tests pass; see "Part 4, how it works"
+- [x] Part 5 (tag `before-small-things-2`): 1,476 unit tests and 582 browser tests pass; goes live with this commit. See "Part 5, how it works"
 
 **Part 1, how it works**
 

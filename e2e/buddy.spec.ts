@@ -714,7 +714,7 @@ test.describe('nothing moves and nothing is covered', () => {
         expect(await tall()).toEqual(withIt)
         await page.getByTestId('next').click()
         await expect(page.getByTestId('quiz-results')).toBeVisible()
-        await check('a result', (await page.getByTestId('quiz-percent').innerText()) === '100%' ? 'cheer' : 'comfort')
+        await check('a result', /^(答對 1|1 of)/.test(await page.getByTestId('quiz-score').innerText()) ? 'cheer' : 'comfort')
         await page.goto('./#/mistakes')
         await check('an empty page', 'sleep')
       })

@@ -130,7 +130,7 @@ test('an old save in the middle of a review goes on where it was, and ends the r
   await page.goto('./#/review')
   await expect(page.getByTestId('question')).toHaveAttribute('data-items', 'n5-v-0002')
   await answerAll(page)
-  await expect(page.getByTestId('session-summary')).toContainText('100%')
+  await expect(page.getByTestId('session-summary')).toContainText(zh['practice.summary.perfect'])
   expect((await saved(page)).round).toMatchObject({ day: key, done: true })
 })
 

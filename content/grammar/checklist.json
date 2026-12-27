@@ -96,7 +96,11 @@
     "どんな": "question-words",
     "いくら": "question-how",
     "いくつ": "question-how",
-    "どのくらい": "question-how"
+    "どのくらい": "question-how",
+    "でも": "conjunctions",
+    "しかし": "conjunctions",
+    "だから": "conjunctions",
+    "それでは": "conjunctions"
   },
   "N4": {
     "〜られる（可能形）": "n4-g-001",
@@ -204,7 +208,13 @@
     "〜てよかった": "n4-g-111",
     "〜がる": "n4-g-055",
     "〜やすい": "n4-g-056",
-    "〜にくい": "n4-g-056"
+    "〜にくい": "n4-g-056",
+    "それに": "conjunctions",
+    "または": "conjunctions",
+    "それとも": "conjunctions",
+    "ところで": "conjunctions",
+    "すると": "conjunctions-contrast",
+    "けれども": "conjunctions-contrast"
   },
   "N3": {
     "〜うちに": "n3-g-001",
@@ -329,7 +339,21 @@
     "〜ばよかったのに": "n3-g-116",
     "〜ごとに": "n3-g-117",
     "〜てごらん": "n3-g-118",
-    "〜に見える": "n3-g-119"
+    "〜に見える": "n3-g-119",
+    "そのうえ": "conjunctions",
+    "しかも": "conjunctions",
+    "さらに": "conjunctions",
+    "ところが": "conjunctions",
+    "それなのに": "conjunctions",
+    "それでも": "conjunctions",
+    "そのため": "conjunctions",
+    "したがって": "conjunctions",
+    "そこで": "conjunctions",
+    "なぜなら": "conjunctions",
+    "つまり": "conjunctions",
+    "すなわち": "conjunctions",
+    "ただし": "conjunctions",
+    "なお": "conjunctions"
   },
   "N2": {
     "〜際に": "n2-g-001",
@@ -486,7 +510,18 @@
     "〜やら〜やら": "n2-g-137",
     "〜にひきかえ": "n2-g-138",
     "〜のもとで": "n2-g-139",
-    "〜だけましだ": "n2-g-140"
+    "〜だけましだ": "n2-g-140",
+    "よって": "conjunctions",
+    "だからといって": "conjunctions",
+    "とはいえ": "conjunctions",
+    "もっとも": "conjunctions",
+    "にもかかわらず": "conjunctions",
+    "しかしながら": "conjunctions",
+    "および": "conjunctions",
+    "ならびに": "conjunctions",
+    "もしくは": "conjunctions",
+    "あるいは": "conjunctions",
+    "ちなみに": "conjunctions"
   },
   "N1": {
     "〜や否や": "n1-g-001",
@@ -630,6 +665,18 @@
     "〜てもともとだ": "n1-g-129",
     "〜だの〜だの": "n1-g-130",
     "〜もなにも": "n1-g-131",
-    "〜からいいようなものの": "n1-g-132"
+    "〜からいいようなものの": "n1-g-132",
+    "おまけに": "conjunctions",
+    "ひいては": "conjunctions",
+    "いわば": "conjunctions",
+    "かつて": "conjunctions",
+    "ないし": "conjunctions",
+    "しかるに": "conjunctions-contrast",
+    "さりとて": "conjunctions-contrast",
+    "かといって": "conjunctions-contrast",
+    "むしろ": "conjunctions-contrast",
+    "ゆえに": "conjunctions-contrast",
+    "なり〜なり": "particles-linking",
+    "といわず": "particles-linking"
   }
 }
