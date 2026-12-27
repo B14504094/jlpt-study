@@ -10,7 +10,7 @@ import { listeningView } from '../lib/reading.ts'
 import { speak, useCanListen } from '../lib/speech.ts'
 import { heard as heardText } from '../lib/spoken.ts'
 import type { Grade } from '../lib/srs.ts'
-import { ENDING_JA, type BuildQuestion, type Mark, type MatchQuestion, type McQuestion, type OrderQuestion, type PoliteEnding, type SpotQuestion, type TypeQuestion } from '../lib/types.ts'
+import { ENDING_JA, type BuildQuestion, type Mark, type MatchQuestion, type McQuestion, type OrderQuestion, type PoliteEnding, type Question, type SpotQuestion, type TypeQuestion } from '../lib/types.ts'
 import { Answer, Answers, ResultMark, answerSize } from './answers.tsx'
 import { Ja, JaText, THE_BLANK, type Blanks } from './Ja.tsx'
 import { LangText, Loc, TxtView } from './Loc.tsx'
@@ -51,6 +51,17 @@ export function Instruction({ children }: { children: string }) {
     <p className="q-do">
       <LangText lang={lang}>{children}</LangText>
     </p>
+  )
+}
+
+/** What a question is that is not of this lesson or level: a due card, or 「N5」. */
+export function QuestionLabel({ of: { label } }: { of: Pick<Question, 'label'> }) {
+  const t = useT()
+  if (!label) return null
+  return (
+    <span className="q-mark" data-testid="q-label">
+      {label === 'review' ? t('q.label.review') : label}
+    </span>
   )
 }
 

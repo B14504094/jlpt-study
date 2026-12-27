@@ -67,6 +67,8 @@ interface Run {
 
 /** A study-path review run through the quiz: where it leaves to, how to start new questions, what passing does. */
 export interface ReviewRun {
+  /** Its questions: they are not only from its own sources. */
+  deck: QuizDeck
   /** The steps it covers, shown before it starts. */
   about: ReactNode
   /** Under the start and under the result: the steps beside it. */
@@ -84,7 +86,8 @@ export function QuizRun({ shared, content, review }: { shared: NonNullable<Retur
   const labels = useSourceLabels()
   const { config, seed } = shared
   const path = runPath(`${location.pathname}${location.search}`)
-  const deck = useMemo(() => quizDeck(config, content, seed), [config, content, seed])
+  const given = review?.deck
+  const deck = useMemo(() => given ?? quizDeck(config, content, seed), [given, config, content, seed])
   // (A link to the old endless mode with fewer questions than a chunk also counted the start of its second round.)
   const uncertain = /[?&]n=endless(&|$)/.test(location.search) && deck.total < CHUNK
   const differs = useMemo(() => !!shared.fingerprint && !uncertain && shared.fingerprint !== deck.fingerprint(), [shared, uncertain, deck])

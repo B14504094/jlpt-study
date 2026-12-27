@@ -68,13 +68,15 @@ export interface PathInput {
   checkpointPassed: boolean
   /** Skipped steps (progress store `skipped`), keyed as in skipKey. */
   skipped?: Readonly<Record<string, unknown>>
+  /** The days on which steps were finished (progress store `stepDays`), keyed as in skipKey: they stay finished. */
+  stepDays?: Readonly<Record<string, string>>
 }
 
 /** The same from a level's outline and the saved progress. */
 export const pathInput = (
-  { level, vocab, grammar, kanji, reading, listening }: Omit<PathInput, 'cards' | 'done' | 'checkpointPassed' | 'skipped'>,
-  { cards, done, passed, skipped }: Pick<PathInput, 'cards' | 'done' | 'skipped'> & { passed: boolean },
-): PathInput => ({ level, vocab, grammar, kanji, reading, listening, cards, done, checkpointPassed: passed, skipped })
+  { level, vocab, grammar, kanji, reading, listening }: Omit<PathInput, 'cards' | 'done' | 'checkpointPassed' | 'skipped' | 'stepDays'>,
+  { cards, done, passed, skipped, stepDays }: Pick<PathInput, 'cards' | 'done' | 'skipped' | 'stepDays'> & { passed: boolean },
+): PathInput => ({ level, vocab, grammar, kanji, reading, listening, cards, done, checkpointPassed: passed, skipped, stepDays })
 
 /** Key of a skipped step in the progress store: `N5:vocab:3`. */
 export function skipKey(level: Level, step: PathStep): string {
@@ -177,13 +179,14 @@ export interface StepState extends StepProgress {
   fresh: boolean
 }
 
-/** A step's progress as the path counts it: a skipped step is complete. */
+/** A step's progress as the path counts it: a skipped step is complete, and one that was finished once stays so when some of it is forgotten. */
 export function stepState(step: PathStep, input: PathInput): StepState {
   const p = stepProgress(step, input)
   const marks = skipKeys(input.level, step).map((k) => input.skipped?.[k])
   const counts = marks.every((m) => m !== undefined)
   const moved = counts && marks.every((m) => MOVED.includes(m))
-  return { ...p, complete: p.complete || counts, skipped: !p.complete && counts && !moved, fresh: moved && marks.some((m) => m !== STILL_DONE) }
+  const complete = p.complete || input.stepDays?.[skipKey(input.level, step)] !== undefined
+  return { ...p, complete: complete || counts, skipped: !complete && counts && !moved, fresh: moved && marks.some((m) => m !== STILL_DONE) }
 }
 
 /** Steps that are skipped and not yet finished for real, in path order. */

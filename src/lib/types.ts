@@ -117,7 +117,7 @@ export interface QBase {
   /** A written question of a lesson (lib/drills.ts): its kind. */
   drill?: DrillKind
   /** A small label over the question: a due card of another lesson. */
-  label?: 'review'
+  label?: 'review' | Level
 }
 
 export interface McQuestion extends QBase {

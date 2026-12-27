@@ -212,7 +212,7 @@
   .q-label {
     margin-bottom: 0.5rem;
   }
-  .q-label span {
+  .q-mark {
     border-radius: 2px;
     background: var(--color-shade);
     padding: 0.125rem 0.5rem;

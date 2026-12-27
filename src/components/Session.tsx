@@ -19,7 +19,7 @@ import { Feedback, type Outcome } from './Feedback.tsx'
 import { MemoryView, PartsView, WriteView } from './handsOn.tsx'
 import { GrammarRow, VocabCard } from './items.tsx'
 import { allowNextLeave, useLeaveGuard } from './leaveGuard.ts'
-import { BuildView, FlashView, MatchView, McView, OrderView, SpotView, TypeView, onControl } from './questions.tsx'
+import { BuildView, FlashView, MatchView, McView, OrderView, QuestionLabel, SpotView, TypeView, onControl } from './questions.tsx'
 import { useFocusMode } from './Shell.tsx'
 import { Keys, Stage, StageBar } from './Stage.tsx'
 import { Button, EmptyState, Result, btn } from './ui.tsx'
@@ -405,7 +405,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
       <div key={q.qid} data-testid="question" data-kind={q.kind} data-type={practiceType(q)} data-items={q.itemIds.join(",")}>
         {q.label && (
           <p className="q-label">
-            <span data-testid="q-label">{t('q.label.review')}</span>
+            <QuestionLabel of={q} />
           </p>
         )}
         {q.kind === 'mc' && (

@@ -25,6 +25,7 @@ import {
   type QuizQuestion,
   type Unit,
 } from './customQuiz.ts'
+import type { Level } from '../data/schema.ts'
 import { freshness, type Memory } from './asked.ts'
 import { signature } from './practiceMix.ts'
 import { mixBy, practiceType, type PracticeType } from './practiceTypes.ts'
@@ -313,6 +314,37 @@ export function listDeck(questions: readonly QuizQuestion[]): QuizDeck {
     },
     fingerprint: () => quizFingerprint(questions),
   }
+}
+
+/** What a path review asks besides its own questions, and what it asks first (pages/reviewMix.ts). */
+export interface ReviewMix {
+  /** Due cards, the most needed first: their questions come before the others of the review. */
+  first: readonly string[]
+  /** Items of the level below in the order of need, what their questions are made of, and how many are wanted. */
+  below?: { ids: readonly string[]; content: QuizContent; sourceOf: (id: string) => string; level: Level; count: number }
+}
+
+const inOrder = (ids: readonly string[]): Map<string, number> => new Map(ids.map((id, i) => [id, i]))
+
+/** The questions of a path review: as many as `config` says, those about the level below among them. */
+export function reviewDeck(config: QuizConfig & { count: number }, content: QuizContent, seed: number, { first, below }: ReviewMix): QuizDeck {
+  const rules = (c: QuizContent) => withRules(c, { reader: c.reader, legacy: false, allVerbs: false })
+  let ids = below?.ids ?? []
+  let back: QuizQuestion[] = []
+  let own: QuizQuestion[] = []
+  // A word that a kanji of this level is asked with is not asked a second time.
+  for (let i = 0; i < 4; i++) {
+    back = below && ids.length ? buildQuiz({ ...config, sources: ['due'], lists: { due: [...ids] }, count: below.count }, rules(below.content), seed, inOrder(ids)) : []
+    own = buildQuiz({ ...config, count: config.count - back.length }, rules(content), seed, inOrder(first))
+    const keys = new Set(own.map((x) => x.q.key))
+    const twice = back.filter((x) => x.q.key && keys.has(x.q.key)).map((x) => x.unit)
+    if (!twice.length) break
+    ids = ids.filter((id) => !twice.includes(id))
+  }
+  if (!below || !back.length) return listDeck(own)
+  const labelled = back.map((x, i) => ({ ...x, source: below.sourceOf(x.unit!), q: { ...x.q, qid: `cb${i + 1}-${x.unit}`, label: below.level } }))
+  const rng = mulberry32(mix(seed, 'below'))
+  return listDeck(mixBy(shuffle([...own, ...labelled], rng), (x) => practiceType(x.q), rng))
 }
 
 /** The questions of a quiz: the same ones for the same selection, seed and reader. */

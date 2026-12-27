@@ -47,7 +47,8 @@ export function usePathInput(data: LevelOutline): PathInput {
   const done = useProgress((s) => s.done)
   const passed = useProgress((s) => s.checkpoints[data.level]?.passed ?? false)
   const skipped = useProgress((s) => s.skipped)
-  const input = useMemo(() => pathInput(data, { cards, done, passed, skipped }), [data, cards, done, passed, skipped])
+  const stepDays = useProgress((s) => s.stepDays)
+  const input = useMemo(() => pathInput(data, { cards, done, passed, skipped, stepDays }), [data, cards, done, passed, skipped, stepDays])
   // The path changed since this level was last looked at: usePlace carried the learner's place over before the page was
   // drawn. A save that came while it is open (from another tab) is carried over here.
   const moved = !!movedMarker(done, data.level)

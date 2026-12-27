@@ -105,8 +105,9 @@ export function dueIds(cards: Record<string, Card>, today: number, gone?: Readon
  * days late is not in more danger than one of twenty days that is thirty late.) Among equals it is chance, so that the
  * levels mix.
  */
-export function byNeed(cards: Record<string, Card>, ids: readonly string[], today: number, rng: Rng): string[] {
-  const need = (c: Card) => (c.reps === 0 ? 1e6 : 0) + (today - c.due) / (c.iv + 3)
+export function byNeed(cards: Readonly<Record<string, Card>>, ids: readonly string[], today: number, rng: Rng): string[] {
+  // (A mistake of a test has no card: as good as forgotten.)
+  const need = (c: Card | undefined) => (c ? (c.reps === 0 ? 1e6 : 0) + (today - c.due) / (c.iv + 3) : 1e6)
   return shuffle(ids, rng).sort((a, b) => need(cards[b]) - need(cards[a]))
 }
 

@@ -72,6 +72,9 @@ export const DEFAULT_COUNTS: SectionCounts = {
   reading: 1,
 }
 
+/** How many of them ask about the level below (none at N5): the test is as long as before. */
+export const BELOW_COUNTS = { kanjiReading: 1, context: 1, grammar: 2 } as const satisfies Partial<SectionCounts>
+
 /**
  * The example says the target again (関西 … 関西弁), or another furigana group has the same kanji as one of
  * the target's: the second occurrence shows the reading or the word that the question asks for.
@@ -315,9 +318,34 @@ export function wordFormationQuestion(w: WordFormation, rng: Rng): McQuestion {
   }
 }
 
-/** Build one checkpoint test from a level's content. */
-export function buildCheckpoint(content: LevelContent, rng: Rng, counts: SectionCounts = DEFAULT_COUNTS): ChoiceQuestion[] {
+/** The questions of a checkpoint about the level below, by section. `below`: some of its lessons. */
+function belowQuestions({ level, vocab, grammar }: Omit<LevelContent, 'checkpoint'>, rng: Rng): Record<keyof typeof BELOW_COUNTS, ChoiceQuestion[]> {
+  const used = new Set<string>()
+  const words = (candidates: readonly VocabItem[], n: number, make: (v: VocabItem, rng: Rng) => McQuestion | undefined) => {
+    const made: ChoiceQuestion[] = []
+    for (const v of shuffle(candidates, rng)) {
+      if (made.length >= n) break
+      const q = used.has(v.id) ? undefined : make(v, rng)
+      if (!q) continue
+      used.add(v.id)
+      made.push({ ...q, label: level })
+    }
+    return made
+  }
+  const points = shuffle(grammar.filter((p) => p.fill.length), rng).slice(0, BELOW_COUNTS.grammar)
+  return {
+    kanjiReading: words(kanjiCandidates(vocab), BELOW_COUNTS.kanjiReading, kanjiReadingQuestion),
+    context: words(vocab, BELOW_COUNTS.context, contextQuestion),
+    grammar: points.map((p) => ({ ...grammarFillQuestion(p, sample(p.fill, 1, rng)[0], rng), section: 'grammar', label: level })),
+  }
+}
+
+/** Build one checkpoint test from a level's content, with a few questions about the level below in the place of its own. */
+export function buildCheckpoint(content: LevelContent, rng: Rng, all: SectionCounts = DEFAULT_COUNTS, below?: Omit<LevelContent, 'checkpoint'>): ChoiceQuestion[] {
   const { vocab, grammar, checkpoint } = content
+  const back = below ? belowQuestions(below, rng) : { kanjiReading: [], context: [], grammar: [] }
+  const counts = { ...all }
+  for (const k of ['kanjiReading', 'context', 'grammar'] as const) counts[k] -= back[k].length
   const out: ChoiceQuestion[] = []
   const used = new Set<string>()
   const take = <T extends ChoiceQuestion>(
@@ -339,12 +367,14 @@ export function buildCheckpoint(content: LevelContent, rng: Rng, counts: Section
 
   const kanjiWords = kanjiCandidates(vocab)
   take(kanjiWords, counts.kanjiReading, (v) => kanjiReadingQuestion(v, rng))
+  out.push(...back.kanjiReading)
 
   take(kanjiWords, counts.kanjiWriting, (v) => kanjiWritingQuestion(v, rng))
 
   for (const w of sample(checkpoint?.wordFormation ?? [], counts.wordFormation, rng)) out.push(wordFormationQuestion(w, rng))
 
   take(vocab, counts.context, (v) => contextQuestion(v, rng))
+  out.push(...back.context)
 
   for (const p of sample(checkpoint?.paraphrase ?? [], counts.paraphrase, rng)) out.push(paraphraseQuestion(p, rng))
 
@@ -363,6 +393,7 @@ export function buildCheckpoint(content: LevelContent, rng: Rng, counts: Section
     seenPoints.add(p.id)
     out.push({ ...grammarFillQuestion(p, f, rng), section: 'grammar' })
   }
+  out.push(...back.grammar)
 
   // Conjugation (not a JLPT question type), at N5 and N4 only: the basic forms at N5, every form at N4.
   if (hasConjSection(content.level)) out.push(...conjCheckpointQuestions(vocab, content.level, counts.conjugation, rng, used))

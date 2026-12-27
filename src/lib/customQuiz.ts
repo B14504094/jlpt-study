@@ -756,7 +756,7 @@ export function availableCount(config: Pick<QuizConfig, 'sources' | 'lists' | 't
  * source that runs out leaves its turns to the others. Each source cycles through the chosen types
  * it can give, so the types spread evenly too. Nothing is asked twice.
  */
-export function buildQuiz(config: QuizConfig, content: QuizContent, seed: number): QuizQuestion[] {
+export function buildQuiz(config: QuizConfig, content: QuizContent, seed: number, first?: ReadonlyMap<string, number>): QuizQuestion[] {
   const count = typeof config.count === 'number' ? config.count : SHORT_MAX
   const rng = mulberry32(seed)
   const types = typesForMode(config.types, config.mode)
@@ -773,6 +773,13 @@ export function buildQuiz(config: QuizConfig, content: QuizContent, seed: number
     turn: 0,
     picked: [] as QuizQuestion[],
   }))
+  if (first?.size) {
+    const rank = (u: Unit | undefined) => (u && first.get(u.key)) ?? Infinity
+    const by = (a: number, b: number) => (a === b ? 0 : a - b)
+    for (const q of queues) q.units.sort((a, b) => by(rank(a), rank(b)))
+    // (Which sources go without, when there are more of them than questions, is chance.)
+    queues.splice(0, queues.length, ...shuffle(queues, rng).sort((a, b) => by(rank(a.units[0]), rank(b.units[0]))))
+  }
   const want = Math.max(0, Math.min(count, SHORT_MAX))
   let total = 0
   let progress = true

@@ -1,11 +1,13 @@
 import { useRef, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { CHECKPOINT_MINUTES } from '../config.ts'
-import { levelInfo, loadLevel, parseLevelParam, useLoad, type LevelData } from '../data/index.ts'
+import { levelInfo, loadLevel, parseLevelParam, useLoad, vocabLessonName, type LevelData } from '../data/index.ts'
+import { loadItems } from '../data/items.ts'
 import { loadOptions } from '../data/options.ts'
 import { LEVELS, type Level } from '../data/schema.ts'
 import { useLang, useT } from '../i18n/index.ts'
 import { conjKeyOf } from '../lib/conjDrill.ts'
+import { belowLessons, levelBelow } from '../lib/levelBelow.ts'
 import { chosenText, reportable } from '../lib/reports.ts'
 import { ReportButton } from '../components/report.tsx'
 import { isKnownItem } from '../lib/questions.ts'
@@ -14,8 +16,11 @@ import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { useResumable } from '../lib/resume.ts'
 import { gradeAnswer, indexesOf, type TestAnswer, type TestQuestion } from '../lib/testAnswers.ts'
 import { SECTIONS, type ChoiceQuestion } from '../lib/types.ts'
+import { gradeFromAnswer } from '../lib/srs.ts'
+import { loadPlace } from '../store/movedPath.ts'
 import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
+import { watchSteps } from '../store/watchSteps.ts'
 import { ConjItemRow } from '../components/conj.tsx'
 import { BadgeIcon, CheckIcon } from '../components/icons.tsx'
 import { Reason } from '../components/Feedback.tsx'
@@ -23,7 +28,7 @@ import { GrammarRow, VocabCard } from '../components/items.tsx'
 import { Loc, TxtView } from '../components/Loc.tsx'
 import { PartsView } from '../components/handsOn.tsx'
 import { Ja, THE_BLANK } from '../components/Ja.tsx'
-import { BuildView, McView, OrderView, SpotFix, SpotView, builtSentence } from '../components/questions.tsx'
+import { BuildView, McView, OrderView, QuestionLabel, SpotFix, SpotView, builtSentence } from '../components/questions.tsx'
 import { Test, type Answers } from '../components/Test.tsx'
 import { Pager } from '../components/Pager.tsx'
 import { Button, Chip, EmptyState, PageHeader, Part, ProgressBar, Result, ShortPage, Toggle, btn } from '../components/ui.tsx'
@@ -37,7 +42,25 @@ export function CheckpointPage() {
   return <Loaded state={state}>{(data) => <CheckpointBody key={level} data={data} />}</Loaded>
 }
 
-/** Every question again with the right answer, the learner's answer and the explanation. */
+/** A checkpoint does not wait longer than this for the level below. */
+const PATIENCE_MS = 5000
+
+/** Some lessons of the level below, for a few of the questions; none when they do not come (no connection). */
+async function loadBelow(level: Level): Promise<LevelData | undefined> {
+  const from = levelBelow(level)
+  if (!from) return undefined
+  const load = async () => {
+    const outline = await loadPlace(from)
+    // What is finished there is noticed now: a wrong answer does not open it again.
+    watchSteps(outline)
+    const lessons = belowLessons(outline, { cards: useProgress.getState().cards, apart: (lesson) => !!vocabLessonName(from, lesson) }, mulberry32(randomSeed()))
+    const data = await loadLevel(from, lessons)
+    await loadOptions([...data.vocab, ...data.grammar])
+    return data
+  }
+  return Promise.race([load().catch(() => undefined), new Promise<undefined>((done) => setTimeout(done, PATIENCE_MS))])
+}
+
 /** Questions of a long review shown at a time. */
 const REVIEW_PAGE = 25
 
@@ -80,6 +103,7 @@ export function AnswerReview({ questions, answers }: { questions: readonly TestQ
               <p className="mb-2 flex items-center gap-2 text-sm font-semibold text-soft">
                 {t('checkpoint.q', { a: i + 1, b: total })}
                 {a === null && <Chip>{t('checkpoint.result.noAnswer')}</Chip>}
+                <QuestionLabel of={q} />
               </p>
               {q.kind === 'mc' ? (
                 <McView q={q} compact selected={choice} revealed locked quiet onSelect={() => {}} />
@@ -164,6 +188,7 @@ function CheckpointBody({ data }: { data: LevelData }) {
   const record = useProgress((s) => s.checkpoints[level])
   const recordCheckpoint = useProgress((s) => s.recordCheckpoint)
   const recordConj = useProgress((s) => s.recordConj)
+  const answer = useProgress((s) => s.answer)
   const timer = useSettings((s) => s.timer)
   const setSettings = useSettings((s) => s.set)
   const [run, setRun] = useResumable<{ seed: number; questions: ChoiceQuestion[] } | null>('run', null)
@@ -176,9 +201,9 @@ function CheckpointBody({ data }: { data: LevelData }) {
   const { start, busy, error } = useStart(async () => {
     const seed = randomSeed()
     // The test draws on the whole level: its words' and grammar points' options.
-    await loadOptions([...data.vocab, ...data.grammar])
+    const [below] = await Promise.all([loadBelow(level), loadOptions([...data.vocab, ...data.grammar])])
     setDone(null)
-    setRun({ seed, questions: buildCheckpoint(data, mulberry32(seed)) })
+    setRun({ seed, questions: buildCheckpoint(data, mulberry32(seed), DEFAULT_COUNTS, below) })
     window.scrollTo(0, 0)
   })
 
@@ -211,6 +236,8 @@ function CheckpointBody({ data }: { data: LevelData }) {
             run.questions.forEach((q, i) => {
               const form = conjKeyOf(q)
               if (form) recordConj(form, answers[i] === q.answer)
+              // What was wrong of the level below goes to the mistakes and the reviews by itself.
+              else if (q.label && answers[i] !== null && answers[i] !== q.answer) answer(q.itemIds, gradeFromAnswer(false))
             })
             setDone({ answers, result })
             window.scrollTo(0, 0)
@@ -300,7 +327,12 @@ function ResultView({
   const [allWeak, setAllWeak] = useState(false)
   const { result, answers } = done
   const level = data.level
-  const weak = result.weakIds.filter((id) => isKnownItem(id, { vocab: data.vocabById, grammar: data.grammarById }))
+  // Those of the level below are in the mistakes already.
+  const below = new Set(questions.flatMap((q) => (q.label ? q.itemIds : [])))
+  const more = useLoad(below.size ? 'below' : undefined, () => loadItems([...below], false))
+  const vocabById = more.status === 'ready' ? new Map([...data.vocabById, ...more.data.vocab]) : data.vocabById
+  const grammarById = more.status === 'ready' ? new Map([...data.grammarById, ...more.data.grammar]) : data.grammarById
+  const weak = result.weakIds.filter((id) => isKnownItem(id, { vocab: vocabById, grammar: grammarById }))
   const conj = result.conjugation
 
   return (
@@ -391,7 +423,7 @@ function ResultView({
             className="mb-3 w-full sm:w-auto"
             disabled={added}
             onClick={() => {
-              addMistakes(weak)
+              addMistakes(weak.filter((id) => !below.has(id)))
               setAdded(true)
             }}
           >
@@ -405,9 +437,9 @@ function ResultView({
           </Button>
           <div className="item-rows">
             {(allWeak ? weak : weak.slice(0, WEAK_SHOWN)).map((id) => {
-              if (id.includes('#')) return <ConjItemRow key={id} id={id} vocab={data.vocabById} />
-              const v = data.vocabById.get(id)
-              const g = data.grammarById.get(id)
+              if (id.includes('#')) return <ConjItemRow key={id} id={id} vocab={vocabById} />
+              const v = vocabById.get(id)
+              const g = grammarById.get(id)
               return v ? <VocabCard key={id} item={v} showExample={false} /> : g ? <GrammarRow key={id} point={g} /> : null
             })}
           </div>

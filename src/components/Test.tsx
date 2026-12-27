@@ -14,7 +14,7 @@ import type { ChoiceQuestion } from '../lib/types.ts'
 import { PartsView, WriteView } from './handsOn.tsx'
 import { CheckIcon } from './icons.tsx'
 import { allowNextLeave, LeaveGuard } from './leaveGuard.ts'
-import { BuildView, McView, OrderView, SpotView, TypeView, onControl } from './questions.tsx'
+import { BuildView, McView, OrderView, QuestionLabel, SpotView, TypeView, onControl } from './questions.tsx'
 import { Pager } from './Pager.tsx'
 import { useFocusMode } from './Shell.tsx'
 import { Stage, StageBar } from './Stage.tsx'
@@ -340,7 +340,11 @@ export function Test<A extends TestAnswer = number | null>({ questions, deck, mi
       }
     >
       {guard && <LeaveGuard active message={t('checkpoint.quitConfirm')} />}
-      {about && <p className="mb-1 text-sm text-soft">{about}</p>}
+      {(about || q.label) && (
+        <p className="q-label mb-1 text-sm text-soft">
+          {about} <QuestionLabel of={q} />
+        </p>
+      )}
       {question}
       <Dialog open={list} onClose={() => setList(false)} title={t('checkpoint.list')} testid="test-questions">
         <p className="text-soft">{t('checkpoint.left', { n: num(toDo) })}</p>
