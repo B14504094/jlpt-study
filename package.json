@@ -12,6 +12,7 @@
     "preview": "vite preview",
     "test": "vitest run",
     "validate": "tsx scripts/validate.ts",
+    "audio:list": "tsx scripts/audio/list.ts",
     "audit:taught": "tsx scripts/audit-taught.ts",
     "simulate:reviews": "tsx scripts/simulate-reviews.ts",
     "coverage": "tsx scripts/coverage.ts",

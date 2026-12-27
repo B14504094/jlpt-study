@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Level, Speaker } from '../data/schema.ts'
 import { useLang, useT, type Key } from '../i18n/index.ts'
-import { speakSequence, useJapaneseVoice, type SpokenLine } from '../lib/speech.ts'
+import { setRate, speakSequence, useCanListen, type SpokenLine } from '../lib/speech.ts'
 import type { ListeningClip } from '../lib/types.ts'
-import { LISTEN_RATES, useSettings } from '../store/settings.ts'
+import { LISTEN_RATES, playSpeed, useSettings } from '../store/settings.ts'
 import { AheadNotes } from './Ahead.tsx'
 import { PlayIcon, StopIcon } from './icons.tsx'
 import { Ja } from './Ja.tsx'
@@ -30,14 +30,15 @@ export function clipLines(clip: ListeningClip, options: readonly string[]): Line
 }
 
 /**
- * Plays a listening item with the device's text-to-speech: adjustable speed,
- * transcript shown or hidden, and a note that the voice is synthetic.
+ * Plays a listening item, line by line: its recordings, or the voice of the device where there is none. Adjustable
+ * speed, transcript shown or hidden, and whose voices they are.
  */
 export function ListeningPlayer({
   clip,
   options,
   transcript = true,
   autoPlay = false,
+  onSilent,
 }: {
   clip: ListeningClip
   /** The choices, read aloud after the recording when the format has spoken choices. */
@@ -45,11 +46,14 @@ export function ListeningPlayer({
   /** Offer the transcript (practice); hidden in tests. */
   transcript?: boolean
   autoPlay?: boolean
+  /** It could not be heard: no network and no voice. */
+  onSilent?: () => void
 }) {
   const t = useT()
   const lang = useLang()
-  const hasVoice = useJapaneseVoice()
-  const rate = useSettings((s) => s.listenRate ?? '0.85')
+  const canListen = useCanListen()
+  const [silent, setSilent] = useState(false)
+  const rate = useSettings(playSpeed)
   const setSettings = useSettings((s) => s.set)
   const [playing, setPlaying] = useState(false)
   const [current, setCurrent] = useState(-1)
@@ -66,16 +70,29 @@ export function ListeningPlayer({
       pause: l.speaker === 'N' ? 900 : i === lines.length - 1 ? 0 : 450,
     }))
     setPlaying(true)
-    stop.current = speakSequence(spoken, Number(rate), setCurrent, () => {
-      setPlaying(false)
-      setCurrent(-1)
+    setSilent(false)
+    stop.current = speakSequence(spoken, {
+      // (The voice of a device talks fast: a little slower than the recordings.)
+      rates: () => {
+        const r = Number(playSpeed(useSettings.getState()))
+        return { recording: r, device: r * 0.85 }
+      },
+      onLine: setCurrent,
+      onEnd: () => {
+        setPlaying(false)
+        setCurrent(-1)
+      },
+      onSilent: () => {
+        setSilent(true)
+        onSilent?.()
+      },
     })
   }
 
   useEffect(() => {
-    if (autoPlay && hasVoice) play()
+    if (autoPlay && canListen) play()
     return () => stop.current()
-  }, [clip.id, hasVoice]) // eslint-disable-line react-hooks/exhaustive-deps
+  }, [clip.id]) // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
     <div className="mb-5 border-y border-line py-4" data-testid="player">
@@ -88,7 +105,6 @@ export function ListeningPlayer({
               setCurrent(-1)
             } else play()
           }}
-          disabled={!hasVoice}
           data-testid="play"
         >
           {playing ? <StopIcon /> : <PlayIcon />}
@@ -97,17 +113,20 @@ export function ListeningPlayer({
         <Segmented
           label={t('listen.speed')}
           value={rate}
-          onChange={(v) => setSettings({ listenRate: v })}
+          onChange={(v) => {
+            setSettings({ playRate: v })
+            setRate(Number(v))
+          }}
           options={LISTEN_RATES.map((r) => ({ value: r, label: `${r}×` }))}
         />
       </div>
-      {!hasVoice && (
-        <p className="mt-2 text-sm text-ink">
+      {(silent || !canListen) && (
+        <p className="mt-2 text-sm text-ink" role="status">
           <LangText lang={lang}>{t('listen.noVoice')}</LangText>
         </p>
       )}
       <p className="mt-2 text-xs text-soft">
-        <LangText lang={lang}>{t('listen.device')}</LangText>
+        <LangText lang={lang}>{t('listen.credit')}</LangText>
       </p>
       {transcript && (
         <div className="mt-3">

@@ -349,7 +349,7 @@ test('the foundations, kanji, topics, exam skills, mock test and study path work
   await page.getByTestId('listening-task').click()
   await page.locator('[data-testid^="entry-n5-ls-"]').first().click()
   const player = page.getByTestId('player')
-  await expect(player).toContainText(en['listen.device'])
+  await expect(player).toContainText(en['listen.credit'])
   await player.getByTestId('transcript-toggle').click()
   await expect(player.getByTestId('transcript')).toBeVisible()
   await page.getByTestId('option-0').click()

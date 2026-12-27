@@ -706,41 +706,30 @@ export function transformQuestion(s: BankSentence, t: TransformTarget, verb: { v
 
 // ---------- 8. numbers and minimal pairs by ear ----------
 
+const upTo = <T>(n: number, f: (i: number) => T): T[] => Array.from({ length: n }, (_, i) => f(i))
+
 /**
- * Hear a number, a time, a date or a price; type the digits. N5 numbers go up to 9,999, later levels to
- * 99,999,999 (万 and 億 are N4).
+ * The numbers, times, dates and prices that are asked by ear: the same ones every time, spread over their range, because
+ * each has a recording (scripts/lib/spoken.ts). N5 numbers go up to 9,999, later levels to 99,999,999 (万 and 億 are N4).
  */
-export function numberQuestion(kind: NumberKind, level: Level, rng: Rng): TypeQuestion {
-  const int = (a: number, b: number) => a + Math.floor(rng() * (b - a + 1))
-  let spoken: string
-  let digits: number[]
+export function heardNumbers(kind: NumberKind, level: Level): { spoken: string; digits: number[] }[] {
+  const later = rank(level) >= 1
   switch (kind) {
-    case 'time': {
-      const h = int(1, 12)
-      const m = [0, 5, 10, 15, 20, 30, 40, 45, 50, int(1, 59)][int(0, 9)]
-      spoken = m === 0 ? `${h}時` : `${h}時${m}分`
-      digits = m === 0 ? [h, 0] : [h, m]
-      break
-    }
-    case 'date': {
-      const mo = int(1, 12)
-      const d = int(1, [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31][mo - 1])
-      spoken = `${mo}月${d}日`
-      digits = [mo, d]
-      break
-    }
-    case 'price': {
-      const yen = int(1, rank(level) >= 1 ? 9999 : 999) * 10
-      spoken = `${yen}円`
-      digits = [yen]
-      break
-    }
-    default: {
-      const n = rank(level) >= 1 ? int(10, 99_999_999) : int(10, 9999)
-      spoken = String(n)
-      digits = [n]
-    }
+    case 'time':
+      return upTo(12, (i) => i + 1).flatMap((h) => [...new Set([0, 5, 10, 15, 20, 30, 40, 45, 50, (h * 23 + 7) % 60, (h * 11 + 3) % 60])].map((m) => ({ spoken: m === 0 ? `${h}時` : `${h}時${m}分`, digits: [h, m] })))
+    case 'date':
+      return [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31].flatMap((days, mo) => upTo(days, (d) => ({ spoken: `${mo + 1}月${d + 1}日`, digits: [mo + 1, d + 1] })))
+    case 'price':
+      return upTo(120, (i) => 10 * (((i + 1) * 7919) % (later ? 9999 : 999)) + 10).map((yen) => ({ spoken: `${yen}円`, digits: [yen] }))
+    default:
+      return upTo(120, (i) => 10 + (((i + 1) * (later ? 74_207_281 : 6173)) % (later ? 99_999_990 : 9990))).map((n) => ({ spoken: String(n), digits: [n] }))
   }
+}
+
+/** Hear a number, a time, a date or a price; type the digits. */
+export function numberQuestion(kind: NumberKind, level: Level, rng: Rng): TypeQuestion {
+  const all = heardNumbers(kind, level)
+  const { spoken, digits } = all[Math.floor(rng() * all.length)]
   return {
     kind: 'type',
     variant: 'number',

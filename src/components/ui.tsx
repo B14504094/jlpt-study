@@ -5,7 +5,7 @@ import { retrying } from '../lib/loadFile.ts'
 import { speak, useJapaneseVoice } from '../lib/speech.ts'
 import { WithBuddy, type Moment } from './Buddy.tsx'
 import { useDialogFocus } from './dialog.ts'
-import { CheckIcon, ChevronLeft, ChevronRight, CrossIcon, DotsIcon, SpeakerIcon } from './icons.tsx'
+import { CheckIcon, ChevronLeft, ChevronRight, CrossIcon, DotsIcon, MutedIcon, SpeakerIcon } from './icons.tsx'
 import { useFocus } from './Shell.tsx'
 
 type Variant = 'primary' | 'secondary' | 'ghost' | 'danger'
@@ -126,26 +126,39 @@ export function Spinner() {
   )
 }
 
-/** Speaks Japanese text. Renders nothing when the device has no Japanese voice. */
-export function SpeakButton({ text, className = '', size = 'md' }: { text: string; className?: string; size?: 'md' | 'lg' }) {
+/**
+ * Reads Japanese text aloud. `recorded` is false for a form made up on the spot: it needs a voice on the device, and
+ * without one there is no button.
+ */
+export function SpeakButton({ text, recorded = true, className = '', size = 'md', onSilent }: { text: string; recorded?: boolean; className?: string; size?: 'md' | 'lg'; onSilent?: () => void }) {
   const t = useT()
-  const available = useJapaneseVoice()
-  if (!available) return null
+  const hasVoice = useJapaneseVoice()
+  // No network, no voice, and not heard before.
+  const [silent, setSilent] = useState(false)
+  if (!recorded && !hasVoice) return null
+  const label = t(silent ? 'listen.noVoice' : 'common.listen')
   return (
     <button
       type="button"
-      aria-label={t('common.listen')}
-      title={t('common.listen')}
+      aria-label={label}
+      title={label}
       onClick={(e) => {
         e.stopPropagation()
         e.preventDefault()
-        speak(text)
+        setSilent(false)
+        speak(text, {
+          recorded,
+          onSilent: () => {
+            setSilent(true)
+            onSilent?.()
+          },
+        })
       }}
       className={`inline-flex shrink-0 items-center justify-center rounded-sm text-act hover:bg-wash ${
         size === 'lg' ? 'h-20 w-20 border border-edge bg-sheet text-4xl' : 'h-11 w-11 text-xl'
       } ${className}`}
     >
-      <SpeakerIcon />
+      {silent ? <MutedIcon /> : <SpeakerIcon />}
     </button>
   )
 }

@@ -14,7 +14,7 @@ import { signature } from '../lib/practiceMix.ts'
 import { harderReview } from '../lib/practiceSession.ts'
 import { mulberry32, randomSeed, shuffle } from '../lib/rng.ts'
 import { useResumable } from '../lib/resume.ts'
-import { useJapaneseVoice } from '../lib/speech.ts'
+import { useCanListen } from '../lib/speech.ts'
 import { byNeed, dayNumber, dueIds } from '../lib/srs.ts'
 import type { Question } from '../lib/types.ts'
 import { useAsked } from '../store/asked.ts'
@@ -53,7 +53,7 @@ function ReviewBody({ all, run, setRun }: { all: ItemData; run: Run | null; setR
   const due = useMemo(() => round.due.filter((id) => isKnownItem(id, all)), [round.due, all])
   const finishRound = useProgress((s) => s.finishRound)
 
-  const voice = useJapaneseVoice()
+  const voice = useCanListen()
   const { start, busy, error } = useStart(async () => {
     const seed = randomSeed()
     const rng = mulberry32(seed)

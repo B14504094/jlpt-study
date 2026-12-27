@@ -1,10 +1,14 @@
 import { useSyncExternalStore } from 'react'
 import type { Speaker } from '../data/schema.ts'
 import { useSettings } from '../store/settings.ts'
+import { playFile, recording, setRate, unlock, type Recording } from './player.ts'
 import { spokenText } from './spoken.ts'
 import { cast, rankVoices, voiceLabel, type Part } from './voices.ts'
 
-/** Reading aloud with the voices of the device (Web Speech API). Which voice: voices.ts; what it is sent: spoken.ts. */
+/**
+ * Reading aloud: the recording of a text (player.ts), or the voice of the device (Web Speech API) where there is none or
+ * the network is down. Which voice of the device: voices.ts; what it is sent: spoken.ts.
+ */
 
 function synth(): SpeechSynthesis | undefined {
   return typeof window !== 'undefined' && 'speechSynthesis' in window ? window.speechSynthesis : undefined
@@ -18,13 +22,15 @@ const failed = new Set<string>()
 const listeners = new Set<() => void>()
 
 const online = () => typeof navigator === 'undefined' || navigator.onLine !== false
+let net = online()
 const same = (a: readonly SpeechSynthesisVoice[], b: readonly SpeechSynthesisVoice[]) => a.length === b.length && a.every((v, i) => v === b[i])
 
 function refresh() {
   const voices = synth()?.getVoices() ?? []
   const nextAll = rankVoices(voices)
   const next = rankVoices(voices, { online: online(), failed })
-  if (same(all, nextAll) && same(usable, next)) return
+  if (same(all, nextAll) && same(usable, next) && net === online()) return
+  net = online()
   if (!same(all, nextAll)) all = nextAll
   if (!same(usable, next)) usable = next
   listeners.forEach((l) => l())
@@ -37,6 +43,8 @@ if (s) {
   // Some browsers fill the voice list late without firing the event.
   setTimeout(refresh, 500)
   setTimeout(refresh, 2000)
+}
+if (typeof window !== 'undefined') {
   window.addEventListener('offline', refresh)
   window.addEventListener('online', () => {
     failed.clear()
@@ -49,7 +57,15 @@ function subscribe(listener: () => void) {
   return () => listeners.delete(listener)
 }
 
-/** True when the device can read Japanese aloud. */
+/** Can Japanese be heard now: a recording from the network, or the voice of the device? */
+export const useCanListen = (): boolean =>
+  useSyncExternalStore(
+    subscribe,
+    () => net || all.length > 0,
+    () => false,
+  )
+
+/** True when the device itself can read Japanese aloud. */
 export function useJapaneseVoice(): boolean {
   return useSyncExternalStore(
     subscribe,
@@ -143,13 +159,62 @@ function utter(markup: string, speaker: Speaker, rate: number, done: (stopped: b
   }
 }
 
+/** How long a recording may take to come before the voice of the device says it; without one there is more time. */
+const SOON = 2500
+const LATEST = 15_000
+
+export interface Rates {
+  recording: number
+  device: number
+}
+/** `silent`: there is no recording to be had and no voice. */
+type Outcome = 'said' | 'stopped' | 'silent'
+
+/** Says one text, with its recording if there is one. Returns a function that gives up on it. */
+function say(markup: string, speaker: Speaker, rates: () => Rates, recorded: boolean, done: (how: Outcome) => void): () => void {
+  let settled = false
+  let stop = () => {}
+  let timer: ReturnType<typeof setTimeout> | undefined
+  const hasVoice = !!synth() && all.length > 0
+  const byDevice = () => {
+    if (!hasVoice) done('silent')
+    else stop = utter(markup, speaker, rates().device, (stopped) => done(stopped ? 'stopped' : 'said'))
+  }
+  const settle = (file?: Recording) => {
+    if (settled) return
+    settled = true
+    clearTimeout(timer)
+    if (!file) byDevice()
+    else stop = playFile(file, rates().recording, (how) => (how === 'broken' ? byDevice() : done(how === 'ended' ? 'said' : 'stopped')))
+  }
+  if (recorded) {
+    timer = setTimeout(settle, hasVoice ? SOON : LATEST)
+    recording(markup, speaker).then(settle, () => settle())
+  } else settle()
+  return () => {
+    settled = true
+    clearTimeout(timer)
+    stop()
+  }
+}
+
 /** Stops whoever speaks now, and tells them. */
 let interrupt = () => {}
 
+const WORD_RATES: Rates = { recording: 1, device: 0.9 }
+
+export interface SpeakOptions {
+  /** False for a text made up on the spot: only the voice of the device can say it. */
+  recorded?: boolean
+  /** Nothing can be heard: no network, and no voice on the device. */
+  onSilent?: () => void
+}
+
 /** Reads a word or a sentence (with furigana: what is read is what the furigana says). */
-export function speak(markup: string, rate = 0.9): void {
+export function speak(markup: string, { recorded = true, onSilent }: SpeakOptions = {}): void {
   stopSpeaking()
-  interrupt = utter(markup, 'N', rate, () => {})
+  if (recorded) unlock()
+  interrupt = say(markup, 'N', () => WORD_RATES, recorded, (how) => how === 'silent' && onSilent?.())
 }
 
 export interface SpokenLine {
@@ -160,20 +225,28 @@ export interface SpokenLine {
   pause?: number
 }
 
-/**
- * Speak lines one after another (a listening recording). `onLine` is called as each
- * line starts, `onEnd` after the last one. Returns a function that stops playback.
- */
-export function speakSequence(lines: readonly SpokenLine[], rate: number, onLine?: (index: number) => void, onEnd?: () => void): () => void {
-  const engine = synth()
-  if (!engine || all.length === 0) {
-    onEnd?.()
-    return () => {}
-  }
+export interface SequenceOptions {
+  /** Asked before each line. */
+  rates: () => Rates
+  /** Called as each line starts. */
+  onLine?: (index: number) => void
+  /** After the last line, or when it was stopped from outside. */
+  onEnd?: () => void
+  /** Nothing can be heard (then `onEnd` as well). */
+  onSilent?: () => void
+}
+
+/** How many lines of a conversation are fetched ahead, so that there is no gap between them. */
+const AHEAD = 2
+
+/** Speak lines one after another (a listening recording). Returns a function that stops it. */
+export function speakSequence(lines: readonly SpokenLine[], { rates, onLine, onEnd, onSilent }: SequenceOptions): () => void {
   stopSpeaking()
+  unlock()
   let stopped = false
   let giveUp = () => {}
   let timer: ReturnType<typeof setTimeout> | undefined
+  const who = (i: number) => lines[i].speaker ?? 'N'
   const play = (i: number) => {
     if (stopped) return
     if (i >= lines.length) {
@@ -181,13 +254,17 @@ export function speakSequence(lines: readonly SpokenLine[], rate: number, onLine
       return
     }
     onLine?.(i)
-    giveUp = utter(lines[i].text, lines[i].speaker ?? 'N', rate, (silenced) => {
+    giveUp = say(lines[i].text, who(i), rates, true, (how) => {
       if (stopped) return
-      if (silenced) {
-        // End the recording instead of running through the rest of it in silence.
-        cut()
-      } else timer = setTimeout(() => play(i + 1), lines[i].pause ?? 500)
+      if (how === 'said') {
+        timer = setTimeout(() => play(i + 1), lines[i].pause ?? 500)
+        return
+      }
+      // Ends the recording instead of running through the rest of it in silence.
+      cut()
+      if (how === 'silent') onSilent?.()
     })
+    for (let k = i + 1; k <= i + AHEAD && k < lines.length; k++) recording(lines[k].text, who(k)).catch(() => {})
   }
   const halt = () => {
     stopped = true
@@ -202,10 +279,13 @@ export function speakSequence(lines: readonly SpokenLine[], rate: number, onLine
   interrupt = cut
   play(0)
   return () => {
-    if (!stopped) engine.cancel()
+    if (!stopped) synth()?.cancel()
     halt()
   }
 }
+
+/** The speed of the recording that plays now. */
+export { setRate }
 
 export function stopSpeaking(): void {
   interrupt()

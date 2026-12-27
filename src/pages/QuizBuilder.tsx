@@ -35,7 +35,7 @@ import { ranges, sourceSummary } from '../lib/quizSummary.ts'
 import { readerPath, type Reader } from '../lib/readerPath.ts'
 import { randomSeed } from '../lib/rng.ts'
 import { useResumable } from '../lib/resume.ts'
-import { useJapaneseVoice } from '../lib/speech.ts'
+import { useCanListen } from '../lib/speech.ts'
 import { useProgress } from '../store/progress.ts'
 import { useQuizRuns } from '../store/quizRuns.ts'
 import { useQuizzes, type QuizPreset, type RecentQuiz } from '../store/quizzes.ts'
@@ -203,7 +203,7 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
   const pathInput = usePathInput()
   const lists = usePersonalLists()
   const unlocked = useProgress((s) => s.unlocked)
-  const voice = useJapaneseVoice()
+  const voice = useCanListen()
   const reader = useSettings((s) => s.reader)
   const offTypes = useSettings((s) => s.offTypes)
   const typeScope = useSettings((s) => s.typeScope)

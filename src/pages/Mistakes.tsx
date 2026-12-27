@@ -15,7 +15,7 @@ import type { ListeningItem } from '../data/schema.ts'
 import { useSettings } from '../store/settings.ts'
 import { memoryOf } from '../lib/asked.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
-import { useJapaneseVoice } from '../lib/speech.ts'
+import { useCanListen } from '../lib/speech.ts'
 import type { Question } from '../lib/types.ts'
 import { useAsked } from '../store/asked.ts'
 import { useProgress } from '../store/progress.ts'
@@ -182,7 +182,7 @@ async function loadHands(ids: readonly string[], all: ItemData): Promise<Hands> 
 }
 
 function MistakesRun({ all, drills, hands }: { all: ItemData; drills: ReadonlyMap<string, readonly Drill[]>; hands: Hands }) {
-  const voice = useJapaneseVoice()
+  const voice = useCanListen()
   const build = (): { seed: number; questions: Question[] } => {
     const seed = randomSeed()
     const { mistakes } = useProgress.getState()

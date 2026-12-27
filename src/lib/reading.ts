@@ -97,7 +97,7 @@ export function transcript(it: Pick<ListeningItem, 'setup' | 'question' | 'scrip
   if (it.question && it.format !== 'summary') lines.push({ speaker: 'N', ja: it.question })
   lines.push(...it.script)
   if (it.question) lines.push({ speaker: 'N', ja: it.question })
-  if (SPOKEN_OPTIONS.includes(it.format)) it.options.forEach((o, i) => lines.push({ speaker: 'N', ja: `${i + 1}. ${o}` }))
+  if (SPOKEN_OPTIONS.includes(it.format)) it.options.forEach((o, i) => lines.push({ speaker: 'N', ja: `${i + 1}、${o}` }))
   return lines
 }
 

@@ -14,7 +14,7 @@ import { stepKanji } from '../lib/readerPath.ts'
 import { useSettings } from '../store/settings.ts'
 import { readResume, useForgetOnUnmount, useRouteKey, writeResume } from '../lib/resume.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
-import { useJapaneseVoice } from '../lib/speech.ts'
+import { useCanListen } from '../lib/speech.ts'
 import { isLearned } from '../lib/srs.ts'
 import { useAsked } from '../store/asked.ts'
 import { useProgress } from '../store/progress.ts'
@@ -42,7 +42,7 @@ export function PracticePage() {
   const toParam = useSearchParams()[0].get('to')
   const to = kind === 'kanji' ? kanjiStepEnd(lesson, toParam) : undefined
   const reader = useSettings((s) => s.reader)
-  const voice = useJapaneseVoice()
+  const voice = useCanListen()
   // A practice that goes on after a reload has the cards of other lessons it began with.
   const leadKey = useRouteKey('lead')
   useForgetOnUnmount(leadKey)
@@ -75,7 +75,7 @@ function PracticeRun({ data, words, kanjiExtra, strokes, parts, folded, drills, 
   const level = data.level
   const [{ seed, lead }, setRound] = useState(() => ({ seed: randomSeed(), lead: firstLead }))
   // Read at build time only: a voice that loads mid-session must not rebuild the questions.
-  const voice = useJapaneseVoice()
+  const voice = useCanListen()
   const voiceNow = useRef(voice)
   voiceNow.current = voice
 

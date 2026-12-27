@@ -8,7 +8,7 @@ import { memoryOf } from '../lib/asked.ts'
 import { gradeAnswer, isTestable, type TestAnswer, type TestQuestion } from '../lib/testAnswers.ts'
 import { PASS_SHARE } from '../lib/path.ts'
 import { randomSeed } from '../lib/rng.ts'
-import { useJapaneseVoice } from '../lib/speech.ts'
+import { useCanListen } from '../lib/speech.ts'
 import { ja, type Question } from '../lib/types.ts'
 import { beginRound, useAsked } from '../store/asked.ts'
 import { useProgress } from '../store/progress.ts'
@@ -260,7 +260,7 @@ function QuizSession({
   onAgain: () => void
 }) {
   const t = useT()
-  const voice = useJapaneseVoice()
+  const voice = useCanListen()
   const addMistakes = useProgress((s) => s.addMistakes)
   const [testResult, setTestResult] = useState<{ answers: TestAnswer[]; results: (boolean | null)[] } | null>(null)
   const maps = useMemo(() => {

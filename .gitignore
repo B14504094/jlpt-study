@@ -23,3 +23,7 @@ dist-head/
 
 # originals of the pictures of the study buddy, with credits.csv (scripts/buddy-pictures.ts)
 buddy-source/
+
+# the texts and reports of the recording scripts (scripts/audio)
+/.audio/
+__pycache__/

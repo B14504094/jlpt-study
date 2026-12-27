@@ -59,6 +59,9 @@ import { mockTexts, moreTexts, textsToPlace } from './lib/texts.ts'
 import { mockShortages, textSetProblems } from './lib/textChecks.ts'
 import { WORD_BASELINE_FILE, wordAudit, wordProblems, type WordBaseline } from './lib/taughtWords.ts'
 import { judgedProblems, readChecked } from './judge/stored.ts'
+import { allSpoken } from './lib/spoken.ts'
+import { recordingFile, recordingKey } from '../src/lib/recordings.ts'
+import retakes from '../src/data/retakes.json'
 import { freeMarks, freeQuestions, storeMarks } from './lib/freeMarks.ts'
 import { topicOrderProblems } from './lib/topicOrder.ts'
 import { coverageProblems } from './lib/pool.ts'
@@ -636,6 +639,11 @@ const rows =LEVELS.map((level) => {
   }
 })
 console.table(rows)
+
+// A text without a recording is read by the voice of the device: worth knowing, not wrong (scripts/audio/README.md).
+const spoken = allSpoken()
+const silent = spoken.filter((s) => !existsSync(join(DATA, '../../audio', recordingFile(s.markup, s.speaker, (retakes as Record<string, number>)[recordingKey(s.markup, s.speaker)]))))
+console.log(silent.length ? `! ${silent.length} of ${spoken.length} spoken texts have no recording yet (scripts/audio/README.md)` : `✓ all ${spoken.length} spoken texts have a recording`)
 
 if (problems.length) {
   console.error(`\n✗ ${problems.length} problem(s):`)

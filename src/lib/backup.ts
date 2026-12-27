@@ -40,6 +40,7 @@ export const ExportSchema = z.object({
       unlockAll: z.boolean(),
       timer: z.boolean(),
       listenRate: z.enum(['0.7', '0.85', '1']),
+      playRate: z.enum(['0.7', '0.85', '1']).optional().catch(undefined),
       // Question kinds switched off (practiceTypes.ts); added with the mixed question types.
       offTypes: z.array(z.string().max(20)).max(40),
       // Only the exam's question types, or all (practiceTypes.ts effectiveOff); added with the JLPT-only choice.

@@ -29,6 +29,8 @@ jobs:
       - run: npm run coverage
       - run: npm test
       - run: npm run build
+      # The recordings are not part of the build (scripts/vite-audio.ts).
+      - run: cp -r audio dist/audio
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
@@ -52,7 +54,13 @@ jobs:
     env:
       SITE: https://b14504094.github.io/jlpt-study/
     steps:
+      # (Without the recordings: 300 MB that the tests ask the site for, a few at a time.)
       - uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            /*
+            !/audio/
+          sparse-checkout-cone-mode: false
       - uses: actions/setup-node@v7
         with:
           node-version: 24

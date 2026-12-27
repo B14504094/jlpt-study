@@ -9,7 +9,7 @@ import { KANA_MODES, SKIP_PASS, SKIP_TEST_SIZE, buildKanaSession, buildKanaSkipT
 import { doneKey } from '../lib/path.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { useResumable } from '../lib/resume.ts'
-import { speak, useJapaneseVoice } from '../lib/speech.ts'
+import { speak, useCanListen } from '../lib/speech.ts'
 import type { ChoiceQuestion, Question } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
 import { CheckIcon } from '../components/icons.tsx'
@@ -226,7 +226,7 @@ export function KanaDrillPage() {
 
 function KanaDrill({ notes, strokes }: { notes: KanaNotes; strokes?: StrokeFile }) {
   const t = useT()
-  const voice = useJapaneseVoice()
+  const voice = useCanListen()
   const [scripts, setScripts] = useState<ScriptChoice>('hiragana')
   const [groups, setGroups] = useState<KanaGroup[]>(['seion'])
   const [mode, setMode] = useState<KanaMode>('read')

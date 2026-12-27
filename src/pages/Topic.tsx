@@ -12,7 +12,7 @@ import { TOPIC_ROUND, quizRefs, topicRound } from '../lib/topicDrill.ts'
 import { topicFor } from '../lib/topicReader.ts'
 import { numberQuestions } from '../lib/practiceSession.ts'
 import { mixTypes, typeAllowed, type PracticeType } from '../lib/practiceTypes.ts'
-import { useJapaneseVoice } from '../lib/speech.ts'
+import { useCanListen } from '../lib/speech.ts'
 import type { Question } from '../lib/types.ts'
 import { useSettings } from '../store/settings.ts'
 import { useAsked } from '../store/asked.ts'
@@ -157,7 +157,7 @@ function TopicDrill({ whole, level }: { whole: TopicFile; level: Level }) {
   const file = useMemo(() => topicFor(whole, reader), [whole, reader])
   const markDone = useProgress((s) => s.markDone)
   const [seed, setSeed] = useState(randomSeed)
-  const voice = useJapaneseVoice()
+  const voice = useCanListen()
   const voiceNow = useRef(voice)
   voiceNow.current = voice
   const questions = useMemo(() => {

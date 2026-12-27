@@ -10,7 +10,7 @@ import { isKnownItem } from '../lib/questions.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { allowNextLeave, useLeaveGuard } from '../components/leaveGuard.ts'
 import { useForgetRoute, useResumable } from '../lib/resume.ts'
-import { useJapaneseVoice } from '../lib/speech.ts'
+import { useCanListen } from '../lib/speech.ts'
 import type { ChoiceQuestion } from '../lib/types.ts'
 import { seenTexts } from '../lib/seenTexts.ts'
 import { useAsked } from '../store/asked.ts'
@@ -61,7 +61,7 @@ function MockBody({ data, guide }: { data: LevelData; guide: Guide }) {
   const title = t('mock.title', { level })
   const back = `/level/${level}`
   const lang = useLang()
-  const hasVoice = useJapaneseVoice()
+  const hasVoice = useCanListen()
   const navigate = useNavigate()
   const forgetRoute = useForgetRoute()
   // The whole run is one exam: ask before leaving it in a section or between sections.

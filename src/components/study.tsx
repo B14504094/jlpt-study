@@ -2,7 +2,7 @@ import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import type { Kanji, Level, Localized, TopicBlock, TopicQuiz, TopicSection } from '../data/schema.ts'
 import { useLang, useT } from '../i18n/index.ts'
-import { stripFurigana } from '../lib/furigana.ts'
+import { stripFurigana, wordFurigana } from '../lib/furigana.ts'
 import { kanjiMeaning } from '../lib/kanjiDrill.ts'
 import { AheadNotes } from './Ahead.tsx'
 import { Ja } from './Ja.tsx'
@@ -270,7 +270,7 @@ export function TopicBlockView({ block, level }: { block: TopicBlock; level?: Le
               <Ja text={it.word} className="w-16 text-lg font-semibold leading-loose" />
               <PitchWord reading={it.reading} accent={it.accent} />
               <Loc text={it.meaning} className="text-sm text-soft" />
-              <SpeakButton text={it.word} />
+              <SpeakButton text={wordFurigana(it.word, it.reading)} />
             </li>
           ))}
         </ul>

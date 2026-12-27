@@ -70,6 +70,8 @@ let quietUntil = 0
 export function beQuiet(until: number): void {
   quietUntil = Math.max(quietUntil, until)
 }
+/** May files be asked for now? */
+export const mayAsk = (): boolean => Date.now() >= quietUntil
 /** Resolves once files may be asked for again. */
 export async function untilAllowed(env: Pick<LoadEnv, 'now' | 'wait'> = browser): Promise<void> {
   for (let left = quietUntil - env.now(); left > 0; left = quietUntil - env.now()) await env.wait(left)

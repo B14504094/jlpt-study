@@ -3,6 +3,7 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { VitePWA } from 'vite-plugin-pwa'
+import { recordings } from './scripts/vite-audio.ts'
 import { dataChunkName, lessonData } from './scripts/vite-lesson-data.ts'
 import { BUDDY_CACHE, buddyChunkName, buddyOffline, offlineList, PRECACHE } from './scripts/vite-offline.ts'
 import { zodSlim } from './scripts/vite-zod-slim.ts'
@@ -37,6 +38,7 @@ export default defineConfig({
     // vocabulary, grammar and kanji in files of several lessons (fast content pages on a phone, and few files)
     lessonData(import.meta.dirname),
     offlineList(),
+    recordings(import.meta.dirname, BASE),
     zodSlim(),
     VitePWA({
       // 'prompt': an update is applied only when the learner presses the Update button (src/lib/pwa.ts),
@@ -86,6 +88,7 @@ export default defineConfig({
     }),
     buddyOffline(),
   ],
+  server: { watch: { ignored: ['**/audio/**'] } },
   build: {
     target: 'es2022',
     chunkSizeWarningLimit: 1500,

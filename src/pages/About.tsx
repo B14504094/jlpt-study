@@ -18,6 +18,9 @@ const LINKS = [
   ['OpenCC', 'https://github.com/BYVoid/OpenCC'],
   ['Apache-2.0', 'https://www.apache.org/licenses/LICENSE-2.0'],
   ['kanji-data', 'https://github.com/davidluzgouveia/kanji-data'],
+  ['VOICEVOX Nemo', 'https://voicevox.hiroshiba.jp/nemo/'],
+  ['VOICEVOX Nemo terms', 'https://voicevox.hiroshiba.jp/nemo/term/'],
+  ['UniDic (NINJAL)', 'https://clrd.ninjal.ac.jp/unidic/'],
   ['jlpt.jp', 'https://www.jlpt.jp/'],
   ['tanos.co.uk (Jonathan Waller)', 'https://www.tanos.co.uk/jlpt/'],
   ['CC BY', 'https://creativecommons.org/licenses/by/4.0/'],
@@ -60,6 +63,7 @@ export function AboutPage() {
         )}
         {manifest.sources.kanjivgRelease && <Para>{t('about.sources.kanjivg', { release: manifest.sources.kanjivgRelease })}</Para>}
         <Para>{t('about.sources.opencc')}</Para>
+        <Para>{t('about.sources.voices')}</Para>
         <Para>{t('about.sources.jlpt')}</Para>
         <Para>{t('about.sources.original')}</Para>
         <ul className="mt-2 flex flex-wrap gap-x-5">

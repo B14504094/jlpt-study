@@ -2,13 +2,16 @@ import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { LEVELS, type Level, type Speaker } from '../../src/data/schema.ts'
 import { wordFurigana } from '../../src/lib/furigana.ts'
+import { extraDictation } from '../../src/lib/extra.ts'
+import { kanaList } from '../../src/lib/kanaChart.ts'
 import { examplesFor } from '../../src/lib/kanaExamples.ts'
+import { heardNumbers, NUMBER_KINDS } from '../../src/lib/practiceGen.ts'
 import { transcript } from '../../src/lib/reading.ts'
 
 /**
  * Everything the site says aloud, once: the lines of the listening exercises and the mock tests, words, example
- * sentences, the dialogues and lists of the chapters. (Forms of verbs and numbers made up on the spot are left to the
- * voice of the device.)
+ * sentences, the dialogues and lists of the chapters, kana and numbers. (Only the forms of the conjugation table are made
+ * up on the spot: they are left to the voice of the device.)
  */
 export type SpokenKind = 'listening' | 'word' | 'sentence'
 export interface Spoken {
@@ -18,6 +21,8 @@ export interface Spoken {
   kind: SpokenKind
   /** The lowest level it is met in. */
   level: Level
+  /** The melody the chapter about it draws: after which mora the voice falls (0: it does not). */
+  accent?: number
 }
 
 const DATA = join(import.meta.dirname, '../../src/data')
@@ -54,6 +59,7 @@ export function allSpoken(): Spoken[] {
     for (const p of read(`grammar/${f}`).points) for (const e of p.examples) add(e.furigana, 'sentence', level)
     for (const x of read(`kanji/${f}`).falseFriends ?? []) add(x.ja, 'word', level)
     for (const d of read(`drills/${f}`)) if (d.mode === 'hear') add(d.ja, 'sentence', level)
+    for (const s of read(`extra/${f}`).sentences) add(extraDictation(s)?.word, 'sentence', level)
   }
   for (const f of readdirSync(join(DATA, 'topics'))) {
     for (const { level, sections, quiz } of read(`topics/${f}`).levels as Any[]) {
@@ -63,12 +69,18 @@ export function allSpoken(): Spoken[] {
           if (b.type === 'terms') for (const e of b.items) add(e.ja, 'word', level)
           if (b.type === 'pairs') for (const e of b.items) for (const w of [e.a, e.b]) add(w.ja, 'word', level)
           if (b.type === 'dialogue') for (const l of b.lines) add(l.ja, 'sentence', level)
-          if (b.type === 'pitch') for (const e of b.items) add(e.word, 'word', level)
+          if (b.type === 'pitch') for (const e of b.items) {
+            const markup = wordFurigana(e.word, e.reading)
+            add(markup, 'word', level)
+            out.get('N' + markup)!.accent = e.accent
+          }
         }
       for (const s of [...sections, { quiz }]) for (const q of (s.quiz ?? []) as Any[]) add(q.hear, 'word', level)
     }
   }
   const kana = read('kana.json')
   for (const g of kana.groups) for (const script of ['hiragana', 'katakana'] as const) for (const e of examplesFor(g.id, g.examples, script)) add(e.ja, 'word', 'N5')
+  for (const script of ['hiragana', 'katakana'] as const) for (const k of kanaList(script)) add(k.char, 'word', 'N5')
+  for (const level of ['N5', 'N4'] as const) for (const kind of NUMBER_KINDS) for (const n of heardNumbers(kind, level)) add(n.spoken, 'word', level)
   return [...out.values()]
 }

@@ -106,6 +106,12 @@ export const SpeakerIcon = (p: P) => (
     <path d="M18.5 5.5a9 9 0 0 1 0 13" />
   </Svg>
 )
+export const MutedIcon = (p: P) => (
+  <Svg {...p}>
+    <path d="M11 5 6 9H3v6h3l5 4z" />
+    <path d="m16 9 6 6M22 9l-6 6" />
+  </Svg>
+)
 export const LockIcon = (p: P) => (
   <Svg {...p}>
     <rect x="5" y="11" width="14" height="10" rx="2" />

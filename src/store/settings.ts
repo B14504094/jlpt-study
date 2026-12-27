@@ -22,8 +22,10 @@ export interface SettingsState {
   theme: Theme
   unlockAll: boolean
   timer: boolean
-  /** Speed of the listening recordings. */
+  /** Speed of listening before the site had recordings; `playSpeed` reads it. */
   listenRate: ListenRate
+  /** Speed of listening, once the learner has chosen one. */
+  playRate?: ListenRate
   /** Practice question kinds switched off (`SWITCHABLE` in lib/practiceTypes.ts). */
   offTypes: string[]
   /**
@@ -77,6 +79,9 @@ interface SettingsActions {
   set: (patch: Partial<SettingsState>) => void
 }
 
+/** Recordings are made at a learner's pace: 1× unless the learner chose a speed. (Who had slowed the old voices down wants it slower.) */
+export const playSpeed = (s: Pick<SettingsState, 'playRate' | 'listenRate'>): ListenRate => s.playRate ?? (s.listenRate === '0.7' ? '0.85' : '1')
+
 export const SETTINGS_KEY = 'jlpt.settings.v1'
 
 /** Loads saved settings; a saved language we do not have (an old or edited save) counts as not chosen, so the picker shows again. */
@@ -102,7 +107,7 @@ export const useSettings = create<SettingsState & SettingsActions>()(
 syncAcrossTabs(SETTINGS_KEY, () => useSettings.persist.rehydrate())
 
 export function pickSettings(s: SettingsState): SettingsState {
-  const { lang, showBoth, furigana, romaji, theme, unlockAll, timer, listenRate, offTypes, typeScope, reader, estimate, examCity, roundSize } = s
+  const { lang, showBoth, furigana, romaji, theme, unlockAll, timer, listenRate, playRate, offTypes, typeScope, reader, estimate, examCity, roundSize } = s
   return {
     lang,
     showBoth,
@@ -112,6 +117,7 @@ export function pickSettings(s: SettingsState): SettingsState {
     unlockAll,
     timer,
     listenRate: listenRate ?? '0.85',
+    ...(playRate && { playRate }),
     offTypes: offTypes ?? [],
     typeScope: typeScope === 'jlpt' ? 'jlpt' : 'all',
     kinds: 2,

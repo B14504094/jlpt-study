@@ -7,7 +7,7 @@ import { hasKanji, stripFurigana, wordFurigana } from '../lib/furigana.ts'
 import { normalizeKana } from '../lib/kana.ts'
 import { mulberry32, shuffle } from '../lib/rng.ts'
 import { listeningView } from '../lib/reading.ts'
-import { speak, useJapaneseVoice } from '../lib/speech.ts'
+import { speak, useCanListen } from '../lib/speech.ts'
 import { heard as heardText } from '../lib/spoken.ts'
 import type { Grade } from '../lib/srs.ts'
 import { ENDING_JA, type BuildQuestion, type Mark, type MatchQuestion, type McQuestion, type OrderQuestion, type PoliteEnding, type SpotQuestion, type TypeQuestion } from '../lib/types.ts'
@@ -159,12 +159,16 @@ export function McView({
   const t = useT()
   const { revealed, onSelect, locked } = choice
   useNumberKeys(numberKeys && !revealed && !locked, q.options.length, onSelect)
+  // The question that could not be heard (the network went away in the middle): then it is written.
+  const [silent, setSilent] = useState<string>()
+  const onSilent = () => setSilent(q.qid)
   useEffect(() => {
-    if (q.audio && !quiet) speak(heardText(q))
-  }, [q.qid, q.audio, quiet])
+    if (q.audio && !quiet) speak(heardText(q), { onSilent })
+  }, [q.qid, q.audio, quiet]) // eslint-disable-line react-hooks/exhaustive-deps
   const spokenTexts = useMemo(() => q.options.map((o) => (o.t === 'ja' ? o.furi : '')), [q.options])
   // Choices that are only heard in the real test are shown as numbers until the answer is revealed.
-  const hasVoice = useJapaneseVoice()
+  const canListen = useCanListen()
+  const hasVoice = canListen && silent !== q.qid
   const { hideOptions, transcript } = listeningView(q.clip, { revealed, exam, hasVoice })
 
   const prompt = q.prompt
@@ -186,11 +190,11 @@ export function McView({
       </Instruction>
       {q.passage && <PassageBlock key={q.passage.id} passage={q.passage} blanks={blanks} translation={revealed && compact} />}
       <div className={q.passage && 'q-side'}>
-        {q.clip && <ListeningPlayer clip={q.clip} options={spokenTexts} transcript={transcript} />}
+        {q.clip && <ListeningPlayer clip={q.clip} options={spokenTexts} transcript={transcript} onSilent={onSilent} />}
         {q.ask && <Loc text={q.ask} block className="mb-3 text-lg font-semibold leading-relaxed" />}
-        {q.audio && <SpeakButton text={heardText(q)} size="lg" />}
-        {/* (Two words told apart by ear, met again among the mistakes on a device without a voice: written.) */}
-        {q.audio && q.variant === 'topic' && !hasVoice && <Ja block text={q.audio} className="q-text" />}
+        {q.audio && <SpeakButton key={q.qid} text={heardText(q)} size="lg" onSilent={onSilent} />}
+        {/* (Two words told apart by ear, met again among the mistakes where nothing can be heard: written.) */}
+        {q.audio && (q.variant === 'topic' ? !hasVoice : silent === q.qid) && <Ja block text={q.audio} className="q-text" />}
         {prompt &&
           (prompt.t === 'loc' ? (
             <Loc text={prompt.text} block className={ONE_CHAR.has(q.variant) ? 'text-5xl font-semibold' : 'text-title font-semibold'} />
@@ -398,12 +402,14 @@ export function TypeView({
       }
     }
   }, [q.qid, kanaInput])
+  const [silent, setSilent] = useState<string>()
+  const onSilent = () => setSilent(q.qid)
   useEffect(() => {
-    if (q.audio && !quiet) speak(heardText(q))
-  }, [q.qid, q.audio, quiet])
+    if (q.audio && !quiet) speak(heardText(q), { onSilent })
+  }, [q.qid, q.audio, quiet]) // eslint-disable-line react-hooks/exhaustive-deps
   const instruction = typeInstruction(t, lang, q)
   // Heard questions keep the word hidden until the answer is checked.
-  const heard = !!q.audio && (q.variant === 'dictation' || q.variant === 'number')
+  const heard = !!q.audio && silent !== q.qid && (q.variant === 'dictation' || q.variant === 'number')
   const formId = useId()
   // The answer as it is typed: the field itself is see-through, and its text is written into the squares.
   const [typed, setTyped] = useState(initial ?? '')
@@ -430,7 +436,7 @@ export function TypeView({
       <div id={instructionId}>
         <Instruction>{instruction}</Instruction>
       </div>
-      {q.audio && <SpeakButton text={heardText(q)} size="lg" />}
+      {q.audio && <SpeakButton key={q.qid} text={heardText(q)} size="lg" onSilent={onSilent} />}
       {q.sentence && (
         <div
           data-testid="type-sentence"

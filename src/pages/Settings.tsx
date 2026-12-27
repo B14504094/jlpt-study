@@ -150,7 +150,7 @@ export function SettingsPage() {
                   </option>
                 ))}
               </select>
-              <Button variant="secondary" onClick={() => speak(VOICE_TEST)}>
+              <Button variant="secondary" onClick={() => speak(VOICE_TEST, { recorded: false })}>
                 {t('settings.speech.test')}
               </Button>
             </div>
