@@ -6,17 +6,17 @@ import { expect, test, type Page } from './test.ts'
 
 const quiz = (src: string, types: string, rest = 'mode=practice', n = 5, reader = 'other') => `./#/quiz/take/7?src=${src}&types=${types}&n=${n}&order=mixed&${rest}&v=3&rd=${reader}&seed=7`
 
-async function start(page: Page, reader = 'other') {
-  await page.addInitScript((reader) => {
+async function start(page: Page, reader = 'other', voice = true) {
+  await page.addInitScript(([reader, voice]) => {
     if (!localStorage.getItem('jlpt.settings.v1')) localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang: 'zh-Hant', reader }, version: 1 }))
     // A Japanese voice that says nothing: heard questions are asked too.
     ;(window as unknown as { SpeechSynthesisUtterance: unknown }).SpeechSynthesisUtterance = class {
       constructor(public text: string) {}
       addEventListener() {}
     }
-    Object.defineProperty(speechSynthesis, 'getVoices', { value: () => [{ lang: 'ja-JP', localService: true, name: 'Test voice', voiceURI: 'test', default: true }] })
+    Object.defineProperty(speechSynthesis, 'getVoices', { value: () => (voice ? [{ lang: 'ja-JP', localService: true, name: 'Test voice', voiceURI: 'test', default: true }] : []) })
     Object.defineProperty(speechSynthesis, 'speak', { value: () => {} })
-  }, reader)
+  }, [reader, voice] as const)
 }
 async function open(page: Page, url: string) {
   await page.goto(url)
@@ -79,6 +79,38 @@ for (const [device, use] of [
         expect(await press(page, keys)).toBe(kana)
         expect(await press(page, Array<string>(kana.length).fill('Backspace'))).toBe('')
       }
+    })
+
+    test('a dictation without its sound shows the word: a tap on its way to the square lands on the text, and opens the field', async ({ page }) => {
+      // No voice, and a recording that turns out to be missing only when the test says so.
+      await start(page, 'other', false)
+      let missing = () => {}
+      const said = new Promise<void>((ok) => (missing = ok))
+      await page.route('**/audio/**', async (r) => {
+        await said
+        await r.fulfill({ status: 404 })
+      })
+      await open(page, quiz('vocab:N5:3', 'dictation'))
+      await leave(page)
+      const at = (await current(page).boundingBox())!
+      await expect(page.getByTestId('type-word')).toHaveCount(0)
+      missing()
+      const word = page.getByTestId('type-word')
+      await expect(word).toBeVisible()
+      if (touch) expect((await current(page).boundingBox())!.y).toBeGreaterThan(at.y + at.height)
+      // Where the square was, and on the word itself.
+      const { x, y, width, height } = (await word.boundingBox())!
+      for (const [px, py] of [
+        [at.x + at.width / 2, at.y + at.height / 2],
+        [x + width / 2, y + height / 2],
+      ]) {
+        await leave(page)
+        await expect(field(page)).not.toBeFocused()
+        if (touch) await page.touchscreen.tap(px, py)
+        else await page.mouse.click(px, py)
+        await expect(field(page)).toBeFocused()
+      }
+      expect(await press(page, 'kippu')).toBe('きっぷ')
     })
 
     test('romaji typed key by key is the right answer (しんぶn for しんぶん too)', async ({ page }) => {

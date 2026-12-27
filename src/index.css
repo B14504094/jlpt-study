@@ -147,6 +147,20 @@ button {
   overflow-wrap: anywhere;
 }
 /*
+ * A Chinese heading is short: its lines end after a mark or a space, not inside a word (能|力). In Safari only one without
+ * Japanese: it takes 「どう」「どのくらい」 for one long word then, and cuts it anywhere.
+ */
+:is(h1, h2, h3):lang(zh-Hant):not(:has(:lang(ja))) {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+@supports not (-webkit-nbsp-mode: normal) {
+  :is(h1, h2, h3):lang(zh-Hant) {
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+}
+/*
  * Safari's `pretty` cuts words that would fit (a property that only Safari has), in every block that holds Japanese: off
  * there, the other blocks keep it. The style alone: `text-wrap: wrap` also undoes every `white-space: nowrap`, and the one
  * of a reading (ゆうびんきょく on two lines). In a table that is wanted, but for the readings: Safari makes a column as wide

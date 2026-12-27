@@ -443,6 +443,11 @@ export function TypeView({
         // Blank, or only invisible zero-width characters: not an answer.
         if (!revealed && (digitInput ? /\d/.test(value.normalize('NFKC')) : normalizeKana(value))) onSubmit(value)
       }}
+      // The text and the blank are a way into the field too. (Without its sound a dictation shows the word, and the squares
+      // move down: a tap on its way to them lands on the text.) Not at the end of marking some text.
+      onClick={(e) => {
+        if (!revealed && !(e.target as Element).closest('button, a, input') && getSelection()?.isCollapsed !== false) input.current?.focus()
+      }}
     >
       <div id={instructionId}>
         <Instruction>{instruction}</Instruction>
@@ -452,10 +457,6 @@ export function TypeView({
         <div
           data-testid="type-sentence"
           className={revealed ? undefined : 'type-sentence'}
-          onClick={(e) => {
-            // The blank is a way into the field too.
-            if (!revealed && (e.target as Element).closest('.blank-box')) input.current?.focus()
-          }}
         >
           {q.sentence.t === 'ja' ? <Prompt text={q.sentence.furi} mark={q.sentence.mark} typed fill={revealed ? (q.answer ?? q.reading) : undefined} as="sentence" /> : <TxtView value={q.sentence} className="text-title" />}
         </div>
