@@ -33,6 +33,7 @@ import { Test, type Answers } from '../components/Test.tsx'
 import { Pager } from '../components/Pager.tsx'
 import { Button, Chip, EmptyState, PageHeader, Part, ProgressBar, Result, ShortPage, Toggle, btn } from '../components/ui.tsx'
 import { Loaded, NotFound, useStart } from './common.tsx'
+import { inTime } from './reviewMix.ts'
 import { StepNav } from './StepNav.tsx'
 
 export function CheckpointPage() {
@@ -41,9 +42,6 @@ export function CheckpointPage() {
   if (!level) return <NotFound />
   return <Loaded state={state}>{(data) => <CheckpointBody key={level} data={data} />}</Loaded>
 }
-
-/** A checkpoint does not wait longer than this for the level below. */
-const PATIENCE_MS = 5000
 
 /** Some lessons of the level below, for a few of the questions; none when they do not come (no connection). */
 async function loadBelow(level: Level): Promise<LevelData | undefined> {
@@ -58,7 +56,7 @@ async function loadBelow(level: Level): Promise<LevelData | undefined> {
     await loadOptions([...data.vocab, ...data.grammar])
     return data
   }
-  return Promise.race([load().catch(() => undefined), new Promise<undefined>((done) => setTimeout(done, PATIENCE_MS))])
+  return inTime(load)
 }
 
 /** Questions of a long review shown at a time. */

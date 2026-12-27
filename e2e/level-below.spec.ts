@@ -100,7 +100,10 @@ test('finished N5 and now in N4: the due and wrong cards of N5 come, a wrong ans
     expect(after.cards[id]).toMatchObject({ reps: 0 })
   }
   await page.goto('./#/path/N5')
-  await page.getByTestId('step-vocab:1').waitFor({ state: 'attached' })
+  // A finished stage is closed.
+  await expect(page.getByTestId('path')).toBeVisible()
+  const closed = page.locator('.stage-head[aria-expanded="false"]')
+  while (await closed.count()) await closed.first().click()
   await expect(page.getByTestId('step-vocab:1')).toHaveAttribute('data-complete', 'true')
 })
 

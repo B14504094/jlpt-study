@@ -23,8 +23,11 @@ interface Picks {
 const isPicks = (x: unknown): x is Picks =>
   !!x && typeof x === 'object' && (['first', 'below'] as const).every((k) => Array.isArray((x as Picks)[k]) && (x as Picks)[k].every((id) => typeof id === 'string'))
 
-/** The review does not wait longer than this for the level below. */
-const PATIENCE_MS = 5000
+/** A review or a checkpoint does not wait longer than this for the level below. (Without a connection, saved files are there at once.) */
+const patience = () => (navigator.onLine ? 4000 : 1500)
+/** What `load` gives, or nothing when it fails or takes too long: the questions of the level below are only a part. */
+export const inTime = <T>(load: () => Promise<T | undefined>): Promise<T | undefined> =>
+  Promise.race([load().catch(() => undefined), new Promise<undefined>((done) => setTimeout(done, patience()))])
 /** Items to choose from for every question: some have none of the kinds that are switched on. */
 const SPARE = 2
 
@@ -66,7 +69,7 @@ export async function loadReviewMix(level: Level, count: number, key: string, se
     return { ids, content, level: from, count: wanted, sourceOf: (id) => sourceKey({ kind: kindOf(id), level: from, id: String(lessons.get(id)) }) }
   }
   // Without it (no connection, a slow one) the review asks about its own steps only.
-  const below = await Promise.race([load().catch(() => undefined), new Promise<undefined>((done) => setTimeout(done, PATIENCE_MS))])
+  const below = await inTime(load)
   const mix = { first, below }
   writeResume(key, { first, below: [...(below?.ids ?? [])] } satisfies Picks)
   return mix
