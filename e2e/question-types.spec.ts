@@ -1,4 +1,4 @@
-import { expect, test, type Page } from './test.ts'
+import { expect, noRecordings, test, type Page } from './test.ts'
 import { unfold } from './builder.ts'
 
 // The mixed question types, one test each: dictation, sentence building, error spotting, typed cloze, odd one out,
@@ -12,6 +12,7 @@ interface Setup {
 }
 
 async function start(page: Page, { lang = 'en', theme = 'light' }: Setup = {}) {
+  await noRecordings(page)
   await page.addInitScript(
     ({ lang, theme }) => {
       if (!localStorage.getItem('jlpt.settings.v1')) localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang, theme }, version: 1 }))

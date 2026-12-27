@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs'
-import { expect, test, type Page } from './test.ts'
+import { expect, noRecordings, test, type Page } from './test.ts'
 import type { Drill, DrillKind } from '../src/data/schema.ts'
 import en from '../src/i18n/en.json' with { type: 'json' }
 import zh from '../src/i18n/zh-Hant.json' with { type: 'json' }
@@ -21,6 +21,7 @@ const KINDS = (['mistake', 'similar', 'partner', 'usage', 'sameKanji', 'life'] a
 })
 
 async function start(page: Page, state: object = {}, voice = false) {
+  await noRecordings(page)
   await page.addInitScript(
     ([state, voice]) => {
       if (!localStorage.getItem('jlpt.settings.v1')) localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang: 'zh-Hant', reader: 'chinese', unlockAll: true, ...(state as object) }, version: 1 }))

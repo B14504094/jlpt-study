@@ -492,7 +492,8 @@ if __name__ == '__main__':
     items = list({x['markup']: x for x in load('.audio/texts.json', [])}.values())
     old = {}
     if len(sys.argv) > 2:
-        items = [x for x in items if re.fullmatch(sys.argv[2], f"{x['level']} {x['kind']}")]
+        # ('pitch': the words of the pitch chapter, whose accent is ours.)
+        items = [x for x in items if re.fullmatch(sys.argv[2], f"{x['level']} {x['kind']}") or (sys.argv[2] == 'pitch' and 'accent' in x)]
         old = load('content/audio/corrections.json', {})
     DECIDED.update(load('content/audio/accents.json', {}))
     PHRASES.extend(load('content/audio/phrases.json', []))

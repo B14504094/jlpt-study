@@ -1,5 +1,5 @@
 import type { Page } from '@playwright/test'
-import { expect, test } from './test.ts'
+import { expect, noRecordings, test } from './test.ts'
 
 /** The voices of a device, made up: what is said, by whom, is kept in window.said. */
 interface Said {
@@ -15,6 +15,7 @@ declare global {
 type Made = { name: string; localService?: boolean; fails?: boolean }
 
 async function withVoices(page: Page, voices: Made[], { settings = {}, ms = 30 }: { settings?: object; ms?: number } = {}) {
+  await noRecordings(page)
   await page.addInitScript(
     ({ voices, settings, ms }) => {
       if (!localStorage.getItem('jlpt.settings.v1')) localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang: 'zh-Hant', unlockAll: true, ...settings }, version: 1 }))

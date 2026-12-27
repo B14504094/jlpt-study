@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { oldSteps, upTo } from '../tests/oldPaths.ts'
 import { lineEnds, openFresh } from './line-ends.ts'
 import { openStages } from './path.ts'
-import { expect, test, type Page } from './test.ts'
+import { expect, noRecordings, test, type Page } from './test.ts'
 
 // The chapters for readers of Chinese (的, 了, 如果, 好像, 讓) and the sounds they mix up: light pages at every size, only
 // for whom they are meant, and nobody who is past them is sent back.
@@ -24,8 +24,9 @@ const start = (page: Page, lang: 'zh-Hant' | 'en', reader: 'chinese' | 'other', 
     [lang, reader, theme] as const,
   )
 /** A Japanese voice, or none; what it is asked to say. */
-const voice = (page: Page, has: boolean) =>
-  page.addInitScript((has) => {
+const voice = async (page: Page, has: boolean) => {
+  await noRecordings(page)
+  await page.addInitScript((has) => {
     const said: string[] = ((window as unknown as { said: string[] }).said = [])
     class Utterance extends EventTarget {
       text: string
@@ -39,6 +40,7 @@ const voice = (page: Page, has: boolean) =>
     Object.defineProperty(speechSynthesis, 'speak', { value: (u: Utterance) => (said.push(u.text), setTimeout(() => u.dispatchEvent(new Event('end')), 5)) })
     Object.defineProperty(speechSynthesis, 'cancel', { value: () => {} })
   }, has)
+}
 
 for (const [width, height, lang, theme] of [
   [360, 640, 'zh-Hant', 'light'],

@@ -1,7 +1,7 @@
 import { mkdtemp, rm } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
-import { test as base } from '@playwright/test'
+import { test as base, type Page } from '@playwright/test'
 
 export * from '@playwright/test'
 
@@ -53,3 +53,6 @@ export const test = process.env.E2E_ONE_BROWSER
       },
     })
   : base
+
+/** As if no text had a recording: the voice of the device says it. */
+export const noRecordings = (page: Page) => page.route('**/audio/**', (r) => r.fulfill({ status: 404 }))
