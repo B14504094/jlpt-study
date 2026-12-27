@@ -71,8 +71,8 @@ Verbatim, from the user. **Where to continue is in "State" right below the reque
 
 - [x] Part 1 (tag `before-calm-reviews`). Live 2026-12-28 as `c2c7c8f`, live smoke suite passed
 - [x] Part 2A (tag `before-device-voice`). Live 2026-12-28 as `06001fc`, 57 of 57 live tests pass
-- [ ] Part 2B (tag `before-recordings`): first the player and all N5 and N4 recordings; those of N3, N2 and N1 go live with the next parts, level after level (`npm run validate` says how many are missing)
-- [ ] Part 3 (tag `before-level-below`)
+- [x] Part 2B (tag `before-recordings`): the player and all N5 and N4 recordings. Live 2026-12-28 as `bf09ae9`, 58 of 58 live tests pass. (`0274cd9` before it deployed too, but its live suite could not start: it looked for the recordings on disk.) Those of N3, N2 and N1 are made and go live with the next parts
+- [ ] Part 3 (tag `before-level-below`): built, 573 of 573 browser tests pass; see "Part 3, how it works"
 - [ ] Part 4 (tag `before-missing-grammar`)
 - [ ] Part 5 (tag `before-small-things-2`)
 
@@ -100,6 +100,14 @@ Verbatim, from the user. **Where to continue is in "State" right below the reque
 - `src/lib/player.ts`: one `<audio>` element for everything, started by the first tap (iPhone); files are kept in the cache `jlpt-audio` after they were played once (4,000 at most); the speed buttons keep the pitch. `src/lib/speech.ts` asks for the recording first, 2.5 s at most when the device has a voice, and fetches two lines of a conversation ahead.
 - Sound is there when there is a network or a Japanese voice on the device; with neither, heard questions are left out or written.
 - `e2e/recordings.spec.ts`: recording there, missing, no voice, offline after one play, slow phone, leaving the page, first tap on an iPhone, speed. In WebKit on Windows files play only from their address, not from memory, so the player has both ways.
+
+**Part 3, how it works**
+
+- `src/lib/levelBelow.ts`: about a quarter of a review step of N4 to N1 (never more questions than before) asks words, grammar and kanji of the level below: due or once wrong ones first (`src/pages/reviewMix.ts`), then its most common words and its grammar for someone with no history there. Due cards of the level itself come first in all levels, N5 too.
+- The checkpoint of N4 to N1 has 4 questions of the level below (a kanji reading, a word in a sentence, two of grammar) **in place of** 4 of its own, so its length and its pass mark are the same. Readers of Chinese never get a kanji question that is hidden for them.
+- The label 「N5」 stands beside the kind of question (`QuestionLabel`). A wrong answer goes to the mistakes and the normal reviews; a finished step stays finished (`stepDays` in `src/lib/path.ts`).
+- The level below is another file to load: a review waits 4 s for it at most (1.5 s without a network) and then starts without it.
+- Tests: `tests/level-below.test.ts`, `e2e/level-below.spec.ts` (placed into N4, N3 and N1 without history, finished N5, both readers, a review that was running before the update).
 
 ## NOTICE TABLES AND 十 BEFORE A COUNTER (received 2026-12-27; tag `before-notice-tables`)
 
