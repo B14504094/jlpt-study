@@ -615,5 +615,103 @@
         "zhHant": "選舉結果和許多人的預測相反。"
       }
     ]
+  },
+  {
+    "id": "n2-g-139",
+    "level": "N2",
+    "lesson": 10,
+    "pattern": "〜のもとで",
+    "formation": "N + のもとで（漢字：下で・元で）；書き言葉では「N + のもとに」も使う",
+    "meaning": {
+      "en": "under (someone’s guidance or care, or a condition)",
+      "zhHant": "在…之下（指導、照顧、條件）"
+    },
+    "explanation": {
+      "en": "Nのもとで says that something is done under the guidance, care or control of a person, or under a condition: 山本教授のもとで研究する ('do research under Professor Yamamoto'), 祖父母のもとで育つ ('grow up in the care of one’s grandparents'), 厳しい管理のもとで ('under strict control').",
+      "zhHant": "「Nのもとで」表示在某人的指導、照顧、管理之下，或在某個條件之下做某事：「山本教授のもとで研究する」（在山本教授的指導下做研究）、「祖父母のもとで育つ」（由祖父母帶大）、「厳しい管理のもとで」（在嚴格的管理下）。"
+    },
+    "notes": {
+      "en": "It is never used for a place under a thing: 木の下 is read きのした. Compare 〜をもとに (N3), the material something is made from: 実話をもとに映画を作る. のもとに is formal and appears in fixed phrases such as 法のもとに平等.",
+      "zhHant": "中文的『在…下』也能指位置，日文「もとで」不行：『在樹下』是「木の下で」，這時唸「した」。也請和 N3 的「〜をもとに」（以…為材料、根據）比較：「実話をもとに映画を作る」（根據真實故事拍電影）。「のもとに」比較正式，常見於固定說法，如「法のもとに平等」（法律之前人人平等）。"
+    },
+    "keys": [
+      "のもとで",
+      "のもとに"
+    ],
+    "examples": [
+      {
+        "ja": "大学院では、山本教授のもとで環境問題を研究している。",
+        "furigana": "{大学院|だいがくいん}では、{山本|やまもと}{教授|きょうじゅ}のもとで{環境|かんきょう}{問題|もんだい}を{研究|けんきゅう}している。",
+        "en": "At graduate school I am researching environmental problems under Professor Yamamoto.",
+        "zhHant": "我在研究所跟著山本教授研究環境問題。"
+      },
+      {
+        "ja": "両親が外国で働いていたので、私は祖父母のもとで育ちました。",
+        "furigana": "{両親|りょうしん}が{外国|がいこく}で{働|はたら}いていたので、{私|わたし}は{祖父母|そふぼ}のもとで{育|そだ}ちました。",
+        "en": "My parents worked abroad, so I grew up in the care of my grandparents.",
+        "zhHant": "父母在國外工作，所以我是由祖父母帶大的。"
+      },
+      {
+        "ja": "この薬は、医師の指導のもとで使用してください。",
+        "furigana": "この{薬|くすり}は、{医師|いし}の{指導|しどう}のもとで{使用|しよう}してください。",
+        "en": "Please use this medicine under the guidance of a doctor.",
+        "zhHant": "這個藥請在醫師的指導下使用。"
+      },
+      {
+        "ja": "新しい監督のもとで、チームはどう変わると思いますか。",
+        "furigana": "{新|あたら}しい{監督|かんとく}のもとで、チームはどう{変|か}わると{思|おも}いますか。",
+        "en": "How do you think the team will change under the new manager?",
+        "zhHant": "你覺得在新教練的帶領下，球隊會有什麼改變？"
+      }
+    ],
+    "similar": [
+      "n3-g-102",
+      "n2-g-071",
+      "n3-g-101"
+    ],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この実験は、専門家の監督（　）行われた。",
+        "furigana": "この{実験|じっけん}は、{専門家|せんもんか}の{監督|かんとく}（　）{行|おこな}われた。",
+        "options": [
+          "をめぐって",
+          "のもとで",
+          "にかけては",
+          "を{問|と}わず"
+        ],
+        "answer": 1,
+        "en": "This experiment was carried out under the supervision of experts.",
+        "zhHant": "這個實驗是在專家的監督下進行的。"
+      },
+      {
+        "kind": "particle",
+        "ja": "彼女は有名な画家（　）もとで、五年間絵を学んだ。",
+        "furigana": "{彼女|かのじょ}は{有名|ゆうめい}な{画家|がか}（　）もとで、{五年間|ごねんかん}{絵|え}を{学|まな}んだ。",
+        "options": [
+          "の",
+          "を",
+          "が",
+          "と"
+        ],
+        "answer": 0,
+        "en": "She studied painting under a famous painter for five years.",
+        "zhHant": "她跟著一位有名的畫家學了五年畫。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{子|こ}どもたちは、",
+        "pieces": [
+          "{経験|けいけん}の{長|なが}い",
+          "コーチの",
+          "もとで",
+          "{練習|れんしゅう}する"
+        ],
+        "suffix": "ことになった。",
+        "en": "It was decided that the children would train under an experienced coach.",
+        "zhHant": "孩子們將在經驗豐富的教練指導下練習。"
+      }
+    ]
   }
 ]

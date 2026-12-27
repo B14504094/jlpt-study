@@ -118,9 +118,10 @@ export type FeatureId = FormId | `g:${string}`
  * (って, ように, 合う, 通す, 〜的, まで…) or are forms already found above (passive, 〜ておく…).
  */
 export const GRAMMAR_KEYS: Record<string, true | string[]> = {
+  // N5
+  'n5-g-086': true, // 〜たほうがいい
   // N4
   'n4-g-006': true, // 〜ために
-  'n4-g-022': true, // 〜たほうがいい
   'n4-g-033': true, // 〜ちゃう
   'n4-g-039': true, // 〜ていただけませんか
   'n4-g-041': true, // 〜てほしい
@@ -151,6 +152,12 @@ export const GRAMMAR_KEYS: Record<string, true | string[]> = {
   'n4-g-108': ['ような気', 'みたいな気'],
   // N3
   'n3-g-011': true, // 〜一方だ
+  'n3-g-117': true, // 〜ごとに
+  'n3-g-118': true, // 〜てごらん
+  // looks (young, like a student); not よく見える, きれいに見える (can be seen well) and みんなに見える (can be seen by all)
+  'n3-g-119': ['(?<!よ|早|遅|遠|近|高)く見え(?!ない|ませ)', '(?<!きれい|はっきり|みんな|目|人)に見え(?!ない|ませ|るよう)'],
+  'n2-g-139': ['のもとで(?!す|し)', 'のもとに'], // 〜のもとで; not トラブルのもとです
+  'n2-g-140': ['だけまし(?!た)'], // 〜だけましだ; not いただけました
   'n3-g-015': ['[えけげせてねべめれ]ば[^、。]{0,6}ほど', 'なら[^、。]{1,8}?ほど'], // not かばんほど
   'n3-g-024': true, // 〜せいで
   'n3-g-026': true, // 〜からこそ

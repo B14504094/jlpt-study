@@ -1,7 +1,10 @@
 import { useParams } from 'react-router'
-import { levelOfId, loadGrammarLesson, loadGrammarPoint, loadOutline, parseLevelParam, useLoad, useOutline, type LevelOutline } from '../data/index.ts'
+import { levelOfId, loadGrammarLesson, loadGrammarPoint, parseLevelParam, useLoad, useOutline, type LevelOutline } from '../data/index.ts'
+import { NEW_POINTS } from '../data/newPoints.ts'
 import { LEVELS, type GrammarPoint, type Level } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
+import { NEW_BEHIND, skipKey } from '../lib/path.ts'
+import { loadPlace } from '../store/movedPath.ts'
 import { useProgress } from '../store/progress.ts'
 import { PointRow } from '../components/items.tsx'
 import { LessonEnd, LessonHead, PointEntry } from '../components/lesson.tsx'
@@ -17,7 +20,7 @@ export function GrammarLessonPage() {
   const lesson = Number(params.lesson)
   // This lesson's points, and the outline of the level for the names of the lessons around it.
   const state = useLoad(level && `${level}/${lesson}`, async () => {
-    const [outline, points] = await Promise.all([loadOutline(level!), loadGrammarLesson(level!, lesson)])
+    const [outline, points] = await Promise.all([loadPlace(level!), loadGrammarLesson(level!, lesson)])
     return { outline, points }
   })
   if (!level || !Number.isInteger(lesson) || lesson < 1) return <NotFound />
@@ -27,6 +30,8 @@ export function GrammarLessonPage() {
 function GrammarLessonBody({ level, lesson, outline, points }: { level: Level; lesson: number; outline: LevelOutline; points: GrammarPoint[] }) {
   const t = useT()
   const cards = useProgress((s) => s.cards)
+  // The learner had finished this lesson before the point came to it.
+  const grown = useProgress((s) => s.skipped[skipKey(level, { kind: 'grammar', lesson })] === NEW_BEHIND)
   const at = outline.grammarLessons.findIndex((l) => l.lesson === lesson)
   if (points.length === 0 || at < 0) return <NotFound />
   const done = learnedCount(
@@ -45,7 +50,7 @@ function GrammarLessonBody({ level, lesson, outline, points }: { level: Level; l
       <ol className="entries">
         {points.map((p) => (
           <li key={p.id} id={p.id} className="entry" data-testid="point">
-            <PointEntry point={p} />
+            <PointEntry point={p} fresh={grown && NEW_POINTS.has(p.id) && !cards[p.id]} />
           </li>
         ))}
       </ol>

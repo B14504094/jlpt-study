@@ -102,7 +102,7 @@ const formLines = (formation: string) => formation.split(/[；;\n]\s*/).filter(B
  * A grammar point: pattern, meaning, how it is formed and two examples. In a lesson the explanation waits under "More" with
  * the notes and the other examples; on the point's own page (`own`) it stands with the rule, and the page has the pattern as its title.
  */
-export function PointEntry({ point, own = false }: { point: GrammarPoint; own?: boolean }) {
+export function PointEntry({ point, own = false, fresh = false }: { point: GrammarPoint; own?: boolean; /** It came after the learner had finished the lesson. */ fresh?: boolean }) {
   const t = useT()
   const example = (e: GrammarPoint['examples'][number]) => (
     <ExampleLine key={e.ja} className="entry-ex" furigana={e.furigana} translation={{ en: e.en, zhHant: e.zhHant }} mark={patternMark(e.ja, point.keys)} level={point.level} />
@@ -122,6 +122,11 @@ export function PointEntry({ point, own = false }: { point: GrammarPoint; own?: 
             <Link to={`/grammar/${point.id}`} data-testid="point-link">
               <Pattern text={point.pattern} />
             </Link>
+            {fresh && (
+              <span className="step-new" data-testid="new-point">
+                {t('path.new')}
+              </span>
+            )}
           </h2>
         )}
         <Loc text={point.meaning} block className="entry-mean" />

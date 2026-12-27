@@ -557,5 +557,117 @@
         "zhHant": "正如部長在上週的會議中說的，下個月開始實施新規定。"
       }
     ]
+  },
+  {
+    "id": "n3-g-119",
+    "level": "N3",
+    "lesson": 16,
+    "pattern": "〜に見える",
+    "formation": "い形容詞（〜い → 〜く） + 見える；な形容詞・N + に見える；V／文の普通形 + ように見える",
+    "meaning": {
+      "en": "look …; look like …; appear to be …",
+      "zhHant": "看起來…；看起來像…"
+    },
+    "explanation": {
+      "en": "It says how something looks, and often the truth is different: 若く見える ('look young'), 学生に見える ('look like a student'). An い-adjective changes to く; a な-adjective or a noun takes に. With a verb or a whole sentence, use ように見える: 怒っているように見える ('seem to be angry').",
+      "zhHant": "說明事物看起來的樣子，而且常常和事實不同：「若く見える」（看起來很年輕）、「学生に見える」（看起來像學生）。「い」形容詞把「い」改成「く」，「な」形容詞和名詞加「に」。前面是動詞或句子時用「ように見える」：「怒っているように見える」（看起來好像在生氣）。"
+    },
+    "notes": {
+      "en": "Don’t mix it up with 〜が見える (N4), 'can be seen': 山が見える is 'you can see a mountain', 山に見える is 'it looks like a mountain'. 〜そうだ is a guess from the look of things and never follows a plain noun: ✗ 学生そうです → ○ 学生に見えます.",
+      "zhHant": "中文都用『看起來』，日文要先看前面的詞怎麼變化：✗「若いに見える」→ ○「若く見える」。不要和 N4 的「〜が見える」（看得到）混淆：「山が見える」是『看得到山』，「山に見える」是『看起來像山』。「〜そうだ」是從外表推測，不能直接接名詞：✗「学生そうです」→ ○「学生に見えます」。"
+    },
+    "keys": [
+      "く見え",
+      "に見え"
+    ],
+    "examples": [
+      {
+        "ja": "母は、年よりずっと若く見えます。",
+        "furigana": "{母|はは}は、{年|とし}よりずっと{若|わか}く{見|み}えます。",
+        "en": "My mother looks much younger than she is.",
+        "zhHant": "我媽媽看起來比實際年齡年輕很多。"
+      },
+      {
+        "ja": "あの人は学生に見えますが、実は先生です。",
+        "furigana": "あの{人|ひと}は{学生|がくせい}に{見|み}えますが、{実|じつ}は{先生|せんせい}です。",
+        "en": "That person looks like a student, but is actually a teacher.",
+        "zhHant": "那個人看起來像學生，其實是老師。"
+      },
+      {
+        "ja": "私、そんなに怒っているように見えますか。",
+        "furigana": "{私|わたし}、そんなに{怒|おこ}っているように{見|み}えますか。",
+        "en": "Do I really look that angry?",
+        "zhHant": "我看起來有那麼生氣嗎？"
+      },
+      {
+        "ja": "彼は元気に見えますが、先週まで入院していました。",
+        "furigana": "{彼|かれ}は{元気|げんき}に{見|み}えますが、{先週|せんしゅう}まで{入院|にゅういん}していました。",
+        "en": "He looks well, but he was in hospital until last week.",
+        "zhHant": "他看起來很有精神，但上週之前還在住院。"
+      }
+    ],
+    "similar": [
+      "n4-g-002",
+      "n4-g-043",
+      "n3-g-108"
+    ],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "髪を短く切ったら、前より（　）見えますね。",
+        "furigana": "{髪|かみ}を{短|みじか}く{切|き}ったら、{前|まえ}より（　）{見|み}えますね。",
+        "options": [
+          "{若|わか}い",
+          "{若|わか}く",
+          "{若|わか}いに",
+          "{若|わか}くて"
+        ],
+        "answer": 1,
+        "en": "You look younger than before now that you’ve cut your hair short.",
+        "zhHant": "你剪短頭髮以後，看起來比以前年輕呢。"
+      },
+      {
+        "kind": "particle",
+        "ja": "あの雲、大きな魚（　）見えませんか。",
+        "furigana": "あの{雲|くも}、{大|おお}きな{魚|さかな}（　）{見|み}えませんか。",
+        "options": [
+          "に",
+          "を",
+          "で",
+          "へ"
+        ],
+        "answer": 0,
+        "en": "Doesn’t that cloud look like a big fish?",
+        "zhHant": "那朵雲看起來是不是很像一條大魚？"
+      },
+      {
+        "kind": "form",
+        "ja": "先生は怒っている（　）見えましたが、本当は心配していたそうです。",
+        "furigana": "{先生|せんせい}は{怒|おこ}っている（　）{見|み}えましたが、{本当|ほんとう}は{心配|しんぱい}していたそうです。",
+        "options": [
+          "ような",
+          "ようだ",
+          "ように",
+          "ようで"
+        ],
+        "answer": 2,
+        "en": "The teacher looked angry, but apparently was really worried.",
+        "zhHant": "老師看起來好像在生氣，但其實是在擔心。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "カーテンを{白|しろ}くしたら、{部屋|へや}が",
+        "pieces": [
+          "{前|まえ}",
+          "より",
+          "{広|ひろ}く",
+          "{見|み}える"
+        ],
+        "suffix": "ようになりました。",
+        "en": "Since I changed to white curtains, the room looks bigger than before.",
+        "zhHant": "把窗簾換成白色以後，房間看起來比以前寬敞了。"
+      }
+    ]
   }
 ]

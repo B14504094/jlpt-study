@@ -557,5 +557,116 @@
         "zhHant": "自己當了父母之後，才懂得媽媽的心情。"
       }
     ]
+  },
+  {
+    "id": "n3-g-117",
+    "level": "N3",
+    "lesson": 1,
+    "pattern": "〜ごとに",
+    "formation": "N（時間・数量・種類など） + ごとに；V辞書形 + ごとに",
+    "meaning": {
+      "en": "every …; for each …",
+      "zhHant": "每…；每一個…（分別）"
+    },
+    "explanation": {
+      "en": "ごとに marks a regular unit, and the same thing happens at every one of them. After a length of time or a number it means 'every …': 六時間ごとに薬を飲む ('take medicine every six hours'). After a noun such as クラス, 種類 or 季節 it means 'for each … separately': クラスごとに写真を撮る ('take a photo class by class').",
+      "zhHant": "「ごとに」表示固定的單位，每到一個單位就重複同樣的事。接在時間或數量後面是『每…』：「六時間ごとに薬を飲む」（每六小時吃一次藥）。接在「クラス」「種類」「季節」這類名詞後面，是『每一個…分別』：「クラスごとに写真を撮る」（一班一班分別拍照）。"
+    },
+    "notes": {
+      "en": "Compare おきに (N4) and たびに. おきに counts the gap: 一日おきに is every other day, the same as 二日ごとに; with hours and minutes the two mean the same (十分おきに＝十分ごとに). たびに is 'every time something happens', without a regular unit: 会うたびに. A noun takes ごとに directly, without の: ✗ クラスのごとに.",
+      "zhHant": "請和 N4 的「おきに」、「たびに」比較。「おきに」算的是中間隔多少：中文『每隔一天』是「一日おきに」，也就是「二日ごとに」（每兩天一次）；接小時、分鐘時兩者意思相同（「十分おきに」＝「十分ごとに」）。「たびに」是『每次發生…就…』，沒有固定的單位：「会うたびに」。名詞直接接「ごとに」，不加「の」：✗「クラスのごとに」，和「旅行のたびに」不同。"
+    },
+    "keys": [
+      "ごとに"
+    ],
+    "examples": [
+      {
+        "ja": "この薬は、六時間ごとに飲んでください。",
+        "furigana": "この{薬|くすり}は、{六時間|ろくじかん}ごとに{飲|の}んでください。",
+        "en": "Please take this medicine every six hours.",
+        "zhHant": "這個藥請每六小時吃一次。"
+      },
+      {
+        "ja": "ごみは、種類ごとに分けて出してください。",
+        "furigana": "ごみは、{種類|しゅるい}ごとに{分|わ}けて{出|だ}してください。",
+        "en": "Please sort your rubbish by type before you put it out.",
+        "zhHant": "垃圾請依種類分開丟。"
+      },
+      {
+        "ja": "この山の景色は季節ごとに変わるので、何度来ても楽しめます。",
+        "furigana": "この{山|やま}の{景色|けしき}は{季節|きせつ}ごとに{変|か}わるので、{何度|なんど}{来|き}ても{楽|たの}しめます。",
+        "en": "The view of this mountain changes with every season, so you can enjoy it however often you come.",
+        "zhHant": "這座山的景色每個季節都不同，來幾次都很有意思。"
+      },
+      {
+        "ja": "このアパートの家賃は、二年ごとに上がるんですか。",
+        "furigana": "このアパートの{家賃|やちん}は、{二年|にねん}ごとに{上|あ}がるんですか。",
+        "en": "Does the rent of this apartment go up every two years?",
+        "zhHant": "這間公寓的房租每兩年就會漲一次嗎？"
+      }
+    ],
+    "similar": [
+      "n4-g-090",
+      "n3-g-004",
+      "n4-g-089"
+    ],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この雑誌は二週間（　）出ます。",
+        "furigana": "この{雑誌|ざっし}は{二週間|にしゅうかん}（　）{出|で}ます。",
+        "options": [
+          "うちに",
+          "ごとに",
+          "とたんに",
+          "ついでに"
+        ],
+        "answer": 1,
+        "en": "This magazine comes out every two weeks.",
+        "zhHant": "這本雜誌每兩週出一次。"
+      },
+      {
+        "kind": "form",
+        "ja": "荷物は大きさ（　）分けて、ここに置いてください。",
+        "furigana": "{荷物|にもつ}は{大|おお}きさ（　）{分|わ}けて、ここに{置|お}いてください。",
+        "options": [
+          "ごとに",
+          "たびに",
+          "{最中|さいちゅう}に",
+          "うちに"
+        ],
+        "answer": 0,
+        "en": "Please sort the luggage by size and put it here.",
+        "zhHant": "請把行李依大小分開，放在這裡。"
+      },
+      {
+        "kind": "particle",
+        "ja": "この町では、場所ごと（　）ごみを出す日が違います。",
+        "furigana": "この{町|まち}では、{場所|ばしょ}ごと（　）ごみを{出|だ}す{日|ひ}が{違|ちが}います。",
+        "options": [
+          "を",
+          "が",
+          "と",
+          "に"
+        ],
+        "answer": 3,
+        "en": "In this town, each place has a different day for putting out the rubbish.",
+        "zhHant": "在這個鎮上，每個地方倒垃圾的日子都不一樣。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{本|ほん}は、",
+        "pieces": [
+          "{種類|しゅるい}",
+          "ごとに",
+          "{並|なら}べた",
+          "ほうが"
+        ],
+        "suffix": "わかりやすいです。",
+        "en": "It’s easier to find books if you arrange them by type.",
+        "zhHant": "書依種類排列會比較好找。"
+      }
+    ]
   }
 ]

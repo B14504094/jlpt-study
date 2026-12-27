@@ -454,5 +454,103 @@
         "zhHant": "狗看起來很想跑，所以我讓牠在大公園裡自由地跑。"
       }
     ]
+  },
+  {
+    "id": "n3-g-118",
+    "level": "N3",
+    "lesson": 12,
+    "pattern": "〜てごらん",
+    "formation": "Vて形 + ごらん（なさい）",
+    "meaning": {
+      "en": "try doing …; go on, do … (kindly, to someone younger)",
+      "zhHant": "…看看、試著…（對孩子或晚輩）"
+    },
+    "explanation": {
+      "en": "〜てごらん is a kind way to tell a child, a pupil or someone younger to do something and see: 食べてごらん ('try it'), 見てごらん ('look!'). It says the same as 〜てみなさい, but it sounds warmer. 〜てごらんなさい is a little more formal, and teachers and parents often use it.",
+      "zhHant": "「〜てごらん」是溫和地叫孩子、學生或晚輩做做看：「食べてごらん」（吃吃看）、「見てごらん」（你看！）。意思和「〜てみなさい」相同，但語氣比較親切。「〜てごらんなさい」稍微正式一點，老師和父母常說。"
+    },
+    "notes": {
+      "en": "ごらん comes from the respectful ご覧 (ご覧ください), but 〜てごらん shows no respect: it only goes from an older or senior person to a younger one. To a friend say 〜てみて; to a customer or a superior say 〜てみてください.",
+      "zhHant": "中文的『…看看』對誰都可以說，「〜てごらん」卻只能由上對下，對上司、老師或客人說會很失禮。它雖然和敬語「ご覧ください」同源，卻沒有敬意。對朋友說「〜てみて」，對長輩或客人說「〜てみてください」。"
+    },
+    "keys": [
+      "てごらん",
+      "でごらん"
+    ],
+    "examples": [
+      {
+        "ja": "おいしいから、一口食べてごらん。",
+        "furigana": "おいしいから、{一口|ひとくち}{食|た}べてごらん。",
+        "en": "It’s good. Go on, try a bite.",
+        "zhHant": "很好吃喔，吃一口看看。"
+      },
+      {
+        "ja": "窓の外を見てごらん。雪が降っているよ。",
+        "furigana": "{窓|まど}の{外|そと}を{見|み}てごらん。{雪|ゆき}が{降|ふ}っているよ。",
+        "en": "Look out of the window. It’s snowing.",
+        "zhHant": "你看窗外，下雪了喔。"
+      },
+      {
+        "ja": "わからないときは、先生に聞いてごらん。",
+        "furigana": "わからないときは、{先生|せんせい}に{聞|き}いてごらん。",
+        "en": "When you don’t understand, try asking your teacher.",
+        "zhHant": "不懂的時候，去問問看老師。"
+      },
+      {
+        "ja": "もう一度、最初からゆっくり読んでごらんなさい。",
+        "furigana": "もう{一度|いちど}、{最初|さいしょ}からゆっくり{読|よ}んでごらんなさい。",
+        "en": "Read it once more, slowly, from the beginning.",
+        "zhHant": "再從頭慢慢唸一次看看。"
+      }
+    ],
+    "similar": [
+      "n4-g-029",
+      "n4-g-026",
+      "n3-g-079"
+    ],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "怖くないよ。この犬に（　）ごらん。",
+        "furigana": "{怖|こわ}くないよ。この{犬|いぬ}に（　）ごらん。",
+        "options": [
+          "{触|さわ}る",
+          "{触|さわ}り",
+          "{触|さわ}った",
+          "{触|さわ}って"
+        ],
+        "answer": 3,
+        "en": "Don’t be scared. Go on, stroke this dog.",
+        "zhHant": "不用怕，摸摸看這隻狗。"
+      },
+      {
+        "kind": "form",
+        "ja": "知らない言葉は、自分で辞書を（　）ごらん。",
+        "furigana": "{知|し}らない{言葉|ことば}は、{自分|じぶん}で{辞書|じしょ}を（　）ごらん。",
+        "options": [
+          "{引|ひ}いて",
+          "{引|ひ}き",
+          "{引|ひ}く",
+          "{引|ひ}こう"
+        ],
+        "answer": 0,
+        "en": "When you don’t know a word, try looking it up in the dictionary yourself.",
+        "zhHant": "不認識的詞，自己查字典看看。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{父|ちち}は{私|わたし}に「{自分|じぶん}で",
+        "pieces": [
+          "{好|す}きな",
+          "ように",
+          "{作|つく}って",
+          "ごらん」"
+        ],
+        "suffix": "と{言|い}いました。",
+        "en": "My father told me, “Go on, make it the way you like.”",
+        "zhHant": "爸爸對我說：『照你自己喜歡的方式做做看。』"
+      }
+    ]
   }
 ]

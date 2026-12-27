@@ -490,5 +490,130 @@
         "zhHant": "因為沒什麼錢，我只買了一個麵包就回家了。"
       }
     ]
+  },
+  {
+    "id": "n5-g-086",
+    "level": "N5",
+    "lesson": 12,
+    "pattern": "〜たほうがいい／〜ないほうがいい",
+    "formation": "Vた形 + ほうがいい（です）／Vない形 + ほうがいい（です）",
+    "meaning": {
+      "en": "you should …; it is better to … / it is better not to …",
+      "zhHant": "最好…／最好不要…"
+    },
+    "explanation": {
+      "en": "Use it to give simple advice. Put the た-form before ほうがいいです to say what is better to do: 早く寝たほうがいいです ('you should go to bed early'). Put the ない-form before it to say what is better not to do: 行かないほうがいいです ('it's better not to go'). ほう is the same word as in 〜より〜のほうが: of the two choices, this one is better.",
+      "zhHant": "用來給對方簡單的建議。動詞「た」形加「ほうがいいです」表示『最好做…』：「早く寝たほうがいいです」（最好早點睡）。「ない」形加「ほうがいいです」表示『最好不要…』：「行かないほうがいいです」（最好不要去）。「ほう」和「〜より〜のほうが」的「ほう」是同一個字：兩個選擇之中，這一個比較好。"
+    },
+    "notes": {
+      "en": "The た-form is not about the past here; the advice is for now or later. 'Better not' keeps the ない-form: ✗ 行かなかったほうがいい → ○ 行かないほうがいい. Never use the ます-form: ✗ 寝ますほうがいい.",
+      "zhHant": "中文的『最好』後面直接放動詞，日文卻要先把動詞變成「た」形；這裡的「た」不是過去，說的是現在或以後的事。不能用「ます」形：✗「寝ますほうがいい」→ ○「寝たほうがいい」。『最好不要』用「ない」形，不用過去：✗「行かなかったほうがいい」→ ○「行かないほうがいい」。"
+    },
+    "keys": [
+      "たほうがいい",
+      "だほうがいい",
+      "ないほうがいい"
+    ],
+    "examples": [
+      {
+        "ja": "今日は疲れましたね。早く寝たほうがいいですよ。",
+        "furigana": "{今日|きょう}は{疲|つか}れましたね。{早|はや}く{寝|ね}たほうがいいですよ。",
+        "en": "Today was tiring, wasn’t it? You should go to bed early.",
+        "zhHant": "今天很累吧，最好早點睡喔。"
+      },
+      {
+        "ja": "夜、一人で出かけないほうがいいです。",
+        "furigana": "{夜|よる}、{一人|ひとり}で{出|で}かけないほうがいいです。",
+        "en": "It’s better not to go out alone at night.",
+        "zhHant": "晚上最好不要一個人出門。"
+      },
+      {
+        "ja": "外は寒いですから、上着を着たほうがいいですよ。",
+        "furigana": "{外|そと}は{寒|さむ}いですから、{上着|うわぎ}を{着|き}たほうがいいですよ。",
+        "en": "It’s cold outside, so you should wear a jacket.",
+        "zhHant": "外面很冷，最好穿上外套喔。"
+      },
+      {
+        "ja": "この本は今日返したほうがいいですか。",
+        "furigana": "この{本|ほん}は{今日|きょう}{返|かえ}したほうがいいですか。",
+        "en": "Should I return this book today?",
+        "zhHant": "這本書是不是今天還比較好？"
+      }
+    ],
+    "similar": [
+      "n4-g-022",
+      "n5-g-067",
+      "n5-g-042"
+    ],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "熱がありますね。この薬を（　）ほうがいいですよ。",
+        "furigana": "{熱|ねつ}がありますね。この{薬|くすり}を（　）ほうがいいですよ。",
+        "options": [
+          "{飲|の}みます",
+          "{飲|の}んで",
+          "{飲|の}んだ",
+          "{飲|の}みました"
+        ],
+        "answer": 2,
+        "en": "You have a fever. You should take this medicine.",
+        "zhHant": "你發燒了，最好吃這個藥喔。"
+      },
+      {
+        "kind": "form",
+        "ja": "たばこは体に悪いですから、（　）ほうがいいですよ。",
+        "furigana": "たばこは{体|からだ}に{悪|わる}いですから、（　）ほうがいいですよ。",
+        "options": [
+          "{吸|す}わない",
+          "{吸|す}いません",
+          "{吸|す}わなかった",
+          "{吸|す}わないで"
+        ],
+        "answer": 0,
+        "en": "Smoking is bad for you, so it’s better not to smoke.",
+        "zhHant": "抽菸對身體不好，最好不要抽喔。"
+      },
+      {
+        "kind": "particle",
+        "ja": "この店は高いです。駅の前の店で買ったほう（　）いいですよ。",
+        "furigana": "この{店|みせ}は{高|たか}いです。{駅|えき}の{前|まえ}の{店|みせ}で{買|か}ったほう（　）いいですよ。",
+        "options": [
+          "を",
+          "に",
+          "で",
+          "が"
+        ],
+        "answer": 3,
+        "en": "This shop is expensive. You should buy it at the shop in front of the station.",
+        "zhHant": "這家店很貴，最好在車站前的店買喔。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{牛乳|ぎゅうにゅう}は{古|ふる}いですから、",
+        "pieces": [
+          "{飲|の}まない",
+          "ほう",
+          "が",
+          "いい"
+        ],
+        "suffix": "です。",
+        "en": "This milk is old, so it’s better not to drink it.",
+        "zhHant": "這牛奶放很久了，最好不要喝。"
+      },
+      {
+        "prefix": "{明日|あした}は{人|ひと}が{多|おお}いですから、{朝|あさ}",
+        "pieces": [
+          "{早|はや}く",
+          "{行|い}った",
+          "ほうが",
+          "いい"
+        ],
+        "suffix": "ですよ。",
+        "en": "There will be a lot of people tomorrow, so you should go early in the morning.",
+        "zhHant": "明天人很多，最好一大早就去喔。"
+      }
+    ]
   }
 ]

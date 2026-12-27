@@ -63,6 +63,7 @@ import { allSpoken } from './lib/spoken.ts'
 import { recordingFile, recordingKey } from '../src/lib/recordings.ts'
 import retakes from '../src/data/retakes.json'
 import { freeMarks, freeQuestions, storeMarks } from './lib/freeMarks.ts'
+import { checklistProblems, taughtPlaces, type Checklist } from './lib/checklist.ts'
 import { topicOrderProblems } from './lib/topicOrder.ts'
 import { coverageProblems } from './lib/pool.ts'
 import { levelFiles } from '../tests/helpers.ts'
@@ -599,6 +600,9 @@ else if (JSON.stringify(readJson(PARTICLES_FILE)) !== JSON.stringify(computePart
       problems.push('ahead.json is stale (run npm run data:merge)')
   }
 }
+
+// The common grammar of every level is taught (content/grammar/checklist.json).
+problems.push(...checklistProblems(readJson<Checklist>(join('content', 'grammar', 'checklist.json')), taughtPlaces(LEVELS.map((l) => readJson<GrammarFile>(join(DATA, 'grammar', `${l.toLowerCase()}.json`))), [...topicFiles.values()])))
 
 // One right answer: every question and every wrong option was passed by two judges as it is now (scripts/judge).
 problems.push(...judgedProblems())

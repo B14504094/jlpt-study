@@ -4,13 +4,20 @@
   "sections": [
     {
       "id": "how-why",
-      "title": { "en": "どう, いかが, どうして, なぜ: how, why", "zhHant": "「どう、いかが、どうして、なぜ」：怎麼樣、為什麼" },
+      "title": { "en": "どう, いかが, どうやって, どうして, なぜ: how, why", "zhHant": "「どう、いかが、どうやって、どうして、なぜ」：怎麼樣、怎麼做、為什麼" },
       "blocks": [
         {
           "type": "text",
           "text": {
             "en": "どう asks \"how\": how something is, or what you think of it. {日本語|にほんご}の{勉強|べんきょう}はどうですか \"How are your Japanese studies going?\" いかが is the polite version, and it is also how you offer something: コーヒーはいかがですか \"Would you like some coffee?\" どう is a stand-alone word; before a noun, use どんな.",
             "zhHant": "「どう」問『怎麼樣』，問事物的狀況或對方的看法：「{日本語|にほんご}の{勉強|べんきょう}はどうですか」是『日語學得怎麼樣？』。「いかが」是禮貌說法，也用來請對方吃喝東西：「コーヒーはいかがですか」是『要不要來杯咖啡？』。「どう」要單獨使用，後面接名詞時要用「どんな」。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "どうやって asks for the way to do something: \"how, by what means\". {駅|えき}までどうやって{行|い}きますか \"How do you get to the station?\" —バスで{行|い}きます. The answer explains the way, often with で. Use it with a verb; to ask what something is like, use どうですか.",
+            "zhHant": "「どうやって」問做事的方法，是『怎麼做、用什麼方式』：「{駅|えき}までどうやって{行|い}きますか」是『到車站怎麼去？』，回答時說明方法，常用「で」：「バスで{行|い}きます」。中文的『怎麼』有三種意思，日文要分開說：問方法用「どうやって」（怎麼去），問原因用「どうして」（怎麼沒來），問狀況用「どうですか」（怎麼樣）。"
           }
         },
         {
@@ -68,6 +75,28 @@
           "explain": {
             "en": "どうですか asks what something is like. だれ asks who, どれ asks which one, and どこ asks where.",
             "zhHant": "「どうですか」問事物怎麼樣。「だれ」問誰，「どれ」問哪一個，「どこ」問哪裡。"
+          }
+        },
+        {
+          "id": "n5-q-question-how-11",
+          "ask": { "en": "The answer is バスで{行|い}きます. Fill the blank.", "zhHant": "回答是「バスで{行|い}きます」，請填空。" },
+          "ja": "{駅|えき}まで（　）{行|い}きますか。",
+          "options": ["どうやって", "どうして", "いつ", "いくつ"],
+          "answer": 0,
+          "translation": { "en": "How do you get to the station?", "zhHant": "到車站怎麼去？" },
+          "explain": {
+            "en": "The answer names a way of getting there, so the question is どうやって. どうして asks why, いつ asks when, and いくつ asks how many.",
+            "zhHant": "回答說的是去的方法，所以問「どうやって」。「どうして」問原因，「いつ」問時間，「いくつ」問數量。"
+          }
+        },
+        {
+          "id": "n5-q-question-how-12",
+          "ask": { "en": "Your friend did not come yesterday. You ask for the reason.", "zhHant": "朋友昨天沒有來，你問他怎麼沒來。" },
+          "options": ["{昨日|きのう}はどうして{来|き}ませんでしたか。", "{昨日|きのう}はどうやって{行|い}きましたか。", "{昨日|きのう}はどうでしたか。", "{昨日|きのう}はいつ{来|き}ましたか。"],
+          "answer": 0,
+          "explain": {
+            "en": "A reason is asked with どうして. どうやって asks by what means, どうでしたか asks what yesterday was like, and いつ asks when.",
+            "zhHant": "中文的『怎麼沒來』問的是原因，要用「どうして」。「どうやって」問用什麼方法去，「どうでしたか」問昨天過得怎麼樣，「いつ」問時間。"
           }
         }
       ]

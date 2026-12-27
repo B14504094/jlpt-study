@@ -256,6 +256,17 @@ export function migrateNewChapters<T extends StepKeyed>(state: T): T {
   return Object.keys(marks).length ? ({ ...state, done: { ...done, ...marks } } as T) : state
 }
 
+/**
+ * Version 9: grammar lessons of N5, N3 and N2 got new points, and the chapter 「どう、どうして」 of N5 got どうやって. A finished
+ * lesson stays finished (lib/movedPath.ts) and shows 「新」.
+ */
+export function migrateNewPoints<T extends StepKeyed>(state: T): T {
+  if (!isRecord(state)) return state
+  const done = isRecord(state.done) ? state.done : {}
+  const marks = Object.fromEntries(Object.entries(markMovedPath(state, done, 8)).filter(([k]) => /:N[532]$/.test(k)))
+  return Object.keys(marks).length ? ({ ...state, done: { ...done, ...marks } } as T) : state
+}
+
 /** Every migration a save or backup of `version` still needs, in order. */
 export function migrateProgress<T extends StepKeyed>(state: T, version: number): T {
   let out = state
@@ -266,5 +277,6 @@ export function migrateProgress<T extends StepKeyed>(state: T, version: number):
   if (version < 6) out = withLastLevel(out)
   if (version < 7) out = migrateMovedPath(out)
   if (version < 8) out = migrateNewChapters(out)
+  if (version < 9) out = migrateNewPoints(out)
   return out
 }
