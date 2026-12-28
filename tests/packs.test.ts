@@ -5,7 +5,7 @@ import { packs } from 'virtual:lesson-data'
 import { LESSONS_PER_FILE, packRanges, type PackKind } from '../scripts/vite-lesson-data.ts'
 import { lessonsOf, loadLesson, packRangesOf } from '../src/data/packs.ts'
 import { loadConjVocab } from '../src/data/index.ts'
-import { LEVELS, type Level } from '../src/data/schema.ts'
+import { LEVELS, type GrammarPoint, type Level } from '../src/data/schema.ts'
 import { stripFurigana } from '../src/lib/furigana.ts'
 import { putPlainBack, withoutPlain } from '../src/lib/plainExample.ts'
 
@@ -13,7 +13,7 @@ import { putPlainBack, withoutPlain } from '../src/lib/plainExample.ts'
 
 const read = <T>(path: string): T => JSON.parse(readFileSync(fileURLToPath(new URL(`../src/data/${path}`, import.meta.url)), 'utf8')) as T
 const KINDS = Object.keys(LESSONS_PER_FILE) as PackKind[]
-type Item = { id: string; lesson: number; words?: unknown }
+type Item = { id: string; lesson: number; words?: unknown; near?: unknown }
 const itemsOf = (kind: 'vocab' | 'grammar' | 'kanji', l: Level): Item[] => {
   const c = l.toLowerCase()
   return kind === 'vocab' ? read<Item[]>(`vocab/${c}.json`) : kind === 'grammar' ? read<{ points: Item[] }>(`grammar/${c}.json`).points : read<{ kanji: Item[] }>(`kanji/${c}.json`).kanji
@@ -44,8 +44,8 @@ describe('packs of lessons', () => {
         const got = (await Promise.all(lessonsOf(kind, l).map((n) => loadLesson<Item[]>(kind, l, n, [])))).flat()
         const all = itemsOf(kind, l)
         const want = lessonsOf(kind, l).flatMap((n) => all.filter((x) => x.lesson === n))
-        // (A kanji also has the words under it.)
-        expect(got.map(({ words: _w, ...x }) => x), `${l} ${kind}`).toEqual(want.map(({ words: _w, ...x }) => x))
+        // (A kanji also has the words under it, a grammar point the names of similar ones.)
+        expect(got.map(({ words: _w, near: _n, ...x }) => x), `${l} ${kind}`).toEqual(want.map(({ words: _w, ...x }) => x))
       }
   })
 
@@ -73,4 +73,14 @@ describe('packs of lessons', () => {
   it('a lesson that does not exist is empty, not an error', async () => {
     expect(await loadLesson('vocab', 'N5', 999, [])).toEqual([])
   })
+})
+
+it('a grammar lesson brings the names of its similar points of other levels', async () => {
+  const names = new Map(LEVELS.flatMap((l) => read<{ points: { id: string; pattern: string }[] }>(`grammar/${l.toLowerCase()}.json`).points.map((p) => [p.id, p.pattern])))
+  for (const level of LEVELS)
+    for (const lesson of lessonsOf('grammar', level))
+      for (const p of await loadLesson<GrammarPoint[]>('grammar', level, lesson, [])) {
+        const other = p.similar.filter((id) => !id.startsWith(level.toLowerCase()))
+        expect((p.near ?? []).map((n) => [n.id, n.pattern]), p.id).toEqual(other.map((id) => [id, names.get(id)]))
+      }
 })

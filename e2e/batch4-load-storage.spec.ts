@@ -48,11 +48,13 @@ test('a grammar point of N1 loads only its own lesson', async ({ page }) => {
   await expect(page.locator('h1').first()).toBeVisible()
   await page.waitForLoadState('networkidle')
   const { js, list } = await measure()
-  // 10 December 2026, every file counted: the app shell is 1.08 MB, the N1, N2 and N3 outlines (for links
-  // to grammar at other levels) and the lesson 0.70 MB, so 1.78 MB in all. (The 1.6 MB cap before held only
-  // because files still arriving were not counted; counted in full the page was 1.76 MB.) The whole N1
-  // level would add another 5 MB.
-  expect(js, list).toBeLessThan(1_850_000)
+  // 28 December 2026, every file counted: the app shell is 1.06 MB, the N1 outline and the lessons of one file
+  // 0.47 MB, so 1.53 MB in all. (It was 1.85 MB with the outlines of N2 and N3, only for the names of its links to
+  // similar grammar: those come with the lesson now.) The whole N1 level would add another 5 MB.
+  expect(js, list).toBeLessThan(1_600_000)
+  expect(list.match(/^outline/gm)).toHaveLength(1)
+  // The links are there all the same.
+  await expect(page.getByTestId('similar').getByTestId('point-row')).not.toHaveCount(0)
 })
 
 test('when the browser refuses to save, a warning is shown and the page keeps working', async ({ page }) => {

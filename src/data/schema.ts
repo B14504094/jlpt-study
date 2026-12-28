@@ -144,7 +144,9 @@ export const GrammarPointSchema = z.strictObject({
   fill: z.array(GrammarFillSchema).min(2),
   order: z.array(GrammarOrderSchema).min(1),
 })
-export type GrammarPoint = z.infer<typeof GrammarPointSchema> & { checked?: CheckedGrammar }
+/** `near`: the names of its similar points of other levels, put on by the build (scripts/vite-lesson-data.ts). */
+export type GrammarPoint = z.infer<typeof GrammarPointSchema> & { checked?: CheckedGrammar; near?: readonly NearPoint[] }
+export type NearPoint = Pick<z.infer<typeof GrammarPointSchema>, 'id' | 'pattern' | 'meaning'>
 
 export const GrammarFileSchema = z.strictObject({
   level: LevelSchema,

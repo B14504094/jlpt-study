@@ -31,7 +31,7 @@ import { createHash } from 'node:crypto'
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 import type { Plugin } from 'vite'
-import { OLD_LESSON, type Drill, type ExtraFile, type GrammarPoint, type Kanji, type KanjiWord, type KanjiWordRest, type Level, type Localized, type PathFile, type VocabItem } from '../src/data/schema.ts'
+import { OLD_LESSON, type Drill, type ExtraFile, type GrammarPoint, type Kanji, type KanjiWord, type KanjiWordRest, type Level, type Localized, type NearPoint, type PathFile, type VocabItem } from '../src/data/schema.ts'
 import { expandGrammar, expandKanji, expandVocab, type CheckedFile, type Lookup } from '../src/lib/checked.ts'
 import type { LessonExtra } from '../src/lib/extra.ts'
 import { conjugates } from '../src/lib/conjugates.ts'
@@ -220,7 +220,16 @@ export function lessonData(root: string): Plugin {
         case 'vocab':
           return ((lesson === OLD_LESSON ? d.old : d.vocab) as unknown as VocabItem[]).filter((v) => v.lesson === lesson).map(withoutPlain)
         case 'grammar':
-          return points.filter((p) => p.lesson === lesson)
+          // With the names of the similar points of other levels: the page of a point does not load their whole outlines.
+          return points
+            .filter((p) => p.lesson === lesson)
+            .map((p) => {
+              const near = p.similar.flatMap((id): NearPoint[] => {
+                const q = id.startsWith(`${lv}-`) ? undefined : level(id.slice(0, 2), watch).grammarFile?.points.find((x) => x.id === id)
+                return q ? [{ id, pattern: q.pattern, meaning: q.meaning as Localized }] : []
+              })
+              return near.length ? { ...p, near } : p
+            })
         case 'kanji':
           // With the words under each kanji as the kanji pages show them, wherever they are taught, and the word of its
           // missing-kanji question: a page about ten kanji does not load thirty words' lessons.

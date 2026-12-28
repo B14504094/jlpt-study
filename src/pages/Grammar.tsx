@@ -1,7 +1,7 @@
 import { useParams } from 'react-router'
 import { levelOfId, loadGrammarLesson, loadGrammarPoint, parseLevelParam, useLoad, useOutline, type LevelOutline } from '../data/index.ts'
 import { NEW_POINTS } from '../data/newPoints.ts'
-import { LEVELS, type GrammarPoint, type Level } from '../data/schema.ts'
+import { LEVELS, type GrammarPoint, type Level, type NearPoint } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { NEW_BEHIND, skipKey } from '../lib/path.ts'
 import { loadPlace } from '../store/movedPath.ts'
@@ -80,10 +80,10 @@ export function GrammarPointPage() {
   )
 }
 
-/** A "similar" point may live in another level: its row needs only that level's outline (cached). */
-function SimilarRow({ id }: { id: string }) {
-  const state = useOutline(levelOfId(id))
-  const point = state.status === 'ready' ? state.data.grammar.find((g) => g.id === id) : undefined
+/** A "similar" point: its name comes with the lesson when it lives in another level (`near`), or from the outline of the level. */
+function SimilarRow({ id, near }: { id: string; near: NearPoint | undefined }) {
+  const state = useOutline(near ? undefined : levelOfId(id))
+  const point = near ?? (state.status === 'ready' ? state.data.grammar.find((g) => g.id === id) : undefined)
   return point ? <PointRow point={point} /> : null
 }
 
@@ -109,7 +109,7 @@ function GrammarPointBody({ point }: { point: GrammarPoint }) {
           <h2>{t('grammar.similar')}</h2>
           <ul className="line-rows">
             {point.similar.map((id) => (
-              <SimilarRow key={id} id={id} />
+              <SimilarRow key={id} id={id} near={point.near?.find((p) => p.id === id)} />
             ))}
           </ul>
         </section>
