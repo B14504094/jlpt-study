@@ -47,14 +47,14 @@ Verbatim, from the user. **Where to continue is in "State" right below the reque
     file name. The site gets that list in a packed form (`virtual:retakes`, 11 kB).
   - A grammar page no longer loads the outlines of other levels for its links to similar grammar (`near` in the lesson files): the N1 page
     that the tests measure went from 1.86 to 1.55 MB, which leaves room for part 2.
-- [ ] Part 2 (tag `before-more-grammar` = `f5acb909`): written, judged and recorded; then full check, deploy, live suite.
+- [ ] Part 2 (tag `before-more-grammar` = `f5acb909`): full check passed (1,516 unit, 591 browser; offline copy 8.39 MB, recordings 377 MB); then deploy and the live suite.
   - 17 new points. N3: 〜とは限らない (`n3-g-120`, lesson 10). N2: 〜も〜ば〜も (`n2-g-141`, lesson 4), 〜た上で (`n2-g-142`, lesson 8).
     N1: 〜もそこそこに (`n1-g-133`, 1), 〜て久しい (134, 2), 〜あっての (135, 3), ただ〜のみ (136, 4), 〜ところを（本来なら） (137, 6),
     〜にかこつけて (138, 7), 〜ぐるみ (139, 8), 〜を兼ねて (140, 8), 〜を押して (141, 10), 〜てみせる (142, 13), 〜放題 (143, 14),
     〜かいがある／〜かいもなく (144, 15), 〜を機に (145, 16), 〜まくる (146, 17). No lesson has more than 9 points, as before.
   - Taught already: 〜たまでだ = `n2-g-097` 〜までだ／〜までのことだ (N2 lesson 13, its use after the た-form). In the checklist as 〜たまでです.
   - Saved progress: version 10 (`migrateMorePoints`), paths and old lesson contents under "9" in `content/path/before.json`.
-  - Two judges read 170 questions and 226 texts with planted bad ones (all planted texts found); 5 exercises and 9 texts were changed
+  - Two judges read about 170 questions and 224 texts with planted bad ones (all planted texts found); 5 exercises and 9 texts were changed
     and judged again. A question of `n2-g-125` used 〜てみせる before it is taught and was rewritten.
   - 68 new sentences recorded: none has a wrong melody. All 9,867 words and very short lines measured again: 0 wrong.
 
