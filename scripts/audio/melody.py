@@ -156,30 +156,46 @@ def breaks(phrase, moras, t, s, loud):
     x = s[(t >= moras[-1][0]) & (t < moras[-1][2]) & ~np.isnan(s) & (loud > np.nanmax(loud) - 16)]
     return len(x) >= 6 and np.percentile(x, 85) - np.percentile(x, 15) >= 5
 
-def judge(phrase, h, up, alone):
+def judge_among(phrase, h, ends):
     """
-    What is wrong with the melody, or ''. The accent is the mora after which it falls; the last one: it does not fall.
-    `alone`: a word on its own. Among others the fall may come a little later and be smaller, as in real speech.
+    One phrase of a longer line. In running speech a fall may be small, late, or lost after another one, and a question goes
+    up at its end. What stays wrong is a clear rise where the voice should fall, and a last mora that squeaks.
     """
+    n, a = len(h), phrase['accent'] - 1
+    if phrase['is_interrogative']:
+        n -= 1
+    known = [i for i in range(n) if h[i] and not h[i].creak]
+    if len(known) < 2:
+        return ''
+    before, last = known[-2:]
+    if ends and last == n - 1 and h[last].mid - max(h[i].mid for i in known[:-1]) >= 3 and h[last].mid - h[before].mid >= 5:
+        return f'squeaks {h[last].mid - h[before].mid:.1f} up at the end'
+    after = [i for i in known if i > a]
+    if a in known and after and min(h[i].mid for i in after) - h[a].top >= 3:
+        return f'rises {min(h[i].mid for i in after) - h[a].top:.1f} after the accent'
+    return ''
+
+def judge(phrase, h, up):
+    """What is wrong with the melody of a word on its own, or ''. The accent is the mora after which it falls; the last one: it does not fall."""
     n, accent = len(h), phrase['accent']
     known = [i for i in range(n) if h[i]]
     if n < 2:
         return ''
     if not known:
-        return 'no voice' if alone else ''
+        return 'no voice'
     last = known[-1]
     if accent >= n:
         # Flat, or falling only on what follows. A voice sinks slowly by itself: only a step is a fall. A creaky end is none.
         for i, j in zip(known, known[1:]):
             step = h[i].mid - h[j].mid
-            if step >= (4.5 if alone else 6) and not h[j].creak and not (i == 0 and n > 2):
+            if step >= 4.5 and not h[j].creak and not (i == 0 and n > 2):
                 return f'falls {step:.1f} after mora {i + 1}'
         clear = [i for i in known if not h[i].creak]
         if len(clear) > 1:
-            if alone and max(h[i].mid for i in clear[1 if n > 2 else 0:]) - h[clear[-1]].mid >= 7:
+            if max(h[i].mid for i in clear[1 if n > 2 else 0:]) - h[clear[-1]].mid >= 7:
                 return 'sinks too far'
             rise = h[clear[-1]].mid - h[clear[-2]].mid
-            if rise >= (8 if clear[-1] == 1 else 4.5 if alone else 6):
+            if rise >= (8 if clear[-1] == 1 else 4.5):
                 return f'leaps up {rise:.1f} at the end'
         return ''
     a = accent - 1
@@ -196,15 +212,13 @@ def judge(phrase, h, up, alone):
     if not after:
         # The next vowel is voiceless: the voice has to be on its way down before it.
         inside = top - h[a].end
-        return '' if inside >= 1 or not alone else f'no fall heard ({inside:.1f} inside the mora)'
+        return '' if inside >= 1 else f'no fall heard ({inside:.1f} inside the mora)'
     low = min(h[i].low for i in after)
-    if up >= (3.5 if alone else 6):
+    if up >= 3.5:
         return f'comes back up {up:.1f}'
     late = max(h[i].mid for i in after) - top
-    if late >= (1.5 if alone else 4):
+    if late >= 1.5:
         return f'rises {late:.1f} after the accent'
-    if not alone:
-        return '' if max(top, max(h[i].top for i in after[:1])) - low >= 1.5 else f'falls only {top - low:.1f}'
     fall = min(top - low, max(top - h[last].mid, top - h[last].end))
     if fall < 1.8:
         return f'falls only {fall:.1f}'
@@ -220,11 +234,14 @@ def faults(speaker, phrases, speed, sound, rate, delay=DELAY):
     """What is wrong with one recording: a list, empty when its melody is right."""
     t, s, loud = pitch(sound, rate, speaker, delay)
     out = []
-    for a, moras in zip(phrases, timeline(phrases, speed)):
-        alone = len(phrases) == 1
-        what = judge(a, heard(a, moras, t, s, loud, speaker), back_up(a, moras, t, s, loud, speaker), alone)
-        if not what and alone and breaks(a, moras, t, s, loud):
-            what = 'the voice breaks at the end'
+    for k, (a, moras) in enumerate(zip(phrases, timeline(phrases, speed))):
+        h = heard(a, moras, t, s, loud, speaker)
+        if len(phrases) > 1 or a['is_interrogative']:
+            what = judge_among(a, h, bool(a['pause_mora']) or k == len(phrases) - 1)
+        else:
+            what = judge(a, h, back_up(a, moras, t, s, loud, speaker))
+            if not what and breaks(a, moras, t, s, loud):
+                what = 'the voice breaks at the end'
         if what:
             out.append(what)
     return out
