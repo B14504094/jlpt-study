@@ -28,7 +28,7 @@ export const card = { ef: 2.5, iv: 6, reps: 2, due: 20500, lapses: 0 }
 export type Saved = Pick<ProgressState, 'cards' | 'done' | 'skipped' | 'checkpoints' | 'stepDays'>
 export const nothing = (): Saved => ({ cards: {}, done: {}, skipped: {}, checkpoints: {} })
 
-/** The path as a former version of the saved progress knew it: 6, before the chapters were put in order; 7, before the new chapters; 8, before the new grammar points. */
+/** The path as a former version of the saved progress knew it: 6, before the chapters were put in order; 7, before the new chapters; 8 and 9, before new grammar points. */
 export const oldSteps = (level: Level, reader: Reader, version = 6) => readerPath(formerPath(outlines[level].path, version)!, reader).stages.flatMap((s) => s.steps)
 export const newPath = (level: Level, reader: Reader) => readerPath(outlines[level].path, reader)
 

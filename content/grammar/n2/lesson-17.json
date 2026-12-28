@@ -209,12 +209,12 @@
       },
       {
         "kind": "form",
-        "ja": "彼はその話を初めて（　）かのように驚いてみせた。",
-        "furigana": "{彼|かれ}はその{話|はなし}を{初|はじ}めて（　）かのように{驚|おどろ}いてみせた。",
+        "ja": "彼はその話を初めて（　）かのように、驚いた顔をした。",
+        "furigana": "{彼|かれ}はその{話|はなし}を{初|はじ}めて（　）かのように、{驚|おどろ}いた{顔|かお}をした。",
         "options": ["{聞|き}いて", "{聞|き}き", "{聞|き}いた", "{聞|き}け"],
         "answer": 2,
-        "en": "He made a show of being surprised, as if he were hearing the story for the first time.",
-        "zhHant": "他裝出一副彷彿第一次聽到這件事的樣子，表現得很驚訝。"
+        "en": "He put on a surprised face, as if he were hearing the story for the first time.",
+        "zhHant": "他露出驚訝的表情，彷彿第一次聽到這件事。"
       }
     ],
     "order": [

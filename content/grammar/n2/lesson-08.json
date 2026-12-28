@@ -304,6 +304,82 @@
     ]
   },
   {
+    "id": "n2-g-142",
+    "level": "N2",
+    "lesson": 8,
+    "pattern": "〜た上で",
+    "formation": "Vた形 + 上で；N + の + 上で",
+    "meaning": {
+      "en": "after doing …, and on that basis",
+      "zhHant": "先…之後，再（以此為根據）…"
+    },
+    "explanation": {
+      "en": "Vた上で (read うえで) says that one thing is done first and the next step rests on it: 両親と相談した上で返事をします (\"I will answer after talking it over with my parents\"). The first action is a necessary preparation, so the pattern is common in business, contracts and announcements. With a noun it is Nの上で: ご相談の上で.",
+      "zhHant": "「Vた上で」（讀作「うえで」）表示先做好某件事，再以它為基礎進行下一步：「両親と相談した上で返事をします」（先和父母商量，再答覆）。前面的動作是必要的準備，所以常見於商務、契約和公告。接名詞時用「Nの上で」：「ご相談の上で」。"
+    },
+    "notes": {
+      "en": "〜てから and 〜たあとで only give the order of two events; 〜た上で needs a second step that depends on the first, so 朝ご飯を食べた上で学校へ行く is wrong. With the dictionary form, 〜上で (also in this lesson) means \"in doing …\": 外国語を学ぶ上で大切なこと.",
+      "zhHant": "中文的『…之後』只說先後，什麼動作都能接；「〜た上で」的後半句必須以前面的動作為根據，多半是決定、答覆、申請等。所以『吃完早餐之後去學校』不能說「朝ご飯を食べた上で」，要說「食べてから」。同一課的「V辭書形＋上で」意思不同，是『在…方面』：「外国語を学ぶ上で大切なこと」（學外語時重要的事）。"
+    },
+    "keys": ["[ただの]上で"],
+    "examples": [
+      {
+        "ja": "両親と相談した上で、お返事します。",
+        "furigana": "{両親|りょうしん}と{相談|そうだん}した{上|うえ}で、お{返事|へんじ}します。",
+        "en": "I will give you my answer after talking it over with my parents.",
+        "zhHant": "我先和父母商量，再答覆您。"
+      },
+      {
+        "ja": "内容をよく確認した上で、ここにお名前を書いてください。",
+        "furigana": "{内容|ないよう}をよく{確認|かくにん}した{上|うえ}で、ここにお{名前|なまえ}を{書|か}いてください。",
+        "en": "Please check the contents carefully and then write your name here.",
+        "zhHant": "請先仔細確認內容，再在這裡寫上姓名。"
+      },
+      {
+        "ja": "この仕事を受けるかどうかは、条件を聞いた上で決めたい。",
+        "furigana": "この{仕事|しごと}を{受|う}けるかどうかは、{条件|じょうけん}を{聞|き}いた{上|うえ}で{決|き}めたい。",
+        "en": "I want to decide whether to take this job after hearing the conditions.",
+        "zhHant": "要不要接這份工作，我想先聽過條件再決定。"
+      },
+      {
+        "ja": "詳しい日程は、皆様とご相談の上で決定いたします。",
+        "furigana": "{詳|くわ}しい{日程|にってい}は、{皆様|みなさま}とご{相談|そうだん}の{上|うえ}で{決定|けってい}いたします。",
+        "en": "The detailed schedule will be decided after consulting with everyone.",
+        "zhHant": "詳細日程將在與各位商量之後決定。"
+      }
+    ],
+    "similar": ["n2-g-060", "n5-g-053"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "説明書をよく読んだ（　）、正しくお使いください。",
+        "furigana": "{説明書|せつめいしょ}をよく{読|よ}んだ（　）、{正|ただ}しくお{使|つか}いください。",
+        "options": ["きり", "{上|うえ}で", "とたんに", "ものの"],
+        "answer": 1,
+        "en": "Please read the instructions carefully and then use it correctly.",
+        "zhHant": "請先仔細閱讀說明書，再正確使用。"
+      },
+      {
+        "kind": "form",
+        "ja": "医者とよく（　）上で、手術を受けるかどうか決めてください。",
+        "furigana": "{医者|いしゃ}とよく（　）{上|うえ}で、{手術|しゅじゅつ}を{受|う}けるかどうか{決|き}めてください。",
+        "options": ["{相談|そうだん}して", "{相談|そうだん}しよう", "{相談|そうだん}し", "{相談|そうだん}した"],
+        "answer": 3,
+        "en": "Please talk it over well with your doctor before you decide whether to have the operation.",
+        "zhHant": "請先和醫生好好商量，再決定要不要動手術。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{新|あたら}しい{家|いえ}は、",
+        "pieces": ["{自分|じぶん}の", "{目|め}で{見|み}た", "{上|うえ}で", "{選|えら}んだ"],
+        "suffix": "ほうがいい。",
+        "en": "It is better to choose a new home after seeing it with your own eyes.",
+        "zhHant": "新房子最好親眼看過之後再選。"
+      }
+    ]
+  },
+  {
     "id": "n2-g-061",
     "level": "N2",
     "lesson": 8,

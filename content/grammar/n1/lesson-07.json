@@ -456,6 +456,82 @@
     ]
   },
   {
+    "id": "n1-g-138",
+    "level": "N1",
+    "lesson": 7,
+    "pattern": "〜にかこつけて",
+    "formation": "N + にかこつけて",
+    "meaning": {
+      "en": "using … as an excuse",
+      "zhHant": "以…為藉口；藉…之名"
+    },
+    "explanation": {
+      "en": "NにかこつけてV says that someone gives N as the reason, but really does what they want to do: 出張にかこつけて京都を観光した (\"used a business trip as an excuse to see Kyoto\"). N is something that sounds like a good reason: work, illness, study, a celebration.",
+      "zhHant": "「NにかこつけてV」表示表面上拿N當理由，其實是去做自己想做的事：「出張にかこつけて京都を観光した」（藉出差之名去京都觀光）。N是聽起來很正當的理由，例如工作、生病、讀書、慶祝。"
+    },
+    "notes": {
+      "en": "It sounds critical, or like a joke about oneself. 〜を口実に means the same. For an honest \"I would like to take this opportunity\", say この機会に or この場を借りて.",
+      "zhHant": "中文的『藉著』可以用在好事上（『藉著這個機會向大家道謝』），「〜にかこつけて」卻一定是『拿來當藉口』，帶有批評或自嘲的語氣。『藉著這個機會』要說「この機会に」「この場を借りて」。意思相同的說法還有「〜を口実に」。"
+    },
+    "keys": ["にかこつけ"],
+    "examples": [
+      {
+        "ja": "出張にかこつけて、京都を観光してきた。",
+        "furigana": "{出張|しゅっちょう}にかこつけて、{京都|きょうと}を{観光|かんこう}してきた。",
+        "en": "I used a business trip as an excuse to see the sights of Kyoto.",
+        "zhHant": "我藉出差之名，去京都觀光了一趟。"
+      },
+      {
+        "ja": "彼は病気にかこつけて、面倒な仕事を人に任せている。",
+        "furigana": "{彼|かれ}は{病気|びょうき}にかこつけて、{面倒|めんどう}な{仕事|しごと}を{人|ひと}に{任|まか}せている。",
+        "en": "He uses his illness as an excuse to leave the troublesome work to others.",
+        "zhHant": "他以生病為藉口，把麻煩的工作丟給別人。"
+      },
+      {
+        "ja": "子供の誕生日にかこつけて、大人たちが朝まで飲んでいた。",
+        "furigana": "{子供|こども}の{誕生日|たんじょうび}にかこつけて、{大人|おとな}たちが{朝|あさ}まで{飲|の}んでいた。",
+        "en": "With the child’s birthday as an excuse, the adults drank until morning.",
+        "zhHant": "大人們藉慶祝孩子生日之名，一直喝到早上。"
+      },
+      {
+        "ja": "接待にかこつけて、会社の金で高い酒を飲んでいたらしい。",
+        "furigana": "{接待|せったい}にかこつけて、{会社|かいしゃ}の{金|かね}で{高|たか}い{酒|さけ}を{飲|の}んでいたらしい。",
+        "en": "It seems they used entertaining clients as an excuse to drink expensive alcohol on the company’s money.",
+        "zhHant": "聽說他們藉應酬之名，用公司的錢喝昂貴的酒。"
+      }
+    ],
+    "similar": ["n1-g-013", "n1-g-054"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "勉強会（　）かこつけて、毎晩友達と遊んでいる。",
+        "furigana": "{勉強会|べんきょうかい}（　）かこつけて、{毎晩|まいばん}{友達|ともだち}と{遊|あそ}んでいる。",
+        "options": ["に", "を", "が", "へ"],
+        "answer": 0,
+        "en": "He uses a study group as an excuse to have fun with his friends every night.",
+        "zhHant": "他以讀書會為藉口，每天晚上和朋友玩。"
+      },
+      {
+        "kind": "form",
+        "ja": "姉は健康（　）、高い化粧品ばかり買っている。",
+        "furigana": "{姉|あね}は{健康|けんこう}（　）、{高|たか}い{化粧品|けしょうひん}ばかり{買|か}っている。",
+        "options": ["にのっとって", "に{先駆|さきが}けて", "にかこつけて", "に{値|あたい}して"],
+        "answer": 2,
+        "en": "My older sister keeps buying expensive cosmetics, with her health as the excuse.",
+        "zhHant": "姊姊以健康為藉口，老是買昂貴的化妝品。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{彼女|かのじょ}は{友人|ゆうじん}の{結婚式|けっこんしき}",
+        "pieces": ["に", "かこつけて", "{高|たか}い{服|ふく}を", "{買|か}った"],
+        "suffix": "。",
+        "en": "She used a friend’s wedding as an excuse to buy expensive clothes.",
+        "zhHant": "她以參加朋友的婚禮為藉口，買了昂貴的衣服。"
+      }
+    ]
+  },
+  {
     "id": "n1-g-055",
     "level": "N1",
     "lesson": 7,

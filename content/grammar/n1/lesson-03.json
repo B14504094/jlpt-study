@@ -456,6 +456,82 @@
     ]
   },
   {
+    "id": "n1-g-135",
+    "level": "N1",
+    "lesson": 3,
+    "pattern": "〜あっての",
+    "formation": "N1 + あっての + N2；N + あってのこと（もの）だ",
+    "meaning": {
+      "en": "possible only thanks to …; no … without …",
+      "zhHant": "有…才有…；全靠…才有的"
+    },
+    "explanation": {
+      "en": "N1あってのN2 says that N2 exists only because of N1: お客様あっての商売 (\"no business without customers\"). It is used to show how much something is owed to a person or thing, often as thanks. At the end of a sentence it is 〜あってのことだ or 〜あってのものだ: 家族の支えあってのことです.",
+      "zhHant": "「N1あってのN2」表示有了N1，N2才能成立：「お客様あっての商売」（有客人才有生意）。用來強調某人或某事物多麼重要，也常用來表示感謝。放在句尾時說「〜あってのことだ」「〜あってのものだ」：「家族の支えあってのことです」（都是靠家人的支持）。"
+    },
+    "notes": {
+      "en": "There is normally no particle before あって: not にあっての. (〜にあって in lesson 9 is another pattern: \"in such a situation\".) Compare 〜ならではの in this lesson: \"found only with N\", which praises something special and says nothing about a condition.",
+      "zhHant": "順序和中文『有…才有…』相同：前面是條件，後面是靠它成立的事，但日文只說一次「あって」。前面通常不加助詞，不說「にあっての」；第9課的「〜にあって」是另一個句型（『處於…的情況』）。本課的「〜ならではの」是『只有…才有的（特色）』，用來稱讚特別之處，不是說條件。"
+    },
+    "keys": ["あっての"],
+    "examples": [
+      {
+        "ja": "お客様あっての商売ですから、お客様の声を大切にしています。",
+        "furigana": "お{客様|きゃくさま}あっての{商売|しょうばい}ですから、お{客様|きゃくさま}の{声|こえ}を{大切|たいせつ}にしています。",
+        "en": "There is no business without customers, so we value what our customers say.",
+        "zhHant": "有客人才有生意，所以我們很重視客人的意見。"
+      },
+      {
+        "ja": "今日の私があるのは、家族の支えあってのことです。",
+        "furigana": "{今日|きょう}の{私|わたし}があるのは、{家族|かぞく}の{支|ささ}えあってのことです。",
+        "en": "I am what I am today only thanks to the support of my family.",
+        "zhHant": "我能有今天，全靠家人的支持。"
+      },
+      {
+        "ja": "健康あっての人生だ。無理をしてはいけない。",
+        "furigana": "{健康|けんこう}あっての{人生|じんせい}だ。{無理|むり}をしてはいけない。",
+        "en": "Without health there is no life. You must not overdo it.",
+        "zhHant": "有健康才有人生，不可以勉強自己。"
+      },
+      {
+        "ja": "今回の成功は、皆様のご協力あってのものです。",
+        "furigana": "{今回|こんかい}の{成功|せいこう}は、{皆様|みなさま}のご{協力|きょうりょく}あってのものです。",
+        "en": "This success was possible only because of your cooperation.",
+        "zhHant": "這次的成功，全靠各位的協助。"
+      }
+    ],
+    "similar": ["n1-g-022", "n1-g-023"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "私たちの仕事は、相手との信頼関係（　）ものだ。",
+        "furigana": "{私|わたし}たちの{仕事|しごと}は、{相手|あいて}との{信頼|しんらい}{関係|かんけい}（　）ものだ。",
+        "options": ["ながらの", "ずくめの", "まみれの", "あっての"],
+        "answer": 3,
+        "en": "Our work is possible only because of the trust between us and the other side.",
+        "zhHant": "我們的工作，是有了和對方的信任關係才能成立的。"
+      },
+      {
+        "kind": "particle",
+        "ja": "「選手あって（　）監督だ」と、彼はいつも言っている。",
+        "furigana": "「{選手|せんしゅ}あって（　）{監督|かんとく}だ」と、{彼|かれ}はいつも{言|い}っている。",
+        "options": ["の", "に", "へ", "と"],
+        "answer": 0,
+        "en": "\"There is no manager without players,\" he always says.",
+        "zhHant": "他總是說：『有選手才有教練。』"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{優勝|ゆうしょう}できたのは、",
+        "pieces": ["{厳|きび}しい", "{練習|れんしゅう}", "あっての", "こと"],
+        "suffix": "だ。",
+        "en": "We won the championship only because of the hard training.",
+        "zhHant": "能夠奪冠，全靠嚴格的練習。"
+      }
+    ]
+  },
+  {
     "id": "n1-g-023",
     "level": "N1",
     "lesson": 3,

@@ -259,9 +259,9 @@ export const useProgress = create<ProgressState & ProgressActions>()(
       // Version 2: the N5 Sentence basics topic was split; version 3: the conjugation lessons and the review
       // steps; version 4: the long topics were split; version 5: the kanji no word uses left the numbered lessons
       // (data/movedIds.ts); version 6: the level studied last; version 7: chapters changed their places on the path;
-      // version 8: new chapters joined it; version 9: new points in grammar lessons.
+      // version 8: new chapters joined it; versions 9 and 10: new points in grammar lessons.
       // A later bump must convert here as well instead of dropping the save.
-      version: 9,
+      version: 10,
       storage: createJSONStorage(() => guardedStorage),
       migrate: (state, version) => migrateProgress((state ?? {}) as ProgressState, version) as ProgressState,
       // Ids of items that moved to another level are renamed on load (data/movedIds.ts).

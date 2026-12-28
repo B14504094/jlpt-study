@@ -228,6 +228,82 @@
     ]
   },
   {
+    "id": "n1-g-137",
+    "level": "N1",
+    "lesson": 6,
+    "pattern": "〜ところを（本来なら）",
+    "formation": "V辞書形・Vた形・Vている + ところを；い形容詞 + ところを；N + の + ところを（お休みのところを）",
+    "meaning": {
+      "en": "when it would normally be …; although you are …",
+      "zhHant": "照理說…，這次卻…；在您…的時候（還麻煩您）"
+    },
+    "explanation": {
+      "en": "N1 ところを sets what would normally happen against what really happened: いつもなら一時間で着くところを、三時間もかかった (\"it took three hours where it normally takes one\"). It also tells of a narrow escape (危ないところを助けられた) and opens polite apologies and thanks: お休みのところを、すみません.",
+      "zhHant": "N1 的「ところを」把『照理說會…』和實際情況對照：「いつもなら一時間で着くところを、三時間もかかった」（平常一小時就到，這次卻花了三小時）。也用來說驚險時得救（「危ないところを助けられた」），以及客氣的道歉和感謝：「お休みのところを、すみません」（在您休息時打擾，不好意思）。"
+    },
+    "notes": {
+      "en": "It often stands with 本来なら, 普通なら or いつもなら. N3 ところを (寝ているところを見られた) is only the moment in which someone is seen or caught. 〜ものを, also in this lesson, blames or regrets: 言ってくれればよかったものを. In polite phrases を is often left out: お忙しいところ、ありがとうございます.",
+      "zhHant": "常和「本来なら」「普通なら」「いつもなら」一起用，相當於中文的『本來…，卻…』。N3 的「ところを」（「寝ているところを見られた」）只是說被看到、抓到的那個時刻。本課的「〜ものを」帶有責怪或惋惜：「言ってくれればよかったものを」（早跟我說就好了）。客套話裡常省略「を」：「お忙しいところ、ありがとうございます」。"
+    },
+    "keys": ["ところを"],
+    "examples": [
+      {
+        "ja": "いつもなら一時間で着くところを、事故のせいで三時間もかかってしまった。",
+        "furigana": "いつもなら{一時間|いちじかん}で{着|つ}くところを、{事故|じこ}のせいで{三時間|さんじかん}もかかってしまった。",
+        "en": "It normally takes one hour to get there, but because of an accident it took three.",
+        "zhHant": "平常一小時就會到，卻因為車禍花了三小時。"
+      },
+      {
+        "ja": "本来ならこちらから伺うところを、お越しいただき、ありがとうございます。",
+        "furigana": "{本来|ほんらい}ならこちらから{伺|うかが}うところを、お{越|こ}しいただき、ありがとうございます。",
+        "en": "I should really have come to you, so thank you very much for coming.",
+        "zhHant": "本來應該由我們前去拜訪，卻勞您過來，非常感謝。"
+      },
+      {
+        "ja": "危ないところを、知らない人に助けられた。",
+        "furigana": "{危|あぶ}ないところを、{知|し}らない{人|ひと}に{助|たす}けられた。",
+        "en": "I was in danger, and a stranger saved me.",
+        "zhHant": "在危急的時候，一個陌生人救了我。"
+      },
+      {
+        "ja": "お休みのところを、お電話して申し訳ございません。",
+        "furigana": "お{休|やす}みのところを、お{電話|でんわ}して{申|もう}し{訳|わけ}ございません。",
+        "en": "I am very sorry to call you when you are resting.",
+        "zhHant": "在您休息時打電話給您，非常抱歉。"
+      }
+    ],
+    "similar": ["n3-g-008", "n1-g-043"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "いつもなら断る（　）、今回だけは引き受けることにした。",
+        "furigana": "いつもなら{断|ことわ}る（　）、{今回|こんかい}だけは{引|ひ}き{受|う}けることにした。",
+        "options": ["ところを", "とたんに", "ばかりに", "ついでに"],
+        "answer": 0,
+        "en": "I would normally refuse, but just this once I decided to accept.",
+        "zhHant": "平常我會拒絕，但只有這次決定接下來。"
+      },
+      {
+        "kind": "form",
+        "ja": "本来なら直接お礼を申し上げる（　）、メールで失礼いたします。",
+        "furigana": "{本来|ほんらい}なら{直接|ちょくせつ}お{礼|れい}を{申|もう}し{上|あ}げる（　）、メールで{失礼|しつれい}いたします。",
+        "options": ["うちに", "くらい", "たびに", "ところを"],
+        "answer": 3,
+        "en": "I should really thank you in person; please forgive me for writing an e-mail.",
+        "zhHant": "本來應該當面道謝，卻以電子郵件代替，還請見諒。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{普通|ふつう}なら",
+        "pieces": ["{三日|みっか}は", "かかる", "ところを", "{半日|はんにち}で"],
+        "suffix": "{仕上|しあ}げた。",
+        "en": "He finished in half a day what would normally take three days.",
+        "zhHant": "一般要花三天的工作，他半天就完成了。"
+      }
+    ]
+  },
+  {
     "id": "n1-g-044",
     "level": "N1",
     "lesson": 6,

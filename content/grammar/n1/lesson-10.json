@@ -152,6 +152,82 @@
     ]
   },
   {
+    "id": "n1-g-141",
+    "level": "N1",
+    "lesson": 10,
+    "pattern": "〜を押して",
+    "formation": "N（病気・けが・反対など）+ を押して",
+    "meaning": {
+      "en": "in spite of … (illness, opposition)",
+      "zhHant": "不顧…；強忍著…"
+    },
+    "explanation": {
+      "en": "Nを押して says that someone does something although a real obstacle speaks against it: けがを押して試合に出た (\"played in spite of an injury\"). N is an illness, an injury, pain, or other people’s opposition (反対, 制止).",
+      "zhHant": "「Nを押して」表示明明有不利的狀況，仍然勉強去做：「けがを押して試合に出た」（帶傷上場比賽）。N多半是生病、受傷、疼痛，或是別人的反對、阻止（「反対」「制止」）。"
+    },
+    "notes": {
+      "en": "〜をものともせず in this lesson praises someone for whom the obstacle is as good as nothing, so it is not used of oneself. With 〜を押して the obstacle is felt, and the speaker may use it of themselves. 〜をよそに means paying no attention to what others feel.",
+      "zhHant": "中文的『不顧』也能說『不顧別人的感受』，但「〜を押して」只用在病痛或反對這類阻礙上；『不顧別人的感受』要說「人の気持ちも考えずに」。本課的「〜をものともせず」是稱讚別人完全不把困難放在眼裡，不能用於自己；「〜を押して」則是很吃力但仍勉強去做，也能用於自己。"
+    },
+    "keys": ["を押して"],
+    "examples": [
+      {
+        "ja": "彼は足のけがを押して試合に出た。",
+        "furigana": "{彼|かれ}は{足|あし}のけがを{押|お}して{試合|しあい}に{出|で}た。",
+        "en": "He played in the match in spite of his leg injury.",
+        "zhHant": "他不顧腳傷，上場比賽了。"
+      },
+      {
+        "ja": "高い熱を押して会議に出席した。",
+        "furigana": "{高|たか}い{熱|ねつ}を{押|お}して{会議|かいぎ}に{出席|しゅっせき}した。",
+        "en": "I attended the meeting in spite of a high fever.",
+        "zhHant": "我發著高燒，仍勉強出席了會議。"
+      },
+      {
+        "ja": "二人は両親の反対を押して結婚した。",
+        "furigana": "{二人|ふたり}は{両親|りょうしん}の{反対|はんたい}を{押|お}して{結婚|けっこん}した。",
+        "en": "The two got married in spite of their parents’ opposition.",
+        "zhHant": "兩人不顧父母反對結了婚。"
+      },
+      {
+        "ja": "病気を押して働き続けた結果、入院することになった。",
+        "furigana": "{病気|びょうき}を{押|お}して{働|はたら}き{続|つづ}けた{結果|けっか}、{入院|にゅういん}することになった。",
+        "en": "I kept working in spite of being ill, and ended up in hospital.",
+        "zhHant": "我抱病繼續工作，結果住院了。"
+      }
+    ],
+    "similar": ["n1-g-073", "n1-g-072"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "監督はひどい風邪（　）、選手たちの練習を見に来た。",
+        "furigana": "{監督|かんとく}はひどい{風邪|かぜ}（　）、{選手|せんしゅ}たちの{練習|れんしゅう}を{見|み}に{来|き}た。",
+        "options": ["に{即|そく}して", "を{兼|か}ねて", "に{先駆|さきが}けて", "を{押|お}して"],
+        "answer": 3,
+        "en": "The manager came to watch the players train in spite of a bad cold.",
+        "zhHant": "教練不顧重感冒，前來看選手練習。"
+      },
+      {
+        "kind": "particle",
+        "ja": "母は腰の痛み（　）押して、祖父の世話を続けた。",
+        "furigana": "{母|はは}は{腰|こし}の{痛|いた}み（　）{押|お}して、{祖父|そふ}の{世話|せわ}を{続|つづ}けた。",
+        "options": ["が", "を", "と", "へ"],
+        "answer": 1,
+        "en": "My mother went on looking after my grandfather in spite of the pain in her lower back.",
+        "zhHant": "母親強忍腰痛，繼續照顧祖父。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{彼女|かのじょ}は{周|まわ}りの",
+        "pieces": ["{反対|はんたい}を", "{押|お}して", "{会社|かいしゃ}を", "{辞|や}めた"],
+        "suffix": "。",
+        "en": "She quit the company in spite of the opposition of those around her.",
+        "zhHant": "她不顧周圍的人反對，辭掉了工作。"
+      }
+    ]
+  },
+  {
     "id": "n1-g-074",
     "level": "N1",
     "lesson": 10,

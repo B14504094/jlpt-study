@@ -228,6 +228,82 @@
     ]
   },
   {
+    "id": "n1-g-146",
+    "level": "N1",
+    "lesson": 17,
+    "pattern": "〜まくる",
+    "formation": "Vます形 + まくる",
+    "meaning": {
+      "en": "to do … like mad; to … nonstop",
+      "zhHant": "拚命地…；…個不停"
+    },
+    "explanation": {
+      "en": "まくる after a ます-stem says that someone does something a great deal, again and again, without stopping: しゃべりまくる (\"talk nonstop\"), 買いまくる (\"buy everything in sight\"). It is casual and lively.",
+      "zhHant": "「まくる」接在動詞「ます」形去掉「ます」的部分後面，表示一直不停、大量地做：「しゃべりまくる」（講個不停）、「買いまくる」（瘋狂地買）。是口語，語氣生動。"
+    },
+    "notes": {
+      "en": "It is casual, for talk among friends or light writing; elsewhere use 〜続ける or 大いに. It is about the amount. 〜抜く is about going on to the end although it is hard (走り抜く).",
+      "zhHant": "中文的『拚命』可以表示努力（『拚命忍耐』），「まくる」說的是數量多、停不下來，所以『拚命忍耐』不說「我慢しまくる」，而說「必死に我慢する」。多用於朋友間的對話或輕鬆的文章，正式的文章用「〜続ける」等。和「〜抜く」不同：「〜抜く」是再辛苦也做到最後（「走り抜く」）。"
+    },
+    "keys": ["まく[りるっ]"],
+    "examples": [
+      {
+        "ja": "昨日は疲れていて、一日中寝まくった。",
+        "furigana": "{昨日|きのう}は{疲|つか}れていて、{一日中|いちにちじゅう}{寝|ね}まくった。",
+        "en": "I was tired yesterday and slept and slept all day.",
+        "zhHant": "昨天很累，睡了一整天。"
+      },
+      {
+        "ja": "セールで服を買いまくってしまった。",
+        "furigana": "セールで{服|ふく}を{買|か}いまくってしまった。",
+        "en": "I bought heaps of clothes in the sale.",
+        "zhHant": "特賣會時我瘋狂買了一堆衣服。"
+      },
+      {
+        "ja": "彼女は朝から晩までしゃべりまくっていた。",
+        "furigana": "{彼女|かのじょ}は{朝|あさ}から{晩|ばん}までしゃべりまくっていた。",
+        "en": "She talked nonstop from morning till night.",
+        "zhHant": "她從早到晚講個不停。"
+      },
+      {
+        "ja": "試験の前に、古い問題を解きまくった。",
+        "furigana": "{試験|しけん}の{前|まえ}に、{古|ふる}い{問題|もんだい}を{解|と}きまくった。",
+        "en": "Before the exam I did one old paper after another.",
+        "zhHant": "考試前我狂做考古題。"
+      }
+    ],
+    "similar": ["n2-g-107"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "昨日は祭りで、朝まで踊り（　）。",
+        "furigana": "{昨日|きのう}は{祭|まつ}りで、{朝|あさ}まで{踊|おど}り（　）。",
+        "options": ["かねない", "まくった", "がたい", "まみれだ"],
+        "answer": 1,
+        "en": "Yesterday at the festival I danced like mad until morning.",
+        "zhHant": "昨天在祭典上，我瘋狂跳舞跳到早上。"
+      },
+      {
+        "kind": "form",
+        "ja": "ボーナスが出たので、好きな本を（　）まくった。",
+        "furigana": "ボーナスが{出|で}たので、{好|す}きな{本|ほん}を（　）まくった。",
+        "options": ["{買|か}って", "{買|か}う", "{買|か}い", "{買|か}った"],
+        "answer": 2,
+        "en": "I got my bonus, so I bought all the books I liked.",
+        "zhHant": "領到獎金，我把喜歡的書買個夠。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{日曜日|にちようび}は{夜|よる}まで",
+        "pieces": ["{大好|だいす}きな", "ゲームを", "やりまくって", "しまった"],
+        "suffix": "。",
+        "en": "On Sunday I ended up playing my favourite game like mad until night.",
+        "zhHant": "星期天我瘋狂玩最喜歡的電玩，一直玩到晚上。"
+      }
+    ]
+  },
+  {
     "id": "n1-g-129",
     "level": "N1",
     "lesson": 17,

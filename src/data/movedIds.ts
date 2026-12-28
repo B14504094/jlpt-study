@@ -267,6 +267,14 @@ export function migrateNewPoints<T extends StepKeyed>(state: T): T {
   return Object.keys(marks).length ? ({ ...state, done: { ...done, ...marks } } as T) : state
 }
 
+/** Version 10: the same once more, in lessons of N3, N2 and N1. */
+export function migrateMorePoints<T extends StepKeyed>(state: T): T {
+  if (!isRecord(state)) return state
+  const done = isRecord(state.done) ? state.done : {}
+  const marks = Object.fromEntries(Object.entries(markMovedPath(state, done, 9)).filter(([k]) => /:N[321]$/.test(k)))
+  return Object.keys(marks).length ? ({ ...state, done: { ...done, ...marks } } as T) : state
+}
+
 /** Every migration a save or backup of `version` still needs, in order. */
 export function migrateProgress<T extends StepKeyed>(state: T, version: number): T {
   let out = state
@@ -278,5 +286,6 @@ export function migrateProgress<T extends StepKeyed>(state: T, version: number):
   if (version < 7) out = migrateMovedPath(out)
   if (version < 8) out = migrateNewChapters(out)
   if (version < 9) out = migrateNewPoints(out)
+  if (version < 10) out = migrateMorePoints(out)
   return out
 }

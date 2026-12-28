@@ -304,6 +304,82 @@
     ]
   },
   {
+    "id": "n1-g-142",
+    "level": "N1",
+    "lesson": 13,
+    "pattern": "〜てみせる",
+    "formation": "Vて形 + みせる",
+    "meaning": {
+      "en": "I will … , you will see; to do … to show someone",
+      "zhHant": "一定…給你看；做…示範"
+    },
+    "explanation": {
+      "en": "With a verb about oneself, Vてみせる is a strong promise to do something hard: 必ず合格してみせる (\"I will pass, just you watch\"). It often comes with 必ず, 絶対に or 〜こそ. In its literal sense it means to do something in front of someone so that they can see how: 先生が書いてみせた.",
+      "zhHant": "說自己的事時，「Vてみせる」是強烈的決心，表示一定做到某件不容易的事：「必ず合格してみせる」（我一定會考上給你看）。常和「必ず」「絶対に」「〜こそ」一起用。字面上的用法則是做給別人看、示範：「先生が書いてみせた」（老師寫給大家看）。"
+    },
+    "notes": {
+      "en": "As a promise it is only used for the speaker’s own act, and for something difficult; for ordinary plans use つもり. Do not mix it up with 〜てみる, \"to try and see\".",
+      "zhHant": "和中文『做給你看』很像，但是要用「みせる」（給人看），不是「みる」（自己看）：『我一定考上給你看』是「合格してみせる」；「合格してみる」會變成『考上看看』。表示決心時只能說自己的事，而且是不容易做到的事；一般的打算用「つもり」。"
+    },
+    "keys": ["[てで]みせ"],
+    "examples": [
+      {
+        "ja": "来年こそ、必ず合格してみせる。",
+        "furigana": "{来年|らいねん}こそ、{必|かなら}ず{合格|ごうかく}してみせる。",
+        "en": "Next year I will pass, just you watch.",
+        "zhHant": "明年我一定會考上給你看。"
+      },
+      {
+        "ja": "絶対に優勝してみせますから、応援してください。",
+        "furigana": "{絶対|ぜったい}に{優勝|ゆうしょう}してみせますから、{応援|おうえん}してください。",
+        "en": "I will win the championship, you’ll see, so please cheer for me.",
+        "zhHant": "我一定會拿下冠軍，請為我加油。"
+      },
+      {
+        "ja": "先生はまず自分で発音してみせた。",
+        "furigana": "{先生|せんせい}はまず{自分|じぶん}で{発音|はつおん}してみせた。",
+        "en": "The teacher first pronounced it to show us how.",
+        "zhHant": "老師先自己發音示範給大家看。"
+      },
+      {
+        "ja": "いつか自分の店を持ってみせると、彼は友人に語った。",
+        "furigana": "いつか{自分|じぶん}の{店|みせ}を{持|も}ってみせると、{彼|かれ}は{友人|ゆうじん}に{語|かた}った。",
+        "en": "He told his friends that one day he would have his own shop, they would see.",
+        "zhHant": "他對朋友說，總有一天一定要擁有自己的店。"
+      }
+    ],
+    "similar": ["n4-g-029", "n4-g-030"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "「次の試合では必ず勝って（　）。」と彼女は言った。",
+        "furigana": "「{次|つぎ}の{試合|しあい}では{必|かなら}ず{勝|か}って（　）。」と{彼女|かのじょ}は{言|い}った。",
+        "options": ["やまない", "みせる", "ある", "はばからない"],
+        "answer": 1,
+        "en": "\"In the next match I will win, you’ll see,\" she said.",
+        "zhHant": "她說：『下一場比賽我一定會贏給你看。』"
+      },
+      {
+        "kind": "form",
+        "ja": "店員は私が使い方を覚えられるように、目の前で一度使って（　）。",
+        "furigana": "{店員|てんいん}は{私|わたし}が{使|つか}い{方|かた}を{覚|おぼ}えられるように、{目|め}の{前|まえ}で{一度|いちど}{使|つか}って（　）。",
+        "options": ["みせた", "ならなかった", "かなわなかった", "やまなかった"],
+        "answer": 0,
+        "en": "The shop assistant used it once in front of me so that I could learn how.",
+        "zhHant": "店員為了讓我學會用法，在我面前示範了一次。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{今度|こんど}こそ",
+        "pieces": ["{自分|じぶん}の", "{力|ちから}で", "{成功|せいこう}して", "みせる"],
+        "suffix": "。",
+        "en": "This time I will succeed on my own, you’ll see.",
+        "zhHant": "這次我一定要靠自己的力量成功給你看。"
+      }
+    ]
+  },
+  {
     "id": "n1-g-100",
     "level": "N1",
     "lesson": 13,

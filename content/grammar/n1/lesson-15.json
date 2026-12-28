@@ -76,6 +76,82 @@
     ]
   },
   {
+    "id": "n1-g-144",
+    "level": "N1",
+    "lesson": 15,
+    "pattern": "〜かいがある／〜かいもなく",
+    "formation": "Vた／Nの + かいがある・かいがあって；Vた／Nの + かいもなく",
+    "meaning": {
+      "en": "it was worth …; although …, in vain",
+      "zhHant": "沒有白…；儘管…，仍是白費"
+    },
+    "explanation": {
+      "en": "かい is the good result that an effort brings. 〜かいがあって says that the effort was rewarded: 練習したかいがあって、優勝できた. 〜かいもなく says that it was all for nothing: 手術のかいもなく、亡くなった. At the end of a sentence: 待ったかいがあった (\"it was worth waiting\").",
+      "zhHant": "「かい」是努力之後得到的好結果。「〜かいがあって」表示努力沒有白費：「練習したかいがあって、優勝できた」（練習沒有白費，得了冠軍）。「〜かいもなく」表示努力最後仍是白費：「手術のかいもなく、亡くなった」（儘管動了手術，仍不幸過世）。放在句尾：「待ったかいがあった」（沒有白等）。"
+    },
+    "notes": {
+      "en": "The verb before it is in the た-form, because the effort comes first. After a ます-stem it is がい and makes nouns: やりがい (\"worth doing\"), 生きがい (\"what one lives for\").",
+      "zhHant": "中文先說結果也可以（『總算沒有白等』），日文則是先說努力，再接「かいがある」：「待ったかいがあった」。前面的動詞用「た」形，因為努力在先。接在動詞「ます」形去掉「ます」的部分後面會變成「がい」，成為名詞：「やりがい」（做起來的意義）、「生きがい」（生存的意義）。"
+    },
+    "keys": ["かいがあ", "かいもな", "かいがな"],
+    "examples": [
+      {
+        "ja": "毎日練習したかいがあって、試合に勝てた。",
+        "furigana": "{毎日|まいにち}{練習|れんしゅう}したかいがあって、{試合|しあい}に{勝|か}てた。",
+        "en": "Practising every day paid off, and we won the match.",
+        "zhHant": "每天練習沒有白費，我們贏了比賽。"
+      },
+      {
+        "ja": "手術のかいもなく、祖父は亡くなった。",
+        "furigana": "{手術|しゅじゅつ}のかいもなく、{祖父|そふ}は{亡|な}くなった。",
+        "en": "In spite of the operation, my grandfather died.",
+        "zhHant": "儘管動了手術，祖父還是過世了。"
+      },
+      {
+        "ja": "すばらしいコンサートだった。朝から並んだかいがあった。",
+        "furigana": "すばらしいコンサートだった。{朝|あさ}から{並|なら}んだかいがあった。",
+        "en": "It was a wonderful concert. It was worth queuing from the morning.",
+        "zhHant": "演唱會太棒了，不枉我從早上就開始排隊。"
+      },
+      {
+        "ja": "何度も頼んだかいもなく、断られてしまった。",
+        "furigana": "{何度|なんど}も{頼|たの}んだかいもなく、{断|ことわ}られてしまった。",
+        "en": "I asked again and again, but in vain: I was refused.",
+        "zhHant": "我拜託了好幾次，仍是白費工夫，被拒絕了。"
+      }
+    ],
+    "similar": ["n2-g-131", "n1-g-111"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "何週間も準備した（　）、発表は大成功だった。",
+        "furigana": "{何週間|なんしゅうかん}も{準備|じゅんび}した（　）、{発表|はっぴょう}は{大成功|だいせいこう}だった。",
+        "options": ["かいもなく", "そばから", "かいがあって", "が{最後|さいご}"],
+        "answer": 2,
+        "en": "Weeks of preparation paid off, and the presentation was a great success.",
+        "zhHant": "準備了好幾週沒有白費，發表非常成功。"
+      },
+      {
+        "kind": "form",
+        "ja": "家族の看病の（　）、彼女は冬の朝に息を引き取った。",
+        "furigana": "{家族|かぞく}の{看病|かんびょう}の（　）、{彼女|かのじょ}は{冬|ふゆ}の{朝|あさ}に{息|いき}を{引|ひ}き{取|と}った。",
+        "options": ["かいもなく", "かいがあって", "{極|きわ}みで", "いかんで"],
+        "answer": 0,
+        "en": "In spite of her family’s nursing, she passed away on a winter morning.",
+        "zhHant": "儘管家人悉心照顧，她仍在冬天的早晨離世了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{遠|とお}くまで",
+        "pieces": ["{見|み}に", "{来|き}た", "かいが", "あった"],
+        "suffix": "。",
+        "en": "It was worth coming so far to see it.",
+        "zhHant": "不枉我大老遠跑來看。"
+      }
+    ]
+  },
+  {
     "id": "n1-g-112",
     "level": "N1",
     "lesson": 15,

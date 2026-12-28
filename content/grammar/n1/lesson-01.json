@@ -228,6 +228,82 @@
     ]
   },
   {
+    "id": "n1-g-133",
+    "level": "N1",
+    "lesson": 1,
+    "pattern": "〜もそこそこに",
+    "formation": "N（食事・挨拶・化粧・仕事など）+ もそこそこに；V辞書形 + の + もそこそこに",
+    "meaning": {
+      "en": "without properly finishing …, in a hurry to do the next thing",
+      "zhHant": "…都沒好好做完，就匆匆…；草草…就…"
+    },
+    "explanation": {
+      "en": "Nもそこそこに says that something which deserves time is cut short because the person is in a hurry to do something else: 朝食もそこそこに家を出た (\"left home with hardly any breakfast\"). The nouns are activities such as 食事, 挨拶, 化粧 and 仕事; a verb takes の: 荷物を片付けるのもそこそこに.",
+      "zhHant": "「Nもそこそこに」表示急著做下一件事，前面本來該好好做的事只草草做了一下：「朝食もそこそこに家を出た」（早餐隨便吃兩口就出門了）。前面多是「食事」「挨拶」「化粧」「仕事」等動作性的名詞；接動詞時加「の」：「荷物を片付けるのもそこそこに」。"
+    },
+    "notes": {
+      "en": "The first thing was done a little, not left out: for that, use 〜もせずに (挨拶もせずに, \"without even a greeting\"). そこそこ by itself means \"fairly, so-so\" (そこそこおいしい). Compare 〜なり and 〜や否や in this lesson, which only say that the next thing follows at once.",
+      "zhHant": "和中文的『還沒…就…』不同：「もそこそこに」是做了一點、但沒做完；完全沒做要說「〜もせずに」（「挨拶もせずに」，連招呼都不打）。單獨的「そこそこ」是『還算、還可以』：「そこそこおいしい」。本課的「〜なり」「〜や否や」只表示緊接著發生，沒有『草草了事』的意思。"
+    },
+    "keys": ["もそこそこに"],
+    "examples": [
+      {
+        "ja": "朝食もそこそこに、彼は会社へ向かった。",
+        "furigana": "{朝食|ちょうしょく}もそこそこに、{彼|かれ}は{会社|かいしゃ}へ{向|む}かった。",
+        "en": "He set off for work with hardly any breakfast.",
+        "zhHant": "他早餐隨便吃兩口就趕去公司了。"
+      },
+      {
+        "ja": "挨拶もそこそこに、社長は本題に入った。",
+        "furigana": "{挨拶|あいさつ}もそこそこに、{社長|しゃちょう}は{本題|ほんだい}に{入|はい}った。",
+        "en": "After the briefest of greetings the president came to the point.",
+        "zhHant": "社長簡單打個招呼，就馬上進入正題。"
+      },
+      {
+        "ja": "ホテルに着くと、子どもたちは荷物を片付けるのもそこそこに、海へ走っていった。",
+        "furigana": "ホテルに{着|つ}くと、{子|こ}どもたちは{荷物|にもつ}を{片付|かたづ}けるのもそこそこに、{海|うみ}へ{走|はし}っていった。",
+        "en": "When they got to the hotel, the children hardly put their things away before running off to the sea.",
+        "zhHant": "一到飯店，孩子們行李都沒好好收，就往海邊跑去了。"
+      },
+      {
+        "ja": "妹は化粧もそこそこに、慌てて家を出ていった。",
+        "furigana": "{妹|いもうと}は{化粧|けしょう}もそこそこに、{慌|あわ}てて{家|いえ}を{出|で}ていった。",
+        "en": "My younger sister put on a little make-up and rushed out of the house.",
+        "zhHant": "妹妹隨便化個妝，就慌慌張張出門了。"
+      }
+    ],
+    "similar": ["n1-g-003", "n1-g-001"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "宿題（　）、弟は友達と遊びに出かけてしまった。",
+        "furigana": "{宿題|しゅくだい}（　）、{弟|おとうと}は{友達|ともだち}と{遊|あそ}びに{出|で}かけてしまった。",
+        "options": ["にひきかえ", "を{皮切|かわき}りに", "もそこそこに", "といえども"],
+        "answer": 2,
+        "en": "My little brother hardly finished his homework before going out to play with his friends.",
+        "zhHant": "弟弟作業隨便寫一寫，就和朋友出去玩了。"
+      },
+      {
+        "kind": "particle",
+        "ja": "昼食（　）そこそこに、午後の会議の準備を始めた。",
+        "furigana": "{昼食|ちゅうしょく}（　）そこそこに、{午後|ごご}の{会議|かいぎ}の{準備|じゅんび}を{始|はじ}めた。",
+        "options": ["も", "が", "へ", "と"],
+        "answer": 0,
+        "en": "I hurried through lunch and began to prepare for the afternoon meeting.",
+        "zhHant": "我匆匆吃過午餐，就開始準備下午的會議。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{駅|えき}に{着|つ}いた{二人|ふたり}は、",
+        "pieces": ["{久|ひさ}しぶりの", "{再会|さいかい}を", "{喜|よろこ}ぶの", "もそこそこに"],
+        "suffix": "、タクシーに{乗|の}った。",
+        "en": "At the station the two were hardly done being glad to see each other again before they got into a taxi.",
+        "zhHant": "兩人到了車站，還沒好好享受久別重逢的喜悅，就匆匆坐上計程車。"
+      }
+    ]
+  },
+  {
     "id": "n1-g-004",
     "level": "N1",
     "lesson": 1,

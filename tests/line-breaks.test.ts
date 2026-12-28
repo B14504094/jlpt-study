@@ -155,6 +155,7 @@ describe('the examples', () => {
   it('a phrase that is longer than a narrow column has a place', () => {
     expect(cut('タクシーで行ったほうがいいですよ。')).toBe('タクシーで|行ったほうが|いいですよ。')
     expect(cut('先生にも送っとかなきゃだめだよ。')).toBe('先生にも|送っとかなきゃ|だめだよ。')
+    expect(cut('出張にかこつけて、京都を観光してきた。')).toContain('かこつけて、')
     expect(cut('ちょっとよろしいですか。')).toBe('ちょっと|よろしいですか。')
     expect(cut('（話し言葉：ったらない）')).toBe('（話し言葉：|ったらない）')
     expect(cut('Vなかった形（書かなかった・食べなかった）')).toMatch(/形\|（書かなかった・\|/)

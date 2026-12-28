@@ -532,6 +532,82 @@
     ]
   },
   {
+    "id": "n1-g-145",
+    "level": "N1",
+    "lesson": 16,
+    "pattern": "〜を機に",
+    "formation": "N + を機に（して）；V普通形 + の + を機に（して）",
+    "meaning": {
+      "en": "taking … as the occasion to …",
+      "zhHant": "趁著…這個時候（做出改變）"
+    },
+    "explanation": {
+      "en": "Nを機に says that an event is taken as a good moment to change something: 結婚を機に仕事を変えた (\"took my marriage as the occasion to change jobs\"). N is a turning point such as a wedding, a move, an illness, retirement or an anniversary. After a verb, put の: 子供が生まれたのを機に.",
+      "zhHant": "「Nを機に」表示把某件事當作好時機，做出改變：「結婚を機に仕事を変えた」（趁結婚的時候換了工作）。N是結婚、搬家、生病、退休、週年等人生或組織的轉折點。前面是動詞時要加「の」：「子供が生まれたのを機に」（以孩子出生為契機）。"
+    },
+    "notes": {
+      "en": "Three patterns are close. 〜をきっかけに (N3) is any trigger, also a small chance event: 一冊の本をきっかけに. 〜を契機に (N2) is written language for a big event that brought a large change, often in society. 〜を機に is about someone deciding to change something at that point.",
+      "zhHant": "三個相近的句型：「〜をきっかけに」（N3）是任何起因，偶然的小事也可以：「一冊の本をきっかけに」（因為一本書）。「〜を契機に」（N2）是書面語，用於帶來重大改變的大事，多半和社會有關。「〜を機に」則是人在那個時候主動決定做出改變。中文的『趁機偷懶』不能用它，要說「隙を見て」。"
+    },
+    "keys": ["を機に"],
+    "examples": [
+      {
+        "ja": "結婚を機に、仕事を変えた。",
+        "furigana": "{結婚|けっこん}を{機|き}に、{仕事|しごと}を{変|か}えた。",
+        "en": "I took my marriage as the occasion to change jobs.",
+        "zhHant": "我趁結婚的時候換了工作。"
+      },
+      {
+        "ja": "子供が生まれたのを機に、たばこをやめた。",
+        "furigana": "{子供|こども}が{生|う}まれたのを{機|き}に、たばこをやめた。",
+        "en": "I gave up smoking when our child was born.",
+        "zhHant": "以孩子出生為契機，我戒了菸。"
+      },
+      {
+        "ja": "転勤を機に、家族で大阪へ引っ越した。",
+        "furigana": "{転勤|てんきん}を{機|き}に、{家族|かぞく}で{大阪|おおさか}へ{引|ひ}っ{越|こ}した。",
+        "en": "We took my transfer as the occasion to move to Osaka as a family.",
+        "zhHant": "趁著工作調動，我們全家搬到了大阪。"
+      },
+      {
+        "ja": "その会社は創立百年を機に、名前を変えることにした。",
+        "furigana": "その{会社|かいしゃ}は{創立|そうりつ}{百年|ひゃくねん}を{機|き}に、{名前|なまえ}を{変|か}えることにした。",
+        "en": "The company decided to change its name on the occasion of its hundredth anniversary.",
+        "zhHant": "那家公司決定趁創立一百週年之際更改名稱。"
+      }
+    ],
+    "similar": ["n3-g-028", "n2-g-074"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "父は退職（　）機に、田舎で暮らすことにした。",
+        "furigana": "{父|ちち}は{退職|たいしょく}（　）{機|き}に、{田舎|いなか}で{暮|く}らすことにした。",
+        "options": ["に", "で", "が", "を"],
+        "answer": 3,
+        "en": "My father took his retirement as the occasion to go and live in the country.",
+        "zhHant": "父親決定趁退休之際到鄉下生活。"
+      },
+      {
+        "kind": "form",
+        "ja": "大きな病気をしたの（　）、毎日の生活を見直した。",
+        "furigana": "{大|おお}きな{病気|びょうき}をしたの（　）、{毎日|まいにち}の{生活|せいかつ}を{見直|みなお}した。",
+        "options": ["をおいて", "を{機|き}に", "を{兼|か}ねて", "を{限|かぎ}りに"],
+        "answer": 1,
+        "en": "I took a serious illness as the occasion to rethink my daily life.",
+        "zhHant": "以生了一場大病為契機，我重新檢視了每天的生活。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{大学|だいがく}への",
+        "pieces": ["{入学|にゅうがく}を", "{機|き}に", "{一人|ひとり}{暮|ぐ}らしを", "{始|はじ}めた"],
+        "suffix": "。",
+        "en": "I took entering university as the occasion to start living on my own.",
+        "zhHant": "我趁上大學開始一個人住。"
+      }
+    ]
+  },
+  {
     "id": "n1-g-125",
     "level": "N1",
     "lesson": 16,

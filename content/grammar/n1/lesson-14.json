@@ -304,6 +304,82 @@
     ]
   },
   {
+    "id": "n1-g-143",
+    "level": "N1",
+    "lesson": 14,
+    "pattern": "〜放題",
+    "formation": "Vます形 + 放題；Vたい + 放題；勝手放題",
+    "meaning": {
+      "en": "as much as one likes; left to go on without limit",
+      "zhHant": "隨意…到飽；任由…"
+    },
+    "explanation": {
+      "en": "There are two uses. With a verb such as 食べる, 飲む or 見る it means as much as you like: 食べ放題 (\"all you can eat\"). With 伸びる, 荒れる or 散らかる it says that something bad goes on because no one stops it: 庭の草が伸び放題だ. After 〜たい it criticises people who do just as they please: 言いたい放題, やりたい放題.",
+      "zhHant": "有兩種用法。接在「食べる」「飲む」「見る」等後面，表示想做多少就做多少：「食べ放題」（吃到飽）。接在「伸びる」「荒れる」「散らかる」等後面，表示沒有人管，不好的狀態一直下去：「庭の草が伸び放題だ」（院子的草任其亂長）。接在「〜たい」後面，則是批評人為所欲為：「言いたい放題」「やりたい放題」。"
+    },
+    "notes": {
+      "en": "〜っぱなし is different: something is left as it is after one action (電気をつけっぱなし). 伸び放題 or 荒れ放題 is worse: it goes on and on because no one does anything about it.",
+      "zhHant": "中文的『吃到飽』不能照字面翻：「お腹いっぱい食べる」只是『吃得很飽』，餐廳的『吃到飽』要說「食べ放題」，喝的是「飲み放題」。和「〜っぱなし」的差別：「電気をつけっぱなし」是做了一次之後就放著不管；「伸び放題」「荒れ放題」則是沒人處理，越來越嚴重。"
+    },
+    "keys": ["放題"],
+    "examples": [
+      {
+        "ja": "この店は二千円でケーキが食べ放題だ。",
+        "furigana": "この{店|みせ}は{二千円|にせんえん}でケーキが{食|た}べ{放題|ほうだい}だ。",
+        "en": "At this shop you can eat as much cake as you like for 2,000 yen.",
+        "zhHant": "這家店兩千日圓蛋糕吃到飽。"
+      },
+      {
+        "ja": "誰も手入れをしないので、庭の草が伸び放題だ。",
+        "furigana": "{誰|だれ}も{手入|てい}れをしないので、{庭|にわ}の{草|くさ}が{伸|の}び{放題|ほうだい}だ。",
+        "en": "No one looks after the garden, so the grass grows as it likes.",
+        "zhHant": "因為沒有人整理，院子的草任其亂長。"
+      },
+      {
+        "ja": "空き家が荒れ放題で、近所の人が困っている。",
+        "furigana": "{空|あ}き{家|や}が{荒|あ}れ{放題|ほうだい}で、{近所|きんじょ}の{人|ひと}が{困|こま}っている。",
+        "en": "The empty house has been left to fall apart, and the neighbours are troubled by it.",
+        "zhHant": "空屋任其荒廢，讓附近居民很困擾。"
+      },
+      {
+        "ja": "彼は会議で言いたい放題だった。",
+        "furigana": "{彼|かれ}は{会議|かいぎ}で{言|い}いたい{放題|ほうだい}だった。",
+        "en": "He said whatever he liked at the meeting.",
+        "zhHant": "他在會議上想說什麼就說什麼。"
+      }
+    ],
+    "similar": ["n3-g-088"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "このサービスは、月に千円で映画が見（　）だ。",
+        "furigana": "このサービスは、{月|つき}に{千円|せんえん}で{映画|えいが}が{見|み}（　）だ。",
+        "options": ["ずくめ", "がてら", "{放題|ほうだい}", "まみれ"],
+        "answer": 2,
+        "en": "With this service you can watch as many films as you like for 1,000 yen a month.",
+        "zhHant": "這項服務每個月一千日圓，電影隨你看到飽。"
+      },
+      {
+        "kind": "form",
+        "ja": "長い間誰も住んでいないので、あの家は荒れ（　）だ。",
+        "furigana": "{長|なが}い{間|あいだ}{誰|だれ}も{住|す}んでいないので、あの{家|いえ}は{荒|あ}れ（　）だ。",
+        "options": ["{放題|ほうだい}", "たて", "{次第|しだい}", "がたい"],
+        "answer": 0,
+        "en": "No one has lived there for a long time, so that house has been left to go to ruin.",
+        "zhHant": "那棟房子很久沒有人住，任其荒廢。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{弟|おとうと}の{部屋|へや}は",
+        "pieces": ["{本|ほん}や", "{服|ふく}が", "{散|ち}らかり{放題|ほうだい}に", "なって"],
+        "suffix": "いる。",
+        "en": "My younger brother’s room is full of books and clothes lying about everywhere.",
+        "zhHant": "弟弟的房間裡，書和衣服散得到處都是。"
+      }
+    ]
+  },
+  {
     "id": "n1-g-107",
     "level": "N1",
     "lesson": 14,

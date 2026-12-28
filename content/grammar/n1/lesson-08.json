@@ -152,6 +152,82 @@
     ]
   },
   {
+    "id": "n1-g-140",
+    "level": "N1",
+    "lesson": 8,
+    "pattern": "〜を兼ねて",
+    "formation": "N + を兼ねて；N + を兼ねた + N",
+    "meaning": {
+      "en": "also as …; for … at the same time",
+      "zhHant": "同時也當作…；一次達到兩個目的"
+    },
+    "explanation": {
+      "en": "Nを兼ねて says that one action serves a second purpose as well: 運動を兼ねて歩いて通う (\"walk to work, which is exercise at the same time\"). Before a noun it is 〜を兼ねた: 歓迎会を兼ねた食事会.",
+      "zhHant": "「Nを兼ねて」表示一個行動同時還有另一個目的：「運動を兼ねて歩いて通う」（走路上班，同時也當作運動）。修飾名詞時用「〜を兼ねた」：「歓迎会を兼ねた食事会」（兼作迎新會的聚餐）。"
+    },
+    "notes": {
+      "en": "〜がてら (lesson 2) joins directly to a noun or verb without を (散歩がてら) and is lighter: doing one thing while out for another. With 〜を兼ねて both purposes are met by the same action, and it also fits formal occasions.",
+      "zhHant": "中文的『順便』有兩種：『出門時順便買牛奶』是多做一件事，日文說「ついでに」；同一件事達到兩個目的，才是「〜を兼ねて」。第2課的「〜がてら」不加「を」（「散歩がてら」），語氣較輕鬆；「〜を兼ねて」也能用在正式場合。"
+    },
+    "keys": ["を兼ね"],
+    "examples": [
+      {
+        "ja": "運動を兼ねて、自転車で通勤している。",
+        "furigana": "{運動|うんどう}を{兼|か}ねて、{自転車|じてんしゃ}で{通勤|つうきん}している。",
+        "en": "I commute by bicycle, which gives me exercise as well.",
+        "zhHant": "我騎腳踏車上班，同時也當作運動。"
+      },
+      {
+        "ja": "日本語の勉強を兼ねて、毎朝ラジオのニュースを聞いている。",
+        "furigana": "{日本語|にほんご}の{勉強|べんきょう}を{兼|か}ねて、{毎朝|まいあさ}ラジオのニュースを{聞|き}いている。",
+        "en": "I listen to the radio news every morning, also as a way of studying Japanese.",
+        "zhHant": "我每天早上聽廣播新聞，同時也當作學日文。"
+      },
+      {
+        "ja": "来週、新入社員の歓迎会を兼ねた食事会があります。",
+        "furigana": "{来週|らいしゅう}、{新入社員|しんにゅうしゃいん}の{歓迎会|かんげいかい}を{兼|か}ねた{食事会|しょくじかい}があります。",
+        "en": "Next week there will be a dinner that is also a welcome party for the new employees.",
+        "zhHant": "下週有一場聚餐，同時也是新進員工的迎新會。"
+      },
+      {
+        "ja": "父の見舞いを兼ねて、久しぶりに故郷へ帰った。",
+        "furigana": "{父|ちち}の{見舞|みま}いを{兼|か}ねて、{久|ひさ}しぶりに{故郷|こきょう}へ{帰|かえ}った。",
+        "en": "I went back to my home town for the first time in a long while, also to visit my sick father.",
+        "zhHant": "我隔了很久才回故鄉，同時也去探望生病的父親。"
+      }
+    ],
+    "similar": ["n1-g-013", "n1-g-014"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "趣味と運動（　）兼ねて、週末は畑で野菜を作っている。",
+        "furigana": "{趣味|しゅみ}と{運動|うんどう}（　）{兼|か}ねて、{週末|しゅうまつ}は{畑|はたけ}で{野菜|やさい}を{作|つく}っている。",
+        "options": ["に", "で", "を", "が"],
+        "answer": 2,
+        "en": "On weekends I grow vegetables in a field, both as a hobby and as exercise.",
+        "zhHant": "我週末在田裡種菜，既是興趣，也當作運動。"
+      },
+      {
+        "kind": "form",
+        "ja": "市場調査（　）、海外の店を見て回った。",
+        "furigana": "{市場|しじょう}{調査|ちょうさ}（　）、{海外|かいがい}の{店|みせ}を{見|み}て{回|まわ}った。",
+        "options": ["をおいて", "を{兼|か}ねて", "を{限|かぎ}りに", "を{禁|きん}じ{得|え}ず"],
+        "answer": 1,
+        "en": "I looked around shops abroad, also as a way of studying the market.",
+        "zhHant": "我逛了國外的店，同時也當作市場調查。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{運動|うんどう}を",
+        "pieces": ["{兼|か}ねて", "{駅|えき}まで", "{歩|ある}く", "こと"],
+        "suffix": "にした。",
+        "en": "I decided to walk to the station, also as exercise.",
+        "zhHant": "我決定走路到車站，同時也當作運動。"
+      }
+    ]
+  },
+  {
     "id": "n1-g-059",
     "level": "N1",
     "lesson": 8,
@@ -376,6 +452,82 @@
         "suffix": "だった。",
         "en": "This year I landed a job and found a partner; it was a year of nothing but good things.",
         "zhHant": "今年工作有了著落，也有了另一半，真是好事連連的一年。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-139",
+    "level": "N1",
+    "lesson": 8,
+    "pattern": "〜ぐるみ",
+    "formation": "N（家族・町・会社など）+ ぐるみで／ぐるみの + N",
+    "meaning": {
+      "en": "the whole … together; everyone in …",
+      "zhHant": "整個…一起；全…"
+    },
+    "explanation": {
+      "en": "ぐるみ follows a noun for a group and says that everyone in it takes part: 町ぐるみで準備する (\"the whole town prepares it\"), 家族ぐるみの付き合い (\"friends as whole families\"). It is also used of wrongdoing that the whole group was in: 会社ぐるみの不正.",
+      "zhHant": "「ぐるみ」接在表示團體的名詞後面，表示裡面所有人都一起參與：「町ぐるみで準備する」（整個城鎮一起準備）、「家族ぐるみの付き合い」（兩家人全家都有往來）。也用於整個組織一起做的壞事：「会社ぐるみの不正」（全公司上下的舞弊）。"
+    },
+    "notes": {
+      "en": "It goes with only a few nouns: 家族, 町, 村, 地域, 会社, 組織. 〜ずくめ in this lesson is different: \"nothing but …\" (黒ずくめ). In 身ぐるみ it means everything a person has on.",
+      "zhHant": "只和少數名詞搭配：「家族」「町」「村」「地域」「会社」「組織」等。中文說『全家一起去吃飯』只是一次活動，日文說「家族みんなで食事に行く」；「家族ぐるみ」是指整家人都投入的長期關係或活動。本課的「〜ずくめ」是『全都是…』（「黒ずくめ」，一身黑），意思不同。另外「身ぐるみ」是指身上所有的東西。"
+    },
+    "keys": ["ぐるみ"],
+    "examples": [
+      {
+        "ja": "隣の家とは、家族ぐるみの付き合いをしている。",
+        "furigana": "{隣|となり}の{家|いえ}とは、{家族|かぞく}ぐるみの{付|つ}き{合|あ}いをしている。",
+        "en": "Our whole family is friends with the whole family next door.",
+        "zhHant": "我們和隔壁鄰居是全家都有往來的交情。"
+      },
+      {
+        "ja": "この祭りは、毎年町ぐるみで準備している。",
+        "furigana": "この{祭|まつ}りは、{毎年|まいとし}{町|まち}ぐるみで{準備|じゅんび}している。",
+        "en": "The whole town prepares this festival together every year.",
+        "zhHant": "這個祭典每年都是整個城鎮一起準備的。"
+      },
+      {
+        "ja": "会社ぐるみの不正が明らかになった。",
+        "furigana": "{会社|かいしゃ}ぐるみの{不正|ふせい}が{明|あき}らかになった。",
+        "en": "It came to light that the whole company had been involved in the wrongdoing.",
+        "zhHant": "全公司上下參與的舞弊曝光了。"
+      },
+      {
+        "ja": "地域ぐるみで子供たちの安全を守っている。",
+        "furigana": "{地域|ちいき}ぐるみで{子供|こども}たちの{安全|あんぜん}を{守|まも}っている。",
+        "en": "The whole community works together to keep the children safe.",
+        "zhHant": "整個社區一起守護孩子們的安全。"
+      }
+    ],
+    "similar": ["n1-g-061"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "彼の家とは、十年前から家族（　）の付き合いだ。",
+        "furigana": "{彼|かれ}の{家|いえ}とは、{十年|じゅうねん}{前|まえ}から{家族|かぞく}（　）の{付|つ}き{合|あ}いだ。",
+        "options": ["ずくめ", "ぐるみ", "まみれ", "めく"],
+        "answer": 1,
+        "en": "Our families have been friends as whole families for ten years.",
+        "zhHant": "我們和他家十年來一直是全家往來的交情。"
+      },
+      {
+        "kind": "particle",
+        "ja": "村ぐるみ（　）ごみを減らす運動に取り組んでいる。",
+        "furigana": "{村|むら}ぐるみ（　）ごみを{減|へ}らす{運動|うんどう}に{取|と}り{組|く}んでいる。",
+        "options": ["が", "を", "へ", "で"],
+        "answer": 3,
+        "en": "The whole village is working together on a campaign to reduce waste.",
+        "zhHant": "整個村子一起推動垃圾減量運動。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{組織|そしき}",
+        "pieces": ["ぐるみの", "{大|おお}きな", "{不正|ふせい}が", "{見|み}つかった"],
+        "suffix": "。",
+        "en": "Major wrongdoing involving the whole organization was discovered.",
+        "zhHant": "發現了整個組織都參與的重大舞弊。"
       }
     ]
   },

@@ -152,6 +152,82 @@
     ]
   },
   {
+    "id": "n3-g-120",
+    "level": "N3",
+    "lesson": 10,
+    "pattern": "〜とは限らない",
+    "formation": "普通形 + とは限らない（とは限りません）；な形容詞・N +（だ）+ とは限らない",
+    "meaning": {
+      "en": "not necessarily; not always",
+      "zhHant": "不一定…；未必…"
+    },
+    "explanation": {
+      "en": "〜とは限らない says that something people usually expect is not always true: there are exceptions. 高い店がいつもおいしいとは限らない means \"an expensive restaurant is not always good\". It often goes with いつも, 全部, みんな, or with 〜からといって: 日本人だからといって、みんな漢字が書けるとは限らない.",
+      "zhHant": "「〜とは限らない」表示一般人以為理所當然的事，其實不一定如此，會有例外：「高い店がいつもおいしいとは限らない」（貴的店不一定都好吃）。常和「いつも」「全部」「みんな」一起用，也常接在「〜からといって」後面：「日本人だからといって、みんな漢字が書けるとは限らない」（不是說日本人就人人都會寫漢字）。"
+    },
+    "notes": {
+      "en": "It corrects a general belief; it does not mean \"not decided yet\" (that is まだ決まっていない). 〜わけではない denies a conclusion that the listener may have drawn (嫌いなわけではない, \"it isn’t that I dislike it\"), while 〜とは限らない points to exceptions. The opposite is 〜に決まっている or 〜に違いない.",
+      "zhHant": "中文的『不一定』可以單獨回答，也可以表示『還沒決定』（『我明天去不去還不一定』）。「〜とは限らない」只能說『並非總是如此』，前面一定要有完整的內容；『還沒決定』要說「まだ決まっていない」。「〜わけではない」是否認對方可能得出的結論（「嫌いなわけではない」，並不是討厭），「〜とは限らない」則是指出有例外。相反的說法是「〜に決まっている」「〜に違いない」。"
+    },
+    "keys": ["とは限ら", "とは限り"],
+    "examples": [
+      {
+        "ja": "高い店がいつもおいしいとは限らない。",
+        "furigana": "{高|たか}い{店|みせ}がいつもおいしいとは{限|かぎ}らない。",
+        "en": "An expensive restaurant is not always good.",
+        "zhHant": "貴的店不一定都好吃。"
+      },
+      {
+        "ja": "日本人だからといって、みんな漢字がよく書けるとは限りません。",
+        "furigana": "{日本人|にほんじん}だからといって、みんな{漢字|かんじ}がよく{書|か}けるとは{限|かぎ}りません。",
+        "en": "Not every Japanese person can write kanji well just because they are Japanese.",
+        "zhHant": "就算是日本人，也不一定人人都很會寫漢字。"
+      },
+      {
+        "ja": "テレビで言っていることが全部本当だとは限らないよ。",
+        "furigana": "テレビで{言|い}っていることが{全部|ぜんぶ}{本当|ほんとう}だとは{限|かぎ}らないよ。",
+        "en": "Not everything they say on TV is true, you know.",
+        "zhHant": "電視上說的不一定全都是真的喔。"
+      },
+      {
+        "ja": "お金がたくさんあれば幸せになれるとは限らないでしょう。",
+        "furigana": "お{金|かね}がたくさんあれば{幸|しあわ}せになれるとは{限|かぎ}らないでしょう。",
+        "en": "Having a lot of money doesn’t necessarily make you happy, does it?",
+        "zhHant": "有很多錢也不一定就會幸福吧。"
+      }
+    ],
+    "similar": ["n3-g-030", "n3-g-027"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "薬を飲んでも、すぐに治る（　）。三日たってもよくならなかったら、また来てください。",
+        "furigana": "{薬|くすり}を{飲|の}んでも、すぐに{治|なお}る（　）。{三日|みっか}たってもよくならなかったら、また{来|き}てください。",
+        "options": ["に{違|ちが}いありません", "とは{限|かぎ}りません", "に{決|き}まっています", "ばかりです"],
+        "answer": 1,
+        "en": "Even if you take the medicine, you will not necessarily get well at once. If you are no better after three days, please come again.",
+        "zhHant": "就算吃了藥，也不一定馬上就會好。如果過了三天還沒好轉，請再來一趟。"
+      },
+      {
+        "kind": "particle",
+        "ja": "安い物が全部悪い（　）限らない。",
+        "furigana": "{安|やす}い{物|もの}が{全部|ぜんぶ}{悪|わる}い（　）{限|かぎ}らない。",
+        "options": ["では", "には", "とは", "からは"],
+        "answer": 2,
+        "en": "Cheap things are not all bad.",
+        "zhHant": "便宜的東西不一定全都不好。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{有名|ゆうめい}な{大学|だいがく}を{出|で}た{人|ひと}が",
+        "pieces": ["いい", "{先生|せんせい}に", "なれる", "とは"],
+        "suffix": "{限|かぎ}らない。",
+        "en": "People who graduated from a famous university do not necessarily become good teachers.",
+        "zhHant": "從名校畢業的人不一定能成為好老師。"
+      }
+    ]
+  },
+  {
     "id": "n3-g-066",
     "level": "N3",
     "lesson": 10,

@@ -532,6 +532,82 @@
     ]
   },
   {
+    "id": "n1-g-136",
+    "level": "N1",
+    "lesson": 4,
+    "pattern": "ただ〜のみ",
+    "formation": "ただ + V辞書形・N・い形容詞 + のみ（だ）",
+    "meaning": {
+      "en": "only …; nothing but …",
+      "zhHant": "只有…；唯有…"
+    },
+    "explanation": {
+      "en": "ただ〜のみ is a formal way to say 〜だけだ or 〜しかない: あとは、ただ結果を待つのみだ (\"all that is left is to wait for the result\"). ただ makes the \"only\" stronger and can be left out. It suits essays, speeches and firm decisions.",
+      "zhHant": "「ただ〜のみ」是「〜だけだ」「〜しかない」的正式說法：「あとは、ただ結果を待つのみだ」（接下來只有等結果了）。「ただ」加強『只有』的語氣，可以省略。常見於文章、演講，或表達堅定的決心。"
+    },
+    "notes": {
+      "en": "In conversation use だけ or しかない. ただ at the beginning of a sentence can also mean \"but\": おいしい。ただ、高い. 〜のみならず (N2) is \"not only\".",
+      "zhHant": "日常對話用「だけ」「しかない」就好。中文的『唯有』語感相近。放在句首、後面有停頓的「ただ、」是另一個意思『不過』：「おいしい。ただ、高い」（好吃，不過很貴）。N2 的「〜のみならず」則是『不只…』。"
+    },
+    "keys": ["ただ.*のみ"],
+    "examples": [
+      {
+        "ja": "試験は終わった。今はただ結果を待つのみだ。",
+        "furigana": "{試験|しけん}は{終|お}わった。{今|いま}はただ{結果|けっか}を{待|ま}つのみだ。",
+        "en": "The exam is over. All I can do now is wait for the result.",
+        "zhHant": "考試結束了，現在只有等結果了。"
+      },
+      {
+        "ja": "決めた以上、ただ前に進むのみです。",
+        "furigana": "{決|き}めた{以上|いじょう}、ただ{前|まえ}に{進|すす}むのみです。",
+        "en": "Now that we have decided, there is nothing to do but go forward.",
+        "zhHant": "既然決定了，就只有往前走。"
+      },
+      {
+        "ja": "広い部屋には、ただ机が一つあるのみだった。",
+        "furigana": "{広|ひろ}い{部屋|へや}には、ただ{机|つくえ}が{一|ひと}つあるのみだった。",
+        "en": "In the large room there was nothing but a single desk.",
+        "zhHant": "寬敞的房間裡，只有一張桌子。"
+      },
+      {
+        "ja": "真実を知っているのは、ただ彼のみだ。",
+        "furigana": "{真実|しんじつ}を{知|し}っているのは、ただ{彼|かれ}のみだ。",
+        "en": "He alone knows the truth.",
+        "zhHant": "知道真相的，只有他一個人。"
+      }
+    ],
+    "similar": ["n2-g-023", "n2-g-029"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "できることは全部やった。あとはただ返事を待つ（　）だ。",
+        "furigana": "できることは{全部|ぜんぶ}やった。あとはただ{返事|へんじ}を{待|ま}つ（　）だ。",
+        "options": ["くせ", "のみ", "ほど", "せい"],
+        "answer": 1,
+        "en": "I have done everything I could. All that is left is to wait for the answer.",
+        "zhHant": "能做的都做了，接下來只有等回覆了。"
+      },
+      {
+        "kind": "form",
+        "ja": "静かな森の中で、（　）風の音が聞こえるのみだった。",
+        "furigana": "{静|しず}かな{森|もり}の{中|なか}で、（　）{風|かぜ}の{音|おと}が{聞|き}こえるのみだった。",
+        "options": ["さぞ", "まさか", "ただ", "めったに"],
+        "answer": 2,
+        "en": "In the quiet forest there was nothing to be heard but the sound of the wind.",
+        "zhHant": "寂靜的森林裡，只聽得見風聲。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{準備|じゅんび}は{終|お}わった。あとはただ",
+        "pieces": ["{社長|しゃちょう}の", "{返事|へんじ}を", "{待|ま}つ", "のみ"],
+        "suffix": "だ。",
+        "en": "The preparations are finished. All that is left is to wait for the president’s answer.",
+        "zhHant": "準備都做好了，接下來只有等社長的答覆。"
+      }
+    ]
+  },
+  {
     "id": "n1-g-032",
     "level": "N1",
     "lesson": 4,

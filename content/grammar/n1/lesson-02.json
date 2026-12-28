@@ -152,6 +152,82 @@
     ]
   },
   {
+    "id": "n1-g-134",
+    "level": "N1",
+    "lesson": 2,
+    "pattern": "〜て久しい",
+    "formation": "Vて形 + 久しい；Vなくなって + 久しい",
+    "meaning": {
+      "en": "it has been a long time since …",
+      "zhHant": "自從…以後，過了很長一段時間"
+    },
+    "explanation": {
+      "en": "Vて久しい says that a long time has passed since something happened or became so, and that it is still so: 彼が町を出て久しい (\"it is a long time since he left town\"). It goes with verbs of change such as なる, 失う and 途絶える, and with 〜なくなる: 使われなくなって久しい. 〜と言われて久しい means \"people have been saying for a long time that …\".",
+      "zhHant": "「Vて久しい」表示某件事發生或變成某種狀態之後，已經過了很久，而且現在仍然如此：「彼が町を出て久しい」（他離開小鎮已經很久了）。前面多用表示變化的動詞，如「なる」「失う」「途絶える」，也常接「〜なくなる」：「使われなくなって久しい」（已經很久沒人使用了）。「〜と言われて久しい」則是『大家這樣說已經很久了』。"
+    },
+    "notes": {
+      "en": "It is a written expression; in conversation say 〜てからずいぶんたつ. Do not name a length of time with it: say 三年になる, not 三年久しい. 久しぶり is different: it is about doing something again after a long time.",
+      "zhHant": "這是書面語，日常對話說「〜てからずいぶんたつ」。不能和具體的時間長度一起用：『已經三年了』是「三年になる」，不說「三年久しい」。也別和『好久不見』的「久しぶり」混淆：「久しぶり」是隔了很久又做一次，「〜て久しい」則是那個狀態一直持續到現在。"
+    },
+    "keys": ["て久し[いく]"],
+    "examples": [
+      {
+        "ja": "この工場が使われなくなって久しい。",
+        "furigana": "この{工場|こうじょう}が{使|つか}われなくなって{久|ひさ}しい。",
+        "en": "It has been a long time since this factory was last used.",
+        "zhHant": "這座工廠已經很久沒有使用了。"
+      },
+      {
+        "ja": "若者が本を読まなくなったと言われて久しい。",
+        "furigana": "{若者|わかもの}が{本|ほん}を{読|よ}まなくなったと{言|い}われて{久|ひさ}しい。",
+        "en": "People have been saying for a long time that the young no longer read books.",
+        "zhHant": "大家說年輕人不看書，已經說了很久了。"
+      },
+      {
+        "ja": "兄からの連絡が途絶えて久しく、今どこにいるのかも分からない。",
+        "furigana": "{兄|あに}からの{連絡|れんらく}が{途絶|とだ}えて{久|ひさ}しく、{今|いま}どこにいるのかも{分|わ}からない。",
+        "en": "It has been a long time since we last heard from my older brother, and we don’t even know where he is now.",
+        "zhHant": "哥哥已經很久沒有消息，連他現在在哪裡都不知道。"
+      },
+      {
+        "ja": "二人が別れて久しいが、今でもいい友人だそうだ。",
+        "furigana": "{二人|ふたり}が{別|わか}れて{久|ひさ}しいが、{今|いま}でもいい{友人|ゆうじん}だそうだ。",
+        "en": "The two broke up a long time ago, but I hear they are still good friends.",
+        "zhHant": "兩人分手已經很久了，不過聽說現在還是好朋友。"
+      }
+    ],
+    "similar": ["n1-g-010", "n3-g-006"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この商店街が活気を失って（　）。",
+        "furigana": "この{商店街|しょうてんがい}が{活気|かっき}を{失|うしな}って（　）。",
+        "options": ["{遅|おそ}い", "{久|ひさ}しい", "{古|ふる}い", "{遠|とお}い"],
+        "answer": 1,
+        "en": "It has been a long time since this shopping street lost its liveliness.",
+        "zhHant": "這條商店街失去活力，已經很久了。"
+      },
+      {
+        "kind": "form",
+        "ja": "町で公衆電話を見かけ（　）久しい。",
+        "furigana": "{町|まち}で{公衆|こうしゅう}{電話|でんわ}を{見|み}かけ（　）{久|ひさ}しい。",
+        "options": ["なければ", "なかった", "なくなって", "ないのに"],
+        "answer": 2,
+        "en": "It has been a long time since public telephones were a common sight in town.",
+        "zhHant": "街上已經很久看不到公共電話了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{言葉|ことば}は、",
+        "pieces": ["{誰|だれ}にも", "{使|つか}われなく", "なって", "{久|ひさ}しい"],
+        "suffix": "。",
+        "en": "It has been a long time since anyone used this word.",
+        "zhHant": "這個詞已經很久沒有人用了。"
+      }
+    ]
+  },
+  {
     "id": "n1-g-011",
     "level": "N1",
     "lesson": 2,

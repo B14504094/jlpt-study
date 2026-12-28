@@ -152,6 +152,82 @@
     ]
   },
   {
+    "id": "n2-g-141",
+    "level": "N2",
+    "lesson": 4,
+    "pattern": "〜も〜ば〜も",
+    "formation": "N + も + V条件形（〜ば）+ N + も；い形容詞：〜も〜ければ；な形容詞・N：〜も〜なら（ば）",
+    "meaning": {
+      "en": "both … and …; there are … and there are also …",
+      "zhHant": "既…又…；有…，也有…"
+    },
+    "explanation": {
+      "en": "NもVばNもV puts two things of the same kind side by side. Both can be true of one person or thing (ギターも弾けば、歌も歌う, \"plays the guitar and sings too\"), or both kinds can exist (いい時もあれば、悪い時もある, \"there are good times and bad times\"). The ば here only joins the two halves; it is not a condition.",
+      "zhHant": "「NもVばNもV」把兩件同類的事並列在一起。可以是同一個人或事物兩樣都有：「ギターも弾けば、歌も歌う」（又彈吉他又唱歌）；也可以是兩種情況都存在：「いい時もあれば、悪い時もある」（有好的時候，也有壞的時候）。這裡的「ば」只是連接前後，不是『如果』。"
+    },
+    "notes": {
+      "en": "The two halves point the same way (two good points or two bad ones), or they are a pair of opposites with ある or いる. い-adjectives take ければ (味もよければ、値段も安い); な-adjectives and nouns take なら (英語も上手なら、中国語も上手だ). In everyday speech 〜し、〜も says the same.",
+      "zhHant": "看到這個「ば」，不要翻成『如果…就…』；它相當於中文的『又…又…』『有…，也有…』。前後兩件事方向相同（都是優點，或都是缺點），或者是用「ある」「いる」說的一組相反的情況。「い」形容詞用「ければ」：「味もよければ、値段も安い」（又好吃又便宜）；「な」形容詞和名詞用「なら」：「英語も上手なら、中国語も上手だ」。日常對話中多用「〜し、〜も」。"
+    },
+    "keys": ["も[^、。]*(ば|なら)、[^、。]*も"],
+    "examples": [
+      {
+        "ja": "人生には、いい時もあれば、悪い時もあります。",
+        "furigana": "{人生|じんせい}には、いい{時|とき}もあれば、{悪|わる}い{時|とき}もあります。",
+        "en": "In life there are good times and there are bad times.",
+        "zhHant": "人生有好的時候，也有壞的時候。"
+      },
+      {
+        "ja": "彼はギターも弾けば、歌も歌う。",
+        "furigana": "{彼|かれ}はギターも{弾|ひ}けば、{歌|うた}も{歌|うた}う。",
+        "en": "He plays the guitar, and he sings too.",
+        "zhHant": "他又彈吉他又唱歌。"
+      },
+      {
+        "ja": "この店は味もよければ、値段も安いので、いつも込んでいます。",
+        "furigana": "この{店|みせ}は{味|あじ}もよければ、{値段|ねだん}も{安|やす}いので、いつも{込|こ}んでいます。",
+        "en": "This place is always crowded, because the food is good and the prices are low.",
+        "zhHant": "這家店又好吃又便宜，所以總是很多人。"
+      },
+      {
+        "ja": "姉は英語も上手なら、中国語も上手だ。",
+        "furigana": "{姉|あね}は{英語|えいご}も{上手|じょうず}なら、{中国語|ちゅうごくご}も{上手|じょうず}だ。",
+        "en": "My older sister is good at English, and at Chinese too.",
+        "zhHant": "我姊姊英文好，中文也好。"
+      }
+    ],
+    "similar": ["n2-g-025", "n3-g-062"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この町には、古いお寺も（　）、新しいビルもある。",
+        "furigana": "この{町|まち}には、{古|ふる}いお{寺|てら}も（　）、{新|あたら}しいビルもある。",
+        "options": ["あれば", "あるより", "あったら", "あるほど"],
+        "answer": 0,
+        "en": "This town has old temples, and it has new buildings too.",
+        "zhHant": "這個城鎮有古老的寺廟，也有新的大樓。"
+      },
+      {
+        "kind": "particle",
+        "ja": "賛成の人もいれば、反対の人（　）いる。",
+        "furigana": "{賛成|さんせい}の{人|ひと}もいれば、{反対|はんたい}の{人|ひと}（　）いる。",
+        "options": ["を", "で", "へ", "も"],
+        "answer": 3,
+        "en": "Some people are for it, and some are against it.",
+        "zhHant": "有人贊成，也有人反對。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{彼女|かのじょ}は",
+        "pieces": ["{本|ほん}も", "{書|か}けば", "テレビにも", "{出|で}る"],
+        "suffix": "{人気|にんき}の{作家|さっか}だ。",
+        "en": "She is a popular author who writes books and appears on television too.",
+        "zhHant": "她是一位既寫書也上電視的人氣作家。"
+      }
+    ]
+  },
+  {
     "id": "n2-g-027",
     "level": "N2",
     "lesson": 4,
