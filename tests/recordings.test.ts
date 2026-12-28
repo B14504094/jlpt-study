@@ -6,7 +6,7 @@ import { kanaListenQuestion } from '../src/lib/kanaDrill.ts'
 import { parseFurigana } from '../src/lib/furigana.ts'
 import { heardNumbers, NUMBER_KINDS, numberQuestion } from '../src/lib/practiceGen.ts'
 import { transcript } from '../src/lib/reading.ts'
-import { hash53, recordingFile, recordingKey } from '../src/lib/recordings.ts'
+import { hash53, packTakes, recordingFile, recordingKey, takeFinder } from '../src/lib/recordings.ts'
 import { mulberry32 } from '../src/lib/rng.ts'
 import { heard } from '../src/lib/spoken.ts'
 import { clipLines } from '../src/components/listening.tsx'
@@ -36,6 +36,19 @@ describe('the files of the recordings', () => {
     expect(byFile.size).toBe(listed.size)
     const files = existsSync('audio') ? readdirSync('audio').flatMap((d) => readdirSync(`audio/${d}`).map((f) => `${d}/${f}`)) : []
     expect(files.filter((f) => f.endsWith('.mp3') && !byFile.has(f))).toEqual([])
+  })
+
+  test('a new take and a melody of its own belong to a text we have', () => {
+    const retakes = read('src/data/retakes.json') as Record<string, number>
+    const melodies = read('content/audio/melodies.json') as Record<string, string>
+    expect(Object.keys(retakes).filter((k) => !listed.has(k))).toEqual([])
+    expect(Object.keys(melodies).filter((k) => !listed.has(k))).toEqual([])
+    expect(Object.values(retakes).filter((n) => !Number.isInteger(n) || n < 2)).toEqual([])
+    // The site carries the list in a short form: it says the same for every text.
+    const take = takeFinder(packTakes(retakes))
+    expect([...listed].filter((k) => take(k) !== (retakes[k] ?? 1))).toEqual([])
+    // The words that were said with a rise instead of a fall have a new file, so no phone keeps the old one.
+    for (const [w, r] of [['駅', 'えき'], ['秋', 'あき'], ['席', 'せき'], ['元気', 'げんき'], ['天気', 'てんき'], ['電気', 'でんき'], ['荷物', 'にもつ'], ['涙', 'なみだ']]) expect(retakes[`N|${w}|${r}`]).toBeGreaterThan(1)
   })
 
   test('a corrected reading says what our furigana says', () => {

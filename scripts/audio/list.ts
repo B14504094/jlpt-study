@@ -6,7 +6,7 @@ import { allSpoken } from '../lib/spoken.ts'
 const retakes = JSON.parse(readFileSync('src/data/retakes.json', 'utf8')) as Record<string, number>
 // (The same sentence with its furigana cut in other places is one recording.)
 const byKey = new Map(allSpoken().toReversed().map((s) => [recordingKey(s.markup, s.speaker), s]))
-const texts = [...byKey].toReversed().map(([key, s]) => ({ ...s, file: recordingFile(s.markup, s.speaker, retakes[key]) }))
+const texts = [...byKey].toReversed().map(([key, s]) => ({ ...s, key, file: recordingFile(s.markup, s.speaker, retakes[key]) }))
 if (new Set(texts.map((t) => t.file)).size !== texts.length) throw new Error('two texts share a file')
 if (!existsSync('.audio')) mkdirSync('.audio')
 writeFileSync('.audio/texts.json', JSON.stringify(texts))

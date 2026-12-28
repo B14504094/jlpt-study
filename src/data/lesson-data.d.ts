@@ -1,4 +1,9 @@
-// Types of the data modules served by scripts/vite-lesson-data.ts.
+// Types of the data modules served by scripts/vite-lesson-data.ts and scripts/vite-audio.ts.
+declare module 'virtual:retakes' {
+  /** The recordings with a new name, by take (src/lib/recordings.ts). */
+  export const packed: Readonly<Record<string, string>>
+}
+
 declare module 'virtual:lesson-data' {
   import type { LevelOutline } from './index.ts'
   import type { FoldedLevel } from '../lib/foldedKanji.ts'

@@ -36,7 +36,15 @@ Verbatim, from the user. **Where to continue is in "State" right below the reque
 
 **State**
 
-- [ ] Part 1 (tag `before-melody`)
+- [ ] Part 1 (tag `before-melody`): everything is made and measured; what is left is the full check, deploy, live suite.
+  - Cause: the narrator's voice (10003) is not sure whether the last vowel before a silence has a voice, and the engine then returns the
+    average of a pitch and 0 (駅 キ 4.0, 荷物 ツ 0.4). No voice is that low: it squeaks up or disappears, and only the rising part is left.
+  - Check: `scripts/audio/melody.py` (rules, proof and repair in `scripts/audio/README.md`, "The melody"). 30 of 30 right words pass, 30 of
+    30 wrong ones are found; of 123 words labelled blind from their curves 91 of 95 right ones pass and 26 of 28 wrong ones are found.
+  - Before: 1,568 of 9,813 single words wrong (N5 161, N4 136, N3 404, N2 353, N1 514), 2 very short lines, 215 of 16,453 longer lines.
+    After: 0 words, 0 short lines, 2 longer lines (N1 「3、ありがとうございます。では、本日ご契約…」, N3 「大学生のうちに、車の免許を取りたいです。」).
+  - Repaired: `content/audio/melodies.json` names the melody of each (mostly the one it has before 「が」), `src/data/retakes.json` gives it a new
+    file name. The site gets that list in a packed form (`virtual:retakes`), so the first load does not grow.
 - [ ] Part 2 (tag `before-more-grammar`)
 
 ## CALM REVIEWS, SOUND, LEVEL BELOW, GRAMMAR, SMALL THINGS (received 2026-12-28 01:05, night; the user is asleep)

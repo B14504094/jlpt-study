@@ -3,16 +3,16 @@
  * then on, so what was heard once is there without a network too; it is not part of the offline copy.
  */
 import type { Speaker } from '../data/schema.ts'
-import retakes from '../data/retakes.json'
 import { beQuiet, mayAsk, retryAfter } from './loadFile.ts'
-import { recordingFile, recordingKey } from './recordings.ts'
+import { packed } from 'virtual:retakes'
+import { recordingFile, recordingKey, takeFinder } from './recordings.ts'
 
 export const AUDIO_CACHE = 'jlpt-audio'
 /** At 12 kB each, some 50 MB; then the oldest go. */
 const KEEP = 4000
 
-const address = (markup: string, speaker: Speaker) =>
-  new URL(`${import.meta.env.BASE_URL}audio/${recordingFile(markup, speaker, (retakes as Record<string, number>)[recordingKey(markup, speaker)])}`, location.href).href
+const takeOf = takeFinder(packed)
+const address = (markup: string, speaker: Speaker) => new URL(`${import.meta.env.BASE_URL}audio/${recordingFile(markup, speaker, takeOf(recordingKey(markup, speaker)))}`, location.href).href
 
 const store = async () => (typeof caches === 'undefined' ? undefined : await caches.open(AUDIO_CACHE).catch(() => undefined))
 

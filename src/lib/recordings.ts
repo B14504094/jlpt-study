@@ -27,3 +27,22 @@ export function recordingFile(markup: string, speaker: Speaker, take = 1): strin
   const name = hash53(recordingKey(markup, speaker) + (take > 1 ? `|${take}` : '')).toString(36).padStart(11, '0')
   return `${name.at(-1)}/${name}.mp3`
 }
+
+/** Six characters for a key: among all our texts no two that matter are the same (tests/recordings.test.ts). */
+const mark = (key: string): string => (hash53(key) % 36 ** 6).toString(36).padStart(6, '0')
+
+/** retakes.json as the site carries it: for each take the marks of its recordings, one after the other (a quarter of the size). */
+export function packTakes(retakes: Readonly<Record<string, number>>): Record<string, string> {
+  const out: Record<string, string> = {}
+  for (const [key, take] of Object.entries(retakes)) out[take] = (out[take] ?? '') + mark(key)
+  return out
+}
+
+/** Which take of a recording is the current one, from the packed list. */
+export function takeFinder(packed: Readonly<Record<string, string>>): (key: string) => number {
+  let takes: Map<string, number> | undefined
+  return (key) => {
+    takes ??= new Map(Object.entries(packed).flatMap(([take, marks]) => (marks.match(/.{6}/g) ?? []).map((m): [string, number] => [m, Number(take)])))
+    return takes.get(mark(key)) ?? 1
+  }
+}
