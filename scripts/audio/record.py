@@ -69,18 +69,27 @@ def mp3(sound):
     e.silence()
     return bytes(e.encode((sound * 32767).astype(np.int16).tobytes()) + e.flush())
 
-def record(item, corrections):
+def query_of(item, corrections, plain=False):
+    """What the engine is told to say: its accent phrases (moras with length and pitch), and the speed."""
     style, own = VOICES[item['speaker']]
     said = corrections.get(item['markup'])
-    text = sent(Text(item['markup']))
-    query = post('/audio_query', text='ア' if said else text, speaker=style)
     if said:
-        query['accent_phrases'] = post('/accent_phrases', text=said, speaker=style, is_kana='true')
-    if not query['accent_phrases']:
+        phrases = post('/accent_phrases', text=said, speaker=style, is_kana='true')
+    else:
+        phrases = post('/accent_phrases', text=sent(Text(item['markup'])), speaker=style)
+    if not phrases:
         raise ValueError('nothing to say: ' + item['markup'])
     pace = (WORD.get(item['level'], WORD_NORMAL) if item['kind'] == 'word' else SPEED.get(item['level'], NORMAL))
-    query |= dict(speedScale=pace / own, prePhonemeLength=0.1, postPhonemeLength=0.15, outputSamplingRate=RATE, outputStereo=False)
-    sound = level(synthesis(query, style))
+    return phrases, pace / own
+
+def say(phrases, speed, style):
+    query = post('/audio_query', text='ア', speaker=style)
+    query |= dict(accent_phrases=phrases, speedScale=speed, prePhonemeLength=0.1, postPhonemeLength=0.15, outputSamplingRate=RATE, outputStereo=False)
+    return level(synthesis(query, style))
+
+def record(item, corrections):
+    phrases, speed = query_of(item, corrections)
+    sound = say(phrases, speed, VOICES[item['speaker']][0])
     file = os.path.join('audio', item['file'])
     os.makedirs(os.path.dirname(file), exist_ok=True)
     data = mp3(sound)
