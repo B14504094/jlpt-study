@@ -2,6 +2,43 @@
 
 Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with every module** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study): foundations (kana, pronunciation, sentence basics), kanji, vocabulary, grammar, conjugation, the core and expression topics, reading, listening, the JLPT guide, a timed mock exam (N4 adds 用法 usage items, N2 adds 語形成 word formation) and the study path. All five levels are done; what is left is native review (see "For native review" under each phase).
 
+## MELODY OF SINGLE WORDS, MORE GRAMMAR (received 2026-12-28 08:40)
+
+Verbatim, from the user. **Where to continue is in "State" right below the request.**
+
+> Two parts, in order. Put each one live before you start the next.
+>
+> PART 1: SINGLE WORDS WITH THE WRONG MELODY
+> Many words recorded on their own do not follow their pitch accent, although the accent we gave the engine is right. Measured with Praat: 駅, 秋, 席, 元気, 天気, 電気, 荷物, 誰か, カフェ, バイク and テープ must start high and fall, but they rise. In N3 also 息, 涙, 選手, 歌手, 解く, 文句, キャンプ, スープ. About 1 in 10 of the words that should fall after the first mora is wrong. The same words inside sentences are right, and so are the words of the pitch chapter.
+> 1. Find out why. Look first at the pitch of each mora that the engine returns for a word on its own.
+> 2. Write a check that measures the finished sound (Praat or pyworld), not only the settings: does the pitch fall after the right mora, and nowhere else? A flat word must not fall. Take care with voiceless vowels, creaky endings and pitch read one octave too high or low.
+> 3. Test the check first on 30 words that are surely right and 30 that are surely wrong. It must tell them apart.
+> 4. Run it on every single word of all five levels, and on very short lines (one word, or an answer such as 「はい」). Then on 500 sentences and listening lines from all levels.
+> 5. Repair what is wrong in the way that sounds most natural: correct the pitch of the morae in the query, or take the melody the word has inside a sentence. Change the voice only if nothing else works. Do not touch files that are right.
+> 6. Give repaired files a new name through src/data/retakes.json, so no phone keeps the old sound. Remove the old files. The site stays under 500 MB.
+> 7. Measure again. Fewer than 1 in 100 single words may be wrong, and none in N5 and N4. List what you could not repair.
+> 8. Add the check to scripts/audio/README.md, so new recordings always go through it.
+>
+> PART 2: THE GRAMMAR THAT IS STILL MISSING
+> Add these to a fitting existing lesson, the same way as last time: explanation, comparison with Chinese where Chinese misleads, two or three examples with recordings, enough questions, and a small 「新」. If one is already taught under another spelling, leave it and tell me.
+> - N3: 〜とは限らない.
+> - N2: 〜も〜ば〜も, 〜た上で.
+> - N1: 〜を機に (compare with をきっかけに and を契機に), 〜あっての, 〜放題, 〜てみせる, 〜ぐるみ, 〜て久しい, 〜もそこそこに, 〜を押して, 〜かいがある／〜かいもなく, 〜まくる, 〜たまでだ.
+> Add them to content/grammar/checklist.json, together with the "few more" from your last report. No lesson may become much longer than the others; if one does, move a point to a neighbouring lesson.
+>
+> RULES
+> - All new text and questions go through the two judges with planted bad items. Exactly one right answer. npm run audit:taught stays at zero.
+> - Finished lessons stay finished. Keep all ids and everyone's saved progress working. Do not change the study buddy.
+> - The offline copy stays under 10 MB.
+> - Tag before each part. All tests pass, deploy, run the live smoke suite, roll back if it fails. Never force-push.
+> - At most 2 subagents, on Sonnet. Commit often and update PROGRESS.md. If tokens run out, nothing half-finished may be live.
+> - Final report: short, plain words. How many words were wrong before and after, the cause, where each grammar point went, and 10 repaired words with links so I can listen.
+
+**State**
+
+- [ ] Part 1 (tag `before-melody`)
+- [ ] Part 2 (tag `before-more-grammar`)
+
 ## CALM REVIEWS, SOUND, LEVEL BELOW, GRAMMAR, SMALL THINGS (received 2026-12-28 01:05, night; the user is asleep)
 
 Verbatim, from the user. **Where to continue is in "State" right below the request.**
