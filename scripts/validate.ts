@@ -7,6 +7,7 @@
  * prints a count table per level and exits non-zero on any problem.
  */
 import { mainLessons, wordChars } from './lib/kanjiLayout.ts'
+import { LABELS_FILE, labelProblems, labelsSchema, readLabels } from './lib/labels.ts'
 import { hasKanji, readingOf, stripFurigana } from '../src/lib/furigana.ts'
 import { differs, readWithProblems } from '../src/lib/readerPath.ts'
 import { basename, join } from 'node:path'
@@ -460,6 +461,15 @@ for (const file of listJson(join(DATA, 'path'))) {
     }
     for (const [id, markups] of Object.entries(readJson<Record<string, string[]>>(join(CONTENT, 'vocab', 'after.json'))))
       if (!words.get(id)?.after || markups.some((m) => readingOf(m) === stripFurigana(m))) add('content/vocab/after.json', id, ['unknown vocabulary id, or an example without furigana'])
+  }
+  // content/vocab/labels.json (judged): nouns that are not する verbs, verbs that are only 自動詞 or only 他動詞.
+  {
+    const parsed = labelsSchema.safeParse(readLabels())
+    if (!parsed.success) add(LABELS_FILE, '', zodProblems(parsed.error))
+    else {
+      const wrong = labelProblems([...vocab.values()].flat(), parsed.data)
+      if (wrong.length) add(LABELS_FILE, '', wrong)
+    }
   }
   const spellingsFile = join(CONTENT, 'vocab', 'spellings.json')
   if (existsSync(spellingsFile)) {

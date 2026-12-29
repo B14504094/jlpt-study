@@ -175,13 +175,13 @@ function Results({ index, query }: { index: SearchIndex; query: string }) {
   )
 }
 
-/** 「食べました」是「食べる」的ます形（禮貌體過去）。 */
+/** 「食べました」是「食べる」的ます形（禮貌體過去）。 「食べたい」是「食べる」加上〜たい（想做）。 */
 function FormLine({ form: { typed, word, as } }: { form: FoundForm }) {
   const t = useT()
   const forms = as.map((x) => t('search.form.name', { ja: x.ja, name: t(x.name) })).join(t('search.form.or'))
   return (
     <p className="pt-3 text-sm font-semibold text-act" data-testid="search-form">
-      <LangText lang={useLang()}>{t('search.form', { q: typed, word, forms })}</LangText>
+      <LangText lang={useLang()}>{t(as.every((x) => x.ja.startsWith('〜')) ? 'search.form.with' : 'search.form', { q: typed, word, forms })}</LangText>
     </p>
   )
 }

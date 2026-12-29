@@ -62,14 +62,12 @@ export function baseItemId(id: string): string {
 const DUAL_CLASS: ReadonlySet<string> = new Set(['湿気る'])
 
 /**
- * Entries the dictionary marks with する or な that are not used as a verb or an adjective of their own (原因する, 冒険な):
- * the judges would not accept them, so nothing is asked about how they conjugate.
+ * Entries the dictionary marks with な that are not used as an adjective of their own (冒険な): the judges would not accept
+ * them, so nothing is asked about how they conjugate. (Nouns that are no する verbs lose the label: content/vocab/labels.json.)
  */
 const NOT_INFLECTED: ReadonlySet<string> = new Set(
   (
-    '申し訳 原因 科学 結果 予算 免許 便り 一言 障害 装置 損害 注 私用 着替え かっこ 遠足 送別 娯楽 概論 専制 定年 在庫 殺人 教訓 特産 ' +
-    '自主 交互 騒動 一目 独創 究極 立方 一別 共和 封建 覆面 違いない 楽しみ クラシック 冒険 疑問 異 密 アウト 不足 ご苦労様 人柄 ' +
-    'イコール ぺこぺこ 安静 謙遜 倹約 未練 粉々 台無し ネガ 閉口 むら'
+    '違いない 楽しみ クラシック 冒険 疑問 異 密 アウト 不足 ご苦労様 人柄 イコール ぺこぺこ 安静 謙遜 倹約 未練 粉々 台無し ネガ 閉口 むら'
   ).split(' '),
 )
 

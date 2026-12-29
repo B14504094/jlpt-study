@@ -11,6 +11,7 @@
 import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { parseCsv } from './lib/csv.ts'
+import { labelled, readLabels } from './lib/labels.ts'
 import { CONTENT, RAW, existsSync, lower, parseLevel, readJson, writeJson } from './lib/paths.ts'
 import { LEVELS, POS, type Level, type Pos } from '../src/data/schema.ts'
 import { hasKanji } from '../src/lib/furigana.ts'
@@ -385,8 +386,9 @@ for (const row of rows) {
 }
 
 result.sort((a, b) => a.id.localeCompare(b.id))
-// Verb group / adjective type, derived from the part of speech once duplicates are merged.
-const classified = result.map((w) => withWordClass(w))
+// Verb group / adjective type, derived from the part of speech once duplicates are merged and the decided labels are applied.
+const labels = readLabels()
+const classified = result.map((w) => withWordClass({ ...w, pos: labelled(w, labels) }))
 for (const w of classified) {
   for (const p of wordClassProblems(w)) report.unmatched.push(`${w.id} ${w.word}: ${p} — fix "pos" with an override`)
 }
