@@ -39,3 +39,11 @@ export function listJson(dir: string): string[] {
 }
 
 export { existsSync }
+
+/** Every JSON file in a folder and the folders inside it. */
+export function allJson(dir: string): string[] {
+  return readdirSync(dir, { recursive: true, encoding: 'utf8' })
+    .filter((f) => f.endsWith('.json'))
+    .sort()
+    .map((f) => join(dir, f))
+}

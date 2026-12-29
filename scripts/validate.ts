@@ -10,11 +10,12 @@ import { mainLessons, wordChars } from './lib/kanjiLayout.ts'
 import { LABELS_FILE, labelProblems, labelsSchema, readLabels } from './lib/labels.ts'
 import { hasKanji, readingOf, stripFurigana } from '../src/lib/furigana.ts'
 import { differs, readWithProblems } from '../src/lib/readerPath.ts'
-import { basename, join } from 'node:path'
+import { basename, join, relative } from 'node:path'
 import { pathStepKey } from '../src/lib/path.ts'
 import { z } from 'zod'
-import { CONTENT, DATA, existsSync, listJson, readJson } from './lib/paths.ts'
+import { CONTENT, DATA, allJson, existsSync, listJson, readJson } from './lib/paths.ts'
 import {
+  allQuoteProblems,
   checkpointProblems,
   clozeProblems,
   conjReferenceProblems,
@@ -28,6 +29,7 @@ import {
   oldWordProblems,
   passageProblems,
   pathProblems,
+  quoteProblems,
   sharedSentenceProblems,
   topicIndexProblems,
   topicLevelProblems,
@@ -63,6 +65,7 @@ import { judgedProblems, readChecked } from './judge/stored.ts'
 import { allSpoken } from './lib/spoken.ts'
 import { recordingFile, recordingKey } from '../src/lib/recordings.ts'
 import retakes from '../src/data/retakes.json'
+import zhTexts from '../src/i18n/zh-Hant.json'
 import { freeMarks, freeQuestions, storeMarks } from './lib/freeMarks.ts'
 import { checklistProblems, taughtPlaces, type Checklist } from './lib/checklist.ts'
 import { topicOrderProblems } from './lib/topicOrder.ts'
@@ -559,6 +562,10 @@ else {
   if (!r.success) add('manifest.json', '', zodProblems(r.error))
   else if (!sameCounts(r.data, computeManifest())) problems.push('manifest.json: counts are stale (run npm run data:merge)')
 }
+
+// Every Chinese text of every file: furigana only inside 「」, and those in pairs.
+for (const file of allJson(DATA)) add(relative(DATA, file).replaceAll('\\', '/'), '', allQuoteProblems(readJson(file)))
+add('i18n/zh-Hant.json', '', Object.entries(zhTexts).flatMap(([k, v]) => quoteProblems(k, v.replace(/\{\w+\}/g, ''))))
 
 // The official exam dates: real days, one for each exam of a city, and only from the organisers' own pages.
 {

@@ -87,6 +87,26 @@ export function zhProblems(label: string, value: string, allowQuotedJapanese: bo
   return out
 }
 
+/**
+ * Furigana in a Chinese text is drawn only inside 「」 (withJapanese in src/components/Loc.tsx). Outside it, or when a 「 or 」
+ * has no partner, the page cannot show it: it leaves the readings out there.
+ */
+export function quoteProblems(label: string, zh: string): string[] {
+  const outside = zh.replace(/「[^「」]*」/g, '')
+  const out: string[] = []
+  if (/[{}|]/.test(outside)) out.push(`${label}: furigana outside 「」 in Chinese text: ${zh}`)
+  if (/[「」]/.test(outside)) out.push(`${label}: 「 and 」 are not in pairs: ${zh}`)
+  return out
+}
+
+/** The same for every Chinese text anywhere in a data file: whatever stands under a key `zh…`. */
+export function allQuoteProblems(value: unknown, path = '', zh = false): string[] {
+  if (typeof value === 'string') return zh ? quoteProblems(path, value) : []
+  if (Array.isArray(value)) return value.flatMap((v, i) => allQuoteProblems(v, `${path}[${(v as { id?: string } | null)?.id ?? i}]`, zh))
+  if (typeof value !== 'object' || value === null) return []
+  return Object.entries(value).flatMap(([k, v]) => allQuoteProblems(v, path ? `${path}.${k}` : k, zh || /^zh/i.test(k)))
+}
+
 export function localizedProblems(label: string, loc: Localized): string[] {
   const out: string[] = []
   if (!loc.en.trim()) out.push(`${label}.en is empty`)

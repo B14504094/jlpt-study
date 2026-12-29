@@ -43,13 +43,15 @@ function withJapanese(textIn: string, lang: 'en' | 'zh-Hant', narrow?: boolean):
   const parts = textIn.split(zh ? /「([^」]*)」/ : JA_RUN)
   return parts.map((p, i) => {
     if (i % 2 === 1) return japanese(p, i, narrow)
+    // (Furigana that got outside the 「」 cannot be drawn: the word alone, never the code. npm run validate reports such a text.)
+    const plain = stripFurigana(p)
     // (A mark before other words, ✗ Not natural, keeps to them too.)
-    const text = (zh && i > 0 ? '」' : '') + p.replace(/([✗✕○]) (?=\S)/g, `$1${NBSP}`)
+    const text = (zh && i > 0 ? '」' : '') + plain.replace(/([✗✕○]) (?=\S)/g, `$1${NBSP}`)
     // (A ○ between two pieces of Japanese is a part of the sentence: 項目に○をつける.)
-    const plain = i === parts.length - 1 || (!zh && i > 0 && p === '○')
+    const last = i === parts.length - 1 || (!zh && i > 0 && p === '○')
     return (
       <Fragment key={i}>
-        {plain ? text : opening(text, zh ? '「' : '')}
+        {last ? text : opening(text, zh ? '「' : '')}
         {/* (Safari does not break between a mark and the Japanese after it: it cut the word instead.) */}
         {!zh && /[、。！？]$/.test(p) && <wbr />}
       </Fragment>
