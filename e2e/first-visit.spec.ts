@@ -128,7 +128,8 @@ test.describe('the first visit', () => {
     await expect.poll(waits).toBe(false)
   })
 
-  test('a page reloaded past the saved copy (Ctrl+F5) is served from it again', async ({ page, context }) => {
+  test('a page reloaded past the saved copy (Ctrl+F5) is served from it again', async ({ page, context, browserName }) => {
+    test.skip(browserName !== 'chromium', 'reloading past the copy needs the tools of Chrome')
     await start(page)
     await page.goto(url)
     await page.waitForFunction(() => !!navigator.serviceWorker.controller)
