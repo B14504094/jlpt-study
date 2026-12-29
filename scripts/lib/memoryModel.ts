@@ -3,6 +3,7 @@
  * simulate:reviews). The memory is that of the open FSRS-5 model with its published default parameters: every item fades
  * with its own speed, and an answer after a longer gap makes it last longer. The scheduling under test never sees it.
  */
+import { cardsForLesson } from '../../src/lib/opening.ts'
 import { byNeed, review, type Card, type Grade } from '../../src/lib/srs.ts'
 import { mulberry32, type Rng } from '../../src/lib/rng.ts'
 
@@ -33,8 +34,10 @@ export interface Plan {
   /** Cards by how soon they are asked. */
   order: (cards: Record<string, Card>, due: readonly string[], today: number, rng: Rng) => string[]
   next: (card: Card | undefined, grade: Grade, today: number) => Card
-  /** Due cards at the start of each lesson, in questions to choose from. */
+  /** Due cards in each lesson, in questions to choose from. */
   inLesson: number
+  /** The same card in every lesson of a day until it is known (until 2026-12-29). */
+  repeats?: boolean
   round: number
 }
 
@@ -46,6 +49,8 @@ export const BEFORE: Plan = {
   round: 20,
 }
 export const NOW: Plan = { order: byNeed, next: review, inLesson: 3, round: 20 }
+/** Until 2026-12-29: a card that was wrong in one lesson came again in the next one of the day. */
+export const REPEATS: Plan = { ...NOW, repeats: true }
 
 export interface Learner {
   days: number
@@ -68,8 +73,14 @@ export function remembered(plan: Plan, { days, lessons, perLesson }: Learner, se
   const due = (day: number) => plan.order(cards, Object.keys(cards).filter((id) => cards[id].due <= day), day, rng)
   let n = 0
   for (let day = 1; day <= days; day++) {
+    const shown = new Set<string>()
     for (let l = 0; l < lessons; l++) {
-      if (plan.inLesson) for (const id of due(day).slice(0, plan.inLesson)) ask(id, day, 0.25)
+      const today = Object.keys(cards).filter((id) => cards[id].due <= day)
+      if (plan.inLesson)
+        for (const id of cardsForLesson(cards, today, new Set(), plan.repeats ? new Set() : shown, day, rng).slice(0, plan.inLesson)) {
+          shown.add(id)
+          ask(id, day, 0.25)
+        }
       for (let k = 0; k < perLesson; k++) {
         // Some words stick better than others.
         const id = String(n++).padStart(5, '0')
@@ -84,7 +95,7 @@ export function remembered(plan: Plan, { days, lessons, perLesson }: Learner, se
   return { share: sum / n, cards: n }
 }
 
-export function compare(who: Learner, seeds: number): { before: number; now: number; cards: number } {
+export function compare(who: Learner, seeds: number): { before: number; repeats: number; now: number; cards: number } {
   const mean = (plan: Plan) => Array.from({ length: seeds }, (_, i) => remembered(plan, who, i + 1).share).reduce((a, b) => a + b, 0) / seeds
-  return { before: mean(BEFORE), now: mean(NOW), cards: who.days * who.lessons * who.perLesson }
+  return { before: mean(BEFORE), repeats: mean(REPEATS), now: mean(NOW), cards: who.days * who.lessons * who.perLesson }
 }

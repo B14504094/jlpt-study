@@ -8,6 +8,7 @@ import { reachedExtra, reachedKanjiExtra } from '../lib/extra.ts'
 import { buildKanjiPractice, kanjiDone, type KanjiPracticeOptions } from '../lib/kanjiPractice.ts'
 import { pathStepKey } from '../lib/path.ts'
 import { lessonCtx } from '../lib/practiceGen.ts'
+import { spreadCards } from '../lib/opening.ts'
 import { buildGrammarPractice, buildVocabPractice, lessonDone, type PracticeOptions } from '../lib/practiceSession.ts'
 import { typePrefs } from '../lib/practiceTypes.ts'
 import { stepKanji } from '../lib/readerPath.ts'
@@ -17,6 +18,7 @@ import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { useCanListen } from '../lib/speech.ts'
 import { isLearned } from '../lib/srs.ts'
 import { useAsked } from '../store/asked.ts'
+import { newStart, useOpened } from '../store/opened.ts'
 import { useProgress } from '../store/progress.ts'
 import { Session } from '../components/Session.tsx'
 import { KanjiRow } from '../components/study.tsx'
@@ -64,7 +66,7 @@ export function PracticePage() {
 }
 
 interface RunProps extends PracticeContent, PracticeStep {
-  /** Due cards of other lessons, asked first; `newLead`: others for the next round. */
+  /** Due cards of other lessons, asked among the lesson's own questions; `newLead`: others for the next round. */
   lead?: Lead
   newLead: () => Promise<Lead | undefined>
 }
@@ -107,12 +109,12 @@ function PracticeRun({ data, words, kanjiExtra, strokes, parts, folded, drills, 
   // (A step of readers of Chinese has only the kanji that differ from Chinese.)
   const lessonKanji = () => stepKanji({ lesson, to, read: to !== undefined && useSettings.getState().reader === 'chinese' ? true : undefined }, data.kanji)
   const own = useMemo(() => {
-    if (kind === 'vocab') return buildVocabPractice(lessonWords, options(), mulberry32(seed))
-    if (kind === 'grammar') return buildGrammarPractice(points, options(), mulberry32(seed))
-    return buildKanjiPractice(lessonKanji(), words, kanjiOptions(), mulberry32(seed))
+    if (kind === 'vocab') return newStart(buildVocabPractice(lessonWords, options(), mulberry32(seed)))
+    if (kind === 'grammar') return newStart(buildGrammarPractice(points, options(), mulberry32(seed)))
+    return newStart(buildKanjiPractice(lessonKanji(), words, kanjiOptions(), mulberry32(seed)))
   }, [data, words, kanjiExtra, strokes, parts, folded, drills, extra, kind, lesson, to, seed]) // eslint-disable-line react-hooks/exhaustive-deps
 
-  const questions = useMemo(() => (own.length ? [...(lead?.questions ?? []), ...own] : own), [lead, own])
+  const questions = useMemo(() => spreadCards(own, lead?.questions ?? []), [lead, own])
   const vocab = useMemo(() => (lead ? new Map([...lead.all.vocab, ...data.vocabById]) : data.vocabById), [lead, data])
   const grammar = useMemo(() => (lead ? new Map([...lead.all.grammar, ...data.grammarById]) : data.grammarById), [lead, data])
 
@@ -152,6 +154,7 @@ function PracticeRun({ data, words, kanjiExtra, strokes, parts, folded, drills, 
             </p>
           )
         }
+        onShown={useOpened.getState().showed}
         onRestart={() => void newLead().then((lead) => setRound({ seed: randomSeed(), lead }))}
         allAsked={() => {
           const memory = memoryOf(useAsked.getState().map)

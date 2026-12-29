@@ -1,4 +1,4 @@
-/** What a review step of the path asks besides the steps since the last one: due cards first, and the level below. */
+/** What a review step of the path asks besides the steps since the last one: due cards before others, and the level below. */
 import { goneIds, vocabLessonName } from '../data/index.ts'
 import { loadItems } from '../data/items.ts'
 import { loadOptions } from '../data/options.ts'
@@ -11,6 +11,7 @@ import { readResume, writeResume } from '../lib/resume.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { byNeed, dayNumber, dueIds } from '../lib/srs.ts'
 import { loadPlace } from '../store/movedPath.ts'
+import { useOpened } from '../store/opened.ts'
 import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
 import { watchSteps } from '../store/watchSteps.ts'
@@ -19,9 +20,11 @@ import { watchSteps } from '../store/watchSteps.ts'
 interface Picks {
   first: string[]
   below: string[]
+  /** What the exercises before it began with. (Not in a choice that an older version kept: it stays in its order.) */
+  starts?: string[]
 }
 const isPicks = (x: unknown): x is Picks =>
-  !!x && typeof x === 'object' && (['first', 'below'] as const).every((k) => Array.isArray((x as Picks)[k]) && (x as Picks)[k].every((id) => typeof id === 'string'))
+  !!x && typeof x === 'object' && (['first', 'below', 'starts'] as const).every((k) => (k === 'starts' && (x as Picks)[k] === undefined) || (Array.isArray((x as Picks)[k]) && (x as Picks)[k]!.every((id) => typeof id === 'string')))
 
 /** A review or a checkpoint does not wait longer than this for the level below. (Without a connection, saved files are there at once.) */
 const patience = () => (navigator.onLine ? 4000 : 1500)
@@ -48,6 +51,7 @@ export async function loadReviewMix(level: Level, count: number, key: string, se
   const saved = readResume<unknown>(key)
   const picks = isPicks(saved) ? saved : readResume(sessionKey) !== undefined ? { first: [], below: [] } : undefined
   const first = picks?.first ?? dueFirst()
+  const starts = picks ? picks.starts : useOpened.getState().starts
   const from = levelBelow(level)
   const wanted = belowShare(count)
   const load = async (): Promise<ReviewMix['below']> => {
@@ -70,8 +74,8 @@ export async function loadReviewMix(level: Level, count: number, key: string, se
   }
   // Without it (no connection, a slow one) the review asks about its own steps only.
   const below = await inTime(load)
-  const mix = { first, below }
-  writeResume(key, { first, below: [...(below?.ids ?? [])] } satisfies Picks)
+  const mix = { first, below, starts }
+  writeResume(key, { first, below: [...(below?.ids ?? [])], starts } satisfies Picks)
   return mix
 }
 

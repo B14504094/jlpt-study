@@ -5,6 +5,7 @@ import type { GrammarPoint, Kanji, Level, ListeningFile, PathFile, ReadingFile, 
 import { BELOW_COUNTS, DEFAULT_COUNTS, buildCheckpoint, scoreCheckpoint } from '../src/lib/checkpoint.ts'
 import { reviewConfig, sourceKey, topicsNeeded, type QuizContent, type QuizLevel } from '../src/lib/customQuiz.ts'
 import { belowLessons, belowOrder, belowShare, levelBelow } from '../src/lib/levelBelow.ts'
+import { startKey } from '../src/lib/opening.ts'
 import { reviewCovers, stepState, type PathInput } from '../src/lib/path.ts'
 import { allSlots, quizDeck, reviewDeck } from '../src/lib/quizDeck.ts'
 import { readerPath, readingsOnly, type Reader } from '../src/lib/readerPath.ts'
@@ -123,6 +124,28 @@ describe('a review of the path', () => {
         expect(old.fingerprint()).toBe(before.fingerprint())
       }
     })
+
+  it('begins with a question of its own that no exercise began with lately, and is the same after a reload', () => {
+    const starts: string[] = []
+    for (const reader of ['chinese', 'other'] as const) {
+      const path = readerPath(N4.path!, reader)
+      for (const n of path.stages.flatMap((s) => s.steps).flatMap((s) => (s.kind === 'review' ? [s.n] : []))) {
+        const config = reviewConfig('N4', reviewCovers(path, n), n)
+        const own = { ...contentOf(N4, reader, topicsNeeded(config)), pathReview: true }
+        // The same few due cards of N5 are in all of them.
+        const mix = { first: [], below: { ids: order({}, { reader }).slice(0, 4), content: contentOf(N5, reader), sourceOf, level: 'N5' as const, count: belowShare(config.count) } }
+        const deck = reviewDeck(config, own, n, { ...mix, starts: [...starts] })
+        const drawn = reviewDeck(config, own, n, mix)
+        const first = deck.at(0)!.q
+        expect(first.label, `review ${n}`).toBeUndefined()
+        expect(starts).not.toContain(startKey(first))
+        expect(allSlots(deck).map((s) => s.id).sort()).toEqual(allSlots(drawn).map((s) => s.id).sort())
+        expect(allSlots(reviewDeck(config, own, n, { ...mix, starts: [...starts] }))).toEqual(allSlots(deck))
+        for (const s of allSlots(deck)) expect(deck.find(s.id, s.type)).toBeDefined()
+        starts.push(startKey(first))
+      }
+    }
+  })
 
   it('asks due cards first, in every level', () => {
     const path = readerPath(N5.path!, 'other')

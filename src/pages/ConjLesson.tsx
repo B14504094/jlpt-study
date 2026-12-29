@@ -27,6 +27,7 @@ import { memoryOf } from '../lib/asked.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { ENDING_JA } from '../lib/types.ts'
 import { useAsked } from '../store/asked.ts'
+import { newStart } from '../store/opened.ts'
 import { useProgress } from '../store/progress.ts'
 import { Arrow, Furi, GroupName } from '../components/conj.tsx'
 import { ChevronRight } from '../components/icons.tsx'
@@ -371,7 +372,7 @@ export function ConjLessonDrillPage() {
   return (
     <div>
       <PageHeader title={<Name text={lessonContent(p.lesson).title} />} back={`/level/${p.level}/conjugation/${p.lesson}`} />
-      <Loaded state={state}>{(c) => <LessonDrill key={seedParam ?? ''} level={p.level} lesson={p.lesson} content={c} />}</Loaded>
+      <Loaded state={state}>{(c) => <LessonDrill key={`${p.lesson} ${seedParam ?? ''}`} level={p.level} lesson={p.lesson} content={c} />}</Loaded>
       <span className="sr-only">{t('conjLesson.drill')}</span>
     </div>
   )
@@ -385,7 +386,7 @@ function LessonDrill({ level, lesson, content }: { level: Level; lesson: ConjLes
   // (A link with a seed is always the same drill.)
   const build = (given?: number) => {
     const seed = given ?? randomSeed()
-    return { seed, questions: given ? buildLessonDrill(lesson, taught, mulberry32(seed)) : freshLessonDrill(lesson, taught, mulberry32(seed), memoryOf(useAsked.getState().map)) }
+    return { seed, questions: given ? buildLessonDrill(lesson, taught, mulberry32(seed)) : newStart(freshLessonDrill(lesson, taught, mulberry32(seed), memoryOf(useAsked.getState().map))) }
   }
   const [run, setRun] = useState(() => build(Number.isInteger(given) && given > 0 ? given : undefined))
   const markDone = useProgress((s) => s.markDone)

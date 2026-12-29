@@ -18,6 +18,7 @@ import { useCanListen } from '../lib/speech.ts'
 import { byNeed, dayNumber, dueIds } from '../lib/srs.ts'
 import type { Question } from '../lib/types.ts'
 import { useAsked } from '../store/asked.ts'
+import { newStart } from '../store/opened.ts'
 import { useProgress } from '../store/progress.ts'
 import { useRound } from '../store/round.ts'
 import { useSettings } from '../store/settings.ts'
@@ -71,7 +72,7 @@ function ReviewBody({ all, run, setRun }: { all: ItemData; run: Run | null; setR
       return q && memory.of(signature(q))?.result !== 'right' ? q : undefined
     }
     const more = { harder: (v: VocabItem) => harderReview(v, prefs, memory), best: (qs: Question[]) => oldestFirst(qs, memory)[0] }
-    setRun({ seed, questions: buildReviewSession(chosen, lookupOf(all), rng, round.size, written, more) })
+    setRun({ seed, questions: newStart(buildReviewSession(chosen, lookupOf(all), rng, round.size, written, more)) })
   })
 
   if (run) {

@@ -16,6 +16,7 @@ import {
   availableUnits,
   buildQuiz,
   fnv,
+  isPersonal,
   practiceKindOf,
   quizFingerprint,
   typesForMode,
@@ -27,9 +28,10 @@ import {
 } from './customQuiz.ts'
 import type { Level } from '../data/schema.ts'
 import { freshness, type Memory } from './asked.ts'
+import { freshStart, startCost } from './opening.ts'
 import { signature } from './practiceMix.ts'
 import { mixBy, practiceType, type PracticeType } from './practiceTypes.ts'
-import { mulberry32, shuffle } from './rng.ts'
+import { mulberry32, randomSeed, shuffle } from './rng.ts'
 
 /** One place in a quiz: what is asked there. `id` is unique in the quiz and stays the same for the same seed. */
 export interface Slot {
@@ -181,7 +183,7 @@ function plannedDeck(config: QuizConfig, content: QuizContent, seed: number): Qu
       open = open.filter((o) => o.next < o.units.length)
     }
     if (config.order === 'grouped') {
-      const at = new Map(pool.sources.map((s, i) => [s.source, i]))
+      const at = new Map(pool.sources.map((s, i) => [s.source, config.personalLater && isPersonal(s.source) ? pool.sources.length + i : i]))
       return picked.sort((a, b) => at.get(a.source)! - at.get(b.source)!)
     }
     // Mixed: never more than two questions of one kind in a row, where the kinds allow it.
@@ -189,6 +191,14 @@ function plannedDeck(config: QuizConfig, content: QuizContent, seed: number): Qu
     for (let i = 0; i < picked.length; i += WINDOW) {
       const rng = mulberry32(mix(seed, 0, 'mix', i))
       out.push(...mixBy(shuffle(picked.slice(i, i + WINDOW), rng), (x) => x.kind, rng, undefined, out.slice(-2).map((x) => x.kind)))
+    }
+    if (config.personalLater && out[0] && isPersonal(out[0].source)) {
+      // The first of another source comes to the front, one that makes no row of three of a kind.
+      const rows = (i: number) => [out[i], ...out.slice(0, i), ...out.slice(i + 1, WINDOW)].filter((x, k, xs) => k > 1 && x.kind === xs[k - 1].kind && x.kind === xs[k - 2].kind).length
+      const others = out.slice(0, WINDOW).flatMap((x, i) => (isPersonal(x.source) ? [] : [i]))
+      const least = Math.min(...others.map(rows))
+      const i = others.find((k) => rows(k) === least)
+      if (i !== undefined) out.unshift(...out.splice(i, 1))
     }
     return out
   }
@@ -299,6 +309,31 @@ export function pickUnseen(config: QuizConfig, content: QuizContent, seed: numbe
   return out.map((x) => `${unitHash(x.id)}${QTYPES.indexOf(x.type).toString(36)}`).join('')
 }
 
+/** Draws of a new quiz to choose from. */
+const NEW_DRAWS = 8
+
+/**
+ * A new quiz for the learner (not one that was made before, or that a friend sent): it asks what is new first
+ * (pickUnseen), and it does not begin with what another exercise began with lately, nor with a mistake or a due card
+ * when it has other sources: those are the same few in every quiz. Another beginning is another seed, so that the
+ * address says all of it.
+ */
+export function newQuiz(config: QuizConfig, content: QuizContent, seed: number, memory: Memory, starts: readonly string[], draw: () => number = randomSeed): { config: QuizConfig; seed: number } {
+  if (config.v !== 3 || config.pick) return { config, seed }
+  const mixed = config.sources.some(isPersonal) && !config.sources.every(isPersonal)
+  const base: QuizConfig = mixed ? { ...config, personalLater: true } : config
+  let best: { config: QuizConfig; seed: number; cost: number } | undefined
+  for (let i = 0; i < NEW_DRAWS && best?.cost !== 0; i++) {
+    const s = i ? draw() : seed
+    const pick = pickUnseen(base, content, s, memory)
+    const made = pick ? { ...base, pick } : base
+    const first = quizDeck(made, content, s).at(0)
+    const cost = first ? startCost(first.q, starts) : 0
+    if (!best || cost < best.cost) best = { config: made, seed: s, cost }
+  }
+  return { config: best!.config, seed: best!.seed }
+}
+
 /** Questions that were made all at once: path reviews, and links from before the long quizzes. */
 export function listDeck(questions: readonly QuizQuestion[]): QuizDeck {
   const slots = questions.map((x) => ({ id: x.q.qid, source: x.source, type: x.type }))
@@ -316,18 +351,20 @@ export function listDeck(questions: readonly QuizQuestion[]): QuizDeck {
   }
 }
 
-/** What a path review asks besides its own questions, and what it asks first (pages/reviewMix.ts). */
+/** What a path review asks besides its own questions, and what it prefers (pages/reviewMix.ts). */
 export interface ReviewMix {
-  /** Due cards, the most needed first: their questions come before the others of the review. */
+  /** Due cards, the most needed first: they are chosen before the others of the review. */
   first: readonly string[]
   /** Items of the level below in the order of need, what their questions are made of, and how many are wanted. */
   below?: { ids: readonly string[]; content: QuizContent; sourceOf: (id: string) => string; level: Level; count: number }
+  /** What the last exercises began with: this one begins with another of its own questions. Without it the order is as drawn. */
+  starts?: readonly string[]
 }
 
 const inOrder = (ids: readonly string[]): Map<string, number> => new Map(ids.map((id, i) => [id, i]))
 
 /** The questions of a path review: as many as `config` says, those about the level below among them. */
-export function reviewDeck(config: QuizConfig & { count: number }, content: QuizContent, seed: number, { first, below }: ReviewMix): QuizDeck {
+export function reviewDeck(config: QuizConfig & { count: number }, content: QuizContent, seed: number, { first, below, starts }: ReviewMix): QuizDeck {
   const rules = (c: QuizContent) => withRules(c, { reader: c.reader, legacy: false, allVerbs: false })
   let ids = below?.ids ?? []
   let back: QuizQuestion[] = []
@@ -341,10 +378,11 @@ export function reviewDeck(config: QuizConfig & { count: number }, content: Quiz
     if (!twice.length) break
     ids = ids.filter((id) => !twice.includes(id))
   }
-  if (!below || !back.length) return listDeck(own)
+  const opened = (all: readonly QuizQuestion[]) => listDeck(starts ? freshStart(all, starts, (x) => x.q) : all)
+  if (!below || !back.length) return opened(own)
   const labelled = back.map((x, i) => ({ ...x, source: below.sourceOf(x.unit!), q: { ...x.q, qid: `cb${i + 1}-${x.unit}`, label: below.level } }))
   const rng = mulberry32(mix(seed, 'below'))
-  return listDeck(mixBy(shuffle([...own, ...labelled], rng), (x) => practiceType(x.q), rng))
+  return opened(mixBy(shuffle([...own, ...labelled], rng), (x) => practiceType(x.q), rng))
 }
 
 /** The questions of a quiz: the same ones for the same selection, seed and reader. */

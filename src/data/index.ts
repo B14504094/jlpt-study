@@ -459,23 +459,26 @@ export function loadKanaNotes(): Promise<KanaNotes> {
  */
 export type Loadable<T> = { status: 'loading' } | { status: 'ready'; data: T } | { status: 'error'; retry: () => void; gone: boolean }
 
+const LOADING = { status: 'loading' } as const
+
 /** Load something lazily; reloads when `key` changes. */
 export function useLoad<T>(key: string | undefined, loader: () => Promise<T>): Loadable<T> {
-  const [state, setState] = useState<Loadable<T>>({ status: 'loading' })
+  const [state, setState] = useState<{ key?: string; is: Loadable<T> }>({ is: LOADING })
   const [tries, setTries] = useState(0)
   const retry = useCallback(() => setTries((n) => n + 1), [])
   useEffect(() => {
     if (key === undefined) return
     let alive = true
-    setState({ status: 'loading' })
+    setState({ key, is: LOADING })
     loader().then(
-      (data) => alive && setState({ status: 'ready', data }),
-      (e: unknown) => alive && setState({ status: 'error', retry, gone: needsNewPage(e) }),
+      (data) => alive && setState({ key, is: { status: 'ready', data } }),
+      (e: unknown) => alive && setState({ key, is: { status: 'error', retry, gone: needsNewPage(e) } }),
     )
     return () => {
       alive = false
     }
   }, [key, tries]) // eslint-disable-line react-hooks/exhaustive-deps
-  return state
+  // What was loaded for another key (the lesson before) is never shown as this one's.
+  return key === undefined || state.key === key ? state.is : LOADING
 }
 

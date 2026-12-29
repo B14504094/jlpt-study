@@ -22,6 +22,7 @@ import { mulberry32, randomSeed } from '../lib/rng.ts'
 import type { Question } from '../lib/types.ts'
 import { DRILL_SIZES, cleanDrill, useDrill, type DrillSettings } from '../store/drill.ts'
 import { useAsked } from '../store/asked.ts'
+import { newStart } from '../store/opened.ts'
 import { useProgress } from '../store/progress.ts'
 import { FormName } from '../components/conj.tsx'
 import { LangText } from '../components/Loc.tsx'
@@ -315,7 +316,7 @@ function Run({ words }: { words: readonly VocabItem[] }) {
   const build = (): { seed: number; questions: Question[] } => {
     const seed = randomSeed()
     const settings = cleanDrill(useDrill.getState())
-    const questions = canStart(settings) ? freshConjSession(words, toConfig(settings), mulberry32(seed), memoryOf(useAsked.getState().map)) : []
+    const questions = canStart(settings) ? newStart(freshConjSession(words, toConfig(settings), mulberry32(seed), memoryOf(useAsked.getState().map))) : []
     return { seed, questions }
   }
   const [run, setRun] = useState(build)

@@ -249,6 +249,8 @@ export interface QuizConfig {
   v?: 2 | 3
   /** Conjugation: every verb and adjective taught, instead of a few of each kind. */
   allVerbs?: boolean
+  /** The learner's mistakes and due cards do not come first: last when sorted by source (new quizzes since 2026-12-29). */
+  personalLater?: boolean
   /** Whose questions these are (QuizContent.reader), frozen when the quiz is run or shared. */
   reader?: Reader
   /**
@@ -958,6 +960,7 @@ export function encodeQuiz({ config, seed, fingerprint, vs }: SharedQuiz): strin
   else if (config.mode === 'test' && config.minutes) p.set('min', String(config.minutes))
   if (config.v) p.set('v', String(config.v))
   if (config.allVerbs) p.set('av', '1')
+  if (config.personalLater) p.set('pl', '1')
   if (config.reader) p.set('rd', config.reader)
   if (config.v === 3 && config.pick) p.set('pick', config.pick)
   p.set('seed', String(seed >>> 0))
@@ -1004,6 +1007,7 @@ export function decodeQuiz(search: string | URLSearchParams): SharedQuiz | undef
   else if (mode === 'test' && minutes) config.minutes = minutes
   if (v) config.v = v
   if (v === 3 && p.get('av') === '1') config.allVerbs = true
+  if (v === 3 && p.get('pl') === '1') config.personalLater = true
   const reader = p.get('rd')
   if (reader === 'chinese' || reader === 'other') config.reader = reader
   const pick = p.get('pick')

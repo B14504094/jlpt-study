@@ -12,6 +12,7 @@ import { readResume, useForgetOnUnmount, useForgetRoute, useRouteKey, writeResum
 import { gradeFromAnswer, type Grade } from '../lib/srs.ts'
 import type { Question } from '../lib/types.ts'
 import { beginRound, useAsked, useSeen } from '../store/asked.ts'
+import { useOpened } from '../store/opened.ts'
 import { textOf } from '../lib/seenTexts.ts'
 import { useProgress } from '../store/progress.ts'
 import { ConjItemRow } from './conj.tsx'
@@ -49,6 +50,8 @@ export interface SessionProps {
   level?: Level
   /** Record answers in spaced repetition and the mistakes list (kana drills do not). Default true. */
   track?: boolean
+  /** Called with each question that comes on the screen. */
+  onShown?: (q: Question) => void
   /** Called once when the last question is answered. */
   onComplete?: (correct: number, total: number) => void
   /** Rows for missed items that are not words, grammar points or conjugations (kanji, topic questions). */
@@ -102,7 +105,7 @@ function isSavedSession(s: SavedSession | undefined): s is SavedSession {
  * Runs a practice session: one question at a time with feedback, then a summary. Any question can be skipped (the
  * button, or S): its answer is shown, and nothing is recorded in spaced repetition or the mistakes list.
  */
-export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, onRestart: restart, level, track = true, onComplete, renderMissed, summary, note, allAsked, next: nextStep, round: daily }: SessionProps) {
+export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, onRestart: restart, level, track = true, onShown, onComplete, renderMissed, summary, note, allAsked, next: nextStep, round: daily }: SessionProps) {
   const t = useT()
   const lang = useLang()
   const answer = useProgress((s) => s.answer)
@@ -139,6 +142,17 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
   const done = stopped || index >= total
   const q = (deck ? deck.at(index) : questions[index])!
   useSeen(done ? undefined : textOf(q))
+  // The next exercise begins with another question than this one (lib/opening.ts).
+  const first = index === 0 && results.length === 0 ? q : undefined
+  useEffect(() => {
+    if (first) useOpened.getState().began(first)
+  }, [first])
+  const shown = done ? undefined : q
+  const latestShown = useRef(onShown)
+  latestShown.current = onShown
+  useEffect(() => {
+    if (shown) latestShown.current?.(shown)
+  }, [shown])
   const latestDeck = useRef(deck)
   latestDeck.current = deck
   useLeaveGuard(!deck && !done && results.length > 0, t('practice.leaveConfirm'))
@@ -250,8 +264,8 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
     const score = scoreOf(results.map((r) => (r.skipped ? null : r.correct)))
     const perfect = score.total > 0 && score.correct === score.total && score.skipped === 0
     const missed = [...new Set(results.flatMap((r) => r.missedIds))]
-    // The main button goes on once enough was right, and repeats the practice until then. (The cards of other lessons at
-    // its start do not count for that. After the daily round of reviews, it is always enough.)
+    // The main button goes on once enough was right, and repeats the practice until then. (The cards of other lessons in
+    // it do not count for that. After the daily round of reviews, it is always enough.)
     const own = deck ? results : results.filter((_, i) => questions[i]?.label !== 'review')
     const passed = !!daily || own.filter((r) => r.correct).length >= own.length * PASS_SHARE
     // Every question of the lesson was asked: on to the next step, or to what was wrong.

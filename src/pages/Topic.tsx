@@ -16,6 +16,7 @@ import { useCanListen } from '../lib/speech.ts'
 import type { Question } from '../lib/types.ts'
 import { useSettings } from '../store/settings.ts'
 import { useAsked } from '../store/asked.ts'
+import { newStart } from '../store/opened.ts'
 import { useProgress } from '../store/progress.ts'
 import { Ja } from '../components/Ja.tsx'
 import { LessonEnd, around } from '../components/lesson.tsx'
@@ -165,7 +166,7 @@ function TopicDrill({ whole, level }: { whole: TopicFile; level: Level }) {
     // The numbers page also asks numbers, times, dates and prices by ear (with a Japanese voice).
     const heard = file.id === 'numbers' && typeAllowed('numbers', { off: new Set(useSettings.getState().offTypes as PracticeType[]), voice: voiceNow.current }) ? numberQuestions(level, HEARD_NUMBERS, rng) : []
     const base: Question[] = topicRound(file, level, memoryOf(useAsked.getState().map), rng, voiceNow.current, TOPIC_ROUND - heard.length)
-    return heard.length ? mixTypes([...base, ...heard], rng) : base
+    return newStart(heard.length ? mixTypes([...base, ...heard], rng) : base)
   }, [file, level, seed])
   const refs = useMemo(() => new Map(quizRefs(file, level).map((r) => [r.quiz.id, r])), [file, level])
   const info = topicTitle(file.id)

@@ -8,6 +8,7 @@ import { reportsFile, useReports } from '../lib/reports.ts'
 import { speak, useJapaneseVoices, voiceLabel } from '../lib/speech.ts'
 import { ROUND_SIZES, dayKey, type RoundSize } from '../lib/srs.ts'
 import { useAsked } from '../store/asked.ts'
+import { useOpened } from '../store/opened.ts'
 import { cleanDrill, useDrill, type DrillSettings } from '../store/drill.ts'
 import { pickProgress, useProgress } from '../store/progress.ts'
 import { useStorageStatus } from '../store/safeStorage.ts'
@@ -225,6 +226,7 @@ export function SettingsPage() {
               if (!window.confirm(t('settings.reset.confirm'))) return
               useProgress.getState().reset()
               useAsked.getState().replace({})
+              useOpened.getState().forget()
               forgetSeen()
               setMessage({ ok: true, text: t('settings.reset.done') })
             }}

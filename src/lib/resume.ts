@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type Dispatch, type SetStateAction } from 'react'
+import { useEffect, useState, type Dispatch, type SetStateAction } from 'react'
 import { useLocation } from 'react-router'
 
 // In-progress tests and sessions are kept in sessionStorage, so a reload (for example to apply an update)
@@ -31,11 +31,9 @@ export function useRouteKey(name: string): string {
   return `${useLocation().pathname}:${name}`
 }
 
-/** Forget the saved state when the component unmounts (the learner left the page inside the app). */
+/** Forget the saved state when the learner leaves the page inside the app, also for another page of the same kind. */
 export function useForgetOnUnmount(key: string): void {
-  const latest = useRef(key)
-  latest.current = key
-  useEffect(() => () => writeResume(latest.current, null), [])
+  useEffect(() => () => writeResume(key, null), [key])
 }
 
 /** Forget everything saved for the current route (the learner quit the test or session). */

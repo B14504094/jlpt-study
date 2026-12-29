@@ -13,9 +13,11 @@ import { levelFiles } from './helpers.ts'
 
 describe('the 90 days', () => {
   it('more is remembered than with the reviews before: 21 new cards, one round and three lessons a day', () => {
-    const { before, now, cards } = compare({ days: 90, lessons: 3, perLesson: 7 }, 3)
+    const { before, repeats, now, cards } = compare({ days: 90, lessons: 3, perLesson: 7 }, 3)
     expect(cards).toBe(1890)
     expect(now - before, `${before} → ${now}`).toBeGreaterThan(0.05)
+    // A card once a day in the lessons, not in every one of them until it is known, costs nothing.
+    expect(Math.abs(now - repeats), `${repeats} → ${now}`).toBeLessThan(0.005)
   })
   it('someone who learns less a day does not lose by it', () => {
     const { before, now } = compare({ days: 90, lessons: 1, perLesson: 7 }, 3)
@@ -60,7 +62,7 @@ describe('the daily round in the saved progress', () => {
   })
 })
 
-describe('three due cards at the start of a lesson', () => {
+describe('three due cards in a lesson', () => {
   const { vocab, grammar } = levelFiles('N5')
   const lookup: ItemLookup = { vocab: new Map(vocab.map((v: VocabItem) => [v.id, v])), grammar: new Map(grammar.map((p: GrammarPoint) => [p.id, p])) }
   const ids = [...vocab.map((v) => v.id), ...grammar.map((p) => p.id)]

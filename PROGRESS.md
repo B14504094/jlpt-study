@@ -2,6 +2,38 @@
 
 Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with every module** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study): foundations (kana, pronunciation, sentence basics), kanji, vocabulary, grammar, conjugation, the core and expression topics, reading, listening, the JLPT guide, a timed mock exam (N4 adds 用法 usage items, N2 adds 語形成 word formation) and the study path. All five levels are done; what is left is native review (see "For native review" under each phase).
 
+## EVERY LESSON EXERCISE STARTED WITH THE SAME QUESTIONS (received 2026-12-29)
+
+Verbatim, from the user. **Where to continue is in "State" right below the request.**
+
+> A bug: whichever lesson exercise I open, it looks like the same exercise. The practice of every lesson starts with up to 3 due cards from other lessons (src/pages/lead.ts, src/pages/Practice.tsx). With only a few cards due, they are the same in every lesson until they are answered. Test: a learner with 3 due cards opens ten lessons one after the other, looks, and goes back. All ten start with おはよう, こんにちは or こんばんは.
+>
+> 1. A lesson exercise always starts with its own questions, at least the first 4. The due cards come later, spread through the exercise, never two in a row and never last. They keep the label 「複習」.
+> 2. A due card that was already shown in one lesson exercise today is not put into another lesson's exercise that day, even if it was not answered. If no other card is due, the exercise has none. The daily review still asks it.
+> 3. Opening an exercise, leaving, and opening another one must show different first questions. Opening the same lesson again also starts with a different question when the lesson has enough.
+> 4. Check the other places for the same problem: path reviews, topic exercises, verb forms, the custom quiz, 「再練習一次」 and going on to the next step. No two different exercises may start with the same question because of due cards or mistakes.
+> 5. Reloading in the middle of an exercise still keeps the same questions in the same order. Finishing a lesson does not change. Nobody loses cards, dates or mistakes.
+>
+> Tests: learners with 0, 1, 3, 10 and 300 due cards, both reader versions. Each opens 10 lessons in a row without answering, then again while answering. Compare the first 4 questions of all of them. Add this as a browser test. Run the 90-day memory simulation again: the result must stay close to 81.7 %.
+>
+> Rules: tag first, all tests pass, deploy, run the live smoke suite, roll back if it fails. Never force-push. Keep all ids and saved progress working. Do not change the study buddy. At most 1 subagent, on Sonnet. Report in short, plain words, with the first question of 10 lessons before and after.
+
+**State**
+
+- [ ] Written and tested on `content-questions`; tag `before-due-later` = `e33035c5` (the version before). Then: full check, deploy, live suite.
+- How it works: `src/lib/opening.ts` (first question, places of the due cards, which cards a lesson may have) and `src/store/opened.ts`
+  (`jlpt.opened.v1` in this browser: the last 100 first questions, and what the lessons showed today). It is not part of the saved progress.
+  - Lessons: four own questions first, then up to three due cards, never two in a row, never last, not inside a talk. A short lesson has fewer.
+  - Whatever a lesson showed today, due or not, answered or not, is not a due card of another lesson that day (a word that was wrong in lesson
+    3 is due at once and came back in lesson 4). The daily review still has it.
+  - Lessons, topics, verb forms, mistakes and the daily review do not begin with what an exercise began with lately (`newStart`).
+  - Path reviews begin with a question of their own, never of the level below; what they began with before is kept with the review for a reload.
+  - New custom quizzes (`newQuiz` in `quizDeck.ts`): mistakes and due cards do not come first (`pl=1` in the address). Old links and saved
+    quizzes keep their order.
+  - `useLoad` no longer shows, for one moment, what was loaded for the page before; going straight from one lesson to another keeps nothing.
+- Simulation (`npm run simulate:reviews`): 81.7 % as before (1,544 of 1,890 cards, it was 1,545).
+- Tests: `tests/opening.test.ts` (every lesson of every level), `e2e/openings.spec.ts` (0, 1, 3, 10, 300 due cards, both readers).
+
 ## MELODY OF SINGLE WORDS, MORE GRAMMAR (received 2026-12-28 08:40)
 
 Verbatim, from the user. **Where to continue is in "State" right below the request.**
@@ -138,7 +170,7 @@ Verbatim, from the user. **Where to continue is in "State" right below the reque
 - `src/lib/srs.ts`: a late right answer grows from the days that really passed; `byNeed` = the order of a round (forgotten first, then lateness divided by interval + 3 days, levels mixed by chance); `DailyRound` = `progress.round` (day, answers in it, `done`), kept in the save and in exports, optional, so the save version stays 8. `useRound()` in `src/store/round.ts` is what Home, the tabs and the review page ask.
 - The round is over when its session ends or all its cards were answered. One that was left goes on with the rest. Only answers on the review page count for it. Setting `roundSize` ('20', '30', '40').
 - No page shows how many are waiting; the custom quiz does not say it beside 『我的錯題』 and 『待複習』 either.
-- `src/pages/lead.ts` + `leadQuestion` (`src/lib/practiceSession.ts`): up to three due cards of other lessons, choices only, label `q.label`, at the start of word, grammar and kanji lessons (not conjugation lessons and topics: they are passed by score). They do not count for "enough right" at the end. The lesson never waits more than 3 s for them.
+- `src/pages/lead.ts` + `leadQuestion` (`src/lib/practiceSession.ts`): up to three due cards of other lessons, choices only, label `q.label`, (until 2026-12-29) at the start of word, grammar and kanji lessons (not conjugation lessons and topics: they are passed by score). They do not count for "enough right" at the end. The lesson never waits more than 3 s for them.
 - `npm run simulate:reviews` (`scripts/lib/memoryModel.ts`, memory of the open FSRS-5 model): 21 new cards, 3 lessons and one round a day, 90 days, 1,890 cards: **75.2 % remembered before, 81.7 % now**. Most of it comes from the cards in the lessons.
 - `scripts/vite-zod-slim.ts` leaves zod's JSON Schema output out of the build (18 kB of the main file).
 

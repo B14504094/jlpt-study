@@ -43,6 +43,7 @@ const ConfigSchema = z.object({
   perQuestion: z.number().int().min(1).max(MAX_SECONDS).optional(),
   v: z.union([z.literal(2), z.literal(3)]).optional(),
   allVerbs: z.boolean().optional(),
+  personalLater: z.boolean().optional(),
   reader: z.enum(['chinese', 'other']).optional(),
   pick: z.string().refine(isPick).optional(),
 })

@@ -4,7 +4,7 @@ import zh from '../src/i18n/zh-Hant.json' with { type: 'json' }
 import { lineEnds } from './line-ends.ts'
 import { expect, test, type Page } from './test.ts'
 
-// Reviews without a pile: no number of what is waiting, one round a day, and three due cards at the start of a lesson.
+// Reviews without a pile: no number of what is waiting, one round a day, and three due cards among the questions of a lesson.
 type Card = { ef: number; iv: number; reps: number; due: number; lapses: number }
 const today = Math.floor((Date.now() - new Date().getTimezoneOffset() * 60_000) / 86_400_000)
 const key = (() => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}` })()
@@ -134,7 +134,7 @@ test('an old save in the middle of a review goes on where it was, and ends the r
   expect((await saved(page)).round).toMatchObject({ day: key, done: true })
 })
 
-test.describe('three due cards at the start of a lesson', () => {
+test.describe('three due cards in a lesson, after its first four questions', () => {
   for (const [name, route, settings] of [
     ['words, a reader of Chinese', 'practice/N5/vocab/39', {}],
     ['grammar, another learner', 'practice/N5/grammar/9', { reader: 'other', lang: 'en' }],
@@ -150,24 +150,31 @@ test.describe('three due cards at the start of a lesson', () => {
       await start(page, { cards }, settings)
       await page.goto(`./#/${route}`)
       const q = page.getByTestId('question')
+      const label = ('lang' in settings ? en : zh)['q.label.review']
       const asked: string[] = []
-      for (let i = 0; i < 3; i++) {
-        await expect(page.getByTestId('q-label')).toHaveText(('lang' in settings ? en : zh)['q.label.review'])
-        await expect(q).toHaveAttribute('data-kind', 'mc')
-        asked.push((await q.getAttribute('data-items'))!)
-        expect((await lineEnds(page)).wrong).toEqual([])
-        const options = page.getByTestId('option-0')
-        await options.click()
+      await expect(q).toBeVisible()
+      const total = Number(/(\d+)\D*$/.exec(await page.locator('.stage-bar').innerText())![1])
+      let last = 0
+      for (let i = 1; asked.length < 3; i++) {
+        const due = (await page.getByTestId('q-label').allInnerTexts()).includes(label)
+        if (due) {
+          expect(i).toBeGreaterThan(Math.max(4, last + 1))
+          expect(i).toBeLessThan(total)
+          last = i
+          await expect(q).toHaveAttribute('data-kind', 'mc')
+          asked.push((await q.getAttribute('data-items'))!)
+          expect((await lineEnds(page)).wrong).toEqual([])
+        }
+        await page.getByTestId(due ? 'option-0' : 'skip').click()
         await page.getByTestId('next').click()
       }
-      await expect(page.getByTestId('q-label')).toHaveCount(0)
+      await expect(page.getByTestId('q-label').filter({ hasText: label })).toHaveCount(0)
       expect(new Set(asked).size).toBe(3)
       for (const id of asked) expect(own.map((x) => x.id)).not.toContain(id)
       // The answers count for those cards: one that was right is not due any more, one that was wrong is a mistake.
       const s = await saved(page)
       for (const id of asked) expect(s.cards[id].due > today || id in s.mistakes, id).toBe(true)
-      // The lesson's own ten or more follow.
-      const total = Number(/(\d+)\D*$/.exec(await page.locator('.stage-bar').innerText())![1])
+      // They come on top of the lesson's own ten or more.
       expect(total).toBeGreaterThanOrEqual(13)
     })
 
@@ -175,13 +182,18 @@ test.describe('three due cards at the start of a lesson', () => {
     await start(page, { cards: await halfway(200) })
     await page.goto('./#/practice/N5/vocab/39')
     const q = page.getByTestId('question')
-    await expect(page.getByTestId('q-label')).toBeVisible()
-    await page.getByTestId('option-0').click()
-    await page.getByTestId('next').click()
+    const label = page.getByTestId('q-label').filter({ hasText: zh['q.label.review'] })
+    await expect(q).toBeVisible()
+    while (!(await label.count())) {
+      await page.getByTestId('skip').click()
+      await page.getByTestId('next').click()
+    }
     const id = await q.getAttribute('data-items')
     await page.reload()
     await expect(q).toHaveAttribute('data-items', id!)
-    await expect(page.getByTestId('q-label')).toBeVisible()
+    await expect(label).toBeVisible()
+    await page.getByTestId('option-0').click()
+    await expect(page.getByTestId('next')).toBeVisible()
   })
 
   test('a lesson does not wait for them on a connection that does not load them', async ({ page }) => {

@@ -3,7 +3,7 @@ import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'reac
 import { useQuizContent } from '../data/quizContent.ts'
 import { num, useT, type Key } from '../i18n/index.ts'
 import { QTYPES, canonicalSources, compareScores, decodeQuiz, quizFingerprint, scoreQuiz, type QType, type QuizConfig, type QuizContent } from '../lib/customQuiz.ts'
-import { CHUNK, allSlots, pickDeck, pickUnseen, quizDeck, resumeDeck, type QuizDeck, type Slot } from '../lib/quizDeck.ts'
+import { CHUNK, allSlots, newQuiz, pickDeck, quizDeck, resumeDeck, type QuizDeck, type Slot } from '../lib/quizDeck.ts'
 import { memoryOf } from '../lib/asked.ts'
 import { gradeAnswer, isTestable, type TestAnswer, type TestQuestion } from '../lib/testAnswers.ts'
 import { PASS_SHARE, percent, shownPercent, type Score, type Tally } from '../lib/path.ts'
@@ -11,6 +11,7 @@ import { randomSeed } from '../lib/rng.ts'
 import { useCanListen } from '../lib/speech.ts'
 import { ja, type Question } from '../lib/types.ts'
 import { beginRound, useAsked } from '../store/asked.ts'
+import { useOpened } from '../store/opened.ts'
 import { useProgress } from '../store/progress.ts'
 import { newRunId, readAnswers, runPath, useQuizRuns, type QuizRun as SavedRun, type SavedAnswer } from '../store/quizRuns.ts'
 import { useQuizzes } from '../store/quizzes.ts'
@@ -128,8 +129,8 @@ export function QuizRun({ shared, content, review }: { shared: NonNullable<Retur
     started.current = true
     if (left) resume(left)
     else if (from.start) {
-      const pick = from.fresh && !review ? pickUnseen(config, content, seed, memoryOf(useAsked.getState().map)) : undefined
-      if (pick) navigate(quizPath({ ...config, pick }, seed), { replace: true, state: { start: true } })
+      const made = from.fresh && !review ? newQuiz(config, content, seed, memoryOf(useAsked.getState().map), useOpened.getState().starts) : undefined
+      if (made && (made.config !== config || made.seed !== seed)) navigate(quizPath(made.config, made.seed), { replace: true, state: { start: true } })
       else begin()
     }
   }) // eslint-disable-line react-hooks/exhaustive-deps
@@ -321,6 +322,11 @@ function QuizSession({
     return { answers, index: at >= 0 ? at : Math.max(0, answers.indexOf(null)), ...(run.at?.left !== undefined && { left: run.at.left }) }
   })
   const touched = useRef(!!run.answers)
+  // (In Practice mode the session remembers what it began with.)
+  useEffect(() => {
+    const q = config.mode === 'test' && !run.answers ? question(0) : undefined
+    if (q) useOpened.getState().began(q)
+  }, [config.mode, run.answers, question])
 
   const results = (res: (boolean | null)[], answers?: TestAnswer[]) => (
     <QuizResults

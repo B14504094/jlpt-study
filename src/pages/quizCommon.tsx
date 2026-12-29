@@ -78,7 +78,7 @@ export function quizPath(config: QuizConfig, seed: number, fingerprint?: string,
 }
 
 /** A config to edit: `mistakes` and `due` mean the learner's own lists again, and the questions are for this learner. */
-export function withoutLists({ lists: _lists, reader: _reader, pick: _pick, ...config }: QuizConfig): QuizConfig {
+export function withoutLists({ lists: _lists, reader: _reader, pick: _pick, personalLater: _later, ...config }: QuizConfig): QuizConfig {
   return config
 }
 

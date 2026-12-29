@@ -433,7 +433,7 @@ export function harderReview(v: VocabItem, prefs: TypePrefs | undefined, memory:
   return first === flash ? undefined : first
 }
 
-/** Due cards of other lessons at the start of a lesson's practice. */
+/** Due cards of other lessons in a lesson's practice (lib/opening.ts: spreadCards). */
 export const LEAD_MAX = 3
 const LEAD_KINDS: readonly VocabKind[] = ['meaning', 'listen', 'synonym', 'kanjiReading', 'context']
 

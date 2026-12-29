@@ -18,6 +18,7 @@ import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { useCanListen } from '../lib/speech.ts'
 import type { Question } from '../lib/types.ts'
 import { useAsked } from '../store/asked.ts'
+import { newStart } from '../store/opened.ts'
 import { useProgress } from '../store/progress.ts'
 import { ConjItemRow } from '../components/conj.tsx'
 import { ChevronRight } from '../components/icons.tsx'
@@ -204,11 +205,13 @@ function MistakesRun({ all, drills, hands }: { all: ItemData; drills: ReadonlyMa
     }
     return {
       seed,
-      questions: buildMistakesPractice(
-        ids,
-        lookupOf(all),
-        { prefs, ctxOf, listening: (id) => listening.get(id), kanji, parts: hands.parts, strokes: hands.strokes, reader, drillsOf: drills, memory: memoryOf(useAsked.getState().map) },
-        mulberry32(seed),
+      questions: newStart(
+        buildMistakesPractice(
+          ids,
+          lookupOf(all),
+          { prefs, ctxOf, listening: (id) => listening.get(id), kanji, parts: hands.parts, strokes: hands.strokes, reader, drillsOf: drills, memory: memoryOf(useAsked.getState().map) },
+          mulberry32(seed),
+        ),
       ),
     }
   }
