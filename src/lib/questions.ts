@@ -178,13 +178,22 @@ export function canTypeReading(item: VocabItem): boolean {
 }
 
 /**
- * Typed reading: the stored reading is the model answer, but every other standard reading of the
- * word (`readings`, which includes the readings of other items with the same word) and the word
- * itself or one of its alt spellings (typed with a Japanese keyboard) count as correct.
+ * Typed reading: the stored reading is the model answer, but every other reading that fits the meaning shown (`readings`,
+ * `also`) and the word itself or one of its alt spellings (typed with a Japanese keyboard) count as correct. A reading
+ * that the same characters have for another word (`others`) is not wrong either: the learner is told, and tries again.
  */
 export function vocabTypeQuestion(item: VocabItem): TypeQuestion {
-  const accept = [...new Set([item.word, ...(item.alt ?? []), ...(item.readings ?? [])])].filter((a) => a !== item.reading)
-  return { kind: 'type', qid: qid('type'), itemIds: [item.id], word: item.word, reading: item.reading, accept }
+  const accept = [...new Set([item.word, ...(item.alt ?? []), ...(item.readings ?? []), ...(item.also ?? [])])].filter((a) => a !== item.reading)
+  return {
+    kind: 'type',
+    qid: qid('type'),
+    itemIds: [item.id],
+    word: item.word,
+    reading: item.reading,
+    accept,
+    meaning: meaningText(item),
+    ...(item.others && { others: item.others }),
+  }
 }
 
 export function flashQuestion(itemId: string): FlashQuestion {

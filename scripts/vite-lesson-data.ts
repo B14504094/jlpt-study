@@ -260,7 +260,7 @@ export function lessonData(root: string): Plugin {
             if (!v) return undefined
             const s = storedWord(v, watch)
             const { kr, kw, kz } = s ? expandVocab(v, s, c!.of) : {}
-            return { example: v.example, ...(v.readings && { readings: v.readings }), ...(s && { checked: { m: [], ...(kr && { kr }), ...(kw && { kw }), ...(kz && { kz }) } }) }
+            return { example: v.example, ...(v.readings && { readings: v.readings }), ...(v.also && { also: v.also }), ...(v.others && { others: v.others }), ...(s && { checked: { m: [], ...(kr && { kr }), ...(kw && { kw }), ...(kz && { kz }) } }) }
           }
           const extra = kanjiExtra(lv.toUpperCase() as Level, lesson, kanji, sources)
           const words: Record<string, KanjiWordRest> = {}

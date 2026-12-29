@@ -133,6 +133,10 @@ if (existsSync(join(vocabDir, 'base.json'))) {
   // content/vocab/spellings.json: other spellings of a word that are not vocabulary items themselves (hand-made).
   const spellingsFile = join(CONTENT, 'vocab', 'spellings.json')
   const manualSpellings = existsSync(spellingsFile) ? readJson<Record<string, string[]>>(spellingsFile) : {}
+  // content/vocab/typed.json: what a typed reading of the word alone may be beside those (judged), and which readings of the
+  // same characters are another word. content/vocab/after.json: words said in another way after a number or a word.
+  const typed = readJson<Record<string, { also?: string[]; others?: string[] }>>(join(CONTENT, 'vocab', 'typed.json'))
+  const after = readJson<Record<string, string[]>>(join(CONTENT, 'vocab', 'after.json'))
   const forms = allWordForms()
   // Same meaning as in Chinese, or a false friend: for readers of Chinese (scripts/lib/zhWords.ts).
   const zhCtx = zhContext(
@@ -169,6 +173,9 @@ if (existsSync(join(vocabDir, 'base.json'))) {
       ...new Set(forms.filter((o) => o.id !== w.id && o.word === word).map((o) => o.reading)),
     ].filter((r) => r && r !== reading && !readings.includes(r))
     if (homographs.length) item.homographs = homographs
+    if (typed[w.id]?.also?.length) item.also = typed[w.id].also
+    if (typed[w.id]?.others?.length) item.others = typed[w.id].others
+    if (after[w.id]) item.after = after[w.id]
     // Other spellings (any level) that sound the same: not valid wrong options for a kanji-writing question.
     const spellings = [
       ...new Set(
@@ -262,6 +269,8 @@ if (existsSync(join(kanjiDir, 'base.json'))) {
         const f = join(DATA, 'vocab', `${lower(l)}.json`)
         return existsSync(f) ? readJson<VocabItem[]>(f) : []
       })
+    // content/kanji/alone.json: readings of the kanji as a word of its own that are not among those shown (judged).
+    const alone = readJson<Record<string, string[]>>(join(CONTENT, 'kanji', 'alone.json'))
     const kanji: Kanji[] = kanjiLayout(notes.kanji, wordChars()).map(({ kanji: n, lesson, extra }) => {
       const b = base.get(n.char)
       if (!b) throw new Error(`kanji ${n.char} is in notes.json but not in base.json`)
@@ -281,6 +290,7 @@ if (existsSync(join(kanjiDir, 'base.json'))) {
       if (extra) k.extra = true
       if (n.tw) k.tw = n.tw
       if (n.note) k.note = n.note
+      if (alone[n.char]) k.alone = alone[n.char]
       return k
     })
     const missing = [...base.keys()].filter((c) => !notes.kanji.some((n) => n.char === c))

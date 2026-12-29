@@ -5,6 +5,7 @@ import { useLang, useT, type Key, type T } from '../i18n/index.ts'
 import { FORM_JA, type ConjForm } from '../lib/conjugate.ts'
 import { hasKanji, stripFurigana, wordFurigana } from '../lib/furigana.ts'
 import { normalizeKana } from '../lib/kana.ts'
+import { isOtherReading } from '../lib/practiceGen.ts'
 import { mulberry32, shuffle } from '../lib/rng.ts'
 import { listeningView } from '../lib/reading.ts'
 import { speak, useCanListen } from '../lib/speech.ts'
@@ -433,6 +434,17 @@ export function TypeView({
     onChange?.(el.value)
   }
   const instructionId = `${formId}-do`
+  const meaning = q.meaning ?? (item && meaningText(item))
+  // A reading that these characters have as another word was typed: it is not wrong, and the field is free for the next try.
+  const [again, setAgain] = useState(false)
+  const submit = (value: string) => {
+    if (onChange || !isOtherReading(q, value)) return onSubmit(value)
+    setAgain(true)
+    if (input.current) input.current.value = ''
+    setTyped('')
+    setCaret(0)
+    input.current?.focus()
+  }
   return (
     <form
       id={formId}
@@ -441,7 +453,7 @@ export function TypeView({
         e.preventDefault()
         const value = input.current?.value ?? ''
         // Blank, or only invisible zero-width characters: not an answer.
-        if (!revealed && (digitInput ? /\d/.test(value.normalize('NFKC')) : normalizeKana(value))) onSubmit(value)
+        if (!revealed && (digitInput ? /\d/.test(value.normalize('NFKC')) : normalizeKana(value))) submit(value)
       }}
       // The text and the blank are a way into the field too. (Without its sound a dictation shows the word, and the squares
       // move down: a tap on its way to them lands on the text.) Not at the end of marking some text.
@@ -487,7 +499,11 @@ export function TypeView({
               {fitsSquares(q.word) ? <WordSquares text={q.word} furigana={q.form ? undefined : 'never'} /> : <Ja block text={q.word} furigana={q.form ? undefined : 'never'} className="q-text" />}
             </div>
           )}
-          {item && <Loc text={meaningText(item)} block className="mt-1 text-soft" />}
+          {meaning && (
+            <div data-testid="type-meaning">
+              <Loc text={meaning} block className="mt-1 text-soft" />
+            </div>
+          )}
         </div>
       )}
       <TypedSquares value={typed} caret={caret} state={!revealed || correct === undefined ? undefined : correct ? 'right' : 'wrong'} closed={revealed}>
@@ -516,6 +532,13 @@ export function TypeView({
           aria-labelledby={instructionId}
         />
       </TypedSquares>
+      <div role="status" data-testid="other-reading">
+        {again && !revealed && meaning && (
+          <p className="measure mt-3 font-semibold text-act">
+            <LangText lang={lang}>{t('q.type.other', { meaning: meaning[lang === 'en' ? 'en' : 'zhHant'] })}</LangText>
+          </p>
+        )}
+      </div>
       {!revealed && (
         <Under>
           {!onChange && (

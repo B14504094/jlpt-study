@@ -59,13 +59,14 @@ export function kanjiOwnReadingQuestion(k: Kanji, rng: Rng): McQuestion | undefi
  * Type a reading of the kanji (音讀 or 訓讀): any of its readings counts, a kun reading with or without its
  * okurigana (た.べる: た or たべる). For readers of Chinese, who know the kanji and learn only how it is read.
  */
-export function kanjiTypedReadingQuestion(k: Pick<Kanji, 'id' | 'char' | 'on' | 'kun'>): TypeQuestion | undefined {
+export function kanjiTypedReadingQuestion(k: Pick<Kanji, 'id' | 'char' | 'on' | 'kun' | 'alone'>): TypeQuestion | undefined {
   const all = [
     ...k.on.map((r) => toHiragana(r.replace(/-/g, ''))),
     ...k.kun.flatMap((r) => {
       const bare = r.replace(/-/g, '')
       return bare.includes('.') ? [bare.split('.')[0], bare.replace('.', '')] : [bare]
     }),
+    ...(k.alone ?? []),
   ].filter(Boolean)
   const readings = [...new Set(all)]
   if (!readings.length) return undefined

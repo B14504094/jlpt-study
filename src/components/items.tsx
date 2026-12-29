@@ -120,6 +120,17 @@ export function WordNotes({ item }: { item: VocabItem | OldWord }) {
           </>
         )}
       </p>
+      {item.after && (
+        <p data-testid="sound-change">
+          {labelled(lang, t(/^\{[一二三四五六七八九十百千万]+\|/.test(item.after[0]) ? 'lesson.after.number' : 'lesson.after.word'))}
+          {item.after.map((w, i) => (
+            <span key={w}>
+              {i > 0 && '、'}
+              <Ja text={w} />
+            </span>
+          ))}
+        </p>
+      )}
     </div>
   )
 }

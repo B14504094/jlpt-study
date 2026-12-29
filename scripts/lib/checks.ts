@@ -2,6 +2,7 @@
  * Content checks shared by `data:check` (one authored batch) and `validate`
  * (everything under src/data). Each function returns a list of problems.
  */
+import { exampleReadingProblem } from './exampleReading.ts'
 import { KANJI_TAGS, type KanjiTag } from '../../src/lib/readerPath.ts'
 import * as OpenCC from 'opencc-js'
 import { toKana } from 'wanakana'
@@ -163,6 +164,11 @@ export function authoredVocabProblems(
 }
 
 export function vocabItemProblems(v: VocabItem): string[] {
+  const said = exampleReadingProblem(v)
+  return [...itemProblems(v), ...(said ? [said] : [])]
+}
+
+function itemProblems(v: VocabItem): string[] {
   const out: string[] = []
   v.meanings.zhHant.forEach((m, i) => out.push(...zhProblems(`meanings.zhHant[${i}]`, m, false)))
   out.push(...zhProblems('example.zhHant', v.example.zhHant, false))

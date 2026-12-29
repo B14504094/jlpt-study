@@ -66,6 +66,15 @@ export const VocabItemSchema = z.strictObject({
    */
   homographs: z.array(text).optional(),
   /**
+   * Typing the reading of the word shown alone with its meaning (content/vocab/typed.json, judged): `also` are readings of
+   * the same characters that fit that meaning as well (in a sentence only one of them may be right); `others` belong to
+   * another word or meaning: they are not counted as wrong, the learner tries again.
+   */
+  also: z.array(text).optional(),
+  others: z.array(text).optional(),
+  /** Where the word is said in another way after a number or another word: 三歩 さんぽ (furigana markup), shown on its card. */
+  after: z.array(text).optional(),
+  /**
    * Other written forms (any level) that have the same reading as this word and are other
    * vocabulary items, e.g. 測る / 計る / 量る. Derived by the merge; never offered as wrong spellings.
    */
@@ -660,6 +669,8 @@ export const KanjiSchema = z.strictObject({
   extra: z.literal(true).optional(),
   /** How the form or the meaning differs from Chinese. */
   note: LocalizedSchema.optional(),
+  /** Words written with this kanji alone whose reading is not among `on` and `kun`: right as well when a reading is typed. */
+  alone: z.array(text).optional(),
   /** Words of this level that contain the kanji. */
   compounds: z.array(vocabId),
 })
@@ -671,7 +682,7 @@ export type KanjiWord = Pick<VocabItem, 'id' | 'level' | 'lesson' | 'word' | 're
  * What a question on the kanji uses of the word beside that: its sentence, its other readings, and the judged readings and
  * spellings. A word with the kanji that its page does not show has everything here.
  */
-export type KanjiWordRest = Pick<VocabItem, 'example' | 'readings' | 'checked'> & Partial<KanjiWord>
+export type KanjiWordRest = Pick<VocabItem, 'example' | 'readings' | 'also' | 'others' | 'checked'> & Partial<KanjiWord>
 
 /** A word written with the same characters as a Chinese word but meaning something else. */
 export const FalseFriendSchema = z.strictObject({

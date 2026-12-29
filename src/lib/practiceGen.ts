@@ -163,6 +163,9 @@ export function checkTyped(q: TypeQuestion, input: string): boolean {
   return checkReading(input, q.reading, [...(q.accept ?? [q.word]), ...also])
 }
 
+/** Not the reading asked for, but one that the same characters have as another word (後 ご for あと). */
+export const isOtherReading = (q: TypeQuestion, input: string): boolean => !!q.others?.length && !checkTyped(q, input) && checkReading(input, q.others[0], q.others.slice(1))
+
 // ---------- 1. dictation ----------
 
 /** Hear a word, type it in kana. */

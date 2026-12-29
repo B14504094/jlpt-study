@@ -7,7 +7,7 @@
  * prints a count table per level and exits non-zero on any problem.
  */
 import { mainLessons, wordChars } from './lib/kanjiLayout.ts'
-import { readingOf, stripFurigana } from '../src/lib/furigana.ts'
+import { hasKanji, readingOf, stripFurigana } from '../src/lib/furigana.ts'
 import { differs, readWithProblems } from '../src/lib/readerPath.ts'
 import { basename, join } from 'node:path'
 import { pathStepKey } from '../src/lib/path.ts'
@@ -435,6 +435,31 @@ for (const file of listJson(join(DATA, 'path'))) {
     const parsed = z.record(z.string(), z.array(z.string().regex(/^[ぁ-ゟー]+$/, 'not hiragana')).min(1)).safeParse(readJson(file))
     if (!parsed.success) add('content/vocab/readings.json', '', zodProblems(parsed.error))
     else for (const id of Object.keys(parsed.data)) if (!ids.has(id)) add('content/vocab/readings.json', id, ['unknown vocabulary id'])
+  }
+  // content/vocab/typed.json (judged): what else is right when the word is typed, and what belongs to another word.
+  {
+    const words = new Map([...vocab.values()].flat().map((v) => [v.id, v]))
+    const kana = z.array(z.string().regex(/^[ぁ-ゟー]+$/, 'not hiragana')).min(1)
+    const parsed = z.record(z.string(), z.strictObject({ also: kana.optional(), others: kana.optional() })).safeParse(readJson(join(CONTENT, 'vocab', 'typed.json')))
+    if (!parsed.success) add('content/vocab/typed.json', '', zodProblems(parsed.error))
+    else {
+      for (const [id, { also = [], others = [] }] of Object.entries(parsed.data)) {
+        const v = words.get(id)
+        if (!v) add('content/vocab/typed.json', id, ['unknown vocabulary id'])
+        else {
+          const twice = [v.reading.replace(/〜/g, ''), ...(v.readings ?? []), ...also, ...others].filter((r, i, all) => all.indexOf(r) !== i)
+          if (twice.length) add('content/vocab/typed.json', id, [`${v.word}: ${twice.join('、')} is there twice`])
+        }
+      }
+      // Two words written the same way: is the reading of the other one right as well, or is it another word? Judged, never guessed.
+      for (const v of words.values()) {
+        const known = [...(parsed.data[v.id]?.also ?? []), ...(parsed.data[v.id]?.others ?? [])]
+        const open = hasKanji(v.word) ? (v.homographs ?? []).filter((r) => !known.includes(r)) : []
+        if (open.length) add('content/vocab/typed.json', v.id, [`${v.word}（${v.reading}）: is ${open.join('、')} right too when it is typed, or another word? (scripts/judge/PROMPT-TYPED.md)`])
+      }
+    }
+    for (const [id, markups] of Object.entries(readJson<Record<string, string[]>>(join(CONTENT, 'vocab', 'after.json'))))
+      if (!words.get(id)?.after || markups.some((m) => readingOf(m) === stripFurigana(m))) add('content/vocab/after.json', id, ['unknown vocabulary id, or an example without furigana'])
   }
   const spellingsFile = join(CONTENT, 'vocab', 'spellings.json')
   if (existsSync(spellingsFile)) {

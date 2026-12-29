@@ -198,6 +198,10 @@ export interface TypeQuestion extends QBase {
   sentence?: Txt
   /** Shown under the sentence: its meaning, or the word to use. */
   hint?: Localized
+  /** Typed reading: what the word means, shown under it (a kanji lesson asks for words too: the question is the kanji's). */
+  meaning?: Localized
+  /** Typed reading: readings of the same characters for another word or meaning. Not wrong: the learner tries again. */
+  others?: string[]
   /** Transform: the form asked for, in the learner's language. */
   target?: Localized
   /** Typed cloze: the word whose form goes in the blank (furigana markup) … */
