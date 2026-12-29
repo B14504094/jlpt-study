@@ -47,8 +47,9 @@ Tag `before-na-labels` = f26d27d2 (live). Judging files: `.judge/p9/` (not in gi
   - The words that keep な and also take の stay in the adjective drills (`drillable`); 楽しみ, クラシック, 密, 安静, にわか are な but not drilled.
   - 確か, 高度, 感心, いたずら, おしゃべり: the meaning for their な use added. `n5-t-022` question 1 rewritten: a reader of Chinese could
     answer the old one from the kanji alone.
-- [ ] Live, live smoke suite
-- [ ] Report
+- [x] Live as 2206b7f2, live smoke suite 58 of 58 (2026-12-30). The full check found one more place with the code: the names of tables,
+  which only a screen reader reads (`SideScroll` strips it now).
+- [x] Report
 
 ## NINE FIXES (received 2026-12-29, after 70a7a33 went live)
 
