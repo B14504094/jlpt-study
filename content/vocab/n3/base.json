@@ -355,10 +355,8 @@
     "reading": "しかく",
     "pos": [
       "n",
-      "adj-na",
       "adj-no"
     ],
-    "adjType": "na",
     "en": [
       "quadrilateral",
       "square"
@@ -417,10 +415,8 @@
     "reading": "じき",
     "pos": [
       "n",
-      "adj-na",
       "adv"
     ],
-    "adjType": "na",
     "en": [
       "soon",
       "in a moment",
@@ -670,7 +666,8 @@
     "reading": "しぜん",
     "pos": [
       "n",
-      "adj-na"
+      "adj-na",
+      "adj-no"
     ],
     "adjType": "na",
     "en": [
@@ -1428,8 +1425,7 @@
     "word": "周囲",
     "reading": "しゅうい",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "surroundings",
@@ -2569,8 +2565,7 @@
     "word": "食卓",
     "reading": "しょくたく",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "dining table"
@@ -3007,8 +3002,7 @@
     "word": "人種",
     "reading": "じんしゅ",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "race (of people)"
@@ -3331,8 +3325,7 @@
     "pos": [
       "n",
       "vs",
-      "vt",
-      "adj-no"
+      "vt"
     ],
     "verbGroup": 3,
     "en": [
@@ -3366,8 +3359,7 @@
     "word": "睡眠",
     "reading": "すいみん",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "sleep"
@@ -4033,8 +4025,7 @@
     "word": "世紀",
     "reading": "せいき",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "century",
@@ -4611,8 +4602,7 @@
     "word": "愛情",
     "reading": "あいじょう",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "love",
@@ -4690,11 +4680,9 @@
     "reading": "あいにく",
     "pos": [
       "n",
-      "adj-na",
       "adj-no",
       "adv"
     ],
-    "adjType": "na",
     "en": [
       "unfortunately",
       "sorry, but ..."
@@ -4725,9 +4713,8 @@
     "reading": "アウト",
     "pos": [
       "n",
-      "adj-na"
+      "adj-no"
     ],
-    "adjType": "na",
     "en": [
       "out (of a ball; in tennis, etc.)",
       "outside the line",
@@ -5069,10 +5056,8 @@
     "reading": "あたりまえ",
     "pos": [
       "n",
-      "adj-na",
       "adj-no"
     ],
-    "adjType": "na",
     "en": [
       "usual",
       "common",
@@ -5941,13 +5926,16 @@
     "pos": [
       "n",
       "vs",
-      "vi"
+      "vi",
+      "adj-na"
     ],
     "verbGroup": 3,
+    "adjType": "na",
     "en": [
       "mischief",
       "prank",
-      "trick"
+      "trick",
+      "mischievous"
     ],
     "hint": "trick, practical joke",
     "jmdictId": "1151580"
@@ -6709,8 +6697,7 @@
     "pos": [
       "n",
       "vs",
-      "vt",
-      "adj-no"
+      "vt"
     ],
     "verbGroup": 3,
     "en": [
@@ -7176,8 +7163,7 @@
     "reading": "うわさ",
     "pos": [
       "n",
-      "vs",
-      "adj-no"
+      "vs"
     ],
     "verbGroup": 3,
     "en": [
@@ -7223,10 +7209,8 @@
     "reading": "えいえん",
     "pos": [
       "n",
-      "adj-na",
       "adj-no"
     ],
-    "adjType": "na",
     "en": [
       "eternity",
       "perpetuity",
@@ -7241,10 +7225,8 @@
     "reading": "えいきゅう",
     "pos": [
       "n",
-      "adj-na",
       "adj-no"
     ],
-    "adjType": "na",
     "en": [
       "eternity",
       "permanence",
@@ -7514,8 +7496,7 @@
     "word": "老い",
     "reading": "おい",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "old age",
@@ -7928,13 +7909,16 @@
     "pos": [
       "n",
       "vs",
-      "vt"
+      "vt",
+      "adj-na"
     ],
     "verbGroup": 3,
+    "adjType": "na",
     "en": [
       "chattering",
       "talk",
-      "idle talk"
+      "idle talk",
+      "talkative"
     ],
     "hint": "chattering, talk",
     "alt": [
@@ -8032,7 +8016,6 @@
     "reading": "おたがい",
     "pos": [
       "n",
-      "adj-no",
       "adv"
     ],
     "en": [
@@ -8583,8 +8566,7 @@
     "word": "海外",
     "reading": "かいがい",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "foreign",
@@ -8600,8 +8582,7 @@
     "reading": "かいけい",
     "pos": [
       "n",
-      "vs",
-      "adj-no"
+      "vs"
     ],
     "verbGroup": 3,
     "en": [
@@ -9732,8 +9713,7 @@
     "word": "楽器",
     "reading": "がっき",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "musical instrument"
@@ -9893,11 +9873,9 @@
     "word": "かなり",
     "reading": "かなり",
     "pos": [
-      "adj-na",
       "adj-no",
       "adv"
     ],
-    "adjType": "na",
     "en": [
       "considerably",
       "fairly",
@@ -10523,8 +10501,7 @@
     "word": "感情",
     "reading": "かんじょう",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "emotion",
@@ -10558,12 +10535,15 @@
     "pos": [
       "n",
       "vs",
-      "vi"
+      "vi",
+      "adj-na"
     ],
     "verbGroup": 3,
+    "adjType": "na",
     "en": [
       "admiration",
-      "being impressed"
+      "being impressed",
+      "admirable"
     ],
     "hint": "admiration",
     "jmdictId": "1212450"
@@ -10622,8 +10602,7 @@
     "reading": "かんぜん",
     "pos": [
       "n",
-      "adj-na",
-      "adj-no"
+      "adj-na"
     ],
     "adjType": "na",
     "en": [
@@ -11317,8 +11296,7 @@
     "word": "決まり",
     "reading": "きまり",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "settlement",
@@ -11380,9 +11358,8 @@
     "reading": "ぎもん",
     "pos": [
       "n",
-      "adj-na"
+      "adj-no"
     ],
-    "adjType": "na",
     "en": [
       "doubt",
       "question",
@@ -11397,10 +11374,8 @@
     "reading": "ぎゃく",
     "pos": [
       "n",
-      "adj-na",
       "adj-no"
     ],
-    "adjType": "na",
     "en": [
       "reverse",
       "opposite"
@@ -11592,8 +11567,7 @@
     "pos": [
       "n",
       "vs",
-      "vi",
-      "adj-no"
+      "vi"
     ],
     "verbGroup": 3,
     "en": [
@@ -11758,10 +11732,8 @@
     "reading": "きょうつう",
     "pos": [
       "n",
-      "adj-na",
       "adj-no"
     ],
-    "adjType": "na",
     "en": [
       "common",
       "shared",
@@ -12090,8 +12062,7 @@
     "word": "金銭",
     "reading": "きんせん",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "money",
@@ -12530,7 +12501,8 @@
     "reading": "クラシック",
     "pos": [
       "n",
-      "adj-na"
+      "adj-na",
+      "adj-no"
     ],
     "adjType": "na",
     "en": [
@@ -12700,7 +12672,6 @@
     "reading": "くれ",
     "pos": [
       "n",
-      "adj-no",
       "adv",
       "suf"
     ],
@@ -13397,8 +13368,7 @@
     "word": "限界",
     "reading": "げんかい",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "limit",
@@ -13518,8 +13488,7 @@
     "word": "現状",
     "reading": "げんじょう",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "present condition",
@@ -13763,8 +13732,7 @@
     "word": "効果",
     "reading": "こうか",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "effect",
@@ -14076,8 +14044,7 @@
     "pos": [
       "n",
       "vs",
-      "vi",
-      "adj-no"
+      "vi"
     ],
     "verbGroup": 3,
     "en": [
@@ -14456,8 +14423,7 @@
     "word": "穀物",
     "reading": "こくもつ",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "grain",
@@ -14945,8 +14911,7 @@
     "pos": [
       "n",
       "vs",
-      "vi",
-      "adj-no"
+      "vi"
     ],
     "verbGroup": 3,
     "en": [
@@ -15030,10 +14995,8 @@
     "reading": "さいこう",
     "pos": [
       "n",
-      "adj-na",
       "adj-no"
     ],
-    "adjType": "na",
     "en": [
       "highest",
       "maximum",
@@ -15125,8 +15088,7 @@
     "word": "裁判",
     "reading": "さいばん",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "trial",
@@ -15156,8 +15118,10 @@
     "reading": "さいわい",
     "pos": [
       "n",
+      "adj-na",
       "adv"
     ],
+    "adjType": "na",
     "en": [
       "luckily",
       "fortunately"
@@ -15832,8 +15796,7 @@
     "word": "味方",
     "reading": "みかた",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "friend",
@@ -16284,8 +16247,7 @@
     "reading": "むちゅう",
     "pos": [
       "n",
-      "adj-na",
-      "adj-no"
+      "adj-na"
     ],
     "adjType": "na",
     "en": [
@@ -17909,7 +17871,8 @@
     "reading": "よぶん",
     "pos": [
       "n",
-      "adj-na"
+      "adj-na",
+      "adj-no"
     ],
     "adjType": "na",
     "en": [
@@ -18729,8 +18692,11 @@
     "word": "わずか",
     "reading": "わずか",
     "pos": [
+      "adj-na",
+      "adj-no",
       "adv"
     ],
+    "adjType": "na",
     "en": [
       "only",
       "just",
@@ -18964,10 +18930,8 @@
     "word": "異",
     "reading": "い",
     "pos": [
-      "n",
-      "adj-na"
+      "n"
     ],
-    "adjType": "na",
     "en": [
       "difference (of opinion)"
     ],
@@ -19040,8 +19004,7 @@
     "word": "意地",
     "reading": "いじ",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "stubbornness",
@@ -19563,8 +19526,7 @@
     "word": "慣行",
     "reading": "かんこう",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "customary practice",
@@ -19993,8 +19955,7 @@
     "pos": [
       "n",
       "vs",
-      "vi",
-      "adj-no"
+      "vi"
     ],
     "verbGroup": 3,
     "en": [
@@ -20028,8 +19989,7 @@
     "pos": [
       "n",
       "vs",
-      "vt",
-      "adj-no"
+      "vt"
     ],
     "verbGroup": 3,
     "en": [
@@ -20404,8 +20364,7 @@
     "pos": [
       "n",
       "vs",
-      "vt",
-      "adj-no"
+      "vt"
     ],
     "verbGroup": 3,
     "en": [
@@ -20540,7 +20499,6 @@
     "reading": "ぜんたい",
     "pos": [
       "n",
-      "adj-no",
       "adv"
     ],
     "en": [
@@ -20704,8 +20662,11 @@
     "word": "相当",
     "reading": "そうとう",
     "pos": [
+      "adj-na",
+      "adj-no",
       "adv"
     ],
+    "adjType": "na",
     "en": [
       "considerably",
       "rather",
@@ -20831,6 +20792,7 @@
     "reading": "そっくり",
     "pos": [
       "adj-na",
+      "adj-no",
       "adv"
     ],
     "adjType": "na",
@@ -21202,10 +21164,9 @@
     "reading": "だい",
     "pos": [
       "n",
-      "adj-na",
+      "adj-no",
       "pref"
     ],
-    "adjType": "na",
     "en": [
       "large",
       "big",
@@ -21340,8 +21301,7 @@
     "word": "大使",
     "reading": "たいし",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "ambassador"
@@ -21382,8 +21342,7 @@
     "word": "対象",
     "reading": "たいしょう",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "target",
@@ -21645,8 +21604,7 @@
     "word": "大陸",
     "reading": "たいりく",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "continent"
@@ -21704,8 +21662,7 @@
     "word": "互い",
     "reading": "たがい",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "each other",
@@ -22310,10 +22267,8 @@
     "reading": "たま",
     "pos": [
       "n",
-      "adj-na",
       "adj-no"
     ],
-    "adjType": "na",
     "en": [
       "occasional",
       "infrequent",
@@ -23118,8 +23073,7 @@
     "word": "中心",
     "reading": "ちゅうしん",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "center",
@@ -23218,8 +23172,7 @@
     "word": "頂上",
     "reading": "ちょうじょう",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "top",
@@ -23271,11 +23224,9 @@
     "reading": "ちょくせつ",
     "pos": [
       "n",
-      "adj-na",
       "adj-no",
       "adv"
     ],
-    "adjType": "na",
     "en": [
       "direct",
       "immediate",
@@ -23869,11 +23820,8 @@
     "word": "罪",
     "reading": "つみ",
     "pos": [
-      "n",
-      "adj-na",
-      "adj-no"
+      "n"
     ],
-    "adjType": "na",
     "en": [
       "crime",
       "sin",
@@ -24265,8 +24213,7 @@
     "reading": "てきど",
     "pos": [
       "n",
-      "adj-na",
-      "adj-no"
+      "adj-na"
     ],
     "adjType": "na",
     "en": [
@@ -24608,10 +24555,8 @@
     "word": "同一",
     "reading": "どういつ",
     "pos": [
-      "adj-na",
       "adj-no"
     ],
-    "adjType": "na",
     "en": [
       "identical",
       "same",
@@ -24855,8 +24800,7 @@
     "word": "都会",
     "reading": "とかい",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "city"
@@ -25149,8 +25093,7 @@
     "word": "都市",
     "reading": "とし",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "town",
@@ -25191,8 +25134,7 @@
     "word": "年寄り",
     "reading": "としより",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "old person",
@@ -25258,11 +25200,9 @@
     "word": "突然",
     "reading": "とつぜん",
     "pos": [
-      "adj-na",
       "adj-no",
       "adv"
     ],
-    "adjType": "na",
     "en": [
       "abrupt",
       "sudden",
@@ -26645,8 +26585,7 @@
     "word": "農民",
     "reading": "のうみん",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "farmer",
@@ -26835,7 +26774,6 @@
     "reading": "のち",
     "pos": [
       "n",
-      "adj-no",
       "adv"
     ],
     "en": [
@@ -27201,8 +27139,10 @@
     "word": "ばか",
     "reading": "ばか",
     "pos": [
-      "n"
+      "n",
+      "adj-na"
     ],
+    "adjType": "na",
     "en": [
       "idiot",
       "moron",
@@ -28299,7 +28239,8 @@
     "word": "非常",
     "reading": "ひじょう",
     "pos": [
-      "adj-na"
+      "adj-na",
+      "adj-no"
     ],
     "adjType": "na",
     "en": [
@@ -28398,9 +28339,12 @@
     "reading": "ぴったり",
     "pos": [
       "vs",
+      "adj-na",
+      "adj-no",
       "adv"
     ],
     "verbGroup": 3,
+    "adjType": "na",
     "en": [
       "exactly",
       "precisely"
@@ -28580,10 +28524,8 @@
     "reading": "ひみつ",
     "pos": [
       "n",
-      "adj-na",
       "adj-no"
     ],
-    "adjType": "na",
     "en": [
       "secret",
       "secrecy",
@@ -28777,8 +28719,7 @@
     "word": "表面",
     "reading": "ひょうめん",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "surface",
@@ -28950,8 +28891,7 @@
     "word": "風景",
     "reading": "ふうけい",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "scenery",
@@ -28998,11 +28938,9 @@
     "reading": "ふか",
     "pos": [
       "n",
-      "adj-na",
       "adj-no",
       "suf"
     ],
-    "adjType": "na",
     "en": [
       "wrong",
       "bad",
@@ -29162,7 +29100,8 @@
     "reading": "ぶじ",
     "pos": [
       "n",
-      "adj-na"
+      "adj-na",
+      "adj-no"
     ],
     "adjType": "na",
     "en": [
@@ -29246,8 +29185,7 @@
     "reading": "ふせい",
     "pos": [
       "n",
-      "adj-na",
-      "adj-no"
+      "adj-na"
     ],
     "adjType": "na",
     "en": [
@@ -29282,10 +29220,9 @@
       "n",
       "vs",
       "vi",
-      "adj-na"
+      "adj-no"
     ],
     "verbGroup": 3,
-    "adjType": "na",
     "en": [
       "insufficiency",
       "deficiency",
@@ -29533,11 +29470,8 @@
     "word": "不平",
     "reading": "ふへい",
     "pos": [
-      "n",
-      "adj-na",
-      "adj-no"
+      "n"
     ],
-    "adjType": "na",
     "en": [
       "discontent",
       "dissatisfaction",
@@ -30080,11 +30014,9 @@
     "pos": [
       "n",
       "vs",
-      "vi",
-      "adj-na"
+      "vi"
     ],
     "verbGroup": 3,
-    "adjType": "na",
     "en": [
       "adventure",
       "venture",
@@ -30213,8 +30145,7 @@
     "pos": [
       "n",
       "vs",
-      "vt",
-      "adj-no"
+      "vt"
     ],
     "verbGroup": 3,
     "en": [
@@ -30506,10 +30437,8 @@
     "reading": "ほんと",
     "pos": [
       "n",
-      "adj-na",
       "adj-no"
     ],
-    "adjType": "na",
     "en": [
       "truth",
       "reality",
@@ -31319,8 +31248,7 @@
     "word": "自己",
     "reading": "じこ",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "self",
@@ -31681,8 +31609,7 @@
     "word": "真理",
     "reading": "しんり",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "truth"
@@ -31745,10 +31672,8 @@
     "reading": "せいき",
     "pos": [
       "n",
-      "adj-na",
       "adj-no"
     ],
-    "adjType": "na",
     "en": [
       "regular",
       "normal",
@@ -32031,8 +31956,7 @@
     "pos": [
       "n",
       "vs",
-      "vt",
-      "adj-no"
+      "vt"
     ],
     "verbGroup": 3,
     "en": [
@@ -32546,10 +32470,8 @@
     "word": "当然",
     "reading": "とうぜん",
     "pos": [
-      "adj-na",
       "adj-no"
     ],
-    "adjType": "na",
     "en": [
       "natural",
       "right",
@@ -32899,8 +32821,7 @@
     "word": "非行",
     "reading": "ひこう",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "delinquency",
@@ -33300,8 +33221,7 @@
     "pos": [
       "n",
       "vs",
-      "vt",
-      "adj-no"
+      "vt"
     ],
     "verbGroup": 3,
     "en": [

@@ -71,10 +71,9 @@
     "reading": "たいてい",
     "pos": [
       "n",
-      "adj-na",
+      "adj-no",
       "adv"
     ],
-    "adjType": "na",
     "en": [
       "mostly",
       "ordinarily",
@@ -955,6 +954,7 @@
     "pos": [
       "n",
       "adj-na",
+      "adj-no",
       "adv"
     ],
     "adjType": "na",
@@ -1753,8 +1753,7 @@
     "word": "親",
     "reading": "おや",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "parent",
@@ -2005,8 +2004,7 @@
     "word": "季節",
     "reading": "きせつ",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "season",
@@ -2843,12 +2841,9 @@
     "pos": [
       "n",
       "vs",
-      "vi",
-      "adj-na",
-      "adj-no"
+      "vi"
     ],
     "verbGroup": 3,
-    "adjType": "na",
     "en": [
       "sleeping in late",
       "oversleeping"
@@ -3986,12 +3981,15 @@
     "word": "確か",
     "reading": "たしか",
     "pos": [
+      "adj-na",
       "adv"
     ],
+    "adjType": "na",
     "en": [
       "If I'm not mistaken",
       "If I remember correctly",
-      "If I remember rightly"
+      "certain",
+      "sure"
     ],
     "hint": "if I remember correctly; certain, definite",
     "jmdictId": "1596930"
@@ -4079,9 +4077,11 @@
       "n",
       "vs",
       "vi",
-      "vt"
+      "vt",
+      "adj-na"
     ],
     "verbGroup": 3,
+    "adjType": "na",
     "en": [
       "exceeding",
       "going over",
@@ -4739,11 +4739,9 @@
       "n",
       "vs",
       "vi",
-      "adj-na",
       "adj-no"
     ],
     "verbGroup": 3,
-    "adjType": "na",
     "en": [
       "opposition",
       "resistance",
@@ -4919,8 +4917,7 @@
     "pos": [
       "n",
       "vs",
-      "vt",
-      "adj-no"
+      "vt"
     ],
     "verbGroup": 3,
     "en": [
@@ -5501,11 +5498,9 @@
     "reading": "いっぱい",
     "pos": [
       "n",
-      "adj-na",
       "adj-no",
       "suf"
     ],
-    "adjType": "na",
     "en": [
       "full",
       "filled (with)",
@@ -5791,8 +5786,7 @@
     "word": "国際",
     "reading": "こくさい",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "international"
@@ -6022,10 +6016,9 @@
     "word": "なかなか",
     "reading": "なかなか",
     "pos": [
-      "adj-na",
+      "adj-no",
       "adv"
     ],
-    "adjType": "na",
     "en": [
       "very",
       "considerably",
@@ -7662,10 +7655,8 @@
     "word": "普通",
     "reading": "ふつう",
     "pos": [
-      "adj-na",
       "adj-no"
     ],
-    "adjType": "na",
     "en": [
       "normal",
       "ordinary",
@@ -8088,11 +8079,9 @@
     "reading": "ひさしぶり",
     "pos": [
       "n",
-      "adj-na",
       "adj-no",
       "exp"
     ],
-    "adjType": "na",
     "en": [
       "a long time (since the last time)",
       "first in a long time",
@@ -10151,7 +10140,8 @@
     "word": "急",
     "reading": "きゅう",
     "pos": [
-      "adj-na"
+      "adj-na",
+      "adj-no"
     ],
     "adjType": "na",
     "en": [
@@ -10271,8 +10261,10 @@
     "word": "ソフト",
     "reading": "ソフト",
     "pos": [
-      "n"
+      "n",
+      "adj-na"
     ],
+    "adjType": "na",
     "en": [
       "soft hat",
       "felt hat"

@@ -458,7 +458,9 @@ describe('only what cannot be argued about', () => {
   })
 
   it('asks nothing about nouns that are not used as verbs or adjectives, nor the group of a verb with two', () => {
-    for (const w of ['原因', '科学', '冒険', '人柄', '在庫']) expect(one(w), w).toBeUndefined()
+    for (const w of ['原因', '科学', '人柄', '在庫', '本当', '楽しみ']) expect(one(w), w).toBeUndefined()
+    // A する verb, not an adjective.
+    expect(one('冒険')).toMatchObject({ word: '冒険する', group: 3 })
     for (const w of ['いる', '得る', '愛する', 'いらっしゃる', 'ふける']) {
       const v = every.find((x) => x.word === w)!
       const c = drillable(v)!

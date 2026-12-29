@@ -62,14 +62,10 @@ export function baseItemId(id: string): string {
 const DUAL_CLASS: ReadonlySet<string> = new Set(['湿気る'])
 
 /**
- * Entries the dictionary marks with な that are not used as an adjective of their own (冒険な): the judges would not accept
- * them, so nothing is asked about how they conjugate. (Nouns that are no する verbs lose the label: content/vocab/labels.json.)
+ * な-adjectives whose forms the judges would not accept in a drill, because the word is mostly a noun: 楽しみだった. (Words that
+ * are no な-adjectives at all, or no する verbs, do not have the label: content/vocab/labels.json.)
  */
-const NOT_INFLECTED: ReadonlySet<string> = new Set(
-  (
-    '違いない 楽しみ クラシック 冒険 疑問 異 密 アウト 不足 ご苦労様 人柄 イコール ぺこぺこ 安静 謙遜 倹約 未練 粉々 台無し ネガ 閉口 むら'
-  ).split(' '),
-)
+const NOT_INFLECTED: ReadonlySet<string> = new Set(['違いない', '楽しみ', 'クラシック', '密', '安静', 'にわか'])
 
 /**
  * Words whose group is not one clear answer: kana that is also a verb of the other group (いる: 居る / 要る), verbs used in
@@ -86,7 +82,7 @@ const AMBIGUOUS_MASU: ReadonlySet<string> = new Set(['足る', '足りる', '降
 /**
  * The dictionary form to drill for an entry, or undefined when the entry is
  * not suitable: suffixes (〜がる), auxiliaries (ない) and words that are mainly
- * adverbs or nouns (たくさん, 大人) are left out.
+ * adverbs (いろいろ) are left out.
  */
 export function drillable(v: VocabItem, as: 'verb' | 'adj' | 'any' = 'any'): Conjugable | undefined {
   if (v.word.includes('〜') || DUAL_CLASS.has(v.word) || NOT_INFLECTED.has(v.word)) return undefined
@@ -96,7 +92,7 @@ export function drillable(v: VocabItem, as: 'verb' | 'adj' | 'any' = 'any'): Con
     return conjugableOf(v, 'verb')
   }
   if (v.adjType !== undefined && as !== 'verb') {
-    const skip = v.adjType === 'i' ? ['aux', 'suf', 'pref'] : ['adv', 'adj-no', 'aux', 'suf', 'pref']
+    const skip = v.adjType === 'i' ? ['aux', 'suf', 'pref'] : ['adv', 'aux', 'suf', 'pref']
     if (v.pos.some((p) => skip.includes(p))) return undefined
     return conjugableOf(v, 'adj')
   }

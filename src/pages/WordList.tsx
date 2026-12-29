@@ -5,6 +5,7 @@ import { availableLevels, loadDocs, parseLevelParam, useLoad, vocabLessonName, t
 import type { Level } from '../data/schema.ts'
 import { useLang, useT, type Key } from '../i18n/index.ts'
 import { JaWords } from '../components/Ja.tsx'
+import { posNames } from '../lib/posNames.ts'
 import {
   COLUMNS,
   DEFAULT_PRINT_COLUMNS,
@@ -204,7 +205,7 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
       case 'meaning':
         return <span lang={lang}>{lang === 'en' ? r.meaning.en : r.meaning.zhHant}</span>
       case 'pos':
-        return r.pos.map((p) => t(`pos.${p}` as Key)).join(lang === 'en' ? ', ' : '、')
+        return posNames(r.pos).map((k) => t(k)).join(lang === 'en' ? ', ' : '、')
       case 'class':
         return r.verbGroup ? t(`conj.group.${r.verbGroup}` as Key) : r.adjType ? t(`conj.group.${r.adjType}` as Key) : null
       case 'strokes':

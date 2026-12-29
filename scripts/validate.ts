@@ -470,7 +470,7 @@ for (const file of listJson(join(DATA, 'path'))) {
     const parsed = labelsSchema.safeParse(readLabels())
     if (!parsed.success) add(LABELS_FILE, '', zodProblems(parsed.error))
     else {
-      const wrong = labelProblems([...vocab.values()].flat(), parsed.data)
+      const wrong = labelProblems([...[...vocab.values()].flat(), ...oldWords], parsed.data)
       if (wrong.length) add(LABELS_FILE, '', wrong)
     }
   }

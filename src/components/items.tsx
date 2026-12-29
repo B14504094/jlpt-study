@@ -5,6 +5,7 @@ import PARTICLES from '../data/particles.json'
 import { labelled, useLang, useT, type Key } from '../i18n/index.ts'
 import { hasKanji, wordFurigana } from '../lib/furigana.ts'
 import { romaji } from '../lib/kana.ts'
+import { posNames } from '../lib/posNames.ts'
 import { meaningText } from '../lib/questions.ts'
 import { conjugableOf } from '../lib/wordClass.ts'
 import type { Mark } from '../lib/types.ts'
@@ -101,7 +102,7 @@ export function WordNotes({ item }: { item: VocabItem | OldWord }) {
   const t = useT()
   const lang = useLang()
   const falseFriend = useSettings((s) => s.reader) === 'chinese' && item.zh === 'false'
-  const notes = [...item.pos.map((p) => t(`pos.${p}` as Key)), ...item.tags.map((tag) => t(`tag.${tag}` as Key))]
+  const notes = [...posNames(item.pos).map((k) => t(k)), ...item.tags.map((tag) => t(`tag.${tag}` as Key))]
   return (
     <div className="word-notes">
       {'now' in item && <OldNote item={item} />}

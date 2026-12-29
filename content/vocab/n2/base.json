@@ -194,6 +194,7 @@
     "reading": "がち",
     "pos": [
       "adj-na",
+      "adj-no",
       "suf"
     ],
     "adjType": "na",
@@ -1935,8 +1936,7 @@
     "word": "足元",
     "reading": "あしもと",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "at one's feet",
@@ -2164,8 +2164,7 @@
     "word": "編み物",
     "reading": "あみもの",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "knitting",
@@ -2566,10 +2565,9 @@
     "word": "イコール",
     "reading": "イコール",
     "pos": [
-      "adj-na",
+      "adj-no",
       "exp"
     ],
-    "adjType": "na",
     "en": [
       "equal",
       "equivalent",
@@ -2659,7 +2657,6 @@
     "word": "一段と",
     "reading": "いちだんと",
     "pos": [
-      "adj-no",
       "adv"
     ],
     "en": [
@@ -3566,8 +3563,7 @@
     "word": "園芸",
     "reading": "えんげい",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "horticulture",
@@ -3581,8 +3577,7 @@
     "word": "演劇",
     "reading": "えんげき",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "drama",
@@ -3597,8 +3592,7 @@
     "word": "円周",
     "reading": "えんしゅう",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "circumference"
@@ -4786,8 +4780,7 @@
     "pos": [
       "n",
       "vs",
-      "vt",
-      "adj-no"
+      "vt"
     ],
     "verbGroup": 3,
     "en": [
@@ -4926,8 +4919,7 @@
     "word": "外部",
     "reading": "がいぶ",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "outside (e.g. of a building)",
@@ -5233,8 +5225,7 @@
     "word": "角度",
     "reading": "かくど",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "angle"
@@ -5372,8 +5363,7 @@
     "word": "火山",
     "reading": "かざん",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "volcano"
@@ -5708,8 +5698,7 @@
     "word": "学級",
     "reading": "がっきゅう",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "(school) class"
@@ -5973,8 +5962,7 @@
     "word": "かみそり",
     "reading": "かみそり",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "razor",
@@ -6662,8 +6650,7 @@
     "word": "基礎",
     "reading": "きそ",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "foundation",
@@ -8226,11 +8213,9 @@
     "pos": [
       "n",
       "vs",
-      "vi",
-      "adj-na"
+      "vi"
     ],
     "verbGroup": 3,
-    "adjType": "na",
     "en": [
       "modesty",
       "humility",
@@ -8299,7 +8284,8 @@
     "reading": "けんめい",
     "pos": [
       "n",
-      "adj-na"
+      "adj-na",
+      "adj-no"
     ],
     "adjType": "na",
     "en": [
@@ -8466,8 +8452,7 @@
     "reading": "こうきゅう",
     "pos": [
       "n",
-      "adj-na",
-      "adj-no"
+      "adj-na"
     ],
     "adjType": "na",
     "en": [
@@ -8580,9 +8565,11 @@
     "reading": "こうしき",
     "pos": [
       "n",
+      "adj-na",
       "adj-no",
       "suf"
     ],
+    "adjType": "na",
     "en": [
       "official",
       "formal",
@@ -8624,8 +8611,7 @@
     "word": "公衆",
     "reading": "こうしゅう",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "the public",
@@ -8813,12 +8799,15 @@
     "word": "高度",
     "reading": "こうど",
     "pos": [
-      "n"
+      "n",
+      "adj-na"
     ],
+    "adjType": "na",
     "en": [
       "altitude",
       "height",
-      "elevation"
+      "advanced",
+      "sophisticated"
     ],
     "hint": "altitude, height; advanced",
     "jmdictId": "1283830"
@@ -8829,8 +8818,7 @@
     "reading": "こうとう",
     "pos": [
       "n",
-      "adj-na",
-      "adj-no"
+      "adj-na"
     ],
     "adjType": "na",
     "en": [
@@ -9062,10 +9050,8 @@
     "word": "ご苦労様",
     "reading": "ごくろうさま",
     "pos": [
-      "adj-na",
       "exp"
     ],
-    "adjType": "na",
     "en": [
       "thank you (for your hard work)",
       "I appreciate your efforts"
@@ -9223,8 +9209,7 @@
     "word": "個体",
     "reading": "こたい",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "individual",
@@ -9673,10 +9658,8 @@
     "word": "最〜",
     "reading": "さい",
     "pos": [
-      "adj-na",
       "pref"
     ],
-    "adjType": "na",
     "en": [
       "the most",
       "the extreme"
@@ -9722,8 +9705,7 @@
     "word": "祭日",
     "reading": "さいじつ",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "national holiday",
@@ -9820,8 +9802,7 @@
     "word": "サイレン",
     "reading": "サイレン",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "siren"
@@ -9835,10 +9816,8 @@
     "reading": "さかさ",
     "pos": [
       "n",
-      "adj-na",
       "adj-no"
     ],
-    "adjType": "na",
     "en": [
       "inverted",
       "upside down",
@@ -9853,10 +9832,8 @@
     "reading": "さかさま",
     "pos": [
       "n",
-      "adj-na",
       "adj-no"
     ],
-    "adjType": "na",
     "en": [
       "inverted",
       "upside down",
@@ -10146,10 +10123,9 @@
     "word": "さすが",
     "reading": "さすが",
     "pos": [
-      "adj-na",
+      "adj-no",
       "adv"
     ],
-    "adjType": "na",
     "en": [
       "as one would expect",
       "just as you'd expect (from)",
@@ -10498,8 +10474,7 @@
     "pos": [
       "n",
       "vs",
-      "vi",
-      "adj-no"
+      "vi"
     ],
     "verbGroup": 3,
     "en": [
@@ -10669,8 +10644,7 @@
     "word": "磁石",
     "reading": "じしゃく",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "magnet"
@@ -11791,8 +11765,7 @@
     "word": "祝日",
     "reading": "しゅくじつ",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "national holiday",
@@ -11931,8 +11904,7 @@
     "word": "主役",
     "reading": "しゅやく",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "leading part",
@@ -12040,8 +12012,7 @@
     "reading": "じゅんすい",
     "pos": [
       "n",
-      "adj-na",
-      "adj-no"
+      "adj-na"
     ],
     "adjType": "na",
     "en": [
@@ -12058,7 +12029,6 @@
     "reading": "しょ",
     "pos": [
       "n",
-      "adj-no",
       "pref",
       "suf"
     ],
@@ -12197,8 +12167,7 @@
     "word": "商業",
     "reading": "しょうぎょう",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "commerce",
@@ -12316,8 +12285,7 @@
     "word": "小数",
     "reading": "しょうすう",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "small number",
@@ -12871,8 +12839,7 @@
     "word": "心身",
     "reading": "しんしん",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "mind and body"
@@ -13026,8 +12993,7 @@
     "word": "森林",
     "reading": "しんりん",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "forest",
@@ -13649,8 +13615,7 @@
     "word": "図表",
     "reading": "ずひょう",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "chart",
@@ -14741,8 +14706,7 @@
     "word": "送別",
     "reading": "そうべつ",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "farewell",
@@ -15280,8 +15244,7 @@
     "word": "大小",
     "reading": "だいしょう",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "size",
@@ -15448,8 +15411,7 @@
     "pos": [
       "n",
       "vs",
-      "vi",
-      "adj-no"
+      "vi"
     ],
     "verbGroup": 3,
     "en": [
@@ -16645,10 +16607,8 @@
     "reading": "ちょっかく",
     "pos": [
       "n",
-      "adj-na",
       "adj-no"
     ],
-    "adjType": "na",
     "en": [
       "right angle"
     ],
@@ -17469,8 +17429,7 @@
     "word": "弟子",
     "reading": "でし",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "pupil",
@@ -17486,7 +17445,8 @@
     "reading": "でたらめ",
     "pos": [
       "n",
-      "adj-na"
+      "adj-na",
+      "adj-no"
     ],
     "adjType": "na",
     "en": [
@@ -17682,8 +17642,7 @@
     "word": "伝記",
     "reading": "でんき",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "biography",
@@ -17931,10 +17890,8 @@
     "reading": "どうかく",
     "pos": [
       "n",
-      "adj-na",
       "adj-no"
     ],
-    "adjType": "na",
     "en": [
       "the same rank",
       "equality"
@@ -17991,8 +17948,7 @@
     "word": "東西",
     "reading": "とうざい",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "east and west",
@@ -18248,8 +18204,7 @@
     "reading": "とくしゅ",
     "pos": [
       "n",
-      "adj-na",
-      "adj-no"
+      "adj-na"
     ],
     "adjType": "na",
     "en": [
@@ -18906,10 +18861,8 @@
     "reading": "ななめ",
     "pos": [
       "n",
-      "adj-na",
       "adj-no"
     ],
-    "adjType": "na",
     "en": [
       "slanting",
       "tilted",
@@ -19357,8 +19310,7 @@
     "word": "にわか",
     "reading": "にわか",
     "pos": [
-      "adj-na",
-      "adj-no"
+      "adj-na"
     ],
     "adjType": "na",
     "en": [
@@ -20032,8 +19984,7 @@
     "word": "斜",
     "reading": "はす",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "diagonal"
@@ -20697,12 +20648,10 @@
     "reading": "ぴかぴか",
     "pos": [
       "vs",
-      "adj-na",
       "adj-no",
       "adv"
     ],
     "verbGroup": 3,
-    "adjType": "na",
     "en": [
       "with a glitter",
       "with a sparkle"
@@ -21184,8 +21133,7 @@
     "reading": "ひにく",
     "pos": [
       "n",
-      "adj-na",
-      "adj-no"
+      "adj-na"
     ],
     "adjType": "na",
     "en": [
@@ -21479,11 +21427,9 @@
     "reading": "ひろびろ",
     "pos": [
       "vs",
-      "adj-na",
       "adv"
     ],
     "verbGroup": 3,
-    "adjType": "na",
     "en": [
       "extensive",
       "spacious"
@@ -22422,8 +22368,7 @@
     "word": "分数",
     "reading": "ぶんすう",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "fraction"
@@ -22704,10 +22649,8 @@
     "reading": "べつべつ",
     "pos": [
       "n",
-      "adj-na",
       "adj-no"
     ],
-    "adjType": "na",
     "en": [
       "separate",
       "respective",
@@ -23003,8 +22946,7 @@
     "word": "防犯",
     "reading": "ぼうはん",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "prevention of crime"
@@ -23352,11 +23294,9 @@
     "word": "まあまあ",
     "reading": "まあまあ",
     "pos": [
-      "adj-na",
       "adj-no",
       "adv"
     ],
-    "adjType": "na",
     "en": [
       "so-so",
       "passable",
@@ -23574,8 +23514,7 @@
     "reading": "まっくろ",
     "pos": [
       "n",
-      "adj-na",
-      "adj-no"
+      "adj-na"
     ],
     "adjType": "na",
     "en": [
@@ -23625,8 +23564,7 @@
     "reading": "まっしろ",
     "pos": [
       "n",
-      "adj-na",
-      "adj-no"
+      "adj-na"
     ],
     "adjType": "na",
     "en": [
@@ -24274,10 +24212,8 @@
     "word": "無限",
     "reading": "むげん",
     "pos": [
-      "adj-na",
       "adj-no"
     ],
-    "adjType": "na",
     "en": [
       "infinite",
       "limitless"
@@ -24324,10 +24260,8 @@
     "reading": "むすう",
     "pos": [
       "n",
-      "adj-na",
       "adj-no"
     ],
-    "adjType": "na",
     "en": [
       "innumerable",
       "countless",
@@ -24460,7 +24394,6 @@
     "reading": "めいめい",
     "pos": [
       "n",
-      "adj-no",
       "adv"
     ],
     "en": [
@@ -25872,8 +25805,7 @@
     "word": "よそ",
     "reading": "よそ",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "another place",
@@ -26215,7 +26147,6 @@
     "word": "両〜",
     "reading": "りょう",
     "pos": [
-      "adj-no",
       "pref"
     ],
     "en": [
@@ -26229,8 +26160,7 @@
     "word": "両側",
     "reading": "りょうがわ",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "both sides"
@@ -26546,7 +26476,6 @@
     "reading": "わ",
     "pos": [
       "n",
-      "adj-no",
       "pref"
     ],
     "en": [
@@ -26698,8 +26627,7 @@
     "word": "ワンピース",
     "reading": "ワンピース",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "en": [
       "dress",

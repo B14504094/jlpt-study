@@ -36,8 +36,17 @@ Verbatim, from the user. **Where to continue is in "State" right below the reque
 
 Tag `before-na-labels` = f26d27d2 (live). Judging files: `.judge/p9/` (not in git).
 
-- [ ] Part 1: texts, validate, display, browser tests
-- [ ] Part 2: judged, applied, checked
+- [x] Part 1: texts, validate (`quoteProblems`, every JSON of src/data and the Chinese interface texts), display (`withJapanese` leaves
+  the code out), browser tests (`noCode` in e2e/test.ts watches every page of every test; e2e/raw-code.spec.ts)
+- [x] Part 2: judged, applied, checked. Rules for judges: `scripts/judge/PROMPT-LABELS.md` (files `na-N.txt`). Lists `na`, `naNo` (both), `no`
+  (only の) and `neither` in `content/vocab/labels.json`: **every** word with a な or の label must stand in one of them (also the old
+  words), or validate fails. な 497 → 418 words: 76 now say 「後面接「の」」, 19 say nothing, 16 gained な, 64 mention both. 180 plain nouns
+  lost the dictionary's の label, which now tells the learner something.
+  - 1,119 lines read by two judges (41 planted, 39 caught by both, 割引 by none, 真珠 by one), then 88 hard ones by two more with two yes/no
+    questions; the majority of the four decides. 2:2, decided by hand: 空腹 and 早口, 不評 (の), フリー and ふわふわ (な and の), 安静 (な), 寝坊 (neither).
+  - The words that keep な and also take の stay in the adjective drills (`drillable`); 楽しみ, クラシック, 密, 安静, にわか are な but not drilled.
+  - 確か, 高度, 感心, いたずら, おしゃべり: the meaning for their な use added. `n5-t-022` question 1 rewritten: a reader of Chinese could
+    answer the old one from the kanji alone.
 - [ ] Live, live smoke suite
 - [ ] Report
 
