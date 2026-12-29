@@ -2,6 +2,65 @@
 
 Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with every module** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study): foundations (kana, pronunciation, sentence basics), kanji, vocabulary, grammar, conjugation, the core and expression topics, reading, listening, the JLPT guide, a timed mock exam (N4 adds 用法 usage items, N2 adds 語形成 word formation) and the study path. All five levels are done; what is left is native review (see "For native review" under each phase).
 
+## NINE FIXES (received 2026-12-29, after 70a7a33 went live)
+
+Verbatim, from the user. **Where to continue is in "State" right below the request.**
+
+> Fix these 9 things, in order. All were found by testing the live version 70a7a33. Reproduce each one first, then fix the cause everywhere, not only in my examples.
+>
+> 1. TYPED READINGS: RIGHT ANSWERS MARKED WRONG
+> In kanji lessons 「輸入讀音」 shows a word without its meaning and accepts only one reading: 後 wants あと and refuses ご; 下 refuses しも; 〜人 wants にん and refuses じん. Also 上, 空, 角, 方, 音, 開く, 一日, 表, 種, 分 and more (109 pairs in all levels).
+> - Always show the meaning under the word, as in the word lessons.
+> - When another reading fits the meaning shown, accept it: 他 た／ほか, 数 かず／すう, 末 すえ／まつ, 球 たま／きゅう, 〜所 しょ／じょ, 紅葉 こうよう／もみじ. Go through all pairs with the two judges.
+> - When the reading typed belongs to the same word with another meaning, do not count it as wrong. Say 「這個讀法也存在，但這裡是『…』的意思，再試一次」 and let the learner try again. In test mode the meaning must make the answer clear.
+> - Add a test over every word with more than one reading.
+>
+> 2. WRONG READINGS OF WORD PARTS
+> - 〜沿い is taught, asked and recorded as そい. After a noun it is ぞい, as in its own example 川沿い. Correct the word, its questions and its recording.
+> - 〜ころ (N5): its example is 六時ごろ. Teach 〜ごろ／〜ころ, and accept both.
+> - 〜ぽい (N2): teach it as 〜っぽい.
+> - Compare every word that starts or ends with 〜 with the reading in its own example, and add that as a check to npm run validate. Changes of sound after numbers (〜歩 ほ／ぽ) are fine, but the card should mention them.
+>
+> 3. SEARCH
+> - Results with the same score are sorted by id, so N1 comes before N5 (matches() in src/lib/search.ts). Sort by the best match, then the easier level, then the lesson.
+> - An exact meaning comes before a part of a longer one, also across the sections: 吃 → 食べる first, 因為 → から／ので first, 學校 → 学校 before スクール, water → 水 before 水分, きのう → 昨日 before 機能.
+> - Forms of verbs and adjectives find the word: たべます, 食べました, 行って, たかくない, also in romaji. Say which form it is.
+>
+> 4. OFFLINE ON THE FIRST VISIT
+> Open the site for the first time, tap 「下載所有級別供離線使用」, wait for 「所有級別都已存到這台裝置」, then go offline: every lesson says 「無法載入內容」 until the site is reloaded. The service worker does not control the page that installed it. Make it work without a reload, and show 「已存到」 only when it is true. Updates must still wait for the learner. Test exactly this in the browser.
+>
+> 5. DOUBLE TAP
+> A quick second tap on 「下一題」 can land on an answer of the next question and count as wrong. Ignore taps on answers for about 300 ms after a new question appears, for all question kinds. Fast keyboard use stays possible.
+>
+> 6. LESSON NOT FINISHED YET
+> After one round of a word lesson with 100 %, the page says only 「練習完成」, but the lesson is at 13 / 17 and Home shows it again. When words or points are left, say 「這一課還有 4 個還沒練到」 and make 「再練一輪」 the main button. When the lesson is finished, say so, and the main button goes to the next step.
+>
+> 7. WRONG WORD LABELS
+> - Not 「する」 verbs: 科学, 定年, 殺人, 共和, 究極, 製鉄, 妥当. Remove the label and their verb tables. Check 在庫 and every other する noun against a current JMdict (check its licence first).
+> - 避ける (さける and よける) is only 他動詞. 向く is only 自動詞. Check the other verbs that have both labels.
+>
+> 8. LONG MISTAKES LIST
+> With 1,200 mistakes the page draws all of them (47,000 elements, 7 s on a slow phone). Show the 30 newest and a button for 30 more. Nothing is deleted.
+>
+> 9. EMPTY EXERCISE
+> With 「只有 JLPT 題型」 and every kind switched off, a lesson says 「這裡還沒有可以練習的內容」. Say that the question types are switched off, with a link to Settings.
+>
+> RULES
+> - Tag first. Put 1 and 2 live together, then 3 to 9. All tests pass, run the live smoke suite each time, roll back if it fails. Never force-push.
+> - New or changed text goes through the two judges with planted bad items. New recordings go through scripts/audio/melody.py.
+> - Keep all ids and everyone's saved progress working. An answer that was wrongly counted as a mistake may stay in the list. Do not change the study buddy.
+> - The offline copy stays under 10 MB.
+> - 360x640 and 1452x900, light and dark, Chinese and English.
+> - At most 2 subagents, on Sonnet. Commit often and update PROGRESS.md. If tokens run out, nothing half-finished may be live.
+> - Final report: short, plain words. For each of the 9: what was wrong, what is fixed, and how you tested it. List how many readings are now accepted, and anything left out.
+
+**State**
+
+- [ ] Tag `before-nine-fixes` = `70a7a33a` (live).
+- [ ] 1 typed readings; [ ] 2 word parts → live together
+- [ ] 3 search; [ ] 4 offline; [ ] 5 double tap; [ ] 6 lesson not finished; [ ] 7 labels; [ ] 8 mistakes list; [ ] 9 empty exercise → live together
+- [ ] Report
+
 ## EVERY LESSON EXERCISE STARTED WITH THE SAME QUESTIONS (received 2026-12-29)
 
 Verbatim, from the user. **Where to continue is in "State" right below the request.**
