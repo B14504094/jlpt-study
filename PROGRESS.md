@@ -66,7 +66,24 @@ Verbatim, from the user. **Where to continue is in "State" right below the reque
   - To judge a new pair: `scripts/judge/PROMPT-TYPED.md`; `npm run validate` says which are missing. Unit `tests/word-readings.test.ts` goes
     over every word with more than one reading; browser `e2e/typed-readings.spec.ts`.
   - `scripts/lib/exampleReading.ts` compares every 〜 word with the reading in its own example (part of `npm run validate`).
-- [ ] 3 search; [ ] 4 offline; [ ] 5 double tap; [ ] 6 lesson not finished; [ ] 7 labels; [ ] 8 mistakes list; [ ] 9 empty exercise → live together
+- [x] 1 and 2 live as `6df49aa6` (live smoke suite 58 of 58).
+- [x] 3 to 9 made and tested on the branch `nine-fixes`, on top of the live version (tag `before-nine-fixes-2` = `6df49aa6`):
+  - 3 search: `src/lib/search.ts` (`byBest`: match, easier level, lesson; exact meaning before a part) and `src/lib/findForm.ts` (which form of
+    which word was typed). Unit `tests/search-index.test.ts`, browser `e2e/search-order.spec.ts`.
+  - 4 offline: `src/lib/appCopy.ts`, `clientsClaim` in `vite.config.ts`: the service worker takes over the page that installed it. A new version
+    still waits. 「已存到」 only once the page itself is served from the copy. Unit `tests/app-copy.test.ts`, browser `e2e/first-visit.spec.ts`.
+  - 5 double tap: `src/components/tapGuard.ts` (300 ms, by CSS; keys are not touched). A browser test that taps by coordinates waits with
+    `ready(page)` (`e2e/taps.ts`). Browser `e2e/double-tap.spec.ts`.
+  - 6 the end of a lesson: `lesson` of `Session`, `lessonLeft` in `src/lib/path.ts`. Unit `tests/lesson-end.test.ts` (every sampled lesson is
+    finished within three rounds), browser `e2e/lesson-end.spec.ts`.
+  - 7 labels: JMdict itself (also the one of 2026-12-28) marks 科学, 殺人, 究極 and the others as する verbs, so a comparison finds nothing: two
+    judges read all 1,473 する nouns and all 237 verbs with both labels (60 + 36 control rows; `scripts/judge/PROMPT-LABELS.md`). A noun keeps
+    する only when both accept it: 109 lost it. 51 verbs are only 自動詞, 57 only 他動詞; where the judges differ, both labels stay.
+    Decisions: `content/vocab/labels.json`; the import and `npm run data:class` apply it, `npm run validate` checks it. Unit
+    `tests/word-labels.test.ts`. Not checked: the な label (`NOT_INFLECTED` in `src/lib/conjDrill.ts` still keeps 22 words out of the drills).
+  - 8 mistakes list: 30 newest and 「再顯示 30 個」 (1,200 mistakes: 1,511 elements, not 52,210). Browser `e2e/mistakes-list.spec.ts`.
+  - 9 empty exercise: `src/components/NoQuestions.tsx`. Browser in `e2e/lesson-end.spec.ts`.
+- [ ] 3 to 9 live, live smoke suite.
 - [ ] Report
 
 ## EVERY LESSON EXERCISE STARTED WITH THE SAME QUESTIONS (received 2026-12-29)

@@ -27,7 +27,7 @@ vocabulary files here are derived from it and are therefore shared under the
 same licence. The JMdict version used is recorded in
 `content/vocab/sources.json`. Changes: only the words of the JLPT level lists
 were kept; fields were reduced to reading, part of speech and English glosses
-(some glosses shortened or corrected), and Traditional Chinese meanings and
+(some glosses and labels corrected or shortened), and Traditional Chinese meanings and
 example sentences were added.
 
 **KANJIDIC2.** Kanji readings (on and kun), English meanings, stroke counts
