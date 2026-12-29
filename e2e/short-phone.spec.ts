@@ -1,3 +1,4 @@
+import { ready } from './taps.ts'
 import { expect, test, type Page } from './test.ts'
 
 // The screens of real phones: an iPhone in Safari with its bars (390×664) and a small Android phone (360×640). Answering
@@ -34,6 +35,7 @@ const places = (page: Page) =>
 async function answer(page: Page) {
   const kind = await question(page).getAttribute('data-kind')
   let before: string[]
+  await ready(page)
   if (kind === 'type') {
     await page.getByTestId('reading-input').fill('たべる')
     before = await places(page)

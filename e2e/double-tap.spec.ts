@@ -19,7 +19,10 @@ const start = (page: Page) =>
 const question = (page: Page) => page.getByTestId('question')
 const sessionOf = (page: Page, route: string) => page.evaluate((k) => sessionStorage.getItem(k), `jlpt.resume:/${route}:session`)
 async function open(page: Page, route: string): Promise<Saved> {
+  // (A new page and a new exercise, not the one an earlier part of the test left.)
+  await page.goto('about:blank')
   await page.goto('./#/about')
+  await page.evaluate((k) => sessionStorage.removeItem(k), `jlpt.resume:/${route}:session`)
   await page.goto(`./#/${route}`)
   await expect(question(page)).toBeVisible()
   await expect.poll(() => sessionOf(page, route)).not.toBeNull()
@@ -63,9 +66,11 @@ const count = (page: Page) =>
 const pressed = (page: Page) => page.evaluate(() => (window as { pressed?: string[] }).pressed!)
 const middle = (page: Page, selector: string) =>
   page.locator(selector).first().evaluate((e) => {
-    e.scrollIntoView({ block: 'nearest' })
-    const r = e.getBoundingClientRect()
-    return { x: r.x + r.width / 2, y: r.y + r.height / 2 }
+    const at = () => ((r) => ({ x: r.x + r.width / 2, y: r.y + r.height / 2 }))(e.getBoundingClientRect())
+    // Out of sight, or under the menu at the bottom.
+    const over = document.elementFromPoint(at().x, at().y)
+    if (!over || over.closest('nav')) e.scrollIntoView({ block: 'center', behavior: 'instant' })
+    return at()
   })
 
 test('the second tap of a double tap on 「下一題」 answers nothing, in every kind of question', async ({ page }) => {
