@@ -56,8 +56,16 @@ Verbatim, from the user. **Where to continue is in "State" right below the reque
 
 **State**
 
-- [ ] Tag `before-nine-fixes` = `70a7a33a` (live).
-- [ ] 1 typed readings; [ ] 2 word parts → live together
+- [x] Tag `before-nine-fixes` = `70a7a33a` (the version before).
+- [x] 1 typed readings, 2 word parts: made, judged and tested (full check: 1,552 unit, 610 browser, `audit:taught`; offline copy 8.2 MB). Two
+  browser tests and one unit test only failed while a game was running, and passed alone.
+  - `content/vocab/typed.json`: for 917 words `also` (281 more readings that are right with the meaning shown) and `others` (1,154 readings of
+    the same characters as another word: a second try, never a mistake). `content/kanji/alone.json`: 171 readings of 155 kanji standing
+    alone. `content/vocab/after.json`: 18 words with sounds that change after numbers or in a word (the line on the card).
+  - `also` + the older `content/vocab/readings.json` (112) = 393 other readings accepted for words, and 171 for single kanji.
+  - To judge a new pair: `scripts/judge/PROMPT-TYPED.md`; `npm run validate` says which are missing. Unit `tests/word-readings.test.ts` goes
+    over every word with more than one reading; browser `e2e/typed-readings.spec.ts`.
+  - `scripts/lib/exampleReading.ts` compares every 〜 word with the reading in its own example (part of `npm run validate`).
 - [ ] 3 search; [ ] 4 offline; [ ] 5 double tap; [ ] 6 lesson not finished; [ ] 7 labels; [ ] 8 mistakes list; [ ] 9 empty exercise → live together
 - [ ] Report
 
