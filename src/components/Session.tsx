@@ -23,7 +23,8 @@ import { allowNextLeave, useLeaveGuard } from './leaveGuard.ts'
 import { BuildView, FlashView, MatchView, McView, OrderView, QuestionLabel, SpotView, TypeView, onControl } from './questions.tsx'
 import { useFocusMode } from './Shell.tsx'
 import { Keys, Stage, StageBar } from './Stage.tsx'
-import { Button, EmptyState, Result, btn } from './ui.tsx'
+import { NoQuestions } from './NoQuestions.tsx'
+import { Button, Result, btn } from './ui.tsx'
 import { partsCorrect } from '../lib/kanjiPractice.ts'
 
 /** A quiz of any length: its questions are asked for one at a time, and its results are saved by the page. */
@@ -63,11 +64,27 @@ export interface SessionProps {
   summary?: (results: (boolean | null)[]) => ReactNode
   /** Something to know before starting, shown with the first question. */
   note?: ReactNode
-  /** Has every question of the lesson been asked? Then the end says so, and `next` leads on. */
-  allAsked?: () => boolean
-  next?: ReactNode
+  /** The practice is a lesson's: its end says whether the lesson is finished, and the main button does what comes next. */
+  lesson?: LessonOf
+  /** The question types switched off in Settings are not asked here: when there is nothing to ask, that is why. */
+  switchable?: boolean
   /** The daily round of reviews: what its end says, and whether there is another round. */
   round?: { title: string; again?: string }
+}
+
+export interface LessonOf {
+  /** Asked when the last question is answered; `passed`: enough of the round was right. */
+  end: (passed: boolean) => LessonEnd
+  /** The button to the next step of the study path. */
+  next: ReactNode
+}
+export interface LessonEnd {
+  finished: boolean
+  /** How many of its words, grammar points or kanji are left; `missed`: some of them were asked, and wrong. */
+  left?: number
+  missed?: boolean
+  /** Every question the lesson has was asked. */
+  allAsked?: boolean
 }
 
 interface Result {
@@ -105,7 +122,7 @@ function isSavedSession(s: SavedSession | undefined): s is SavedSession {
  * Runs a practice session: one question at a time with feedback, then a summary. Any question can be skipped (the
  * button, or S): its answer is shown, and nothing is recorded in spaced repetition or the mistakes list.
  */
-export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, onRestart: restart, level, track = true, onShown, onComplete, renderMissed, summary, note, allAsked, next: nextStep, round: daily }: SessionProps) {
+export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, onRestart: restart, level, track = true, onShown, onComplete, renderMissed, summary, note, lesson, switchable = false, round: daily }: SessionProps) {
   const t = useT()
   const lang = useLang()
   const answer = useProgress((s) => s.answer)
@@ -245,17 +262,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
   }, [done, results, onComplete])
 
   if (total === 0) {
-    return (
-      <EmptyState
-        action={
-          <Link to={exitTo} className={btn('primary')}>
-            {t('common.back')}
-          </Link>
-        }
-      >
-        {t('practice.empty')}
-      </EmptyState>
-    )
+    return <NoQuestions back={exitTo} switchable={switchable} />
   }
 
   if (done && summary) return <>{summary(results.map((r) => (r.skipped ? null : r.correct)))}</>
@@ -268,15 +275,17 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
     // it do not count for that. After the daily round of reviews, it is always enough.)
     const own = deck ? results : results.filter((_, i) => questions[i]?.label !== 'review')
     const passed = !!daily || own.filter((r) => r.correct).length >= own.length * PASS_SHARE
-    // Every question of the lesson was asked: on to the next step, or to what was wrong.
-    const all = !!allAsked?.()
+    // A lesson: another round while something of it is left, then on to the next step.
+    const end = lesson?.end(passed)
+    const all = !!end?.allAsked
+    const onward = end ? end.finished : passed
     const again = (!daily || daily.again) && (
-      <Button variant={passed ? 'secondary' : 'primary'} onClick={onRestart}>
-        {daily?.again ?? t('practice.summary.again')}
+      <Button variant={onward ? 'secondary' : 'primary'} onClick={onRestart} data-testid="session-again">
+        {daily?.again ?? t(end?.left ? 'practice.summary.round' : 'practice.summary.again')}
       </Button>
     )
-    const leave = (all && nextStep) || (
-      <Link to={exitTo} className={btn(passed ? 'primary' : 'secondary')}>
+    const leave = (end?.finished && lesson?.next) || (
+      <Link to={exitTo} className={btn(onward ? 'primary' : 'secondary')}>
         {t('practice.summary.done')}
       </Link>
     )
@@ -291,17 +300,22 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
               {score.total > 0 && t(perfect ? 'practice.summary.perfect' : 'practice.summary.score', { correct: score.correct, total: score.total })}
               {score.total > 0 && score.skipped > 0 && t('quiz.sep')}
               {score.skipped > 0 && <span className="whitespace-nowrap">{t('quiz.result.skipped', { n: score.skipped })}</span>}
-              {all && (
-                <span className="mt-2 block" data-testid="all-asked">
-                  {t('practice.summary.allAsked')}
+              {!!end?.left && (
+                <span className="mt-2 block font-semibold text-ink" data-testid="lesson-left" data-n={end.left}>
+                  {t(end.missed ? 'practice.summary.toRepeat' : 'practice.summary.left', { n: end.left })}
+                </span>
+              )}
+              {end?.finished && (
+                <span className="mt-2 block font-semibold text-ink" data-testid="lesson-finished" data-all={all || undefined}>
+                  {t(all ? 'practice.summary.allAsked' : 'practice.summary.finished')}
                 </span>
               )}
             </>
           }
           actions={
             <>
-              {passed ? leave : again}
-              {passed ? again : leave}
+              {onward ? leave : again}
+              {onward ? again : leave}
               {all && hasMistakes && (
                 <Link to="/mistakes" className={btn('secondary')} data-testid="to-mistakes">
                   {t('practice.summary.mistakes')}
@@ -383,6 +397,7 @@ export function Session({ questions: given, deck, vocab, grammar, mode, exitTo, 
 
   return (
     <Stage
+      at={`${index} ${feedback !== null}`}
       top={q.kind === 'flash' ? 'always' : q.kind === 'type' ? 'phone' : undefined}
       kind={q.kind}
       bar={<StageBar quit={quit} value={index} max={total} count={count} />}

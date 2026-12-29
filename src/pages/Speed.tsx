@@ -187,6 +187,7 @@ function SpeedRun({ data, kind, lesson }: { data: LevelData; kind: Kind; lesson:
 
       {phase === 'run' && item && choices && (
         <Stage
+          at={index}
           kind="speed"
           bar={
             <StageBar

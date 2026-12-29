@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from 'react'
+import { useRef, useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { goneIds, loadKanjiParts, loadKanjiStrokes, useLoad } from '../data/index.ts'
 import { loadItems, useItems, type ItemData } from '../data/items.ts'
@@ -32,6 +32,9 @@ import { topicTitle } from './Topic.tsx'
 import { quizRefs } from '../lib/topicDrill.ts'
 
 const mistakeIds = () => Object.keys(useProgress.getState().mistakes)
+
+/** So many are drawn at once: with all of a long list (1,200) the page took seconds to open on a phone. */
+export const MISTAKES_SHOWN = 30
 
 export function MistakesPage() {
   const t = useT()
@@ -100,6 +103,13 @@ function MistakesList({ all }: { all: ItemData }) {
   const ids = Object.keys(mistakes)
     .filter((id) => !gone.has(id) && isKnownItem(id, all))
     .sort((a, b) => mistakes[b].at - mistakes[a].at)
+  const [shown, setShown] = useState(MISTAKES_SHOWN)
+  // After "30 more" the keyboard goes on with the first of the new ones.
+  const list = useRef<HTMLUListElement>(null)
+  const more = () => {
+    setShown(shown + MISTAKES_SHOWN)
+    requestAnimationFrame(() => list.current?.children[shown]?.querySelector<HTMLElement>('a, button')?.focus({ preventScroll: true }))
+  }
 
   if (ids.length === 0) {
     return (
@@ -131,8 +141,8 @@ function MistakesList({ all }: { all: ItemData }) {
           {t('mistakes.clear')}
         </Button>
       </div>
-      <ul className="border-t border-line" data-testid="mistakes-list">
-        {ids.map((id) => (
+      <ul className="border-t border-line" data-testid="mistakes-list" ref={list}>
+        {ids.slice(0, shown).map((id) => (
           <li key={id} className="mistake">
             <ItemRow id={id} all={all} />
             <p>
@@ -144,6 +154,11 @@ function MistakesList({ all }: { all: ItemData }) {
           </li>
         ))}
       </ul>
+      {ids.length > shown && (
+        <Button variant="secondary" className="mt-5" onClick={more} data-testid="mistakes-more">
+          {t('mistakes.more', { n: Math.min(MISTAKES_SHOWN, ids.length - shown) })}
+        </Button>
+      )}
     </div>
   )
 }
@@ -224,6 +239,7 @@ function MistakesRun({ all, drills, hands }: { all: ItemData; drills: ReadonlyMa
       vocab={all.vocab}
       grammar={all.grammar}
       mode="mistakes"
+      switchable
       exitTo="/mistakes"
       onRestart={() => setRun(build())}
       renderMissed={(id) => <ItemRow id={id} all={all} />}

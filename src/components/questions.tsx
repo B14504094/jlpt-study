@@ -22,6 +22,7 @@ import { meaningText } from '../lib/questions.ts'
 import { useSettings } from '../store/settings.ts'
 import { Pattern, Squares, WordSquares, fitsSquares, useCols } from './Squares.tsx'
 import { Under } from './Stage.tsx'
+import { useTapGuard } from './tapGuard.ts'
 import { Button, SpeakButton } from './ui.tsx'
 
 /** Number keys 1–4 (and numpad) call `onKey(index)`. */
@@ -835,7 +836,8 @@ export function FlashView({
   ]
   useNumberKeys(flipped && !revealed, 4, (i) => onGrade(grades[i].grade))
   // The flip button disappears when pressed: keyboard focus moves to the grades (the group, not a grade, so Enter cannot grade by accident).
-  const gradeGroup = useRef<HTMLDivElement>(null)
+  // (And for a moment they take no taps: the second tap on the flip button would land on one.)
+  const gradeGroup = useTapGuard(flipped)
   useEffect(() => {
     if (!flipped) return
     gradeGroup.current?.focus({ preventScroll: true })

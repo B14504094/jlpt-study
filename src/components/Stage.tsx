@@ -7,6 +7,7 @@
 import { createContext, useContext, useState, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 import { useT } from '../i18n/index.ts'
+import { useTapGuard } from './tapGuard.ts'
 import { ProgressBar } from './ui.tsx'
 
 const UnderSlot = createContext<HTMLElement | null>(null)
@@ -18,6 +19,7 @@ export function Under({ children }: { children: ReactNode }) {
 }
 
 export function Stage({
+  at,
   bar,
   children,
   under,
@@ -25,6 +27,8 @@ export function Stage({
   kind,
   testid,
 }: {
+  /** Which question is shown, and whether its answer is: what has just come takes no taps for a moment (tapGuard.ts). */
+  at: string | number
   bar: ReactNode
   children: ReactNode
   under?: ReactNode
@@ -35,11 +39,12 @@ export function Stage({
   testid?: string
 }) {
   const [slot, setSlot] = useState<HTMLElement | null>(null)
+  const main = useTapGuard(at)
   return (
     <div className="stage" data-top={top} data-kind={kind} data-testid={testid}>
       <div className="stage-bar">{bar}</div>
       <UnderSlot.Provider value={slot}>
-        <div className="stage-main">
+        <div className="stage-main" ref={main}>
           <div className="stage-group">{children}</div>
           <div className="stage-after">
             <div className="stage-under">

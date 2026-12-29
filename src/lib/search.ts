@@ -8,9 +8,10 @@
  */
 import { KANJI_TAGS, type KanjiTag } from './readerPath.ts'
 import { isKana, toHiragana, toRomaji } from 'wanakana'
-import type { GrammarPoint, Kanji, Level, Localized, Pos, VocabItem } from '../data/schema.ts'
+import { LEVELS, type GrammarPoint, type Kanji, type Level, type Localized, type Pos, type VocabItem } from '../data/schema.ts'
 import PARTICLES from '../data/particles.json'
-import { readingOf, stripFurigana } from './furigana.ts'
+import { findForm, type FoundForm } from './findForm.ts'
+import { hasKanji, readingOf, stripFurigana } from './furigana.ts'
 import { romaji } from './kana.ts'
 
 export type SearchType = 'vocab' | 'grammar' | 'kanji' | 'topic'
@@ -180,20 +181,27 @@ export interface SearchResult {
   grammar: SearchDoc[]
   kanji: SearchDoc[]
   topics: SearchDoc[]
+  /** The lists that have something, the one with the best match first. */
+  order: SearchList[]
+  /** The words that were found by a form of them (食べました), by id. */
+  forms: ReadonlyMap<string, FoundForm>
   /** True when more matches exist than were returned. */
   more: boolean
 }
+export type SearchList = 'vocab' | 'grammar' | 'kanji' | 'topics'
 
 /** The matching forms of the index entries (in the browser: cheap, no romaji to work out). */
 export function prepareIndex(docs: Iterable<SearchDoc>): SearchIndex {
   const index: SearchIndex = { vocab: [], grammar: [], kanji: [], topic: [] }
   for (const doc of docs) {
-    const forms = [doc.text, ...(doc.alt ?? [])].map(strip).filter(Boolean)
+    // A grammar pattern is found by each of its forms, with and without what is in brackets: 〜ゆえ（に）／〜がゆえに, 〜から（理由）.
+    const patterns = doc.type === 'grammar' ? doc.text.split('／').flatMap((p) => [p, p.replace(/（[^（）]*）/g, '')]) : []
+    const forms = uniq([doc.text, ...patterns, ...(doc.alt ?? [])].map(strip)).filter(Boolean)
     index[doc.type].push({
       doc,
       forms,
       // A grammar pattern is matched in kana too (〜てください by てください).
-      kana: doc.type === 'grammar' ? [hira(doc.text)] : readingsOf(doc).map(hira),
+      kana: doc.type === 'grammar' ? uniq(forms.map(hira)) : readingsOf(doc).map(hira),
       romaji: doc.romaji ?? [],
       // Dictionary style: a word's glosses without a leading "to ", so "to eat" and "eat" find 食べる.
       en: doc.type === 'grammar' || doc.type === 'topic' ? doc.en.map(lower) : doc.en.map((g) => lower(g).replace(/^to /, '')),
@@ -208,36 +216,58 @@ export function buildSearchIndex(vocab: Iterable<VocabItem>, grammar: Iterable<G
   return prepareIndex(searchDocs({ vocab, grammar, kanji, topics }))
 }
 
-/** 3 = exact, 2 = starts with, 1 = contains, 0 = no match. */
-function rank(field: string, q: string): number {
+/** How well something matches: 3 = exact, 2 = starts with (English: a whole word), 1 = contains, 0 = no match. */
+type Quality = 0 | 1 | 2 | 3
+/**
+ * `place` tells matches of one quality apart: the word as it is written, in kanji (3); its reading or, when it is exact, its
+ * first meaning (2); a form of it, or a part of its first meaning (1); a later meaning (0).
+ */
+interface Match {
+  quality: Quality
+  place: 0 | 1 | 2 | 3
+  /** Found by its reading in romaji: "go" is 行く before it is 五. */
+  romaji?: boolean
+}
+const NONE: Match = { quality: 0, place: 0 }
+
+const compare = (a: Match, b: Match) => b.quality - a.quality || b.place - a.place
+const best = (all: Match[]): Match => all.reduce((m, x) => (compare(x, m) < 0 ? x : m), NONE)
+
+function rank(field: string, q: string): Quality {
   if (!q || !field) return 0
   if (field === q) return 3
   if (field.startsWith(q)) return 2
   return field.includes(q) ? 1 : 0
 }
 
+/** The meanings a gloss lists, without notes and gaps: 因為…；由於…（正式） is 因為 and 由於. */
+const partsOf = (gloss: string) =>
+  gloss
+    .replace(/（[^（）]*）|\([^()]*\)/g, '')
+    .split(/[、；，／,;/]/)
+    .map((p) => p.replace(/[…～〜~.]+/g, ' ').trim())
+
 /**
  * English glosses match best on whole words ("eat" should beat "weather").
- * 3 = the gloss is the query (ignoring a bracketed note), 2 = whole word, 1 = part of a word.
+ * 3 = a meaning of the gloss is the query, 2 = whole word, 1 = part of a word.
  */
-function englishRanker(q: string): (gloss: string) => number {
+function englishRanker(q: string): (gloss: string) => Quality {
   // Compiled once per search, not once per gloss (tens of thousands of glosses).
   const word = new RegExp(`(^|[^a-z])${q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}([^a-z]|$)`)
   return (gloss) => {
-    if (gloss === q || gloss.replace(/\s*\([^)]*\)/g, '').trim() === q) return 3
-    if (gloss.includes(q) && word.test(gloss)) return 2
-    return q.length >= 3 && gloss.includes(q) ? 1 : 0
+    if (!gloss.includes(q)) return 0
+    return word.test(gloss) ? 2 : q.length >= 3 ? 1 : 0
   }
 }
 
-const best = (scores: number[]) => scores.reduce((m, s) => Math.max(m, s), 0)
-
-/** Best gloss match; a hit on a word's first meaning outranks the same hit on a later one. */
-function bestGloss(glosses: string[], rankOf: (gloss: string) => number): number {
+/** The best meaning: exact when one of those listed is the query. */
+function meaning(glosses: string[], q: string, rankOf: (gloss: string) => Quality): Match {
   return best(
     glosses.map((g, i) => {
-      const r = rankOf(g)
-      return r > 0 ? r * 100 + 9 - Math.min(i, 9) : 0
+      const quality = rankOf(g)
+      // (Taken apart only where the query is in it.)
+      const at = quality ? partsOf(g).indexOf(q) : -1
+      return at >= 0 ? { quality: 3, place: i === 0 && at === 0 ? 2 : 0 } : { quality: Math.min(quality, 2) as Quality, place: i === 0 ? 1 : 0 }
     }),
   )
 }
@@ -246,67 +276,93 @@ export const MAX_QUERY = 100
 
 interface Query {
   q: string
-  english: (gloss: string) => number
+  /** As typed, for the meanings: without the "to " of a verb. */
+  gloss: string
+  english: (gloss: string) => Quality
   ascii: boolean
   kanaQuery: string
   romajiQuery: string
 }
 
-// 100 per match quality, plus a small bonus per field: a match on the written word outranks the same quality of
-// match on a meaning.
-function scoreItem(e: Entry, { q, english, ascii, kanaQuery, romajiQuery }: Query): number {
-  return Math.max(
-    best(e.forms.map((f) => rank(f, q))) * 100 + 40,
-    best(e.kana.map((k) => rank(k, kanaQuery))) * 100 + 30,
-    ascii ? bestGloss(e.en, english) + 10 : 0,
-    ascii ? best(e.romaji.map((r) => rank(r, romajiQuery))) * 100 : 0,
-    ascii ? 0 : bestGloss(e.zh, (z) => rank(z, q)) + 10,
-  )
+function matchOf(e: Entry, { q, gloss, english, ascii, kanaQuery, romajiQuery }: Query): Match {
+  const direct = (fields: string[], by: string): Match => ({ quality: Math.max(0, ...fields.map((f) => rank(f, by))) as Quality, place: 2, romaji: ascii })
+  return best([
+    ascii ? meaning(e.en, gloss, english) : meaning(e.zh, q, (z) => rank(z, q)),
+    e.doc.text === q && hasKanji(q) ? { quality: 3, place: 3 } : direct(e.forms, q),
+    direct(e.kana, kanaQuery),
+    ascii ? direct(e.romaji, romajiQuery) : NONE,
+  ])
 }
 
-/** A grammar point has one meaning: no bonus for which gloss matched. */
-function scoreGrammar(e: Entry, { q, english, ascii, kanaQuery, romajiQuery }: Query): number {
-  return Math.max(
-    best(e.forms.map((f) => rank(f, q))) * 100 + 40,
-    best(e.kana.map((k) => rank(k, kanaQuery))) * 100 + 30,
-    ascii ? best(e.en.map(english)) * 100 + 10 : 0,
-    ascii ? best(e.romaji.map((r) => rank(r, romajiQuery))) * 100 : 0,
-    ascii ? 0 : best(e.zh.map((z) => rank(z, q))) * 100 + 10,
-  )
+/** A form is only looked for from two kana on: one is the beginning of too many. */
+const formOf = (d: SearchDoc, q: string, kana: string): FoundForm | undefined => {
+  if (!d.verbGroup && !d.adjType) return undefined
+  for (const word of [d.text, ...(d.alt ?? [])]) {
+    const found = findForm({ word, reading: d.reading?.[0] ?? word, verbGroup: d.verbGroup, adjType: d.adjType }, q, kana)
+    if (found) return found
+  }
+  return undefined
 }
 
-function matches(entries: Entry[], query: Query, score: (e: Entry, q: Query) => number): SearchDoc[] {
-  return entries
-    .map((e) => ({ doc: e.doc, score: score(e, query) }))
-    .filter((r) => r.score >= 100)
-    .sort((a, b) => b.score - a.score || a.doc.id.localeCompare(b.doc.id))
-    .map((r) => r.doc)
+interface Found {
+  doc: SearchDoc
+  match: Match
+  form?: FoundForm
 }
+
+/** Words people no longer say (lesson 0) come after those of every level. */
+const levelOf = (d: SearchDoc) => (d.lesson === 0 ? LEVELS.length : LEVELS.indexOf(d.level))
+
+/** The best match first, then the easier level; a word before a part of words (人, 〜人), a meaning before romaji; then the lesson. */
+const byBest = (a: Found, b: Found) =>
+  compare(a.match, b.match) ||
+  levelOf(a.doc) - levelOf(b.doc) ||
+  Number(a.doc.text.includes('〜')) - Number(b.doc.text.includes('〜')) ||
+  Number(!!a.match.romaji) - Number(!!b.match.romaji) ||
+  (a.doc.lesson ?? 0) - (b.doc.lesson ?? 0) ||
+  a.doc.id.localeCompare(b.doc.id)
 
 export function search(index: SearchIndex, query: string, limit = 50): SearchResult {
   // No entry is anywhere near this long, and converting thousands of letters to kana overflowed the stack.
-  const raw = lower(query.slice(0, MAX_QUERY))
-  if (!raw) return { vocab: [], grammar: [], kanji: [], topics: [], more: false }
+  const raw = lower(query.slice(0, MAX_QUERY)).replace(/[。！？!?]+$/, '')
+  if (!raw) return { vocab: [], grammar: [], kanji: [], topics: [], order: [], forms: new Map(), more: false }
   const q = strip(raw)
   const ascii = /^[\x20-\x7e]+$/.test(raw)
   const asKana = toHiragana(q, KANA_OPTS)
+  // Dictionary style: "to eat" finds 食べる, whose glosses are indexed without the leading "to ".
+  const gloss = raw.replace(/^to\s+/, '') || raw
   const query_: Query = {
     q,
-    // Dictionary style: "to eat" finds 食べる, whose glosses are indexed without the leading "to ".
-    english: englishRanker(raw.replace(/^to\s+/, '') || raw),
+    gloss,
+    english: englishRanker(gloss),
     ascii,
     kanaQuery: isKana(asKana) ? asKana : '',
     romajiQuery: ascii ? q.replace(/[^a-z]/g, '') : '',
   }
-  const vocab = matches(index.vocab, query_, scoreItem)
-  const grammar = matches(index.grammar, query_, scoreGrammar)
-  const kanji = matches(index.kanji, query_, scoreItem)
-  const topics = matches(index.topic, query_, scoreItem)
+  const find = (entries: Entry[], forms = false): Found[] => {
+    const out: Found[] = []
+    for (const e of entries) {
+      const match = matchOf(e, query_)
+      const form = forms && match.quality < 3 && q.length > 1 ? formOf(e.doc, q, query_.kanaQuery) : undefined
+      if (form) out.push({ doc: e.doc, match: { quality: 3, place: form.as.length ? 1 : 2 }, form })
+      else if (match.quality) out.push({ doc: e.doc, match })
+    }
+    return out.sort(byBest)
+  }
+  const lists: Record<SearchList, Found[]> = { vocab: find(index.vocab, true), grammar: find(index.grammar), kanji: find(index.kanji), topics: find(index.topic) }
+  const docs = (list: SearchList) => lists[list].slice(0, limit).map((r) => r.doc)
+  // An exact match comes before a part of a longer one here as well; grammar and words as good as each other: the easier level.
+  const order = (Object.keys(lists) as SearchList[]).filter((l) => lists[l].length)
+  const top = (l: SearchList) => lists[l][0]
+  const words = (l: SearchList) => l === 'vocab' || l === 'grammar'
+  order.sort((a, b) => top(b).match.quality - top(a).match.quality || (words(a) && words(b) ? levelOf(top(a).doc) - levelOf(top(b).doc) || compare(top(a).match, top(b).match) : 0))
   return {
-    vocab: vocab.slice(0, limit),
-    grammar: grammar.slice(0, limit),
-    kanji: kanji.slice(0, limit),
-    topics: topics.slice(0, limit),
-    more: [vocab, grammar, kanji, topics].some((list) => list.length > limit),
+    vocab: docs('vocab'),
+    grammar: docs('grammar'),
+    kanji: docs('kanji'),
+    topics: docs('topics'),
+    order,
+    forms: new Map(lists.vocab.slice(0, limit).flatMap((r) => (r.form ? [[r.doc.id, r.form] as const] : []))),
+    more: Object.values(lists).some((list) => list.length > limit),
   }
 }

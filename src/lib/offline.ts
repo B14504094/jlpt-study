@@ -1,5 +1,5 @@
 /**
- * Saving levels for offline use. The service worker saves the app and N5 on the first visit (vite.config.ts); the
+ * Saving levels for offline use. The service worker saves the app and N5 on the first visit (lib/appCopy.ts); the
  * files of N4 to N1 go into one cache of their own, which the service worker also reads: a file when it is opened, a
  * whole level when the learner first opens the level, or every level from Settings. After an update the new files of the
  * saved levels are fetched slowly; until a level has all of them its old ones stay, and are read (src/data/packs.ts).
@@ -7,6 +7,7 @@
 import { create } from 'zustand'
 import { LEVELS, type Level } from '../data/schema.ts'
 import { safeStorage } from '../store/safeStorage.ts'
+import { appIsSaved, keepsCopies, saveApp } from './appCopy.ts'
 import { copiesOf, dataFile } from './dataFiles.ts'
 import { beQuiet, browser, FileError, retryAfter, untilAllowed, type LoadEnv } from './loadFile.ts'
 
@@ -137,13 +138,13 @@ export async function hasCopy(list: OfflineList, level: Level, { cache, base }: 
 }
 
 export interface OfflineState {
-  /** Levels that work without a connection (N5 does, with the app itself). */
+  /** Levels that work without a connection: none until the app itself is saved, and N5 with it. */
   saved: Level[]
   /** Bytes to download for the rest. */
   bytes: number
 }
 
-export async function offlineState(list: OfflineList, env: Pick<Env, 'cache' | 'base'>): Promise<OfflineState> {
+export async function offlineState(list: OfflineList, env: Pick<Env, 'cache' | 'base'>, app = true): Promise<OfflineState> {
   const saved: Level[] = []
   let bytes = 0
   for (const level of LEVELS) {
@@ -152,7 +153,7 @@ export async function offlineState(list: OfflineList, env: Pick<Env, 'cache' | '
     if (!missing) saved.push(level)
     else bytes += (l!.bytes * missing) / l!.files.length
   }
-  return { saved, bytes: Math.round(bytes) }
+  return { saved: app ? saved : [], bytes: Math.round(bytes) }
 }
 
 // ---------- in the browser ----------
@@ -168,11 +169,6 @@ export function wantedLevels(): Level[] {
 const want = (levels: readonly Level[]) => {
   const all = new Set([...wantedLevels(), ...levels])
   if (all.size !== wantedLevels().length) safeStorage.setItem(OFFLINE_KEY, JSON.stringify(LEVELS.filter((l) => all.has(l))))
-}
-
-/** Whether this browser keeps an offline copy at all (false in a private window, or when it is blocked). */
-async function supported(): Promise<boolean> {
-  return 'caches' in globalThis && !!(await navigator.serviceWorker?.getRegistration().catch(() => undefined))
 }
 
 let listPromise: Promise<OfflineList> | undefined
@@ -199,17 +195,26 @@ async function browserEnv(): Promise<{ list: OfflineList; env: Env }> {
 interface OfflineUi {
   /** Not known yet, or this browser keeps no offline copy. */
   state?: OfflineState | 'unsupported'
-  /** The download from Settings, while it runs. */
+  /** The download from Settings, while it runs. (The app itself counts as one file.) */
   progress?: { done: number; total: number }
   failed?: boolean
 }
 /** Lives outside the Settings page: the download goes on when the learner leaves it. */
 export const useOffline = create<OfflineUi>(() => ({}))
 
+let waiting = false
 export async function refreshOffline(): Promise<void> {
-  if (!(await supported())) return useOffline.setState({ state: 'unsupported' })
+  if (!(await keepsCopies())) return useOffline.setState({ state: 'unsupported' })
   const { list, env } = await browserEnv()
-  useOffline.setState({ state: await offlineState(list, env) })
+  const app = await appIsSaved()
+  useOffline.setState({ state: await offlineState(list, env, app) })
+  // The first visit: until the app is saved nothing is, whatever levels are there.
+  if (app || waiting) return
+  waiting = true
+  const ok = await saveApp()
+  waiting = false
+  if (ok) await refreshOffline()
+  else if (!useOffline.getState().progress) useOffline.setState({ failed: true })
 }
 
 /** The button in Settings. */
@@ -221,8 +226,10 @@ export async function downloadAll(): Promise<void> {
   try {
     const { list, env } = await browserEnv()
     want(LEVELS)
-    await saveLevels(list, LEVELS, env, { pace: FAST, onProgress: (done, total) => useOffline.setState({ progress: { done, total } }) })
+    const app = saveApp()
+    await saveLevels(list, LEVELS, env, { pace: FAST, onProgress: (done, total) => useOffline.setState({ progress: { done, total: total + 1 } }) })
     for (const level of LEVELS) await dropOutdated(list, level, env)
+    failed = !(await app)
   } catch {
     failed = true
   }

@@ -3,6 +3,8 @@ import { gzipSync } from 'node:zlib'
 import { describe, expect, it } from 'vitest'
 import { lessonData } from '../scripts/vite-lesson-data.ts'
 import type { GrammarPoint, Kanji, Level, VocabItem } from '../src/data/schema.ts'
+import { conjugateAll } from '../src/lib/conjugate.ts'
+import { findForm } from '../src/lib/findForm.ts'
 import { stripFurigana } from '../src/lib/furigana.ts'
 import { meaningText } from '../src/lib/meaning.ts'
 import { prepareIndex, search, type SearchDoc } from '../src/lib/search.ts'
@@ -90,6 +92,114 @@ describe('search over every level', () => {
 
   it('searches every level', () => {
     for (const level of LEVELS) expect(search(index, files.get(level)!.docs.find((d) => d.type === 'vocab')!.text).vocab.some((d) => d.level === level), level).toBe(true)
+  })
+
+  describe('puts the best match first', () => {
+    /** The first section, and its first entry as `word level`. */
+    const first = (q: string) => {
+      const r = search(index, q)
+      const d = r[r.order[0]][0]
+      return `${r.order[0]} ${d.text} ${d.level}`
+    }
+
+    it.each([
+      ['吃', 'vocab 食べる N5'],
+      ['學校', 'vocab 学校 N5'],
+      ['water', 'vocab 水 N5'],
+      ['水', 'vocab 水 N5'],
+      ['きのう', 'vocab 昨日 N5'],
+      ['kinou', 'vocab 昨日 N5'],
+      ['go', 'vocab 行く N5'],
+      ['to go', 'vocab 行く N5'],
+      ['人', 'vocab 人 N5'],
+      ['先生', 'vocab 先生 N5'],
+      ['すし', 'vocab すし N5'],
+      ['因為', 'grammar 〜から（理由） N5'],
+      ['because', 'grammar 〜から（理由） N5'],
+    ])('%s: %s', (q, expected) => expect(first(q)).toBe(expected))
+
+    it('gives から and ので before the harder ways to say 因為', () => {
+      expect(texts(search(index, '因為').grammar).slice(0, 2)).toEqual(['〜から（理由）', '〜ので'])
+    })
+
+    it('matches as good as each other: the easier level first, and old words last', () => {
+      const words = files.get('N5')!.docs.concat(...LEVELS.slice(1).map((l) => files.get(l)!.docs)).filter((d) => d.type === 'vocab')
+      const level = (d: SearchDoc) => (d.lesson === 0 ? 5 : LEVELS.indexOf(d.level))
+      // Every reading that words of two levels have.
+      const byReading = Map.groupBy(words, (d) => d.reading?.[0] ?? d.text)
+      let checked = 0
+      for (const [reading, same] of byReading) {
+        // (Every fifth of them: a search looks at every word.)
+        if (new Set(same.map(level)).size < 2 || checked++ % 5) continue
+        const found = search(index, reading).vocab.filter((d) => d.reading?.[0] === reading && !d.text.includes('〜') && d.text !== reading)
+        expect(found.map(level), reading).toEqual(found.map(level).sort((a, b) => a - b))
+      }
+      expect(checked).toBeGreaterThan(300)
+    })
+
+    it('gives a word itself before everything else, for every fourth N5 word', () => {
+      for (const d of files.get('N5')!.docs.filter((_, i) => i % 4 === 0)) {
+        if (d.type !== 'vocab') continue
+        const r = search(index, d.text)
+        expect(r.vocab[0].text.replace(/〜/g, ''), d.text).toBe(d.text.replace(/〜/g, ''))
+        expect(r.forms.has(r.vocab[0].id), d.text).toBe(false)
+      }
+    })
+  })
+
+  describe('finds a word by its forms', () => {
+    const form = (q: string) => {
+      const r = search(index, q)
+      const f = r.forms.get(r.vocab[0]?.id)
+      return f && `${f.typed} ${f.word} ${f.as.map((x) => `${x.ja} ${x.name}`).join(', ')}`
+    }
+    it.each([
+      ['たべます', 'たべます 食べる ます形 conj.form.masu'],
+      ['食べました', '食べました 食べる ます形 conj.ending.mashita'],
+      ['食べました。', '食べました 食べる ます形 conj.ending.mashita'],
+      ['行って', '行って 行く て形 conj.form.te'],
+      ['たかくない', 'たかくない 高い 否定形 conj.form.negative'],
+      ['tabemashita', 'たべました 食べる ます形 conj.ending.mashita'],
+      ['takakunai', 'たかくない 高い 否定形 conj.form.negative'],
+      ['ikimashou', 'いきましょう 行く ます形 conj.ending.mashou'],
+      ['食べられる', '食べられる 食べる 可能形 conj.form.potential, 受身形 conj.form.passive'],
+      ['食べている', '食べている 食べる 〜ている search.form.teiru'],
+      ['飲みたい', '飲みたい 飲む 〜たい search.form.tai'],
+      ['静かな', '静かな 静か 〜な search.form.na'],
+      ['勉強しました', '勉強しました 勉強する ます形 conj.ending.mashita'],
+      ['来なかった', '来なかった 来る なかった形 conj.form.nakatta'],
+      ['よくない', 'よくない いい 否定形 conj.form.negative'],
+    ])('%s: %s', (q, expected) => expect(form(q)).toBe(expected))
+
+    it('every form in the tables of every verb and adjective is known as a form of it', () => {
+      let forms = 0
+      const missed: string[] = []
+      for (const [level, { docs }] of files) {
+        for (const d of docs) {
+          if (d.type !== 'vocab' || !(d.verbGroup || d.adjType) || d.text.includes('〜')) continue
+          const word = { word: d.text, reading: d.reading?.[0] ?? d.text, verbGroup: d.verbGroup, adjType: d.adjType }
+          const all = conjugateAll(word.word, word.reading, d.verbGroup ?? d.adjType!)
+          forms += all.length
+          for (const { form, result } of all) {
+            if (result.word === d.text) continue
+            const [written, kana] = [findForm(word, result.word, ''), findForm(word, result.reading, result.reading)]
+            for (const f of [written, kana]) if (!f || (form !== 'dict' && !f.as.some((x) => x.name === `conj.form.${form}`))) missed.push(`${level} ${d.text} ${result.word}`)
+          }
+        }
+      }
+      expect(missed).toEqual([])
+      expect(forms).toBeGreaterThan(20_000)
+    })
+
+    it('finds 勉強 by 勉強する, which needs no explanation', () => {
+      const r = search(index, '勉強する')
+      expect(texts(r.vocab)[0]).toBe('勉強')
+      expect(r.forms.get(r.vocab[0].id)?.as).toEqual([])
+    })
+
+    it('does not take a word or a single kana for a form', () => {
+      for (const q of ['見せる', 'い', 'に', 'eat', '食べる']) expect(search(index, q).forms.size, q).toBe(0)
+    })
   })
 
   it('answers within a fraction of a second', () => {

@@ -49,6 +49,10 @@
     margin-inline: auto;
   }
   /* The group is in the middle, a little higher on a phone, where the feedback rises from the bottom. */
+  /* A question, or an answer, that has just come: the second tap of a double tap does nothing (components/tapGuard.ts). */
+  [data-fresh] {
+    pointer-events: none;
+  }
   .stage-main::before {
     flex: 0.7 1 0;
     min-height: 0.5rem;

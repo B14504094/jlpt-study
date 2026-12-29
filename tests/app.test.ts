@@ -129,7 +129,7 @@ describe('search', () => {
   })
 
   it('returns nothing for an empty or unknown query and caps long result lists', () => {
-    expect(search(index, '   ')).toEqual({ vocab: [], grammar: [], kanji: [], topics: [], more: false })
+    expect(search(index, '   ')).toEqual({ vocab: [], grammar: [], kanji: [], topics: [], order: [], forms: new Map(), more: false })
     expect(search(index, 'zzzzqqq').vocab).toEqual([])
     const many = search(index, 'い', 10)
     expect(many.vocab).toHaveLength(10)

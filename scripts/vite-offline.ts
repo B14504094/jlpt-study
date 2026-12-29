@@ -9,6 +9,7 @@ import { appendFileSync, existsSync, readdirSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import { gzipSync } from 'node:zlib'
 import type { Plugin } from 'vite'
+import { claimWorker } from '../src/lib/appCopy.ts'
 
 /** Saved on the first visit: the app, the topic pages, N5, and every level's outline and path (Home, the level pages). */
 export const PRECACHE = ['*.{js,css,html,svg,png,json}', 'assets/*.{js,css}', 'assets/n5/*.{js,json}', 'assets/n[1-4]/{outline,path}-*.js']
@@ -52,7 +53,7 @@ export function buddyOffline(): Plugin {
       handler() {
         const sw = join(dir, 'sw.js')
         const pictures = existsSync(join(dir, 'buddy')) ? readdirSync(join(dir, 'buddy')).map((f) => `buddy/${f}`) : []
-        appendFileSync(sw, buddyWorker([...files, ...pictures]))
+        appendFileSync(sw, claimWorker + buddyWorker([...files, ...pictures]))
       },
     },
   }

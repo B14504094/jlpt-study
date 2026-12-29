@@ -319,6 +319,7 @@ export function Test<A extends TestAnswer = number | null>({ questions, deck, mi
 
   return (
     <Stage
+      at={index}
       testid="test"
       top={q.kind === 'type' ? 'phone' : undefined}
       kind={q.kind === 'build' ? 'test-build' : 'test'}

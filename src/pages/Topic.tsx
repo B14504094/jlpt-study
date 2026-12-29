@@ -26,7 +26,7 @@ import { QuizRow, SectionBody } from '../components/study.tsx'
 import { SideSlot } from '../components/Shell.tsx'
 import { PageHeader, Segmented } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
-import { StepNav } from './StepNav.tsx'
+import { NextStep, StepNav } from './StepNav.tsx'
 
 const EMPTY = new Map()
 /** Numbers by ear in a round of the numbers page. */
@@ -192,6 +192,7 @@ function TopicDrill({ whole, level }: { whole: TopicFile; level: Level }) {
         level={level}
         exitTo={back}
         onRestart={() => setSeed(randomSeed())}
+        lesson={{ end: (passed) => ({ finished: passed }), next: <NextStep level={level} step={`topic:${file.id}`} back={back} /> }}
         onComplete={onComplete}
         renderMissed={(id) => {
           const r = refs.get(id)

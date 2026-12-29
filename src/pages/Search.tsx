@@ -2,13 +2,14 @@ import { useDeferredValue, useEffect, useMemo, useState, type ReactNode } from '
 import { Link, useSearchParams } from 'react-router'
 import { loadKanjiLesson, loadSearchIndex, loadVocabLesson, useLoad } from '../data/index.ts'
 import type { Kanji, Level, TopicId, VocabItem } from '../data/schema.ts'
-import { useT } from '../i18n/index.ts'
-import { readingsOf, search, type SearchDoc, type SearchIndex, type SearchResult } from '../lib/search.ts'
+import { useLang, useT } from '../i18n/index.ts'
+import type { FoundForm } from '../lib/findForm.ts'
+import { readingsOf, search, type SearchDoc, type SearchIndex, type SearchList, type SearchResult } from '../lib/search.ts'
 import { topicFits } from '../lib/topicReader.ts'
 import { useSettings } from '../store/settings.ts'
 import { ChevronRight, CrossIcon, SearchIcon } from '../components/icons.tsx'
 import { GrammarRow, VocabCard } from '../components/items.tsx'
-import { Loc, Name } from '../components/Loc.tsx'
+import { LangText, Loc, Name } from '../components/Loc.tsx'
 import { KanjiRow } from '../components/study.tsx'
 import { Chip, EmptyState, PageHeader, Part } from '../components/ui.tsx'
 import { Loaded } from './common.tsx'
@@ -136,32 +137,52 @@ function Results({ index, query }: { index: SearchIndex; query: string }) {
   }
   const section = (title: string, docs: SearchDoc[], testid: string, row: (d: SearchDoc) => ReactNode) =>
     docs.length > 0 && (
-      <Part title={title} data-testid={testid}>
+      <Part key={testid} title={title} data-testid={testid}>
         <div className="item-rows">{docs.map((d) => <div key={d.id}>{row(d)}</div>)}</div>
       </Part>
     )
-  const kanji = section(t('search.kanji'), result.kanji, 'search-kanji', (d) => {
-    const k = details.kanji.get(d.id)
-    return k ? <KanjiRow kanji={k} /> : <IndexRow doc={d} to={`/kanji/${d.id}`} />
-  })
-  // A kanji searched for itself comes first, before the words written with it.
+  const sections: Record<SearchList, () => ReactNode> = {
+    vocab: () =>
+      section(t('search.vocab'), result.vocab, 'search-vocab', (d) => {
+        const item = details.vocab.get(d.id)
+        const form = result.forms.get(d.id)
+        return (
+          <>
+            {!!form?.as.length && <FormLine form={form} />}
+            {item ? <VocabCard item={item} badge={<Chip>{d.level}</Chip>} /> : <IndexRow doc={d} to={`/word/${d.id}`} />}
+          </>
+        )
+      }),
+    grammar: () =>
+      section(t('search.grammar'), result.grammar, 'search-grammar', (d) => (
+        <GrammarRow point={{ id: d.id, pattern: d.text, meaning: { en: d.en[0], zhHant: d.zh[0] } }} badge={<Chip>{d.level}</Chip>} />
+      )),
+    kanji: () =>
+      section(t('search.kanji'), result.kanji, 'search-kanji', (d) => {
+        const k = details.kanji.get(d.id)
+        return k ? <KanjiRow kanji={k} /> : <IndexRow doc={d} to={`/kanji/${d.id}`} />
+      }),
+    topics: () => section(t('search.topics'), result.topics, 'search-topics', (d) => <TopicRow doc={d} />),
+  }
+  // The section with the best match first; a kanji searched for itself before the words written with it.
   const kanjiFirst = result.kanji[0]?.text === deferred.trim()
+  const order = kanjiFirst ? ['kanji' as const, ...result.order.filter((l) => l !== 'kanji')] : result.order
   return (
     <div data-testid="search-results">
       {result.more && <p className="mt-3 text-sm text-soft">{t('search.more', { n: LIMIT })}</p>}
-      {kanjiFirst && kanji}
-      {section(t('search.grammar'), result.grammar, 'search-grammar', (d) => (
-        <GrammarRow point={{ id: d.id, pattern: d.text, meaning: { en: d.en[0], zhHant: d.zh[0] } }} badge={<Chip>{d.level}</Chip>} />
-      ))}
-      {section(t('search.vocab'), result.vocab, 'search-vocab', (d) => {
-        const item = details.vocab.get(d.id)
-        return item ? <VocabCard item={item} badge={<Chip>{d.level}</Chip>} /> : <IndexRow doc={d} to={`/word/${d.id}`} />
-      })}
-      {!kanjiFirst && kanji}
-      {section(t('search.topics'), result.topics, 'search-topics', (d) => (
-        <TopicRow doc={d} />
-      ))}
+      {order.map((list) => sections[list]())}
     </div>
+  )
+}
+
+/** 「食べました」是「食べる」的ます形（禮貌體過去）。 */
+function FormLine({ form: { typed, word, as } }: { form: FoundForm }) {
+  const t = useT()
+  const forms = as.map((x) => t('search.form.name', { ja: x.ja, name: t(x.name) })).join(t('search.form.or'))
+  return (
+    <p className="pt-3 text-sm font-semibold text-act" data-testid="search-form">
+      <LangText lang={useLang()}>{t('search.form', { q: typed, word, forms })}</LangText>
+    </p>
   )
 }
 

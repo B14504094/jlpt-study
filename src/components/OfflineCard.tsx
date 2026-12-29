@@ -20,7 +20,7 @@ export function OfflineCard() {
       <p className="measure text-soft">{t('offline.desc')}</p>
       {state && (
         <p className="mt-1 font-semibold" data-testid="offline-saved">
-          {all ? t('offline.all') : t('offline.saved', { levels: state.saved.join(t('offline.sep')) })}
+          {all ? t('offline.all') : state.saved.length ? t('offline.saved', { levels: state.saved.join(t('offline.sep')) }) : failed ? t('offline.nothing') : t('offline.saving')}
         </p>
       )}
       {progress ? (

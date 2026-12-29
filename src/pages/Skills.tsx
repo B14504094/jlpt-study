@@ -22,6 +22,7 @@ import { LangText, Loc, Name } from '../components/Loc.tsx'
 import { Reason, Verdict } from '../components/Feedback.tsx'
 import { McView, passageBlanks } from '../components/questions.tsx'
 import { PassageBlock } from '../components/reading.tsx'
+import { useTapGuard } from '../components/tapGuard.ts'
 import { Button, DoneMark, EmptyState, ListRow, PageHeader, btn } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
 import { StepNav } from './StepNav.tsx'
@@ -232,11 +233,12 @@ function ReadingText({ level, text, header, onScore, after, sum }: TextRun & { t
   }, [passage, cloze, seed])
   const [answers, setAnswers] = useState<(number | null)[]>(() => questions.map(() => null))
   const [checked, setChecked] = useState(false)
+  const page = useTapGuard(checked)
   if (!view) return <NotFound />
   const correct = questions.filter((q, i) => answers[i] === q.answer).length
 
   return (
-    <div data-testid="reading-page">
+    <div data-testid="reading-page" ref={page}>
       {header}
       <PassageBlock passage={view} blanks={passageBlanks(questions, checked)} translation={checked} />
       {passage && (
@@ -358,9 +360,10 @@ function ListeningText({ level, item, header, onScore, after, sum }: TextRun & {
   const q = useMemo(() => listeningQuestion(item), [item])
   const [selected, setSelected] = useState<number | null>(null)
   const revealed = selected !== null
+  const page = useTapGuard(revealed)
 
   return (
-    <div data-testid="listening-page">
+    <div data-testid="listening-page" ref={page}>
       {header}
       <Name text={item.title} block className="mb-3 font-semibold" />
       <McView

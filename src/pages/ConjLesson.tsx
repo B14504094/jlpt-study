@@ -37,7 +37,7 @@ import { LangText, Loc, Name } from '../components/Loc.tsx'
 import { Session } from '../components/Session.tsx'
 import { PageHeader } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
-import { StepNav } from './StepNav.tsx'
+import { NextStep, StepNav } from './StepNav.tsx'
 
 const ref = conjReference
 
@@ -401,6 +401,10 @@ function LessonDrill({ level, lesson, content }: { level: Level; lesson: ConjLes
       level={level}
       exitTo={`/level/${level}/conjugation/${lesson}`}
       onRestart={() => setRun(build())}
+      lesson={{
+        end: (passed) => ({ finished: passed }),
+        next: <NextStep level={level} step={`conjugation:${lesson}`} back={`/level/${level}/conjugation/${lesson}`} />,
+      }}
       onComplete={(correct, total) => {
         // 80 % or more finishes the lesson's step on the path.
         if (total > 0 && correct >= total * PASS_SHARE) markDone(doneKey.conjLesson(level, lesson), Math.round((correct / total) * 100))

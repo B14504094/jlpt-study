@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react'
 import { registerSW } from 'virtual:pwa-register'
+import { registered, saveApp } from './appCopy.ts'
 import { mayApplyUnasked, runUpdateCheck, shouldRecheck, type UpdateCheck } from './updatePolicy.ts'
 
 // Offline support. A new version is not applied in the middle of anything: reloading during a checkpoint,
@@ -35,8 +36,12 @@ export function startServiceWorker(): void {
   }
   updateSW = registerSW({
     immediate: true,
+    onRegisterError: () => registered(),
     onRegisteredSW(_url, reg) {
+      registered(reg)
       if (!reg) return
+      // The first visit, or a page that was reloaded past the saved copy: it is served from the copy as soon as there is one.
+      void saveApp()
       registration = reg
       let lastCheck = Date.now()
       const check = () => {

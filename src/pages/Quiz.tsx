@@ -17,6 +17,7 @@ import { newRunId, readAnswers, runPath, useQuizRuns, type QuizRun as SavedRun, 
 import { useQuizzes } from '../store/quizzes.ts'
 import { useSettings } from '../store/settings.ts'
 import { Pager } from '../components/Pager.tsx'
+import { NoQuestions } from '../components/NoQuestions.tsx'
 import { Session } from '../components/Session.tsx'
 import { KanjiRow } from '../components/study.tsx'
 import { Test } from '../components/Test.tsx'
@@ -136,11 +137,13 @@ export function QuizRun({ shared, content, review }: { shared: NonNullable<Retur
   }) // eslint-disable-line react-hooks/exhaustive-deps
 
   if (deck.total === 0) {
+    // (A review of the study path has no choice of its own: the switches in Settings decide.)
+    if (review) return <NoQuestions back={review.exitTo} switchable />
     return (
       <EmptyState
         action={
-          <Link to={review?.exitTo ?? '/quiz'} className={btn('primary')}>
-            {review ? t('quiz.backToPath') : t('quiz.title')}
+          <Link to="/quiz" className={btn('primary')}>
+            {t('quiz.title')}
           </Link>
         }
       >

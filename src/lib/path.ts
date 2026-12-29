@@ -122,6 +122,12 @@ function learned(ids: readonly string[], cards: PathInput['cards']): StepProgres
   return { done, total: ids.length, complete: ids.length > 0 && done >= Math.ceil(ids.length * PASS_SHARE) }
 }
 
+/** What is left of a lesson: the items never learned (or forgotten again), and whether any of them was asked before. */
+export function lessonLeft(ids: readonly string[], cards: PathInput['cards']): { left: number; missed: boolean } {
+  const left = ids.filter((id) => !isLearned(cards[id]))
+  return { left: left.length, missed: left.some((id) => cards[id]) }
+}
+
 /** A reading or listening item counts for the path once its best score reached the pass share (no score: finished). */
 export function itemPassed(record: unknown): boolean {
   if (!record || typeof record !== 'object') return false

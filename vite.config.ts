@@ -83,6 +83,9 @@ export default defineConfig({
         ],
         maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
         navigateFallback: 'index.html',
+        // The first visit works offline without a reload: the service worker takes over the page that installed it. (An update
+        // still waits for the learner: a new service worker is not active before that, lib/pwa.ts.)
+        clientsClaim: true,
         cleanupOutdatedCaches: true,
       },
     }),

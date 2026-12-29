@@ -6,7 +6,7 @@ import { useT } from '../i18n/index.ts'
 import { memoryOf } from '../lib/asked.ts'
 import { reachedExtra, reachedKanjiExtra } from '../lib/extra.ts'
 import { buildKanjiPractice, kanjiDone, type KanjiPracticeOptions } from '../lib/kanjiPractice.ts'
-import { pathStepKey } from '../lib/path.ts'
+import { lessonLeft, pathStepKey } from '../lib/path.ts'
 import { lessonCtx } from '../lib/practiceGen.ts'
 import { spreadCards } from '../lib/opening.ts'
 import { buildGrammarPractice, buildVocabPractice, lessonDone, type PracticeOptions } from '../lib/practiceSession.ts'
@@ -22,7 +22,7 @@ import { newStart, useOpened } from '../store/opened.ts'
 import { useProgress } from '../store/progress.ts'
 import { Session } from '../components/Session.tsx'
 import { KanjiRow } from '../components/study.tsx'
-import { PageHeader, btn } from '../components/ui.tsx'
+import { PageHeader } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
 import { NextStep } from './StepNav.tsx'
 import { kanjiLessonTitle, kanjiStepEnd, lessonRange } from './Kanji.tsx'
@@ -156,21 +156,20 @@ function PracticeRun({ data, words, kanjiExtra, strokes, parts, folded, drills, 
         }
         onShown={useOpened.getState().showed}
         onRestart={() => void newLead().then((lead) => setRound({ seed: randomSeed(), lead }))}
-        allAsked={() => {
-          const memory = memoryOf(useAsked.getState().map)
-          return kind === 'kanji' ? kanjiDone(lessonKanji(), words, kanjiOptions(), memory) : lessonDone(kind, kind === 'vocab' ? lessonWords : points, options(), memory)
-        }}
-        next={
-          <NextStep
-            level={level}
-            step={pathStepKey({ kind, lesson, ...(to && { to }) })}
-            last={
-              <Link to={exitTo} className={btn('primary')}>
-                {t('practice.summary.done')}
-              </Link>
+        switchable
+        lesson={{
+          end: () => {
+            const memory = memoryOf(useAsked.getState().map)
+            const items = kind === 'kanji' ? lessonKanji() : kind === 'vocab' ? lessonWords : points
+            const rest = lessonLeft(items.map((x) => x.id), useProgress.getState().cards)
+            return {
+              ...rest,
+              finished: rest.left === 0,
+              allAsked: kind === 'kanji' ? kanjiDone(lessonKanji(), words, kanjiOptions(), memory) : lessonDone(kind, kind === 'vocab' ? lessonWords : points, options(), memory),
             }
-          />
-        }
+          },
+          next: <NextStep level={level} step={pathStepKey({ kind, lesson, ...(to && { to }) })} back={exitTo} />,
+        }}
         renderMissed={(id) => {
           const k = data.kanjiById.get(id) ?? lead?.all.kanji.get(id)
           return k ? <KanjiRow kanji={k} /> : folded.some((f) => f.id === id) ? <MissedKanji id={id} /> : null

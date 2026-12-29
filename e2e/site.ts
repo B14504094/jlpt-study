@@ -23,15 +23,18 @@ export class Site {
   down = false
   /** Answer this file with 429 and these seconds in Retry-After. */
   refuse: (file: string) => number | undefined = () => undefined
+  /** Answer this file only when the promise is kept. */
+  hold: (file: string) => Promise<void> | undefined = () => undefined
   /** The files asked for, with the time. */
   log: { file: string; at: number }[] = []
   private server: Server
 
   constructor() {
-    this.server = createServer((req, res) => {
+    this.server = createServer(async (req, res) => {
       if (this.down) return req.socket.destroy()
       const file = decodeURIComponent(new URL(req.url!, 'http://x').pathname).replace(/^\/jlpt-study\//, '') || 'index.html'
       this.log.push({ file, at: Date.now() })
+      await this.hold(file)
       const after = this.refuse(file)
       if (after !== undefined) return res.writeHead(429, { 'retry-after': String(after) }).end('Rate limit exceeded')
       const path = join('dist', file)

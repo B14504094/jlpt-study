@@ -21,8 +21,14 @@ export function StepNav({ level, step, other }: { level: Level; step: string; ot
   return <Beside steps={state.data} step={step} other={other} />
 }
 
-/** A button to the step after this one on the learner's path; `last`: what is there when it is the last one, or not on the path. */
-export function NextStep({ level, step, last, className = btn('primary') }: { level: Level; step: string; last: React.ReactNode; className?: string }) {
+/** A button to the step after this one on the learner's path; `back`: where it leads when this is the last one, or not on the path. */
+export function NextStep({ level, step, back, className = btn('primary') }: { level: Level; step: string; back: string; className?: string }) {
+  const t = useT()
+  const last = (
+    <Link to={back} className={className}>
+      {t('practice.summary.done')}
+    </Link>
+  )
   const state = useLoad(level, () => loadPathSteps(level))
   if (state.status === 'loading') return null
   if (state.status === 'error' || !state.data.path) return last
