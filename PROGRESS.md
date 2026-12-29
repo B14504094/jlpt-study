@@ -20,7 +20,7 @@ Verbatim, from the user. **Where to continue is in "State" right below the reque
 
 **State**
 
-- [ ] Written and tested on `content-questions`; tag `before-due-later` = `e33035c5` (the version before). Then: full check, deploy, live suite.
+- [ ] Written and tested on `content-questions`; tag `before-due-later` = `e33035c5` (the version before). Full check passed (1,542 unit, 606 browser; offline copy 8.39 MB). Then: deploy, live suite.
 - How it works: `src/lib/opening.ts` (first question, places of the due cards, which cards a lesson may have) and `src/store/opened.ts`
   (`jlpt.opened.v1` in this browser: the last 100 first questions, and what the lessons showed today). It is not part of the saved progress.
   - Lessons: four own questions first, then up to three due cards, never two in a row, never last, not inside a talk. A short lesson has fewer.
