@@ -2,6 +2,45 @@
 
 Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with every module** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study): foundations (kana, pronunciation, sentence basics), kanji, vocabulary, grammar, conjugation, the core and expression topics, reading, listening, the JLPT guide, a timed mock exam (N4 adds 用法 usage items, N2 adds 語形成 word formation) and the study path. All five levels are done; what is left is native review (see "For native review" under each phase).
 
+## THE な LABELS (received 2026-12-30, after f26d27d2 went live)
+
+Verbatim, from the user. **Where to continue is in "State" right below the request.**
+
+> Yes, check the な labels the same way. Two parts.
+>
+> PART 1: RAW CODE ON THE SCREEN
+> In Chinese explanations, furigana is only drawn inside 「」 (withJapanese in src/components/Loc.tsx). Outside it, the learner sees the code, for example 「山田先去{二階|にかい}，那裡是旅遊書。」. Five texts have this:
+> - extra/n5.json: n5-t-013, n5-t-022 (the Japanese word needs 「」)
+> - drills/n3.json: n3-d-0352 ({接|せつ}), n3-d-0365 and n3-d-0384 ({形|けい}): these are Chinese words, so remove the furigana
+> 1. Fix the five texts.
+> 2. npm run validate fails when a Chinese text has {…|…} outside 「」, or when its 「」 are not in pairs.
+> 3. If such a text ever gets through, the page shows the word without the code.
+> 4. Add to the browser tests: no { or | from furigana is ever visible, also after an answer and under 「更多」.
+>
+> PART 2: THE な LABELS
+> 1. Two judges read all 497 words labelled な adjective, with planted wrong ones. The question is: does a careful speaker say 「Xな＋noun」 with the meaning we teach?
+> 2. Three results: な (keep), の (本当の, 永遠の: remove な and its table, and show 「後面接 の」), or neither (noun or adverb only: remove). When both な and の are normal, as in 別 or 特別, keep な and mention の.
+> 3. Look carefully at these, which I doubt: 大人, たくさん, あまり, 本当, 黄色, 久しぶり, たいてい, いっぱい, なかなか, 寝坊, 反対, 秘密, 突然, あいにく, 高速, 永遠, たま, 冒険, 疑問, 共通, 不足, 不可, アウト, 不平, 同一, 最〜, ご苦労様, 謙遜, 広々, 同格, 無数, イコール, 人柄, 未定, よほど, 真実, 空腹, ぺこぺこ, 未練, 倹約, 粉々, びっしょり, 必然, 年長, ネガ, 感無量, 閉口, むら, 台無し. Do not remove one only because it is on my list.
+> 4. Also look for the opposite: words that are な adjectives but have no label.
+> 5. 同じ keeps its own explanation (同じ日, without な).
+> 6. Check that no question, table, example or explanation uses a form that is now wrong, for example 本当な or 冒険な. Words that lose the label also leave the adjective drills.
+> 7. npm run validate keeps the judged labels in place, as with する.
+>
+> RULES
+> - Tag first, all tests pass, deploy, run the live smoke suite, roll back if it fails. Never force-push.
+> - Keep all ids and everyone's saved progress working. Do not change the study buddy.
+> - The offline copy stays under 10 MB. At most 2 subagents, on Sonnet. Update PROGRESS.md.
+> - Final report: short, plain words. List the words that lost な, those that now say の, those that gained な, and any on which the judges did not agree.
+
+### State
+
+Tag `before-na-labels` = f26d27d2 (live). Judging files: `.judge/p9/` (not in git).
+
+- [ ] Part 1: texts, validate, display, browser tests
+- [ ] Part 2: judged, applied, checked
+- [ ] Live, live smoke suite
+- [ ] Report
+
 ## NINE FIXES (received 2026-12-29, after 70a7a33 went live)
 
 Verbatim, from the user. **Where to continue is in "State" right below the request.**
