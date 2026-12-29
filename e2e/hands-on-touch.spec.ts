@@ -96,6 +96,7 @@ test('a double tap on the pad neither zooms nor scrolls the page', async ({ page
   const before = await view(page)
   const box = (await page.getByTestId('write-canvas').boundingBox())!
   // An empty corner of the pad, twice quickly.
+  await ready(page)
   await page.touchscreen.tap(box.x + 8, box.y + 8)
   await page.touchscreen.tap(box.x + 8, box.y + 8)
   await page.waitForTimeout(400)

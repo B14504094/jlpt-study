@@ -1,6 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type ComponentProps, type CSSProperties, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { useT } from '../i18n/index.ts'
+import { stripFurigana } from '../lib/furigana.ts'
 import { retrying } from '../lib/loadFile.ts'
 import { speak, useJapaneseVoice } from '../lib/speech.ts'
 import { WithBuddy, type Moment } from './Buddy.tsx'
@@ -449,7 +450,8 @@ export function SideScroll({ label, children }: { label: string; children: React
   }, [])
   return (
     <div className="side-scroll" data-more={more}>
-      <div ref={box} className="overflow-x-auto" tabIndex={0} role="region" aria-label={label}>
+      {/* (The name of a table is made from its headings, which carry furigana: a screen reader reads the word alone.) */}
+      <div ref={box} className="overflow-x-auto" tabIndex={0} role="region" aria-label={stripFurigana(label)}>
         {children}
       </div>
     </div>

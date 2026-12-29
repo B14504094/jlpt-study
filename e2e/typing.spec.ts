@@ -108,6 +108,7 @@ for (const [device, use] of [
       ]) {
         await leave(page)
         await expect(field(page)).not.toBeFocused()
+        await ready(page)
         if (touch) await page.touchscreen.tap(px, py)
         else await page.mouse.click(px, py)
         await expect(field(page)).toBeFocused()

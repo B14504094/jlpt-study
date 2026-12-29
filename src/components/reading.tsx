@@ -19,7 +19,7 @@ export function NoticeBlock({ notice }: { notice: NonNullable<PassageView['notic
       ))}
       {notice.table && (
         <div className="-mx-1 mt-2 sm:mx-0">
-          <SideScroll label={stripFurigana(notice.title)}>
+          <SideScroll label={notice.title}>
             <table className="notice-table">
               <thead>
                 <tr>

@@ -55,7 +55,7 @@ test('the five explanations that showed the code', async ({ page }) => {
   const drill = (id: string) => drills.find((d) => d.id === id)!.why!
   const wanted: [Text, string][] = [
     [talk('n5-t-013', 1), '林改休佐藤原本的「金曜日」。'],
-    [talk('n5-t-022', 0), '山田先去「二階」，那裡是旅遊書。'],
+    [talk('n5-t-022', 0), '「二階から」是『從二樓開始』的意思。'],
     [drill('n3-d-0352'), '「てからでないと」接否定句，表示不先做就不能。'],
     [drill('n3-d-0365'), '用「ます」形＋「さえすれば」，不說「だけあれば」。'],
     [drill('n3-d-0384'), '「ます」形＋「ながら」可表示『雖然…卻』。'],
