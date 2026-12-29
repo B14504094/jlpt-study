@@ -83,8 +83,8 @@ Verbatim, from the user. **Where to continue is in "State" right below the reque
     `tests/word-labels.test.ts`. Not checked: the な label (`NOT_INFLECTED` in `src/lib/conjDrill.ts` still keeps 22 words out of the drills).
   - 8 mistakes list: 30 newest and 「再顯示 30 個」 (1,200 mistakes: 1,511 elements, not 52,210). Browser `e2e/mistakes-list.spec.ts`.
   - 9 empty exercise: `src/components/NoQuestions.tsx`. Browser in `e2e/lesson-end.spec.ts`.
-- [ ] 3 to 9 live, live smoke suite.
-- [ ] Report
+- [x] 3 to 9 live as `f26d27d2`; the live smoke suite passed. The branch `nine-fixes` is merged and gone.
+- [x] Report
 
 ## EVERY LESSON EXERCISE STARTED WITH THE SAME QUESTIONS (received 2026-12-29)
 
