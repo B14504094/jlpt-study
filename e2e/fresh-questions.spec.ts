@@ -38,7 +38,7 @@ test('a second round of a lesson has none of the questions of the first', async 
   await skipAll(page)
   const first = await saved(page)
   expect(Object.keys(first).length).toBeGreaterThanOrEqual(10)
-  await expect(page.getByTestId('all-asked')).toHaveCount(0)
+  await expect(page.locator('[data-all]')).toHaveCount(0)
   await page.reload()
   await skipAll(page)
   const both = await saved(page)
@@ -49,7 +49,7 @@ test('a second round of a lesson has none of the questions of the first', async 
 })
 
 for (const lessons of ['grammar', 'kanji'])
-  test(`every question of a lesson answered (${lessons}): the result page says so, with the next step and the mistakes`, async ({ page }) => {
+  test(`every question of a lesson asked, and some wrong (${lessons}): the result page says what is left, with another round and the mistakes`, async ({ page }) => {
     const keys = JSON.parse(execFileSync(process.execPath, ['--import', 'tsx', 'scripts/lesson-keys.ts', 'N5', lessons, '2', 'other'], { encoding: 'utf8' })) as string[]
     const all = Object.fromEntries(keys.map((k) => [k, 4 * 1000 + 1]))
     await start(page, all, 'zh-Hant')
@@ -73,10 +73,29 @@ for (const lessons of ['grammar', 'kanji'])
       }
       await expect(page.getByTestId('feedback')).toHaveCount(0)
     }
-    await expect(page.getByTestId('all-asked')).toHaveText('這一課的題目你都做過了。')
-    await expect(page.getByTestId('to-next-step')).toBeVisible()
+    await expect(page.getByTestId('lesson-left')).toHaveText(/^這一課還有 \d+ 個需要再練。$/)
+    await expect(page.getByTestId('session-summary').locator('a, button').first()).toHaveText('再練一輪')
     await page.getByTestId('to-mistakes').click()
     await expect(page).toHaveURL(/#\/mistakes/)
+  })
+
+for (const lessons of ['grammar', 'kanji'])
+  test(`every question of a lesson asked, and nothing left (${lessons}): the result page says so, and the next step comes first`, async ({ page }) => {
+    const keys = JSON.parse(execFileSync(process.execPath, ['--import', 'tsx', 'scripts/lesson-keys.ts', 'N5', lessons, '2', 'other'], { encoding: 'utf8' })) as string[]
+    await start(page, Object.fromEntries(keys.map((k) => [k, 4 * 1000 + 1])), 'zh-Hant')
+    const data = JSON.parse(await readFile(`src/data/${lessons}/n5.json`, 'utf8')) as Record<string, { id: string; lesson: number }[]>
+    const ids = data[lessons === 'grammar' ? 'points' : 'kanji'].filter((x) => x.lesson === 2).map((x) => x.id)
+    await page.addInitScript(
+      (ids) => localStorage.setItem('jlpt.progress.v1', JSON.stringify({ state: { cards: Object.fromEntries(ids.map((id) => [id, { ef: 2.5, iv: 30, reps: 2, due: 40_000, lapses: 0 }])), mistakes: {} }, version: 2 })),
+      ids,
+    )
+    await page.goto(`./#/practice/N5/${lessons}/2`)
+    await skipAll(page)
+    // (Skipping leaves everything as it was: learned.)
+    const end = page.getByTestId('lesson-finished')
+    await expect(end).toHaveText(/^這一課練完了/)
+    await expect(page.getByTestId('lesson-left')).toHaveCount(0)
+    await expect(page.getByTestId('session-summary').locator('a, button').first()).toHaveAttribute('data-testid', 'to-next-step')
   })
 
 // The new quiz has a random seed. With most seeds it would ask some question again, so the link says which to ask instead

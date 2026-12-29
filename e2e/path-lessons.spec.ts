@@ -99,7 +99,7 @@ test('a conjugation lesson: rule, table and examples, a drill with Skip, and 80%
   await answerAll(page, answers)
   await expect(page.getByTestId('session-summary')).toContainText('100%')
   // Enough was right: the one main button goes on (it repeats the practice until then).
-  await expect(page.locator('main :is(a, button).bg-act')).toHaveText(['Done'])
+  await expect(page.locator('main :is(a, button).bg-act')).toHaveText(['Next step'])
 
   await page.goto('./#/level/N5/conjugation/te')
   await expect(page.getByTestId('lesson-passed')).toBeVisible()

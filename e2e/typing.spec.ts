@@ -1,3 +1,4 @@
+import { ready } from './taps.ts'
 import { expect, test, type Page } from './test.ts'
 
 // Typed answers, as they are really typed: a tap on the square, then one key at a time (never fill(), which sets the
@@ -35,6 +36,7 @@ const shown = (page: Page) =>
 
 /** A finger or a mouse in the middle of something, wherever that lands. */
 async function tap(page: Page, target: ReturnType<Page['locator']>, touch: boolean) {
+  await ready(page)
   await target.scrollIntoViewIfNeeded()
   const r = (await target.boundingBox())!
   const [x, y] = [r.x + r.width / 2, r.y + r.height / 2]

@@ -1,3 +1,4 @@
+import { ready } from './taps.ts'
 import { expect, test, type Page } from './test.ts'
 
 // Handwriting on a touch screen (iPhone size: run with E2E_BROWSERS=all --project webkit-375; the default Android
@@ -25,6 +26,7 @@ async function open(page: Page, url = TAKA) {
 
 /** Points of stroke `i` (0-based) of the outline, in page (CSS) pixels. */
 async function strokePoints(page: Page, i: number, n = 14) {
+  await ready(page)
   const pts = await page.getByTestId('write-pad').evaluate(
     (pad, [i, n]) => {
       const p = pad.querySelectorAll('svg path')[i + 1] as SVGPathElement

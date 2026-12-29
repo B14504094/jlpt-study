@@ -1,4 +1,4 @@
-import { useDeferredValue, useEffect, useMemo, useState, type ReactNode } from 'react'
+import { Fragment, useDeferredValue, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link, useSearchParams } from 'react-router'
 import { loadKanjiLesson, loadSearchIndex, loadVocabLesson, useLoad } from '../data/index.ts'
 import type { Kanji, Level, TopicId, VocabItem } from '../data/schema.ts'
@@ -178,10 +178,21 @@ function Results({ index, query }: { index: SearchIndex; query: string }) {
 /** 「食べました」是「食べる」的ます形（禮貌體過去）。 「食べたい」是「食べる」加上〜たい（想做）。 */
 function FormLine({ form: { typed, word, as } }: { form: FoundForm }) {
   const t = useT()
-  const forms = as.map((x) => t('search.form.name', { ja: x.ja, name: t(x.name) })).join(t('search.form.or'))
+  const lang = useLang()
+  const [before, after] = t(as.every((x) => x.ja.startsWith('〜')) ? 'search.form.with' : 'search.form', { q: typed, word, forms: '\n' }).split('\n')
   return (
     <p className="pt-3 text-sm font-semibold text-act" data-testid="search-form">
-      <LangText lang={useLang()}>{t(as.every((x) => x.ja.startsWith('〜')) ? 'search.form.with' : 'search.form', { q: typed, word, forms })}</LangText>
+      <LangText lang={lang}>{before}</LangText>
+      {as.map((x, i) => (
+        <Fragment key={x.ja}>
+          {i > 0 && t('search.form.or')}
+          {/* The name of a form stays on one line. */}
+          <LangText lang={lang} className="whitespace-nowrap">
+            {t('search.form.name', { ja: x.ja, name: t(x.name) })}
+          </LangText>
+        </Fragment>
+      ))}
+      {after}
     </p>
   )
 }

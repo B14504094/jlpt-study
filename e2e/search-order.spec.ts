@@ -66,6 +66,8 @@ for (const [lang, theme, size] of [
       if (said) await expect(form).toHaveText(said)
       await expect(async () => expect(await plain(first(page)), q).toContain(word)).toPass({ timeout: 6000 })
       expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0)
+      // The name of the form (「ます形（禮貌體過去）」) is not broken over two lines.
+      expect(await form.locator('.whitespace-nowrap').evaluateAll((els) => els.every((e) => e.getClientRects().length === 1)), q).toBe(true)
       if (process.env.SHOTS && q === '食べました') await page.screenshot({ path: `${process.env.SHOTS}/3-form-${size.width}.png` })
     }
     // The dictionary form itself needs no such line.

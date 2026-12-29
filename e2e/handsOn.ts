@@ -1,9 +1,11 @@
+import { ready } from './taps.ts'
 import { expect, type Page } from './test.ts'
 
 // Answering the hands-on kinds (tracing, building a kanji, memory pairs) in e2e tests.
 
 /** Draw stroke `i` of the outline on the pad with the mouse, along its path (backwards when asked). */
 export async function trace(page: Page, i: number, backwards = false) {
+  await ready(page)
   const pts = await page.getByTestId('write-pad').evaluate((pad, i) => {
     // The first path is the guide cross; the strokes follow.
     const p = pad.querySelectorAll('svg path')[i + 1] as SVGPathElement

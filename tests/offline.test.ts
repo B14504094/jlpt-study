@@ -141,6 +141,12 @@ describe('saving levels for offline use', () => {
     const all = (['N4', 'N1'] as Level[]).flatMap((l) => LIST[l]!.files)
     expect(await m.offlineState(LIST, env(all).e)).toEqual({ saved: ['N5', 'N4', 'N3', 'N2', 'N1'], bytes: 0 })
   })
+
+  it('nothing is saved before the app itself is: a level alone does not open', async () => {
+    const { e } = env([...LIST.N4!.files, ...LIST.N1!.files])
+    expect((await m.offlineState(LIST, e, false)).saved).toEqual([])
+    expect((await m.offlineState(LIST, e, true)).saved).toEqual(expect.arrayContaining(['N5', 'N4', 'N1']))
+  })
 })
 
 describe('a level saved by an older version of the site', () => {

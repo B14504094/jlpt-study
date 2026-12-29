@@ -12,14 +12,14 @@ export function NoQuestions({ back, switchable }: { back: string; switchable: bo
       <EmptyState
         data-testid="types-off"
         action={
-          <>
+          <div className="flex w-full flex-wrap gap-3">
             <Link to="/settings" className={btn('primary')}>
               {t('practice.typesOff.settings')}
             </Link>
             <Link to={back} className={btn('secondary')}>
               {t('common.back')}
             </Link>
-          </>
+          </div>
         }
       >
         {t('practice.typesOff')}

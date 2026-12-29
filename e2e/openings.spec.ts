@@ -182,7 +182,7 @@ test('a reload in the middle keeps the questions and their order; practising aga
   expect(await questions(page)).toEqual(qs)
   await expect(page.getByTestId('q-label')).toHaveText(zh['q.label.review'])
   await answer(page, qs.length - at)
-  await page.getByTestId('session-summary').getByRole('button', { name: zh['practice.summary.again'] }).click()
+  await page.getByTestId('session-again').click()
   const again = await questions(page)
   expect(signature(again[0])).not.toBe(signature(qs[0]))
   const before = rules(qs, 'first')

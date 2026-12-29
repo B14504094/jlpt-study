@@ -3,8 +3,12 @@ import { expect, type Locator, type Page } from './test.ts'
 // A real finger and a real keyboard: a tap goes to a point on the screen, wherever that lands, and text is typed one key
 // at a time. (click() and fill() look for the element themselves and pass over things that a learner would run into.)
 
+/** A question that has just come takes no taps for a moment (components/tapGuard.ts): wait until it does. */
+export const ready = (page: Page) => expect(page.locator('[data-fresh]')).toHaveCount(0)
+
 /** Tap in the middle of what can be seen of an element. Fails when something else lies on top of it there (but the see-through typing field over its squares). */
 export async function tap(page: Page, target: Locator): Promise<void> {
+  await ready(page)
   // (A page that is still arriving may draw the element anew between finding and measuring it: look again.)
   const at = await middleOf(target).catch((e) => (/not attached|detached/.test(String(e)) ? middleOf(target) : Promise.reject(e)))
   expect(at.hit, `${target} is covered by ${at.over}`).toBe(true)
