@@ -4,10 +4,20 @@ The strictest review of the site. To go on after a break: read "Where to continu
 
 ## Where to continue
 
-(kept current at every commit)
+**Paused on 2026-12-31, 04:15: the owner's weekly limit was almost used up, and they will be away for about two months. NOTHING OF THE SITE WAS CHANGED: the live
+version is still `87270f1c`. No finding below is fixed yet.** Do not delete the folder `.judge/`: the reviewers' files are only there.
 
-- Setting up: two throw-away copies in `.judge/` (not in git): `rv` for the reviewers (60 hidden mistakes, list sealed in
-  `.judge/audit/sealed/planted.json`, not to be read before an area is finished), `mut` for breaking the code.
+Next, in this order (the cheapest useful way first):
+1. If there is little time: prove and fix only the list "Serious, first" below, then stop. That needs no more reviewing.
+2. Otherwise finish step 1: kanji-05…09 (kanji-04 has a file, stopped in the middle of the run: check that it is whole), topics, conjugation, guide, ui
+   (`r1/lang` → `r1/lang-out`); solve n4-drill-01 to n5-topic-03 (`r1/solve` → `r1/solve-out`, groups in `groups.json`; a file that exists is done);
+   the 12 attack groups (`briefs/attack.md`, `r1/full`); `r1/gen/gsolve`. Then `compare.py r1`, `open.py 1`, `open.py 2` and the score.
+3. Areas 3, 4, 6, 8, 9, 10: see the table. `sound/same.py` was stopped at about 16,000 of 26,387 without a result: run it again (voice engine on port 50121).
+4. Then step 2 (prove), 3 (fix), 4 (random fifths), as the request says.
+
+- Start again: preview of `rv` on port 4199 and of this copy on 4190 (both are stopped), voice engine (stopped).
+- Two throw-away copies in `.judge/` (not in git): `rv` for the reviewers (60 hidden mistakes, list sealed in
+  `.judge/audit/sealed/planted.json`, not to be read before an area is finished; `open.py <area>` shows one area), `mut` for the 100 code breaks.
 - Live version at the start: `87270f1c`.
 - Working files are in `.judge/audit/` (not in git): `briefs/` what each reviewer is told; `export.sh <copy> <out>` writes the texts and questions
   they read; `gen.sh` makes every question the program can make (71,023) and checks them by rules, `genrules.py` against JMdict; `words/jm.py` all
@@ -18,24 +28,54 @@ The strictest review of the site. To go on after a break: read "Where to continu
 
 | | Area | Checked | Hidden mistakes found | Real findings (fixed / proven / open) |
 |---|---|---|---|---|
-| 0 | Reviewers and tests tested | – | – | – |
-| 1 | Language | 0 of 8,102 words, 605 grammar points, 2,211 kanji, 39 topics | | |
-| 2 | Questions | 0 of 11,193 written questions; made by the program: 0 | | |
-| 3 | Teaching | – | | |
-| 4 | Sound | 0 of 26,391 texts | | |
-| 5 | Exam | – | | |
-| 6 | Use | – | | |
-| 7 | Look | – | | |
-| 8 | Learning | – | | |
-| 9 | Rest | – | | |
-| 10 | Code | – | | |
+| 0 | Reviewers and tests tested | 60 mistakes hidden, 100 code breaks run | – | tests noticed 74 of 100 breaks; 6 of the other 26 have no real effect; new tests: `tests/unnoticed.test.ts` (7 breaks), `e2e/unnoticed.spec.ts`. No test yet for 8, 29, 69, 70, 75, 84, 99, 100; the tests for 89, 93, 98 were not yet proven to fail with the break (64 and 85 were) |
+| 1 | Language | 8,102 of 8,102 words, all grammar points, about 1,000 of 2,211 kanji, 0 of 39 topics | not opened yet | many open: `r1/lang-out/` |
+| 2 | Questions | solved without the key: N1, N2, N3 and the first N4 file (5,125 of 11,193), attack: none; made by the program: 71,023 checked by rules, 0 solved | not opened yet | open: `r1/disagree.txt` |
+| 3 | Teaching | not begun | | |
+| 4 | Sound | begun, no result | | |
+| 5 | Exam | finished | 3 of 3 | 3 open |
+| 6 | Use | every control on 351 pages for two kinds of learner in Chromium; not: WebKit, Firefox, random taps, two tabs, full storage, bad network, midnight, damaged saves | not opened yet | 1 open |
+| 7 | Look | live: 2,275 pages measured in five sizes; second round needed | 1 of 4 | many open |
+| 8 | Learning | only by reading some code | not opened yet | open |
+| 9 | Rest | not begun | | |
+| 10 | Code | all of src/store, a third of src/lib, no component | not opened yet | open |
 
 ## Findings
 
 State: **open** (found), **proven** (a second reviewer could not disprove it, and it is so on the live version), **fixed** (with the test that fails
 without it), **not a mistake**, **taste** (listed for the owner, not changed).
 
-(none yet)
+**All are open: none was given to a second reviewer yet. Those marked (rv) were seen only in the reviewers' copy, which has hidden mistakes: look first whether the
+live data has them.** More in `.judge/audit/r1/found.md`, `r1/lang-out/` (S = serious, M = minor), `r1/disagree.txt`, `prove/jm-verdict.txt`, `look/sw-live-*.json`.
+
+### Serious, first
+- A right answer is marked wrong:
+  - reading and writing choices: 衆 (n3-v-1998) しゅ is right too; 蔵 (n1-v-1077) 倉 is right too; 幾 (n3-k-367) the key いくつ is wrong for 幾 alone. (rv)
+  - ★ order n1-g-021: 結婚十年目にして第一子がようやく誕生した is as good as the key.
+  - solvers' answer differs from the key: drill n2-d-0187 (縮小: 工場を縮小する is right too), fill n2-g-098 (せ/さ + ねばならない), fill n2-g-111 (解け/解ける + っこない),
+    usage n2-u-014 (率直), reading n3-rd-012. More than one answer possible: n1-p-006, n1-s-0002, n1-s-0014, n1-s-0269, n1-s-0334, n2-s-0028. (rv)
+- Wrong Japanese or wrong explanation (rv): 統率 read とうりつ (n1-v-1145, should be とうそつ); 夜が明ける read よる (n3-v-0312); 減る labelled transitive (n3-v-1902);
+  往復三時間 "three hours each way" (n2-v-0248); 一件 read いちけん (n1-xl-014); 観 (n3-k-182) note; 快 (n2-k-229) note; drill n2-d-0480 is cut in the wrong place.
+- Lost progress, from reading the code (rv): the best speed scores are not kept over a reload (`FIELDS` in store/progress.ts has no `speed`); "shown today" never moves
+  on to the next day (store/opened.ts); a late right answer can get a shorter interval (`Math.min(6, …)` in srs.ts); a day of the streak lost when clocks change;
+  `allVerbs` of a saved quiz is lost in a backup.
+
+### Widespread
+- English meanings of words give the first dictionary sense, not the one that the example and the Chinese use (冷める, 針, 候補, 部, せめて, 段階, 素直, 目, 見通し …).
+- Respectful and humble words are not marked in English. Some notes state a rule as absolute that has exceptions; some show internal ids (n1-g-076, 077, 091, 093).
+
+### Look, measured on the live version
+- With text at 150 % every page is 10 px wider than a 390 px screen, and choices break inside words (87 pages); at 320 px choices break inside words on 40 pages.
+- Guide: "… in our m…" is cut off in English; 基準分數 stands one character per line at 150 %; settings: 「28 種中開啟 …」 cut off at 150 %.
+- Kanji card: readings of neighbouring words run together. Stroke numbers are 9 px.
+- Second round on rv missed at first: answer text under the Next button from 1024 px, long patterns wider than a phone, a 9 px label (all three were hidden ones).
+
+### Exam and guide
+- guide.json: "from N4 up, the underlined expression" is true only from N3 up. "The voice is your device's text-to-speech" is out of date (the site has recordings).
+- Taste, for the owner: our N3–N1 paraphrase questions compare whole sentences, the exam underlines one word.
+
+### Not mistakes
+- `acceptedOrders` in practiceGen.ts accepts orders that are no sentences (読んで本をいる人), but only the lists for the judges use it, not the site. Take it away there.
 
 ## Official exam facts (for area 5)
 
@@ -56,7 +96,7 @@ guidebook. With the page of JEES for the second test of 2026 (times) and the off
 ## Decisions made without asking
 
 - Reviewers work on the copy with the hidden mistakes, so one reading both finds real mistakes and measures the reviewer.
-- "The strongest model" is Claude Fable 5.2 (reading and solving Japanese, proving findings); Sonnet for the rest.
+- "The strongest model" was to be Claude Fable 5.2, but it needs paid credits here: Opus reads and solves the Japanese and proves findings, Sonnet does the rest.
 
 ## The request (2026-12-31, verbatim)
 
