@@ -7,7 +7,7 @@ import { quizLevel } from '../scripts/lib/pool.ts'
 import { LEVELS, type Pos, type VocabItem } from '../src/data/schema.ts'
 import { drillable } from '../src/lib/conjDrill.ts'
 import { stripFurigana } from '../src/lib/furigana.ts'
-import { posNames } from '../src/lib/posNames.ts'
+import { NO_NA, posNames } from '../src/lib/posNames.ts'
 import { conjugableOf } from '../src/lib/wordClass.ts'
 
 const words = LEVELS.flatMap((l) => quizLevel(l).vocab)
@@ -85,6 +85,9 @@ describe('な and の before a noun', () => {
 
   it('plain な-adjectives and 同じ are as they were', () => {
     for (const w of ['静か', '有名', '便利', '元気', '同じ']) expect(beforeNoun(word(w)), w).toEqual(['adj-na'])
+    // The card of 同じ says so beside the label, with an example that has no な.
+    expect(Object.keys(NO_NA)).toEqual(['同じ'])
+    expect(stripFurigana(NO_NA['同じ'])).toBe('同じ日')
     // 同じ keeps its own explanation on the page of the forms: 同じ本, without な.
     const forms = JSON.stringify(readJson(join(DATA, 'conjugation.json')))
     expect(forms).toContain('「{同|おな}じ」直接接名詞（「{同|おな}じ{本|ほん}」），不加「な」')

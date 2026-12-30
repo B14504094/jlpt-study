@@ -11,9 +11,9 @@ const open = async (page: Page, lang: 'zh-Hant' | 'en', id: string) => {
   return page.getByTestId('word-page').locator('.word-notes')
 }
 
-for (const [lang, na, only, also] of [
-  ['zh-Hant', '「な」形容詞', '後面接「の」', '後面也可以接「の」'],
-  ['en', 'な-adjective', 'takes の before a noun', 'also takes の before a noun'],
+for (const [lang, na, only, also, direct] of [
+  ['zh-Hant', '「な」形容詞', '後面接「の」', '後面也可以接「の」', '後面直接接名詞，不加「な」：'],
+  ['en', 'な-adjective', 'takes の before a noun', 'also takes の before a noun', 'goes straight before a noun, without な: '],
 ] as const) {
   test(`${lang}: 本当 and 永遠 take の, without a table of な forms`, async ({ page }) => {
     for (const id of ['n5-v-0608', 'n3-v-0463']) {
@@ -44,7 +44,23 @@ for (const [lang, na, only, also] of [
     await expect(page.getByTestId('conj-table')).toContainText('します')
     const same = await open(page, lang, 'n5-v-0124')
     await expect(same).not.toContainText(only)
-    await expect(page.getByTestId('word-page')).toContainText('同おなじ日ひ')
+    // The note stands right after the label.
+    await expect(same).toContainText(`${na} ‧ ${direct}同おなじ日ひ ‧ `)
+    await expect(same.getByTestId('no-na').locator('[lang=ja]').last()).toContainText('日')
     await expect(page.getByTestId('word-page')).not.toContainText('じな')
   })
 }
+
+test('同じ on its card in the lesson says the same, on a narrow phone too; no other word does', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 640 })
+  await open(page, 'zh-Hant', 'n5-v-0124')
+  await page.goto('./#/level/N5/vocab/29')
+  const note = page.getByTestId('no-na')
+  await expect(note).toHaveCount(1)
+  await expect(note).toContainText('後面直接接名詞，不加「な」：')
+  await expect(page.locator('.word-notes', { has: note })).toBeVisible()
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+  await page.goto('./#/word/n4-v-0598')
+  await expect(page.getByTestId('word-page')).toBeVisible()
+  await expect(note).toHaveCount(0)
+})

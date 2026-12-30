@@ -5,7 +5,7 @@ import PARTICLES from '../data/particles.json'
 import { labelled, useLang, useT, type Key } from '../i18n/index.ts'
 import { hasKanji, wordFurigana } from '../lib/furigana.ts'
 import { romaji } from '../lib/kana.ts'
-import { posNames } from '../lib/posNames.ts'
+import { NO_NA, posNames } from '../lib/posNames.ts'
 import { meaningText } from '../lib/questions.ts'
 import { conjugableOf } from '../lib/wordClass.ts'
 import type { Mark } from '../lib/types.ts'
@@ -102,7 +102,9 @@ export function WordNotes({ item }: { item: VocabItem | OldWord }) {
   const t = useT()
   const lang = useLang()
   const falseFriend = useSettings((s) => s.reader) === 'chinese' && item.zh === 'false'
-  const notes = [...posNames(item.pos).map((k) => t(k)), ...item.tags.map((tag) => t(`tag.${tag}` as Key))]
+  const classes = posNames(item.pos).map((k) => t(k))
+  const tags = item.tags.map((tag) => t(`tag.${tag}` as Key))
+  const direct = NO_NA[item.word]
   return (
     <div className="word-notes">
       {'now' in item && <OldNote item={item} />}
@@ -112,7 +114,18 @@ export function WordNotes({ item }: { item: VocabItem | OldWord }) {
         </p>
       )}
       <p>
-        <LangText lang={lang}>{notes.join(' ‧ ')}</LangText>
+        <LangText lang={lang}>{(direct ? classes : [...classes, ...tags]).join(' ‧ ')}</LangText>
+        {direct && (
+          <>
+            {' ‧ '}
+            <span data-testid="no-na">
+              <LangText lang={lang}>{labelled(lang, t('pos.adj-na.direct'))}</LangText>
+              <Ja text={direct} />
+            </span>
+            {tags.length > 0 && ' ‧ '}
+            <LangText lang={lang}>{tags.join(' ‧ ')}</LangText>
+          </>
+        )}
         {item.alt && item.alt.length > 0 && (
           <>
             {' ‧ '}
