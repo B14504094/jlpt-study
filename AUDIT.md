@@ -9,6 +9,10 @@ The strictest review of the site. To go on after a break: read "Where to continu
 - Setting up: two throw-away copies in `.judge/` (not in git): `rv` for the reviewers (60 hidden mistakes, list sealed in
   `.judge/audit/sealed/planted.json`, not to be read before an area is finished), `mut` for breaking the code.
 - Live version at the start: `87270f1c`.
+- Working files are in `.judge/audit/` (not in git): `briefs/` what each reviewer is told; `export.sh <copy> <out>` writes the texts and questions
+  they read; `gen.sh` makes every question the program can make (71,023) and checks them by rules, `genrules.py` against JMdict; `words/jm.py` all
+  words against JMdict; `sound/same.py` every recording against a new synthesis; `use/crawl.mjs` presses every control, `use/walk.mjs` taps at random,
+  `use/learn.mjs` a learner who walks a whole path; `mut/run.mjs` the 100 code breaks; `exam/` the official facts.
 
 ## Areas
 
@@ -32,6 +36,22 @@ State: **open** (found), **proven** (a second reviewer could not disprove it, an
 without it), **not a mistake**, **taste** (listed for the owner, not changed).
 
 (none yet)
+
+## Official exam facts (for area 5)
+
+The pages of jlpt.jp are closed for maintenance; its PDF files open: "Purposes of test items" for each level (n5_e_revised.pdf … n1_e_revised.pdf), and the
+guidebook. With the page of JEES for the second test of 2026 (times) and the official results page (pass marks) they give:
+
+- **N5** 20 / 40 / 30 min. Kanji reading, orthography, context, paraphrase | sentence grammar 1 and 2, text grammar, short text (~80 characters),
+  middle text (~250), information (~250) | task, key points, verbal expressions, quick response. Total 80 of 180; 38 of 120, 19 of 60.
+- **N4** 25 / 55 / 35 min. … and usage | short (100–200), middle (~450), information (~400) | the same four. 90; 38, 19.
+- **N3** 30 / 70 / 40 min. Kanji reading, orthography, context, paraphrase, usage | grammar 1, 2, text; short (150–200), middle (~350), long (~550),
+  information (~600) | task, key points, outline, verbal expressions, quick response. 95; 19 each.
+- **N2** 105 / 50 min. Kanji reading, orthography, word formation, context, paraphrase, usage, grammar 1, 2, text, short (~200), middle (~500),
+  integrated (~600), theme (~900), information (~700) | task, key points, outline, quick response, integrated. 90; 19 each.
+- **N1** 110 / 55 min. Kanji reading, context, paraphrase, usage, grammar 1, 2, text, short (~200), middle (~500), long (~1,000), integrated (~600),
+  theme (~1,000), information (~700) | as N2. 100; 19 each.
+- The number of questions of each type is not published any more.
 
 ## Decisions made without asking
 
