@@ -20,6 +20,8 @@ interface JaProps {
   narrow?: Narrow
   /** The blanks of the text, each under what stands between its brackets: a space, or its number in a longer text. */
   blanks?: Blanks
+  /** Allow readings wider than their base kanji to overhang adjacent kana (false keeps neighbouring words clearly apart). */
+  overhang?: boolean
 }
 
 /**
@@ -254,9 +256,9 @@ export function useFurigana(segs: readonly Seg[], furigana?: FuriganaMode | 'nev
 }
 
 /** Japanese text: always `lang="ja"` (Japanese glyph forms), with optional furigana. */
-export function Ja({ text, mark, furigana, tappable = true, className = '', block = false, narrow, blanks }: JaProps) {
+export function Ja({ text, mark, furigana, tappable = true, className = '', block = false, narrow, blanks, overhang = true }: JaProps) {
   const segs = parseFurigana(text)
-  const hang = overhangs(segs)
+  const hang = overhang ? overhangs(segs) : new Map<Seg, string>()
   const { ref, withRt, className: furi, tap } = useFurigana(segs, furigana, tappable)
 
   let body: ReactNode

@@ -142,12 +142,12 @@ function KanjiEntry({ kanji, reader, words }: { kanji: Kanji; reader: Reader; wo
           </span>
         )}
         {known && words.length > 0 && (
-          <span className="text-sm" data-testid="key-words">
+          <span className="text-sm leading-loose" data-testid="key-words">
             <span className="text-soft">{t('kanji.keyWords')}：</span>
             {words.map((w, i) => (
-              <span key={w.id}>
-                {i > 0 && ' ‧ '}
-                <Ja text={`{${stripFurigana(w.word)}|${w.reading}}`} tappable={false} />
+              <span key={w.id} className="inline-block whitespace-nowrap">
+                {i > 0 && <span className="mx-1 text-soft" aria-hidden="true">‧</span>}
+                <Ja text={`{${stripFurigana(w.word)}|${w.reading}}`} tappable={false} overhang={false} />
               </span>
             ))}
           </span>

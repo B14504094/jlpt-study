@@ -1,7 +1,7 @@
-﻿# HANDOFF (2026-12-31, Groups 1, 2 & 3 done on `group-1-fixes`)
+﻿# HANDOFF (2026-12-31, Groups 1, 2, 3 & 4 done on `group-1-fixes`)
 
 ## Live
-- `main` = `87270f1c`, https://b14504094.github.io/jlpt-study/. Group 1, Group 2, and Group 3 fixes are on branch `group-1-fixes` (not merged to `main`, not deployed).
+- `main` = `87270f1c`, https://b14504094.github.io/jlpt-study/. Group 1, Group 2, Group 3, and Group 4 fixes are on branch `group-1-fixes` (not merged to `main`, not deployed).
 
 ## Completed in Group 1 (on `group-1-fixes`)
 - Checked all 7 open code/progress findings against `main`:
@@ -23,10 +23,18 @@
 - **Cross-level N5–N1 scans & 3 additional REAL fixes:**
   - Checked `109/109` non-checked JSON files (`354,131` user strings) for internal IDs (`0` left), `2,304/2,304` drills (`599/599` `mistake` drills), `2,211/2,211` kanji (`又` + `"never means"`), `2,680/2,680` verbs (`vi`/`vt`), `112/112` `src/data/` files (`夜が明ける` + counters), and `84/84` guide/UI files.
   - Fixed 3 additional scan hits: `n3-d-0240` (`{夜|よ}が{明|あ}ける`), `n2-d-0287` (`{一通|ひととお}り`), and `n1-v-1057` (`{一|ひと}{区画|くかく}`, keeping `{区画|くかく}` ruby boundary intact for `findTarget()`).
-- **Independent review, tests & audio:** Two independent language agents unanimously passed all 14 edits (Rounds 1 & 2); added `tests/group3-language.test.ts` (9 tests); updated `content/judged.json` for `drill:n2-d-0480` and `text:n1-xl-014:0`; re-recorded all 3 changed spoken sentences (`audio/s/1funr3kxl4s.mp3`, `audio/9/13ts9mufq29.mp3`, `audio/h/0j6asogxqzh.mp3`) with VOICEVOX Nemo + `readings.py` + `record.py` (no `--tidy`) + `melody.py` (`0 of 3 wrong`, `0 of 9867 wrong`); left the 3 superseded MP3s (`audio/2/0g8u954ha42.mp3`, `audio/m/0japt06dmam.mp3`, `audio/w/1db7wxv9p6w.mp3`) untouched pending user approval to delete.
+- **Independent review, tests & audio (Group 3):** Two independent language agents unanimously passed all 14 edits (Rounds 1 & 2); added `tests/group3-language.test.ts` (9 tests); updated `content/judged.json` for `drill:n2-d-0480` and `text:n1-xl-014:0`; re-recorded all 3 changed spoken sentences (`audio/s/1funr3kxl4s.mp3`, `audio/9/13ts9mufq29.mp3`, `audio/h/0j6asogxqzh.mp3`) with VOICEVOX Nemo + `readings.py` + `record.py` (no `--tidy`) + `melody.py` (`0 of 3 wrong`, `0 of 9867 wrong`); removed the 3 superseded MP3s (`audio/2/0g8u954ha42.mp3`, `audio/m/0japt06dmam.mp3`, `audio/w/1db7wxv9p6w.mp3`) in commit `29c70c58`.
+
+### Group 4 — Live layout & readability fixes (on `group-1-fixes`)
+- **REAL on main & fixed across 11 files (`e2e/group4-layout.spec.ts`, 10 Playwright tests):**
+  - Header `zh-Hant` 10 px overflow at 390 px 150 % (`src/components/Layout.tsx`), plus `<SideScroll>` wrappers for wide tables (`src/pages/Guide.tsx`, `src/pages/Kana.tsx`, `src/pages/Conjugation.tsx`).
+  - Mid-word choice wrapping on 320 px 100 % & 390 px 150 % (`src/styles/practice.css`: gated 2-column `.answers[data-size='short']` on `@container (min-width: 20rem)`).
+  - Truncated Guide/Settings `<Fold>` notes & 1-char-per-line `基準分數` (`src/components/ui.tsx`, `src/styles/pages.css`, `src/pages/Guide.tsx`).
+  - Kanji key-word furigana running together (`src/components/Ja.tsx`, `src/pages/Kanji.tsx`, `src/components/items.tsx`: `overhang={false}` & non-breaking items) and `9 px` stroke-order labels raised to `12 px` (`src/components/study.tsx`).
+- **Verified NOT on main (already passing):** dark-mode `--color-bad` contrast (>= 7.31:1 AAA in `src/styles/tokens.css`), 1024 px Next-button feedback clearance (`padding-right: 14rem` in `src/styles/practice.css`), `/level/N1/grammar/12` long patterns at 320 px.
 
 ## Unfinished or untested
-- Review: language (other `r1/lang-out/` items such as English dictionary-sense mismatches and unmarked keigo; remaining ~1,200 kanji & 39/39 topics), questions (remaining ~6,068 of 11,193 solved + 12 attack groups in `r1/disagree.txt`), sound (full `hear.py`/`same.py`), use (WebKit/Firefox/random taps/two tabs/full storage/bad network/midnight/damaged saves), look (150% text overflow & word breaks, guide/settings clipping, kanji card spacing, 9px stroke numbers), learning, rest, and full component/`src/lib` audit beyond Group 1. Teaching & rest: not begun.
+- Review: language (other `r1/lang-out/` items such as English dictionary-sense mismatches and unmarked keigo; remaining ~1,200 kanji & 39/39 topics), questions (remaining ~6,068 of 11,193 solved + 12 attack groups in `r1/disagree.txt`), sound (full `hear.py`/`same.py`), use (WebKit/Firefox/`E2E_BROWSERS=all` full run/random taps/two tabs/full storage/bad network/midnight/damaged saves), learning, rest, and full component/`src/lib` audit beyond Groups 1–4. Teaching & rest: not begun.
 
 ## PLANTED mistakes: never push, never copy from
 - `C:\Users\jacky\jp\.judge\rv`: 60 hidden mistakes; sealed list `.judge\audit\sealed\planted.json`.
@@ -34,7 +42,7 @@
 - Both are plain folders ignored by git, on no branch. Run no git command inside them: it would act on the main folder.
 
 ## Next steps
-1. Ask user about deleting the 3 superseded MP3 files (`audio/2/0g8u954ha42.mp3`, `audio/m/0japt06dmam.mp3`, `audio/w/1db7wxv9p6w.mp3`) and whether to deploy or continue to the next group (e.g., Layout/Look overflow & clipping fixes, or remaining `r1/lang-out/` / `r1/disagree.txt`).
+1. Decide whether to review remaining `r1/lang-out/` / `r1/disagree.txt` / sound / use items, or merge `group-1-fixes` into `main` and deploy after explicit user approval.
 2. When deploying `main` (only after explicit user approval): tag `before-...`, push `main`, run `npm run e2e:live`, and roll back if it fails.
 
 ## VOICEVOX Nemo (stopped)

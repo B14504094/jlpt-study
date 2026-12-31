@@ -35,7 +35,7 @@ Next, in this order (the cheapest useful way first):
 | 4 | Sound | begun, no result | | |
 | 5 | Exam | finished | 3 of 3 | 3 open |
 | 6 | Use | every control on 351 pages for two kinds of learner in Chromium; not: WebKit, Firefox, random taps, two tabs, full storage, bad network, midnight, damaged saves | not opened yet | 1 open |
-| 7 | Look | live: 2,275 pages measured in five sizes; second round needed | 1 of 4 | many open |
+| 7 | Look | live: 2,275 pages measured in five sizes; Group 4 fixed on `group-1-fixes` | 1 of 4 | verified on `group-1-fixes` |
 | 8 | Learning | only by reading some code | not opened yet | open |
 | 9 | Rest | not begun | | |
 | 10 | Code | `src/store` 13 of 13 read; `src/lib` 87 of 87 scanned for lost-progress/backup/date/timezone (25 of 25 matching files read in full); remaining `src/lib` & components still open | not opened yet | Group 1: 5 fixed (`tests/group1-storage.test.ts`, `e2e/group1-backup.spec.ts`); 6 initial findings verified **not on main** |
@@ -62,7 +62,7 @@ live data has them.** More in `.judge/audit/r1/found.md`, `r1/lang-out/` (S = se
 - Group 2 audio check: `n1-g-021` ★ order sentence has no audio file (`scripts/lib/spoken.ts:59` only collects grammar `p.examples`; `OrderView` has no audio player).
 - Wrong Japanese, readings, labels, and notes (Group 3 check against `main` `87270f1c` / `group-1-fixes`, two independent judges A & B unanimously passed all 14 edits across Rounds 1 & 2):
   - **not a mistake on main** (seen only in `rv`): `統率` (`n1-v-1145` already reads `とうそつ` / `{統率|とうそつ}`), `減る` (`n3-v-1902` already `pos: ["v5", "vi"]`), `往復三時間` (`n2-v-0248` already `"three hours to get to work and back"` / `"來回要三個小時"`).
-  - **fixed** (`tests/group3-language.test.ts`, `n3`/`n2`/`n1` merged, `content/judged.json` hashes updated for `drill:n2-d-0480` & `text:n1-xl-014:0`, all 3 changed spoken sentences re-recorded with VOICEVOX Nemo + `readings.py` + `record.py` without `--tidy` + `melody.py` `0 of 9867 wrong`; 3 superseded MP3s `audio/2/0g8u954ha42.mp3`, `audio/m/0japt06dmam.mp3`, `audio/w/1db7wxv9p6w.mp3` left untouched pending permission to delete):
+  - **fixed** (`tests/group3-language.test.ts`, `n3`/`n2`/`n1` merged, `content/judged.json` hashes updated for `drill:n2-d-0480` & `text:n1-xl-014:0`, all 3 changed spoken sentences re-recorded with VOICEVOX Nemo + `readings.py` + `record.py` without `--tidy` + `melody.py` `0 of 9867 wrong`; 3 superseded MP3s `audio/2/0g8u954ha42.mp3`, `audio/m/0japt06dmam.mp3`, `audio/w/1db7wxv9p6w.mp3` removed in commit `29c70c58`):
     - `夜が明ける` (`n3-v-0312` `明ける` + cross-level scan hit `n3-d-0240`): fixed `{夜|よる}が{明|あ}ける` → `{夜|よ}が{明|あ}ける` (`content/vocab/n3/done/batch-06.json`, `content/drills/n3.json`; re-recorded `audio/s/1funr3kxl4s.mp3`).
     - `一件` (`n1-xl-014` in `content/texts/n1-mock-1.txt:400`): added `件` (`けん` + `short(r, '16')`) to `scripts/lib/furi.ts` so `{一|いち}{件|けん}` builds as `{一件|いっけん}` (re-recorded `audio/9/13ts9mufq29.mp3`).
     - Cross-level scan hits `n1-v-1057` (`区画`, `content/vocab/n1/done/batch-18.json`) & `n2-d-0287` (`content/drills/n2.json`): fixed `{一|いち}{区画|くかく}` → `{一|ひと}{区画|くかく}` (preserving `{区画|くかく}` ruby boundary for `findTarget()`; re-recorded `audio/h/0j6asogxqzh.mp3`) and `n2-d-0287` why `{一|いち}{通|とお}り` → `{一通|ひととお}り`.
@@ -84,11 +84,13 @@ live data has them.** More in `.judge/audit/r1/found.md`, `r1/lang-out/` (S = se
 - English meanings of words give the first dictionary sense, not the one that the example and the Chinese use (冷める, 針, 候補, 部, せめて, 段階, 素直, 目, 見通し …).
 - Respectful and humble words are not marked in English. English meanings of words give the first dictionary sense (`r1/lang-out/`). Most `"never means"` notes verified OK (39/40 non-Group-3 hits inspected), and `0` leaked internal IDs remain (`n1-g-076, 077, 091, 093` fixed in Group 3).
 
-### Look, measured on the live version
-- With text at 150 % every page is 10 px wider than a 390 px screen, and choices break inside words (87 pages); at 320 px choices break inside words on 40 pages.
-- Guide: "… in our m…" is cut off in English; 基準分數 stands one character per line at 150 %; settings: 「28 種中開啟 …」 cut off at 150 %.
-- Kanji card: readings of neighbouring words run together. Stroke numbers are 9 px.
-- Second round on rv missed at first: answer text under the Next button from 1024 px, long patterns wider than a phone, a 9 px label (all three were hidden ones).
+### Look, measured on the live version (Group 4 status on `group-1-fixes`)
+- **Fixed on `group-1-fixes`** (`e2e/group4-layout.spec.ts`, 10 Playwright tests covering 27 routes across 320 px 100 %, 360 px 100 %, 390 px 100 %/150 %, and 1024 px desktop in both Taiwan Traditional Chinese and English):
+  - **150 % text overflow at 390 px:** fixed header overflow (+10 px in `zh-Hant` via `min-w-0` + wrapped brand title in `src/components/Layout.tsx`) and wrapped wide tables in `<SideScroll>` (`src/pages/Guide.tsx`, `src/pages/Kana.tsx`, `src/pages/Conjugation.tsx`).
+  - **Choices breaking mid-word (320 px & 390 px 150 %):** gated 2-column `.answers[data-size='short']` rules in `src/styles/practice.css` on `@container (min-width: 20rem)` so narrow screens stack choices cleanly in 1 column.
+  - **Truncated Guide/Settings notes & 1-char-per-line `基準分數`:** changed `.fold` header layout in `src/components/ui.tsx` and `src/styles/pages.css` to wrap cleanly instead of ellipses (`whitespace-nowrap` removed), and added `min-w-[5em]` on the Guide `passMark` header (`src/pages/Guide.tsx`).
+  - **Kanji card neighbouring readings & 9 px stroke numbers:** added `overhang={false}` + `whitespace-nowrap` key-word separation in `src/components/Ja.tsx`, `src/pages/Kanji.tsx`, and `src/components/items.tsx`; increased `StrokeOrder` SVG labels from `9 px` to `12 px` with widened placement bounds in `src/components/study.tsx`.
+- **Verified NOT on main (already passing):** dark-mode `--color-bad` (`#ff9a90`) contrast >= 7.3:1 AAA across `paper`/`sheet`/`bad-wash`; answer feedback padding at 1024 px (`padding-right: 14rem` in `src/styles/practice.css`); `/level/N1/grammar/12` long grammar patterns fitting within 320 px.
 
 ### Exam and guide
 - guide.json: fixed in Group 3 on `group-1-fixes` (`"from N3 up"` and built-in synthesised recordings).

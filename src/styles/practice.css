@@ -490,8 +490,10 @@
     border: 1px solid var(--color-edge);
     background: var(--color-sheet);
   }
-  .answers[data-size='short'] {
-    grid-template-columns: 1fr 1fr;
+  @container (min-width: 20rem) {
+    .answers[data-size='short'] {
+      grid-template-columns: 1fr 1fr;
+    }
   }
   .answer {
     position: relative;
@@ -508,14 +510,16 @@
   .answer + .answer {
     border-top: 1px solid var(--color-line);
   }
-  .answers[data-size='short'] .answer {
-    min-height: 4.5rem;
-  }
-  .answers[data-size='short'] .answer:nth-child(2) {
-    border-top: 0;
-  }
-  .answers[data-size='short'] .answer:nth-child(even) {
-    border-left: 1px solid var(--color-line);
+  @container (min-width: 20rem) {
+    .answers[data-size='short'] .answer {
+      min-height: 4.5rem;
+    }
+    .answers[data-size='short'] .answer:nth-child(2) {
+      border-top: 0;
+    }
+    .answers[data-size='short'] .answer:nth-child(even) {
+      border-left: 1px solid var(--color-line);
+    }
   }
   .answer [lang='ja'] {
     font-size: min(1.375rem, 5.6cqw);
@@ -534,15 +538,19 @@
   .answers[data-look='glyphs'] .answer .sheet {
     --c: min(3rem, calc((100cqw - 7rem) / var(--cols)));
   }
-  .answers[data-look='glyphs'][data-size='short'] .answer .sheet {
-    --c: min(3rem, calc((50cqw - 5.25rem) / var(--cols)));
+  @container (min-width: 20rem) {
+    .answers[data-look='glyphs'][data-size='short'] .answer .sheet {
+      --c: min(3rem, calc((50cqw - 5.25rem) / var(--cols)));
+    }
   }
   .answers[data-look='glyphs'] .answer {
     min-height: 4.5rem;
   }
-  .answers[data-look='glyphs'][data-size='short'] .answer {
-    gap: 0.375rem;
-    padding-inline: 0.5rem 0;
+  @container (min-width: 20rem) {
+    .answers[data-look='glyphs'][data-size='short'] .answer {
+      gap: 0.375rem;
+      padding-inline: 0.5rem 0;
+    }
   }
   .answer-n {
     flex: none;

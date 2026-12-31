@@ -304,8 +304,10 @@ export function Fold({ title, note, open, testid, children }: { title: ReactNode
   return (
     <details className="fold" open={shown} onToggle={(e) => setShown(e.currentTarget.open)} data-testid={testid}>
       <summary>
-        <span className="fold-title">{title}</span>
-        {note && <span className="fold-note">{note}</span>}
+        <span className="fold-head">
+          <span className="fold-title">{title}</span>
+          {note && <span className="fold-note">{note}</span>}
+        </span>
       </summary>
       <div className="fold-body">{children}</div>
     </details>

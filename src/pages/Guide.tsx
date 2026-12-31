@@ -9,7 +9,7 @@ import { doneKey } from '../lib/path.ts'
 import { useProgress } from '../store/progress.ts'
 import { Ja } from '../components/Ja.tsx'
 import { Loc, Name } from '../components/Loc.tsx'
-import { Fold, PageHeader, Part, Segmented, btn } from '../components/ui.tsx'
+import { Fold, PageHeader, Part, Segmented, SideScroll, btn } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
 import { StepNav } from './StepNav.tsx'
 
@@ -44,54 +44,58 @@ function GuideBody({ guide, level }: { guide: Guide; level: Level }) {
       </div>
 
       <Part title={t('guide.sections')}>
-        <table className="w-full max-w-2xl" data-testid="guide-sections">
-          <thead>
-            <tr>
-              <th className={th}>{t('guide.section')}</th>
-              <th className={`${th} whitespace-nowrap text-right`}>{t('guide.minutes')}</th>
-            </tr>
-          </thead>
-          <tbody>
-            {info.sections.map((s) => (
-              <tr key={s.id}>
-                <td className={td}>{t(`testSection.${s.id}` as Key)}</td>
-                <td className={`${td} ${num}`}>{t('guide.min', { n: s.minutes })}</td>
+        <SideScroll label={t('guide.sections')}>
+          <table className="w-full max-w-2xl" data-testid="guide-sections">
+            <thead>
+              <tr>
+                <th className={th}>{t('guide.section')}</th>
+                <th className={`${th} whitespace-nowrap text-right`}>{t('guide.minutes')}</th>
               </tr>
-            ))}
-            <tr>
-              <td className={`${td} font-semibold`}>{t('guide.total')}</td>
-              <td className={`${td} ${num} font-semibold`}>{t('guide.min', { n: totalMinutes })}</td>
-            </tr>
-          </tbody>
-        </table>
+            </thead>
+            <tbody>
+              {info.sections.map((s) => (
+                <tr key={s.id}>
+                  <td className={td}>{t(`testSection.${s.id}` as Key)}</td>
+                  <td className={`${td} ${num}`}>{t('guide.min', { n: s.minutes })}</td>
+                </tr>
+              ))}
+              <tr>
+                <td className={`${td} font-semibold`}>{t('guide.total')}</td>
+                <td className={`${td} ${num} font-semibold`}>{t('guide.min', { n: totalMinutes })}</td>
+              </tr>
+            </tbody>
+          </table>
+        </SideScroll>
         {(level === 'N3' || level === 'N4' || level === 'N5') && <p className="measure mt-2 text-soft">{t(level === 'N3' ? 'guide.sectionsNote.n3' : 'guide.sectionsNote')}</p>}
       </Part>
 
       <Part title={t('guide.scoring')}>
-        <table className="w-full max-w-2xl" data-testid="guide-scoring">
-          <thead>
-            <tr>
-              <th className={th}>{t('guide.scoringSection')}</th>
-              <th className={`${th} whitespace-nowrap text-right`}>{t('guide.range')}</th>
-              {/* May wrap: "Sectional pass mark" on one line made the table 2 px wider than a 320 px screen. */}
-              <th className={`${th} text-right`}>{t('guide.passMark')}</th>
-            </tr>
-          </thead>
-          <tbody>
-            {info.scoring.map((s) => (
-              <tr key={s.id}>
-                <td className={td}>{t(`scoringSection.${s.id}` as Key)}</td>
-                <td className={`${td} ${num}`}>0–{s.max}</td>
-                <td className={`${td} ${num}`}>{s.pass}</td>
+        <SideScroll label={t('guide.scoring')}>
+          <table className="w-full max-w-2xl" data-testid="guide-scoring">
+            <thead>
+              <tr>
+                <th className={th}>{t('guide.scoringSection')}</th>
+                <th className={`${th} whitespace-nowrap text-right`}>{t('guide.range')}</th>
+                {/* May wrap: "Sectional pass mark" on one line made the table 2 px wider than a 320 px screen; 5em keeps 基準分數 clear at 150%. */}
+                <th className={`${th} min-w-[5em] text-right`}>{t('guide.passMark')}</th>
               </tr>
-            ))}
-            <tr>
-              <td className={`${td} font-semibold`}>{t('guide.overall')}</td>
-              <td className={`${td} ${num} font-semibold`}>0–{info.total.max}</td>
-              <td className={`${td} ${num} font-semibold`}>{info.total.pass}</td>
-            </tr>
-          </tbody>
-        </table>
+            </thead>
+            <tbody>
+              {info.scoring.map((s) => (
+                <tr key={s.id}>
+                  <td className={td}>{t(`scoringSection.${s.id}` as Key)}</td>
+                  <td className={`${td} ${num}`}>0–{s.max}</td>
+                  <td className={`${td} ${num}`}>{s.pass}</td>
+                </tr>
+              ))}
+              <tr>
+                <td className={`${td} font-semibold`}>{t('guide.overall')}</td>
+                <td className={`${td} ${num} font-semibold`}>0–{info.total.max}</td>
+                <td className={`${td} ${num} font-semibold`}>{info.total.pass}</td>
+              </tr>
+            </tbody>
+          </table>
+        </SideScroll>
         <p className="measure mt-2 text-soft">{t('guide.scoringNote')}</p>
       </Part>
 

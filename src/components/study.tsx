@@ -33,11 +33,13 @@ function labelSpots(paths: readonly string[]): ({ x: number; y: number } | null)
     let x = at[0] - 5
     let y = at[1] - 3
     // Candidate offsets around the start, tried in turn until one is clear of earlier labels.
-    const tries: [number, number][] = [[0, 0], [0, -6], [-6, 0], [6, -6], [-6, -6], [0, 6], [6, 0], [-6, 6]]
+    const tries: [number, number][] = [
+      [0, 0], [0, -8], [-8, 0], [8, -8], [-8, -8], [0, 8], [8, 0], [-8, 8], [0, -14], [12, 0], [-12, 0], [0, 14],
+    ]
     for (const [dx, dy] of tries) {
-      const cx = Math.min(104, Math.max(5, x + dx))
-      const cy = Math.min(104, Math.max(9, y + dy))
-      if (placed.every((p) => Math.hypot(p.x - cx, p.y - cy) >= 8)) {
+      const cx = Math.min(98, Math.max(4, x + dx))
+      const cy = Math.min(105, Math.max(12, y + dy))
+      if (placed.every((p) => Math.hypot(p.x - cx, p.y - cy) >= 10)) {
         x = cx
         y = cy
         break
@@ -92,9 +94,9 @@ export function StrokeOrder({ paths, size = 168, label, showCount = false }: { p
                 key={`n${i}`}
                 x={at.x}
                 y={at.y}
-                fontSize={9}
+                fontSize={12}
                 fontWeight={700}
-                strokeWidth={2.4}
+                strokeWidth={2.6}
                 paintOrder="stroke"
                 strokeLinejoin="round"
                 className="fill-act stroke-sheet font-sans"

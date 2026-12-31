@@ -140,7 +140,7 @@ export function WordNotes({ item }: { item: VocabItem | OldWord }) {
           {item.after.map((w, i) => (
             <span key={w}>
               {i > 0 && '、'}
-              <Ja text={w} />
+              <Ja text={w} overhang={false} />
             </span>
           ))}
         </p>
@@ -160,7 +160,7 @@ function OldNote({ item }: { item: OldWord }) {
         {item.now.map((w, i) => (
           <span key={w}>
             {i > 0 && '、'}
-            <Ja text={w} />
+            <Ja text={w} overhang={false} />
           </span>
         ))}
       </p>

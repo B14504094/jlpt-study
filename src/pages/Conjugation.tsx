@@ -20,7 +20,7 @@ import type { Conjugable } from '../lib/wordClass.ts'
 import { Arrow, ConjTable, FormName, Furi, GroupName, LevelChip } from '../components/conj.tsx'
 import { JaText } from '../components/Ja.tsx'
 import { LangText, Loc, Name } from '../components/Loc.tsx'
-import { Chip, PageHeader, Part, Segmented, btn } from '../components/ui.tsx'
+import { Chip, PageHeader, Part, Segmented, SideScroll, btn } from '../components/ui.tsx'
 
 type GrammarMap = GrammarIndex
 
@@ -361,6 +361,7 @@ export function ConjugationPage() {
         </ul>
 
         <SubTitle>{t('conj.irregular.forms')}</SubTitle>
+        <SideScroll label={t('conj.irregular.forms')}>
           <table className="w-full max-w-3xl border-collapse text-left" data-testid="irregular-table">
             <thead>
               <tr className="text-lg">
@@ -393,6 +394,7 @@ export function ConjugationPage() {
               ))}
             </tbody>
           </table>
+        </SideScroll>
 
         <SubTitle>{t('conj.honorific.title')}</SubTitle>
         <Prose text={ref.honorific.intro} className="mb-2" />

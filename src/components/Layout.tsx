@@ -124,13 +124,13 @@ export function Layout() {
     <div lang={lang} className="flex min-h-dvh flex-col">
       {/* Opaque and as wide as the page, so text scrolling underneath never shows through. */}
       <header inert={chosen === null} hidden={focus} className="sticky top-0 z-30 border-b border-line bg-paper">
-        <div className={`mx-auto flex h-14 items-center gap-2 px-4 ${WIDTH}`}>
-          <Link to="/" className="flex min-h-11 items-center gap-2 font-bold">
+        <div className={`mx-auto flex min-h-14 items-center gap-2 px-4 py-1 ${WIDTH}`}>
+          <Link to="/" className="flex min-h-11 min-w-0 items-center gap-2 font-bold">
             <span lang="ja" className="flex h-8 w-8 shrink-0 items-center justify-center rounded-sm bg-act text-base text-on-act">
               あ
             </span>
             {/* On a tablet the menu needs the room. */}
-            <span className="whitespace-nowrap sm:sr-only lg:not-sr-only">{t('app.name')}</span>
+            <span className="leading-tight sm:sr-only lg:not-sr-only">{t('app.name')}</span>
           </Link>
           <nav className="ml-auto hidden items-center sm:flex md:gap-1" aria-label={t('nav.main')}>
             {items.map((it) => (

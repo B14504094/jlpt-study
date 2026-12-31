@@ -18,7 +18,7 @@ import { Loc, Term } from '../components/Loc.tsx'
 import { Session } from '../components/Session.tsx'
 import { StrokeOrder } from '../components/study.tsx'
 import { Test, type Answers } from '../components/Test.tsx'
-import { Button, Dialog, PageHeader, Part, Result, Segmented, ShortPage, SpeakButton, btn } from '../components/ui.tsx'
+import { Button, Dialog, PageHeader, Part, Result, Segmented, ShortPage, SideScroll, SpeakButton, btn } from '../components/ui.tsx'
 import { AnswerReview } from './Checkpoint.tsx'
 import { Loaded } from './common.tsx'
 import { StepNav } from './StepNav.tsx'
@@ -108,28 +108,30 @@ function KanaBody({ notes, strokes }: { notes: KanaNotes; strokes: StrokeFile })
       </Part>
 
       <Part title={t('kana.typing')}>
-        <table className="w-full max-w-3xl text-left">
-          <thead className="bg-shade">
-            <tr>
-              <th className="px-3 py-2">{t('kana.typing.keys')}</th>
-              <th className="min-w-[5rem] whitespace-nowrap px-3 py-2">{t('kana.typing.kana')}</th>
-              <th className="px-3 py-2">{t('kana.typing.note')}</th>
-            </tr>
-          </thead>
-          <tbody>
-            {notes.typing.map((r, i) => (
-              <tr key={i} className="border-t border-line align-top">
-                <td className="px-3 py-2 font-mono">{r.keys}</td>
-                <td lang="ja" className="whitespace-nowrap px-3 py-2 text-lg">
-                  {r.kana}
-                </td>
-                <td className="px-3 py-2">
-                  <Loc text={r.note} />
-                </td>
+        <SideScroll label={t('kana.typing')}>
+          <table className="w-full max-w-3xl text-left">
+            <thead className="bg-shade">
+              <tr>
+                <th className="px-3 py-2">{t('kana.typing.keys')}</th>
+                <th className="min-w-[5rem] whitespace-nowrap px-3 py-2">{t('kana.typing.kana')}</th>
+                <th className="px-3 py-2">{t('kana.typing.note')}</th>
               </tr>
-            ))}
-          </tbody>
-        </table>
+            </thead>
+            <tbody>
+              {notes.typing.map((r, i) => (
+                <tr key={i} className="border-t border-line align-top">
+                  <td className="px-3 py-2 font-mono">{r.keys}</td>
+                  <td lang="ja" className="whitespace-nowrap px-3 py-2 text-lg">
+                    {r.kana}
+                  </td>
+                  <td className="px-3 py-2">
+                    <Loc text={r.note} />
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </SideScroll>
       </Part>
 
       <StepNav level="N5" step="kana" />
