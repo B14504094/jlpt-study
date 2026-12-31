@@ -90,6 +90,12 @@ test('finished N5 and now in N4: the due and wrong cards of N5 come, a wrong ans
       await expect(page.getByTestId('feedback')).toHaveAttribute('data-correct', 'false')
       wrong.push(q.itemIds[0])
       await page.getByTestId('next').click()
+    } else if (q.label && q.kind === 'type') {
+      await page.getByTestId('reading-input').fill('あああああ')
+      await page.getByTestId('type-check').click()
+      await expect(page.getByTestId('feedback')).toHaveAttribute('data-correct', 'false')
+      wrong.push(q.itemIds[0])
+      await page.getByTestId('next').click()
     } else await skip(page)
   }
   await expect(page.getByTestId('quiz-results')).toBeVisible()

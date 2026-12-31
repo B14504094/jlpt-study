@@ -19,13 +19,18 @@ export interface Tokenizer {
   tokenize(text: string): ParticleToken[]
 }
 
+let cachedTokenizer: Promise<Tokenizer> | undefined
+
 export function loadTokenizer(): Promise<Tokenizer> {
-  const require = createRequire(import.meta.url)
-  const kuromoji = require('kuromoji')
-  const dicPath = join(require.resolve('kuromoji'), '..', '..', 'dict')
-  return new Promise((resolve, reject) => {
-    kuromoji.builder({ dicPath }).build((err: unknown, t: Tokenizer) => (err ? reject(err) : resolve(t)))
-  })
+  if (!cachedTokenizer) {
+    const require = createRequire(import.meta.url)
+    const kuromoji = require('kuromoji')
+    const dicPath = join(require.resolve('kuromoji'), '..', '..', 'dict')
+    cachedTokenizer = new Promise((resolve, reject) => {
+      kuromoji.builder({ dicPath }).build((err: unknown, t: Tokenizer) => (err ? reject(err) : resolve(t)))
+    })
+  }
+  return cachedTokenizer
 }
 
 const hira = (s: string) => s.replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60))

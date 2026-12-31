@@ -192,10 +192,12 @@ export const groupEntry = (group: string, w: string): [string, string] => [`grou
 /** A judged conjugation in the ledger: its class and form, and the word that stood for them. */
 export const formKey = (r: Row) => `${r.key.split(':').slice(0, -1).join(':')}=${r.line.split(' → ')[0]}`
 
+let currentForms: Row[] | undefined
+
 /** Conjugation and group questions the rules make that were not passed, or not with these options. */
 export function formProblems(ledger: Ledger = readLedger()): string[] {
   const out: string[] = []
-  for (const r of forms()) {
+  for (const r of (currentForms ??= forms())) {
     if (r.type === 'group')
       for (const w of r.w) {
         const [key, hash] = groupEntry(r.key.split(':')[1], w)

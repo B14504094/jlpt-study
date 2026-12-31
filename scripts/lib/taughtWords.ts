@@ -202,13 +202,16 @@ export function wordAudit(levels: readonly LevelData[], tokenizer: FullTokenizer
             place.missing.delete(x.id)
           }
         }
-      for (const t of stepTexts(step, d)) {
-        if (!t.tested) continue
-        const { text, miss } = missing(t)
-        if (miss.size) findings.push({ level: d.level, n: i + 1, step: pathStepKey(step), where: t.where, text, word: [...miss].join('、') })
+      if (!place) {
+        for (const t of stepTexts(step, d)) {
+          if (!t.tested) continue
+          const { text, miss } = missing(t)
+          if (miss.size) findings.push({ level: d.level, n: i + 1, step: pathStepKey(step), where: t.where, text, word: [...miss].join('、') })
+        }
       }
       if (at && at.level === d.level && at.step === pathStepKey(step)) at.out.push(...[...known.spellings].sort())
     })
+    if (place && d.level === place.level) break
     // A lower level is taught in full before the next one.
     for (const v of d.vocab) [v.word, ...(v.alt ?? [])].forEach((w) => known.addWord(w, v.reading))
     for (const k of kanji) known.addKanji(k.char)

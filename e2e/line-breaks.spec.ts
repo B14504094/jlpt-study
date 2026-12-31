@@ -89,6 +89,16 @@ const ENGINES: [name: string, open: () => Promise<Browser>, here: () => boolean]
   ['Chrome before 159', () => chromium.launch({ executablePath: olderChrome() }), () => olderChrome() !== undefined],
   ["Safari's engine", () => webkit.launch(), () => existsSync(webkit.executablePath())],
 ]
+const browsers = new Map<string, Promise<Browser>>()
+const browserFor = (name: string, open: () => Promise<Browser>) => {
+  let b = browsers.get(name)
+  if (!b) browsers.set(name, (b = open()))
+  return b
+}
+test.afterAll(async () => {
+  await Promise.all([...browsers.values()].map(async (p) => (await p).close()))
+  browsers.clear()
+})
 
 for (const [name, launch, here] of ENGINES)
   for (const [level, routes] of Object.entries(PAGES))
@@ -96,33 +106,37 @@ for (const [name, launch, here] of ENGINES)
       // These open their own browsers: once is enough when every browser runs this file.
       test.skip(!/^chromium(-375)?$/.test(info.project.name), 'read in the first project')
       test.skip(!here(), 'this browser is not installed')
-      const browser = await launch()
+      test.slow()
+      const browser = await browserFor(name, launch)
       const page = await browser.newPage({ viewport: { width: 360, height: 740 }, baseURL, locale: 'zh-TW', serviceWorkers: 'block' })
-      await start(page, level === 'English' ? 'en' : undefined)
-      const wrong: string[] = []
-      let ends = 0
-      let readings = 0
-      for (const route of routes) {
-        await openFresh(page, `./#/${route}`)
-        if (name.startsWith('Chrome')) {
-          const found = await looseReadings(page)
-          readings += found.seen
-          wrong.push(...found.loose.map((x) => `${route}, loose reading: ${x}`))
+      try {
+        await start(page, level === 'English' ? 'en' : undefined)
+        const wrong: string[] = []
+        let ends = 0
+        let readings = 0
+        for (const route of routes) {
+          await openFresh(page, `./#/${route}`)
+          if (name.startsWith('Chrome')) {
+            const found = await looseReadings(page)
+            readings += found.seen
+            wrong.push(...found.loose.map((x) => `${route}, loose reading: ${x}`))
+          }
+          wrong.push(...(await cutReadings(page)).map((x) => `${route}, reading on two lines: ${x}`))
+          for (const width of WIDTHS) {
+            await page.setViewportSize({ width, height: 740 })
+            await page.evaluate(() => new Promise((ok) => requestAnimationFrame(() => requestAnimationFrame(ok))))
+            const lines = await lineEnds(page)
+            ends += lines.seen
+            wrong.push(...lines.wrong.map((x) => `${route}, ${width} px: ${x}`), ...(await cutOff(page)).map((x) => `${route}, ${width} px, cut off: ${x}`))
+          }
         }
-        wrong.push(...(await cutReadings(page)).map((x) => `${route}, reading on two lines: ${x}`))
-        for (const width of WIDTHS) {
-          await page.setViewportSize({ width, height: 740 })
-          await page.evaluate(() => new Promise((ok) => requestAnimationFrame(() => requestAnimationFrame(ok))))
-          const lines = await lineEnds(page)
-          ends += lines.seen
-          wrong.push(...lines.wrong.map((x) => `${route}, ${width} px: ${x}`), ...(await cutOff(page)).map((x) => `${route}, ${width} px, cut off: ${x}`))
-        }
+        info.annotations.push({ type: 'line ends', description: `${browser.version()}: ${ends} looked at, ${wrong.filter((x) => / px: /.test(x)).length} inside a word` })
+        expect(wrong).toEqual([])
+        expect(ends).toBeGreaterThan(500)
+        if (name.startsWith('Chrome')) expect(readings).toBeGreaterThan(30)
+      } finally {
+        await page.close()
       }
-      info.annotations.push({ type: 'line ends', description: `${browser.version()}: ${ends} looked at, ${wrong.filter((x) => / px: /.test(x)).length} inside a word` })
-      await browser.close()
-      expect(wrong).toEqual([])
-      expect(ends).toBeGreaterThan(500)
-      if (name.startsWith('Chrome')) expect(readings).toBeGreaterThan(30)
     })
 
 /** Explanations with a wrong sentence and the right one: chapters and grammar notes of every level, in both languages. */
@@ -142,27 +156,30 @@ for (const [name, launch, here] of ENGINES)
     test(`at 320, 360 and 390 px ✗ and ○ stay with the start of their sentence: ${lang} in ${name}`, async ({ baseURL }, info) => {
       test.skip(!/^chromium(-375)?$/.test(info.project.name), 'read in the first project')
       test.skip(!here(), 'this browser is not installed')
-      const browser = await launch()
+      const browser = await browserFor(name, launch)
       const page = await browser.newPage({ viewport: { width: 360, height: 740 }, baseURL, locale: 'zh-TW', serviceWorkers: 'block' })
-      await start(page, lang === 'English' ? 'en' : undefined)
-      const wrong: string[] = []
-      let [seen, wrapped] = [0, 0]
-      for (const route of routes) {
-        await openFresh(page, `./#/${route}`)
-        for (const width of [320, 360, 390]) {
-          await page.setViewportSize({ width, height: 740 })
-          await page.evaluate(() => new Promise((ok) => requestAnimationFrame(() => requestAnimationFrame(ok))))
-          const marks = await markStarts(page)
-          expect(marks.seen, route).toBeGreaterThan(0)
-          seen += marks.seen
-          wrapped += marks.wrapped
-          wrong.push(...marks.alone.map((x) => `${route}, ${width} px: ${x}`), ...(await cutOff(page)).map((x) => `${route}, ${width} px, cut off: ${x}`))
+      try {
+        await start(page, lang === 'English' ? 'en' : undefined)
+        const wrong: string[] = []
+        let [seen, wrapped] = [0, 0]
+        for (const route of routes) {
+          await openFresh(page, `./#/${route}`)
+          for (const width of [320, 360, 390]) {
+            await page.setViewportSize({ width, height: 740 })
+            await page.evaluate(() => new Promise((ok) => requestAnimationFrame(() => requestAnimationFrame(ok))))
+            const marks = await markStarts(page)
+            expect(marks.seen, route).toBeGreaterThan(0)
+            seen += marks.seen
+            wrapped += marks.wrapped
+            wrong.push(...marks.alone.map((x) => `${route}, ${width} px: ${x}`), ...(await cutOff(page)).map((x) => `${route}, ${width} px, cut off: ${x}`))
+          }
         }
+        info.annotations.push({ type: 'marks', description: `${browser.version()}: ${seen} looked at, ${wrong.length} wrong` })
+        expect(wrong).toEqual([])
+        expect(seen).toBeGreaterThan(150)
+        // A long sentence still goes on in the next line, after its first part.
+        expect(wrapped).toBeGreaterThan(20)
+      } finally {
+        await page.close()
       }
-      info.annotations.push({ type: 'marks', description: `${browser.version()}: ${seen} looked at, ${wrong.length} wrong` })
-      await browser.close()
-      expect(wrong).toEqual([])
-      expect(seen).toBeGreaterThan(150)
-      // A long sentence still goes on in the next line, after its first part.
-      expect(wrapped).toBeGreaterThan(20)
     })

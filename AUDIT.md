@@ -30,7 +30,7 @@ Next, in this order (the cheapest useful way first):
 |---|---|---|---|---|
 | 0 | Reviewers and tests tested | 60 mistakes hidden, 100 code breaks run | – | tests noticed 74 of 100 breaks; 6 of the other 26 have no real effect; merged & verified with full suite: `tests/unnoticed.test.ts` (7 breaks), `e2e/unnoticed.spec.ts` (breaks 89, 93, 98 now proven to fail when broken). No test yet for 8, 29, 69, 70, 75, 84, 99, 100 |
 | 1 | Language | 8,102 of 8,102 words, all grammar points, about 1,000 of 2,211 kanji, 0 of 39 topics | not opened yet | many open: `r1/lang-out/` |
-| 2 | Questions | solved without the key: N1, N2, N3 and the first N4 file (5,125 of 11,193), attack: none; made by the program: 71,023 checked by rules, 0 solved | not opened yet | open: `r1/disagree.txt` |
+| 2 | Questions | solved without the key: N1, N2, N3 and the first N4 file (5,125 of 11,193), attack: none; Group 2 N5–N1 cross-level scan: `8,102/8,102` vocab (`6,476` `kr`, `6,531` `kw`, `1,554` `kz`), `2,211/2,211` kanji (`2,204` `own`), `649/649` ★ order, `1,407/1,407` grammar fill, `4,197/4,197` extra sentences | not opened yet | Group 2: 9 AUDIT.md items + 6 cross-level scan items fixed (`tests/group2-answers.test.ts`); 6 AUDIT.md items verified **not on main**; remaining solver/attack items open: `r1/disagree.txt` |
 | 3 | Teaching | not begun | | |
 | 4 | Sound | begun, no result | | |
 | 5 | Exam | finished | 3 of 3 | 3 open |
@@ -49,11 +49,16 @@ without it), **not a mistake**, **taste** (listed for the owner, not changed).
 live data has them.** More in `.judge/audit/r1/found.md`, `r1/lang-out/` (S = serious, M = minor), `r1/disagree.txt`, `prove/jm-verdict.txt`, `look/sw-live-*.json`.
 
 ### Serious, first
-- A right answer is marked wrong:
-  - reading and writing choices: 衆 (n3-v-1998) しゅ is right too; 蔵 (n1-v-1077) 倉 is right too; 幾 (n3-k-367) the key いくつ is wrong for 幾 alone. (rv)
-  - ★ order n1-g-021: 結婚十年目にして第一子がようやく誕生した is as good as the key.
-  - solvers' answer differs from the key: drill n2-d-0187 (縮小: 工場を縮小する is right too), fill n2-g-098 (せ/さ + ねばならない), fill n2-g-111 (解け/解ける + っこない),
-    usage n2-u-014 (率直), reading n3-rd-012. More than one answer possible: n1-p-006, n1-s-0002, n1-s-0014, n1-s-0269, n1-s-0334, n2-s-0028. (rv)
+- A right answer is marked wrong (Group 2 check against `main` `87270f1c` / `group-1-fixes`, two independent judges A & B passed all changes):
+  - **not a mistake on main** (seen only in `rv`): `n2-d-0187` (縮小 drill `right` is already `工場を縮小するそうだ`), `n2-g-098` (fill[0] key `せ` in `提出せねばならない`), `n2-g-111` (fill[0] key `{解|と}け` in `解けっこない`), `n2-u-014` (`率直` key 0 `率直な意見`), `n3-rd-012` (all 4 answers `2, 3, 0, 2` match passage), `n1-p-006` (`閉口している` key 3 `どうすることもできず困っている`).
+  - **fixed** (`tests/group2-answers.test.ts`, all N5–N1 spoken texts validated, `content/judged.json` updated for the 15 double-judged questions):
+    - `衆` (`n3-v-1998`): removed valid alternate reading `しゅ` from `checked/n3.json` `kr` (leaves `["じゅう", "ちゅう", "しょう"]`).
+    - `蔵` (`n1-v-1077`): replaced valid alternate kanji `倉` with `座` in `checked/n1.json` `kw` (`["暗", "比", "座"]`), and added `"倉"` to `content/vocab/spellings.json`.
+    - `幾` (`n3-k-367`): changed `checked/n3.json` `own` from `{a:"いくつ", w:["いつつ","いきつ","あくつ","いぐつ"]}` to `{a:"いく", w:["いぐ","えく","おく","いこ"]}`, and added `"幾": ["き"]` to `content/kanji/alone.json` (typed question accepts `き`, `いく`, `いくつ`, `いくら`).
+    - ★ order `n1-g-021`: changed `content/grammar/n1/lesson-03.json` piece `ようやく` → `ついに` (`結婚 [十年目 | にして | ついに | 第一子が] 誕生した。` — eliminates literary `ようやくにして` ambiguity) and set `checked/n1.json` `order[0]` to `{"star":[1],"also":[[0,1,3,2]]}` so ★ always lands on `にして`.
+    - Multi-answer extra sentences (`content/extra/n1.json`, `n2.json`): fixed `n1-s-0002` (removed `載るそばから`, added `載るかたわら`, tightened EN/ZH-TW to match Japanese), `n1-s-0014` (replaced `捨てるそばから`/`捨てたそばから` with `捨てたが最後`), `n1-s-0269` (removed `べし`), `n1-s-0334` (removed `べくもない`), `n2-s-0028` (removed `に先立って` and `にかかわらず`, added `にわたって`).
+    - Same-pattern cross-level scan fixes (`8,102` vocab & `4,197` extra scanned): sister extra sentences `n1-s-0001` (removed `鳴るそばから`) & `n1-s-0013` (replaced `慣れてきたそばから` with `慣れてきたばかりか`), plus 4 vocab `kr` vs `typed.also` collisions: `女房` `n2-v-1257` (removed `にょうぼ`), `剃る` `n2-v-0980` (removed `する`), `滑らか` `n1-v-0433` (removed `すべらか`), `入り口` `n1-v-2697` (replaced `いりくち`/`はいりぐち` with `にゅうぐち`/`いりごち`).
+  - Flaky E2E test fixed: `e2e/level-below.spec.ts:73` now answers both `mc` and `type` N5 questions wrong (previously skipped `type`, failing whenever 0 `mc` were drawn ~13% of runs).
 - Wrong Japanese or wrong explanation (rv): 統率 read とうりつ (n1-v-1145, should be とうそつ); 夜が明ける read よる (n3-v-0312); 減る labelled transitive (n3-v-1902);
   往復三時間 "three hours each way" (n2-v-0248); 一件 read いちけん (n1-xl-014); 観 (n3-k-182) note; 快 (n2-k-229) note; drill n2-d-0480 is cut in the wrong place.
 - Lost progress, Group 1 check against `main` (`87270f1c`):
