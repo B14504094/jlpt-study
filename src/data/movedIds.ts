@@ -37,7 +37,7 @@ function betterCard(a: Card, b: Card): Card {
 
 interface IdKeyed {
   cards?: Record<string, Card>
-  mistakes?: Record<string, { n: number; at: number }>
+  mistakes?: Record<string, { n: number; at: number; t?: string }>
 }
 
 /**
@@ -56,11 +56,16 @@ export function migrateMovedIds<T extends IdKeyed>(state: T): T {
     out.cards = cards
   }
   if (state.mistakes) {
-    const mistakes: Record<string, { n: number; at: number }> = {}
+    const mistakes: Record<string, { n: number; at: number; t?: string }> = {}
     for (const [id, m] of Object.entries(state.mistakes)) {
       const to = movedId(id)
       const prev = mistakes[to]
-      mistakes[to] = prev ? { n: prev.n + m.n, at: Math.max(prev.at, m.at) } : m
+      if (prev) {
+        const t = prev.at >= m.at ? (prev.t ?? m.t) : (m.t ?? prev.t)
+        mistakes[to] = { n: prev.n + m.n, at: Math.max(prev.at, m.at), ...(t && { t }) }
+      } else {
+        mistakes[to] = m
+      }
     }
     out.mistakes = mistakes
   }

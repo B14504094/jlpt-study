@@ -46,6 +46,7 @@ export const ExportSchema = z.object({
       offTypes: z.array(z.string().max(20)).max(40),
       // Only the exam's question types, or all (practiceTypes.ts effectiveOff); added with the JLPT-only choice.
       typeScope: z.enum(['all', 'jlpt']),
+      kinds: z.number().int().min(1),
       // Reads Chinese characters (lib/readerPath.ts); added with the two learner profiles.
       reader: z.enum(['chinese', 'other']),
       // The line on Home about when a level is finished, and the city of the exam; added with the estimate.
@@ -64,6 +65,7 @@ export const ExportSchema = z.object({
       adjForms: z.array(z.string()),
       kinds: z.array(z.string()),
       size: z.number(),
+      allVerbs: z.boolean(),
     })
     .partial()
     .optional(),

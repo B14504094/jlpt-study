@@ -12,7 +12,7 @@ import { useOpened } from '../store/opened.ts'
 import { cleanDrill, useDrill, type DrillSettings } from '../store/drill.ts'
 import { pickProgress, useProgress } from '../store/progress.ts'
 import { useStorageStatus } from '../store/safeStorage.ts'
-import { pickSettings, useSettings, type FuriganaMode, type LangCode, type Theme } from '../store/settings.ts'
+import { pickSettings, useSettings, DEFAULT_SETTINGS, mergeSaved, type FuriganaMode, type LangCode, type Theme } from '../store/settings.ts'
 import { Button, Fold, PageHeader, Part, Segmented, Toggle } from '../components/ui.tsx'
 import { BuildInfo } from '../components/BuildInfo.tsx'
 import { OfflineCard } from '../components/OfflineCard.tsx'
@@ -61,8 +61,11 @@ export function SettingsPage() {
       }
       if (!window.confirm(t('settings.import.confirm'))) return
       useProgress.getState().replace({ ...parsed.progress, unlocked: [...new Set(['N5' as const, ...parsed.progress.unlocked])] })
-      // Display preferences travel with the file; the language in use on this device stays.
-      if (parsed.settings) s.set({ ...parsed.settings, lang: s.lang })
+      // Display preferences travel with the file; the language and voice in use on this device stay.
+      if (parsed.settings) {
+        const cur = useSettings.getState()
+        cur.set({ ...mergeSaved(parsed.settings, DEFAULT_SETTINGS), lang: cur.lang, voice: cur.voice })
+      }
       useAsked.getState().replace(parsed.asked, parsed.texts)
       forgetSeen()
       if (parsed.drill) useDrill.getState().set(cleanDrill(parsed.drill as Partial<DrillSettings>))

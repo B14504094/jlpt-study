@@ -108,6 +108,7 @@ interface ProgressActions {
 export const PROGRESS_KEY = 'jlpt.progress.v1'
 
 const FIELDS = ['cards', 'mistakes', 'days', 'checkpoints', 'unlocked', 'conj', 'done', 'skipped', 'speed', 'last', 'stepDays', 'round'] as const
+const RECORD_FIELDS = new Set<string>(['cards', 'mistakes', 'days', 'checkpoints', 'conj', 'done', 'skipped', 'speed', 'stepDays'])
 
 /** The fields of a saved state that pass the same checks as an imported file; the rest fall back to empty. */
 function validFields(saved: unknown): { good: Partial<ProgressState>; bad: boolean } {
@@ -122,7 +123,7 @@ function validFields(saved: unknown): { good: Partial<ProgressState>; bad: boole
       bad = true
       // A record with one bad entry keeps its good entries: one odd card must not wipe all the others.
       const value = src[k]
-      if (k !== 'unlocked' && value && typeof value === 'object' && !Array.isArray(value)) {
+      if (RECORD_FIELDS.has(k) && value && typeof value === 'object' && !Array.isArray(value)) {
         const kept = Object.entries(value).filter(([id, v]) => shape[k].safeParse({ [id]: v }).success)
         good[k] = Object.fromEntries(kept)
       } else if (k === 'unlocked' && Array.isArray(value)) {

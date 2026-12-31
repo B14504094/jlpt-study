@@ -45,7 +45,7 @@ export const safeStorage: SyncStorage = {
       if (!s) throw new Error('no storage')
       s.setItem(name, value)
       unsaved.delete(name)
-      setFailing(false)
+      setFailing(unsaved.size > 0)
     } catch {
       unsaved.add(name)
       setFailing(true)
