@@ -29,7 +29,7 @@ Next, in this order (the cheapest useful way first):
 | | Area | Checked | Hidden mistakes found | Real findings (fixed / proven / open) |
 |---|---|---|---|---|
 | 0 | Reviewers and tests tested | 60 mistakes hidden, 100 code breaks run | – | tests noticed 74 of 100 breaks; 6 of the other 26 have no real effect; merged & verified with full suite: `tests/unnoticed.test.ts` (7 breaks), `e2e/unnoticed.spec.ts` (breaks 89, 93, 98 now proven to fail when broken). No test yet for 8, 29, 69, 70, 75, 84, 99, 100 |
-| 1 | Language | 8,102 of 8,102 words, all grammar points, about 1,000 of 2,211 kanji, 0 of 39 topics | not opened yet | many open: `r1/lang-out/` |
+| 1 | Language | 8,102 of 8,102 words, all grammar points, about 1,000 of 2,211 kanji, 0 of 39 topics; Group 3 cross-level scans: `109/109` non-checked JSON files (`354,131` strings) for internal IDs, `2,304/2,304` drills (`599/599` `mistake` drills), `2,211/2,211` kanji (`又` + `"never means"`), `2,680/2,680` verbs (`vi`/`vt`), `112/112` data files (`夜が明ける`/counters), `84/84` guide/UI files | not opened yet | Group 3: 11 AUDIT.md items + 3 cross-level scan items fixed (`tests/group3-language.test.ts`, 2 judges passed, 3 spoken MP3s re-recorded with VOICEVOX Nemo + `melody.py`); 3 Group 3 items verified **not on main**; remaining `r1/lang-out/` & unchecked kanji/topics open |
 | 2 | Questions | solved without the key: N1, N2, N3 and the first N4 file (5,125 of 11,193), attack: none; Group 2 N5–N1 cross-level scan: `8,102/8,102` vocab (`6,476` `kr`, `6,531` `kw`, `1,554` `kz`), `2,211/2,211` kanji (`2,204` `own`), `649/649` ★ order, `1,407/1,407` grammar fill, `4,197/4,197` extra sentences | not opened yet | Group 2: 9 AUDIT.md items + 6 cross-level scan items fixed (`tests/group2-answers.test.ts`); 6 AUDIT.md items verified **not on main**; remaining solver/attack items open: `r1/disagree.txt` |
 | 3 | Teaching | not begun | | |
 | 4 | Sound | begun, no result | | |
@@ -59,8 +59,18 @@ live data has them.** More in `.judge/audit/r1/found.md`, `r1/lang-out/` (S = se
     - Multi-answer extra sentences (`content/extra/n1.json`, `n2.json`): fixed `n1-s-0002` (removed `載るそばから`, added `載るかたわら`, tightened EN/ZH-TW to match Japanese), `n1-s-0014` (replaced `捨てるそばから`/`捨てたそばから` with `捨てたが最後`), `n1-s-0269` (removed `べし`), `n1-s-0334` (removed `べくもない`), `n2-s-0028` (removed `に先立って` and `にかかわらず`, added `にわたって`).
     - Same-pattern cross-level scan fixes (`8,102` vocab & `4,197` extra scanned): sister extra sentences `n1-s-0001` (removed `鳴るそばから`) & `n1-s-0013` (replaced `慣れてきたそばから` with `慣れてきたばかりか`), plus 4 vocab `kr` vs `typed.also` collisions: `女房` `n2-v-1257` (removed `にょうぼ`), `剃る` `n2-v-0980` (removed `する`), `滑らか` `n1-v-0433` (removed `すべらか`), `入り口` `n1-v-2697` (replaced `いりくち`/`はいりぐち` with `にゅうぐち`/`いりごち`).
   - Flaky E2E test fixed: `e2e/level-below.spec.ts:73` now answers both `mc` and `type` N5 questions wrong (previously skipped `type`, failing whenever 0 `mc` were drawn ~13% of runs).
-- Wrong Japanese or wrong explanation (rv): 統率 read とうりつ (n1-v-1145, should be とうそつ); 夜が明ける read よる (n3-v-0312); 減る labelled transitive (n3-v-1902);
-  往復三時間 "three hours each way" (n2-v-0248); 一件 read いちけん (n1-xl-014); 観 (n3-k-182) note; 快 (n2-k-229) note; drill n2-d-0480 is cut in the wrong place.
+- Group 2 audio check: `n1-g-021` ★ order sentence has no audio file (`scripts/lib/spoken.ts:59` only collects grammar `p.examples`; `OrderView` has no audio player).
+- Wrong Japanese, readings, labels, and notes (Group 3 check against `main` `87270f1c` / `group-1-fixes`, two independent judges A & B unanimously passed all 14 edits across Rounds 1 & 2):
+  - **not a mistake on main** (seen only in `rv`): `統率` (`n1-v-1145` already reads `とうそつ` / `{統率|とうそつ}`), `減る` (`n3-v-1902` already `pos: ["v5", "vi"]`), `往復三時間` (`n2-v-0248` already `"three hours to get to work and back"` / `"來回要三個小時"`).
+  - **fixed** (`tests/group3-language.test.ts`, `n3`/`n2`/`n1` merged, `content/judged.json` hashes updated for `drill:n2-d-0480` & `text:n1-xl-014:0`, all 3 changed spoken sentences re-recorded with VOICEVOX Nemo + `readings.py` + `record.py` without `--tidy` + `melody.py` `0 of 9867 wrong`; 3 superseded MP3s `audio/2/0g8u954ha42.mp3`, `audio/m/0japt06dmam.mp3`, `audio/w/1db7wxv9p6w.mp3` left untouched pending permission to delete):
+    - `夜が明ける` (`n3-v-0312` `明ける` + cross-level scan hit `n3-d-0240`): fixed `{夜|よる}が{明|あ}ける` → `{夜|よ}が{明|あ}ける` (`content/vocab/n3/done/batch-06.json`, `content/drills/n3.json`; re-recorded `audio/s/1funr3kxl4s.mp3`).
+    - `一件` (`n1-xl-014` in `content/texts/n1-mock-1.txt:400`): added `件` (`けん` + `short(r, '16')`) to `scripts/lib/furi.ts` so `{一|いち}{件|けん}` builds as `{一件|いっけん}` (re-recorded `audio/9/13ts9mufq29.mp3`).
+    - Cross-level scan hits `n1-v-1057` (`区画`, `content/vocab/n1/done/batch-18.json`) & `n2-d-0287` (`content/drills/n2.json`): fixed `{一|いち}{区画|くかく}` → `{一|ひと}{区画|くかく}` (preserving `{区画|くかく}` ruby boundary for `findTarget()`; re-recorded `audio/h/0j6asogxqzh.mp3`) and `n2-d-0287` why `{一|いち}{通|とお}り` → `{一通|ひととお}り`.
+    - `観` (`n3-k-182` in `content/kanji/n3/notes.json`): replaced false `{又|また}` / `『又』` shape claim with `a few short strokes` / `幾個短筆畫`.
+    - `快` (`n2-k-229` in `content/kanji/n2/notes.json`): replaced false `"never means 'fast'"` / `"沒有中文『快（速度快）』的意思"` absolute claim, noting `{快速|かいそく}` retains the rapid sense.
+    - Drill `n2-d-0480` (`content/drills/n2.json`): moved `{守|まも}る` into `parts[2]` (`"{守|まも}るようではないか。"`) so fixing the mistake no longer duplicates `守る`, and updated `why.zhHant` to explicitly cite `意向形`.
+    - Internal IDs in user-facing notes (`n1-g-076`, `n1-g-077`, `n1-g-091`, `n1-g-093` in `content/grammar/n1/lesson-10.json` & `lesson-12.json`): replaced all 4 leaked IDs with human-readable lesson/pattern references (`N1 Lesson 6`, `N1 Lesson 1`, `earlier/later in this lesson`); verified `0` remaining across all `109/109` non-checked JSON files.
+    - `content/guide/guide.json` (`paraphrase.what` & `general[3].body`): fixed `"from N4 up"` → `"from N3 up"` (`N4 以上` → `N3 以上`) and updated outdated `"your device's text-to-speech"` note to reflect built-in synthesised VOICEVOX Nemo recordings.
 - Lost progress, Group 1 check against `main` (`87270f1c`):
   - **not a mistake on main** (seen only in `rv`): speed scores missing from `FIELDS` (`src/store/progress.ts:110` has `'speed'`); "shown today" stuck on first day (`src/store/opened.ts:43` sets `day: dayNumber()`); late-review interval `Math.min` (`src/lib/srs.ts:71` uses `Math.max(6, grown)`); DST 23-hour streak (`src/lib/streak.ts:9-15` uses local noon `12`); `examCity` dropped (`src/store/settings.ts:93-94` keeps it); `nextExam` excluding today (`src/lib/exams.ts:81` uses `>= today`).
   - **fixed** (`tests/group1-storage.test.ts`, `e2e/group1-backup.spec.ts`):
@@ -72,7 +82,7 @@ live data has them.** More in `.judge/audit/r1/found.md`, `r1/lang-out/` (S = se
 
 ### Widespread
 - English meanings of words give the first dictionary sense, not the one that the example and the Chinese use (冷める, 針, 候補, 部, せめて, 段階, 素直, 目, 見通し …).
-- Respectful and humble words are not marked in English. Some notes state a rule as absolute that has exceptions; some show internal ids (n1-g-076, 077, 091, 093).
+- Respectful and humble words are not marked in English. English meanings of words give the first dictionary sense (`r1/lang-out/`). Most `"never means"` notes verified OK (39/40 non-Group-3 hits inspected), and `0` leaked internal IDs remain (`n1-g-076, 077, 091, 093` fixed in Group 3).
 
 ### Look, measured on the live version
 - With text at 150 % every page is 10 px wider than a 390 px screen, and choices break inside words (87 pages); at 320 px choices break inside words on 40 pages.
@@ -81,7 +91,7 @@ live data has them.** More in `.judge/audit/r1/found.md`, `r1/lang-out/` (S = se
 - Second round on rv missed at first: answer text under the Next button from 1024 px, long patterns wider than a phone, a 9 px label (all three were hidden ones).
 
 ### Exam and guide
-- guide.json: "from N4 up, the underlined expression" is true only from N3 up. "The voice is your device's text-to-speech" is out of date (the site has recordings).
+- guide.json: fixed in Group 3 on `group-1-fixes` (`"from N3 up"` and built-in synthesised recordings).
 - Taste, for the owner: our N3–N1 paraphrase questions compare whole sentences, the exam underlines one word.
 
 ### Not mistakes
