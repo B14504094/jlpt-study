@@ -1,7 +1,9 @@
-﻿# HANDOFF (2026-12-31, Groups 1, 2, 3 & 4 done on `group-1-fixes`)
+﻿# HANDOFF (2027-01-01, Groups 1–4 live at `28b307a9`)
 
 ## Live
-- `main` = `87270f1c`, https://b14504094.github.io/jlpt-study/. Group 1, Group 2, Group 3, and Group 4 fixes are on branch `group-1-fixes` (not merged to `main`, not deployed).
+- Live site (`https://b14504094.github.io/jlpt-study/`) and `origin/main` = `28b307a9` (Groups 1–4 merged via fast-forward and verified with GitHub Actions `deploy.yml` run `52999300445` and local `E2E_COMMIT=28b307a npm run e2e:live`, `58/58` passed).
+- Pre-deploy rollback tag: `before-groups-1-to-4` at `87270f1c`.
+- Branch `group-1-fixes` retained at `28b307a9` (not deleted). Local `main` carries only this `HANDOFF.md` update ahead of `origin/main` (not pushed, so no extra redeploy is triggered).
 
 ## Completed in Group 1 (on `group-1-fixes`)
 - Checked all 7 open code/progress findings against `main`:
@@ -42,8 +44,8 @@
 - Both are plain folders ignored by git, on no branch. Run no git command inside them: it would act on the main folder.
 
 ## Next steps
-1. Decide whether to review remaining `r1/lang-out/` / `r1/disagree.txt` / sound / use items, or merge `group-1-fixes` into `main` and deploy after explicit user approval.
-2. When deploying `main` (only after explicit user approval): tag `before-...`, push `main`, run `npm run e2e:live`, and roll back if it fails.
+1. Wait for user instruction to start Group 5 (not started): remaining `r1/lang-out/` items, remaining `r1/disagree.txt` solver/attack groups, remaining ~1,200 kanji & 39/39 topics, sound (`hear.py`/`same.py`), cross-engine `E2E_BROWSERS=all` & edge-case use checks, stabilizing the 2 pre-existing flaky E2E specs (`e2e/buddy.spec.ts:142` async `ahead-note` timing race and `e2e/double-tap.spec.ts:76` random draw missing `'build'`), plus teaching & rest areas.
+2. When deploying `main` in future rounds (only after explicit user approval): tag `before-...`, push `main`, run `npm run e2e:live`, and roll back if it fails.
 
 ## VOICEVOX Nemo (stopped)
 - Engine: `C:\Users\jacky\voicevox\nemo\run.exe --host 127.0.0.1 --port 50121 --use_gpu`
