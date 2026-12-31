@@ -133,6 +133,8 @@ describe('Group 3: wrong Japanese, readings, labels, and notes', () => {
       const drills = readJson<Drill[]>(`src/data/drills/${lv.toLowerCase()}.json`)
       for (const d of drills) {
         if (d.kind !== 'mistake') continue
+        expect(Boolean(d.parts && d.bad !== undefined && typeof d.right === 'string'), `${d.id} missing mistake fields`).toBe(true)
+        if (!d.parts || d.bad === undefined || typeof d.right !== 'string') continue
         const before = stripFurigana(d.parts[d.bad - 1] ?? '')
         const fixed = stripFurigana(d.right)
         const overlap = /^([\u4e00-\u9faf]{1,3})/.exec(fixed)?.[1]
