@@ -32,7 +32,7 @@ Next, in this order (the cheapest useful way first):
 | 1 | Language | 8,102 of 8,102 words, all grammar points, about 1,000 of 2,211 kanji, 0 of 39 topics; Group 3 cross-level scans: `109/109` non-checked JSON files (`354,131` strings) for internal IDs, `2,304/2,304` drills (`599/599` `mistake` drills), `2,211/2,211` kanji (`又` + `"never means"`), `2,680/2,680` verbs (`vi`/`vt`), `112/112` data files (`夜が明ける`/counters), `84/84` guide/UI files | not opened yet | Group 3: 11 AUDIT.md items + 3 cross-level scan items fixed (`tests/group3-language.test.ts`, 2 judges passed, 3 spoken MP3s re-recorded with VOICEVOX Nemo + `melody.py`); 3 Group 3 items verified **not on main**; remaining `r1/lang-out/` & unchecked kanji/topics open |
 | 2 | Questions | solved without the key: N1, N2, N3 and the first N4 file (5,125 of 11,193), attack: none; Group 2 N5–N1 cross-level scan: `8,102/8,102` vocab (`6,476` `kr`, `6,531` `kw`, `1,554` `kz`), `2,211/2,211` kanji (`2,204` `own`), `649/649` ★ order, `1,407/1,407` grammar fill, `4,197/4,197` extra sentences | not opened yet | Group 2: 9 AUDIT.md items + 6 cross-level scan items fixed (`tests/group2-answers.test.ts`); 6 AUDIT.md items verified **not on main**; remaining solver/attack items open: `r1/disagree.txt` |
 | 3 | Teaching | not begun | | |
-| 4 | Sound | begun, no result | | |
+| 4 | Sound | `melody.py --test` (`30/30`+`30/30`), short `9,867/9,867`, longer `--sentences 0` `16,521/16,521`, Pass 1 acoustic/decode/timeline/orphan `26,388/26,388`, Pass 2 VOICEVOX byte-match `5,160` (`4,653/4,653` N5 + `500/500` N4–N1 + all 10 Pass 1 flags), `hear.py` Whisper `small` (`500` N5 + `500` N5–N1) | not opened yet | 2 longer-line melody defects found (`N3` `p/2f0hnl1ehwp.mp3`, `N1` `f/22c9wve0nhf.mp3`); 0 in N5/N4/N2; `0` audio files changed/deleted yet |
 | 5 | Exam | finished | 3 of 3 | 3 open |
 | 6 | Use | every control on 351 pages for two kinds of learner in Chromium; not: WebKit, Firefox, random taps, two tabs, full storage, bad network, midnight, damaged saves | not opened yet | 1 open |
 | 7 | Look | live: 2,275 pages measured in five sizes; Group 4 fixed on `group-1-fixes` | 1 of 4 | verified on `group-1-fixes` |
@@ -91,6 +91,17 @@ live data has them.** More in `.judge/audit/r1/found.md`, `r1/lang-out/` (S = se
   - **Truncated Guide/Settings notes & 1-char-per-line `基準分數`:** changed `.fold` header layout in `src/components/ui.tsx` and `src/styles/pages.css` to wrap cleanly instead of ellipses (`whitespace-nowrap` removed), and added `min-w-[5em]` on the Guide `passMark` header (`src/pages/Guide.tsx`).
   - **Kanji card neighbouring readings & 9 px stroke numbers:** added `overhang={false}` + `whitespace-nowrap` key-word separation in `src/components/Ja.tsx`, `src/pages/Kanji.tsx`, and `src/components/items.tsx`; increased `StrokeOrder` SVG labels from `9 px` to `12 px` with widened placement bounds in `src/components/study.tsx`.
 - **Verified NOT on main (already passing):** dark-mode `--color-bad` (`#ff9a90`) contrast >= 7.3:1 AAA across `paper`/`sheet`/`bad-wash`; answer feedback padding at 1024 px (`padding-right: 14rem` in `src/styles/practice.css`); `/level/N1/grammar/12` long grammar patterns fitting within 320 px.
+
+### Sound audit (Step 5A on `group-5-fixes`, read-only on `audio/` & `content/audio/`)
+- **`melody.py --test`:** `30 of 30` right pass, `30 of 30` wrong found.
+- **`melody.py` short (`--list`):** **`0 of 9,867 wrong`** (`N5`: 0/1,837, `N4`: 0/1,062, `N3`: 0/2,276, `N2`: 0/1,879, `N1`: 0/2,813).
+- **`melody.py --sentences 0 --list` (longer sentences & listening lines):** **`2 of 16,521 wrong`** (`0` in N5, N4, N2):
+  - **open (awaiting approval before touching audio):** `N3` sentence `p/2f0hnl1ehwp.mp3` (`大学生のうちに、車の免許を取りたいです。`) — `squeaks 5.1 up at the end`.
+  - **open (awaiting approval before touching audio):** `N1` listening `f/22c9wve0nhf.mp3` (`3、ありがとうございます。では、本日ご契約ということで、よろしいですね。`) — `rises 3.1 after the accent`.
+- **`same` / acoustic audit (`audit_same.py`):**
+  - Pass 1 across all **`26,388 / 26,388`** `.audio/texts.json` recordings: `0` missing, `0` unplayable, `0` orphan MP3 files, `0` silent, `0` long tail silence, `0` cut-off ends, `0` long mid-clip gaps, `0` clipped; loudness `median -20.3 dB` (`p5..p95 -20.6..-19.9 dB`, `0` outliers `> 6 dB`); `0` reading defects across `25,372` non-digit/non-Latin items (`23` natural VOICEVOX `いう→ゆう` + `1` `×→バツ`). Flagged `9` `starts late` (`0.41–0.46 s`, all unvoiced initial `す`/`ふ` in `好き`/`スポーツ`/`スプーン`/`深い`/`隙間`/`スペース`) and `1` `-0.13 s` timeline estimate diff (`N2` `p/0288ypex3up.mp3`), all of which matched fresh VOICEVOX `/synthesis` byte-for-byte.
+  - Pass 2 VOICEVOX `/synthesis` byte-level verification on **`5,160`** items (**`4,653 / 4,653`** N5 + **`500 / 500`** stratified N4–N1 + all 10 Pass 1 flags + both `melody.py` longer-line flags): **`5,160 / 5,160` matched byte-for-byte (`same=1.0`, `0` `'another sound'`)**.
+- **`hear.py` (Whisper `small` ASR):** `500` N5 (`212` exact, `334` within 10%, `10.5%` sound diff) + `500` N5–N1 (`244` exact, `398` within 10%, `5.9%` sound diff). Inspected top non-digit mismatches were Whisper homophone/UniDic-kanji tokenization artifacts on byte-verified recordings (`0` real recording defects).
 
 ### Exam and guide
 - guide.json: fixed in Group 3 on `group-1-fixes` (`"from N3 up"` and built-in synthesised recordings).

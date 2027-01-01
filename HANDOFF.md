@@ -1,9 +1,10 @@
-﻿# HANDOFF (2027-01-01, Groups 1–4 live at `28b307a9`)
+﻿# HANDOFF (2027-01-01, Groups 1–4 live at `28b307a9`; Step 5A on `group-5-fixes`)
 
-## Live
+## Live & Branches
 - Live site (`https://b14504094.github.io/jlpt-study/`) and `origin/main` = `28b307a9` (Groups 1–4 merged via fast-forward and verified with GitHub Actions `deploy.yml` run `52999300445` and local `E2E_COMMIT=28b307a npm run e2e:live`, `58/58` passed).
 - Pre-deploy rollback tag: `before-groups-1-to-4` at `87270f1c`.
-- Branch `group-1-fixes` retained at `28b307a9` (not deleted). Local `main` carries only this `HANDOFF.md` update ahead of `origin/main` (not pushed, so no extra redeploy is triggered).
+- Branch `group-1-fixes` retained at `28b307a9` (not deleted). Local `main` (`5ee6e1c4`) carries only the post-deploy `HANDOFF.md` update ahead of `origin/main`.
+- Active working branch for Group 5: `group-5-fixes` (branched off `main` `5ee6e1c4`, not pushed/deployed).
 
 ## Completed in Group 1 (on `group-1-fixes`)
 - Checked all 7 open code/progress findings against `main`:
@@ -35,8 +36,17 @@
   - Kanji key-word furigana running together (`src/components/Ja.tsx`, `src/pages/Kanji.tsx`, `src/components/items.tsx`: `overhang={false}` & non-breaking items) and `9 px` stroke-order labels raised to `12 px` (`src/components/study.tsx`).
 - **Verified NOT on main (already passing):** dark-mode `--color-bad` contrast (>= 7.31:1 AAA in `src/styles/tokens.css`), 1024 px Next-button feedback clearance (`padding-right: 14rem` in `src/styles/practice.css`), `/level/N1/grammar/12` long patterns at 320 px.
 
+### Step 5A — Stabilize 2 flaky E2E specs & Sound audit (on `group-5-fixes`)
+- **Stabilized 2 flaky E2E specs:** fixed `ahead-note` async load race in `e2e/buddy.spec.ts:154-160` (no buddy code touched) and added deterministic `SWITCHABLE` fallback when random sampling misses a kind in `e2e/double-tap.spec.ts:86`. Both specs passed **`340 / 340`** (`--repeat-each=10 --retries=0`, `5.3m`).
+- **Sound audit (read-only on `audio/` & `content/audio/`):**
+  - `melody.py --test`: `30/30` right pass, `30/30` wrong found.
+  - `melody.py` short: **`0 of 9,867 wrong`**; `melody.py --sentences 0` longer: **`2 of 16,521 wrong`** (`N3` sentence `p/2f0hnl1ehwp.mp3` squeaks up at end; `N1` listening `f/22c9wve0nhf.mp3` rises after accent; `0` wrong in N5/N4/N2).
+  - Full-corpus Pass 1 (`26,388/26,388`) + VOICEVOX Pass 2 (`5,160`: `4,653/4,653` N5 + `500/500` N4–N1 + all Pass 1 flags): **`5,160/5,160` byte-exact (`same=1.0`)**, `0` missing/orphan/silent/clipped/cut-off files, `0` outliers > 6 dB.
+  - `hear.py` Whisper `small` (`500` N5 + `500` N5–N1): top non-digit diffs were ASR/UniDic artifacts (`0` real recording defects).
+  - Zero audio files modified or deleted yet (awaiting user decision on repairing the 2 longer-line N3/N1 melody defects).
+
 ## Unfinished or untested
-- Review: language (other `r1/lang-out/` items such as English dictionary-sense mismatches and unmarked keigo; remaining ~1,200 kanji & 39/39 topics), questions (remaining ~6,068 of 11,193 solved + 12 attack groups in `r1/disagree.txt`), sound (full `hear.py`/`same.py`), use (WebKit/Firefox/`E2E_BROWSERS=all` full run/random taps/two tabs/full storage/bad network/midnight/damaged saves), learning, rest, and full component/`src/lib` audit beyond Groups 1–4. Teaching & rest: not begun.
+- Review: decision on repairing the 2 Step 5A Sound findings (`p/2f0hnl1ehwp.mp3`, `f/22c9wve0nhf.mp3`), remaining `r1/lang-out/` items (English dictionary senses & unmarked keigo), remaining `r1/disagree.txt` solver/attack items, remaining ~1,200 kanji & 39/39 topics, cross-engine `E2E_BROWSERS=all` (WebKit/Firefox) & edge-case use checks, plus teaching & rest areas.
 
 ## PLANTED mistakes: never push, never copy from
 - `C:\Users\jacky\jp\.judge\rv`: 60 hidden mistakes; sealed list `.judge\audit\sealed\planted.json`.
@@ -44,8 +54,9 @@
 - Both are plain folders ignored by git, on no branch. Run no git command inside them: it would act on the main folder.
 
 ## Next steps
-1. Wait for user instruction to start Group 5 (not started): remaining `r1/lang-out/` items, remaining `r1/disagree.txt` solver/attack groups, remaining ~1,200 kanji & 39/39 topics, sound (`hear.py`/`same.py`), cross-engine `E2E_BROWSERS=all` & edge-case use checks, stabilizing the 2 pre-existing flaky E2E specs (`e2e/buddy.spec.ts:142` async `ahead-note` timing race and `e2e/double-tap.spec.ts:76` random draw missing `'build'`), plus teaching & rest areas.
-2. When deploying `main` in future rounds (only after explicit user approval): tag `before-...`, push `main`, run `npm run e2e:live`, and roll back if it fails.
+1. Review Step 5A Sound findings with user (whether to run `melody.py --repair` for the 2 N3/N1 longer-line recordings or proceed directly to Step 5B).
+2. Continue Group 5 in small steps on `group-5-fixes` without deploying until explicitly approved.
+3. When deploying `main` in future rounds (only after explicit user approval): tag `before-...`, push `main`, run `npm run e2e:live`, and roll back if it fails.
 
 ## VOICEVOX Nemo (stopped)
 - Engine: `C:\Users\jacky\voicevox\nemo\run.exe --host 127.0.0.1 --port 50121 --use_gpu`

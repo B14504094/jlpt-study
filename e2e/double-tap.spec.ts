@@ -1,3 +1,4 @@
+import { SWITCHABLE } from '../src/lib/practiceTypes.ts'
 import { expect, test, type Page } from './test.ts'
 
 // A quick second tap on 「下一題」 landed on whatever had come up in its place: an answer of the next question, which counted
@@ -82,6 +83,30 @@ test('the second tap of a double tap on 「下一題」 answers nothing, in ever
   for (const route of routes) {
     if (wanted.every((k) => found.has(k))) break
     for (const q of (await open(page, route)).questions) if (!found.has(q.kind)) found.set(q.kind, { q, route })
+  }
+  const fallback: Record<string, [string, (typeof SWITCHABLE)[number]]> = {
+    order: ['practice/N5/grammar/6', 'order'],
+    spot: ['practice/N5/grammar/6', 'spot'],
+    build: ['practice/N5/grammar/6', 'build'],
+    type: ['practice/N5/grammar/6', 'typedCloze'],
+    parts: ['practice/N5/kanji/2', 'parts'],
+    write: ['practice/N5/kanji/2', 'write'],
+    match: ['practice/N5/vocab/2', 'match'],
+    memory: ['practice/N5/vocab/2', 'memory'],
+  }
+  let usedFallback = false
+  for (const k of wanted) {
+    if (found.has(k) || !fallback[k]) continue
+    usedFallback = true
+    const [route, onlyType] = fallback[k]
+    await page.evaluate(
+      (off) => localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang: 'zh-Hant', reader: 'other', unlockAll: true, kinds: { off } }, version: 1 })),
+      SWITCHABLE.filter((t) => t !== onlyType),
+    )
+    for (const q of (await open(page, route)).questions) if (q.kind === k && !found.has(k)) found.set(k, { q, route })
+  }
+  if (usedFallback) {
+    await page.evaluate(() => localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang: 'zh-Hant', reader: 'other', unlockAll: true }, version: 1 })))
   }
   expect([...found.keys()]).toEqual(expect.arrayContaining(wanted))
   found.delete('flash')

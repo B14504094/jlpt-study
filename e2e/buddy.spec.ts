@@ -154,6 +154,8 @@ test.describe('off', () => {
         if (route.startsWith('quiz')) {
           await p.getByTestId('quiz-begin').click()
           await p.getByTestId('option-0').click()
+          await expect(p.getByTestId('feedback').getByTestId('ahead-note')).toBeAttached()
+          await p.waitForLoadState('networkidle')
           html.push(await p.getByTestId('feedback').evaluate((e) => e.outerHTML))
           await p.getByTestId('next').click()
           await expect(p.getByTestId('quiz-results')).toBeVisible()
