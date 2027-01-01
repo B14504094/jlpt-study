@@ -1,4 +1,4 @@
-﻿# HANDOFF (2027-01-02, Groups 1–4 live at `28b307a9`; Step 5A + 5B + 5C on `group-5-fixes`)
+﻿# HANDOFF (2027-01-02, Groups 1–4 live at `28b307a9`; Steps 5A–5D on `group-5-fixes`)
 
 ## Live & Branches
 - Live site (`https://b14504094.github.io/jlpt-study/`) and `origin/main` = `28b307a9` (Groups 1–4 merged via fast-forward and verified with GitHub Actions `deploy.yml` run `52999300445` and local `E2E_COMMIT=28b307a npm run e2e:live`, `58/58` passed).
@@ -55,8 +55,26 @@
 - Re-placed affected `.step` values via `scripts/extra.ts place` (`14` moved in N5, `8` moved in N4), merged `n5`/`n4`, updated all `95` hashes in `content/judged.json` (`remaining_problems=0`), and confirmed `audio:list` (`26,388` texts) unchanged (`0` spoken text changes).
 - Verified `npm run check` (`validate`, `coverage`, `101/101` Vitest files / `1,732/1,732` tests, `build`), `npm run audit:taught` (`0` untaught questions), and Playwright spot-checks (`e2e/recordings.spec.ts`, `e2e/question-types.spec.ts`, `e2e/pages.spec.ts`: `43/43`).
 
+### Group 5 Step 5D — Cross-browser layout/core check + full E2E verification (on `group-5-fixes`)
+- **Pre-installed local browsers (0 installed):** Verified `$env:LOCALAPPDATA\ms-playwright` already contained `firefox-1572` and `webkit-2388` matching `node_modules/playwright-core/browsers.json`.
+- **Cross-browser bugs & test issues found and fixed:**
+  - `src/components/study.tsx` (`labelSpots`): Fixed real Firefox + WebKit `StrokeOrder` SVG stroke-number clipping (`kanji stroke 4 clipped` on `#/kanji/n5-k-010`) by clamping stroke label box coordinates cleanly inside `viewBox="0 0 109 109"` (`x ∈ [4, 96]` or `90` for two-digit labels, `y ∈ [15, 103]`).
+  - `src/components/Layout.tsx`, `src/components/listening.tsx`, `src/lib/player.ts`, `src/lib/speech.ts`: Fixed real cross-browser audio-stop timing race caught by `e2e/recordings.spec.ts:179` on WebKit and Firefox (`useLayoutEffect` route/clip stop cleanup + exported `pauseAudio()` called from `halt()` and `stopSpeaking()`).
+  - `e2e/question-types.spec.ts`: Added `if (!w.speechSynthesis)` guard matching `recordings.spec.ts` (`window.speechSynthesis` is `undefined` on Playwright WebKit for Windows).
+  - `e2e/group4-layout.spec.ts`: Handled `reading-input` alongside `option-*` in `Regression guards` when `N5/vocab/1` randomly draws a `type` question.
+- **Cross-browser 5-spec verification (`E2E_BROWSERS=all`, `e2e/group4-layout.spec.ts`, `e2e/line-breaks.spec.ts`, `e2e/question-types.spec.ts`, `e2e/pages.spec.ts`, `e2e/recordings.spec.ts`):**
+  - `webkit-375`: `57 passed, 0 failed, 25 skipped` (`24` Chromium-only skips in `line-breaks.spec.ts` + `1` Windows-WebKit-no-voices skip in `recordings.spec.ts`).
+  - `webkit-1280`: `57 passed, 0 failed, 25 skipped` (WebKit total: `114 passed, 0 failed, 50 skipped`).
+  - `firefox-375`: `58 passed, 0 failed, 24 skipped` (`24` Chromium-only skips in `line-breaks.spec.ts`).
+  - `firefox-1280`: `58 passed, 0 failed, 24 skipped` (Firefox total: `116 passed, 0 failed, 48 skipped`).
+- **Full verification suite on `group-5-fixes`:**
+  - `npm run check`: `validate` (`26,391` spoken texts), `coverage`, Vitest `101/101` files (`1,732/1,732` tests), `build` (`113` PWA precache entries = `8,214.84 KiB` / `8.02 MB` < `10 MB`).
+  - `npm run audit:taught`: `0` untaught questions (`{}`, baseline `{}`).
+  - Whole built site size: `dist` `36.42 MB` + `audio` `317.21 MB` = `353.63 MB` (< `500 MB`).
+  - Full default `npm run e2e` (`chromium`, `retries: 0`): **`662 passed`** (`0` failed, `0` skipped, `0` retries/flakes, `15.5m`).
+
 ## Unfinished or untested
-- Remaining open areas: `r1/lang-out/` items (English dictionary senses & unmarked keigo), remaining ~1,200 kanji & `39/39` topics, full `npm run e2e` & cross-engine `E2E_BROWSERS=all` (WebKit/Firefox), plus teaching & rest areas.
+- Remaining open areas: `r1/lang-out/` items (English dictionary senses & unmarked keigo), remaining ~1,200 kanji & `39/39` topics, other non-core E2E specs on WebKit/Firefox, plus teaching & rest areas.
 
 ## PLANTED mistakes: never push, never copy from
 - `C:\Users\jacky\jp\.judge\rv`: 60 hidden mistakes; sealed list `.judge\audit\sealed\planted.json`.
@@ -64,7 +82,8 @@
 - Both are plain folders ignored by git, on no branch. Run no git command inside them: it would act on the main folder.
 
 ## Next steps
-1. Continue remaining Group 5 / `r1/lang-out/` / E2E items on `group-5-fixes` (do not deploy until approved).
+1. **Awaiting user approval** before merging `group-5-fixes` (Steps 5A–5D) into `main`, tagging pre-deploy, deploying live, and running `npm run e2e:live`.
+2. Continue remaining `r1/lang-out/` / kanji / topic items on a clean working branch in the next round.
 3. When deploying `main` in future rounds (only after explicit user approval): tag `before-...`, push `main`, run `npm run e2e:live`, and roll back if it fails.
 
 ## VOICEVOX Nemo (stopped)

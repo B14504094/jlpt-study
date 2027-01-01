@@ -242,9 +242,15 @@ test.describe('Group 4: live layout and readability', () => {
 
     // Wrong answer dark contrast
     await page.goto('./#/practice/N5/vocab/1')
-    await page.getByTestId('option-0').waitFor()
-    for (let i = 0; i < 4; i++) {
-      await page.getByTestId(`option-${i}`).click()
+    await page.locator('[data-testid="option-0"], [data-testid="reading-input"]').first().waitFor()
+    for (let i = 0; i < 6; i++) {
+      const inp = page.getByTestId('reading-input')
+      if (await inp.isVisible()) {
+        await inp.fill('ん')
+        await inp.press('Enter')
+      } else {
+        await page.getByTestId(`option-${i % 4}`).click()
+      }
       if ((await page.getByTestId('feedback').getAttribute('data-correct')) === 'false') break
       const next = page.getByTestId('next')
       if (await next.isVisible()) await next.click()

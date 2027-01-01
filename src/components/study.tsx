@@ -27,18 +27,20 @@ function strokeStart(d: string): [number, number] | undefined {
  */
 function labelSpots(paths: readonly string[]): ({ x: number; y: number } | null)[] {
   const placed: { x: number; y: number }[] = []
-  return paths.map((d) => {
+  return paths.map((d, i) => {
     const at = strokeStart(d)
     if (!at) return null
-    let x = at[0] - 5
-    let y = at[1] - 3
+    const maxX = i + 1 >= 10 ? 90 : 96
+    const clamp = (nx: number, ny: number): [number, number] => [Math.min(maxX, Math.max(4, nx)), Math.min(103, Math.max(15, ny))]
+    const baseX = at[0] - 5
+    const baseY = at[1] - 3
     // Candidate offsets around the start, tried in turn until one is clear of earlier labels.
     const tries: [number, number][] = [
       [0, 0], [0, -8], [-8, 0], [8, -8], [-8, -8], [0, 8], [8, 0], [-8, 8], [0, -14], [12, 0], [-12, 0], [0, 14],
     ]
+    let [x, y] = clamp(baseX, baseY)
     for (const [dx, dy] of tries) {
-      const cx = Math.min(98, Math.max(4, x + dx))
-      const cy = Math.min(105, Math.max(12, y + dy))
+      const [cx, cy] = clamp(baseX + dx, baseY + dy)
       if (placed.every((p) => Math.hypot(p.x - cx, p.y - cy) >= 10)) {
         x = cx
         y = cy

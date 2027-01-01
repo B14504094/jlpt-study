@@ -17,7 +17,7 @@ async function start(page: Page, { lang = 'en', theme = 'light' }: Setup = {}) {
     ({ lang, theme }) => {
       if (!localStorage.getItem('jlpt.settings.v1')) localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang, theme }, version: 1 }))
       // A Japanese voice that writes down what it is asked to say.
-      const w = window as unknown as { __spoken: string[]; SpeechSynthesisUtterance: unknown }
+      const w = window as unknown as { __spoken: string[]; SpeechSynthesisUtterance: unknown; speechSynthesis?: Record<string, unknown> }
       w.__spoken = []
       const voice = { lang: 'ja-JP', localService: true, name: 'Test voice', voiceURI: 'test', default: true }
       w.SpeechSynthesisUtterance = class {
@@ -32,10 +32,12 @@ async function start(page: Page, { lang = 'en', theme = 'light' }: Setup = {}) {
           if (type === 'start') this.onstart = f
         }
       }
-      const s = window.speechSynthesis
-      Object.defineProperty(s, 'getVoices', { value: () => [voice] })
-      Object.defineProperty(s, 'cancel', { value: () => {} })
+      if (!w.speechSynthesis) w.speechSynthesis = { addEventListener: () => {} }
+      const s = w.speechSynthesis
+      Object.defineProperty(s, 'getVoices', { value: () => [voice], configurable: true })
+      Object.defineProperty(s, 'cancel', { value: () => {}, configurable: true })
       Object.defineProperty(s, 'speak', {
+        configurable: true,
         value: (u: { text: string; onstart?: () => void; onend?: () => void }) => {
           w.__spoken.push(u.text)
           setTimeout(() => {

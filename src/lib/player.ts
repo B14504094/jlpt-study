@@ -74,6 +74,11 @@ export function unlock(): void {
   )
 }
 
+/** Pauses the shared audio element immediately (for example if stopped before the recording finishes loading). */
+export function pauseAudio(): void {
+  element?.pause()
+}
+
 export function setRate(rate: number): void {
   if (!element) return
   // Slower or faster, but not deeper or higher.

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import type { Level, Speaker } from '../data/schema.ts'
 import { useLang, useT, type Key } from '../i18n/index.ts'
 import { setRate, speakSequence, useCanListen, type SpokenLine } from '../lib/speech.ts'
@@ -89,9 +89,10 @@ export function ListeningPlayer({
     })
   }
 
+  useLayoutEffect(() => () => stop.current(), [clip.id])
+
   useEffect(() => {
     if (autoPlay && canListen) play()
-    return () => stop.current()
   }, [clip.id]) // eslint-disable-line react-hooks/exhaustive-deps
 
   return (

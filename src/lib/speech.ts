@@ -1,7 +1,7 @@
 import { useSyncExternalStore } from 'react'
 import type { Speaker } from '../data/schema.ts'
 import { useSettings } from '../store/settings.ts'
-import { playFile, recording, setRate, unlock, type Recording } from './player.ts'
+import { pauseAudio, playFile, recording, setRate, unlock, type Recording } from './player.ts'
 import { spokenText } from './spoken.ts'
 import { cast, rankVoices, voiceLabel, type Part } from './voices.ts'
 
@@ -270,6 +270,7 @@ export function speakSequence(lines: readonly SpokenLine[], { rates, onLine, onE
     stopped = true
     clearTimeout(timer)
     giveUp()
+    pauseAudio()
   }
   const cut = () => {
     if (stopped) return
@@ -290,5 +291,6 @@ export { setRate }
 export function stopSpeaking(): void {
   interrupt()
   interrupt = () => {}
+  pauseAudio()
   synth()?.cancel()
 }

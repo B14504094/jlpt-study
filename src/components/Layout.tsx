@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, type CSSProperties, type ReactNode } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useRef, type CSSProperties, type ReactNode } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router'
 import { goneIds, parseTopicParam } from '../data/index.ts'
 import { useLang, useT, type Key } from '../i18n/index.ts'
@@ -88,11 +88,11 @@ export function Layout() {
     document.title = heading ? `${heading} · ${t('app.name')}` : `${t('app.name')} · ${t('app.range')}`
   }, [location.pathname, t])
 
+  useLayoutEffect(() => stopSpeaking, [location.pathname])
+
   useEffect(() => {
     // 'instant': the page-wide smooth scrolling would be cut short while the new page loads.
     window.scrollTo({ top: 0, behavior: 'instant' })
-    // A word read aloud does not keep playing on the next page.
-    return stopSpeaking
   }, [location.pathname])
 
   // The first page of a level saves the whole level for offline use (N5 comes with the app).
