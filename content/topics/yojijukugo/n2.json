@@ -108,14 +108,14 @@
           "ask": { "en": "Which statement about {四字熟語|よじじゅくご} is true?", "zhHant": "關於「{四字熟語|よじじゅくご}」，哪一個說法正確？" },
           "options": [
             { "en": "Many came from Chinese, but some were made in Japan.", "zhHant": "很多來自中文，但也有一些是日本自創的。" },
-            { "en": "All of them were taken from Chinese classics.", "zhHant": "全部都取自中國古籍。" },
-            { "en": "They are only used in writing, never in speech.", "zhHant": "只用在書面，說話時從來不用。" },
-            { "en": "You may change a character to match the Chinese idiom.", "zhHant": "可以改字，配合中文成語的寫法。" }
+            { "en": "They are read with standard on-readings throughout, without kun-readings or older Buddhist readings.", "zhHant": "全都依照一般音讀來念，不會混入訓讀或較古老的佛教讀音。" },
+            { "en": "They belong to formal writing and speeches, so they rarely turn up in everyday conversation.", "zhHant": "多用於正式文章和演講中，平常對話幾乎不會出現。" },
+            { "en": "When a Chinese idiom uses a different kanji, writers commonly swap that character in.", "zhHant": "遇到對應的中文成語用字不同時，通常可以換成中文慣用的字。" }
           ],
           "answer": 0,
           "explain": {
-            "en": "Many came from Chinese classics or Buddhist writing, but some, such as {一期一会|いちごいちえ}, were made in Japan. They are common in speech as well as writing ({一生懸命|いっしょうけんめい} is an everyday word), and their characters are fixed, so you cannot swap in the Chinese ones.",
-            "zhHant": "很多來自中國古籍或佛經，但也有像「{一期一会|いちごいちえ}」這樣日本自創的。不只書面，說話時也很常用（「{一生懸命|いっしょうけんめい}」就是日常用語）。而且用字是固定的，不能換成中文的寫法。"
+            "en": "Many came from Chinese classics or Buddhist writing, but some, such as {一期一会|いちごいちえ}, were made in Japan. Some mix in kun-readings ({十人十色|じゅうにんといろ}) or older Buddhist readings, many are common in everyday speech ({一生懸命|いっしょうけんめい}), and their characters are fixed so you cannot swap them.",
+            "zhHant": "很多來自中國古籍或佛經，但也有像「{一期一会|いちごいちえ}」這樣日本自創的。有些混入訓讀（「{十人十色|じゅうにんといろ}」）或較古老的佛教讀音，不少也很常用於日常對話（「{一生懸命|いっしょうけんめい}」），而且用字固定，不能換成中文的寫法。"
           }
         }
       ]

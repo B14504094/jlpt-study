@@ -191,6 +191,7 @@ def takes(phrases, style):
         for fall in (0.15, 0.25):
             yield f'high {fall}', [raised(a, fall) for a in end]
         yield 'whispered', [whispered(a) if a['pause_mora'] or a is end[-1] else a for a in end]
+        yield 'pause longer', [longer(a) if a['pause_mora'] or a is end[-1] else a for a in end]
         return
     a = phrases[0]
     ga = ended([carried(a, style, after='ガ')], style)[0]

@@ -456,8 +456,8 @@
     ],
     "order": [
       {
-        "prefix": "{弟|おとうと}は{成績|せいせき}が、",
-        "pieces": ["よく", "{勉強|べんきょう}する", "わりには", "{上|あ}がらない"],
+        "prefix": "{弟|おとうと}は",
+        "pieces": ["よく{勉強|べんきょう}する", "わりには", "{成績|せいせき}が", "{上|あ}がりません"],
         "suffix": "。",
         "en": "My younger brother studies a lot, but his grades don't improve.",
         "zhHant": "弟弟雖然很用功，成績卻沒有進步。"

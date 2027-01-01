@@ -137,8 +137,8 @@
         {
           "id": "n1-q-loanwords-03",
           "ask": {
-            "en": "A colleague sighs and says {今月|こんげつ}はもうキャパオーバーです。 What does she mean?",
-            "zhHant": "同事嘆了口氣說：「{今月|こんげつ}はもうキャパオーバーです。」她的意思是什麼？"
+            "en": "A colleague says {今月|こんげつ}はもうキャパオーバーです。 What does she mean?",
+            "zhHant": "同事說：「{今月|こんげつ}はもうキャパオーバーです。」她的意思是什麼？"
           },
           "options": [
             { "en": "She has more work this month than she can handle.", "zhHant": "她這個月的工作已經多到應付不來了。" },
@@ -148,8 +148,8 @@
           ],
           "answer": 0,
           "explain": {
-            "en": "キャパオーバー is made-in-Japan English for going over your capacity: there is more than she can cope with, hence the sigh. Beating a target would be ノルマ{達成|たっせい}, and the word says nothing about holidays or having finished.",
-            "zhHant": "「キャパオーバー」是日本自創的說法，指超出自己的負荷：事情多到應付不來，所以她才嘆氣。超過業績目標是「ノルマ{達成|たっせい}」；這個詞也和休假或工作做完無關。"
+            "en": "キャパオーバー is made-in-Japan English for going over your capacity: there is more work than she can cope with. Beating a target would be ノルマ{達成|たっせい}, and the word says nothing about holidays or having finished.",
+            "zhHant": "「キャパオーバー」是日本自創的說法，指超出自己的負荷，也就是事情多到應付不來。超過業績目標是「ノルマ{達成|たっせい}」；這個詞也和休假或工作做完無關。"
           }
         }
       ]
@@ -736,14 +736,14 @@
           },
           "options": [
             { "en": "A kanji word is preferred when it is short and clear, but katakana wins when the kanji word sounds old or legal.", "zhHant": "漢字詞較短又清楚時會優先使用，但漢字詞聽起來老派或像法律用語時，就改用片假名詞。" },
-            { "en": "Newspapers never use katakana loanwords.", "zhHant": "報紙從來不用片假名外來語。" },
-            { "en": "Laws are always written with the newest katakana words.", "zhHant": "法律條文一定使用最新的片假名詞。" },
-            { "en": "A kanji word is always more formal than a katakana word.", "zhHant": "漢字詞一定比片假名詞正式。" }
+            { "en": "News reports prefer a katakana loanword whenever one exists, so kanji alternatives are gradually dropped.", "zhHant": "新聞報導只要有片假名外來語就會優先使用，漢字說法正逐漸被淘汰。" },
+            { "en": "Laws and ministries follow the same wording, so both use the same katakana terms for public affairs.", "zhHant": "法律條文和行政機關的用語一致，兩者對公共事務都使用相同的片假名詞。" },
+            { "en": "Where both forms exist, a kanji word is treated as more formal than a katakana loanword.", "zhHant": "只要兩種寫法並存，漢字詞就會被視為比片假名外來語更正式的用法。" }
           ],
           "answer": 0,
           "explain": {
-            "en": "News prefers {説明責任|せつめいせきにん} to アカウンタビリティ, but says スト rather than the legal {同盟罷業|どうめいひぎょう}. Newspapers use plenty of katakana, laws keep old kanji terms like {電子計算機|でんしけいさんき}, and kanji is not automatically the more formal choice.",
-            "zhHant": "新聞偏好「{説明責任|せつめいせきにん}」而不用「アカウンタビリティ」，卻說「スト」而不用法律上的「{同盟罷業|どうめいひぎょう}」。報紙其實用很多片假名；法律保留了「{電子計算機|でんしけいさんき}」這類舊的漢字詞；漢字詞也不一定比較正式。"
+            "en": "News prefers short kanji words like {説明責任|せつめいせきにん} to アカウンタビリティ, yet uses スト rather than the legal {同盟罷業|どうめいひぎょう}. Ministries use パブリックコメント where laws say {意見公募手続|いけんこうぼてつづき}, and kanji is not automatically the more formal choice.",
+            "zhHant": "新聞偏好「{説明責任|せつめいせきにん}」這類簡短漢字詞而不用「アカウンタビリティ」，卻說「スト」而不用法律上的「{同盟罷業|どうめいひぎょう}」。各部會說「パブリックコメント」，法律條文卻寫「{意見公募手続|いけんこうぼてつづき}」，而且漢字詞也未必比較正式。"
           }
         }
       ]

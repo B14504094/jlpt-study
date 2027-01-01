@@ -134,7 +134,7 @@ who F=Female student|女學生 M=Male student|男學生
 q 男の学生は、このあとまず何をしますか。 | What does the male student do first? | 男學生接下來首先要做什麼？
 F 写真の展覧会、あさってだね。準備、もう終わった？ | The photo exhibition is the day after tomorrow. Have you finished getting ready? | 攝影展就是後天了耶。準備好了嗎？
 M 写真は全部選んだから、あとは壁にかけるだけだよ。今からやろうと思って。 | I've chosen all the photos, so all that's left is to hang them on the wall. I was going to do it now. | 照片全都選好了，再來只剩掛到牆上。我正想現在來弄。
-F あ、待って。会場、今日はほかのクラブが使ってるから、明日の朝にならないと入れないよ。 | Oh, wait. Another club is using the hall today, so we can't get in until tomorrow morning. | 啊，等一下。會場今天有別的社團在用，要等到明天早上才能進去。
+F あ、待って。会場、今日はほかのクラブが使ってるから、明日の朝にならないと{入|はい}れないよ。 | Oh, wait. Another club is using the hall today, so we can't get in until tomorrow morning. | 啊，等一下。會場今天有別的社團在用，要等到明天早上才能進去。
 M そうなんだ。じゃあ、先に写真の下に付ける名前のカードを作っておこうかな。 | Oh, really? Then maybe I'll make the name cards that go under the photos first. | 這樣啊。那我先來做貼在照片下面的名牌好了。
 F それは林さんがもう印刷してくれたよ。それより、案内のポスターがまだ駅にはってないんだ。 | Hayashi has already printed those. But the posters aren't up at the station yet. | 那個林同學已經印好了。倒是宣傳海報還沒貼到車站。
 M えっ、それは急がないと。駅の人にはもう頼んであるの？ | What? We'd better hurry. Have you already asked the station staff? | 咦，那得快一點。跟車站的人說好了嗎？
@@ -260,7 +260,7 @@ M うん、魚も野菜も、びっくりするくらいおいしかったよ。
 F おじいさんの話？ | The old man's stories? | 老爺爺的故事？
 M うん。雨で出かけられなかったから、昔の町のことをいろいろ話してくれて。ほかでは聞けない話だから、天気が悪くてよかったと思ったくらいだよ。 | Yes. Since we couldn't go out in the rain, he told me all sorts of things about the town in the old days. You can't hear that anywhere else, so I was almost glad about the bad weather. | 嗯。因為下雨不能出門，他就跟我講了很多這個鎮以前的事。那是別的地方聽不到的，我甚至覺得還好天氣不好。
 F へえ、いいね。 | Oh, that's nice. | 哇，真好。
-M 温泉に入れなかったのは残念だったけどね。 | It's a pity I couldn't take a hot spring bath, though. | 不過沒泡到溫泉有點可惜。
+M 温泉に{入|はい}れなかったのは残念だったけどね。 | It's a pity I couldn't take a hot spring bath, though. | 不過沒泡到溫泉有點可惜。
 g 温泉 = hot spring | 溫泉
 g 宿 = inn, place to stay | 住宿的地方
 o + 宿の人の話を聞いたこと / 山の景色を見たこと / おいしい魚を食べたこと / 温泉に入ったこと

@@ -1,4 +1,4 @@
-﻿# HANDOFF (2027-01-01, Groups 1–4 live at `28b307a9`; Step 5A on `group-5-fixes`)
+﻿# HANDOFF (2027-01-02, Groups 1–4 live at `28b307a9`; Step 5A + Task 1 + Step 5B on `group-5-fixes`)
 
 ## Live & Branches
 - Live site (`https://b14504094.github.io/jlpt-study/`) and `origin/main` = `28b307a9` (Groups 1–4 merged via fast-forward and verified with GitHub Actions `deploy.yml` run `52999300445` and local `E2E_COMMIT=28b307a npm run e2e:live`, `58/58` passed).
@@ -23,30 +23,36 @@
 - **Group 3 verdict across all 14 open `AUDIT.md` items:**
   - **NOT on main (3, were only in `rv`):** `統率` (`n1-v-1145`), `減る` (`n3-v-1902`), `往復三時間` (`n2-v-0248`).
   - **REAL on main and FIXED (11):** `夜が明ける` (`n3-v-0312`), `一件` (`n1-xl-014` via `scripts/lib/furi.ts` `件` counter), `観` (`n3-k-182` note), `快` (`n2-k-229` note), `n2-d-0480` (`parts` split + `why.zhHant` `意向形`), leaked internal IDs (`n1-g-076`, `n1-g-077`, `n1-g-091`, `n1-g-093`), `guide.json` (`paraphrase` `"from N3 up"`, `general[3]` built-in synthesised recordings).
-- **Cross-level N5–N1 scans & 3 additional REAL fixes:**
-  - Checked `109/109` non-checked JSON files (`354,131` user strings) for internal IDs (`0` left), `2,304/2,304` drills (`599/599` `mistake` drills), `2,211/2,211` kanji (`又` + `"never means"`), `2,680/2,680` verbs (`vi`/`vt`), `112/112` `src/data/` files (`夜が明ける` + counters), and `84/84` guide/UI files.
-  - Fixed 3 additional scan hits: `n3-d-0240` (`{夜|よ}が{明|あ}ける`), `n2-d-0287` (`{一通|ひととお}り`), and `n1-v-1057` (`{一|ひと}{区画|くかく}`, keeping `{区画|くかく}` ruby boundary intact for `findTarget()`).
-- **Independent review, tests & audio (Group 3):** Two independent language agents unanimously passed all 14 edits (Rounds 1 & 2); added `tests/group3-language.test.ts` (9 tests); updated `content/judged.json` for `drill:n2-d-0480` and `text:n1-xl-014:0`; re-recorded all 3 changed spoken sentences (`audio/s/1funr3kxl4s.mp3`, `audio/9/13ts9mufq29.mp3`, `audio/h/0j6asogxqzh.mp3`) with VOICEVOX Nemo + `readings.py` + `record.py` (no `--tidy`) + `melody.py` (`0 of 3 wrong`, `0 of 9867 wrong`); removed the 3 superseded MP3s (`audio/2/0g8u954ha42.mp3`, `audio/m/0japt06dmam.mp3`, `audio/w/1db7wxv9p6w.mp3`) in commit `29c70c58`.
+- **Cross-level N5–N1 scans & 3 additional REAL fixes:** `n3-d-0240`, `n2-d-0287`, `n1-v-1057`. Removed the 3 superseded MP3s in commit `29c70c58`.
 
 ### Group 4 — Live layout & readability fixes (on `group-1-fixes`)
-- **REAL on main & fixed across 11 files (`e2e/group4-layout.spec.ts`, 10 Playwright tests):**
-  - Header `zh-Hant` 10 px overflow at 390 px 150 % (`src/components/Layout.tsx`), plus `<SideScroll>` wrappers for wide tables (`src/pages/Guide.tsx`, `src/pages/Kana.tsx`, `src/pages/Conjugation.tsx`).
-  - Mid-word choice wrapping on 320 px 100 % & 390 px 150 % (`src/styles/practice.css`: gated 2-column `.answers[data-size='short']` on `@container (min-width: 20rem)`).
-  - Truncated Guide/Settings `<Fold>` notes & 1-char-per-line `基準分數` (`src/components/ui.tsx`, `src/styles/pages.css`, `src/pages/Guide.tsx`).
-  - Kanji key-word furigana running together (`src/components/Ja.tsx`, `src/pages/Kanji.tsx`, `src/components/items.tsx`: `overhang={false}` & non-breaking items) and `9 px` stroke-order labels raised to `12 px` (`src/components/study.tsx`).
-- **Verified NOT on main (already passing):** dark-mode `--color-bad` contrast (>= 7.31:1 AAA in `src/styles/tokens.css`), 1024 px Next-button feedback clearance (`padding-right: 14rem` in `src/styles/practice.css`), `/level/N1/grammar/12` long patterns at 320 px.
+- Fixed `Layout.tsx`, `<SideScroll>`, `practice.css` (`@container (min-width: 20rem)`), `<Fold>`, `Ja.tsx` / `Kanji.tsx` / `items.tsx`, `study.tsx` (`e2e/group4-layout.spec.ts`, 10 Playwright tests).
 
 ### Step 5A — Stabilize 2 flaky E2E specs & Sound audit (on `group-5-fixes`)
-- **Stabilized 2 flaky E2E specs:** fixed `ahead-note` async load race in `e2e/buddy.spec.ts:154-160` (no buddy code touched) and added deterministic `SWITCHABLE` fallback when random sampling misses a kind in `e2e/double-tap.spec.ts:86`. Both specs passed **`340 / 340`** (`--repeat-each=10 --retries=0`, `5.3m`).
-- **Sound audit (read-only on `audio/` & `content/audio/`):**
-  - `melody.py --test`: `30/30` right pass, `30/30` wrong found.
-  - `melody.py` short: **`0 of 9,867 wrong`**; `melody.py --sentences 0` longer: **`2 of 16,521 wrong`** (`N3` sentence `p/2f0hnl1ehwp.mp3` squeaks up at end; `N1` listening `f/22c9wve0nhf.mp3` rises after accent; `0` wrong in N5/N4/N2).
-  - Full-corpus Pass 1 (`26,388/26,388`) + VOICEVOX Pass 2 (`5,160`: `4,653/4,653` N5 + `500/500` N4–N1 + all Pass 1 flags): **`5,160/5,160` byte-exact (`same=1.0`)**, `0` missing/orphan/silent/clipped/cut-off files, `0` outliers > 6 dB.
-  - `hear.py` Whisper `small` (`500` N5 + `500` N5–N1): top non-digit diffs were ASR/UniDic artifacts (`0` real recording defects).
-  - Zero audio files modified or deleted yet (awaiting user decision on repairing the 2 longer-line N3/N1 melody defects).
+- Stabilized `e2e/buddy.spec.ts:154-160` and `e2e/double-tap.spec.ts:86` (`340 / 340`, `--repeat-each=10 --retries=0`).
+- Sound audit found `2` longer-line melody defects (`N3` `p/2f0hnl1ehwp.mp3`, `N1` `f/22c9wve0nhf.mp3`).
+
+### Group 5 Task 1 & Step 5B — Melody repair + `r1/disagree.txt` (on `group-5-fixes`)
+- **Task 1 (2 melody repairs):** Added `'pause longer'` candidate strategy in `scripts/audio/record.py:193-195`; ran `melody.py --sentences 0 --repair` (`repaired 2 {'pause longer': 2}`) and `record.py` without `--tidy`, creating retakes `audio/c/1f37yolrnrc.mp3` & `audio/o/28dp8eg9vho.mp3` via `src/data/retakes.json`.
+- **Step 5B (`75/75` `r1/disagree.txt` items checked strictly against `group-5-fixes`/`main`):**
+  - **NOT on main (9, rv-only):** `para:n1-p-006`, `drill:n2-d-0187`, `fill:n2-g-098:0`, `fill:n2-g-111:0`, `usage:n2-u-014`, `read:n3-rd-012:0`, `drill:n2-d-0343`, `sent:n3-s-0187`, `text:n3-rd-106:0`.
+  - **Already fixed in Groups 2–3 (8):** `order:n1-g-021:0`, `sent:n1-s-0002`, `sent:n1-s-0014`, `sent:n1-s-0269`, `sent:n1-s-0334`, `sent:n2-s-0028`, `text:n1-xl-014:0`, `drill:n2-d-0480`.
+  - **False alarms on main (12):** `order:n2-g-028:0`, `n2-g-030:0`, `n2-g-042:0`, `n2-g-140:0`, `n2-g-107:0`, `n2-g-108:0`, `n2-g-125:0`, `n2-g-132:0`, `n3-g-028:0`, `n3-g-051:0`, `n3-g-106:0`, `n3-g-109:0`.
+  - **REAL bugs fixed (46 + 1 N4 cross-level scan hit `n4-xl-035` = 47, `tests/group5-disagree.test.ts`):**
+    - Potential `{入|はい}れ` reading fix in `n3-xl-001`, `n3-xl-008`, `n3-rd-107` (preserving transitive `{荷物|にもつ}を{入|い}れる{棚|たな}`), `n3-ls-104`, and `n4-xl-035`;
+    - `{演出家|えんしゅつか}` replacing film `監督` in stage dialogue `n2-xl-006`;
+    - `ask` hint fixes in `n1-d-0060`, `n2-d-0325`, `n2-d-0326`, `n2-d-0342`, `n2-d-0348`;
+    - `★ order` fixes in `n1-g-007` and `n3-g-041` (`pieces` punctuation-free for `validate`);
+    - Extra-sentence fixes in `n3-s-0279`, `n2-s-0406`, `n2-s-0407`, plus 28 N3 katakana distractors (`n3-s-0396..0407`, `0412..0427`);
+    - Topic fixes in `n1-q-loanwords-03`, `n1-q-loanwords-14`, `n2-q-yojijukugo-02`.
+  - Two independent blind `research` judges checked all 47 items (Round 1: `45/47` + shared flags on `n3-g-041` and `n3-s-0396`; Round 2: `47/47` PASS; Round 3 after comma removal for `validate`: `2/2` PASS).
+  - Updated `content/judged.json` (48 keys), re-recorded 6 changed spoken lines with VOICEVOX Nemo + `readings.py` + `record.py` without `--tidy` (`audio/1/2436l2w96s1.mp3`, `audio/a/044oabarkya.mp3`, `audio/e/1djcdoq6jce.mp3`, `audio/n/140j7ty6rkn.mp3`, `audio/o/20dfinuspxo.mp3`, `audio/p/0knnpsttpxp.mp3`).
+  - Final `melody.py --list` = **`0 of 9,867 wrong`**; `melody.py --sentences 0 --list` = **`0 of 16,521 wrong`**.
+  - Final checks: `validate` passed (`26,391` spoken texts), `coverage` passed, `audit:taught` passed (`0` untaught questions), `build` passed (`precache` `8,216.17 KiB`, `dist` `36.42 MB` + `audio` `317.42 MB` = `353.84 MB`), `vitest run` passed **`99/100` files (`1,729/1,730` tests)** with ONLY `tests/recordings.test.ts:38` reporting the 8 preserved superseded MP3s (`audio/3/1lx9hct8ho3.mp3`, `audio/4/1z8vnq7ez34.mp3`, `audio/a/238wdwxltva.mp3`, `audio/f/1cbre2rzcof.mp3`, `audio/f/22c9wve0nhf.mp3`, `audio/g/1719awxnqyg.mp3`, `audio/p/2f0hnl1ehwp.mp3`, `audio/w/175pe2thblw.mp3`), and Playwright spot-check (`e2e/recordings.spec.ts`, `e2e/question-types.spec.ts`, `e2e/pages.spec.ts`) passed **`43/43`**.
 
 ## Unfinished or untested
-- Review: decision on repairing the 2 Step 5A Sound findings (`p/2f0hnl1ehwp.mp3`, `f/22c9wve0nhf.mp3`), remaining `r1/lang-out/` items (English dictionary senses & unmarked keigo), remaining `r1/disagree.txt` solver/attack items, remaining ~1,200 kanji & 39/39 topics, cross-engine `E2E_BROWSERS=all` (WebKit/Firefox) & edge-case use checks, plus teaching & rest areas.
+- Ask user permission to delete the 8 superseded old MP3 files so `tests/recordings.test.ts` passes cleanly (`100/100` files).
+- Remaining open areas: `r1/lang-out/` items (English dictionary senses & unmarked keigo), `40` N4 + `55` N5 `kata_only` extra sentences noted in Step 5B cross-level check, remaining ~1,200 kanji & `39/39` topics, cross-engine `E2E_BROWSERS=all` (WebKit/Firefox) & full `npm run e2e`, plus teaching & rest areas.
 
 ## PLANTED mistakes: never push, never copy from
 - `C:\Users\jacky\jp\.judge\rv`: 60 hidden mistakes; sealed list `.judge\audit\sealed\planted.json`.
@@ -54,8 +60,8 @@
 - Both are plain folders ignored by git, on no branch. Run no git command inside them: it would act on the main folder.
 
 ## Next steps
-1. Review Step 5A Sound findings with user (whether to run `melody.py --repair` for the 2 N3/N1 longer-line recordings or proceed directly to Step 5B).
-2. Continue Group 5 in small steps on `group-5-fixes` without deploying until explicitly approved.
+1. Wait for user confirmation to delete the 8 superseded MP3 files, then run `npm run check` and `npm run e2e`.
+2. Continue remaining Group 5 / language / E2E items on `group-5-fixes` before any tagged deploy.
 3. When deploying `main` in future rounds (only after explicit user approval): tag `before-...`, push `main`, run `npm run e2e:live`, and roll back if it fails.
 
 ## VOICEVOX Nemo (stopped)

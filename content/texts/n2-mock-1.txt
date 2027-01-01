@@ -265,14 +265,15 @@ who F=Interviewer|主持人 M=Actor|演員
 q 俳優は、この舞台に出ることを決めた一番の理由は何だと言っていますか。 | What does the actor say was the main reason for taking part in this play? | 演員說決定演出這齣舞台劇最主要的原因是什麼？
 F 十年ぶりに舞台に出られるそうですね。お忙しいのに、どうして出ることになさったんですか。やはり、作品がいいからでしょうか。 | I hear you're returning to the stage after ten years. Why did you decide to take part, busy as you are? Because the play is good, after all? | 聽說您睽違十年要演舞台劇。這麼忙，為什麼會決定演出呢？果然是因為劇本好嗎？
 M もちろん、作品は素晴らしいです。でも、実は、読む前に決めていたんですよ。 | The play is wonderful, of course. But actually, I had decided before I read it. | 劇本當然很棒。不過其實我在看之前就決定了。
-F では、監督が昔からのお友達だから。 | Then because the director is an old friend of yours. | 那是因為導演是您的老朋友？
+F では、{演出家|えんしゅつか}が昔からのお友達だから。 | Then because the director is an old friend of yours. | 那是因為導演是您的老朋友？
 M よくそう言われますが、友達だからこそ、断ることもできたんです。映画の撮影も重なっていましたし。 | People often say so, but precisely because we are friends, I could have said no. I had a film to shoot at the same time, too. | 常有人這樣說，不過正因為是朋友，我也可以拒絕。而且那時剛好也在拍電影。
 F じゃあ、何が大きかったんでしょう。 | Then what mattered most? | 那麼關鍵是什麼呢？
 M 劇場です。あの劇場は、古くなって、来年の春に壊されるんですよ。私が十八歳で初めて舞台に立ったのが、あそこなんです。なくなる前に、もう一度だけ立っておきたくて。 | The theatre. It has got old and is going to be pulled down next spring. It was there that I first stood on a stage, at eighteen. I wanted to stand there just once more before it's gone. | 是劇場。那個劇場太舊了，明年春天就要拆掉。我十八歲第一次站上舞台，就是在那裡。我想在它消失之前，再站上去一次。
 F そうだったんですか。ファンの方も、きっと喜ばれますね。 | I see. Your fans will surely be happy too. | 原來是這樣。您的粉絲一定也會很高興。
 M ええ、手紙もたくさんいただいていたので、やっとお返しができます。 | Yes, I've had many letters from them, so at last I can give something back. | 是啊，我收到很多來信，終於可以回報大家了。
 g ファン = fan | 粉絲
-o + 思い出の劇場がなくなるから / 作品がとても素晴らしいから / 監督が昔からの友人だから / ファンに手紙で頼まれたから
+g {演出家|えんしゅつか} = stage director | 舞台劇導演
+o + 思い出の劇場がなくなるから / 作品がとても素晴らしいから / {演出家|えんしゅつか}が昔からの友人だから / ファンに手紙で頼まれたから
 ! なくなる前に、もう一度だけ立っておきたくて: the theatre where he first stood on a stage is to be pulled down. He had decided before he read the play. | 「なくなる前に、もう一度だけ立っておきたくて」：他第一次登台的劇場要拆了。他在看劇本之前就決定要演了。
 
 =point #007 The café in the back street | 巷子裡的咖啡店
