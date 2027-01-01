@@ -1,4 +1,4 @@
-﻿# HANDOFF (2027-01-02, Groups 1–4 live at `28b307a9`; Step 5A + Task 1 + Step 5B on `group-5-fixes`)
+﻿# HANDOFF (2027-01-02, Groups 1–4 live at `28b307a9`; Step 5A + 5B + 5C on `group-5-fixes`)
 
 ## Live & Branches
 - Live site (`https://b14504094.github.io/jlpt-study/`) and `origin/main` = `28b307a9` (Groups 1–4 merged via fast-forward and verified with GitHub Actions `deploy.yml` run `52999300445` and local `E2E_COMMIT=28b307a npm run e2e:live`, `58/58` passed).
@@ -47,12 +47,16 @@
     - Topic fixes in `n1-q-loanwords-03`, `n1-q-loanwords-14`, `n2-q-yojijukugo-02`.
   - Two independent blind `research` judges checked all 47 items (Round 1: `45/47` + shared flags on `n3-g-041` and `n3-s-0396`; Round 2: `47/47` PASS; Round 3 after comma removal for `validate`: `2/2` PASS).
   - Updated `content/judged.json` (48 keys), re-recorded 6 changed spoken lines with VOICEVOX Nemo + `readings.py` + `record.py` without `--tidy` (`audio/1/2436l2w96s1.mp3`, `audio/a/044oabarkya.mp3`, `audio/e/1djcdoq6jce.mp3`, `audio/n/140j7ty6rkn.mp3`, `audio/o/20dfinuspxo.mp3`, `audio/p/0knnpsttpxp.mp3`).
-  - Final `melody.py --list` = **`0 of 9,867 wrong`**; `melody.py --sentences 0 --list` = **`0 of 16,521 wrong`**.
-  - Final checks: `validate` passed (`26,391` spoken texts), `coverage` passed, `audit:taught` passed (`0` untaught questions), `build` passed (`precache` `8,216.17 KiB`, `dist` `36.42 MB` + `audio` `317.42 MB` = `353.84 MB`), `vitest run` passed **`99/100` files (`1,729/1,730` tests)** with ONLY `tests/recordings.test.ts:38` reporting the 8 preserved superseded MP3s (`audio/3/1lx9hct8ho3.mp3`, `audio/4/1z8vnq7ez34.mp3`, `audio/a/238wdwxltva.mp3`, `audio/f/1cbre2rzcof.mp3`, `audio/f/22c9wve0nhf.mp3`, `audio/g/1719awxnqyg.mp3`, `audio/p/2f0hnl1ehwp.mp3`, `audio/w/175pe2thblw.mp3`), and Playwright spot-check (`e2e/recordings.spec.ts`, `e2e/question-types.spec.ts`, `e2e/pages.spec.ts`) passed **`43/43`**.
+  - Final `melody.py --list` = **`0 of 9,867 wrong`**; `melody.py --sentences 0 --list` = **`0 of 16,521 wrong`**. Deleted all 8 user-approved superseded MP3 files; `npm run check` passed `100/100` test files (`1,730/1,730` tests). Confirmed `n3-s-0407` distractors (`ハンカチ`, `チケット`, `レシート`) cannot ring on a phone call.
+
+### Group 5 Step 5C — N5 (55) & N4 (40) `kata_only` Extra Sentences (on `group-5-fixes`)
+- Replaced non-katakana distractors in all `55` N5 + `40` N4 (`95/95`) pure-katakana extra sentences in `content/extra/{n5,n4}.json` using only already-taught pure-katakana nouns (`n5-s-0826` keeps `{円|えん}` + `3` katakana nouns; `n5-s-1017` keeps `{一|いち}` + `3` katakana nouns; `n4-s-0267` replaced 4 kanji distractors with `3` pure-katakana nouns), proved failing first with `tests/group5c-katakana.test.ts` (`0` remaining across all N5–N1 extra sentences).
+- Two independent blind `research` language judges checked all `95/95` items without seeing each other's answers (`95/95` unanimous `PASS`, `0` flags).
+- Re-placed affected `.step` values via `scripts/extra.ts place` (`14` moved in N5, `8` moved in N4), merged `n5`/`n4`, updated all `95` hashes in `content/judged.json` (`remaining_problems=0`), and confirmed `audio:list` (`26,388` texts) unchanged (`0` spoken text changes).
+- Verified `npm run check` (`validate`, `coverage`, `101/101` Vitest files / `1,732/1,732` tests, `build`), `npm run audit:taught` (`0` untaught questions), and Playwright spot-checks (`e2e/recordings.spec.ts`, `e2e/question-types.spec.ts`, `e2e/pages.spec.ts`: `43/43`).
 
 ## Unfinished or untested
-- Ask user permission to delete the 8 superseded old MP3 files so `tests/recordings.test.ts` passes cleanly (`100/100` files).
-- Remaining open areas: `r1/lang-out/` items (English dictionary senses & unmarked keigo), `40` N4 + `55` N5 `kata_only` extra sentences noted in Step 5B cross-level check, remaining ~1,200 kanji & `39/39` topics, cross-engine `E2E_BROWSERS=all` (WebKit/Firefox) & full `npm run e2e`, plus teaching & rest areas.
+- Remaining open areas: `r1/lang-out/` items (English dictionary senses & unmarked keigo), remaining ~1,200 kanji & `39/39` topics, full `npm run e2e` & cross-engine `E2E_BROWSERS=all` (WebKit/Firefox), plus teaching & rest areas.
 
 ## PLANTED mistakes: never push, never copy from
 - `C:\Users\jacky\jp\.judge\rv`: 60 hidden mistakes; sealed list `.judge\audit\sealed\planted.json`.
@@ -60,8 +64,7 @@
 - Both are plain folders ignored by git, on no branch. Run no git command inside them: it would act on the main folder.
 
 ## Next steps
-1. Wait for user confirmation to delete the 8 superseded MP3 files, then run `npm run check` and `npm run e2e`.
-2. Continue remaining Group 5 / language / E2E items on `group-5-fixes` before any tagged deploy.
+1. Continue remaining Group 5 / `r1/lang-out/` / E2E items on `group-5-fixes` (do not deploy until approved).
 3. When deploying `main` in future rounds (only after explicit user approval): tag `before-...`, push `main`, run `npm run e2e:live`, and roll back if it fails.
 
 ## VOICEVOX Nemo (stopped)
